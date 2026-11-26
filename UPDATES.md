@@ -71,6 +71,16 @@ number-conserving one at r = 128 and does not fall with L. At V/Δ = 40 it is 16
 as r^0.5 to r^0.6. Read with first-order perturbation theory, as calibrated on an XY chain [heuristic], this makes the
 quartet relevant (x₄ ≈ 1.2 to 1.5), with a locking length of about 100 sites at V/Δ = 8 and an extrapolated 10⁴ at
 V/Δ = 40. The c > 2 open-chain readings are not explained. L = 512 at V/Δ = 8 would decide (REPORT §9.223).
+## 2026-11-26: the quartet does not lock at the phase-1.53 bond
+
+[Physics level.] A cosine of dimension x whose operator carries momentum q locks only if q < 2xM, with M its
+soliton mass, so at the phase-1.53 bond the quartet would need a locking length below 273 sites. The anomalous pair
+correlator is first order in the quartet coupling. Calibrated in an exact one-mode analogue and measured at that bond
+(L = 128, both sectors, data from the V/Δ = 8 rerun session), it gives a locking length of 6900 to 19600 sites, with
+a coupling 5 to 15% below the symmetric line's. Pair exponents at L = 64 to 256 agree independently. c_two
+cannot decide it, because a phase locked with free ends raises c_two. An earlier c_two-based version of this
+result, never pushed, is withdrawn. The symmetric line itself probably locks beyond about 10⁴ sites
+([contribution](contrib/quartet_lock_bound_20261125/README.md), REPORT §9.224).
 
 ## 2026-11-25: quartet estimator calibration and IAS pilot
 

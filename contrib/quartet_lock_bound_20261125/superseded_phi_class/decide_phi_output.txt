@@ -1,0 +1,26 @@
+q4 = 0.0144  (effective model L=256 (C192))  ->  lock needs xi_lock <    197 sites
+q4 = 0.0150  (effective model L=128 (C192))  ->  lock needs xi_lock <    189 sites
+q4 = 0.0187  (qubit chain L=256, pair d=3 (C193b))  ->  lock needs xi_lock <    152 sites
+q4 = 0.0152  (qubit chain 1/L extrapolation)  ->  lock needs xi_lock <    187 sites
+q4 = 0.0166  (qubit chain L=512 (finite-window carriers))  ->  lock needs xi_lock <    171 sites
+worst case q4 = 0.0104: lock needs xi_lock < 273 sites
+deficit bound on the symmetric line: {1: 0.079, 6: 0.067, 12: 0.057}
+XXZ (fit exponent 1.361) h=0.0025: xi=1/M=   3539  c_two massless 0.9929  deficit 0.0652
+XXZ (fit exponent 1.361) h=0.0041: xi=1/M=   1805  c_two massless 0.9929  deficit 0.1613
+XXZ (fit exponent 1.361) h=0.0067: xi=1/M=    925  c_two massless 0.9929  deficit 0.3537
+XXZ (fit exponent 1.361) h=0.011: xi=1/M=    471  c_two massless 0.9929  deficit 0.6302
+XXZ (fit exponent 1.361) h=0.018: xi=1/M=    241  c_two massless 0.9929  deficit 0.8547
+XXZ (ft exponent 1.391) h=0.0025: xi=1/M=   3798  c_two massless 0.9929  deficit 0.0652
+XXZ (ft exponent 1.391) h=0.0041: xi=1/M=   1908  c_two massless 0.9929  deficit 0.1613
+XXZ (ft exponent 1.391) h=0.0067: xi=1/M=    964  c_two massless 0.9929  deficit 0.3537
+XXZ (ft exponent 1.391) h=0.011: xi=1/M=    483  c_two massless 0.9929  deficit 0.6302
+XXZ (ft exponent 1.391) h=0.018: xi=1/M=    244  c_two massless 0.9929  deficit 0.8547
+free fermion           W= 1: deficit <= 0.079  ->  xi_lock >=   1406   margin   5.2   coupling may grow by x3.20 between pi/2 and 1.53 before locking
+free fermion           W= 6: deficit <= 0.067  ->  xi_lock >=   1534   margin   5.6   coupling may grow by x3.41 between pi/2 and 1.53 before locking
+free fermion           W=12: deficit <= 0.057  ->  xi_lock >=   1669   margin   6.1   coupling may grow by x3.62 between pi/2 and 1.53 before locking
+XXZ x=1.281 (fit)      W= 1: deficit <= 0.079  ->  xi_lock >=   3068   margin  11.2   coupling may grow by x5.57 between pi/2 and 1.53 before locking
+XXZ x=1.281 (ft)       W= 1: deficit <= 0.079  ->  xi_lock >=   3283   margin  12.0   coupling may grow by x5.85 between pi/2 and 1.53 before locking
+XXZ x=1.281 (fit)      W= 6: deficit <= 0.067  ->  xi_lock >=   3468   margin  12.7   coupling may grow by x6.08 between pi/2 and 1.53 before locking
+XXZ x=1.281 (ft)       W= 6: deficit <= 0.067  ->  xi_lock >=   3721   margin  13.6   coupling may grow by x6.39 between pi/2 and 1.53 before locking
+XXZ x=1.281 (fit)      W=12: deficit <= 0.057  ->  xi_lock >=   3539   margin  13.0   coupling may grow by x6.17 between pi/2 and 1.53 before locking
+XXZ x=1.281 (ft)       W=12: deficit <= 0.057  ->  xi_lock >=   3798   margin  13.9   coupling may grow by x6.49 between pi/2 and 1.53 before locking

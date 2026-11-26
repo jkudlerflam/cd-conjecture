@@ -1,0 +1,114 @@
+threshold: locking at phase 1.53 needs xi_det < 2 x 1.29 x 1.10 / 0.0104 = 273 sites
+locking lengths of the calibration couplings: g=0.032: 161, g=0.0219: 273, g=0.0195: 321, g=0.0118: 646, g=0.0072: 1285, g=0.0044: 2551
+
+=== estimator mean (mean = frozen pair3, 0/1 = one fit range), sizes (64, 128, 256)
+qubit D(L) = +0.0102(0.0033), +0.0050(0.0017), +0.0053(0.0014)   no locking: chi2 = 2.02 (2 dof, 99% crit 9.21)
+   L=64: entries sym40 P0, P1, sym80 P0, P1 = +0.0107 +0.0096 +0.0044 +0.0005
+   L=128: entries sym40 P0, P1, sym80 P0, P1 = +0.0044 +0.0055 -0.0001 +0.0023
+   L=256: entries sym40 P0, P1, sym80 P0, P1 = +0.0076 +0.0030 +0.0066 +0.0047
+  analogue drops, detuned at measured finite-size q(L) = 0.025, 0.022, 0.0186:
+   L= 64 resonant 161:0.0479 273:0.0230 321:0.0184 646:0.0068 1285:0.0025 2551:0.0010   detuned 273:0.0207 321:0.0164 646:0.0061 1285:0.0023 2551:0.0008
+   L=128 resonant 161:0.1210 273:0.0608 321:0.0488 646:0.0185 1285:0.0070 2551:0.0026   detuned 273:0.0443 321:0.0351 646:0.0129 1285:0.0048 2551:0.0018
+   L=256 resonant 161:0.2692 273:0.1496 321:0.1227 646:0.0490 1285:0.0188 2551:0.0071   detuned 273:0.0666 321:0.0501 646:0.0154 1285:0.0053 2551:0.0019
+  [measured finite-size q(L)] equal couplings, xi >= 1922 (errors x1.0)  1432 (errors x1.5)  1163 (errors x2.0)  
+  [measured finite-size q(L)] locking at phase 1.53 (xi_det in [273, 273]), errors x1.0: excluded for any coupling ratio (min chi2 24.1 at xi_res = 686, xi_det = 273)
+  [measured finite-size q(L)] locking at phase 1.53 (xi_det in [273, 273]), errors x1.5: excluded for any coupling ratio (min chi2 10.7 at xi_res = 686, xi_det = 273)
+  [measured finite-size q(L)] locking at phase 1.53 (xi_det in [273, 273]), errors x2.0: allowed only if g(1.53)/g(pi/2) >= 1.73, with the symmetric line locking too (xi_res <= 845)
+  analogue drops, detuned at q(L) - 0.004 = 0.021, 0.018, 0.0146:
+   L= 64 resonant 161:0.0479 273:0.0230 321:0.0184 646:0.0068 1285:0.0025 2551:0.0010   detuned 273:0.0214 646:0.0063 1285:0.0023 2551:0.0009
+   L=128 resonant 161:0.1210 273:0.0608 321:0.0488 646:0.0185 1285:0.0070 2551:0.0026   detuned 273:0.0495 646:0.0146 1285:0.0054 2551:0.0020
+   L=256 resonant 161:0.2692 273:0.1496 321:0.1227 646:0.0490 1285:0.0188 2551:0.0071   detuned 273:0.0962 646:0.0262 1285:0.0095 2551:0.0035
+  [q(L) - 0.004] equal couplings, xi >= 1486 (errors x1.0)  1080 (errors x1.5)  866 (errors x2.0)  
+  [q(L) - 0.004] locking at phase 1.53 (xi_det in [273, 273]), errors x1.0: excluded for any coupling ratio (min chi2 12.4 at xi_res = 431, xi_det = 273)
+  [q(L) - 0.004] locking at phase 1.53 (xi_det in [273, 273]), errors x1.5: allowed only if g(1.53)/g(pi/2) >= 1.32, with the symmetric line locking too (xi_res <= 469)
+  [q(L) - 0.004] locking at phase 1.53 (xi_det in [273, 273]), errors x2.0: allowed only if g(1.53)/g(pi/2) >= 1.27, with the symmetric line locking too (xi_res <= 505)
+
+=== estimator 0 (mean = frozen pair3, 0/1 = one fit range), sizes (64, 128, 256)
+qubit D(L) = +0.0159(0.0043), +0.0054(0.0018), +0.0048(0.0015)   no locking: chi2 = 5.95 (2 dof, 99% crit 9.21)
+  [measured finite-size q(L)] equal couplings, xi >= 1599 (errors x1.0)  1135 (errors x1.5)  910 (errors x2.0)  
+  [measured finite-size q(L)] locking at phase 1.53 (xi_det in [273, 273]), errors x1.0: excluded for any coupling ratio (min chi2 21.0 at xi_res = 530, xi_det = 273)
+  [measured finite-size q(L)] locking at phase 1.53 (xi_det in [273, 273]), errors x1.5: excluded for any coupling ratio (min chi2 9.3 at xi_res = 530, xi_det = 273)
+  [measured finite-size q(L)] locking at phase 1.53 (xi_det in [273, 273]), errors x2.0: allowed only if g(1.53)/g(pi/2) >= 1.45, with the symmetric line locking too (xi_res <= 638)
+  [q(L) - 0.004] equal couplings, xi >= 1192 (errors x1.0)  835 (errors x1.5)  670 (errors x2.0)  
+  [q(L) - 0.004] locking at phase 1.53 (xi_det in [273, 273]), errors x1.0: excluded for any coupling ratio (min chi2 12.9 at xi_res = 386, xi_det = 273)
+  [q(L) - 0.004] locking at phase 1.53 (xi_det in [273, 273]), errors x1.5: allowed only if g(1.53)/g(pi/2) >= 1.22, with the symmetric line locking too (xi_res <= 415)
+  [q(L) - 0.004] locking at phase 1.53 (xi_det in [273, 273]), errors x2.0: allowed only if g(1.53)/g(pi/2) >= 1.17, with the symmetric line locking too (xi_res <= 447)
+
+=== estimator 1 (mean = frozen pair3, 0/1 = one fit range), sizes (64, 128, 256)
+qubit D(L) = +0.0044(0.0025), +0.0046(0.0017), +0.0058(0.0017)   no locking: chi2 = 0.35 (2 dof, 99% crit 9.21)
+  [measured finite-size q(L)] equal couplings, xi >= 2612 (errors x1.0)  1853 (errors x1.5)  1468 (errors x2.0)  
+  [measured finite-size q(L)] locking at phase 1.53 (xi_det in [273, 273]), errors x1.0: excluded for any coupling ratio (min chi2 26.1 at xi_res = 967, xi_det = 273)
+  [measured finite-size q(L)] locking at phase 1.53 (xi_det in [273, 273]), errors x1.5: excluded for any coupling ratio (min chi2 11.6 at xi_res = 967, xi_det = 273)
+  [measured finite-size q(L)] locking at phase 1.53 (xi_det in [273, 273]), errors x2.0: allowed only if g(1.53)/g(pi/2) >= 2.14, with the symmetric line locking too (xi_res <= 1314)
+  [q(L) - 0.004] equal couplings, xi >= 2019 (errors x1.0)  1432 (errors x1.5)  1121 (errors x2.0)  
+  [q(L) - 0.004] locking at phase 1.53 (xi_det in [273, 273]), errors x1.0: excluded for any coupling ratio (min chi2 10.8 at xi_res = 493, xi_det = 273)
+  [q(L) - 0.004] locking at phase 1.53 (xi_det in [273, 273]), errors x1.5: allowed only if g(1.53)/g(pi/2) >= 1.42, with the symmetric line locking too (xi_res <= 550)
+  [q(L) - 0.004] locking at phase 1.53 (xi_det in [273, 273]), errors x2.0: allowed only if g(1.53)/g(pi/2) >= 1.38, with the symmetric line locking too (xi_res <= 592)
+
+=== estimator mean (mean = frozen pair3, 0/1 = one fit range), sizes (128, 256)
+qubit D(L) = +0.0050(0.0017), +0.0053(0.0014)   no locking: chi2 = 0.02 (1 dof, 99% crit 6.63)
+  [measured finite-size q(L)] equal couplings, xi >= 2200 (errors x1.0)  1619 (errors x1.5)  1298 (errors x2.0)  
+  [measured finite-size q(L)] locking at phase 1.53 (xi_det in [273, 273]), errors x1.0: allowed only if g(1.53)/g(pi/2) >= 1.96, with the symmetric line locking too (xi_res <= 1029)
+  [measured finite-size q(L)] locking at phase 1.53 (xi_det in [273, 273]), errors x1.5: allowed only if g(1.53)/g(pi/2) >= 1.86, with the symmetric line locking too (xi_res <= 1177)
+  [measured finite-size q(L)] locking at phase 1.53 (xi_det in [273, 273]), errors x2.0: allowed only if g(1.53)/g(pi/2) >= 1.76, with the symmetric line locking too (xi_res <= 1415)
+  [q(L) - 0.004] equal couplings, xi >= 1680 (errors x1.0)  1221 (errors x1.5)  967 (errors x2.0)  
+  [q(L) - 0.004] locking at phase 1.53 (xi_det in [273, 273]), errors x1.0: allowed only if g(1.53)/g(pi/2) >= 1.38, with the symmetric line locking too (xi_res <= 511)
+  [q(L) - 0.004] locking at phase 1.53 (xi_det in [273, 273]), errors x1.5: allowed only if g(1.53)/g(pi/2) >= 1.33, with the symmetric line locking too (xi_res <= 544)
+  [q(L) - 0.004] locking at phase 1.53 (xi_det in [273, 273]), errors x2.0: allowed only if g(1.53)/g(pi/2) >= 1.29, with the symmetric line locking too (xi_res <= 578)
+
+=== estimator 0 (mean = frozen pair3, 0/1 = one fit range), sizes (128, 256)
+qubit D(L) = +0.0054(0.0018), +0.0048(0.0015)   no locking: chi2 = 0.05 (1 dof, 99% crit 6.63)
+  [measured finite-size q(L)] equal couplings, xi >= 1680 (errors x1.0)  1267 (errors x1.5)  1029 (errors x2.0)  
+  [measured finite-size q(L)] locking at phase 1.53 (xi_det in [273, 273]), errors x1.0: allowed only if g(1.53)/g(pi/2) >= 1.60, with the symmetric line locking too (xi_res <= 686)
+  [measured finite-size q(L)] locking at phase 1.53 (xi_det in [273, 273]), errors x1.5: allowed only if g(1.53)/g(pi/2) >= 1.53, with the symmetric line locking too (xi_res <= 748)
+  [measured finite-size q(L)] locking at phase 1.53 (xi_det in [273, 273]), errors x2.0: allowed only if g(1.53)/g(pi/2) >= 1.48, with the symmetric line locking too (xi_res <= 825)
+  [q(L) - 0.004] equal couplings, xi >= 1267 (errors x1.0)  944 (errors x1.5)  757 (errors x2.0)  
+  [q(L) - 0.004] locking at phase 1.53 (xi_det in [273, 273]), errors x1.0: allowed only if g(1.53)/g(pi/2) >= 1.26, with the symmetric line locking too (xi_res <= 447)
+  [q(L) - 0.004] locking at phase 1.53 (xi_det in [273, 273]), errors x1.5: allowed only if g(1.53)/g(pi/2) >= 1.23, with the symmetric line locking too (xi_res <= 469)
+  [q(L) - 0.004] locking at phase 1.53 (xi_det in [273, 273]), errors x2.0: allowed only if g(1.53)/g(pi/2) >= 1.19, with the symmetric line locking too (xi_res <= 493)
+
+=== estimator 1 (mean = frozen pair3, 0/1 = one fit range), sizes (128, 256)
+qubit D(L) = +0.0046(0.0017), +0.0058(0.0017)   no locking: chi2 = 0.27 (1 dof, 99% crit 6.63)
+  [measured finite-size q(L)] equal couplings, xi >= 2677 (errors x1.0)  1899 (errors x1.5)  1504 (errors x2.0)  
+  [measured finite-size q(L)] locking at phase 1.53 (xi_det in [273, 273]), errors x1.0: allowed only if g(1.53)/g(pi/2) >= 2.59, with the symmetric line locking too (xi_res <= 2644)
+  [measured finite-size q(L)] locking at phase 1.53 (xi_det in [273, 273]), errors x1.5: allowed only if g(1.53)/g(pi/2) >= 2.37, with the symmetric line locking too (xi_res <= 6316)
+  [measured finite-size q(L)] locking at phase 1.53 (xi_det in [273, 273]), errors x2.0: allowed only if g(1.53)/g(pi/2) >= 2.21, with the symmetric line locking too (xi_res <= 20000)
+  [q(L) - 0.004] equal couplings, xi >= 2069 (errors x1.0)  1450 (errors x1.5)  1135 (errors x2.0)  
+  [q(L) - 0.004] locking at phase 1.53 (xi_det in [273, 273]), errors x1.0: allowed only if g(1.53)/g(pi/2) >= 1.52, with the symmetric line locking too (xi_res <= 615)
+  [q(L) - 0.004] locking at phase 1.53 (xi_det in [273, 273]), errors x1.5: allowed only if g(1.53)/g(pi/2) >= 1.45, with the symmetric line locking too (xi_res <= 661)
+  [q(L) - 0.004] locking at phase 1.53 (xi_det in [273, 273]), errors x2.0: allowed only if g(1.53)/g(pi/2) >= 1.40, with the symmetric line locking too (xi_res <= 721)
+
+=== detuned calibration extrapolated to stronger coupling, xi_det down to 150 (edge slope)
+
+=== estimator mean (mean = frozen pair3, 0/1 = one fit range), sizes (64, 128, 256)
+qubit D(L) = +0.0102(0.0033), +0.0050(0.0017), +0.0053(0.0014)   no locking: chi2 = 2.02 (2 dof, 99% crit 9.21)
+  [measured finite-size q(L)] equal couplings, xi >= 1922 (errors x1.0)  1432 (errors x1.5)  1163 (errors x2.0)  
+  [measured finite-size q(L)] locking at phase 1.53 (xi_det in [150, 273]), errors x1.0: excluded for any coupling ratio (min chi2 24.1 at xi_res = 686, xi_det = 273)
+  [measured finite-size q(L)] locking at phase 1.53 (xi_det in [150, 273]), errors x1.5: excluded for any coupling ratio (min chi2 10.7 at xi_res = 686, xi_det = 273)
+  [measured finite-size q(L)] locking at phase 1.53 (xi_det in [150, 273]), errors x2.0: allowed only if g(1.53)/g(pi/2) >= 1.43, with the symmetric line locking too (xi_res <= 845)
+  [q(L) - 0.004] equal couplings, xi >= 1486 (errors x1.0)  1080 (errors x1.5)  866 (errors x2.0)  
+  [q(L) - 0.004] locking at phase 1.53 (xi_det in [150, 273]), errors x1.0: excluded for any coupling ratio (min chi2 10.2 at xi_res = 189, xi_det = 150)
+  [q(L) - 0.004] locking at phase 1.53 (xi_det in [150, 273]), errors x1.5: allowed only if g(1.53)/g(pi/2) >= 1.15, with the symmetric line locking too (xi_res <= 469)
+  [q(L) - 0.004] locking at phase 1.53 (xi_det in [150, 273]), errors x2.0: allowed only if g(1.53)/g(pi/2) >= 1.13, with the symmetric line locking too (xi_res <= 505)
+
+=== estimator 0 (mean = frozen pair3, 0/1 = one fit range), sizes (64, 128, 256)
+qubit D(L) = +0.0159(0.0043), +0.0054(0.0018), +0.0048(0.0015)   no locking: chi2 = 5.95 (2 dof, 99% crit 9.21)
+  [measured finite-size q(L)] equal couplings, xi >= 1599 (errors x1.0)  1135 (errors x1.5)  910 (errors x2.0)  
+  [measured finite-size q(L)] locking at phase 1.53 (xi_det in [150, 273]), errors x1.0: excluded for any coupling ratio (min chi2 21.0 at xi_res = 530, xi_det = 273)
+  [measured finite-size q(L)] locking at phase 1.53 (xi_det in [150, 273]), errors x1.5: excluded for any coupling ratio (min chi2 9.3 at xi_res = 530, xi_det = 273)
+  [measured finite-size q(L)] locking at phase 1.53 (xi_det in [150, 273]), errors x2.0: allowed only if g(1.53)/g(pi/2) >= 1.29, with the symmetric line locking too (xi_res <= 638)
+  [q(L) - 0.004] equal couplings, xi >= 1192 (errors x1.0)  835 (errors x1.5)  670 (errors x2.0)  
+  [q(L) - 0.004] locking at phase 1.53 (xi_det in [150, 273]), errors x1.0: excluded for any coupling ratio (min chi2 10.0 at xi_res = 178, xi_det = 150)
+  [q(L) - 0.004] locking at phase 1.53 (xi_det in [150, 273]), errors x1.5: allowed only if g(1.53)/g(pi/2) >= 1.09, with the symmetric line locking too (xi_res <= 415)
+  [q(L) - 0.004] locking at phase 1.53 (xi_det in [150, 273]), errors x2.0: allowed only if g(1.53)/g(pi/2) >= 1.07, with the symmetric line locking too (xi_res <= 447)
+
+=== estimator 1 (mean = frozen pair3, 0/1 = one fit range), sizes (64, 128, 256)
+qubit D(L) = +0.0044(0.0025), +0.0046(0.0017), +0.0058(0.0017)   no locking: chi2 = 0.35 (2 dof, 99% crit 9.21)
+  [measured finite-size q(L)] equal couplings, xi >= 2612 (errors x1.0)  1853 (errors x1.5)  1468 (errors x2.0)  
+  [measured finite-size q(L)] locking at phase 1.53 (xi_det in [150, 273]), errors x1.0: excluded for any coupling ratio (min chi2 26.1 at xi_res = 967, xi_det = 273)
+  [measured finite-size q(L)] locking at phase 1.53 (xi_det in [150, 273]), errors x1.5: excluded for any coupling ratio (min chi2 11.6 at xi_res = 967, xi_det = 273)
+  [measured finite-size q(L)] locking at phase 1.53 (xi_det in [150, 273]), errors x2.0: allowed only if g(1.53)/g(pi/2) >= 1.55, with the symmetric line locking too (xi_res <= 1314)
+  [q(L) - 0.004] equal couplings, xi >= 2019 (errors x1.0)  1432 (errors x1.5)  1121 (errors x2.0)  
+  [q(L) - 0.004] locking at phase 1.53 (xi_det in [150, 273]), errors x1.0: excluded for any coupling ratio (min chi2 9.4 at xi_res = 206, xi_det = 150)
+  [q(L) - 0.004] locking at phase 1.53 (xi_det in [150, 273]), errors x1.5: allowed only if g(1.53)/g(pi/2) >= 1.21, with the symmetric line locking too (xi_res <= 550)
+  [q(L) - 0.004] locking at phase 1.53 (xi_det in [150, 273]), errors x2.0: allowed only if g(1.53)/g(pi/2) >= 1.19, with the symmetric line locking too (xi_res <= 592)

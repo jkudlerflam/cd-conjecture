@@ -1,0 +1,4 @@
+L=8 phi=1.53: max |E(phi) - E(pi - phi)| = 4.3e-13;  max |E(phi) - E(pi/2)| = 6.7e-04  (spread of the spectrum 320)
+L=8 phi=1.5: max |E(phi) - E(pi - phi)| = 6.7e-13;  max |E(phi) - E(pi/2)| = 1.3e-03  (spread of the spectrum 320)
+L=10 phi=1.53: max |E(phi) - E(pi - phi)| = 1.1e-12;  max |E(phi) - E(pi/2)| = 5.6e-04  (spread of the spectrum 400)
+L=10 phi=1.5: max |E(phi) - E(pi - phi)| = 1.4e-12;  max |E(phi) - E(pi/2)| = 1.2e-03  (spread of the spectrum 400)

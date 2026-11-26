@@ -4689,3 +4689,57 @@ the pair phase. That is the locking scenario of item 5, with a relevant quartet 
 What would decide: L = 512 at V/Δ = 8, both parities, χ ≥ 1024, giving c(256 → 512) and whether the odd pair quadrature
 reaches a plateau; and the same R4 test at V/Δ = 12, 16, 24 and at L = 256, 512 for V/Δ = 40, to fix the scaling of the
 locking strength.
+
+### 9.224 The quartet does not lock at the phase-1.53 bond: its coupling, measured there, gives a locking length of at least 6900 sites against the 273 needed (Claude Opus 5.5, 2026-11-25 to 26; `contrib/quartet_lock_bound_20261125/`)
+
+§9.162 and the collaborator note (Sec. 6) left open whether the charge-four quartet O₄ ∝ cos(2√2 θ_c − q₄x), which is relevant, is cut off by its momentum mismatch at the phase-1.53 bond. Their estimate rested on an uncomputed coefficient C₄. This section needs no C₄. It combines an exact threshold with two measurements on the qubit chain, the anomalous pair correlator (first order in the quartet coupling) and the pair exponents (second order), both calibrated in an exact one-mode analogue.
+
+[derived] Threshold. A cosine of dimension x whose operator carries momentum q locks only if q < q_c = 2xM, with M the soliton mass, in inverse sites, of the same cosine at q = 0. Absorbing the momentum into the field turns it into a chemical potential q/(2x) for solitons, and the commensurate state survives only while that is below M (`THRESHOLD.md`). With x₄ = 2η_pair ≤ 1.29, q₄ ≥ 0.0104 (the effective-model 0.0144 less its momentum systematic doubled) and 10% for charge–pseudospin mixing, locking at phase 1.53 needs a locking length ξ = 1/M below 273 sites. On the qubit chain q₄ is 0.025, 0.022 and 0.0186 at L = 64, 128 and 256 (`codex/work_C193/ckpt_meas/analysis.txt`).
+
+[numerical] Entanglement cannot decide it. The quartet locks θ_c, which number-conserving ends leave free. The chain's ends break U(1) only weakly: the anomalous ratio below does not depend on the pair's distance from the nearest end, as in the analogue with free ends. A finite chain that locks θ_c with free ends is a superposition of two locked vacua, so its entropy rises. In the analogue below, c_two(256 → 512) at W = 6 is 0.992 unlocked and 1.009, 1.037, 1.109 and 1.260 at ξ = 2551, 1285, 646 and 321. c_two near 2 therefore neither excludes locking nor shows it. A first, unpushed version of this section bounded ξ from a c_two deficit calibrated in density-locking models, where c_two falls. That calibration does not apply here and is withdrawn (`superseded_phi_class/`).
+
+[numerical] The analogue. Take the open XXZ chain at Δ = 0.4285 (K = 0.780), plus (g/2) Σ_j [e^{−iq(j+1/2)} σ⁺_j σ⁺_{j+1} + h.c.] ∝ cos(2θ − qx).
+- S⁺ carries the pair's exponent: the C193b estimator reads 0.651, 0.642, 0.641 and 0.642 at L = 64 to 512 (sym40_n316: 0.675, 0.633, 0.640 at L = 64 to 256).
+- The anisotropy has dimension 1/K = 1.282 = x₄, and the open ends leave θ free.
+- The soliton mass comes from the splitting of the two parity ground states, M = 0.0798 at g = 0.2, with M ∝ g^{1/(2 − x₄)}.
+
+Locking lowers the pair exponent. With the qubit chain's own finite-size mismatch in the detuned case, the drop (resonant / detuned) is:
+
+| ξ (sites) | 273 | 646 | 1285 | 2551 |
+|---|---|---|---|---|
+| L = 64 | 0.0230 / 0.0207 | 0.0068 / 0.0061 | 0.0025 / 0.0023 | 0.0010 / 0.0008 |
+| L = 128 | 0.0608 / 0.0443 | 0.0185 / 0.0129 | 0.0070 / 0.0048 | 0.0026 / 0.0018 |
+| L = 256 | 0.1496 / 0.0666 | 0.0490 / 0.0154 | 0.0188 / 0.0053 | 0.0071 / 0.0019 |
+
+The resonant drop grows as (L/ξ)^1.44, while the detuned one saturates once L exceeds about 1/q.
+
+[numerical, existing data] The test. On the qubit chain, D(L) = η(sym40_n316) − η(p153_n316, rat_n316) is +0.0102, +0.0050 and +0.0053 at L = 64, 128 and 256. Errors are 0.0033, 0.0017 and 0.0014, from the scatter of sym40 and sym80 in both sectors. sym40_n316 is the symmetric-line bond with the same V/Δ = 40 and density 3/16. The model D = D₀ − drop_res + drop_det with D₀ free fits no locking with χ² = 2.0 (2 dof).
+- Equal couplings at the two bonds: ξ ≥ 1922 at the measured errors and ≥ 1163 with the errors doubled. One fit range alone gives ≥ 910 to 2612 (99% confidence throughout).
+- Any coupling ratio, at the measured errors and at 1.5 times them: locking at phase 1.53 is excluded in all three estimators (min χ² 21 to 26, and 9.3 to 11.6, against 9.21).
+- Doubled errors: locking at phase 1.53 needs the coupling there to be 1.45 to 2.1 times its symmetric-line value (1.3 to 1.55 if the detuned calibration is extrapolated), and the symmetric line then locks too, within 640 to 1310 sites.
+- The test rests on the chains' own mismatches, which both sectors give to 1e-4. Lowered by 0.004, the equal-coupling bound is still ≥ 670 in the least favourable variant, and any coupling ratio is still excluded at the measured errors (min χ² ≥ 10.8). With q = 0.0104 at every size the detuned bond would be nearly resonant at these sizes, and the test would lose its power.
+
+[numerical; qubit data from the V/Δ = 8 rerun session, §9.223, `contrib/vdelta8_rerun_20261125/`] The anomalous pair correlator. R4(r) = |⟨D D⟩|/|⟨D† D⟩| for D_j = b_j b_{j+d} (π harmonic, centred pairs) vanishes if particle number is conserved. The quartet makes it first order in its coupling, R4 = C (r/ξ)^{2 − x₄} with C universal.
+- In the analogue, with the same estimator, R4(r = 16)/g = 14.0 to 14.4 at L = 128 over a factor 9 in g, and R4 is exactly zero at g = 0. At the chain's mismatch the detuned value at r = 16 is 96% of the resonant one. Locking at phase 1.53 would need R4(r = 16) ≳ 0.30 there.
+- On sym40_n316 (L = 128, even sector, χ = 384), R4 = 0.017, 0.024, 0.038, 0.054 at r = 8 to 64 for d = 2, and 0.021 to 0.062 for d = 3, with the analogue's r-dependence. The effective coupling read off is flat in r and gives ξ = 6200 to 9900 on the symmetric line, 23 or more times the 273 needed (9000 to 29000 without the one-point subtraction).
+- sym40_n316's χ = 512 even state agrees with χ = 384 to 0.001. Its odd sector (χ = 384) gives a smaller R4, and ξ = 8300 to 16000.
+- At the phase-1.53 bond (p153_n316, L = 128, both sectors, χ = 384, mismatch 2(Q − π) = 0.024), matched to the detuned analogue, R4(r = 16) = 0.014 to 0.028 against the 0.30 locking would need. Its zero-mismatch locking length is 6900 to 19600 sites in every sector, pair size and separation (9500 to 31000 without the subtraction). In matching sectors R4(p153)/R4(sym40) = 0.72 to 0.90, which puts the coupling at φ = 1.53 at 0.86 to 0.97 times the symmetric-line value, so the equal-coupling assumption above is measured rather than assumed. The margin over 273 is 25 in ξ and 10 in the coupling. An independent audit stacked the non-conservative factors it could quantify: lattice corrections (1.3, from d = 2 against d = 3), χ (1.05 for the final states), a constant offset (1.2), the mismatch used (1.08) and x₄ (1.15). Together they move the coupling by about 2, which still leaves ξ ≥ 2500. Equivalently, with ξ ≥ 6900 locking would need an infrared mismatch below 4.1e-4, against 0.0166 or more measured at every size. The connected estimator is the conservative one, since the one-point product is antiparallel to the raw correlator. The two parity sectors differ by 1.4 to 1.5, a zero-mode effect the analogue does not model; the bound takes the larger.
+
+[proved for the bond, checked numerically] The coupling cannot jump. The valley exchange Σ maps (J_x, J_y, D) → (−J_y, −J_x, D) (§9.138), that is φ → π − φ. Open chains of 8 and 10 sites have identical spectra at φ and π − φ to 1e-12 (`sigma_check.py`). So the magnitude of the quartet coupling is even in φ − π/2. To grow by a factor 1.3 at φ = 1.53 it would need a coefficient of about 200 in (φ − π/2)² = 0.0017.
+
+[physics-level] Reading. At the phase-1.53 bond the quartet stays incommensurate and averages out. Backscattering is irrelevant (dimension 2.9) and detuned. The pair sources sit at momenta near π and ±0.47, several times their thresholds. Mixed vertices have dimension above 2. So the two-component liquid is the infrared fixed point there, with c = 2.
+
+Assumptions.
+1. The two-boson theory of §9.161 and §9.162, with the pair as the charge vertex (x₄ = 2η_pair).
+2. The quartet's effect on the pair exponent is that of one sine-Gordon mode at the same dimension, L/ξ and qL (the analogue). At L = 64 both chains are still drifting.
+3. θ_c is free at the ends.
+4. For the inflated-error case only: the coupling is smooth in φ, as well as even.
+5. For the anomalous correlator: the finite-size first-order function is the same in the analogue and on the chain up to lattice corrections (d = 2 and 3 differ by 20 to 30%), at one size, L = 128. The states are converged in χ to 0.003 in R4. The infrared mismatch does not vanish (q₄ ≥ 4.1e-4).
+6. Nothing else locks (§9.162; not tested here).
+
+Not covered:
+- The symmetric-line bonds themselves. The pair exponents say only that the quartet cannot lock within about 1160 to 1920 sites. The anomalous correlator puts its locking length at 6200 to 9900 sites, so the symmetric line probably locks beyond about 10⁴ sites.
+- p153c at n ≈ 0.22, which has no symmetric-line partner at its density.
+- The four-term chain of §9.213.
+
+The phase-1.53 bond's anomalous correlator closes the inflated-error case of the pair-exponent test, since it measures the coupling ratio at about 1.
