@@ -1,0 +1,73 @@
+# python ana_anom.py; quad.py; ana_r1.py on the anomalous-correlator files (d = 2, 3; centred pairs; pi harmonic, connected)
+== f8_L64_P0_anom.json L=64 chi=768
+  d=2 r=8 N2=1.08e-02 A2=2.67e-03 R4=0.248 (raw 0.241) | r=16 N2=6.65e-03 A2=1.99e-03 R4=0.300 (raw 0.330) | r=32 N2=3.99e-03 A2=1.87e-03 R4=0.468 (raw 0.249)
+  d=3 r=8 N2=4.28e-03 A2=1.49e-03 R4=0.347 (raw 0.313) | r=16 N2=3.02e-03 A2=1.45e-03 R4=0.478 (raw 0.450) | r=32 N2=1.44e-03 A2=9.07e-04 R4=0.632 (raw 0.483)
+  one-point <sp_j sp_j+2>, central quarter: uniform 9.50e-04, staggered 1.327e-02
+  one-point <sp_j sp_j+3>, central quarter: uniform 4.65e-02, staggered 9.865e-03
+== f8_L64_P1_anom.json L=64 chi=768
+  d=2 r=8 N2=1.05e-02 A2=2.68e-03 R4=0.255 (raw 0.245) | r=16 N2=6.55e-03 A2=2.01e-03 R4=0.306 (raw 0.333) | r=32 N2=3.99e-03 A2=1.86e-03 R4=0.467 (raw 0.246)
+  d=3 r=8 N2=4.26e-03 A2=1.51e-03 R4=0.354 (raw 0.318) | r=16 N2=3.01e-03 A2=1.46e-03 R4=0.485 (raw 0.451) | r=32 N2=1.47e-03 A2=9.05e-04 R4=0.617 (raw 0.472)
+  one-point <sp_j sp_j+2>, central quarter: uniform 8.98e-04, staggered 1.402e-02
+  one-point <sp_j sp_j+3>, central quarter: uniform 4.79e-02, staggered 1.028e-02
+== f8_L128_P0_anom.json L=128 chi=768
+  d=2 r=8 N2=1.13e-02 A2=3.29e-03 R4=0.292 (raw 0.229) | r=16 N2=7.48e-03 A2=2.95e-03 R4=0.394 (raw 0.254) | r=32 N2=4.48e-03 A2=2.75e-03 R4=0.613 (raw 0.510) | r=64 N2=2.84e-03 A2=2.43e-03 R4=0.853 (raw 0.463)
+  d=3 r=8 N2=5.78e-03 A2=2.13e-03 R4=0.368 (raw 0.334) | r=16 N2=3.09e-03 A2=1.71e-03 R4=0.554 (raw 0.471) | r=32 N2=2.29e-03 A2=1.67e-03 R4=0.730 (raw 0.630) | r=64 N2=1.40e-03 A2=1.25e-03 R4=0.894 (raw 0.670)
+  one-point <sp_j sp_j+2>, central quarter: uniform 2.34e-04, staggered 1.698e-02
+  one-point <sp_j sp_j+3>, central quarter: uniform 4.60e-02, staggered 1.133e-02
+== f8_L128_P1_anom.json L=128 chi=768
+  d=2 r=8 N2=1.16e-02 A2=2.79e-03 R4=0.241 (raw 0.227) | r=16 N2=7.86e-03 A2=2.48e-03 R4=0.316 (raw 0.269) | r=32 N2=4.73e-03 A2=2.26e-03 R4=0.477 (raw 0.462) | r=64 N2=3.02e-03 A2=1.95e-03 R4=0.644 (raw 0.516)
+  d=3 r=8 N2=5.83e-03 A2=1.92e-03 R4=0.330 (raw 0.325) | r=16 N2=3.19e-03 A2=1.55e-03 R4=0.487 (raw 0.465) | r=32 N2=2.36e-03 A2=1.46e-03 R4=0.621 (raw 0.601) | r=64 N2=1.44e-03 A2=1.06e-03 R4=0.738 (raw 0.671)
+  one-point <sp_j sp_j+2>, central quarter: uniform 1.43e-04, staggered 5.927e-03
+  one-point <sp_j sp_j+3>, central quarter: uniform 4.59e-02, staggered 4.866e-03
+== f8_L256_P0_anom.json L=256 chi=768
+  d=2 r=8 N2=1.12e-02 A2=3.27e-03 R4=0.292 (raw 0.297) | r=16 N2=7.51e-03 A2=2.76e-03 R4=0.368 (raw 0.373) | r=32 N2=5.48e-03 A2=3.29e-03 R4=0.600 (raw 0.583) | r=64 N2=3.78e-03 A2=2.98e-03 R4=0.788 (raw 0.792) | r=128 N2=2.68e-03 A2=2.39e-03 R4=0.891 (raw 0.916)
+  d=3 r=8 N2=4.87e-03 A2=1.80e-03 R4=0.369 (raw 0.363) | r=16 N2=3.39e-03 A2=1.82e-03 R4=0.536 (raw 0.538) | r=32 N2=2.24e-03 A2=1.63e-03 R4=0.725 (raw 0.718) | r=64 N2=1.67e-03 A2=1.44e-03 R4=0.861 (raw 0.858) | r=128 N2=1.35e-03 A2=1.25e-03 R4=0.929 (raw 0.916)
+  one-point <sp_j sp_j+2>, central quarter: uniform 2.32e-04, staggered 6.011e-03
+  one-point <sp_j sp_j+3>, central quarter: uniform 4.78e-02, staggered 3.011e-03
+== f8_L256_P1_snap_anom.json L=256 chi=768
+  d=2 r=8 N2=1.11e-02 A2=3.36e-03 R4=0.303 (raw 0.305) | r=16 N2=7.48e-03 A2=2.88e-03 R4=0.385 (raw 0.394) | r=32 N2=5.47e-03 A2=3.45e-03 R4=0.630 (raw 0.591) | r=64 N2=3.82e-03 A2=3.18e-03 R4=0.832 (raw 0.826) | r=128 N2=2.77e-03 A2=2.61e-03 R4=0.942 (raw 0.952)
+  d=3 r=8 N2=4.84e-03 A2=1.82e-03 R4=0.377 (raw 0.368) | r=16 N2=3.39e-03 A2=1.86e-03 R4=0.550 (raw 0.547) | r=32 N2=2.26e-03 A2=1.68e-03 R4=0.747 (raw 0.726) | r=64 N2=1.70e-03 A2=1.51e-03 R4=0.891 (raw 0.873) | r=128 N2=1.40e-03 A2=1.35e-03 R4=0.964 (raw 0.931)
+  one-point <sp_j sp_j+2>, central quarter: uniform 2.40e-04, staggered 9.516e-03
+  one-point <sp_j sp_j+3>, central quarter: uniform 4.81e-02, staggered 4.997e-03
+== a40_L128_P0_chi384_anom.json L=128 chi=384
+  d=2 r=8 N2=1.39e-02 A2=2.33e-04 R4=0.017 (raw 0.010) | r=16 N2=9.15e-03 A2=2.17e-04 R4=0.024 (raw 0.011) | r=32 N2=5.35e-03 A2=2.02e-04 R4=0.038 (raw 0.026) | r=64 N2=3.21e-03 A2=1.75e-04 R4=0.054 (raw 0.022)
+  d=3 r=8 N2=5.65e-03 A2=1.20e-04 R4=0.021 (raw 0.016) | r=16 N2=3.10e-03 A2=9.93e-05 R4=0.032 (raw 0.022) | r=32 N2=2.18e-03 A2=1.00e-04 R4=0.046 (raw 0.033) | r=64 N2=1.22e-03 A2=7.51e-05 R4=0.062 (raw 0.036)
+  one-point <sp_j sp_j+2>, central quarter: uniform 8.69e-05, staggered 8.066e-03
+  one-point <sp_j sp_j+3>, central quarter: uniform 8.92e-03, staggered 5.170e-03
+== a4_L128_P0_snap_anom.json L=128 chi=512
+  d=2 r=8 N2=2.75e-03 A2=4.30e-03 R4=1.562 (raw 1.458) | r=16 N2=6.14e-04 A2=5.00e-05 R4=0.081 (raw 0.760) | r=32 N2=3.17e-05 A2=1.35e-04 R4=4.238 (raw 0.482) | r=64 N2=1.81e-05 A2=7.04e-05 R4=3.898 (raw 0.798)
+  d=3 r=8 N2=5.69e-05 A2=9.88e-04 R4=17.352 (raw 4.642) | r=16 N2=2.04e-04 A2=8.54e-05 R4=0.419 (raw 0.252) | r=32 N2=4.48e-05 A2=5.77e-05 R4=1.288 (raw 0.401) | r=64 N2=1.00e-05 A2=2.11e-05 R4=2.104 (raw 0.157)
+  one-point <sp_j sp_j+2>, central quarter: uniform 2.42e-03, staggered 7.326e-04
+  one-point <sp_j sp_j+3>, central quarter: uniform 4.40e-02, staggered 1.030e-03
+
+# quadratures (staggered gauge): <AA> time-reversal even, <BB> odd
+== f8_L128_P0_anom.json
+  d=2 r=8 <AA>=+4.56e-03 <BB>=+8.03e-03 | r=16 <AA>=+2.55e-03 <BB>=+5.49e-03 | r=32 <AA>=+1.00e-03 <BB>=+3.94e-03 | r=64 <AA>=+2.35e-04 <BB>=+2.80e-03
+  d=3 r=8 <AA>=+2.11e-03 <BB>=+4.31e-03 | r=16 <AA>=+8.01e-04 <BB>=+2.58e-03 | r=32 <AA>=+3.49e-04 <BB>=+2.10e-03 | r=64 <AA>=+8.47e-05 <BB>=+1.42e-03
+== f8_L128_P1_anom.json
+  d=2 r=8 <AA>=+4.99e-03 <BB>=+7.92e-03 | r=16 <AA>=+2.95e-03 <BB>=+5.46e-03 | r=32 <AA>=+1.38e-03 <BB>=+3.81e-03 | r=64 <AA>=+5.70e-04 <BB>=+2.64e-03
+  d=3 r=8 <AA>=+2.25e-03 <BB>=+4.23e-03 | r=16 <AA>=+9.43e-04 <BB>=+2.56e-03 | r=32 <AA>=+4.96e-04 <BB>=+2.03e-03 | r=64 <AA>=+2.12e-04 <BB>=+1.34e-03
+== f8_L256_P0_anom.json
+  d=2 r=8 <AA>=+4.52e-03 <BB>=+7.78e-03 | r=16 <AA>=+2.59e-03 <BB>=+5.32e-03 | r=32 <AA>=+1.22e-03 <BB>=+4.57e-03 | r=64 <AA>=+4.62e-04 <BB>=+3.55e-03 | r=128 <AA>=+1.65e-04 <BB>=+2.68e-03
+  d=3 r=8 <AA>=+1.76e-03 <BB>=+3.58e-03 | r=16 <AA>=+8.82e-04 <BB>=+2.75e-03 | r=32 <AA>=+3.36e-04 <BB>=+2.01e-03 | r=64 <AA>=+1.24e-04 <BB>=+1.60e-03 | r=128 <AA>=+5.18e-05 <BB>=+1.36e-03
+== f8_L256_P1_snap_anom.json
+  d=2 r=8 <AA>=+4.42e-03 <BB>=+7.75e-03 | r=16 <AA>=+2.51e-03 <BB>=+5.37e-03 | r=32 <AA>=+1.14e-03 <BB>=+4.65e-03 | r=64 <AA>=+3.87e-04 <BB>=+3.67e-03 | r=128 <AA>=+1.04e-04 <BB>=+2.84e-03
+  d=3 r=8 <AA>=+1.72e-03 <BB>=+3.57e-03 | r=16 <AA>=+8.57e-04 <BB>=+2.77e-03 | r=32 <AA>=+3.11e-04 <BB>=+2.05e-03 | r=64 <AA>=+9.96e-05 <BB>=+1.65e-03 | r=128 <AA>=+2.77e-05 <BB>=+1.44e-03
+== a40_L128_P0_chi384_anom.json
+  d=2 r=8 <AA>=+7.43e-03 <BB>=+7.67e-03 | r=16 <AA>=+4.71e-03 <BB>=+4.93e-03 | r=32 <AA>=+2.77e-03 <BB>=+2.99e-03 | r=64 <AA>=+1.60e-03 <BB>=+1.78e-03
+  d=3 r=8 <AA>=+3.11e-03 <BB>=+3.23e-03 | r=16 <AA>=+1.68e-03 <BB>=+1.78e-03 | r=32 <AA>=+1.14e-03 <BB>=+1.24e-03 | r=64 <AA>=+6.29e-04 <BB>=+7.10e-04
+== a4_L128_P0_snap_anom.json
+  d=2 r=8 <AA>=+4.21e-03 <BB>=+1.78e-03 | r=16 <AA>=+1.86e-03 <BB>=+4.47e-04 | r=32 <AA>=+9.90e-04 <BB>=+1.11e-04 | r=64 <AA>=+4.46e-04 <BB>=+3.43e-05
+  d=3 r=8 <AA>=+6.53e-04 <BB>=+5.08e-04 | r=16 <AA>=+2.69e-04 <BB>=+1.91e-04 | r=32 <AA>=+1.60e-04 <BB>=+5.99e-05 | r=64 <AA>=+6.83e-05 <BB>=+1.74e-05
+
+# one-body R1
+f8_L64_P0_anom.json r=8:0.2929 r=16:0.3511 r=32:0.5275
+f8_L128_P0_anom.json r=8:0.3715 r=16:0.5039 r=32:0.4264 r=64:0.6558
+f8_L128_P1_anom.json r=8:0.3010 r=16:0.4205 r=32:0.3334 r=64:0.5020
+f8_L256_P0_anom.json r=8:0.2620 r=16:0.3985 r=32:0.3633 r=64:0.3232 r=128:0.3541
+f8_L256_P1_snap_anom.json r=8:0.2607 r=16:0.3893 r=32:0.3905 r=64:0.3101 r=128:0.3803
+a40_L128_P0_chi384_anom.json r=8:0.1072 r=16:0.1431 r=32:0.1267 r=64:0.1986
+a4_L128_P0_snap_anom.json r=8:0.6582 r=16:0.7166 r=32:0.8392 r=64:0.8338
+xyg0.0025_anom.json r=8:0.0814 r=16:0.1459 r=32:0.2411 r=64:0.3615
+xyg0.005_anom.json r=8:0.1575 r=16:0.2783 r=32:0.4472 r=64:0.6393
+xyg0.01_anom.json r=8:0.2844 r=16:0.4818 r=32:0.7141 r=64:0.9097

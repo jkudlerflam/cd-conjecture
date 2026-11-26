@@ -59,6 +59,19 @@ IAS pilots and regular GitHub synchronization are authorized. The
 the chats. This is a deployment and overview, not a minimality theorem
 or an established microscopic unbounded-c result.
 
+## 2026-11-26: V/Δ = 8 rerun on the tuning condition
+
+[Numerical.] The [rerun](contrib/vdelta8_rerun_20261125/README.md) puts the V/Δ = 8 member of the family on its
+tuning condition at the physical chemical potential (|w|/|t₂| = 1.003, n = 0.195). Converged open chains (χ = 768,
+both parities) read c(64 → 128) = 2.05, 2.35 and c(128 → 256) = 2.50, 2.44. The exact c = 2 control reads 1.95 and
+1.89 at the same sizes. The old infinite-chain code reproduces its low slope (1.4 to 1.6) at the tuned bond, but it
+reads 2.2 to 2.4 on the c = 2 control. Its states carry a time-reversal-odd pair condensate. A new charge-four
+anomalous correlator shows that particle number is not emergent at V/Δ = 8: it reaches 0.89 to 0.94 of the
+number-conserving one at r = 128 and does not fall with L. At V/Δ = 40 it is 16 to 17 times smaller, and both grow
+as r^0.5 to r^0.6. Read with first-order perturbation theory, as calibrated on an XY chain [heuristic], this makes the
+quartet relevant (x₄ ≈ 1.2 to 1.5), with a locking length of about 100 sites at V/Δ = 8 and an extrapolated 10⁴ at
+V/Δ = 40. The c > 2 open-chain readings are not explained. L = 512 at V/Δ = 8 would decide (REPORT §9.220).
+
 ## 2026-11-25: quartet estimator calibration and IAS pilot
 
 [Numerical.] The [quartet study](contrib/quartet_typhon_20261125/README.md)

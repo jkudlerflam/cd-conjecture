@@ -4624,3 +4624,63 @@ certified member has minimum slope above 1.629e-11 in its leading
 unit. [Six-flavour phase comparison](contrib/d7_larger_n_20261129/PHASE_HIERARCHY.md),
 [pair transfers](contrib/d7_microscopic_checks_20261129/COOPER_N6.md) and
 [five-flavour certificates](contrib/d7_clock_variants_20261129/n5/audit/README.md).
+
+### 9.220 V/Δ = 8 on its tuning condition: open chains read c above 2, the infinite chain still reads about 1.5, and a charge-four correlator shows the pair phase locking on about 100 sites (Claude Opus 5.5, 2026-11-25; `contrib/vdelta8_rerun_20261125/`)
+
+This addresses STATUS open item 4. The bond is the family member of §9.213 at V/Δ = 8 on its tuning condition:
+
+    H = Σ_j [ (X_jX_{j+1} − Y_jY_{j+1})/2 + (1/32)(X_jY_{j+1} − Y_jX_{j+1}) + 2 Z_jZ_{j+1} ] − 3.8801 Σ_j Z_j.
+
+The field gives n_mid = 0.1957 at L = 128, and the dressed band at this μ has |w|/|t₂| = 1.003. C177's bond had
+D = 0.029, tuned at μ_eff = −12, which is |w|/|t₂| = 0.93. The rules below were written down before the L = 128 and 256
+results they apply to (`REGISTRATION.md`).
+
+- [numerical] Open chains. C190's Z₂ DMRG, χ = 768, both parities, passing the §9.212 filter. The central-quarter
+  estimator reads c(64 → 128) = 2.05 and 2.35, and c(128 → 256) = 2.50 and 2.44 (even, odd). These rise with χ: 2.42 and
+  2.35 at χ = 512. At the same sizes the exact c = 2 control reads 1.95 and 1.89 and the c = 1 control 0.95 and 0.98. The
+  V/Δ = 40 anchors read 2.03 to 2.13. The profile slope inside one length is 2.27 to 2.36. The registered band for
+  "c ≈ 2 within the control spread" was [1.70, 2.30], so the letter gives "undecided", on the high side.
+- [numerical] Correlators, with the frozen C193 estimators. The pair momentum is π (quartet at momentum zero), and the
+  boson valleys sit at ±0.075π. At L = 128, η_b = 0.27 to 0.28 and the pair exponent is 0.58, which gives K_s = 1.9 to 2.1
+  (±0.5 to 0.9). At L = 256 the pair exponent has dropped to 0.41 and 0.39 (0.74 at L = 64; stable at 0.63 for V/Δ = 40), so pair correlations become longer ranged with size, and the formula K_s = 1/(4η_b − 1/K_c) = 1.49 and 1.46 (±0.23) is not a clean number here. The parity gap L·ΔE/t₂ = +0.01, −0.19, +0.11 at L = 64, 128, 256 does not grow.
+- [numerical] Infinite chain. C177's VUMPS, rerun at the tuned bond, gives slopes 6ΔS/Δln ξ = 1.84, 1.61, 1.53 and 1.41
+  between χ = 24 and 128 (ξ = 70 to 330). On the exact c = 2 control the same code reads 2.2 to 2.4. Its states carry a
+  staggered-chirality order (κ_j = X_jY_{j+2} − Y_jX_{j+2}) of 0.098 at χ = 16 and 0.069 at χ = 128, equal to the staggered
+  pair amplitude. The pair phase is frozen beyond about 40 sites. Its energy per site, −2.0066980 at χ = 128 and −2.0066991
+  extrapolated, lies 1 to 2 × 10⁻⁶ above the open-chain bulk value (E(256) − E(128))/128 = −2.0067011 and −2.0067001.
+- [numerical] Is particle number emergent? A new contraction measures the charge-four anomalous correlator
+  A2 = ⟨D_iD_j⟩ against N2 = ⟨D_i†D_j⟩ (D = σ⁺σ⁺ two or three sites apart, centred pairs, π harmonic, connected), checked
+  against dense vectors to 1e-16.
+  - V/Δ = 8, L = 256 even: R4 = |A2|/|N2| = 0.29, 0.37, 0.60, 0.79, 0.89 at r = 8, 16, 32, 64, 128.
+  - V/Δ = 8, L = 128 even: 0.29, 0.39, 0.61, 0.85. Odd: 0.24, 0.32, 0.48, 0.64 at L = 128 and 0.30, 0.39, 0.63, 0.83, 0.94 at L = 256.
+  - V/Δ = 40, L = 128: 0.017, 0.024, 0.038, 0.054.
+
+  Pinning of the pair phase at the ends alone predicted 0.17 to 0.81 at L = 256, registered before the L = 256
+  correlators existed. The measured values do not fall with L at fixed r, which is the registered bulk branch
+  (both parities). In the real staggered gauge, where time reversal is complex conjugation, the odd quadrature of the
+  pair field decays as about r^(−0.38) and the even one as r^(−1.2). At V/Δ = 40 the two agree to 10%. The staggered-κ
+  correlator at V/Δ = 8 decays as about r^(−0.35) and grows from L = 128 to 256 at fixed r. The charge-two anomalous ratio
+  falls with L, so it is set by the ends.
+- [numerical] Calibration of the diagnostic. On the anisotropic XY chain at L = 128, the one-body anomalous ratio is
+  linear in the anisotropy γ. It grows with r at slope 0.72 to 0.86 (exact value 1, the dimension-one pairing), and it
+  reaches 0.9 near r = 1/γ.
+- [heuristic] Reading. R4 ∝ λ r^(2 − x₄) at short r gives slopes of 0.49 to 0.53 (V/Δ = 8) and 0.55 to 0.59 (V/Δ = 40).
+  So x₄ ≈ 1.4 to 1.5, or 1.2 to 1.4 after the XY bias, and the quartet is relevant. The amplitude ratio is 16 to 17,
+  against (40/8)² = 25. The locked phase is ±π/2, which breaks time reversal, and staggered κ is its order parameter.
+  The locking length is ≈ 100 sites at V/Δ = 8. Extrapolation gives ≈ 10⁴ sites at V/Δ = 40, the order of STATUS item 5.
+  On this reading both the VUMPS slope and the open-chain values above 2 are crossover readings of the same locking.
+  The second needs an extra ingredient, possibly a time-reversal cat that forms as L passes the locking length, and it
+  is not explained.
+- [numerical, not interpreted] At V/Δ = 4 (δ = 1/8, h = 1.7405, n = 0.39, L = 128) the π harmonic of the pair correlator
+  is too weak for R4. The one-body anomalous ratio there is already 0.66 to 0.84, with the even quadrature dominant, so
+  the four-term-chain anchor does not calibrate this test. The energy agrees with TeNPy to 3e-7 at χ = 512 against 1024.
+- Against the registration. The entanglement rule gives undecided, with c above 2 in both parities. The
+  ends-versus-bulk rule gives bulk locking in both parities (at r = 16 and 32, even −7% and −2%, odd +22% and +31%, against the 30% fall predicted for ends alone).
+
+Reading. The V/Δ = 8 discrepancy is not an artifact of the old bond or solver. The infinite-chain code reproduces it at
+the tuned bond, while reading 2.2 to 2.4 on a c = 2 control. Open chains at the same bond read above 2, not 1.4, and a
+direct correlator shows the emergent particle number failing on about 100 sites, through a time-reversal-odd locking of
+the pair phase. That is the locking scenario of item 5, with a relevant quartet whose strength grows roughly as (Δ/V)².
+What would decide: L = 512 at V/Δ = 8, both parities, χ ≥ 1024, giving c(256 → 512) and whether the odd pair quadrature
+reaches a plateau; and the same R4 test at V/Δ = 12, 16, 24 and at L = 256, 512 for V/Δ = 40, to fix the scaling of the
+locking strength.

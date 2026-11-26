@@ -1,0 +1,11 @@
+# python controls.py  (C190 control states; exact free-fermion entropies, central-quarter estimator)
+xx1 L=64 P=1 chi=384 mu=-1.5887 Sbar(DMRG)=0.89351 Sbar(exact)=0.89351 diff=-8.6e-10
+xx1 L=128 P=1 chi=512 mu=-1.6265 Sbar(DMRG)=1.00352 Sbar(exact)=1.00352 diff=-6.3e-09
+xx1 L=256 P=0 chi=768 mu=-1.6308 Sbar(DMRG)=1.11694 Sbar(exact)=1.11694 diff=-3.4e-08
+   c(64-128) DMRG=0.950 exact=0.950
+   c(128-256) DMRG=0.981 exact=0.981
+xx2 L=64 P=0 chi=384 mu=-1.6273 Sbar(DMRG)=1.56234 Sbar(exact)=1.56234 diff=-3.6e-07
+xx2 L=128 P=0 chi=512 mu=-1.5887 Sbar(DMRG)=1.78801 Sbar(exact)=1.78806 diff=-4.9e-05
+xx2 L=256 P=0 chi=1024 mu=-1.6265 Sbar(DMRG)=2.00701 Sbar(exact)=2.00713 diff=-1.2e-04
+   c(64-128) DMRG=1.949 exact=1.949
+   c(128-256) DMRG=1.893 exact=1.894

@@ -1,0 +1,1 @@
+{"tag": "tune_fam8_-2.16", "model": "fam8", "gauge": "stag", "hz": -3.88, "L": 128, "P": 0, "init": "rand:1", "gwin": 48, "variance": false, "maxit": 60, "mmax": 32, "sched": [[32, 0.001, 1e-05, 2, 30], [64, 0.0001, 1e-06, 2, 30], [128, 0.0001, 1e-07, 2, 20]], "final": {"chi": 192, "res_tol": 1e-07, "min_sweeps": 3, "max_sweeps": 4, "tolE": 1e-08, "tolS": 0.001, "maxit": 20}}

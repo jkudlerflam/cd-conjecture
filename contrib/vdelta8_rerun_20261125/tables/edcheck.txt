@@ -1,0 +1,3 @@
+# python edcheck.py  (dense hand-built H at L = 10 against z2dmrg, V/Delta = 8 bond at hz = -3.88)
+P 0 ED E0 -21.918040253101 gap 1.79e-02 DMRG-ED 1.1e-13  maxdS 4.1e-11 maxdn 6.5e-12
+P 1 ED E0 -21.913809447319 gap 3.48e-02 DMRG-ED 2.8e-14  maxdS 6.3e-12 maxdn 4.6e-12
