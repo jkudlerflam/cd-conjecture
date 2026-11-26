@@ -199,6 +199,34 @@ Extrapolating the V/Δ = 40 values, 0.017 at r = 8 growing as r^0.56, puts it ne
 order-of-magnitude estimate of STATUS item 5. The sign shows the locked pair phase is ±π/2. That breaks time reversal,
 which fits the staggered chirality order seen in the infinite-chain states and the growing κ correlations.
 
+### V/Δ = 40: the symmetric-line bond against the phase-1.53 bond (added 2026-11-26, for the coordinating session)
+
+[numerical] These are R4 measurements at L = 128, both sectors, for sym40_n316 and p153_n316. The p153 bond is C190's
+phase-1.53 bond at its n = 3/16 field, h_z = −19.97598879265652, with no gauge and complex arithmetic. `anom4.py` now has a
+complex path, dense-checked to 1.2e-16 on correlators up to 0.13. `scripts/meas/ana_anom2.py` adds demodulation at the
+measured pair momentum, the raw (unsubtracted) ratio and the one-point amplitudes. The full χ ladder is in
+`tables/anomalous_vdelta40.txt`. Energies agree with the C190 states to 5e-10 (sym40 even, χ = 512) and to 5e-7
+(χ = 384 against C190's 512).
+
+| state (d = 2) | χ | R4 connected, r = 8 / 16 / 32 / 64 | R4 raw | ⟨D_j⟩ at π |
+|---|---|---|---|---|
+| sym40 even | 512 | 0.017 / 0.024 / 0.038 / 0.054 | 0.010 / 0.011 / 0.026 / 0.023 | 8.0e-3 |
+| sym40 odd | 384 | 0.012 / 0.017 / 0.027 / 0.038 | 0.010 / 0.013 / 0.024 / 0.027 | 3.8e-3 |
+| p153 even | 384 | 0.014 / 0.020 / 0.031 / 0.042 | 0.010 / 0.010 / 0.023 / 0.020 | 6.6e-3 |
+| p153 odd | 384 | 0.010 / 0.014 / 0.022 / 0.028 | 0.009 / 0.011 / 0.020 / 0.022 | 2.4e-3 |
+
+- The pair momentum from N2 at p153 is Q − π = +0.0120 (even) and +0.0124 (odd) for d = 2, and 0.0115 to 0.0118 for d = 3.
+  Demodulating at Q instead of π changes R4 by less than 0.001. That holds for every choice: both at π; A2 at π in
+  i + j with N2 at Q in r; and A2 at its fitted slope. The choices agree to 2e-4.
+- Convergence. sym40 even does not move from χ = 384 to 512 (at most 0.001). sym40 odd at r = 64 reads 0.068, 0.043,
+  0.040 and 0.038 at χ = 128, 192, 256 and 384. At χ = 128, p153 even was a different, unconverged state, with
+  R4 = 0.14 to 0.60 and a one-point amplitude of 0.042. From χ = 192 on it stays within 0.004 of the values above.
+  The p153 χ = 384 states are taken after three χ = 384 sweeps; the change in S̄₆ over the last sweep was 1.4e-4.
+- Ratio p153/sym40 in matching sectors, connected: 0.82, 0.83, 0.82, 0.78 (even) and 0.83, 0.82, 0.81, 0.74 (odd) at
+  r = 8, 16, 32, 64. Raw: 0.9 to 1.0 at r = 8, falling to 0.81 to 0.87 at r = 64. The fall at large r sets in where
+  2(Q − π) r approaches 1. [heuristic] The bare charge-four coupling at the phase-1.53 bond is then about 0.85 times the
+  symmetric-line value, and the detuning starts to cut the first-order response near r ≈ 50.
+
 ### Infinite chain (the 1.4 reading)
 
 `scripts/vumps/vumps_tuned.py` reruns C177's damped VUMPS (`vumps.py`, `vumps_fc.py`, unchanged apart from one scipy
