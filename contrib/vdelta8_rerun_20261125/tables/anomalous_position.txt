@@ -1,0 +1,36 @@
+# python posdep.py: R4 at fixed separation r against the pair centre (distance from the nearest end), with the ends-only (Dirichlet) prediction F^(-eta)
+== f8_L256_P0_anom.json L=256 (Dirichlet ratio uses eta=0.41)
+  d=2 r=8: c=68 (dist 68) R4=0.272 [ends-only 0.328] | c=100 (dist 100) R4=0.289 [ends-only 0.297] | c=122 (dist 122) R4=0.285 [ends-only 0.291]
+  d=2 r=16: c=72 (dist 72) R4=0.353 [ends-only 0.428] | c=104 (dist 104) R4=0.361 [ends-only 0.392] | c=126 (dist 126) R4=0.368 [ends-only 0.386]
+  d=2 r=32: c=80 (dist 80) R4=0.579 [ends-only 0.551] | c=112 (dist 112) R4=0.597 [ends-only 0.515] | c=134 (dist 122) R4=0.596 [ends-only 0.512]
+  d=3 r=8: c=68 (dist 68) R4=0.361 [ends-only 0.327] | c=100 (dist 100) R4=0.369 [ends-only 0.297] | c=123 (dist 123) R4=0.369 [ends-only 0.291]
+  d=3 r=16: c=72 (dist 72) R4=0.530 [ends-only 0.427] | c=104 (dist 104) R4=0.547 [ends-only 0.392] | c=127 (dist 127) R4=0.546 [ends-only 0.386]
+  d=3 r=32: c=80 (dist 80) R4=0.710 [ends-only 0.550] | c=112 (dist 112) R4=0.725 [ends-only 0.515] | c=135 (dist 121) R4=0.724 [ends-only 0.512]
+== f8_L256_P1_snap_anom.json L=256 (Dirichlet ratio uses eta=0.39)
+  d=2 r=8: c=68 (dist 68) R4=0.282 [ends-only 0.346] | c=100 (dist 100) R4=0.299 [ends-only 0.315] | c=122 (dist 122) R4=0.296 [ends-only 0.309]
+  d=2 r=16: c=72 (dist 72) R4=0.370 [ends-only 0.446] | c=104 (dist 104) R4=0.379 [ends-only 0.411] | c=126 (dist 126) R4=0.385 [ends-only 0.404]
+  d=2 r=32: c=80 (dist 80) R4=0.608 [ends-only 0.567] | c=112 (dist 112) R4=0.627 [ends-only 0.532] | c=134 (dist 122) R4=0.627 [ends-only 0.529]
+  d=3 r=8: c=68 (dist 68) R4=0.369 [ends-only 0.345] | c=100 (dist 100) R4=0.377 [ends-only 0.315] | c=123 (dist 123) R4=0.377 [ends-only 0.309]
+  d=3 r=16: c=72 (dist 72) R4=0.544 [ends-only 0.445] | c=104 (dist 104) R4=0.560 [ends-only 0.410] | c=127 (dist 127) R4=0.560 [ends-only 0.404]
+  d=3 r=32: c=80 (dist 80) R4=0.732 [ends-only 0.566] | c=112 (dist 112) R4=0.747 [ends-only 0.532] | c=135 (dist 121) R4=0.746 [ends-only 0.529]
+== f8_L128_P0_anom.json L=128 (Dirichlet ratio uses eta=0.58)
+  d=2 r=8: c=36 (dist 36) R4=0.270 [ends-only 0.297] | c=58 (dist 58) R4=0.284 [ends-only 0.258]
+  d=2 r=16: c=40 (dist 40) R4=0.370 [ends-only 0.426] | c=62 (dist 62) R4=0.381 [ends-only 0.385]
+  d=2 r=32: c=48 (dist 48) R4=0.611 [ends-only 0.594] | c=70 (dist 58) R4=0.610 [ends-only 0.575]
+  d=3 r=8: c=36 (dist 36) R4=0.366 [ends-only 0.295] | c=59 (dist 59) R4=0.372 [ends-only 0.258]
+  d=3 r=16: c=40 (dist 40) R4=0.544 [ends-only 0.424] | c=63 (dist 63) R4=0.550 [ends-only 0.384]
+  d=3 r=32: c=48 (dist 48) R4=0.730 [ends-only 0.593] | c=71 (dist 57) R4=0.733 [ends-only 0.575]
+== f8_L128_P1_anom.json L=128 (Dirichlet ratio uses eta=0.58)
+  d=2 r=8: c=36 (dist 36) R4=0.224 [ends-only 0.300] | c=58 (dist 58) R4=0.234 [ends-only 0.261]
+  d=2 r=16: c=40 (dist 40) R4=0.296 [ends-only 0.429] | c=62 (dist 62) R4=0.303 [ends-only 0.388]
+  d=2 r=32: c=48 (dist 48) R4=0.479 [ends-only 0.597] | c=70 (dist 58) R4=0.476 [ends-only 0.577]
+  d=3 r=8: c=36 (dist 36) R4=0.330 [ends-only 0.298] | c=59 (dist 59) R4=0.334 [ends-only 0.261]
+  d=3 r=16: c=40 (dist 40) R4=0.481 [ends-only 0.427] | c=63 (dist 63) R4=0.484 [ends-only 0.388]
+  d=3 r=32: c=48 (dist 48) R4=0.627 [ends-only 0.595] | c=71 (dist 57) R4=0.627 [ends-only 0.578]
+== a40_L128_P0_chi384_anom.json L=128 (Dirichlet ratio uses eta=0.63)
+  d=2 r=8: c=36 (dist 36) R4=0.015 [ends-only 0.270] | c=58 (dist 58) R4=0.016 [ends-only 0.233]
+  d=2 r=16: c=40 (dist 40) R4=0.022 [ends-only 0.399] | c=62 (dist 62) R4=0.024 [ends-only 0.357]
+  d=2 r=32: c=48 (dist 48) R4=0.037 [ends-only 0.571] | c=70 (dist 58) R4=0.037 [ends-only 0.551]
+  d=3 r=8: c=36 (dist 36) R4=0.020 [ends-only 0.269] | c=59 (dist 59) R4=0.021 [ends-only 0.233]
+  d=3 r=16: c=40 (dist 40) R4=0.031 [ends-only 0.397] | c=63 (dist 63) R4=0.032 [ends-only 0.357]
+  d=3 r=32: c=48 (dist 48) R4=0.045 [ends-only 0.569] | c=71 (dist 57) R4=0.046 [ends-only 0.552]

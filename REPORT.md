@@ -4646,7 +4646,8 @@ results they apply to (`REGISTRATION.md`).
 - [numerical] Infinite chain. C177's VUMPS, rerun at the tuned bond, gives slopes 6ΔS/Δln ξ = 1.84, 1.61, 1.53 and 1.41
   between χ = 24 and 128 (ξ = 70 to 330). On the exact c = 2 control the same code reads 2.2 to 2.4. Its states carry a
   staggered-chirality order (κ_j = X_jY_{j+2} − Y_jX_{j+2}) of 0.098 at χ = 16 and 0.069 at χ = 128, equal to the staggered
-  pair amplitude. The pair phase is frozen beyond about 40 sites. Its energy per site, −2.0066980 at χ = 128 and −2.0066991
+  pair amplitude. The pair phase is frozen beyond about 40 sites. Finite-χ iMPS condense pairs at V/Δ = 40 as well
+  (§9.187), so this alone is not evidence of locking. Its energy per site, −2.0066980 at χ = 128 and −2.0066991
   extrapolated, lies 1 to 2 × 10⁻⁶ above the open-chain bulk value (E(256) − E(128))/128 = −2.0067011 and −2.0067001.
 - [numerical] Is particle number emergent? A new contraction measures the charge-four anomalous correlator
   A2 = ⟨D_iD_j⟩ against N2 = ⟨D_i†D_j⟩ (D = σ⁺σ⁺ two or three sites apart, centred pairs, π harmonic, connected), checked
@@ -4657,7 +4658,11 @@ results they apply to (`REGISTRATION.md`).
 
   Pinning of the pair phase at the ends alone predicted 0.17 to 0.81 at L = 256, registered before the L = 256
   correlators existed. The measured values do not fall with L at fixed r, which is the registered bulk branch
-  (both parities). In the real staggered gauge, where time reversal is complex conjugation, the odd quadrature of the
+  (both parities). That registered prediction used η_pair = 0.6. With the L = 256 value 0.40 the ends-only formula comes
+  within 2 to 16% at the centre, so a position test was added: at fixed r, R4 does not depend on the distance of the
+  pair from the nearest end (r = 16: 0.368, 0.361, 0.353 at 122, 100, 68 sites), where pinning by the ends predicts a
+  13 to 18% rise toward the end. The same flatness holds in both parities, for d = 3 and at L = 128. So R4 is a bulk
+  function of r. In the real staggered gauge, where time reversal is complex conjugation, the odd quadrature of the
   pair field decays as about r^(−0.38) and the even one as r^(−1.2). At V/Δ = 40 the two agree to 10%. The staggered-κ
   correlator at V/Δ = 8 decays as about r^(−0.35) and grows from L = 128 to 256 at fixed r. The charge-two anomalous ratio
   falls with L, so it is set by the ends.

@@ -13,10 +13,12 @@ infinite-chain run read about 1.4?
    slopes 1.4 to 1.6 for ξ = 130 to 330), while it reads 2.2 to 2.4 on the exact c = 2 control. Its states are not
    number-conserving liquids. They carry a staggered-chirality order of 0.07 that barely falls with χ, and their pair
    phase is frozen beyond about 40 sites. So the 1.4 is not caused by the mis-tuned bond of C177 (|w|/|t₂| = 0.93).
+   Finite-χ infinite-chain states condense pairs at V/Δ = 40 too (REPORT §9.187, |⟨bb⟩| ≈ 0.08), so the condensate
+   by itself is not evidence of physical locking; the evidence for that is claim 3.
 3. [numerical] A direct test shows that particle number is not emergent at V/Δ = 8 on the scales reached. The
    charge-four anomalous correlator ⟨D_i D_j⟩, D = σ⁺σ⁺ on sites two or three apart, reaches 0.79 and 0.89 of the
-   number-conserving ⟨D_i† D_j⟩ at r = 64 and 128 (L = 256). At fixed r it does not decrease from L = 128 to 256, so it
-   is not set by the ends. The time-reversal-odd quadrature of the pair field decays as r^(−0.38), the even one as
+   number-conserving ⟨D_i† D_j⟩ at r = 64 and 128 (L = 256). At fixed r it depends neither on L (128 or 256) nor on the
+   distance of the pair from the nearest end (68 to 122 sites), so it is not set by the ends. The time-reversal-odd quadrature of the pair field decays as r^(−0.38), the even one as
    r^(−1.2). At V/Δ = 40, on the same geometry and density, the ratio is 0.017 to 0.054 and the two quadratures agree
    to 10%. In both chains the ratio grows as r^0.5 to r^0.6 at short distance. The pair exponent at V/Δ = 8 falls from
    0.74 to 0.40 between L = 64 and 256; at V/Δ = 40 it holds at 0.63.
@@ -153,6 +155,17 @@ its second χ = 768 sweep; the third changed S(L/2) by 5e-5.
   0.29, 0.37, 0.60, 0.79, 0.89, which are 7% and 2% below L = 128 at r = 16 and 32. In the odd sector R4 is higher at
   L = 256 than at L = 128, by 22% at r = 16 and 31% at r = 32. Neither sector falls by more than 10%, so the registered
   rule gives (b), bulk locking, in both parities.
+- Position test (added after the coordinating session pointed out that on open chains the ends pin the pair phase, so
+  one-point pair amplitudes measure the ends rather than a bulk quartet coupling). The ends-only formula above, evaluated
+  with the L = 256 pair exponent 0.40 instead of 0.6, comes within 2 to 16% of the central L = 256 values. So the
+  comparison between L = 128 and 256 alone separates ends from bulk less sharply than the registration assumed. Pinning
+  by the ends makes R4 at fixed r grow as the pair moves toward an end: by 13 to 18% between 122 and 68 sites from the
+  end at L = 256 under the Dirichlet form. Measured, at L = 256 (even, d = 2), r = 8: 0.285, 0.289, 0.272 at 122, 100
+  and 68 sites from the nearest end; r = 16: 0.368, 0.361, 0.353; r = 32: 0.596, 0.597, 0.579. Both parities, d = 3 and
+  L = 128 show the same flatness (variations of 1 to 5%, slightly lower near the end), and L = 128 matches L = 256 at
+  the same r and distance from the end (`scripts/meas/posdep.py`, `tables/anomalous_position.txt`). R4 is a function of
+  r alone, as a translation-invariant bulk property must be. The connected correlators used here already subtract the
+  pinned one-point amplitudes, whose product is below 1e-4 of N2.
 - Quadratures. In the staggered gauge H and the state are real, and time reversal is complex conjugation. The pair
   field D = A + iB splits into a time-reversal-even part A and an odd part B. At L = 256 (even, d = 2) ⟨BB⟩ = 7.8e-3,
   5.3e-3, 4.6e-3, 3.6e-3, 2.7e-3 at r = 8 to 128, roughly r^(−0.38), while ⟨AA⟩ = 4.5e-3 to 1.7e-4, roughly r^(−1.2).
@@ -215,8 +228,10 @@ the exact c = 2 control (two XX legs, the C190 `xx2` chain at its μ).
 Reading. The low infinite-chain slope does not come from the bond (it persists at the tuned bond) or from the code
 (the control reads 2.2 to 2.4). It comes from the state the code converges to: a time-reversal-breaking pair condensate
 whose charge phase is frozen at a length that grows more slowly than ξ. That is the same order the open chains show
-setting in at ℓ ≈ 100 sites. Whether VUMPS is too early to this ordered branch, or the open chains too late, is not
-settled here: the VUMPS energy is slightly higher, but the comparison is at the 1e-6 level.
+setting in at ℓ ≈ 100 sites. Finite-χ iMPS also condense pairs at V/Δ = 40 (REPORT §9.187), where the open chains show
+no locking, so the condensate alone is not evidence: it is a state the code favours at finite χ. What is specific to
+V/Δ = 8 is that the parity-only open chains show the same time-reversal-odd anisotropy. The VUMPS energy is slightly
+higher than the open-chain bulk, but the comparison is at the 1e-6 level.
 
 ## How it was established and checked
 
