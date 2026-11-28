@@ -1,0 +1,41 @@
+{
+  "run": "uc28-d-baseline-20261128t2346",
+  "host": "ias-cluster",
+  "remote_dir": "~/cd-conjecture/runs/uc28-d-baseline-20261128t2346",
+  "git_head": "7a7bcf0a7ba84b4e101bb768a4ff6d44c235629a",
+  "git_status_selected": [
+    "?? contrib/unbounded_d9_numerics_20261128/pilot.job.json",
+    "?? contrib/unbounded_d9_numerics_20261128/pilot.py"
+  ],
+  "recipe": "contrib/unbounded_d9_numerics_20261128/pilot.job.json",
+  "files": [
+    "contrib/markerless_all_n_20261118/checks.py",
+    "contrib/markerless_all_n_20261118/model.py",
+    "contrib/markerless_all_n_20261118/moments.py",
+    "contrib/markerless_all_n_20261118/response.py",
+    "contrib/markerless_d9_d10/bond9.py",
+    "contrib/markerless_uniform_matching_20261118/bounds.py",
+    "contrib/markerless_uniform_matching_20261118/checks.py",
+    "contrib/markerless_uniform_matching_20261118/cluster.py",
+    "contrib/unbounded_d9_numerics_20261128/pilot.job.json",
+    "contrib/unbounded_d9_numerics_20261128/pilot.py"
+  ],
+  "command": [
+    "python",
+    "contrib/unbounded_d9_numerics_20261128/pilot.py",
+    "--output",
+    "../results/pilot.json"
+  ],
+  "cwd": "src",
+  "seed": null,
+  "resources": {
+    "account": "physics",
+    "partition": "typhon",
+    "nodes": 1,
+    "ntasks": 1,
+    "cpus-per-task": 1,
+    "mem": "2G",
+    "time": "00:05:00",
+    "qos": "short"
+  }
+}

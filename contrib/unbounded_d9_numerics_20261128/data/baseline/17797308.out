@@ -1,0 +1,7 @@
+literal_and_grammar PASS seconds 0.18414631485939026
+two_cell_coefficient PASS seconds 0.20622999221086502
+conversion_quartic PASS seconds 0.2888222523033619
+field_distortion PASS seconds 0.07552521675825119
+finite_lambda_n1 PASS seconds 0.0744948647916317
+frozen_sector_selection PASS seconds 0.019031472504138947
+ALL PASS seconds 3.7538056671619415

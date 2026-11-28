@@ -1,0 +1,15 @@
+{
+  "files": [
+    "contrib/unbounded_d9_numerics_20261128/pilot.py",
+    "contrib/markerless_all_n_20261118/checks.py",
+    "contrib/markerless_all_n_20261118/model.py",
+    "contrib/markerless_all_n_20261118/moments.py",
+    "contrib/markerless_all_n_20261118/response.py",
+    "contrib/markerless_uniform_matching_20261118/checks.py",
+    "contrib/markerless_uniform_matching_20261118/cluster.py",
+    "contrib/markerless_uniform_matching_20261118/bounds.py",
+    "contrib/markerless_d9_d10/bond9.py"
+  ],
+  "command": ["python", "contrib/unbounded_d9_numerics_20261128/pilot.py", "--output", "../results/pilot.json"],
+  "seed": null
+}
