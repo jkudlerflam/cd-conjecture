@@ -1,0 +1,50 @@
+{
+  "input_path": "contrib/unbounded_smaller_d_20261128/data/d8_pilot/full_fock8_n23.json",
+  "input_sha256": "5368d478c54a6ab7febf6d30de664e5ea6e8ae735cf9c6104b953c36c2dabf9d",
+  "bound": "dist(0,spec(mu+T exp(ik)+T\u2020 exp(-ik))) >= min|eig(mu)|-2||T||_2",
+  "records": [
+    {
+      "n": 2,
+      "mu_eigenvalues": [
+        -0.0001068587712864747,
+        5.716837492176178e-07
+      ],
+      "minimum_abs_mu_eigenvalue": 5.716837492176178e-07,
+      "twice_T_operator_norm": 3.041085495761288e-08,
+      "no_zero_gap_lower_bound": 5.41272894260005e-07,
+      "relative_margin": 18.798674026575032,
+      "scaled_generalized_root_moduli": [
+        1.6513632852495686e-06,
+        0.002112692384375494,
+        473.3296751557168,
+        605560.2720987314
+      ],
+      "finite_scaled_roots": true,
+      "root_diagnostic": "Very small and very large generalized roots remain ill-conditioned; exclusion uses the Hermitian norm bound only.",
+      "scope": "Floating checks of a fixed formal lambda\u00b2g\u00b2 symbol, not a family-wide no-go."
+    },
+    {
+      "n": 3,
+      "mu_eigenvalues": [
+        -3.268109246539205e-05,
+        -7.308056562385203e-07,
+        9.097268638887529e-07
+      ],
+      "minimum_abs_mu_eigenvalue": 7.308056562385203e-07,
+      "twice_T_operator_norm": 1.86684554836961e-10,
+      "no_zero_gap_lower_bound": 7.306189716836833e-07,
+      "relative_margin": 3914.655161894683,
+      "scaled_generalized_root_moduli": [
+        1.9486117283385562e-20,
+        1.539136892112723e-08,
+        1.331451996524185e-05,
+        75105.97472612988,
+        64971478.828655176,
+        null
+      ],
+      "finite_scaled_roots": false,
+      "root_diagnostic": "Very small and very large generalized roots remain ill-conditioned; exclusion uses the Hermitian norm bound only.",
+      "scope": "Floating checks of a fixed formal lambda\u00b2g\u00b2 symbol, not a family-wide no-go."
+    }
+  ]
+}

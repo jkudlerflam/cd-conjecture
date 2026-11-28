@@ -1,0 +1,102 @@
+[
+  {
+    "local": {
+      "d": 8,
+      "hermiticity_max": 0.0,
+      "charge_commutator_max": 0.0,
+      "head_commutator_max": 0.0,
+      "forbidden_count_violations": 0,
+      "literal_hermitian_transitions": 17,
+      "directed_offdiagonal_matrix_units": 34,
+      "violation_examples": []
+    },
+    "two_cell": {
+      "n": 1,
+      "parameters": {
+        "lam": 1.0,
+        "g": 1.0,
+        "Delta": 3.0,
+        "D": 4.0,
+        "rho": 1.0,
+        "td": 0.0,
+        "phiA": 0.0,
+        "nu": 0.0
+      },
+      "scope": "literal invariant two-cell sector; formal lambda^2 g^r coefficients",
+      "basis_count": 256,
+      "excited_count": 144,
+      "code_count": 4,
+      "leaks": {},
+      "code_orthogonality": 0.0,
+      "code_eigen_residual": 4.440892098500626e-16,
+      "resolvent_solve_residuals": [
+        7.850462293418876e-17,
+        9.813077866773595e-18,
+        1.2266347333466993e-18,
+        1.5332934166833742e-19,
+        7.666467083416871e-20
+      ],
+      "h0_bit_dependence": 0.0,
+      "odd_order_maxima": {
+        "1": 0.0,
+        "3": 0.0
+      },
+      "h2_hermiticity": 2.710505431213761e-20,
+      "h2_gaussian_residual": 1.0926396707304223e-19,
+      "h2_gaussian_residual_over_T": 4.4575752838417733e-14,
+      "T_scale": 2.4511973464388196e-06,
+      "mu_over_T": 168.40186155114284,
+      "mu": {
+        "real": [
+          [
+            -0.00041278619616951884
+          ]
+        ],
+        "imag": [
+          [
+            -1.3552527156068805e-20
+          ]
+        ]
+      },
+      "T": {
+        "real": [
+          [
+            2.117582368135751e-22
+          ]
+        ],
+        "imag": [
+          [
+            2.4511973464388196e-06
+          ]
+        ]
+      },
+      "root_moduli": [
+        0.005938386044058675,
+        168.39592316509882
+      ],
+      "zero_field_fermi_points": 0,
+      "zero_field_momenta": [],
+      "h4_quartic_max": 2.7180412467382553e-06,
+      "h4_full_fock_quartic_residual": 0.0,
+      "quartic_pairs": [
+        [
+          0,
+          1
+        ]
+      ],
+      "h4_quartic": {
+        "real": [
+          [
+            2.7180412467382553e-06
+          ]
+        ],
+        "imag": [
+          [
+            -8.470329472543003e-22
+          ]
+        ]
+      },
+      "elapsed_seconds": 0.006171250017359853
+    }
+  }
+]

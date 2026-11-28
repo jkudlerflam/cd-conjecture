@@ -1,0 +1,38 @@
+{
+  "run": "uc28-a-d8-pilot-20261128T2349Z",
+  "host": "ias-cluster",
+  "remote_dir": "~/cd-conjecture/runs/uc28-a-d8-pilot-20261128T2349Z",
+  "git_head": "cb38891e058bc75a4b1ef04d909caf63cee8bffe",
+  "git_status_selected": [
+    "?? contrib/unbounded_smaller_d_20261128/candidate_checks/bond8.py",
+    "?? contrib/unbounded_smaller_d_20261128/candidate_checks/full_fock8.py",
+    "?? contrib/unbounded_smaller_d_20261128/pilot8.job.json"
+  ],
+  "recipe": "contrib/unbounded_smaller_d_20261128/pilot8.job.json",
+  "files": [
+    "contrib/unbounded_smaller_d_20261128/candidate_checks/bond8.py",
+    "contrib/unbounded_smaller_d_20261128/candidate_checks/full_fock8.py",
+    "contrib/unbounded_smaller_d_20261128/pilot8.job.json"
+  ],
+  "command": [
+    "python",
+    "contrib/unbounded_smaller_d_20261128/candidate_checks/full_fock8.py",
+    "--n",
+    "2",
+    "3",
+    "--output",
+    "../results/full_fock8_n23.json"
+  ],
+  "cwd": "src",
+  "seed": null,
+  "resources": {
+    "account": "physics",
+    "partition": "typhon",
+    "nodes": 1,
+    "ntasks": 1,
+    "cpus-per-task": 1,
+    "mem": "2G",
+    "time": "00:05:00",
+    "qos": "short"
+  }
+}

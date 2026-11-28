@@ -1,0 +1,14 @@
+{
+  "physical_d": 8,
+  "directed_rules_before_adjoint": 23,
+  "directed_offdiagonal_matrix_units": 46,
+  "exact_contexts": 2944,
+  "violations": 0,
+  "invariants": [
+    "every LR indicator",
+    "every boundary projector B_i",
+    "Q",
+    "head number"
+  ],
+  "scope": "Literal local invariants only; no leading-band or CFT conclusion"
+}

@@ -1,0 +1,8 @@
+{
+  "src/contrib/unbounded_smaller_d_20261128/candidate_checks/bond8.py": "dd504d0c1f26653387aa04bfeb829fcde6d0e05da89e0c951128e15e8815f831",
+  "src/contrib/unbounded_smaller_d_20261128/candidate_checks/full_fock8.py": "c856f9ea0a44c7f0ac8f2328c016e62a2852924a6442a895671c7820b1c7e221",
+  "src/contrib/unbounded_smaller_d_20261128/pilot8.job.json": "bca223edf51fd82850fcc24cd086e64ab1477b753b87f5b4f287cc1bff4661a7",
+  "manifest.json": "688cd38224086d6d1eb73a24cf6fae74319e8bd40cac697cb261c11d9ae66166",
+  "batch.sh": "9a5b10cabac8fab5a196637ad98699501fad767182078e51c55b8f6eabc16f1e",
+  "environment.sh": "1414eca5bdeff9ebe6b77506b3db65002f70d65352d7850642b7854fc5b3fbfd"
+}

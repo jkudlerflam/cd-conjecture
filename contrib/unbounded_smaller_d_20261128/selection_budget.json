@@ -1,0 +1,19 @@
+{
+  "scope": "zero-port selection only; floating diagnostic of analytic inequalities",
+  "b_star": 3,
+  "nu": 0.48716257924825324,
+  "density": -0.3090169943749473,
+  "density_gap": 0.026299141999536868,
+  "Delta": 0.5857864376269049,
+  "condition_on_conversion": "abs(g) < Delta",
+  "background_coefficients": {
+    "u_L": 0.013116797740913892,
+    "u_R": 0.026706778130655348,
+    "swap_real": 0.02251040608231911,
+    "swap_imag_abs": 0.0002
+  },
+  "background_norm_per_site_over_abs_t_bg": 0.04921807267341564,
+  "sufficient_abs_t_bg_upper_bound_strict": 0.2671695636483337,
+  "required_ring_lengths": "multiples of 3",
+  "nonzero_port_selection": "not established"
+}

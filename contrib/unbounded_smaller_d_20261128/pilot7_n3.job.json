@@ -1,0 +1,15 @@
+{
+  "files": [
+    "contrib/unbounded_smaller_d_20261128/candidate_checks/bond8.py",
+    "contrib/unbounded_smaller_d_20261128/candidate_checks/full_fock8.py",
+    "contrib/unbounded_smaller_d_20261128/candidate_checks/bond7_background.py",
+    "contrib/unbounded_smaller_d_20261128/candidate_checks/full_fock7.py"
+  ],
+  "command": [
+    "python", "contrib/unbounded_smaller_d_20261128/candidate_checks/full_fock7.py",
+    "--n", "3", "--mass", "2",
+    "--output", "../results/full_fock7_n3.json"
+  ],
+  "seed": null,
+  "resources": {"cpus-per-task": 1, "mem": "2G", "time": "00:05:00", "qos": "short"}
+}
