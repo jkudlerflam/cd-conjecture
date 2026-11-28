@@ -1,0 +1,169 @@
+{
+  "status": "all assertions passed",
+  "method": "standard-library exact algebra plus analytic-formula decimal displays",
+  "tilted_nearest_neighbour": {
+    "literal_open_three_site_matrix_discrepancy": 0.0,
+    "laurent_determinant": {
+      "-2": -1.0,
+      "0": 1.0,
+      "2": -1.0
+    },
+    "root_momenta_over_pi": [
+      -0.8333333333333334,
+      -0.16666666666666666,
+      0.16666666666666666,
+      0.8333333333333334
+    ],
+    "slopes": [
+      -1.7320508075688774,
+      1.7320508075688774,
+      1.7320508075688774,
+      -1.7320508075688774
+    ],
+    "nambu_roots": 4,
+    "right": 2,
+    "left": 2,
+    "nonchiral_c": 1,
+    "literal_nonzero_pauli_terms": 3,
+    "nonzero_coefficient_ratio": 1
+  },
+  "reflection": {
+    "rational_determinant_identity_cases": 51,
+    "zero_field_rank_cases": [
+      {
+        "n": 1,
+        "diagonal_S_skew_rank": 0,
+        "diagonal_S_zero_field_modes": 1,
+        "commuting_S_zero_field_modes": 1
+      },
+      {
+        "n": 2,
+        "diagonal_S_skew_rank": 2,
+        "diagonal_S_zero_field_modes": 0,
+        "commuting_S_zero_field_modes": 2
+      },
+      {
+        "n": 3,
+        "diagonal_S_skew_rank": 2,
+        "diagonal_S_zero_field_modes": 1,
+        "commuting_S_zero_field_modes": 3
+      },
+      {
+        "n": 4,
+        "diagonal_S_skew_rank": 4,
+        "diagonal_S_zero_field_modes": 0,
+        "commuting_S_zero_field_modes": 4
+      },
+      {
+        "n": 5,
+        "diagonal_S_skew_rank": 4,
+        "diagonal_S_zero_field_modes": 1,
+        "commuting_S_zero_field_modes": 5
+      },
+      {
+        "n": 6,
+        "diagonal_S_skew_rank": 6,
+        "diagonal_S_zero_field_modes": 0,
+        "commuting_S_zero_field_modes": 6
+      },
+      {
+        "n": 7,
+        "diagonal_S_skew_rank": 6,
+        "diagonal_S_zero_field_modes": 1,
+        "commuting_S_zero_field_modes": 7
+      },
+      {
+        "n": 8,
+        "diagonal_S_skew_rank": 8,
+        "diagonal_S_zero_field_modes": 0,
+        "commuting_S_zero_field_modes": 8
+      },
+      {
+        "n": 9,
+        "diagonal_S_skew_rank": 8,
+        "diagonal_S_zero_field_modes": 1,
+        "commuting_S_zero_field_modes": 9
+      },
+      {
+        "n": 10,
+        "diagonal_S_skew_rank": 10,
+        "diagonal_S_zero_field_modes": 0,
+        "commuting_S_zero_field_modes": 10
+      },
+      {
+        "n": 11,
+        "diagonal_S_skew_rank": 10,
+        "diagonal_S_zero_field_modes": 1,
+        "commuting_S_zero_field_modes": 11
+      },
+      {
+        "n": 12,
+        "diagonal_S_skew_rank": 12,
+        "diagonal_S_zero_field_modes": 0,
+        "commuting_S_zero_field_modes": 12
+      }
+    ],
+    "robust_counterexample_f": "4/5",
+    "robust_counterexample_cosines": [
+      0.13542486889354094,
+      0.664575131106459
+    ],
+    "robust_counterexample_momenta": [
+      -1.4349540575406847,
+      -0.8438712510329356,
+      0.8438712510329356,
+      1.4349540575406847
+    ],
+    "robust_counterexample_slopes": [
+      0.9791766474847876,
+      -0.3714086630108532,
+      0.3714086630108532,
+      -0.9791766474847876
+    ],
+    "robust_counterexample_nonchiral_c": 2
+  },
+  "contiguous_blocking": {
+    "support_range": [
+      2,
+      40
+    ],
+    "block_range": [
+      1,
+      40
+    ],
+    "enumerated_cases": 1560,
+    "minimal_block_formula": "b=A-1",
+    "minimal_full_hilbert_dimension": "2^(A-1)"
+  },
+  "normalized_velocity": {
+    "central_charge_each_member": 1,
+    "limiting_endpoint": "z=2, nonconformal",
+    "rows": [
+      {
+        "mu": "19/10",
+        "normalized_speed_squared": "52/187",
+        "normalized_speed": 0.5273280443046439,
+        "nonzero_pauli_coefficient_ratio": 1.9
+      },
+      {
+        "mu": "199/100",
+        "normalized_speed_squared": "532/19867",
+        "normalized_speed": 0.16364007514477014,
+        "nonzero_pauli_coefficient_ratio": 1.99
+      },
+      {
+        "mu": "19999/10000",
+        "normalized_speed_squared": "53332/199986667",
+        "normalized_speed": 0.016330271830991526,
+        "nonzero_pauli_coefficient_ratio": 1.9999
+      },
+      {
+        "mu": "199999999/100000000",
+        "normalized_speed_squared": "533333332/19999999866666667",
+        "normalized_speed": 0.0001632993165257521,
+        "nonzero_pauli_coefficient_ratio": 1.99999999
+      }
+    ]
+  },
+  "runtime_seconds": 0.005074832937680185
+}

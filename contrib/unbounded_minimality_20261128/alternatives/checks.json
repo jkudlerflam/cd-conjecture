@@ -1,0 +1,79 @@
+{
+  "reflection": {
+    "S_principal_minor": 2,
+    "S_determinant": 1,
+    "commutes_with_reflection": false,
+    "field": "4/5",
+    "open_field_interval": "(1/sqrt(2),1)",
+    "cos_roots_exact": [
+      "(4-sqrt(7))/10",
+      "(4+sqrt(7))/10"
+    ],
+    "cos_roots": [
+      0.13542486889354094,
+      0.6645751311064592
+    ],
+    "Fermi_angles": [
+      -1.4349540575406847,
+      -0.8438712510329355,
+      0.8438712510329355,
+      1.4349540575406847
+    ],
+    "positive_speed_magnitudes": [
+      0.9791766474847878,
+      0.3714086630108531
+    ],
+    "Fermi_points": 4,
+    "exact_quadratic_total_c": 2,
+    "scope": "Finite q=2 exact quadratic model; no arbitrary-c fixed-d claim"
+  },
+  "physical_d4": {
+    "local_dimension": 4,
+    "local_CAR_exact": true,
+    "full_open_chain_sites": 3,
+    "exact_physical_JW_equality": true,
+    "largest_matrix_dimension": 64,
+    "literal_Pauli_monomials": 10,
+    "coefficients": {
+      "XZXI": "1/2",
+      "YZYI": "1/2",
+      "XZZX": "1/2",
+      "YZZY": "1/2",
+      "IXZX": "1/2",
+      "IYZY": "1/2",
+      "IXXI": "1",
+      "IYYI": "1",
+      "ZIII": "-2/5",
+      "IZII": "-2/5"
+    },
+    "coefficient_ratio": "5/2",
+    "sparse_full_chain_entries": 300
+  },
+  "cluster_blocking": {
+    "exact_support_count_cases": 1023,
+    "support_range": [
+      2,
+      32
+    ],
+    "block_range": [
+      1,
+      33
+    ],
+    "formula": "ceil((A-1)/b)+1",
+    "minimum_block": "A-1",
+    "full_block_dimension": "2^(A-1)",
+    "N_equals_A_branch_dimension": "2^(N-1)"
+  },
+  "finite_simulation": {
+    "maximum_length": 100,
+    "epsilon": "1/1000",
+    "delta": "1/100000",
+    "exact_maximum_global_norm_error": "1/1000",
+    "positive_bulk_quasiparticle_mass": "1/50000",
+    "scope": "Finite-target approximation does not imply a fixed-bond CFT"
+  },
+  "source_sha256": "c360e4f6257f95bc225156ed8d9164d6cac11cd9abee9d3e686cf2ba8f55f35d",
+  "elapsed_seconds": 0.003306749975308776,
+  "method": "Python standard library; exact Fraction arithmetic except reported roots/speeds",
+  "CFT_fit_performed": false
+}
