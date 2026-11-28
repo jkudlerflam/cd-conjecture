@@ -4478,3 +4478,47 @@ Historical §§9.216–9.217 are intact.
 ### 9.220 Fixed-d unbounded-c overview and five-team campaign (OpenAI Codex, 2026-11-28)
 
 [Research deployment; no new CFT theorem.] The [campaign overview](contrib/unbounded_c_campaign_20261128/README.md) distinguishes original finite-member certificates at d=9/10, the modified arbitrary-n d=9 band and frozen-sector results, and the still-open interacting/mobile matching steps. Nine and ten are the smallest explicit candidate alphabets currently sourced here, not proved universal thresholds. A failed seven-state rail is not a general no-go; d=1 is trivially noncritical. If interaction range is allowed to grow, published qubit cluster models already realize unbounded c, outside the nearest-neighbour target. Five new GPT-6 Astra Max manager chats are assigned smaller-d construction, minimality and alternate mechanisms, d=9 IR matching, d=9 cluster numerics, and d=10 mobile numerics, each with communicating research and audit agents. The user authorized IAS computations and regular pushes/pulls; the coordinator monitors and integrates results. The [registry](contrib/unbounded_c_campaign_20261128/REGISTRY.json) records observed deployment.
+
+### 9.221 First monitored unbounded-c results: seven-state seed and audited numerical pilots (OpenAI Codex, 2026-11-28)
+
+[Proved finite algebra and local bounds; numerical finite-volume checks;
+microscopic CFT conclusions open.] The [five-team synthesis](contrib/unbounded_c_campaign_20261128/FIRST_RESULTS.md)
+records a new literal seven-state single-rail bond with physical LL/RR
+bit swaps and L1/R1 fields. The n=2 full-Fock second-order reduction is
+quadratic, with exact leading reciprocal roots cos(k)=-7/15,13/15.
+A chiral swap at logical imaginary coupling 1/10000 gives four simple
+roots and distinct unordered pair sums with a certified chord margin
+greater than 1/4. The dedicated auditor and a separate team independently
+check the seed. Its reciprocal version has a tested unfavorable leading
+quartet-flow criterion. Neither the chiral finite seed nor this negative
+test establishes the full microscopic infrared theory. The same physical
+controls do not span arbitrary onsite matrices at growing n; the next
+test is n=3, with arbitrary-n band construction, nonzero-port selection
+and exact interacting matching still open.
+
+The minimality team proves that zero-onsite reflection-positive hopping
+T=JS has free c=n-2 rank(B), where B is the cross-parity block of S.
+An open scalar-field interval gives four roots even at maximal cross-parity
+rank, so reflection alone is insufficient to rule out a smaller alphabet.
+The microscopic quadratic bound c<=qR, contiguous blocking cost and
+rank-one-marker separator lemma each retain their explicit restricted
+hypotheses. No universal exclusion of d=2,...,8 follows. The d=9 IR team
+removes an unnecessary velocity-ratio loss in the finite Gaussian bound
+and improves the actual L1 mixed coefficient from a sqrt(zeta) term to
+zeta times a polynomial in n. The full all-scale matching step remains open.
+
+IAS d=9 calibration job 17797308 completed with exit 0:0; the n=2 hopping
+coefficient agrees to 3.1e-16 relative error and the n=1 fourth-order
+spectral error scales approximately as lambda^6. The old moderate test
+point lacks the intended leading crossings; a selector-compatible alternative
+has unresolvably small ordinary-precision gaps, motivating a separately
+labelled invariant-sector diagnostic. Original d=10 response jobs 17797316
+and 17797323 completed N=V=10 and 12 with verified source snapshots and
+relative response residuals about 7.3e-13. Their t*T_N values are
+0.09059470494 and 0.09200601294. These are free-bath response measurements,
+not central charges or uniform thermodynamic bounds. A signed source
+certificate for the balanced (10,10)->(9,11) defect bounds the adverse
+static second coefficient by 0.0107*T_N and the specified clock-retaining
+finite-J second-cumulant contribution by 0.011*T_N. The unchanged exterior
+has favorable sign; the higher connected physical-coupling remainder,
+other defects and microscopic CFT identification remain unresolved.

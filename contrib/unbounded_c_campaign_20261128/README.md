@@ -7,6 +7,12 @@ with IAS numerical access, regular GitHub synchronization, and synthesis
 in the originating chat. The current priority is smaller microscopic d
 and stronger support for the existing constructions.
 
+The [first monitored results](FIRST_RESULTS.md) include a new finite
+seven-state leading-band seed, independently checked restrictions on
+minimality arguments, sharper d=9 interaction bounds, and completed
+IAS calibration/response pilots. These do not yet establish a smaller-d
+unbounded-c family or a microscopic CFT theorem.
+
 ## Current overview
 
 The target is a family of Hermitian, one-site translation-invariant,
