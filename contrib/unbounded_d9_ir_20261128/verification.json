@@ -1,0 +1,78 @@
+{
+  "verified_at_utc": "2026-11-28T23:56:53.242214+00:00",
+  "interpreter": "/tmp/quartet-20261125-venv/bin/python",
+  "python": "3.12.3",
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "numerical_workers": 1,
+  "scope": "Bounded local coefficient and independent algebra reproduction; no many-cell scaling or CFT fit",
+  "checks": [
+    {
+      "script": "matching/matching.py",
+      "exit_code": 0,
+      "wall_seconds": 0.318132207961753,
+      "stdout": "{\n  \"n\": 2,\n  \"D\": 8.0,\n  \"td\": 1.5625e-05,\n  \"epsilon\": 1e-08,\n  \"delta2\": 0.9784644528679474,\n  \"delta4\": 0.0012867512653059188,\n  \"vhat_min\": 1.2860672176047993e-08,\n  \"vhat_max\": 1.4658278964201924e-08,\n  \"velocity_ratio\": 1.1397754925673196,\n  \"selector_lambda_sufficient_upper_bound\": 2.4437922503359493e-07,\n  \"runtime_seconds\": 0.0022971249418333173\n}\n",
+      "stderr": ""
+    },
+    {
+      "script": "channels/check_channels.py",
+      "exit_code": 0,
+      "wall_seconds": 0.3368348340736702,
+      "stdout": "{\n  \"runtime_seconds\": 0.07595679198857397,\n  \"matching\": {\n    \"hopping_relative_error\": 7.953879545158793e-16,\n    \"onsite_relative_error\": 9.323849225666264e-11,\n    \"K22_nonquadratic_norm\": 1.323333899286233e-22\n  },\n  \"dangerous_channel\": {\n    \"outgoing_pair\": [\n      0,\n      3\n    ],\n    \"incoming_pair\": [\n      1,\n      2\n    ],\n    \"momentum_mismatch\": 0.0012867512653058633,\n    \"conversion_vertex_over_lambda2_g4\": {\n      \"real\": 9.80534792913266e-17,\n      \"imaginary\": 1.187749810374636e-19\n    },\n    \"conversion_absolute_over_lambda2_g4\": 9.805355122906428e-17,\n    \"conversion_vertex_over_W_g2\": {\n      \"real\": 1.5809649322160463e-08,\n      \"imaginary\": 1.915067993527752e-11\n    },\n    \"readout_vertex_over_hL2\": {\n      \"real\": 2.6038214905989097e-07,\n      \"imaginary\": 1.520282576506479e-16\n    },\n    \"readout_absolute_over_hL2\": 2.6038214905989097e-07\n  },\n  \"forward_norms\": {\n    \"conversion_eta_over_g2\": 0.3249205308741792,\n    \"readout_eta_over_hL2_divided_by_W\": 6.0752718933852785,\n    \"scope\": \"direct tree-level forward matrices only; not total dressed E\"\n  }\n}\n",
+      "stderr": ""
+    },
+    {
+      "script": "matching/d_team_point.py",
+      "exit_code": 0,
+      "wall_seconds": 0.508662834065035,
+      "stdout": "{\n  \"actual_clock_gap\": 0.8961510607789984,\n  \"actual_g0_carrier_gap\": 0.4187896510658245,\n  \"finite_g_single_cell_gap_lower_bound\": 0.31878965106582446,\n  \"K2_quartic_full_Fock_operator_norm\": 5.782633480348615e-09,\n  \"K2_higher_full_Fock_operator_norm\": 1.4536777479489702e-13,\n  \"quartic_operator_norm_over_smallest_quadratic_speed\": 1.2207019435716056,\n  \"largest_bare_to_finite_g_quadratic_root_shift\": 0.07337100675988939,\n  \"runtime_seconds\": 0.146392667084001\n}\nBare delta4: 0.0034402224532869893 finite-g extracted delta4: 0.005949968397610061\nQuartic forward eta: 0.034403210535712166\nHF largest root shift: 0.056340467769473775\n",
+      "stderr": ""
+    },
+    {
+      "script": "channels/check_dpoint.py",
+      "exit_code": 0,
+      "wall_seconds": 0.27772883302532136,
+      "stdout": "{\n  \"runtime_seconds\": 0.03265345806721598,\n  \"eta_forward\": 0.034403210535712166,\n  \"quartets\": [\n    {\n      \"outgoing_pair\": [\n        0,\n        3\n      ],\n      \"incoming_pair\": [\n        1,\n        2\n      ],\n      \"momentum_mismatch\": 0.10757748997286098,\n      \"neutral_integer_squared_norm\": 4,\n      \"four_distinct_branches\": true,\n      \"Gamma_over_lambda2\": {\n        \"real\": 1.8102238025510846e-10,\n        \"imaginary\": 1.0358013322501035e-11\n      },\n      \"absolute_Gamma_over_vmin\": 0.03827595501018408,\n      \"absolute_Gamma_over_2pi_vmin\": 0.006091807441433794\n    },\n    {\n      \"outgoing_pair\": [\n        0,\n        1\n      ],\n      \"incoming_pair\": [\n        2,\n        3\n      ],\n      \"momentum_mismatch\": 0.11352745837047237,\n      \"neutral_integer_squared_norm\": 4,\n      \"four_distinct_branches\": true,\n      \"Gamma_over_lambda2\": {\n        \"real\": -4.2205604756792157e-10,\n        \"imaginary\": -2.335520088845217e-11\n      },\n      \"absolute_Gamma_over_vmin\": 0.08923146421330973,\n      \"absolute_Gamma_over_2pi_vmin\": 0.014201628608875805\n    },\n    {\n      \"outgoing_pair\": [\n        0,\n        2\n      ],\n      \"incoming_pair\": [\n        1,\n        3\n      ],\n      \"momentum_mismatch\": 2.356535398716608,\n      \"neutral_integer_squared_norm\": 4,\n      \"four_distinct_branches\": true,\n      \"Gamma_over_lambda2\": {\n        \"real\": -1.9407384570664933e-10,\n        \"imaginary\": 4.6564335855680773e-10\n      },\n      \"absolute_Gamma_over_vmin\": 0.10649223969526277,\n      \"absolute_Gamma_over_2pi_vmin\": 0.016948766348428023\n    }\n  ],\n  \"strict_delta4\": 0.005949968397610061,\n  \"physical_trials\": [\n    {\n      \"lambda\": 0.1,\n      \"hL\": 2.5000000000000004e-11,\n      \"physical_vmin_cell\": 4.7371379318275094e-11,\n      \"physical_vmin_site\": 1.4211413795482527e-10,\n      \"first_quartet_absolute_conversion_coefficient\": 1.8131847835566623e-12,\n      \"first_quartet_absolute_readout_coefficient\": 7.855448221300017e-25\n    },\n    {\n      \"lambda\": 0.05,\n      \"hL\": 6.250000000000001e-12,\n      \"physical_vmin_cell\": 1.1842844829568773e-11,\n      \"physical_vmin_site\": 3.552853448870632e-11,\n      \"first_quartet_absolute_conversion_coefficient\": 4.5329619588916557e-13,\n      \"first_quartet_absolute_readout_coefficient\": 4.909655138312511e-26\n    }\n  ]\n}\n",
+      "stderr": ""
+    },
+    {
+      "script": "matching/common_couplings.py",
+      "exit_code": 0,
+      "wall_seconds": 0.5918894169153646,
+      "stdout": "{\n  \"budget\": {\n    \"status\": \"Numerical arithmetic audit of finite-order sufficient local bounds; no interval root or all-scale RG certificate.\",\n    \"g\": 8.881784197001252e-16,\n    \"lambda\": 1.448908652612274e-70,\n    \"chi\": 1.109436924104798e-45,\n    \"hL\": 2.3290811891551076e-185,\n    \"kappa_CAR\": 10.704060527839234,\n    \"analytic_radius\": 1.2611388886302844e-26,\n    \"block_ground_radius\": 0.00014022195258012608,\n    \"conservative_I_over_W\": {\n      \"conversion\": 5.127187632049836e-17,\n      \"fourth\": 6.5752823249631395e-90,\n      \"unprojected_fifth_remainder\": 8.741365799952147e-17\n    },\n    \"four_I_over_W_vmin\": 4.3134770071601986e-08,\n    \"diagnostic_theta\": 1.2867512653059188e-05,\n    \"log10_smallest_site_velocity\": -185.40199185997386,\n    \"log10_hL\": -184.63281537218344,\n    \"all_coefficients_fixed_before_cell_count_limit\": true,\n    \"missing_hypothesis\": \"Exact low-energy integration and all-scale RG control of the unprojected residual, dressed momenta and higher connected interactions.\",\n    \"mixed_readout_old_bound\": 4.803751303286959e-46,\n    \"mixed_readout_endpoint_bound\": 1.0986848218827715e-47\n  },\n  \"g_1e_minus4_root_shift\": 0.00013228049446911694,\n  \"runtime_seconds\": 0.23046704102307558\n}\n",
+      "stderr": ""
+    },
+    {
+      "script": "auditor/audit_checks.py",
+      "exit_code": 0,
+      "wall_seconds": 0.3782864579698071,
+      "stdout": "{\n  \"status\": \"passed\",\n  \"runtime_seconds\": 0.01850470795761794,\n  \"readout_transfer\": {\n    \"outgoing\": [\n      0,\n      3\n    ],\n    \"incoming\": [\n      1,\n      2\n    ],\n    \"magnitude_per_hL_squared\": 2.6038214905988943e-07,\n    \"coefficient_per_hL_squared\": {\n      \"real\": 2.6038214905988943e-07,\n      \"imaginary\": 1.520276450742811e-16\n    },\n    \"mismatch\": 0.0012867512653075286\n  },\n  \"forward_eta_per_hL_squared_over_W\": 6.075271893385248\n}\n",
+      "stderr": ""
+    }
+  ],
+  "source_and_output_sha256": {
+    "auditor/audit_checks.json": "14cb9618634af715e0ee1608f136a6d14e161d1e0887088094f905a2b4d3c362",
+    "auditor/audit_checks.py": "459f33657863a55156a45cfe4c3d60563c16824adeedaf2ce97de2984fda0798",
+    "channels/check_channels.py": "5d3a01d6eeee858ab697ed427060a478954dae3929e297084b225de313f28901",
+    "channels/check_dpoint.py": "c07b3969e183f6931c93925c18b150bc0b7f9cac5ad54e4d1e0284953aa692c6",
+    "channels/checks.json": "7ae2c521276d0614eb8a9fef4c8669e7398c0dd8478e15d3617078c65467ca34",
+    "channels/dpoint_checks.json": "939ac3ed14c803cd998bcf7f9bfb1b615e683b7510e6e281ae5497ea386235df",
+    "matching/common_couplings.json": "b9b279eaa5dbdd527191b07736c13a9f01757bb8fd32d50a2c1c8c69be4c4fc0",
+    "matching/common_couplings.py": "ee7d08bdf54ae72bb68c7806d8cc42e0f7afa535f2bab1e6b9cff5ab3546f8fc",
+    "matching/common_point.json": "273d05788b25eea3973727d5c7bc590888e1ce89bd92406233fa07fa150d2c9d",
+    "matching/d_team_point.json": "30cbf84daa21da763166b747a0c038834aaab6fb9a09af55a635f34d296bb42c",
+    "matching/d_team_point.py": "211c26942c86e0b17076170efe88fa31fc8de2f305fc23b5872a99bed8c096ee",
+    "matching/diagnostic.json": "c387fdf258a444f3f3c16aeb47833d506de89098c9e82cebac356bb2f44a8869",
+    "matching/matching.py": "af8989eec455a3cb47b0e7d1e3708685e98452adc99b80ffb15fbf512e2da0ec",
+    "matching/vertices.py": "14582cb34d7150a3524aa02a9c8187fed884a68a910884ee377bafd7116ce52a"
+  },
+  "all_python_ast_parses": true,
+  "all_markdown_local_links_exist": true,
+  "referenced_source_sha256": {
+    "contrib/markerless_uniform_matching_20261118/cluster.py": "410ba1bd0545f0366da00c03d94fc65f26c19a926ade7b816da8a6cf3e55acfe",
+    "contrib/markerless_uniform_matching_20261118/bounds.py": "8d39eeef2f5f750776db80376c6a5dbf459af3be2aea60ee9fd679b37ec60962",
+    "contrib/markerless_all_n_20261118/model.py": "5b429122bc8031c722caa109a3d6b623acab828b0148ec3336451455a6d36fe6",
+    "contrib/markerless_all_n_20261118/response.py": "ea3df4f37bfcceca2aa49058f0d8b7b9453fecb7fbdfcf128dcfc834909d2d7f",
+    "contrib/markerless_d9_d10/bond9.py": "7aee39b7672a0bd3320ce3caaf599c9a4c6984a72d708828615d6b690f26aab7"
+  }
+}

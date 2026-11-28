@@ -1,0 +1,684 @@
+{
+  "status": "independently reproduced literal finite-g K2 Fermi-channel projection; invariant-sector diagnostic only",
+  "parameters": {
+    "q": 0.5,
+    "w": 0.8,
+    "D": 1.0,
+    "Delta": 0.5,
+    "g": 0.1,
+    "td": 0.01,
+    "phiA": 0.7853981633974483,
+    "phiB": 0.0,
+    "psiA": 3.141592653589793,
+    "psiB": 1.5707963267948966
+  },
+  "chi": 2.5e-09,
+  "normalization": "quadratic and finite-g K2 quartic energies multiply lambda^2; readout Gamma below multiplies hL^2",
+  "independent_U_operator_error": 0.0,
+  "independent_quadratic_operator_error": 0.0,
+  "branch_pair_order": [
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      0,
+      3
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      1,
+      3
+    ],
+    [
+      2,
+      3
+    ]
+  ],
+  "Gamma_over_lambda2": {
+    "real": [
+      [
+        3.878980417820769e-10,
+        3.77345071769514e-10,
+        1.8997382975675378e-11,
+        -3.4242075791794755e-11,
+        -3.920305947784246e-10,
+        -4.2205604756792157e-10
+      ],
+      [
+        3.77345071769514e-10,
+        5.57487884999123e-10,
+        1.4787362251387837e-10,
+        1.5184102262089565e-10,
+        -1.9407384570664933e-10,
+        -3.803843601522325e-10
+      ],
+      [
+        1.8997382975675378e-11,
+        1.4787362251387837e-10,
+        1.2511022853392456e-10,
+        1.8102238025510846e-10,
+        1.3756895088286465e-10,
+        8.820401917339133e-12
+      ],
+      [
+        -3.4242075791794755e-11,
+        1.5184102262089565e-10,
+        1.8102238025510846e-10,
+        1.4687096705582425e-10,
+        1.6340253881188018e-10,
+        -2.2746970714338166e-11
+      ],
+      [
+        -3.920305947784246e-10,
+        -1.9407384570664933e-10,
+        1.3756895088286465e-10,
+        1.6340253881188018e-10,
+        5.589292909471456e-10,
+        3.6711762915179867e-10
+      ],
+      [
+        -4.2205604756792157e-10,
+        -3.803843601522325e-10,
+        8.820401917339133e-12,
+        -2.2746970714338166e-11,
+        3.6711762915179867e-10,
+        3.6622166656876863e-10
+      ]
+    ],
+    "imaginary": [
+      [
+        0.0,
+        2.69099545590773e-10,
+        2.1911709740480703e-10,
+        2.3690442613787714e-10,
+        2.4782518003336427e-10,
+        -2.335520088845217e-11
+      ],
+      [
+        -2.69099545590773e-10,
+        0.0,
+        2.1593046191796914e-10,
+        2.412097209951223e-10,
+        4.6564335855680773e-10,
+        2.3996673813193217e-10
+      ],
+      [
+        -2.1911709740480703e-10,
+        -2.1593046191796914e-10,
+        0.0,
+        1.0358013322501035e-11,
+        2.2367396613745177e-10,
+        2.1335105050957856e-10
+      ],
+      [
+        -2.3690442613787714e-10,
+        -2.412097209951223e-10,
+        -1.0358013322501035e-11,
+        0.0,
+        2.3323448255292047e-10,
+        2.3136045628530573e-10
+      ],
+      [
+        -2.4782518003336427e-10,
+        -4.6564335855680773e-10,
+        -2.2367396613745177e-10,
+        -2.3323448255292047e-10,
+        0.0,
+        2.6125118266565734e-10
+      ],
+      [
+        2.335520088845217e-11,
+        -2.3996673813193217e-10,
+        -2.1335105050957856e-10,
+        -2.3136045628530573e-10,
+        -2.6125118266565734e-10,
+        0.0
+      ]
+    ]
+  },
+  "E_forward_over_lambda2": {
+    "real": [
+      [
+        0.0,
+        6.173589076528409e-11,
+        -8.872695261145651e-11,
+        -1.9911911302530785e-11
+      ],
+      [
+        6.173589076528409e-11,
+        0.0,
+        -2.3375240403621345e-11,
+        -8.895635949308636e-11
+      ],
+      [
+        -8.872695261145651e-11,
+        -2.3375240403621345e-11,
+        0.0,
+        5.828598850177144e-11
+      ],
+      [
+        -1.9911911302530785e-11,
+        -8.895635949308636e-11,
+        5.828598850177144e-11,
+        0.0
+      ]
+    ],
+    "imaginary": [
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ]
+  },
+  "forward_only_relative_Gaussian_norm": 0.034403210535712166,
+  "full_quartic_operator_norm_over_vmin": 1.2207019435716056,
+  "higher_body_operator_norm_over_vmin": 3.0686835993989425e-05,
+  "all_distinct_pair_channels": [
+    {
+      "outgoing_pair": [
+        0,
+        3
+      ],
+      "incoming_pair": [
+        1,
+        2
+      ],
+      "momentum_mismatch": 0.10757748997286098,
+      "neutral_integer_squared_norm": 4,
+      "four_distinct_branches": true,
+      "Gamma_over_lambda2": {
+        "real": 1.8102238025510846e-10,
+        "imaginary": 1.0358013322501035e-11
+      },
+      "absolute_Gamma_over_vmin": 0.03827595501018408,
+      "absolute_Gamma_over_2pi_vmin": 0.006091807441433794
+    },
+    {
+      "outgoing_pair": [
+        0,
+        1
+      ],
+      "incoming_pair": [
+        2,
+        3
+      ],
+      "momentum_mismatch": 0.11352745837047237,
+      "neutral_integer_squared_norm": 4,
+      "four_distinct_branches": true,
+      "Gamma_over_lambda2": {
+        "real": -4.2205604756792157e-10,
+        "imaginary": -2.335520088845217e-11
+      },
+      "absolute_Gamma_over_vmin": 0.08923146421330973,
+      "absolute_Gamma_over_2pi_vmin": 0.014201628608875805
+    },
+    {
+      "outgoing_pair": [
+        0,
+        1
+      ],
+      "incoming_pair": [
+        1,
+        3
+      ],
+      "momentum_mismatch": 1.121503970173068,
+      "neutral_integer_squared_norm": 2,
+      "four_distinct_branches": false,
+      "Gamma_over_lambda2": {
+        "real": -3.920305947784246e-10,
+        "imaginary": 2.4782518003336427e-10
+      },
+      "absolute_Gamma_over_vmin": 0.09790605068188245,
+      "absolute_Gamma_over_2pi_vmin": 0.015582231924627222
+    },
+    {
+      "outgoing_pair": [
+        0,
+        2
+      ],
+      "incoming_pair": [
+        2,
+        3
+      ],
+      "momentum_mismatch": 1.121503970173068,
+      "neutral_integer_squared_norm": 2,
+      "four_distinct_branches": false,
+      "Gamma_over_lambda2": {
+        "real": -3.803843601522325e-10,
+        "imaginary": 2.3996673813193217e-10
+      },
+      "absolute_Gamma_over_vmin": 0.09494158260571818,
+      "absolute_Gamma_over_2pi_vmin": 0.015110422176667557
+    },
+    {
+      "outgoing_pair": [
+        1,
+        3
+      ],
+      "incoming_pair": [
+        2,
+        3
+      ],
+      "momentum_mismatch": 1.23503142854354,
+      "neutral_integer_squared_norm": 2,
+      "four_distinct_branches": false,
+      "Gamma_over_lambda2": {
+        "real": 3.6711762915179867e-10,
+        "imaginary": 2.6125118266565734e-10
+      },
+      "absolute_Gamma_over_vmin": 0.0951177217576386,
+      "absolute_Gamma_over_2pi_vmin": 0.015138455593367706
+    },
+    {
+      "outgoing_pair": [
+        0,
+        1
+      ],
+      "incoming_pair": [
+        0,
+        2
+      ],
+      "momentum_mismatch": 1.2350314285435402,
+      "neutral_integer_squared_norm": 2,
+      "four_distinct_branches": false,
+      "Gamma_over_lambda2": {
+        "real": 3.77345071769514e-10,
+        "imaginary": 2.69099545590773e-10
+      },
+      "absolute_Gamma_over_vmin": 0.09783742616101464,
+      "absolute_Gamma_over_2pi_vmin": 0.015571309992913798
+    },
+    {
+      "outgoing_pair": [
+        0,
+        2
+      ],
+      "incoming_pair": [
+        0,
+        3
+      ],
+      "momentum_mismatch": 1.9095362092450583,
+      "neutral_integer_squared_norm": 2,
+      "four_distinct_branches": false,
+      "Gamma_over_lambda2": {
+        "real": 1.4787362251387837e-10,
+        "imaginary": 2.1593046191796914e-10
+      },
+      "absolute_Gamma_over_vmin": 0.05524661951300354,
+      "absolute_Gamma_over_2pi_vmin": 0.008792772584611674
+    },
+    {
+      "outgoing_pair": [
+        1,
+        2
+      ],
+      "incoming_pair": [
+        1,
+        3
+      ],
+      "momentum_mismatch": 1.9095362092450583,
+      "neutral_integer_squared_norm": 2,
+      "four_distinct_branches": false,
+      "Gamma_over_lambda2": {
+        "real": 1.6340253881188018e-10,
+        "imaginary": 2.3323448255292047e-10
+      },
+      "absolute_Gamma_over_vmin": 0.06011612132147684,
+      "absolute_Gamma_over_2pi_vmin": 0.009567777867825122
+    },
+    {
+      "outgoing_pair": [
+        0,
+        2
+      ],
+      "incoming_pair": [
+        1,
+        2
+      ],
+      "momentum_mismatch": 2.0171136992179193,
+      "neutral_integer_squared_norm": 2,
+      "four_distinct_branches": false,
+      "Gamma_over_lambda2": {
+        "real": 1.5184102262089565e-10,
+        "imaginary": 2.412097209951223e-10
+      },
+      "absolute_Gamma_over_vmin": 0.06016765911387797,
+      "absolute_Gamma_over_2pi_vmin": 0.009575980362241806
+    },
+    {
+      "outgoing_pair": [
+        0,
+        3
+      ],
+      "incoming_pair": [
+        1,
+        3
+      ],
+      "momentum_mismatch": 2.0171136992179197,
+      "neutral_integer_squared_norm": 2,
+      "four_distinct_branches": false,
+      "Gamma_over_lambda2": {
+        "real": 1.3756895088286465e-10,
+        "imaginary": 2.2367396613745177e-10
+      },
+      "absolute_Gamma_over_vmin": 0.055432908725860465,
+      "absolute_Gamma_over_2pi_vmin": 0.00882242143368255
+    },
+    {
+      "outgoing_pair": [
+        0,
+        2
+      ],
+      "incoming_pair": [
+        1,
+        3
+      ],
+      "momentum_mismatch": 2.356535398716608,
+      "neutral_integer_squared_norm": 4,
+      "four_distinct_branches": true,
+      "Gamma_over_lambda2": {
+        "real": -1.9407384570664933e-10,
+        "imaginary": 4.6564335855680773e-10
+      },
+      "absolute_Gamma_over_vmin": 0.10649223969526277,
+      "absolute_Gamma_over_2pi_vmin": 0.016948766348428023
+    },
+    {
+      "outgoing_pair": [
+        0,
+        3
+      ],
+      "incoming_pair": [
+        2,
+        3
+      ],
+      "momentum_mismatch": 3.0310401794181265,
+      "neutral_integer_squared_norm": 2,
+      "four_distinct_branches": false,
+      "Gamma_over_lambda2": {
+        "real": 8.820401917339133e-12,
+        "imaginary": 2.1335105050957856e-10
+      },
+      "absolute_Gamma_over_vmin": 0.04507643711330993,
+      "absolute_Gamma_over_2pi_vmin": 0.007174137783554241
+    },
+    {
+      "outgoing_pair": [
+        0,
+        1
+      ],
+      "incoming_pair": [
+        1,
+        2
+      ],
+      "momentum_mismatch": 3.031040179418127,
+      "neutral_integer_squared_norm": 2,
+      "four_distinct_branches": false,
+      "Gamma_over_lambda2": {
+        "real": -3.4242075791794755e-11,
+        "imaginary": 2.3690442613787714e-10
+      },
+      "absolute_Gamma_over_vmin": 0.05052973043335113,
+      "absolute_Gamma_over_2pi_vmin": 0.008042056371568811
+    },
+    {
+      "outgoing_pair": [
+        0,
+        1
+      ],
+      "incoming_pair": [
+        0,
+        3
+      ],
+      "momentum_mismatch": 3.1386176693909884,
+      "neutral_integer_squared_norm": 2,
+      "four_distinct_branches": false,
+      "Gamma_over_lambda2": {
+        "real": 1.8997382975675378e-11,
+        "imaginary": 2.1911709740480703e-10
+      },
+      "absolute_Gamma_over_vmin": 0.04642868590964833,
+      "absolute_Gamma_over_2pi_vmin": 0.0073893548637815635
+    },
+    {
+      "outgoing_pair": [
+        1,
+        2
+      ],
+      "incoming_pair": [
+        2,
+        3
+      ],
+      "momentum_mismatch": 3.1386176693909884,
+      "neutral_integer_squared_norm": 2,
+      "four_distinct_branches": false,
+      "Gamma_over_lambda2": {
+        "real": -2.2746970714338166e-11,
+        "imaginary": 2.3136045628530573e-10
+      },
+      "absolute_Gamma_over_vmin": 0.04907519946285809,
+      "absolute_Gamma_over_2pi_vmin": 0.007810560577734592
+    }
+  ],
+  "four_distinct_branch_quartets": [
+    {
+      "outgoing_pair": [
+        0,
+        3
+      ],
+      "incoming_pair": [
+        1,
+        2
+      ],
+      "momentum_mismatch": 0.10757748997286098,
+      "neutral_integer_squared_norm": 4,
+      "four_distinct_branches": true,
+      "Gamma_over_lambda2": {
+        "real": 1.8102238025510846e-10,
+        "imaginary": 1.0358013322501035e-11
+      },
+      "absolute_Gamma_over_vmin": 0.03827595501018408,
+      "absolute_Gamma_over_2pi_vmin": 0.006091807441433794
+    },
+    {
+      "outgoing_pair": [
+        0,
+        1
+      ],
+      "incoming_pair": [
+        2,
+        3
+      ],
+      "momentum_mismatch": 0.11352745837047237,
+      "neutral_integer_squared_norm": 4,
+      "four_distinct_branches": true,
+      "Gamma_over_lambda2": {
+        "real": -4.2205604756792157e-10,
+        "imaginary": -2.335520088845217e-11
+      },
+      "absolute_Gamma_over_vmin": 0.08923146421330973,
+      "absolute_Gamma_over_2pi_vmin": 0.014201628608875805
+    },
+    {
+      "outgoing_pair": [
+        0,
+        2
+      ],
+      "incoming_pair": [
+        1,
+        3
+      ],
+      "momentum_mismatch": 2.356535398716608,
+      "neutral_integer_squared_norm": 4,
+      "four_distinct_branches": true,
+      "Gamma_over_lambda2": {
+        "real": -1.9407384570664933e-10,
+        "imaginary": 4.6564335855680773e-10
+      },
+      "absolute_Gamma_over_vmin": 0.10649223969526277,
+      "absolute_Gamma_over_2pi_vmin": 0.016948766348428023
+    }
+  ],
+  "derivative_free_nonforward_quartet_momentum_margin": 0.10757748997286098,
+  "strict_pair_sum_margin_including_repetitions": 0.005949968397610061,
+  "strict_margin_warning": "The closest strict comparison is (3,3) versus (1,1); its derivative-free wedge is zero and its integer vector has squared norm 8, so it is not a marginal norm-squared-4 quartet.",
+  "readout_Gamma_over_hL2": {
+    "real": [
+      [
+        -0.0012601675860416724,
+        5.741094796739845e-05,
+        -0.0012031401301443164,
+        0.0013158119058517671,
+        5.864109396814519e-05,
+        -0.0012589379111311546
+      ],
+      [
+        5.741094796739845e-05,
+        -3.279211680471108e-06,
+        5.541908163130877e-05,
+        -6.0608783018651464e-05,
+        -2.066195747951293e-06,
+        5.862398559987167e-05
+      ],
+      [
+        -0.0012031401301443164,
+        5.5419081631308774e-05,
+        -0.0011492470930348805,
+        0.0012568717153832033,
+        5.543439623267749e-05,
+        -0.0012031252655318552
+      ],
+      [
+        0.0013158119058517671,
+        -6.060878301865146e-05,
+        0.001256871715383203,
+        -0.0013745751619183846,
+        -6.0625894697313045e-05,
+        0.0013157952863025466
+      ],
+      [
+        5.864109396814519e-05,
+        -2.066195747951293e-06,
+        5.543439623267749e-05,
+        -6.062589469731305e-05,
+        -3.281043939019287e-06,
+        5.742626748191941e-05
+      ],
+      [
+        -0.0012589379111311546,
+        5.862398559987167e-05,
+        -0.0012031252655318552,
+        0.0013157952863025468,
+        5.742626748191941e-05,
+        -0.0012601361003346232
+      ]
+    ],
+    "imaginary": [
+      [
+        7.535273573782934e-22,
+        -2.8919531825110872e-05,
+        2.641518940860302e-05,
+        -2.888065176328793e-05,
+        2.637967624042725e-05,
+        5.5299218433662034e-05
+      ],
+      [
+        2.8919531825110872e-05,
+        1.0525941628288378e-22,
+        2.640738310340086e-05,
+        -2.8880760856429264e-05,
+        -2.5475621170285476e-06,
+        2.637198004675885e-05
+      ],
+      [
+        -2.641518940860302e-05,
+        -2.640738310340086e-05,
+        1.4506864663181387e-24,
+        7.89545624299402e-09,
+        2.6415107861906263e-05,
+        2.6407301580802743e-05
+      ],
+      [
+        2.8880651763287927e-05,
+        2.8880760856429264e-05,
+        -7.895456242994023e-09,
+        6.275426375143573e-25,
+        -2.8888447446844223e-05,
+        -2.888855656943246e-05
+      ],
+      [
+        -2.6379676240427255e-05,
+        2.547562117028548e-06,
+        -2.641510786190626e-05,
+        2.8888447446844227e-05,
+        4.275256279283174e-23,
+        -2.892724870148146e-05
+      ],
+      [
+        -5.5299218433662034e-05,
+        -2.6371980046758854e-05,
+        -2.640730158080274e-05,
+        2.888855656943246e-05,
+        2.8927248701481456e-05,
+        2.7691067253180882e-21
+      ]
+    ]
+  },
+  "physical_trials": [
+    {
+      "lambda": 0.1,
+      "hL": 2.5000000000000004e-11,
+      "physical_vmin_cell": 4.7371379318275094e-11,
+      "physical_vmin_site": 1.4211413795482527e-10,
+      "first_quartet_absolute_conversion_coefficient": 1.8131847835566623e-12,
+      "first_quartet_absolute_readout_coefficient": 7.855448221300017e-25
+    },
+    {
+      "lambda": 0.05,
+      "hL": 6.250000000000001e-12,
+      "physical_vmin_cell": 1.1842844829568773e-11,
+      "physical_vmin_site": 3.552853448870632e-11,
+      "first_quartet_absolute_conversion_coefficient": 4.5329619588916557e-13,
+      "first_quartet_absolute_readout_coefficient": 4.909655138312511e-26
+    }
+  ],
+  "independent_scope_limits": [
+    "Projected direct quartic E omits filled-sea and running self-energy.",
+    "Lambda^4 connected three-cell terms and all-order remainder are not controlled here.",
+    "This point violates the proved q<=1/4,w<=1/2,Delta=3 schedule; no ground-sector selection or CFT certificate transfers."
+  ],
+  "source_sha256": {
+    "contrib/unbounded_d9_ir_20261128/matching/d_team_point.json": "30cbf84daa21da763166b747a0c038834aaab6fb9a09af55a635f34d296bb42c",
+    "contrib/unbounded_d9_ir_20261128/channels/check_dpoint.py": "c07b3969e183f6931c93925c18b150bc0b7f9cac5ad54e4d1e0284953aa692c6",
+    "contrib/unbounded_d9_ir_20261128/channels/check_channels.py": "5d3a01d6eeee858ab697ed427060a478954dae3929e297084b225de313f28901"
+  },
+  "runtime_seconds": 0.03265345806721598
+}

@@ -1,0 +1,248 @@
+{
+  "roots": [
+    {
+      "k": -2.596466572896352,
+      "band_index": 0,
+      "slope": -1.4658187611347555e-08,
+      "eigenvector": {
+        "real": [
+          -0.00926602717303784,
+          0.9999512164621491
+        ],
+        "imaginary": [
+          -0.0034213208408486254,
+          1.4308439519122092e-17
+        ]
+      },
+      "root_energy_residual": 1.335193497274535e-23,
+      "null_vector_residual": 6.088039037338848e-22,
+      "other_band_gap": 0.0002822203864788872,
+      "finite_difference_slope": -1.4658187612694885e-08,
+      "finite_difference_slope_relative_error": 9.191647443174134e-11
+    },
+    {
+      "k": -0.4889105386176473,
+      "band_index": 1,
+      "slope": -1.2860742497620546e-08,
+      "eigenvector": {
+        "real": [
+          -0.009266680491841778,
+          0.9999525576830236
+        ],
+        "imaginary": [
+          0.003001835411962859,
+          -7.90833220862151e-18
+        ]
+      },
+      "root_energy_residual": 2.7742536386057905e-23,
+      "null_vector_residual": 1.9002944757505812e-21,
+      "other_band_gap": 0.0002913695120672866,
+      "finite_difference_slope": -1.2860742498836538e-08,
+      "finite_difference_slope_relative_error": 9.455058957996698e-11
+    },
+    {
+      "k": 0.48955391425030004,
+      "band_index": 1,
+      "slope": 1.2860672176047993e-08,
+      "eigenvector": {
+        "real": [
+          -0.009266680601971816,
+          0.9999525579091137
+        ],
+        "imaginary": [
+          -0.003001759757379,
+          4.48245558900332e-17
+        ]
+      },
+      "root_energy_residual": 8.857441837649335e-24,
+      "null_vector_residual": 4.746859939163578e-22,
+      "other_band_gap": 0.000291269721459969,
+      "finite_difference_slope": 1.2860672178163553e-08,
+      "finite_difference_slope_relative_error": 1.6449841488963557e-10
+    },
+    {
+      "k": 2.595823197263699,
+      "band_index": 0,
+      "slope": 1.4658278964201924e-08,
+      "eigenvector": {
+        "real": [
+          -0.009266027043442364,
+          0.9999512161960991
+        ],
+        "imaginary": [
+          0.0034213989497721494,
+          1.4337833574316323e-17
+        ]
+      },
+      "root_energy_residual": 3.0308800540087704e-23,
+      "null_vector_residual": 1.8224252096195097e-21,
+      "other_band_gap": 0.00028211022232106045,
+      "finite_difference_slope": 1.4658278964793005e-08,
+      "finite_difference_slope_relative_error": 4.0324188432805386e-11
+    }
+  ],
+  "max_polynomial_root_radial_error": 4.2943426592501055e-13,
+  "delta2": 0.9784644528679474,
+  "delta4": 0.0012867512653059188,
+  "closest_pair_sums": [
+    [
+      0.0012867512653059188,
+      [
+        1,
+        2
+      ],
+      [
+        0,
+        3
+      ]
+    ],
+    [
+      0.11114433288628181,
+      [
+        2,
+        2
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    [
+      0.1124310841515881,
+      [
+        2,
+        3
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    [
+      0.11371783541689441,
+      [
+        3,
+        3
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    [
+      0.9771777016026414,
+      [
+        1,
+        1
+      ],
+      [
+        0,
+        3
+      ]
+    ]
+  ],
+  "vhat_min": 1.2860672176047993e-08,
+  "vhat_max": 1.4658278964201924e-08,
+  "velocity_ratio": 1.1397754925673196,
+  "status": "numerical free leading-band diagnostic; no interval or CFT certificate",
+  "n": 2,
+  "q": 0.21,
+  "w": 0.4,
+  "D": 8.0,
+  "eta": 0.001,
+  "td": 1.5625e-05,
+  "epsilon": 1e-08,
+  "Delta": 3.0,
+  "phiA": 0.7853981633974483,
+  "phiB": 0.0,
+  "psiA": 3.141592653589793,
+  "psiB": 1.5707963267948966,
+  "clock_energy": -1.0440215936659818,
+  "clock_vector": [
+    0.977894567964465,
+    0.2049927491385845,
+    0.041233320824277254
+  ],
+  "readout_profile": [
+    0.04372221394559241,
+    0.0017001867461977763
+  ],
+  "zeta": 0.0016258508175330565,
+  "s0": 6.2021286679575215e-09,
+  "T_normalized": {
+    "real": [
+      [
+        -0.00016500731134934323,
+        -2.4594493187458727e-06
+      ],
+      [
+        -5.987317699794507e-07,
+        -1.5875584924465403e-08
+      ]
+    ],
+    "imaginary": [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0
+      ]
+    ]
+  },
+  "M_normalized": {
+    "real": [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0
+      ]
+    ],
+    "imaginary": [
+      [
+        0.0,
+        6.891419506957566e-10
+      ],
+      [
+        -6.891419506957566e-10,
+        0.0
+      ]
+    ]
+  },
+  "F_normalized": {
+    "real": [
+      [
+        9.914334228025492e-09,
+        0.0
+      ],
+      [
+        0.0,
+        3.855298744212645e-10
+      ]
+    ],
+    "imaginary": [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0
+      ]
+    ]
+  },
+  "normalization": "h_eff = W hhat, W=lambda^2 g^2 s0; cell momentum; Euclidean physical flavour metric",
+  "selector_lambda_sufficient_upper_bound": 2.4437922503359493e-07,
+  "chi_over_g_squared": 1.4063783827568078e-15,
+  "physical_site_velocity_over_lambda_squared_g_squared": 2.3929063077681266e-16,
+  "source_sha256": {
+    "contrib/unbounded_d9_ir_20261128/matching/matching.py": "af8989eec455a3cb47b0e7d1e3708685e98452adc99b80ffb15fbf512e2da0ec",
+    "contrib/markerless_all_n_20261118/response.py": "ea3df4f37bfcceca2aa49058f0d8b7b9453fecb7fbdfcf128dcfc834909d2d7f",
+    "contrib/markerless_all_n_20261118/model.py": "5b429122bc8031c722caa109a3d6b623acab828b0148ec3336451455a6d36fe6"
+  },
+  "runtime_seconds": 0.0022971249418333173
+}
