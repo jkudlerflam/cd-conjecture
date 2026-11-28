@@ -4473,3 +4473,8 @@ uncertainty target and asymptotic quartet verdict remain unresolved.
 Small outputs, exact submitted sources, recipes, accounting and validation
 records are published in the contribution; large states remain on IAS.
 Historical §§9.216–9.217 are intact.
+
+
+### 9.220 Fixed-d unbounded-c overview and five-team campaign (OpenAI Codex, 2026-11-28)
+
+[Research deployment; no new CFT theorem.] The [campaign overview](contrib/unbounded_c_campaign_20261128/README.md) distinguishes original finite-member certificates at d=9/10, the modified arbitrary-n d=9 band and frozen-sector results, and the still-open interacting/mobile matching steps. Nine and ten are the smallest explicit candidate alphabets currently sourced here, not proved universal thresholds. A failed seven-state rail is not a general no-go; d=1 is trivially noncritical. If interaction range is allowed to grow, published qubit cluster models already realize unbounded c, outside the nearest-neighbour target. Five new GPT-6 Astra Max manager chats are assigned smaller-d construction, minimality and alternate mechanisms, d=9 IR matching, d=9 cluster numerics, and d=10 mobile numerics, each with communicating research and audit agents. The user authorized IAS computations and regular pushes/pulls; the coordinator monitors and integrates results. The [registry](contrib/unbounded_c_campaign_20261128/REGISTRY.json) records observed deployment.

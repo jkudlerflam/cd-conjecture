@@ -2,6 +2,18 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-11-28: five teams for fixed-d unbounded central charge
+
+The [new campaign](contrib/unbounded_c_campaign_20261128/README.md) reviews
+the d=9 frozen and d=10 mobile candidates and deploys five manager chats:
+smaller alphabets, scoped minimality arguments, modified-d=9 infrared
+matching, d=9 numerical validation, and original-d=10 mobile response.
+Each manager is assigned two researchers and an independent audit agent;
+IAS pilots and regular GitHub synchronization are authorized. The
+[registry](contrib/unbounded_c_campaign_20261128/REGISTRY.json) records
+the chats. This is a deployment and overview, not a minimality theorem
+or an established microscopic unbounded-c result.
+
 ## 2026-11-25: quartet estimator calibration and IAS pilot
 
 [Numerical.] The [quartet study](contrib/quartet_typhon_20261125/README.md)
