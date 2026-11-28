@@ -87,3 +87,12 @@ then checked Python syntax and local links. RUNS.md and verification.json
 record versions, hashes, convergence limits and process times. Only owned
 files will be committed under the shared atomic Git lock. Global IR
 matching remains open.
+
+The complete audited checkpoint was committed and pushed as `9afdb030`
+(`Bound d9 readout distortion and audit physical interaction channels`).
+The shared checkout contained other teams' active edits, so the routine
+pull with rebase was blocked by those edits. Under the owned atomic lock
+the manager fetched, verified origin/main was an ancestor, pushed without
+rewriting history, and verified HEAD versus origin/main as 0 ahead/0 behind.
+No foreign edit was staged, stashed, discarded or committed. All Team C
+files were clean after the push; no Team C numerical job remains active.
