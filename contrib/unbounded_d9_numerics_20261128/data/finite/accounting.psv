@@ -1,0 +1,2 @@
+JobIDRaw|JobName|State|ExitCode|Elapsed|AllocCPUS|ReqMem|Timelimit|NodeList|Partition|Account|QOS|Submit|Start|End
+17797333|cd-uc28-d-finite-audit-v2-20261128t2351|COMPLETED|0:0|00:00:10|1|2G|00:05:00|typhon-node26|typhon|physics|short|2026-11-28T18:50:28|2026-11-28T18:50:29|2026-11-28T18:50:39

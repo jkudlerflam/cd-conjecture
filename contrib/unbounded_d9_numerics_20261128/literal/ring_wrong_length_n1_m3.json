@@ -1,0 +1,28 @@
+{
+  "family_n": 2,
+  "n": 1,
+  "cells": 3,
+  "periodic": true,
+  "params": {
+    "q": 0.5,
+    "w": 0.8,
+    "D": 1.0,
+    "Delta": 0.5,
+    "g": 0.1,
+    "td": 0.01,
+    "phiA": 0.7853981633974483,
+    "phiB": 0.0,
+    "psiA": 3.141592653589793,
+    "psiB": 1.5707963267948966
+  },
+  "chi": 2.5e-9,
+  "lambdas": [0.1, 0.05],
+  "dense_max": 1600,
+  "tol": 2e-13,
+  "energy_comparison": {
+    "fixed_physical_length": 6,
+    "nu_head_convention": "nu_head=0 inside solver; add cells*nu_n2 externally using family n=2, q=0.5",
+    "physical_energy_formula": "E_solver + cells*clock_energy(n,q) + cells*nu_head_family_n2",
+    "qualification": "A single exact wrong-length competitor at identical microscopic coefficients; not full sector selection"
+  }
+}

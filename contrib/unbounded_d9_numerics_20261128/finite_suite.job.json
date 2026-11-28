@@ -1,0 +1,16 @@
+{
+  "files": [
+    "contrib/unbounded_d9_numerics_20261128/finite_suite.py",
+    "contrib/unbounded_d9_numerics_20261128/literal/finite_cluster.py",
+    "contrib/unbounded_d9_numerics_20261128/literal/two_cell.json",
+    "contrib/unbounded_d9_numerics_20261128/literal/ring_two_cell.json",
+    "contrib/unbounded_d9_numerics_20261128/literal/ring_wrong_length_n1_m3.json",
+    "contrib/unbounded_d9_numerics_20261128/auditor/independent_audit.py",
+    "contrib/unbounded_d9_numerics_20261128/auditor/ring_parameters.json",
+    "contrib/unbounded_d9_numerics_20261128/auditor/wrong_length_parameters.json",
+    "contrib/markerless_uniform_matching_20261118/cluster.py",
+    "contrib/markerless_all_n_20261118/model.py"
+  ],
+  "command": ["python", "contrib/unbounded_d9_numerics_20261128/finite_suite.py", "--output-dir", "../results"],
+  "seed": {"note": "M2 charge blocks use deterministic dense eigensolvers; no random draws"}
+}

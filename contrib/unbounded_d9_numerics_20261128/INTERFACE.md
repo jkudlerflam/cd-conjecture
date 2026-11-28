@@ -41,3 +41,21 @@ The manager is reproducing published literal coefficients and n=1 finite
 spectra first. Workers independently assemble n=2 finite-lambda spectra and
 audit local rules. A several-cell run will use identical couplings across
 sizes and retain exact symmetries, not truncate charged-head sectors.
+
+## Audited finite result (23:53 UTC)
+
+IAS job 17797333 completed 0:0 in 10 seconds; independent ring spectra
+agree to 2.67e-15, full K2/K4 to 1.22e-17. Raw matrices are in
+`data/finite/`. At the resolvable point, M2 oriented-port cross K2 has
+vacuum-subtracted norm 1.9735769e-4: about 1200 times the local hopping
+scale. Therefore M2 is a finite-winding diagnostic, not bulk-mode evidence.
+Same-L6 wrong n1/M3 even sector lies .0704940/.0718208 above n2/M2 at
+lambda .1/.05 with identical couplings and restored common nu=1.2123886082.
+Neither statement is a thermodynamic selector. Odd sectors next.
+
+Independent old-point root audit confirms zero unit-circle roots (radii
+.218081,.279846,3.573395,4.585452). New exact-in-g, order-lambda² local
+Fock coefficients are submitted at 60 and 80 decimal digits for both
+our resolvable point and Team C's D8 point. Tiny higher-degree terms will
+be subtracted before conversion to float. A literal n2/M3 comparison is
+prepared, contingent on those checks.

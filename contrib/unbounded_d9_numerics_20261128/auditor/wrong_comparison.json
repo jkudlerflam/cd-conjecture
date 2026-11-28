@@ -1,0 +1,36 @@
+{
+  "author": "contrib/unbounded_d9_numerics_20261128/data/finite/wrong_author.json",
+  "independent": "contrib/unbounded_d9_numerics_20261128/data/finite/wrong_audit.json",
+  "hashes": {
+    "contrib/unbounded_d9_numerics_20261128/data/finite/wrong_author.json": "f929e9431d8f3c2e5b2a3ff4b308831acdc143bb1f2d0403fa18738c83a1d7b9",
+    "contrib/unbounded_d9_numerics_20261128/data/finite/wrong_audit.json": "9c7462385849c211d4934b03b8ae5963b935f90e0d457cae188ee71e59e55e0e"
+  },
+  "rows": [
+    {
+      "lam": 0.1,
+      "full_band_eigenvalue_max_error": 1.908195823574488e-15,
+      "exact_polar_comparison": {
+        "max_entry": 2.2035324953718115e-15,
+        "frobenius_upper_bound": 5.205335748581045e-15
+      },
+      "author_residual": 6.010391745034493e-15,
+      "independent_residual": 7.001775317519071e-15,
+      "independent_excluded_band_gap": 1.0104927612295334,
+      "bandwidth": 1.6835535575614874e-07,
+      "scalar_shifted_energy": -0.002015576420046028
+    },
+    {
+      "lam": 0.05,
+      "full_band_eigenvalue_max_error": 3.01126311386124e-15,
+      "exact_polar_comparison": {
+        "max_entry": 2.6186735072127858e-15,
+        "frobenius_upper_bound": 5.840377002328766e-15
+      },
+      "author_residual": 4.995627596380816e-15,
+      "independent_residual": 4.7638194111505184e-15,
+      "independent_excluded_band_gap": 1.0091496823060095,
+      "bandwidth": 4.219270397095524e-08,
+      "scalar_shifted_energy": -0.0005033434116338093
+    }
+  ]
+}

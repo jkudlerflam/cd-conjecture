@@ -1,0 +1,217 @@
+{
+  "baseline": {
+    "parameters": {
+      "n": 2,
+      "q": 0.21,
+      "w": 0.4,
+      "D": 2.0,
+      "Delta": 3.0,
+      "g": 0.13,
+      "td": 0.08,
+      "chi": 0.0
+    },
+    "chi": 0.0,
+    "clock_energy": -1.0440215936659818,
+    "zeta": 0.0016258508175330565,
+    "gamma": [
+      0.04372221394559241,
+      0.0017001867461977763
+    ],
+    "roots": [],
+    "root_count": 0,
+    "polynomial_radii": [
+      4.5854516071090865,
+      0.21808102792965575,
+      0.2798458842194762,
+      3.5733954165134305
+    ],
+    "hopping_spectral_norm_per_lambda_squared": 4.833691648082458e-13,
+    "min_abs_slope_per_lambda_squared": null,
+    "delta4": null,
+    "scope": "leading lambda^2 g^2 physical quadratic symbol only; no finite-g or sector conclusion"
+  },
+  "resolvable": {
+    "parameters": {
+      "n": 2,
+      "q": 0.5,
+      "w": 0.8,
+      "D": 1.0,
+      "Delta": 0.5,
+      "g": 0.1,
+      "td": 0.01,
+      "chi": 2.5e-09
+    },
+    "chi": 2.5e-09,
+    "clock_energy": -1.2405971520460075,
+    "zeta": 0.02335001143508149,
+    "gamma": [
+      0.21207687599194455,
+      0.029634885337928945
+    ],
+    "roots": [
+      {
+        "k": -2.5724603381267492,
+        "slope_per_lambda_squared": -4.921487193306663e-09,
+        "null_residual": 8.6854902518573e-24,
+        "eigenvector": {
+          "real": [
+            -0.3188913169620444,
+            0.9255517628966048
+          ],
+          "imaginary": [
+            0.0,
+            -0.2041133561656367
+          ]
+        }
+      },
+      {
+        "k": -0.5174933260919581,
+        "slope_per_lambda_squared": -4.413582796175007e-09,
+        "null_residual": 2.061246260448793e-23,
+        "eigenvector": {
+          "real": [
+            -0.3187507227529089,
+            0.9299294453376176
+          ],
+          "imaginary": [
+            0.0,
+            0.1833826694062689
+          ]
+        }
+      },
+      {
+        "k": 0.5708524266896877,
+        "slope_per_lambda_squared": 4.41152717454693e-09,
+        "null_residual": 2.0277765785528853e-23,
+        "eigenvector": {
+          "real": [
+            -0.31874844075039616,
+            0.9300005174718879
+          ],
+          "imaginary": [
+            0.0,
+            -0.1830258698141102
+          ]
+        }
+      },
+      {
+        "k": 2.519101237529019,
+        "slope_per_lambda_squared": 4.924045669458347e-09,
+        "null_residual": 1.338358439105852e-23,
+        "eigenvector": {
+          "real": [
+            -0.31889393601112903,
+            0.9254702335779527
+          ],
+          "imaginary": [
+            0.0,
+            0.2044786158416077
+          ]
+        }
+      }
+    ],
+    "root_count": 4,
+    "polynomial_radii": [
+      1.000000000000001,
+      1.0000000000000007,
+      1.0000000000000024,
+      1.0000000000000022
+    ],
+    "hopping_spectral_norm_per_lambda_squared": 1.660010452146591e-07,
+    "min_abs_slope_per_lambda_squared": 4.41152717454693e-09,
+    "delta4": 0.003440222453287234,
+    "scope": "leading lambda^2 g^2 physical quadratic symbol only; no finite-g or sector conclusion"
+  },
+  "team_c": {
+    "parameters": {
+      "n": 2,
+      "q": 0.21,
+      "w": 0.4,
+      "D": 8.0,
+      "Delta": 3.0,
+      "g": 0.13,
+      "td": 1.5625e-05,
+      "epsilon": 1e-08
+    },
+    "chi": 2.3767794668590057e-17,
+    "clock_energy": -1.0440215936659818,
+    "zeta": 0.0016258508175330565,
+    "gamma": [
+      0.04372221394559241,
+      0.0017001867461977763
+    ],
+    "roots": [
+      {
+        "k": -2.596466572896257,
+        "slope_per_lambda_squared": -1.5364122187187215e-18,
+        "null_residual": 1.5071896521908572e-31,
+        "eigenvector": {
+          "real": [
+            -0.009877484288395797,
+            0.938050101920774
+          ],
+          "imaginary": [
+            0.0,
+            -0.3463588335679598
+          ]
+        }
+      },
+      {
+        "k": -0.48891053861765266,
+        "slope_per_lambda_squared": -1.3480112575335504e-18,
+        "null_residual": 5.559066183189717e-32,
+        "eigenvector": {
+          "real": [
+            -0.009740758860499287,
+            0.9512853148048878
+          ],
+          "imaginary": [
+            0.0,
+            0.3081580235096706
+          ]
+        }
+      },
+      {
+        "k": 0.48955391425017863,
+        "slope_per_lambda_squared": 1.348003886708985e-18,
+        "null_residual": 1.9745386501373367e-31,
+        "eigenvector": {
+          "real": [
+            -0.009740735650862076,
+            0.9512875929908232
+          ],
+          "imaginary": [
+            0.0,
+            -0.3081509913836172
+          ]
+        }
+      },
+      {
+        "k": 2.5958231972634698,
+        "slope_per_lambda_squared": 1.5364217939576405e-18,
+        "null_residual": 3.545343294555812e-31,
+        "eigenvector": {
+          "real": [
+            -0.009877511222130774,
+            0.9380475307015007
+          ],
+          "imaginary": [
+            0.0,
+            0.346365796401541
+          ]
+        }
+      }
+    ],
+    "root_count": 4,
+    "polynomial_radii": [
+      1.0000000000003357,
+      0.9999999999997338,
+      1.0000000000005203,
+      0.9999999999995505
+    ],
+    "hopping_spectral_norm_per_lambda_squared": 1.729743712737975e-14,
+    "min_abs_slope_per_lambda_squared": 1.348003886708985e-18,
+    "delta4": 0.0012867512653134128,
+    "scope": "leading lambda^2 g^2 physical quadratic symbol only; no finite-g or sector conclusion"
+  }
+}

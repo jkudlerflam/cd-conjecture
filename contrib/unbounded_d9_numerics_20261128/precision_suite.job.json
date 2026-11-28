@@ -1,0 +1,13 @@
+{
+  "files": [
+    "contrib/unbounded_d9_numerics_20261128/precision_suite.py",
+    "contrib/unbounded_d9_numerics_20261128/solver/port2_mp.py",
+    "contrib/unbounded_d9_numerics_20261128/solver/effective_chain.py",
+    "contrib/unbounded_d9_numerics_20261128/auditor/independent_audit.py",
+    "contrib/unbounded_d9_numerics_20261128/auditor/competitor_grounds.py",
+    "contrib/markerless_uniform_matching_20261118/cluster.py",
+    "contrib/markerless_all_n_20261118/model.py"
+  ],
+  "command": ["python", "contrib/unbounded_d9_numerics_20261128/precision_suite.py", "--output-dir", "../results"],
+  "seed": null
+}

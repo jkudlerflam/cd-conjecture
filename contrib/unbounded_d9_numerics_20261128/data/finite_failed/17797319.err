@@ -1,0 +1,31 @@
+Traceback (most recent call last):
+  File "/home/pace/cd-conjecture/runs/uc28-d-finite-audit-20261128t2349/src/contrib/unbounded_d9_numerics_20261128/literal/finite_cluster.py", line 313, in <module>
+    main()
+    ~~~~^^
+  File "/home/pace/cd-conjecture/runs/uc28-d-finite-audit-20261128t2349/src/contrib/unbounded_d9_numerics_20261128/literal/finite_cluster.py", line 307, in main
+    args.output.write_text(json.dumps(out, indent=2)+'\n')
+                           ~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "/opt/sns/anaconda3/2025.06/lib/python3.13/json/__init__.py", line 238, in dumps
+    **kw).encode(obj)
+          ~~~~~~^^^^^
+  File "/opt/sns/anaconda3/2025.06/lib/python3.13/json/encoder.py", line 200, in encode
+    chunks = self.iterencode(o, _one_shot=True)
+  File "/opt/sns/anaconda3/2025.06/lib/python3.13/json/encoder.py", line 261, in iterencode
+    return _iterencode(o, 0)
+  File "/opt/sns/anaconda3/2025.06/lib/python3.13/json/encoder.py", line 180, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+                    f'is not JSON serializable')
+TypeError: Object of type bool is not JSON serializable
+Traceback (most recent call last):
+  File "/home/pace/cd-conjecture/runs/uc28-d-finite-audit-20261128t2349/src/contrib/unbounded_d9_numerics_20261128/finite_suite.py", line 75, in <module>
+    main()
+    ~~~~^^
+  File "/home/pace/cd-conjecture/runs/uc28-d-finite-audit-20261128t2349/src/contrib/unbounded_d9_numerics_20261128/finite_suite.py", line 39, in main
+    subprocess.run([sys.executable, *command, '--output',
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                    str(args.output_dir/(name+'.json'))], check=True)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/sns/anaconda3/2025.06/lib/python3.13/subprocess.py", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['/home/pace/cd-conjecture/envs/numerics-v1/bin/python', 'contrib/unbounded_d9_numerics_20261128/literal/finite_cluster.py', '--config', 'contrib/unbounded_d9_numerics_20261128/literal/two_cell.json', '--output', '../results/open_author.json']' returned non-zero exit status 1.

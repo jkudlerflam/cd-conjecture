@@ -1,0 +1,47 @@
+{
+  "run": "uc28-d-finite-audit-20261128t2349",
+  "host": "ias-cluster",
+  "remote_dir": "~/cd-conjecture/runs/uc28-d-finite-audit-20261128t2349",
+  "git_head": "cb38891e058bc75a4b1ef04d909caf63cee8bffe",
+  "git_status_selected": [
+    "?? contrib/unbounded_d9_numerics_20261128/auditor/independent_audit.py",
+    "?? contrib/unbounded_d9_numerics_20261128/auditor/ring_parameters.json",
+    "?? contrib/unbounded_d9_numerics_20261128/finite_suite.job.json",
+    "?? contrib/unbounded_d9_numerics_20261128/finite_suite.py",
+    "?? contrib/unbounded_d9_numerics_20261128/literal/finite_cluster.py",
+    "?? contrib/unbounded_d9_numerics_20261128/literal/ring_two_cell.json",
+    "?? contrib/unbounded_d9_numerics_20261128/literal/two_cell.json"
+  ],
+  "recipe": "contrib/unbounded_d9_numerics_20261128/finite_suite.job.json",
+  "files": [
+    "contrib/markerless_all_n_20261118/model.py",
+    "contrib/markerless_uniform_matching_20261118/cluster.py",
+    "contrib/unbounded_d9_numerics_20261128/auditor/independent_audit.py",
+    "contrib/unbounded_d9_numerics_20261128/auditor/ring_parameters.json",
+    "contrib/unbounded_d9_numerics_20261128/finite_suite.job.json",
+    "contrib/unbounded_d9_numerics_20261128/finite_suite.py",
+    "contrib/unbounded_d9_numerics_20261128/literal/finite_cluster.py",
+    "contrib/unbounded_d9_numerics_20261128/literal/ring_two_cell.json",
+    "contrib/unbounded_d9_numerics_20261128/literal/two_cell.json"
+  ],
+  "command": [
+    "python",
+    "contrib/unbounded_d9_numerics_20261128/finite_suite.py",
+    "--output-dir",
+    "../results"
+  ],
+  "cwd": "src",
+  "seed": {
+    "note": "M2 charge blocks use deterministic dense eigensolvers; no random draws"
+  },
+  "resources": {
+    "account": "physics",
+    "partition": "typhon",
+    "nodes": 1,
+    "ntasks": 1,
+    "cpus-per-task": 1,
+    "mem": "2G",
+    "time": "00:05:00",
+    "qos": "short"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "author": "contrib/unbounded_d9_numerics_20261128/data/finite/open_author.json",
+  "independent": "contrib/unbounded_d9_numerics_20261128/data/finite/open_audit.json",
+  "hashes": {
+    "contrib/unbounded_d9_numerics_20261128/data/finite/open_author.json": "ea96ab1efa4f3bd59c68a5880c87dd39eb585634dc5349c97b22b814a342fb02",
+    "contrib/unbounded_d9_numerics_20261128/data/finite/open_audit.json": "de7df0db65f1d36d164d0d80c7b706c2742218fbf9f5fd991332dc1328f561db"
+  },
+  "rows": [
+    {
+      "lam": 0.12,
+      "full_band_eigenvalue_max_error": 4.303632103463961e-15,
+      "exact_polar_comparison": {
+        "max_entry": 4.303577893440694e-15,
+        "frobenius_upper_bound": 9.543444826491648e-15
+      },
+      "author_residual": 1.4515118135473014e-14,
+      "independent_residual": 1.362259013481736e-14,
+      "independent_excluded_band_gap": 0.857394484751175,
+      "bandwidth": 0.0002608682262395435,
+      "scalar_shifted_energy": -4.751104125250875e-06
+    },
+    {
+      "lam": 0.06,
+      "full_band_eigenvalue_max_error": 5.8012405643181886e-15,
+      "exact_polar_comparison": {
+        "max_entry": 5.8012100711320874e-15,
+        "frobenius_upper_bound": 1.189017055884411e-14
+      },
+      "author_residual": 1.2294147536698887e-14,
+      "independent_residual": 1.2067591659940241e-14,
+      "independent_excluded_band_gap": 0.8588486261788446,
+      "bandwidth": 6.536033485944704e-05,
+      "scalar_shifted_energy": -1.185256947314022e-06
+    },
+    {
+      "lam": 0.03,
+      "full_band_eigenvalue_max_error": 9.853161580912484e-15,
+      "exact_polar_comparison": {
+        "max_entry": 9.853212402889319e-15,
+        "frobenius_upper_bound": 1.4163635572640336e-14
+      },
+      "author_residual": 1.055236231232833e-14,
+      "independent_residual": 1.2104199644173765e-14,
+      "independent_excluded_band_gap": 0.8592113395279312,
+      "bandwidth": 1.6349067201637706e-05,
+      "scalar_shifted_energy": -2.9615721077133374e-07
+    }
+  ],
+  "K2": {
+    "max_entry": 1.0408376148840475e-17,
+    "frobenius_upper_bound": 1.6551430985327642e-17
+  },
+  "K4": {
+    "max_entry": 1.7347267088251136e-18,
+    "frobenius_upper_bound": 2.5588939306682875e-18
+  }
+}

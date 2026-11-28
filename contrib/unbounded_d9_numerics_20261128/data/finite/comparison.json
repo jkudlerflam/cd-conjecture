@@ -1,0 +1,112 @@
+{
+  "open": {
+    "K2_operator_difference": 1.0408376148840473e-17,
+    "K4_operator_difference": 1.7347267088251136e-18,
+    "rows": [
+      {
+        "lam": 0.12,
+        "spectral_max_difference": 4.303632103463961e-15,
+        "full_Fock_polar_operator_difference": 4.303577893440694e-15,
+        "maximum_eigenpair_residual": 1.4515118135473014e-14,
+        "author_fourth_order_error": 2.567798076220321e-09,
+        "audit_fourth_order_error": 2.5677937724797976e-09
+      },
+      {
+        "lam": 0.06,
+        "spectral_max_difference": 5.8012405643181886e-15,
+        "full_Fock_polar_operator_difference": 6.4176338574043165e-15,
+        "maximum_eigenpair_residual": 1.2294147536698887e-14,
+        "author_fourth_order_error": 4.023431987695749e-11,
+        "audit_fourth_order_error": 4.022999864012125e-11
+      },
+      {
+        "lam": 0.03,
+        "spectral_max_difference": 9.853161580912484e-15,
+        "full_Fock_polar_operator_difference": 1.035740259386932e-14,
+        "maximum_eigenpair_residual": 1.2104199644173765e-14,
+        "author_fourth_order_error": 6.277406369779685e-13,
+        "audit_fourth_order_error": 6.296199150967238e-13
+      }
+    ]
+  },
+  "ring": {
+    "K2_operator_difference": 1.1429678753732544e-17,
+    "K4_operator_difference": 1.2172005369531493e-17,
+    "rows": [
+      {
+        "lam": 0.1,
+        "spectral_max_difference": 2.1392393065311488e-15,
+        "full_Fock_polar_operator_difference": 2.966356988824541e-15,
+        "maximum_eigenpair_residual": 5.891095349505639e-15,
+        "author_fourth_order_error": 3.105997106205662e-09,
+        "audit_fourth_order_error": 3.10599503316492e-09
+      },
+      {
+        "lam": 0.05,
+        "spectral_max_difference": 2.6690346981161905e-15,
+        "full_Fock_polar_operator_difference": 3.719620215971188e-15,
+        "maximum_eigenpair_residual": 6.456459169570204e-15,
+        "author_fourth_order_error": 4.842101512240193e-11,
+        "audit_fourth_order_error": 4.842154306309082e-11
+      }
+    ]
+  },
+  "wrong": {
+    "rows": [
+      {
+        "lam": 0.1,
+        "spectral_max_difference": 1.908195823574488e-15,
+        "full_Fock_polar_operator_difference": 3.2334017640475172e-15,
+        "maximum_eigenpair_residual": 7.001775317519071e-15,
+        "author_fourth_order_error": null,
+        "audit_fourth_order_error": 2.8775381807248478e-09
+      },
+      {
+        "lam": 0.05,
+        "spectral_max_difference": 3.01126311386124e-15,
+        "full_Fock_polar_operator_difference": 4.2515893230807174e-15,
+        "maximum_eigenpair_residual": 4.995627596380816e-15,
+        "author_fourth_order_error": null,
+        "audit_fourth_order_error": 4.480114473464206e-11
+      }
+    ]
+  },
+  "same_L6_competitor": [
+    {
+      "lam": 0.1,
+      "hL": 2.5000000000000004e-11,
+      "nu_head": 1.21238860818403,
+      "selected_M2_n2_energy": -0.05666410502926953,
+      "wrong_M3_n1_energy": 0.01382990457240173,
+      "wrong_minus_selected": 0.07049400960167126,
+      "scope": "Same physical L=6 and microscopic coefficients; one even-token wrong-length competitor, not all-sector selection."
+    },
+    {
+      "lam": 0.05,
+      "hL": 6.250000000000001e-12,
+      "nu_head": 1.21238860818403,
+      "selected_M2_n2_energy": -0.05647867062157873,
+      "wrong_M3_n1_energy": 0.015342137580813948,
+      "wrong_minus_selected": 0.07182080820239267,
+      "scope": "Same physical L=6 and microscopic coefficients; one even-token wrong-length competitor, not all-sector selection."
+    }
+  ],
+  "timing_seconds": {
+    "open_author": 2.27860451862216,
+    "ring_author": 0.9284101687371731,
+    "open_audit": 1.2399191744625568,
+    "ring_audit": 0.9785199724137783,
+    "wrong_author": 1.3264869414269924,
+    "wrong_audit": 1.4774786047637463
+  },
+  "runtime_seconds": 8.247056528925896,
+  "scope": "Independent literal finite-sector comparison; no CFT or ground-sector assertion.",
+  "output_sha256": {
+    "open_author.json": "ea96ab1efa4f3bd59c68a5880c87dd39eb585634dc5349c97b22b814a342fb02",
+    "ring_author.json": "2049e7d0c379136c65c1df759f01903ebca6fa372c377105d30022e9f8a5f48d",
+    "open_audit.json": "de7df0db65f1d36d164d0d80c7b706c2742218fbf9f5fd991332dc1328f561db",
+    "ring_audit.json": "94af2748bc1333b88bba9241c3168cbd75b5ba9d741f4cbcd0359afb63ed261d",
+    "wrong_author.json": "f929e9431d8f3c2e5b2a3ff4b308831acdc143bb1f2d0403fa18738c83a1d7b9",
+    "wrong_audit.json": "9c7462385849c211d4934b03b8ae5963b935f90e0d457cae188ee71e59e55e0e"
+  }
+}

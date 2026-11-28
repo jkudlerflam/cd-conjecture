@@ -1,0 +1,74 @@
+charge 0 dim 225 low 1 residual 8.087168812750545e-16 seconds 0.027585215866565704
+charge 2 dim 576 low 4 residual 1.4515118135473014e-14 seconds 0.04706506058573723
+charge 4 dim 774 low 6 residual 1.1649395983834526e-14 seconds 0.09738831967115402
+charge 6 dim 576 low 4 residual 9.122441065903765e-15 seconds 0.042752642184495926
+charge 8 dim 225 low 1 residual 2.8584638700465867e-16 seconds 0.003930985927581787
+lambda 0.12 complete seconds 0.22647498920559883
+charge 0 dim 225 low 1 residual 1.1573992152130319e-15 seconds 0.003742065280675888
+charge 2 dim 576 low 4 residual 1.19430601547255e-14 seconds 0.04216504469513893
+charge 4 dim 774 low 6 residual 1.2294147536698887e-14 seconds 0.0959901213645935
+charge 6 dim 576 low 4 residual 1.0262170390242385e-14 seconds 0.042299557477235794
+charge 8 dim 225 low 1 residual 3.749401299635211e-16 seconds 0.003911122679710388
+lambda 0.06 complete seconds 0.19451356306672096
+charge 0 dim 225 low 1 residual 3.4111945604754103e-16 seconds 0.003652803599834442
+charge 2 dim 576 low 4 residual 9.32681393874507e-15 seconds 0.042086660861968994
+charge 4 dim 774 low 6 residual 1.0019269910919037e-14 seconds 0.0945514589548111
+charge 6 dim 576 low 4 residual 1.055236231232833e-14 seconds 0.04236643761396408
+charge 8 dim 225 low 1 residual 8.705715620778858e-16 seconds 0.0038907863199710846
+lambda 0.03 complete seconds 0.19275973364710808
+complete ../results/open_author.json seconds 0.8671056404709816
+open_author complete 2.27860451862216
+charge 0 dim 225 low 1 residual 1.3637474560231766e-15 seconds 0.005438406020402908
+charge 2 dim 576 low 4 residual 4.211566388701589e-15 seconds 0.044045958667993546
+charge 4 dim 774 low 6 residual 5.891095349505639e-15 seconds 0.09717335924506187
+charge 6 dim 576 low 4 residual 4.838534698048416e-15 seconds 0.04206901788711548
+charge 8 dim 225 low 1 residual 3.7559799798859293e-16 seconds 0.004051931202411652
+lambda 0.1 complete seconds 0.19867964088916779
+charge 0 dim 225 low 1 residual 6.328434134711952e-16 seconds 0.003726959228515625
+charge 2 dim 576 low 4 residual 5.015886029314238e-15 seconds 0.04199017584323883
+charge 4 dim 774 low 6 residual 5.256386108294622e-15 seconds 0.0959075354039669
+charge 6 dim 576 low 4 residual 6.456459169570204e-15 seconds 0.04203443601727486
+charge 8 dim 225 low 1 residual 1.081927605837698e-15 seconds 0.0038810372352600098
+lambda 0.05 complete seconds 0.19331523776054382
+complete ../results/ring_author.json seconds 0.5358953587710857
+ring_author complete 0.9284101687371731
+{
+  "output": "../results/open_audit.json",
+  "runtime_seconds": 0.8486644849181175,
+  "cluster_states": 2448,
+  "comparison": {
+    "author_source": "contrib/markerless_uniform_matching_20261118/cluster.py",
+    "independently_assembled_H_error": 0.0,
+    "physical_code_error": 0.0,
+    "full_Fock_K2_error": 1.0408376148840473e-17,
+    "full_Fock_K4_error": 1.7347267088251136e-18
+  }
+}
+open_audit complete 1.2399191744625568
+{
+  "output": "../results/ring_audit.json",
+  "runtime_seconds": 0.5742151513695717,
+  "cluster_states": 2448,
+  "comparison": null
+}
+ring_audit complete 0.9785199724137783
+charge 0 dim 488 low 1 residual 1.10243714343293e-15 seconds 0.030189890414476395
+charge 2 dim 984 low 3 residual 4.64583579566008e-15 seconds 0.18961112946271896
+charge 4 dim 984 low 3 residual 6.010391745034493e-15 seconds 0.1907520592212677
+charge 6 dim 488 low 1 residual 3.91440181328321e-15 seconds 0.027989547699689865
+lambda 0.1 complete seconds 0.44612741470336914
+charge 0 dim 488 low 1 residual 1.174312197901737e-15 seconds 0.026291735470294952
+charge 2 dim 984 low 3 residual 4.881160620554469e-15 seconds 0.18942397087812424
+charge 4 dim 984 low 3 residual 4.995627596380816e-15 seconds 0.189871434122324
+charge 6 dim 488 low 1 residual 2.998308671871522e-15 seconds 0.02789979800581932
+lambda 0.05 complete seconds 0.44095535576343536
+complete ../results/wrong_author.json seconds 0.9536086171865463
+wrong_author complete 1.3264869414269924
+{
+  "output": "../results/wrong_audit.json",
+  "runtime_seconds": 1.1065146811306477,
+  "cluster_states": 3136,
+  "comparison": null
+}
+wrong_audit complete 1.4774786047637463
+INDEPENDENT COMPARISON PASS {"open": {"K2_operator_difference": 1.0408376148840473e-17, "K4_operator_difference": 1.7347267088251136e-18, "rows": [{"lam": 0.12, "spectral_max_difference": 4.303632103463961e-15, "full_Fock_polar_operator_difference": 4.303577893440694e-15, "maximum_eigenpair_residual": 1.4515118135473014e-14, "author_fourth_order_error": 2.567798076220321e-09, "audit_fourth_order_error": 2.5677937724797976e-09}, {"lam": 0.06, "spectral_max_difference": 5.8012405643181886e-15, "full_Fock_polar_operator_difference": 6.4176338574043165e-15, "maximum_eigenpair_residual": 1.2294147536698887e-14, "author_fourth_order_error": 4.023431987695749e-11, "audit_fourth_order_error": 4.022999864012125e-11}, {"lam": 0.03, "spectral_max_difference": 9.853161580912484e-15, "full_Fock_polar_operator_difference": 1.035740259386932e-14, "maximum_eigenpair_residual": 1.2104199644173765e-14, "author_fourth_order_error": 6.277406369779685e-13, "audit_fourth_order_error": 6.296199150967238e-13}]}, "ring": {"K2_operator_difference": 1.1429678753732544e-17, "K4_operator_difference": 1.2172005369531493e-17, "rows": [{"lam": 0.1, "spectral_max_difference": 2.1392393065311488e-15, "full_Fock_polar_operator_difference": 2.966356988824541e-15, "maximum_eigenpair_residual": 5.891095349505639e-15, "author_fourth_order_error": 3.105997106205662e-09, "audit_fourth_order_error": 3.10599503316492e-09}, {"lam": 0.05, "spectral_max_difference": 2.6690346981161905e-15, "full_Fock_polar_operator_difference": 3.719620215971188e-15, "maximum_eigenpair_residual": 6.456459169570204e-15, "author_fourth_order_error": 4.842101512240193e-11, "audit_fourth_order_error": 4.842154306309082e-11}]}, "wrong": {"rows": [{"lam": 0.1, "spectral_max_difference": 1.908195823574488e-15, "full_Fock_polar_operator_difference": 3.2334017640475172e-15, "maximum_eigenpair_residual": 7.001775317519071e-15, "author_fourth_order_error": null, "audit_fourth_order_error": 2.8775381807248478e-09}, {"lam": 0.05, "spectral_max_difference": 3.01126311386124e-15, "full_Fock_polar_operator_difference": 4.2515893230807174e-15, "maximum_eigenpair_residual": 4.995627596380816e-15, "author_fourth_order_error": null, "audit_fourth_order_error": 4.480114473464206e-11}]}, "same_L6_competitor": [{"lam": 0.1, "hL": 2.5000000000000004e-11, "nu_head": 1.21238860818403, "selected_M2_n2_energy": -0.05666410502926953, "wrong_M3_n1_energy": 0.01382990457240173, "wrong_minus_selected": 0.07049400960167126, "scope": "Same physical L=6 and microscopic coefficients; one even-token wrong-length competitor, not all-sector selection."}, {"lam": 0.05, "hL": 6.250000000000001e-12, "nu_head": 1.21238860818403, "selected_M2_n2_energy": -0.05647867062157873, "wrong_M3_n1_energy": 0.015342137580813948, "wrong_minus_selected": 0.07182080820239267, "scope": "Same physical L=6 and microscopic coefficients; one even-token wrong-length competitor, not all-sector selection."}], "timing_seconds": {"open_author": 2.27860451862216, "ring_author": 0.9284101687371731, "open_audit": 1.2399191744625568, "ring_audit": 0.9785199724137783, "wrong_author": 1.3264869414269924, "wrong_audit": 1.4774786047637463}, "runtime_seconds": 8.247056528925896, "scope": "Independent literal finite-sector comparison; no CFT or ground-sector assertion.", "output_sha256": {"open_author.json": "ea96ab1efa4f3bd59c68a5880c87dd39eb585634dc5349c97b22b814a342fb02", "ring_author.json": "2049e7d0c379136c65c1df759f01903ebca6fa372c377105d30022e9f8a5f48d", "open_audit.json": "de7df0db65f1d36d164d0d80c7b706c2742218fbf9f5fd991332dc1328f561db", "ring_audit.json": "94af2748bc1333b88bba9241c3168cbd75b5ba9d741f4cbcd0359afb63ed261d", "wrong_author.json": "f929e9431d8f3c2e5b2a3ff4b308831acdc143bb1f2d0403fa18738c83a1d7b9", "wrong_audit.json": "9c7462385849c211d4934b03b8ae5963b935f90e0d457cae188ee71e59e55e0e"}}

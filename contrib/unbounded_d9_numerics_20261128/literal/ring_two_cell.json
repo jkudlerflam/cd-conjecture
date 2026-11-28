@@ -1,0 +1,10 @@
+{
+  "n": 2,
+  "cells": 2,
+  "periodic": true,
+  "params": {"q": 0.5, "w": 0.8, "D": 1.0, "Delta": 0.5, "g": 0.1, "td": 0.01},
+  "chi": 2.5e-9,
+  "lambdas": [0.1, 0.05],
+  "dense_max": 1600,
+  "tol": 2e-13
+}

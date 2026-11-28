@@ -1,14 +1,14 @@
 # Literal modified d=9 numerical validation
 
-2026-11-28. **[Numerical work in progress; no new CFT theorem.]** Team D
+2026-11-28. **[Independently audited finite-cluster numerics; no new CFT theorem.]** Team D
 of the fixed-dimension campaign. The target is the modified physical
 nine-state, Hermitian, one-site translation-invariant nearest-neighbour
 family. Coefficients are fixed before physical chain length grows.
 
-The first calculation reproduces existing literal two-cell coefficients
-and finite-coupling spectra on IAS. A new full-Fock finite-coupling
-comparison and an independently assembled small spectrum follow only
-after that calibration. Exact invariant-sector results, finite-order
+The IAS baseline passed, and a new n=2 full-Fock finite-coupling comparison
+has been independently reproduced from literal local rules. See
+[RESULTS.md](RESULTS.md) for spectra, convergence, a two-cell winding
+correction and a same-length wrong-sector comparison. Exact invariant-sector results, finite-order
 effective Hamiltonians and free band calculations are labelled separately.
 No microscopic unitary compact Virasoro central charge is inferred from
 a finite list of levels or logical modes.

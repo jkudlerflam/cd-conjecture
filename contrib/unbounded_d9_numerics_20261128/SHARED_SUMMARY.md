@@ -1,11 +1,17 @@
 # Proposed shared summary
 
-Team D reproduced six groups of modified-d=9 literal and matching checks
-on IAS (job 17797308, COMPLETED/0:0, five seconds). The n=2 literal hopping
-coefficient agrees to 3.1e-16 relative error; n=1 finite-lambda fourth-order
-errors decrease by approximately 64 on halving lambda. These are calibration
-results, not new multimode evidence. The old moderate diagnostic point is
-being independently checked for a reported failure to have two leading
-crossings; a new resolvable periodic-ring diagnostic is under preparation.
-Three explicit GPT-6 Astra / Max workers are active, including an independent
-literal assembler/auditor. No microscopic CFT or central charge is established.
+Team D has an independently implemented finite-coupling result for the
+modified physical d=9 model. After IAS calibration, job17797333 completed
+0:0 in10s and reproduced full-Fock n=2 open/ring spectra, K2/K4 coefficients
+and sixth-order error scaling. Independent ring spectra agree to2.7e-15;
+complete K2/K4 to1.3e-17. The old moderate coefficient point has no leading
+Fermi crossings. The new resolvable point has a large two-cell winding
+correction, so its M2 levels are not bulk-mode evidence. A same-L6 wrong
+cell-length/head-number competitor is higher by .07049/.07182 at fixed
+lambda .1/.05; this is not exhaustive selection. Higher-precision finite-g
+interactions, odd-sector competitors and a prepared n2/M3 calculation are
+next. No microscopic central charge or CFT theorem is claimed.
+
+See [RESULTS.md](RESULTS.md) and [RUNS.md](RUNS.md) for exact scopes,
+parameters, residuals, source snapshots and the preserved failed first
+attempt (output serialization, corrected before the successful run).

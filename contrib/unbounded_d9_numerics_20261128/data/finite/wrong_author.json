@@ -1,0 +1,877 @@
+{
+  "scope": "Exact invariant frozen cell sector of literal physical d=9 modified family; all five head species and every payload retained. No central charge extraction.",
+  "n": 1,
+  "cells": 3,
+  "physical_d": 9,
+  "cell_sites": 2,
+  "boundary": "periodic",
+  "physical_interior_sites": 6,
+  "represented_sites": 6,
+  "parameters": {
+    "q": 0.5,
+    "w": 0.8,
+    "D": 1.0,
+    "Delta": 0.5,
+    "g": 0.1,
+    "td": 0.01,
+    "phiA": 0.7853981633974483,
+    "phiB": 0.0,
+    "psiA": 3.141592653589793,
+    "psiB": 1.5707963267948966
+  },
+  "chi": 2.5e-09,
+  "field_rule": "hL=lambda^2*chi",
+  "literal_states": 3136,
+  "logical_fock_dimension": 8,
+  "physical_code_gram_error": 0.0,
+  "zero_port_code_residual": 6.463980982605153e-16,
+  "precision": "IEEE complex128; every result includes a posteriori residuals",
+  "clock_energy": -1.2071067811865475,
+  "clock_vector": [
+    0.9238795325112867,
+    0.3826834323650898
+  ],
+  "clock_readout_profile": [
+    0.14644660940672624
+  ],
+  "visibility": 0.12500000000000003,
+  "fock_scope": "Normal ordering in the displayed linear cell/bit ordering. On periodic rings the wrapping bond has the corresponding Jordan-Wigner parity twist; a higher-degree full-Fock boundary term is not automatically a bulk interaction.",
+  "numpy_version": "2.1.3",
+  "scipy_version": "1.16.0",
+  "inputs_sha256": {
+    "contrib/unbounded_d9_numerics_20261128/literal/ring_wrong_length_n1_m3.json": "ff6c73b7b7b8436c9a8bc4e52fefa268471b224cf633ab3e1242b1ded6fcd62b"
+  },
+  "rows": [
+    {
+      "charge_conservation_error": 0.0,
+      "charge_blocks": [
+        {
+          "charge": 0,
+          "logical_particles": 0,
+          "literal_states": 488,
+          "code_states": 1,
+          "energies": [
+            -0.002015502973925381
+          ],
+          "eigensolver_residuals": [
+            1.10243714343293e-15
+          ],
+          "max_residual": 1.10243714343293e-15,
+          "auxiliary_gap": 1.0643205198990238,
+          "min_code_overlap": 0.9993225076469953,
+          "orthonormality_error": 0.0,
+          "polar_unitarity_error": 0.0,
+          "method": "dense Hermitian eigh evr",
+          "seconds": 0.030189890414476395
+        },
+        {
+          "charge": 2,
+          "logical_particles": 1,
+          "literal_states": 984,
+          "code_states": 3,
+          "energies": [
+            -0.0020155755236800745,
+            -0.0020155311870343473,
+            -0.002015408064690272
+          ],
+          "eigensolver_residuals": [
+            4.427287551901069e-15,
+            4.64583579566008e-15,
+            3.1727779823616056e-15
+          ],
+          "max_residual": 4.64583579566008e-15,
+          "auxiliary_gap": 1.0104927612561379,
+          "min_code_overlap": 0.9993222590050554,
+          "orthonormality_error": 6.583641161890578e-16,
+          "polar_unitarity_error": 8.077630134162794e-16,
+          "method": "dense Hermitian eigh evr",
+          "seconds": 0.18961112946271896
+        },
+        {
+          "charge": 4,
+          "logical_particles": 2,
+          "literal_states": 984,
+          "code_states": 3,
+          "energies": [
+            -0.002015576420046028,
+            -0.0020155320833983824,
+            -0.0020154089610565293
+          ],
+          "eigensolver_residuals": [
+            5.105519586614112e-15,
+            6.010391745034493e-15,
+            3.322574380585439e-15
+          ],
+          "max_residual": 6.010391745034493e-15,
+          "auxiliary_gap": 1.0104927621258994,
+          "min_code_overlap": 0.9993222561405116,
+          "orthonormality_error": 7.777471309146876e-16,
+          "polar_unitarity_error": 1.3343592250076166e-15,
+          "method": "dense Hermitian eigh evr",
+          "seconds": 0.1907520592212677
+        },
+        {
+          "charge": 6,
+          "logical_particles": 3,
+          "literal_states": 488,
+          "code_states": 1,
+          "energies": [
+            -0.0020155056630195055
+          ],
+          "eigensolver_residuals": [
+            3.91440181328321e-15
+          ],
+          "max_residual": 3.91440181328321e-15,
+          "auxiliary_gap": 1.062913247783742,
+          "min_code_overlap": 0.9993224990533531,
+          "orthonormality_error": 9.992007221626409e-16,
+          "polar_unitarity_error": 2.220446049250313e-16,
+          "method": "dense Hermitian eigh evr",
+          "seconds": 0.027989547699689865
+        }
+      ],
+      "no_code_charge_blocks": [
+        {
+          "charge": -2,
+          "literal_states": 96,
+          "minimum_energy": 1.1169873094076457,
+          "residual": 3.674998459902107e-15,
+          "excess_above_highest_code_band_energy": 1.119002717472336
+        },
+        {
+          "charge": 8,
+          "literal_states": 96,
+          "minimum_energy": 1.1141405078634383,
+          "residual": 3.679699045814003e-15,
+          "excess_above_highest_code_band_energy": 1.1161559159281287
+        }
+      ],
+      "energies": [
+        -0.002015576420046028,
+        -0.0020155755236800745,
+        -0.0020155320833983824,
+        -0.0020155311870343473,
+        -0.0020155056630195055,
+        -0.002015502973925381,
+        -0.0020154089610565293,
+        -0.002015408064690272
+      ],
+      "low_bandwidth": 1.6835535575614874e-07,
+      "smallest_adjacent_gap": 8.963640350800883e-10,
+      "max_eigenpair_residual": 6.010391745034493e-15,
+      "min_auxiliary_gap": 1.0104927612561379,
+      "lam": 0.1,
+      "hL": 2.5000000000000004e-11,
+      "hermiticity_error": 0.0,
+      "selector": {
+        "nu_head_required": 1.1213203435596424,
+        "E_n": 0.04289321881345254,
+        "gamma": 0.009402847953992488,
+        "gamma_lower_bound": 0.0087890625,
+        "safe_lambda": 0.000621480569402239,
+        "actual_lambda": 0.1,
+        "gamma_minus_5sqrt2lambda": -0.6977039332325551,
+        "hypotheses": {
+          "q_le_quarter": false,
+          "w_le_half": false,
+          "Delta_equal_3": false,
+          "D_nonnegative": true,
+          "abs_g_le_quarter": true,
+          "abs_td_le_quarter": true,
+          "hL_nonnegative": true
+        },
+        "sufficient_sector_selection_bound_satisfied": false,
+        "qualification": "nu_head adds the constant cells*nu_head in this fixed-head sector; selected-sector theorem applies to compatible periodic rings. This ring is compatible but all listed hypotheses must hold."
+      },
+      "exact_polar_frame": {
+        "real": [
+          [
+            -0.002015502973925381,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -0.002015504925135813,
+            -3.529927261559582e-08,
+            0.0,
+            -3.5299272565451466e-08,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -3.529927261554161e-08,
+            -0.002015504925134412,
+            0.0,
+            -3.529927258231081e-08,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            -0.002015505821499341,
+            0.0,
+            -3.529927283097258e-08,
+            -3.529927283113521e-08,
+            0.0
+          ],
+          [
+            0.0,
+            -3.5299272565451466e-08,
+            -3.52992725822566e-08,
+            0.0,
+            -0.00201550492513447,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            -3.529927283075574e-08,
+            0.0,
+            -0.0020155058215007857,
+            -3.529927291039039e-08,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            -3.5299272831081e-08,
+            0.0,
+            -3.529927291033618e-08,
+            -0.0020155058215008096,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -0.002015505663019506
+          ]
+        ],
+        "imaginary": [
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            8.706347983958532e-36,
+            -3.554235897707415e-08,
+            0.0,
+            3.5542358976748886e-08,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            3.554235897707415e-08,
+            -7.1094239914123e-21,
+            0.0,
+            -3.5542359788816313e-08,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            2.502693766649439e-36,
+            0.0,
+            -3.554235875405376e-08,
+            3.554235875437902e-08,
+            0.0
+          ],
+          [
+            0.0,
+            -3.5542358976748886e-08,
+            3.554235978870789e-08,
+            0.0,
+            -6.581695247689123e-20,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            3.554235875405376e-08,
+            0.0,
+            5.056468778410879e-20,
+            -3.554235831028981e-08,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            -3.55423587542706e-08,
+            0.0,
+            3.554235831028981e-08,
+            -6.997531259851739e-20,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -5.421010862427522e-20
+          ]
+        ]
+      },
+      "full_fock": {
+        "vacuum_scalar": {
+          "real": [
+            -0.002015502973925381
+          ],
+          "imaginary": [
+            0.0
+          ]
+        },
+        "nonscalar_norm": 9.490923510804286e-08,
+        "one_body": {
+          "real": [
+            [
+              -1.951209088833089e-09,
+              -3.52992725822566e-08,
+              -3.5299272565451466e-08
+            ],
+            [
+              -3.529927258231081e-08,
+              -1.9512090311535335e-09,
+              -3.529927261554161e-08
+            ],
+            [
+              -3.5299272565451466e-08,
+              -3.529927261559582e-08,
+              -1.9512104319427404e-09
+            ]
+          ],
+          "imaginary": [
+            [
+              -6.581695247689123e-20,
+              3.554235978870789e-08,
+              -3.5542358976748886e-08
+            ],
+            [
+              -3.5542359788816313e-08,
+              -7.1094239914123e-21,
+              3.554235897707415e-08
+            ],
+            [
+              3.5542358976748886e-08,
+              -3.554235897707415e-08,
+              8.706347983958532e-36
+            ]
+          ]
+        },
+        "one_body_eigenvalues": [
+          -7.254975469288185e-08,
+          -2.8213108967139755e-08,
+          9.490923510809226e-08
+        ],
+        "quartic": {
+          "real": [
+            [
+              1.0548426914933073e-09,
+              -2.9479457069880866e-16,
+              -7.059854539653247e-08
+            ],
+            [
+              -2.9479457069880866e-16,
+              1.054844116134962e-09,
+              -2.484991379336776e-16
+            ],
+            [
+              -7.059854539658668e-08,
+              -2.4866176825955044e-16,
+              1.054845503046381e-09
+            ]
+          ],
+          "imaginary": [
+            [
+              2.9510638697861484e-21,
+              -6.667843360785852e-16,
+              -7.108471773101949e-08
+            ],
+            [
+              6.667843360785852e-16,
+              1.16381640261e-19,
+              -1.0346541332029169e-15
+            ],
+            [
+              7.108471773112791e-08,
+              1.0347625534201654e-15,
+              7.109423991412294e-21
+            ]
+          ]
+        },
+        "quartic_operator_norm": 1.0124063005025077e-07,
+        "higher_body_norm": 2.1163626434334037e-15,
+        "pair_indices": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "norm_bound": 11.121320343584642,
+      "seconds": 0.44612741470336914,
+      "one_body_spacing_over_residual": 7376664.884176806
+    },
+    {
+      "charge_conservation_error": 0.0,
+      "charge_blocks": [
+        {
+          "charge": 0,
+          "logical_particles": 0,
+          "literal_states": 488,
+          "code_states": 1,
+          "energies": [
+            -0.0005033250043275893
+          ],
+          "eigensolver_residuals": [
+            1.174312197901737e-15
+          ],
+          "max_residual": 1.174312197901737e-15,
+          "auxiliary_gap": 1.0632152926129352,
+          "min_code_overlap": 0.9998313955392255,
+          "orthonormality_error": 4.440892098500626e-16,
+          "polar_unitarity_error": 0.0,
+          "method": "dense Hermitian eigh evr",
+          "seconds": 0.026291735470294952
+        },
+        {
+          "charge": 2,
+          "logical_particles": 1,
+          "literal_states": 984,
+          "code_states": 3,
+          "energies": [
+            -0.0005033431870594859,
+            -0.0005033320755530904,
+            -0.0005033012189298384
+          ],
+          "eigensolver_residuals": [
+            3.734884253878772e-15,
+            4.881160620554469e-15,
+            3.293081634343062e-15
+          ],
+          "max_residual": 4.881160620554469e-15,
+          "auxiliary_gap": 1.0091496823069088,
+          "min_code_overlap": 0.9998313331714006,
+          "orthonormality_error": 1.279263897744361e-15,
+          "polar_unitarity_error": 1.993367748946157e-15,
+          "method": "dense Hermitian eigh evr",
+          "seconds": 0.18942397087812424
+        },
+        {
+          "charge": 4,
+          "logical_particles": 2,
+          "literal_states": 984,
+          "code_states": 3,
+          "energies": [
+            -0.0005033434116338093,
+            -0.0005033323001269337,
+            -0.0005033014435058367
+          ],
+          "eigensolver_residuals": [
+            4.8422035245729216e-15,
+            4.995627596380816e-15,
+            4.124748113215096e-15
+          ],
+          "max_residual": 4.995627596380816e-15,
+          "auxiliary_gap": 1.0091496825305883,
+          "min_code_overlap": 0.9998313324532118,
+          "orthonormality_error": 7.589647051288836e-16,
+          "polar_unitarity_error": 5.858864645924526e-16,
+          "method": "dense Hermitian eigh evr",
+          "seconds": 0.189871434122324
+        },
+        {
+          "charge": 6,
+          "logical_particles": 3,
+          "literal_states": 488,
+          "code_states": 1,
+          "energies": [
+            -0.0005033256780476491
+          ],
+          "eigensolver_residuals": [
+            2.998308671871522e-15
+          ],
+          "max_residual": 2.998308671871522e-15,
+          "auxiliary_gap": 1.0617958584320768,
+          "min_code_overlap": 0.9998313933846598,
+          "orthonormality_error": 2.220446049250313e-16,
+          "polar_unitarity_error": 0.0,
+          "method": "dense Hermitian eigh evr",
+          "seconds": 0.02789979800581932
+        }
+      ],
+      "no_code_charge_blocks": [
+        {
+          "charge": -2,
+          "literal_states": 96,
+          "minimum_energy": 1.1169873094076457,
+          "residual": 3.674998459902107e-15,
+          "excess_above_highest_code_band_energy": 1.1174906106265756
+        },
+        {
+          "charge": 8,
+          "literal_states": 96,
+          "minimum_energy": 1.114140507849708,
+          "residual": 4.651654863409943e-15,
+          "excess_above_highest_code_band_energy": 1.114643809068638
+        }
+      ],
+      "energies": [
+        -0.0005033434116338093,
+        -0.0005033431870594859,
+        -0.0005033323001269337,
+        -0.0005033320755530904,
+        -0.0005033256780476491,
+        -0.0005033250043275893,
+        -0.0005033014435058367,
+        -0.0005033012189298384
+      ],
+      "low_bandwidth": 4.219270397095524e-08,
+      "smallest_adjacent_gap": 2.2457384335396874e-10,
+      "max_eigenpair_residual": 4.995627596380816e-15,
+      "min_auxiliary_gap": 1.0091496823069088,
+      "lam": 0.05,
+      "hL": 6.250000000000001e-12,
+      "hermiticity_error": 0.0,
+      "selector": {
+        "nu_head_required": 1.1213203435596424,
+        "E_n": 0.04289321881345254,
+        "gamma": 0.009402847953992488,
+        "gamma_lower_bound": 0.0087890625,
+        "safe_lambda": 0.000621480569402239,
+        "actual_lambda": 0.05,
+        "gamma_minus_5sqrt2lambda": -0.3441505426392813,
+        "hypotheses": {
+          "q_le_quarter": false,
+          "w_le_half": false,
+          "Delta_equal_3": false,
+          "D_nonnegative": true,
+          "abs_g_le_quarter": true,
+          "abs_td_le_quarter": true,
+          "hL_nonnegative": true
+        },
+        "sufficient_sector_selection_bound_satisfied": false,
+        "qualification": "nu_head adds the constant cells*nu_head in this fixed-head sector; selected-sector theorem applies to compatible periodic rings. This ring is compatible but all listed hypotheses must hold."
+      },
+      "exact_polar_frame": {
+        "real": [
+          [
+            -0.0005033250043275893,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -0.000503325493846596,
+            -8.846605917874756e-09,
+            0.0,
+            -8.846606029940603e-09,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -8.846605917861203e-09,
+            -0.0005033254938477777,
+            0.0,
+            -8.846606074284472e-09,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            -0.0005033257184207942,
+            0.0,
+            -8.846605798300809e-09,
+            -8.846605798300809e-09,
+            0.0
+          ],
+          [
+            0.0,
+            -8.846606029940603e-09,
+            -8.846606074257367e-09,
+            0.0,
+            -0.0005033254938480406,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            -8.846605798300809e-09,
+            0.0,
+            -0.0005033257184229862,
+            -8.846605827669135e-09,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            -8.846605798341466e-09,
+            0.0,
+            -8.84660582769624e-09,
+            -0.0005033257184227997,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -0.0005033256780476491
+          ]
+        ],
+        "imaginary": [
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            6.393510653150482e-36,
+            -8.90753944693054e-09,
+            0.0,
+            8.90753944709317e-09,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            8.907539446903435e-09,
+            -9.945544480806097e-21,
+            0.0,
+            -8.90754071726312e-09,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            2.776270924976955e-36,
+            0.0,
+            -8.907539045613106e-09,
+            8.907539045694421e-09,
+            0.0
+          ],
+          [
+            0.0,
+            -8.90753944709317e-09,
+            8.90754071726312e-09,
+            0.0,
+            5.631914777052742e-21,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            8.907539045640211e-09,
+            0.0,
+            -2.233255555922719e-21,
+            -8.90753965360658e-09,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            -8.907539045721526e-09,
+            0.0,
+            8.907539653633684e-09,
+            1.1386007623055067e-20,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "full_fock": {
+        "vacuum_scalar": {
+          "real": [
+            -0.0005033250043275893
+          ],
+          "imaginary": [
+            0.0
+          ]
+        },
+        "nonscalar_norm": 2.378539775124924e-08,
+        "one_body": {
+          "real": [
+            [
+              -4.89520451301198e-10,
+              -8.846606074257367e-09,
+              -8.846606029940603e-09
+            ],
+            [
+              -8.846606074284472e-09,
+              -4.895201883821712e-10,
+              -8.846605917861203e-09
+            ],
+            [
+              -8.846606029940603e-09,
+              -8.846605917874756e-09,
+              -4.895190067102234e-10
+            ]
+          ],
+          "imaginary": [
+            [
+              5.631914777052742e-21,
+              8.90754071726312e-09,
+              -8.90753944709317e-09
+            ],
+            [
+              -8.90754071726312e-09,
+              -9.945544480806097e-21,
+              8.907539446903435e-09
+            ],
+            [
+              8.90753944709317e-09,
+              -8.90753944693054e-09,
+              6.393510653150482e-36
+            ]
+          ]
+        },
+        "one_body_eigenvalues": [
+          -1.818273189686455e-08,
+          -7.071225500792885e-09,
+          2.3785397751263837e-08
+        ],
+        "quartic": {
+          "real": [
+            [
+              2.649454293110476e-10,
+              9.016496316932576e-17,
+              -1.769321182828207e-08
+            ],
+            [
+              9.020562075079397e-17,
+              2.649440610479059e-10,
+              2.75956557951873e-16
+            ],
+            [
+              -1.769321182824141e-08,
+              2.7598366300618515e-16,
+              2.649459901688314e-10
+            ]
+          ],
+          "imaginary": [
+            [
+              1.569963732680842e-20,
+              2.0673024923867356e-16,
+              -1.7815078492814697e-08
+            ],
+            [
+              -2.0667603913004928e-16,
+              -7.865170332975467e-21,
+              -1.6716229095381507e-15
+            ],
+            [
+              1.7815078492787592e-08,
+              1.6716500145924629e-15,
+              9.945544480806094e-21
+            ]
+          ]
+        },
+        "quartic_operator_norm": 2.5373246458783273e-08,
+        "higher_body_norm": 4.106090467659185e-15,
+        "pair_indices": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "norm_bound": 11.121320343565891,
+      "seconds": 0.44095535576343536,
+      "one_body_spacing_over_residual": 2224246.3397635208
+    }
+  ],
+  "runtime_seconds": 0.9536086171865463
+}

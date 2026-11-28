@@ -23,3 +23,15 @@ subfolder. No additional user-facing chats are created by this team.
   hypotheses. Literal and auditor independently prepare periodic M2 before M3.
 - 23:46 UTC: coordinator relayed Team C's audited relative Gaussian bound;
   passed to solver for full-Fock interaction/velocity assessment.
+
+- 23:47:49 UTC: first finite suite job17797319 failed1:0 after 3s due
+  NumPy boolean JSON serialization. Original snapshot/logs retained; fixed
+  explicit bool conversion before a new run.
+- 23:50:28 UTC: corrected finite suite job17797333 submitted; completed0:0
+  at23:50:39 after10s. Author/auditor spectra, full-Fock coefficients and
+  one same-L6 wrong-length comparison agree. Fetched and checked accounting,
+  empty stderr, source hash and residuals.
+- 23:53 UTC: auditor independently reread fetched files and confirmed
+  decisive root, spectrum and coefficient reproductions. Large M2 winding
+  term discovered; M3 needed for a meaningful bulk comparison. Precision
+  suite submitted next, with odd-parity and one-cell competitors.
