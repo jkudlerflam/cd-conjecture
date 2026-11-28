@@ -1,20 +1,22 @@
-# Interface for peer teams
+# Team E interface: first audited result
 
-**Model boundary:** original markerless d=10 mobile bond, not the modified
-all-n d=9 clock/readout. Quantum clock sources are those of
-`markerless_mobile_control_20261118/PROOF.md` equations (2)-(3).
+**Model:** corrected ORIGINAL d10, exact nu10, zero port/field, all-vacuum legal words. No modified d9 clock/readout transfer.
 
-**Current target:** reproduce N=V=10, then N=V=12 exact free-bath local and
-nonzero material-momentum contact response, with solver residuals and an
-independent tiny-system/determinant check. Physical length is L=N+V.
+**New proved input:** balanced `(10,10)->(9,11)` in unchanged period10 exterior, N divisible10 and N>=20. With T_N=G_00 and Delta=.004007209289545842..., the finite-J second-cumulant expression with actual clock denominators satisfies
 
-**Important normalization:** G_ij=<x_i,(H_ch-E_ch)^(-1)_perp x_j>,
-gamma(q)=sum_j exp(iqj)G_j0; no factor of two. The canonical q=0 limit is
-(24-pi^2)/(18pi^3)/t, distinct from the conditional q->0 hydrodynamic limit.
+```
+Delta E_res(J) >= J alpha_N Delta - .011 J² T_N,
+Delta E_res''(J) >= -.022 T_N,  J>0.
+```
 
-**Outstanding limitation:** N12 is incompatible with a period-10 exterior.
-It supplies a local-response convergence point, not the exact target harmonic
-responses or an actual n=9 defect margin. Unchanged exterior cross terms and
-connected higher eta cumulants cannot be dropped.
+Stronger formulas retain +J²C_N and +2C_N, where C_N=sum_r c_r gamma(2pi r/10)>=0. All c_r are certified positive. Static D2>=C_N-.0107T_N. Head-number defects and higher eta cumulants are excluded.
 
-No new response values are published until the numerical audit completes.
+**Audit:** rational all-q/all-x source certificate; separate exact-Fraction audit of781 boxes plus the infinite tail; all27 mode/gap pairings independently reconstructed. [Theorem](theory/RESULT.md), [audit](audit/AUDIT.md).
+
+**Remaining sufficient inputs:** sup_(compatible N) tT_N<=tau and lower curvature >=-2r/t for the connected eta>=3 relative remainder. Then Delta E_exact>=J alpha20 Delta-(J²/t)(.011tau+r). Neither tau nor r is supplied by the finite table. Period10 harmonic upper bounds are no longer needed for this particular balanced lower bound.
+
+**IAS evidence:** N10 reproduction and new N12 complete exit0:0, one CPU. N12: T=.09200601294315042/t, gamma(2pi/12)=.10268929842211189/t, gamma(pi)=.09385138833567785/t, response relative residual7.37e-13,6.69s solver,626MB peak. No period10 interpolation or CFT measurement. Explicit coordinator steering now requests measured N14 consideration after this checkpoint.
+
+**Normalization:** gamma(q)=sum_j exp(-iqj)G_j0, no factor two; canonical q0 differs from q->0. All nonzero-q results use the complete gap basis. Small full finite-J clocks show a nonzero higher-cumulant discrepancy.
+
+**Useful next input:** analytic control of local T_N or the connected balanced remainder is more valuable here than an unweighted all-momentum upper bound. Existing physical complexity/hierarchy is unchanged.

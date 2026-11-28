@@ -1,26 +1,63 @@
-# Original d=10 mobile response: Team E
+# A sharper balanced-defect bound and N12 mobile response
 
-2026-11-28. Work in progress for the [five-team campaign](../unbounded_c_campaign_20261128/README.md).
-This team studies the corrected ORIGINAL markerless d=10 model at zero port
-and field. No modified d=9 clock or readout is imported. The microscopic
-bond is Hermitian, one-site translation invariant and nearest neighbour,
-with coefficients fixed before the physical length tends to infinity.
+2026-11-28. **[Proved with rational certificates; independently agent-checked; finite-size numerics.]** Team E studies the corrected ORIGINAL markerless d=10 mobile model. No modified d=9 clock/readout is imported. The microscopic bond remains Hermitian, one-site translation invariant and nearest neighbour, with coefficients fixed before physical length tends to infinity. No physical states, terms or controls are added; the existing coefficient hierarchy is unchanged.
 
-The first calculation reproduces the half-occupancy contact response at
-N=V=10, then measures the feasibility of N=V=12 (1,352,078 gap states).
-Local response and nonzero material momentum are the targets; the canonical
-uniform channel already has an analytic bound. N=12 does not support the
-period-10 harmonics required by the actual n=9 exterior background.
+## New balanced-defect result
 
-The parallel theory and audit tracks retain contact-weighted head energies,
-unchanged exterior cross terms and quantum clock denominators. Numerical
-response data alone do not establish a uniform selector margin, dressed
-bands, a compact unitary Virasoro CFT or unbounded central charge.
+At the exact original selector `nu10=2 cos(pi/11)+10[cos(pi/10)-cos(pi/12)]`, zero port and field, compare `(10,10)` with `(9,11)` inside unchanged length-10 bulk. For every compatible ring N divisible by 10, N>=20, put
 
-See [PROGRESS.md](PROGRESS.md) for participants and checkpoints,
-[CLAIMS.md](CLAIMS.md) for claim status, [RUNS.md](RUNS.md) for computation
-provenance and [INTERFACE.md](INTERFACE.md) for peer-team inputs.
+```
+T_N = G_00,
+G_ij = <(A_i-alpha)Omega,(H_ch-E_ch)^(-1)_perp(A_j-alpha)Omega>,
+Delta = epsilon9+epsilon11-2epsilon10 = 0.004007209289545842... .
+```
 
-The manager owns this directory's top-level files, Git synchronization and
-IAS submissions. Researchers own `theory/` and `compute/`; the independent
-auditor owns `audit/`. No human review is implied by agent auditing.
+Let `Delta E_res(J)` be the first-order difference plus the exact second coefficient in the eta interpolation defined in [theory/RESULT.md](theory/RESULT.md). It keeps the actual quantum clock denominators `omega+J alpha delta_r`. Rational interval certificates prove
+
+```
+Delta E_res(J) >= J alpha_N Delta - 0.011 J^2 T_N,
+Delta E_res''(J) >= -0.022 T_N,                 every J>0.
+```
+
+At static second order the constant improves to 0.0107. The full formulas retain a **nonnegative exterior cross contribution**: all ten coefficients are certified positive. Unchanged clocks cancel exactly. Thus this one-sided balanced bound needs a local-susceptibility upper bound, with no upper bound on the period-10 harmonics.
+
+The proof covers every momentum and every x=J alpha/omega>=0, including the infinite tail. The auditor separately recertified all 781 accepted x boxes with exact fractions, reconstructed the elementary sources, and checked all 27 clock mode/gap pairings. [Audit](audit/AUDIT.md).
+
+**The microscopic selector remains open.** A uniform T_N bound and a connected eta>=3 relative remainder at eta=1 are both missing. This is a theorem for the defined second cumulant, not the full energy. Favorable balanced-source signs have not been transferred to head-number patches.
+
+## Half-occupancy response
+
+The exact free vacancy bath at N=V has physical length L=2N. Compact combinatorial ranking and an analytic positive ground vector avoid a Python state dictionary and a ground-state Krylov basis. IAS reproduced N10 and completed N12 with no nonzero-q particle-hole truncation. Values below have units 1/t; t=1. The momentum q1=2pi/N changes with N, while pi is fixed.
+
+| N=V | gap states | gamma(0) | gamma(q1) | gamma(pi) | local T_N |
+| ---: | ---: | ---: | ---: | ---: | ---: |
+| 4 | 35 | 0.02453690463 | 0.09627416362 | 0.09282227086 | 0.07747687568 |
+| 6 | 462 | 0.02497253515 | 0.09977669833 | 0.09346366132 | 0.08483382543 |
+| 8 | 6,435 | 0.02512405350 | 0.10137895627 | 0.09368862638 | 0.08845364047 |
+| 10 | 92,378 | 0.02519402286 | 0.10220945174 | 0.09379382076 | 0.09059470494 |
+| 12 | 1,352,078 | 0.02523198842 | 0.10268929842 | 0.09385138834 | 0.09200601294 |
+
+N4/N6 were independently recomputed; N8 is the prior saved response. N10/N12 are new IAS runs. N10 agrees with the prior all-q table within 2.33e-14. New ground residuals are 4.43e-15 and 7.66e-15; true relative response residuals are 7.29e-13 and 7.37e-13. Tightening CG tolerance from 1e-9 to 1e-12 changes any gamma by at most 2.98e-11 and 3.49e-11. These are floating diagnostics, not interval-certified observables.
+
+N12 used 6.69 solver seconds and 625,856,512 bytes peak RSS on one IAS CPU. Both allocations completed exit0:0. [RUNS.md](RUNS.md) links frozen sources, allocation records, raw output and hashes. The independent compact-builder audit checks nine tiny cases entry by entry; complete N4/N6 determinant sums agree within 3.9e-16.
+
+Canonical q=0 differs from q->0. N12 has no exact period-10 harmonics; N10 cannot contain the actual balanced patch plus exterior. These points imply neither a uniform T_N bound nor an interacting selector margin. The coordinator explicitly requested a measured N14 continuation assessment after this checkpoint; see the run ledger.
+
+## Exact finite-J diagnostic
+
+For smaller literal vacuum words `(3,3)` and `(2,4)` at N=V=6 and the same nu10, direct full contact-clock diagonalization (at most 4,158 states) gives:
+
+| J/t | exact energy difference/t | exact minus second-cumulant prediction |
+| ---: | ---: | ---: |
+| .025 | .001534627679 | 3.25e-8 |
+| .05 | .003059813235 | 2.52e-7 |
+| .1 | .006081946224 | 1.90e-6 |
+| .2 | .012013156976 | 1.37e-5 |
+
+These are small-clock diagnostics, not the n=9 target patch. The higher-cumulant remainder is nonzero; no uniform remainder constant is inferred. Eigenpair residuals are at most 3.29e-13. [Raw audit](audit/independent_checks.json).
+
+## Reproduction and attribution
+
+The [source certificate](theory/source_certificate.py), [independent rational audit](audit/certificate_audit.py) and [artifact verifier](verify_results.py) use only the standard library. Other scripts use numpy/scipy. The source certificate takes about five seconds; independent rational recertification about nine seconds. Tiny audits used `/private/tmp/quartet-20261125-venv/bin/python`; sustained many-body work ran on IAS. Commands are in [compute/README.md](compute/README.md) and [audit/AUDIT.md](audit/AUDIT.md).
+
+One manager, two researchers and an independent auditor were explicitly launched as GPT-6 Astra / Max; actual IDs are in [PROGRESS.md](PROGRESS.md). Agent auditing is not human review. [CLAIMS.md](CLAIMS.md) separates proof, numerics and open problems; [INTERFACE.md](INTERFACE.md) gives reusable results. No microscopic compact unitary Virasoro CFT or unbounded-c theorem follows.

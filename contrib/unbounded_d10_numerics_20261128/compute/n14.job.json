@@ -1,0 +1,14 @@
+{
+  "files": [
+    "contrib/unbounded_d10_numerics_20261128/compute/gap_response.py",
+    "contrib/unbounded_d10_numerics_20261128/compute/n14.json"
+  ],
+  "command": [
+    "python", "contrib/unbounded_d10_numerics_20261128/compute/gap_response.py",
+    "--config", "contrib/unbounded_d10_numerics_20261128/compute/n14.json",
+    "--output", "../results/response.json",
+    "--checkpoint-dir", "../checkpoints"
+  ],
+  "seed": null,
+  "resources": {"cpus-per-task": 1, "mem": "24G", "time": "00:10:00", "qos": "short"}
+}

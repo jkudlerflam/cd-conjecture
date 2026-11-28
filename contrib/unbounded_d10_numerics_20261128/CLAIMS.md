@@ -1,12 +1,24 @@
 # Claim ledger
 
-| ID | Statement and exact scope | Status | Audit |
-| --- | --- | --- | --- |
-| E0 | This work uses the original corrected d=10 zero-port, zero-field vacuum legal sector, fixed N=V and t=1. Gap response is a property of its free vacancy bath, not the full interacting thermodynamic model. | Definitions | Prior source equations read; independent audit assigned |
-| E1 | N=10 exact gap response agrees with the saved prior values and canonical free-fermion sum; residuals and runtime must be measured. | Pending execution | Independent tiny-system comparison assigned |
-| E2 | N=12 local/nonzero-q response extends the finite-size table; N=12 cannot supply exact period-10 background harmonics. | Pending execution; compatibility restriction exact | Implementation and normalization audit assigned |
-| E3 | Actual defect comparisons need the scalar exterior cross term and finite-J quantum clock denominators; a second cumulant alone does not bound the connected higher-order remainder. | Prior proved identities, no new selector theorem | Independent derivation assigned |
+2026-11-28. Original corrected d=10 only; zero port/field and all-vacuum legal sectors. The target central charge is total nonchiral Virasoro c of unitary compact infrared sectors. None is measured or proved here.
 
-No uniform all-q/local susceptibility bound, microscopic selector interval,
-charged gap, finite-port matching, central-charge estimate or unbounded-c
-theorem is claimed at this checkpoint.
+| ID | Exact scope | Status | Audit |
+| --- | --- | --- | --- |
+| E1 | Compact gap H/contacts equal an independent boson-coordinate construction on nine tiny (N,V) cases, including doubled N2 edge; analytic ground and response agree with dense spectra. | numerical, checked | Entrywise matrix permutation comparison; max gamma error3.3e-15 |
+| E2 | Complete Bethe determinant responses equal independent N4/N6 gap spectral responses; uniform/local/cosine energy differences check factors of N and2. | numerical, checked | No prior project code imported; max determinant discrepancy3.9e-16 |
+| E3 | IAS N10 reproduces prior all-q values within2.33e-14; N12 has T=.09200601294315042/t and gamma(q1)=.10268929842211189/t. | numerical, checked | Completed exit0:0; archive/source/input hashes; residuals and tolerance controls; canonical fermion sum |
+| E4 | Exact nu10 balanced `(10,10)->(9,11)` patch with period10 exterior: -.0107<=K(q)<=-1e-5 for every q, all exterior cross coefficients positive, D2>=C_N-.0107 T_N. Compatible N>=20. | proved, checked | Rational source certificate; independent elementary-source algebra and exact Fraction Bernstein audit |
+| E5 | Actual finite-J denominators: K_p(q,x)>=-.011 for all q,x>=0, p=1,3. Thus Delta E_res>=J alpha Delta+J²C_N-.011J²T_N and Delta E_res''>=2C_N-.022T_N for J>0. Same balanced hypotheses; defined second cumulant only. | proved, checked | All781 x boxes and tail independently recertified; all27 clock mode/gap pairings checked |
+| E6 | At N=V=6,nu10, `(3,3)` versus `(2,4)`, exact eta1 finite-J energies have stated nonzero discrepancies from second-cumulant predictions for J/t=.025,.05,.1,.2. | numerical diagnostic | Independent full quantum-clock assembly; residuals<=3.29e-13; eta finite-difference check |
+| E7 | A uniform local T_N bound and connected eta>=3 relative remainder imply the conditional balanced selector interval in theory/RESULT.md. | conditional | Algebra checked; hypotheses remain unproved |
+
+Excluded transfers and failed shortcuts:
+
+- The same-grid two-particle-hole rule fails at nonzero q; independent complete determinant sums reproduce discarded positive weights.
+- N12 cannot provide exact period10 harmonics; finite-size saturation is not a volume-uniform bound.
+- Static cancellation alone cannot imply finite-J cancellation; E5 required a separate all-x proof.
+- The second-cumulant theorem does not control eta>=3 at eta1.
+- Balanced exterior positivity has not been proved for head-number patches, other wrong lengths, illegal sectors or finite ports.
+- No modified d9 clock, dressed-band budget, charged gap or CFT result was imported.
+
+No new Hamiltonian or simplicity claim: physical alphabet, term content and hierarchy are unchanged.

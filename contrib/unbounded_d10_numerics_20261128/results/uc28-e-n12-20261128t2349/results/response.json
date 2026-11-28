@@ -1,0 +1,194 @@
+{
+  "status": "completed",
+  "scope": "exact free vacancy gap bath; original corrected d=10 model; t=1",
+  "N": 12,
+  "V": 12,
+  "physical_L": 24,
+  "dimension": 1352078,
+  "period_10_compatible": false,
+  "normalization": "G_ij=<x_i,(H-E)^(-1)_perp x_j>, gamma=FFT(G_column); no factor two",
+  "config": {
+    "N": 12,
+    "V": 12,
+    "rtols": [
+      1e-09,
+      1e-12
+    ],
+    "maxiter": 3000,
+    "checkpoint_every_iterations": 20,
+    "resume": true
+  },
+  "provenance": {
+    "source": "gap_response.py",
+    "source_sha256": "ca27c231ea0d1fe0b92bff888158d1670f7901816dfe51f045f7466207b65fa2",
+    "input": "contrib/unbounded_d10_numerics_20261128/compute/n12.json",
+    "input_sha256": "15a6a4d5f2d8870ccaf256dfa1edaaee973d9f21fa4d909eb48831f695935558",
+    "slurm_job_id": "17797323",
+    "slurm_cpus_per_task": "1",
+    "hostname": "typhon-node11.sns.ias.edu",
+    "thread_environment": {
+      "OPENBLAS_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1"
+    }
+  },
+  "versions": {
+    "python": "3.13.5",
+    "numpy": "2.1.3",
+    "scipy": "1.16.0"
+  },
+  "timings": {
+    "build_seconds": 1.5829845294356346,
+    "ground_seconds": 1.2691734544932842,
+    "total_seconds": 6.691697146743536
+  },
+  "solves": [
+    {
+      "rtol": 1e-09,
+      "info": 0,
+      "iterations": 44,
+      "seconds": 2.3269756734371185,
+      "true_residual_norm": 4.2167381110804055e-10,
+      "true_relative_residual": 9.235513846261557e-10,
+      "solution_ground_overlap": -2.2447321779139884e-15,
+      "observables": {
+        "G_column": [
+          0.09200601294315038,
+          -0.004136806444688759,
+          -0.006462511533346443,
+          -0.006503413788773538,
+          -0.006512015259764608,
+          -0.006514629756258879,
+          -0.006515270965872614,
+          -0.006514629756258927,
+          -0.0065120152597646285,
+          -0.0065034137887735296,
+          -0.00646251153334647,
+          -0.004136806444688775
+        ],
+        "gamma": [
+          0.025231988411613213,
+          0.1026892984225023,
+          0.10082066014698823,
+          0.09842227645618666,
+          0.09610987739378946,
+          0.09445227684837999,
+          0.09385138837049803,
+          0.09445227684837999,
+          0.09610987739378946,
+          0.09842227645618666,
+          0.10082066014698823,
+          0.10268929842250231
+        ],
+        "gamma_zero": 0.025231988411613213,
+        "smallest_nonzero_q": 0.5235987755982988,
+        "gamma_smallest_nonzero_q": 0.1026892984225023,
+        "gamma_pi": 0.09385138837049803,
+        "gamma_max": 0.10268929842250231,
+        "gamma_min": 0.025231988411613213,
+        "local_T": 0.09200601294315038,
+        "mean_gamma_minus_T": 0.0,
+        "neighbor_M": 0.1922856387756783,
+        "G_reflection_error": 4.7704895589362195e-17,
+        "gamma_imaginary_error": 7.32920668600201e-17,
+        "hydrodynamic_diagnostic_T_plus_C_over_N": 0.09855399606750705
+      }
+    },
+    {
+      "rtol": 1e-12,
+      "info": 0,
+      "iterations": 19,
+      "seconds": 1.038638349622488,
+      "true_residual_norm": 3.363461172032188e-13,
+      "true_relative_residual": 7.366663854233863e-13,
+      "solution_ground_overlap": -1.8455289380048256e-15,
+      "observables": {
+        "G_column": [
+          0.09200601294315042,
+          -0.004136806442643693,
+          -0.006462511536611957,
+          -0.006503413784333215,
+          -0.00651201526296281,
+          -0.006514629752832526,
+          -0.006515270967941906,
+          -0.006514629752832555,
+          -0.006512015262962814,
+          -0.006503413784333214,
+          -0.006462511536611958,
+          -0.004136806442643675
+        ],
+        "gamma": [
+          0.025231988416440088,
+          0.10268929842211189,
+          0.10082066014797349,
+          0.09842227645839062,
+          0.09610987740159307,
+          0.09445227685277448,
+          0.09385138833567785,
+          0.09445227685277448,
+          0.09610987740159307,
+          0.09842227645839062,
+          0.10082066014797347,
+          0.1026892984221119
+        ],
+        "gamma_zero": 0.025231988416440088,
+        "smallest_nonzero_q": 0.5235987755982988,
+        "gamma_smallest_nonzero_q": 0.10268929842211189,
+        "gamma_pi": 0.09385138833567785,
+        "gamma_max": 0.1026892984221119,
+        "gamma_min": 0.025231988416440088,
+        "local_T": 0.09200601294315042,
+        "mean_gamma_minus_T": 0.0,
+        "neighbor_M": 0.19228563877158825,
+        "G_reflection_error": 2.862293735361732e-17,
+        "gamma_imaginary_error": 4.34676051313989e-17,
+        "hydrodynamic_diagnostic_T_plus_C_over_N": 0.09855399606750709
+      },
+      "max_gamma_change_from_previous": 3.4820174521499325e-11,
+      "T_change_from_previous": 4.163336342344337e-17
+    }
+  ],
+  "matrix": {
+    "nnz": 16930368,
+    "csr_bytes": 208572732,
+    "contacts_bytes": 16224936,
+    "separator_bytes": 14872858,
+    "index_dtype": "int32",
+    "asymmetry_nnz": 0
+  },
+  "ground": {
+    "analytic_energy": -15.32259515108078,
+    "rayleigh_energy": -15.322595151080808,
+    "raw_norm": 1.0000000000000004,
+    "normalized_norm": 1.0,
+    "residual_norm": 7.66243743726595e-15,
+    "residual_max": 2.7755575615628914e-16,
+    "alpha_analytic": 0.2961962481215935,
+    "alpha_expectations": [
+      0.29619624812159434,
+      0.29619624812159323,
+      0.2961962481215929,
+      0.29619624812159284,
+      0.29619624812159295,
+      0.29619624812159295,
+      0.29619624812159273,
+      0.29619624812159295,
+      0.29619624812159295,
+      0.29619624812159295,
+      0.29619624812159273,
+      0.2961962481215932
+    ],
+    "alpha_max_error": 8.326672684688674e-16,
+    "alpha_spread": 1.609823385706477e-15,
+    "minimum_amplitude": 4.738913382770207e-14
+  },
+  "rhs": {
+    "norm": 0.45657861395414384,
+    "removed_ground_overlap": 2.5902945153394308e-15
+  },
+  "peak_rss_bytes": 625856512,
+  "canonical_zero_reference": {
+    "gamma": 0.025231988416448897,
+    "absolute_error": 8.808925811010226e-15
+  }
+}

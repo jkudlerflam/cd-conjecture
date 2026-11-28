@@ -1,0 +1,572 @@
+[
+  {
+    "status": "completed",
+    "scope": "exact free vacancy gap bath; original corrected d=10 model; t=1",
+    "N": 2,
+    "V": 2,
+    "physical_L": 4,
+    "dimension": 3,
+    "period_10_compatible": false,
+    "normalization": "G_ij=<x_i,(H-E)^(-1)_perp x_j>, gamma=FFT(G_column); no factor two",
+    "config": {
+      "N": 2,
+      "V": 2,
+      "rtols": [
+        1e-09,
+        1e-13
+      ],
+      "maxiter": 1000,
+      "checkpoint_every_iterations": 20,
+      "resume": false
+    },
+    "provenance": {
+      "source_sha256": "ca27c231ea0d1fe0b92bff888158d1670f7901816dfe51f045f7466207b65fa2",
+      "mode": "tiny local correctness smoke"
+    },
+    "versions": {
+      "python": "3.12.3",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1"
+    },
+    "timings": {
+      "build_seconds": 0.0016612500185146928,
+      "ground_seconds": 7.079099304974079e-05,
+      "total_seconds": 0.0060990420170128345
+    },
+    "solves": [
+      {
+        "rtol": 1e-09,
+        "info": 0,
+        "iterations": 2,
+        "seconds": 0.0011638751020655036,
+        "true_residual_norm": 9.614813431917819e-17,
+        "true_relative_residual": 2.2204460492503126e-16,
+        "solution_ground_overlap": -6.938893903907228e-18,
+        "observables": {
+          "G_column": [
+            0.05524271728019905,
+            -0.03314563036811943
+          ],
+          "gamma": [
+            0.022097086912079615,
+            0.08838834764831849
+          ],
+          "gamma_zero": 0.022097086912079615,
+          "smallest_nonzero_q": 3.141592653589793,
+          "gamma_smallest_nonzero_q": 0.08838834764831849,
+          "gamma_pi": 0.08838834764831849,
+          "gamma_max": 0.08838834764831849,
+          "gamma_min": 0.022097086912079615,
+          "local_T": 0.05524271728019905,
+          "mean_gamma_minus_T": 6.938893903907228e-18,
+          "neighbor_M": 0.17677669529663698,
+          "G_reflection_error": 0.0,
+          "gamma_imaginary_error": 0.0,
+          "hydrodynamic_diagnostic_T_plus_C_over_N": 0.0945306160263391
+        }
+      },
+      {
+        "rtol": 1e-13,
+        "info": 0,
+        "iterations": 0,
+        "seconds": 0.0010935000609606504,
+        "true_residual_norm": 9.614813431917819e-17,
+        "true_relative_residual": 2.2204460492503126e-16,
+        "solution_ground_overlap": -6.938893903907228e-18,
+        "observables": {
+          "G_column": [
+            0.05524271728019905,
+            -0.03314563036811943
+          ],
+          "gamma": [
+            0.022097086912079615,
+            0.08838834764831849
+          ],
+          "gamma_zero": 0.022097086912079615,
+          "smallest_nonzero_q": 3.141592653589793,
+          "gamma_smallest_nonzero_q": 0.08838834764831849,
+          "gamma_pi": 0.08838834764831849,
+          "gamma_max": 0.08838834764831849,
+          "gamma_min": 0.022097086912079615,
+          "local_T": 0.05524271728019905,
+          "mean_gamma_minus_T": 6.938893903907228e-18,
+          "neighbor_M": 0.17677669529663698,
+          "G_reflection_error": 0.0,
+          "gamma_imaginary_error": 0.0,
+          "hydrodynamic_diagnostic_T_plus_C_over_N": 0.0945306160263391
+        },
+        "max_gamma_change_from_previous": 0.0,
+        "T_change_from_previous": 0.0
+      }
+    ],
+    "matrix": {
+      "nnz": 4,
+      "csr_bytes": 64,
+      "contacts_bytes": 6,
+      "separator_bytes": 3,
+      "index_dtype": "int32",
+      "asymmetry_nnz": 0
+    },
+    "ground": {
+      "analytic_energy": -2.8284271247461903,
+      "rayleigh_energy": -2.8284271247461903,
+      "raw_norm": 0.9999999999999999,
+      "normalized_norm": 1.0,
+      "residual_norm": 4.965068306494546e-16,
+      "residual_max": 4.440892098500626e-16,
+      "alpha_analytic": 0.24999999999999994,
+      "alpha_expectations": [
+        0.2500000000000001,
+        0.25
+      ],
+      "alpha_max_error": 1.6653345369377348e-16,
+      "alpha_spread": 1.1102230246251565e-16,
+      "minimum_amplitude": 0.5
+    },
+    "rhs": {
+      "norm": 0.4330127018922194,
+      "removed_ground_overlap": 1.249000902703301e-16
+    },
+    "peak_rss_bytes": 54870016,
+    "canonical_zero_reference": {
+      "gamma": 0.02209708691207961,
+      "absolute_error": 3.469446951953614e-18
+    }
+  },
+  {
+    "status": "completed",
+    "scope": "exact free vacancy gap bath; original corrected d=10 model; t=1",
+    "N": 4,
+    "V": 4,
+    "physical_L": 8,
+    "dimension": 35,
+    "period_10_compatible": false,
+    "normalization": "G_ij=<x_i,(H-E)^(-1)_perp x_j>, gamma=FFT(G_column); no factor two",
+    "config": {
+      "N": 4,
+      "V": 4,
+      "rtols": [
+        1e-09,
+        1e-13
+      ],
+      "maxiter": 1000,
+      "checkpoint_every_iterations": 20,
+      "resume": false
+    },
+    "provenance": {
+      "source_sha256": "ca27c231ea0d1fe0b92bff888158d1670f7901816dfe51f045f7466207b65fa2",
+      "mode": "tiny local correctness smoke"
+    },
+    "versions": {
+      "python": "3.12.3",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1"
+    },
+    "timings": {
+      "build_seconds": 0.000985249993391335,
+      "ground_seconds": 5.029095336794853e-05,
+      "total_seconds": 0.005675124935805798
+    },
+    "solves": [
+      {
+        "rtol": 1e-09,
+        "info": 0,
+        "iterations": 15,
+        "seconds": 0.0014508330496028066,
+        "true_residual_norm": 2.4176843013957096e-16,
+        "true_relative_residual": 5.346747356528345e-16,
+        "solution_ground_overlap": -4.2500725161431774e-17,
+        "observables": {
+          "G_column": [
+            0.07747687568464544,
+            -0.017071341557622095,
+            -0.018797287938063165,
+            -0.017071341557622098
+          ],
+          "gamma": [
+            0.024536904631338077,
+            0.0962741636227086,
+            0.09282227086182647,
+            0.0962741636227086
+          ],
+          "gamma_zero": 0.024536904631338077,
+          "smallest_nonzero_q": 1.5707963267948966,
+          "gamma_smallest_nonzero_q": 0.0962741636227086,
+          "gamma_pi": 0.09282227086182647,
+          "gamma_max": 0.0962741636227086,
+          "gamma_min": 0.024536904631338077,
+          "local_T": 0.07747687568464544,
+          "mean_gamma_minus_T": 0.0,
+          "neighbor_M": 0.18909643448453506,
+          "G_reflection_error": 3.469446951953614e-18,
+          "gamma_imaginary_error": 3.469446951953614e-18,
+          "hydrodynamic_diagnostic_T_plus_C_over_N": 0.09712082505771547
+        }
+      },
+      {
+        "rtol": 1e-13,
+        "info": 0,
+        "iterations": 0,
+        "seconds": 0.001231290982104838,
+        "true_residual_norm": 2.4176843013957096e-16,
+        "true_relative_residual": 5.346747356528345e-16,
+        "solution_ground_overlap": -4.2500725161431774e-17,
+        "observables": {
+          "G_column": [
+            0.07747687568464544,
+            -0.017071341557622095,
+            -0.018797287938063165,
+            -0.017071341557622098
+          ],
+          "gamma": [
+            0.024536904631338077,
+            0.0962741636227086,
+            0.09282227086182647,
+            0.0962741636227086
+          ],
+          "gamma_zero": 0.024536904631338077,
+          "smallest_nonzero_q": 1.5707963267948966,
+          "gamma_smallest_nonzero_q": 0.0962741636227086,
+          "gamma_pi": 0.09282227086182647,
+          "gamma_max": 0.0962741636227086,
+          "gamma_min": 0.024536904631338077,
+          "local_T": 0.07747687568464544,
+          "mean_gamma_minus_T": 0.0,
+          "neighbor_M": 0.18909643448453506,
+          "G_reflection_error": 3.469446951953614e-18,
+          "gamma_imaginary_error": 3.469446951953614e-18,
+          "hydrodynamic_diagnostic_T_plus_C_over_N": 0.09712082505771547
+        },
+        "max_gamma_change_from_previous": 0.0,
+        "T_change_from_previous": 0.0
+      }
+    ],
+    "matrix": {
+      "nnz": 160,
+      "csr_bytes": 2064,
+      "contacts_bytes": 140,
+      "separator_bytes": 105,
+      "index_dtype": "int32",
+      "asymmetry_nnz": 0
+    },
+    "ground": {
+      "analytic_energy": -5.226251859505506,
+      "rayleigh_energy": -5.226251859505507,
+      "raw_norm": 0.9999999999999998,
+      "normalized_norm": 1.0,
+      "residual_norm": 1.0265811539126828e-15,
+      "residual_max": 4.440892098500626e-16,
+      "alpha_analytic": 0.28661165235168157,
+      "alpha_expectations": [
+        0.28661165235168173,
+        0.2866116523516816,
+        0.2866116523516816,
+        0.2866116523516816
+      ],
+      "alpha_max_error": 1.6653345369377348e-16,
+      "alpha_spread": 1.1102230246251565e-16,
+      "minimum_amplitude": 0.03661165235168156
+    },
+    "rhs": {
+      "norm": 0.4521785190474228,
+      "removed_ground_overlap": 1.3704315460216776e-16
+    },
+    "peak_rss_bytes": 54951936,
+    "canonical_zero_reference": {
+      "gamma": 0.02453690463133806,
+      "absolute_error": 1.734723475976807e-17
+    }
+  },
+  {
+    "status": "completed",
+    "scope": "exact free vacancy gap bath; original corrected d=10 model; t=1",
+    "N": 6,
+    "V": 6,
+    "physical_L": 12,
+    "dimension": 462,
+    "period_10_compatible": false,
+    "normalization": "G_ij=<x_i,(H-E)^(-1)_perp x_j>, gamma=FFT(G_column); no factor two",
+    "config": {
+      "N": 6,
+      "V": 6,
+      "rtols": [
+        1e-09,
+        1e-13
+      ],
+      "maxiter": 1000,
+      "checkpoint_every_iterations": 20,
+      "resume": false
+    },
+    "provenance": {
+      "source_sha256": "ca27c231ea0d1fe0b92bff888158d1670f7901816dfe51f045f7466207b65fa2",
+      "mode": "tiny local correctness smoke"
+    },
+    "versions": {
+      "python": "3.12.3",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1"
+    },
+    "timings": {
+      "build_seconds": 0.0013488340191543102,
+      "ground_seconds": 8.754199370741844e-05,
+      "total_seconds": 0.006061666994355619
+    },
+    "solves": [
+      {
+        "rtol": 1e-09,
+        "info": 0,
+        "iterations": 26,
+        "seconds": 0.0021046249894425273,
+        "true_residual_norm": 2.405416390654829e-10,
+        "true_relative_residual": 5.286799018571159e-10,
+        "solution_ground_overlap": -2.1597307275911248e-16,
+        "observables": {
+          "G_column": [
+            0.08483382542866134,
+            -0.010703517926309926,
+            -0.012807863603470726,
+            -0.01283852723064555,
+            -0.012807863603470712,
+            -0.010703517926309924
+          ],
+          "gamma": [
+            0.024972535138454516,
+            0.09977669833646768,
+            0.09550667972779645,
+            0.09346366130498529,
+            0.09550667972779645,
+            0.09977669833646768
+          ],
+          "gamma_zero": 0.024972535138454516,
+          "smallest_nonzero_q": 1.0471975511965976,
+          "gamma_smallest_nonzero_q": 0.09977669833646768,
+          "gamma_pi": 0.09346366130498529,
+          "gamma_max": 0.09977669833646768,
+          "gamma_min": 0.024972535138454516,
+          "local_T": 0.08483382542866134,
+          "mean_gamma_minus_T": 1.3877787807814457e-17,
+          "neighbor_M": 0.19107468670994252,
+          "G_reflection_error": 1.3877787807814457e-17,
+          "gamma_imaginary_error": 1.3482469163727345e-17,
+          "hydrodynamic_diagnostic_T_plus_C_over_N": 0.0979297916773747
+        }
+      },
+      {
+        "rtol": 1e-13,
+        "info": 0,
+        "iterations": 11,
+        "seconds": 0.0009902500314638019,
+        "true_residual_norm": 2.8376033335213892e-14,
+        "true_relative_residual": 6.236690901848875e-14,
+        "solution_ground_overlap": -2.246466901389965e-16,
+        "observables": {
+          "G_column": [
+            0.08483382542866134,
+            -0.010703517925732235,
+            -0.012807863596996896,
+            -0.012838527231675397,
+            -0.012807863596996887,
+            -0.010703517925732231
+          ],
+          "gamma": [
+            0.02497253515152769,
+            0.09977669833160141,
+            0.09550667971971506,
+            0.09346366131780742,
+            0.09550667971971506,
+            0.09977669833160141
+          ],
+          "gamma_zero": 0.02497253515152769,
+          "smallest_nonzero_q": 1.0471975511965976,
+          "gamma_smallest_nonzero_q": 0.09977669833160141,
+          "gamma_pi": 0.09346366131780742,
+          "gamma_max": 0.09977669833160141,
+          "gamma_min": 0.02497253515152769,
+          "local_T": 0.08483382542866134,
+          "mean_gamma_minus_T": 0.0,
+          "neighbor_M": 0.19107468670878713,
+          "G_reflection_error": 8.673617379884035e-18,
+          "gamma_imaginary_error": 1.0625181290357943e-17,
+          "hydrodynamic_diagnostic_T_plus_C_over_N": 0.0979297916773747
+        },
+        "max_gamma_change_from_previous": 1.3073174487399086e-11,
+        "T_change_from_previous": 0.0
+      }
+    ],
+    "matrix": {
+      "nnz": 3024,
+      "csr_bytes": 38140,
+      "contacts_bytes": 2772,
+      "separator_bytes": 2310,
+      "index_dtype": "int32",
+      "asymmetry_nnz": 0
+    },
+    "ground": {
+      "analytic_energy": -7.727406610312547,
+      "rayleigh_energy": -7.727406610312546,
+      "raw_norm": 0.9999999999999996,
+      "normalized_norm": 1.0,
+      "residual_norm": 2.562011422033486e-15,
+      "residual_max": 6.661338147750939e-16,
+      "alpha_analytic": 0.29266384402395124,
+      "alpha_expectations": [
+        0.29266384402395174,
+        0.29266384402395124,
+        0.29266384402395124,
+        0.2926638440239513,
+        0.2926638440239513,
+        0.29266384402395124
+      ],
+      "alpha_max_error": 4.996003610813204e-16,
+      "alpha_spread": 4.996003610813204e-16,
+      "minimum_amplitude": 0.0004985886786422969
+    },
+    "rhs": {
+      "norm": 0.45498540462862735,
+      "removed_ground_overlap": 4.597017211338539e-16
+    },
+    "peak_rss_bytes": 55083008,
+    "canonical_zero_reference": {
+      "gamma": 0.024972535151528138,
+      "absolute_error": 4.475586568020162e-16
+    }
+  },
+  {
+    "status": "completed",
+    "scope": "exact free vacancy gap bath; original corrected d=10 model; t=1",
+    "N": 4,
+    "V": 3,
+    "physical_L": 7,
+    "dimension": 20,
+    "period_10_compatible": false,
+    "normalization": "G_ij=<x_i,(H-E)^(-1)_perp x_j>, gamma=FFT(G_column); no factor two",
+    "config": {
+      "N": 4,
+      "V": 3,
+      "rtols": [
+        1e-09,
+        1e-13
+      ],
+      "maxiter": 1000,
+      "checkpoint_every_iterations": 20,
+      "resume": false
+    },
+    "provenance": {
+      "source_sha256": "ca27c231ea0d1fe0b92bff888158d1670f7901816dfe51f045f7466207b65fa2",
+      "mode": "tiny local correctness smoke"
+    },
+    "versions": {
+      "python": "3.12.3",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1"
+    },
+    "timings": {
+      "build_seconds": 0.0006826670141890645,
+      "ground_seconds": 3.799994010478258e-05,
+      "total_seconds": 0.0035178749822080135
+    },
+    "solves": [
+      {
+        "rtol": 1e-09,
+        "info": 0,
+        "iterations": 10,
+        "seconds": 0.0008181669982150197,
+        "true_residual_norm": 1.864484794686983e-16,
+        "true_relative_residual": 3.820673676169542e-16,
+        "solution_ground_overlap": -1.0755285551056204e-16,
+        "observables": {
+          "G_column": [
+            0.08926020545392185,
+            -0.022047688976550045,
+            -0.026189477771239755,
+            -0.022047688976550024
+          ],
+          "gamma": [
+            0.01897534972958203,
+            0.11544968322516161,
+            0.10716610563578216,
+            0.11544968322516161
+          ],
+          "gamma_zero": 0.01897534972958203,
+          "smallest_nonzero_q": 1.5707963267948966,
+          "gamma_smallest_nonzero_q": 0.11544968322516161,
+          "gamma_pi": 0.10716610563578216,
+          "gamma_max": 0.11544968322516161,
+          "gamma_min": 0.01897534972958203,
+          "local_T": 0.08926020545392185,
+          "mean_gamma_minus_T": 0.0,
+          "neighbor_M": 0.22261578886094377,
+          "G_reflection_error": 2.0816681711721685e-17,
+          "gamma_imaginary_error": 2.0816681711721685e-17
+        }
+      },
+      {
+        "rtol": 1e-13,
+        "info": 0,
+        "iterations": 0,
+        "seconds": 0.000692749978043139,
+        "true_residual_norm": 1.864484794686983e-16,
+        "true_relative_residual": 3.820673676169542e-16,
+        "solution_ground_overlap": -1.0755285551056204e-16,
+        "observables": {
+          "G_column": [
+            0.08926020545392185,
+            -0.022047688976550045,
+            -0.026189477771239755,
+            -0.022047688976550024
+          ],
+          "gamma": [
+            0.01897534972958203,
+            0.11544968322516161,
+            0.10716610563578216,
+            0.11544968322516161
+          ],
+          "gamma_zero": 0.01897534972958203,
+          "smallest_nonzero_q": 1.5707963267948966,
+          "gamma_smallest_nonzero_q": 0.11544968322516161,
+          "gamma_pi": 0.10716610563578216,
+          "gamma_max": 0.11544968322516161,
+          "gamma_min": 0.01897534972958203,
+          "local_T": 0.08926020545392185,
+          "mean_gamma_minus_T": 0.0,
+          "neighbor_M": 0.22261578886094377,
+          "G_reflection_error": 2.0816681711721685e-17,
+          "gamma_imaginary_error": 2.0816681711721685e-17
+        },
+        "max_gamma_change_from_previous": 0.0,
+        "T_change_from_previous": 0.0
+      }
+    ],
+    "matrix": {
+      "nnz": 80,
+      "csr_bytes": 1044,
+      "contacts_bytes": 80,
+      "separator_bytes": 60,
+      "index_dtype": "int32",
+      "asymmetry_nnz": 0
+    },
+    "ground": {
+      "analytic_energy": -4.493959207434934,
+      "rayleigh_energy": -4.4939592074349335,
+      "raw_norm": 1.0000000000000002,
+      "normalized_norm": 0.9999999999999999,
+      "residual_norm": 8.864419988414313e-16,
+      "residual_max": 4.440892098500626e-16,
+      "alpha_analytic": 0.39111009501706046,
+      "alpha_expectations": [
+        0.3911100950170606,
+        0.39111009501706046,
+        0.3911100950170604,
+        0.3911100950170604
+      ],
+      "alpha_max_error": 1.6653345369377348e-16,
+      "alpha_spread": 2.220446049250313e-16,
+      "minimum_amplitude": 0.08410500753631941
+    },
+    "rhs": {
+      "norm": 0.4879989637210374,
+      "removed_ground_overlap": 1.8474805019152996e-16
+    },
+    "peak_rss_bytes": 55099392
+  }
+]

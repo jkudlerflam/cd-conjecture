@@ -1,0 +1,148 @@
+{
+  "timestamp": "2026-11-28T23:50:18.182979+00:00",
+  "checked_source": "theory/source_certificate.py",
+  "checked_source_sha256": "2d99b089adfd64ea17499f5884ad0da4eaa0242e99e6fd393fd318b3451246a6",
+  "trigonometric_audit": {
+    "independent_rational_trigonometric_intervals": 30,
+    "pi_denominator_digits": 90,
+    "cosine_polynomial_degree": 138,
+    "all_contained_in_source_intervals": true
+  },
+  "balanced_kernel": {
+    "bound": [
+      "-107/10000",
+      "-1/100000"
+    ],
+    "leaves": 5,
+    "max_depth": 3,
+    "hull": [
+      -0.010687255681519023,
+      -1.6057726290222492e-05
+    ]
+  },
+  "strictly_positive_cross_coefficients": true,
+  "smallest_cross_lower": 7.918154990612147e-05,
+  "individual_clock_caps": [
+    {
+      "b": 9,
+      "certificate": {
+        "bound": [
+          "-1/1000000000000000000000000000000",
+          "153/500"
+        ],
+        "leaves": 2,
+        "max_depth": 1,
+        "hull": [
+          -1.3634997e-63,
+          0.3055728090000841
+        ]
+      }
+    },
+    {
+      "b": 10,
+      "certificate": {
+        "bound": [
+          "-1/1000000000000000000000000000000",
+          "13/50"
+        ],
+        "leaves": 2,
+        "max_depth": 1,
+        "hull": [
+          -7.6083171e-63,
+          0.25954072201936057
+        ]
+      }
+    },
+    {
+      "b": 11,
+      "certificate": {
+        "bound": [
+          "-1/1000000000000000000000000000000",
+          "28/125"
+        ],
+        "leaves": 2,
+        "max_depth": 1,
+        "hull": [
+          -3.45349107e-62,
+          0.22329099369260225
+        ]
+      }
+    }
+  ],
+  "scalar_self_bound": {
+    "bound": [
+      "-1/1000000000000000000000000000000",
+      "32/3125"
+    ],
+    "leaves": 9,
+    "max_depth": 6,
+    "hull": [
+      1.7828475996208231e-06,
+      0.010235973022581843
+    ]
+  },
+  "retarded_bounds": [
+    {
+      "power": 1,
+      "independently_recertified_boxes": 382,
+      "largest_q_depth": 5,
+      "worst_q_lower_hull": -0.010997234744355027,
+      "independent_tail_lower": -0.010459734148741939,
+      "source_result": {
+        "power": 1,
+        "bound": -0.011,
+        "x_tail_starts": 10000,
+        "tail_lower": {
+          "lower_numerator": "-104597341487419383976662960549377648907409180991883765966929855850985",
+          "upper_numerator": "-104597341487419383976662960549377648907409180991883765966929855850982",
+          "denominator": "10000000000000000000000000000000000000000000000000000000000000000000000",
+          "lower": -0.010459734148741939,
+          "upper": -0.010459734148741939
+        },
+        "finite_x_boxes": 382,
+        "total_q_leaves": 1858,
+        "maximum_x_depth": 26,
+        "maximum_q_depth": 5,
+        "finite_x_lower_hull": {
+          "lower_numerator": "-109972347443550266542008843662055042753204278345984461615121980010409",
+          "upper_numerator": "-109972347443550266542008843662055042753204278345984461615121980010409",
+          "denominator": "10000000000000000000000000000000000000000000000000000000000000000000000",
+          "lower": -0.010997234744355027,
+          "upper": -0.010997234744355027
+        }
+      }
+    },
+    {
+      "power": 3,
+      "independently_recertified_boxes": 399,
+      "largest_q_depth": 6,
+      "worst_q_lower_hull": -0.010998510357006353,
+      "independent_tail_lower": -0.01024000004137522,
+      "source_result": {
+        "power": 3,
+        "bound": -0.011,
+        "x_tail_starts": 10000,
+        "tail_lower": {
+          "lower_numerator": "-102400000413752206614658506173581983049678789933113006200312999095068",
+          "upper_numerator": "-102400000413752206614658506173581983049678789933113006200312999095065",
+          "denominator": "10000000000000000000000000000000000000000000000000000000000000000000000",
+          "lower": -0.01024000004137522,
+          "upper": -0.01024000004137522
+        },
+        "finite_x_boxes": 399,
+        "total_q_leaves": 1942,
+        "maximum_x_depth": 28,
+        "maximum_q_depth": 6,
+        "finite_x_lower_hull": {
+          "lower_numerator": "-109985103570063523653960656354090335230972541211835793029813015970442",
+          "upper_numerator": "-109985103570063523653960656354090335230972541211835793029813015970442",
+          "denominator": "10000000000000000000000000000000000000000000000000000000000000000000000",
+          "lower": -0.010998510357006353,
+          "upper": -0.010998510357006353
+        }
+      }
+    }
+  ],
+  "elapsed_seconds": 8.665871291887015,
+  "scope": "Independent rational interval and Bernstein implementation plus explicit source-formula review; the coefficient input is from the researcher certificate, separately checked against elementary contact matrices in source_kernel_audit.py."
+}

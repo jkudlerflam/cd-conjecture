@@ -1,0 +1,39 @@
+{
+  "run": "uc28-e-n10-20261128t2347",
+  "host": "ias-cluster",
+  "remote_dir": "~/cd-conjecture/runs/uc28-e-n10-20261128t2347",
+  "git_head": "1f618b1a3e863b43a29a32acdae84c2b337d84cb",
+  "git_status_selected": [
+    "?? contrib/unbounded_d10_numerics_20261128/compute/gap_response.py",
+    "?? contrib/unbounded_d10_numerics_20261128/compute/n10.job.json",
+    "?? contrib/unbounded_d10_numerics_20261128/compute/n10.json"
+  ],
+  "recipe": "contrib/unbounded_d10_numerics_20261128/compute/n10.job.json",
+  "files": [
+    "contrib/unbounded_d10_numerics_20261128/compute/gap_response.py",
+    "contrib/unbounded_d10_numerics_20261128/compute/n10.job.json",
+    "contrib/unbounded_d10_numerics_20261128/compute/n10.json"
+  ],
+  "command": [
+    "python",
+    "contrib/unbounded_d10_numerics_20261128/compute/gap_response.py",
+    "--config",
+    "contrib/unbounded_d10_numerics_20261128/compute/n10.json",
+    "--output",
+    "../results/response.json",
+    "--checkpoint-dir",
+    "../checkpoints"
+  ],
+  "cwd": "src",
+  "seed": null,
+  "resources": {
+    "account": "physics",
+    "partition": "typhon",
+    "nodes": 1,
+    "ntasks": 1,
+    "cpus-per-task": 1,
+    "mem": "2G",
+    "time": "00:05:00",
+    "qos": "short"
+  }
+}

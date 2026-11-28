@@ -4,7 +4,7 @@ All timestamps below are UTC. User-facing date: 2026-11-28 America/New_York.
 
 | Role | Actual identifier | Requested and launched settings | Ownership |
 | --- | --- | --- | --- |
-| Manager | chat `01a22488-aa25-78d2-b776-ed6975d3a937` | campaign requested `gpt-6-astra`, `max`; runtime metadata verification pending | top-level files, Git, IAS |
+| Manager | chat `01a22488-aa25-78d2-b776-ed6975d3a937` | coordinator's successful `create_thread` call explicitly used `gpt-6-astra`, thinking `max` | top-level files, Git, IAS |
 | Researcher: response theory | `/root/response_theory` | `gpt-6-astra`, reasoning `max`, `fork_turns=none` | `theory/` |
 | Researcher: scalable numerics | `/root/response_compute` | `gpt-6-astra`, reasoning `max`, `fork_turns=none` | `compute/` |
 | Independent auditor | `/root/response_auditor` | `gpt-6-astra`, reasoning `max`, `fork_turns=none` | `audit/` |
@@ -25,3 +25,32 @@ Initial checkout was main and clean at `1bb70a65`; coordinator edits appeared
 before synchronization. The first fetch hit the filesystem sandbox; the
 escalated retry encountered the coordinator's atomic Git lock and left it
 untouched. Synchronization is retried at the next safe checkpoint.
+
+## 2026-11-28 23:44 UTC — first publication and cross-check requests
+
+Published the actual worker-launch ledger in `671c22fd`; pull/rebase and push
+succeeded and the local/upstream count was `0 0`. Confirmed the manager's
+requested launch settings from the coordinator's successful create-thread
+tool call. No model substitution was made.
+
+Compute proposed a compact separator basis, direct combinatorial hop ranking
+and positive analytic ground vector. The independent auditor is constructing
+N4/N6 gap and determinant references without importing the new solver, and
+small finite-J `(3,3)` versus `(2,4)` clock/contact comparisons. Theory found
+a possible signed source cancellation for the actual balanced n=9 patch;
+the manager requested a global certificate and independent normalization
+check before any theorem is recorded.
+
+The independent no-project-import audit reproduced the N4/N6 full spectral
+gap response with complete Bethe determinant sums (maximum difference
+3.9e-16). It also evaluated the literal finite-J, eta=1 `(3,3)` and `(2,4)`
+vacuum words at N=V=6. The latter is a small-clock diagnostic at nu10, not
+a claim about the physical target's length-10 defect or a large bath.
+
+## 2026-11-28 23:55 UTC — audited source theorem and N12 checkpoint
+
+N10 Slurm17797316 and N12 Slurm17797323 completed exit0:0 and were fetched. Frozen-source/archive/input hashes, all-q N10 reproduction, residuals and tolerance changes pass. N12 used6.69 solver seconds and626MB peak RSS. The coordinator independently reran the artifact verifier.
+
+Theory derived a signed balanced-defect cancellation, then separately certified the actual finite-J clock denominators for all q and x>=0. Auditor independently recertified all781 accepted boxes and the infinite tail using exact Fractions, reconstructed all27 clock mode/gap pairings, and verified direct source algebra. Manager independently reran the source certificate and reviewed normalization. Results and missing uniform local response/higher-cumulant hypotheses are now recorded in README, CLAIMS and INTERFACE.
+
+Explicit coordinator follow-up authorizes a measured N14 continuation after publication. Compute estimates3.575GB CSR,10.73GB scaled peak,14.76GB conservative array footprint before allocator overhead, and121s runtime; planned request1CPU24G10min. No N14 submission yet. Existing audited worker files are frozen for publication. In separate new files, compute/theory/auditor are checking a determinant heat-kernel method only on tiny systems; it has no N20 numerical result.

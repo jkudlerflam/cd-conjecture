@@ -1,0 +1,29 @@
+{
+  "scope": "Measured estimate only; no N14 result or submission implied",
+  "pilot_result": "contrib/unbounded_d10_numerics_20261128/results/uc28-e-n12-20261128t2349/results/response.json",
+  "pilot_result_sha256": "759c40f325531fd3ada49adaade4a6833c4b24e3548559dbf5cdf252069d8122",
+  "N": 14,
+  "V": 14,
+  "dimension": 20058300,
+  "nnz": 291216800,
+  "int32_CSR_safe": true,
+  "csr_bytes": 3574834804,
+  "contact_bytes": 280816200,
+  "separator_bytes": 260757900,
+  "one_float64_vector_bytes": 160466400,
+  "observed_peak_RSS_scaled_by_CSR_bytes": 10726875080.715939,
+  "symmetry_materialized_upper_storage_bytes": 14760680112,
+  "symmetry_upper_storage_explanation": "H and converted H.T plus a worst-case 2*nnz CSR subtraction capacity, contacts and separators; allocator/temporary workspace additional. The zero result normally does not touch this entire output allocation.",
+  "build_estimate_seconds": 27.39780916330906,
+  "ground_estimate_seconds": 25.62754090803747,
+  "CG_and_checkpoint_estimate_seconds": 67.54001075477522,
+  "total_estimate_seconds": 120.56536082612175,
+  "timing_assumptions": "Build scales as N*D, ground product as N^2*D; matvec as nnz and iteration count as N. Small solve timings already include pilot checkpoint writes. Larger filesystem latency is not predictable.",
+  "requested_resources": {
+    "cpus-per-task": 1,
+    "mem": "24G",
+    "time": "00:10:00"
+  },
+  "checkpoint_policy": "latest CG vector every20 iterations and after each tolerance solve; retained outside results on IAS",
+  "scientific_scope": "Non-period10-compatible free-bath convergence point; no period10 interpolation or uniform bound"
+}

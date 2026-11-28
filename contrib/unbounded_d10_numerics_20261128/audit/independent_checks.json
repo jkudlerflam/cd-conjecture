@@ -1,0 +1,371 @@
+{
+  "timestamp": "2026-11-28T23:44:32.255608+00:00",
+  "author": "Team E independent auditor, GPT-6 Astra reasoning max",
+  "independent_implementation": "No project code imported; combinatorial boson coordinates, direct dense spectral resolvent, direct determinant overlaps, independently assembled clock sources.",
+  "python": "3.12.3",
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "baths": [
+    {
+      "N": 4,
+      "V": 4,
+      "dimension": 35,
+      "E0": -5.2262518595055,
+      "ground_residual": 1.1489903196105635e-14,
+      "smallest_bath_gap": 1.6017420740939379,
+      "alpha": 0.2866116523516806,
+      "alpha_formula": 0.28661165235168157,
+      "gamma": [
+        0.024536904631337918,
+        0.0962741636227086,
+        0.09282227086182646,
+        0.0962741636227086
+      ],
+      "local_T": 0.0774768756846454,
+      "gradient_M": 0.18909643448453506,
+      "direct_fourier_max_error": 4.0245584642661925e-16,
+      "circulant_error": 5.543411942920496e-16,
+      "determinant_max_error": 1.8735013540549517e-16,
+      "determinant_eigenpair_max_residual": 3.403729558946174e-15,
+      "determinant_norm_max_error": 4.440892098500626e-16,
+      "determinant_sector_counts": [
+        10,
+        8,
+        9,
+        8
+      ],
+      "discarded_more_than_two_integer_changes": [
+        5.962641738169665e-65,
+        5.495572311266979e-07,
+        4.4736927084016896e-05,
+        0.0007309290600736327
+      ],
+      "uniform_source_difference": {
+        "steps": [
+          0.002,
+          0.001
+        ],
+        "coefficients": [
+          -0.09814762469417815,
+          -0.09814761892101842
+        ],
+        "richardson": -0.09814761699663184
+      },
+      "local_source_difference": {
+        "steps": [
+          0.002,
+          0.001
+        ],
+        "coefficients": [
+          -0.07747687247317003,
+          -0.07747687469361608
+        ],
+        "richardson": -0.07747687543376476
+      },
+      "normalized_cosine_source_difference": {
+        "steps": [
+          0.002,
+          0.001
+        ],
+        "coefficients": [
+          -0.09627415797908156,
+          -0.09627416197588445
+        ],
+        "richardson": -0.09627416330815208
+      }
+    },
+    {
+      "N": 6,
+      "V": 6,
+      "dimension": 462,
+      "E0": -7.7274066103125465,
+      "ground_residual": 7.271958858592604e-15,
+      "smallest_bath_gap": 1.0607417571052773,
+      "alpha": 0.29266384402395146,
+      "alpha_formula": 0.29266384402395124,
+      "gamma": [
+        0.024972535151528134,
+        0.0997766983316022,
+        0.095506679719715,
+        0.09346366131780544,
+        0.095506679719715,
+        0.0997766983316022
+      ],
+      "local_T": 0.08483382542866133,
+      "gradient_M": 0.19107468670878602,
+      "direct_fourier_max_error": 8.326672684688674e-17,
+      "circulant_error": 1.5814552123658489e-16,
+      "determinant_max_error": 3.885780586188048e-16,
+      "determinant_eigenpair_max_residual": 4.382914135522558e-15,
+      "determinant_norm_max_error": 4.440892098500626e-16,
+      "determinant_sector_counts": [
+        80,
+        75,
+        78,
+        76,
+        78,
+        75
+      ],
+      "discarded_more_than_two_integer_changes": [
+        5.766083322090616e-34,
+        7.511933307056074e-06,
+        7.6119383744879e-05,
+        0.00045009372127742287,
+        0.0014838932700341053,
+        0.003503212602052771
+      ],
+      "uniform_source_difference": {
+        "steps": [
+          0.002,
+          0.001
+        ],
+        "coefficients": [
+          -0.1498352208972875,
+          -0.14983521268163713
+        ],
+        "richardson": -0.149835209943087
+      },
+      "local_source_difference": {
+        "steps": [
+          0.002,
+          0.001
+        ],
+        "coefficients": [
+          -0.08483382107904447,
+          -0.08483382440971354
+        ],
+        "richardson": -0.08483382551993657
+      },
+      "normalized_cosine_source_difference": {
+        "steps": [
+          0.002,
+          0.001
+        ],
+        "coefficients": [
+          -0.099776698014864,
+          -0.099776698014864
+        ],
+        "richardson": -0.099776698014864
+      }
+    }
+  ],
+  "finite_clocks": {
+    "N": 6,
+    "V": 6,
+    "nu": 1.770292847289847,
+    "words": [
+      {
+        "word": [
+          3,
+          3
+        ],
+        "dimension": 4158,
+        "first_order": 0.20842306460207283,
+        "static_second": -0.12064646235801711
+      },
+      {
+        "word": [
+          2,
+          4
+        ],
+        "dimension": 3696,
+        "first_order": 0.2699975285390029,
+        "static_second": -0.12823348825480269
+      }
+    ],
+    "energies": [
+      {
+        "word": [
+          3,
+          3
+        ],
+        "J": 0.025,
+        "exact": -7.722270714227051,
+        "reference": -7.722196033697495,
+        "eta2_coefficient": -7.500542950493859e-05,
+        "eta2_prediction": -7.7222710391269995,
+        "exact_minus_eta2": 3.248999487226456e-07,
+        "remainder_over_J3": 0.020793596718249315,
+        "static_J2_prediction": -7.7222714377364685,
+        "curvature_magnitude": 0.23750481749004032,
+        "curvature_upper_bound": 0.24129292471603422,
+        "exact_eigen_residual": 3.2868110597362616e-13
+      },
+      {
+        "word": [
+          3,
+          3
+        ],
+        "J": 0.05,
+        "exact": -7.717281357648842,
+        "reference": -7.716985457082443,
+        "eta2_coefficient": -0.0002984591266936674,
+        "eta2_prediction": -7.717283916209137,
+        "exact_minus_eta2": 2.558560295184975e-06,
+        "remainder_over_J3": 0.020468482361479797,
+        "static_J2_prediction": -7.717287073238338,
+        "curvature_magnitude": 0.23386568373199948,
+        "curvature_upper_bound": 0.24129292471603422,
+        "exact_eigen_residual": 1.5861863024062933e-13
+      },
+      {
+        "word": [
+          3,
+          3
+        ],
+        "J": 0.1,
+        "exact": -7.707726141806747,
+        "reference": -7.706564303852339,
+        "eta2_coefficient": -0.0011816989776011885,
+        "eta2_prediction": -7.70774600282994,
+        "exact_minus_eta2": 1.9861023193179506e-05,
+        "remainder_over_J3": 0.019861023193179502,
+        "static_J2_prediction": -7.707770768475919,
+        "curvature_magnitude": 0.2269983397864922,
+        "curvature_upper_bound": 0.24129292471603422,
+        "exact_eigen_residual": 1.2812678707939506e-13
+      },
+      {
+        "word": [
+          3,
+          3
+        ],
+        "J": 0.2,
+        "exact": -7.690206722723507,
+        "reference": -7.685721997392132,
+        "eta2_coefficient": -0.004635033796483379,
+        "eta2_prediction": -7.690357031188615,
+        "exact_minus_eta2": 0.0001503084651082176,
+        "remainder_over_J3": 0.018788558138527197,
+        "static_J2_prediction": -7.690547855886452,
+        "curvature_magnitude": 0.2146947491875083,
+        "curvature_upper_bound": 0.24129292471603422,
+        "exact_eigen_residual": 2.6961829335868188e-14,
+        "eta_steps": [
+          0.002,
+          0.004
+        ],
+        "eta_second_estimates": [
+          -0.004635035244504593,
+          -0.004635034023259266
+        ],
+        "eta_second_richardson": -0.004635035651586368,
+        "eta_coefficient_absolute_error": 1.8551029896257676e-09
+      },
+      {
+        "word": [
+          2,
+          4
+        ],
+        "J": 0.025,
+        "exact": -7.720736086547727,
+        "reference": -7.7206566720990715,
+        "eta2_coefficient": -7.977189431924688e-05,
+        "eta2_prediction": -7.720736443993391,
+        "exact_minus_eta2": 3.574456641786128e-07,
+        "remainder_over_J3": 0.02287652250743121,
+        "static_J2_prediction": -7.720736818029231,
+        "curvature_magnitude": 0.2529126818036053,
+        "curvature_upper_bound": 0.25646697650960537,
+        "exact_eigen_residual": 2.285032056183364e-14
+      },
+      {
+        "word": [
+          2,
+          4
+        ],
+        "J": 0.05,
+        "exact": -7.714221544413758,
+        "reference": -7.7139067338855964,
+        "eta2_coefficient": -0.00031762157028674353,
+        "eta2_prediction": -7.714224355455883,
+        "exact_minus_eta2": 2.811042125294705e-06,
+        "remainder_over_J3": 0.022488337002357632,
+        "static_J2_prediction": -7.714227317606233,
+        "curvature_magnitude": 0.24949964616615203,
+        "curvature_upper_bound": 0.25646697650960537,
+        "exact_eigen_residual": 4.470576385516523e-14
+      },
+      {
+        "word": [
+          2,
+          4
+        ],
+        "J": 0.1,
+        "exact": -7.701644195583044,
+        "reference": -7.700406857458646,
+        "eta2_coefficient": -0.0012591032581165539,
+        "eta2_prediction": -7.701665960716763,
+        "exact_minus_eta2": 2.1765133719320318e-05,
+        "remainder_over_J3": 0.021765133719320314,
+        "static_J2_prediction": -7.7016891923411945,
+        "curvature_magnitude": 0.24306560687564038,
+        "curvature_upper_bound": 0.25646697650960537,
+        "exact_eigen_residual": 3.070491822536519e-14
+      },
+      {
+        "word": [
+          2,
+          4
+        ],
+        "J": 0.2,
+        "exact": -7.678193565747147,
+        "reference": -7.673407104604746,
+        "eta2_coefficient": -0.004950448880828318,
+        "eta2_prediction": -7.678357553485575,
+        "exact_minus_eta2": 0.00016398773842762893,
+        "remainder_over_J3": 0.020498467303453612,
+        "static_J2_prediction": -7.678536444134938,
+        "curvature_magnitude": 0.23157419796736128,
+        "curvature_upper_bound": 0.25646697650960537,
+        "exact_eigen_residual": 1.8240203163723983e-14,
+        "eta_steps": [
+          0.002,
+          0.004
+        ],
+        "eta_second_estimates": [
+          -0.00495044916171139,
+          -0.00495044916171139
+        ],
+        "eta_second_richardson": -0.00495044916171139,
+        "eta_coefficient_absolute_error": 2.8088307200968554e-10
+      }
+    ],
+    "differences": [
+      {
+        "J": 0.025,
+        "exact_difference": 0.0015346276793239966,
+        "eta2_difference": 0.0015345951336085406,
+        "difference_remainder": 3.2545715455967184e-08,
+        "remainder_over_J3": 0.0020829257891818993,
+        "relative_error": -2.1207564476032108e-05
+      },
+      {
+        "J": 0.05,
+        "exact_difference": 0.0030598132350840856,
+        "eta2_difference": 0.003059560753253976,
+        "difference_remainder": 2.524818301097298e-07,
+        "remainder_over_J3": 0.002019854640877838,
+        "relative_error": -8.25154382675227e-05
+      },
+      {
+        "J": 0.1,
+        "exact_difference": 0.00608194622370295,
+        "eta2_difference": 0.006080042113176809,
+        "difference_remainder": 1.904110526140812e-06,
+        "remainder_over_J3": 0.0019041105261408116,
+        "relative_error": -0.0003130758569880133
+      },
+      {
+        "J": 0.2,
+        "exact_difference": 0.012013156976359518,
+        "eta2_difference": 0.011999477703040107,
+        "difference_remainder": 1.3679273319411323e-05,
+        "remainder_over_J3": 0.0017099091649264149,
+        "relative_error": -0.001138690965774486
+      }
+    ],
+    "scope": "Two finite zero-port vacuum words at original b=10 selector; neither is the b=10 target. Eta2 is a defined cumulant, not an all-order bound."
+  },
+  "elapsed_seconds": 0.17909987492021173
+}
