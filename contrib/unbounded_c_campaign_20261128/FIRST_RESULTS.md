@@ -197,6 +197,30 @@ does not prove any of these uniform statements.
 
 Source: [balanced-defect result and exact scope](../unbounded_d10_numerics_20261128/theory/RESULT.md).
 
+An additional exact finite-volume identity expresses each momentum-resolved
+contact heat kernel as a roots-of-unity sum of 2N determinants of size N,
+without a particle-hole truncation. This offers a route beyond exponential
+gap-basis enumeration. Independent tiny-system checks pass at short times,
+but ordinary precision fails at long imaginary time; integrating it requires
+controlled precision and a tail bound. A checked finite-sector gap recurrence
+supplies the latter once kernel errors are controlled. There is no N20
+susceptibility result yet. See the
+[heat-kernel derivation and limitations](../unbounded_d10_numerics_20261128/theory/HEAT_KERNEL.md).
+
+## Numerical source correction
+
+The d=9 auditor found that mpmath 1.3.0 does not treat negative matrix
+indices as NumPy endpoint indices. The prior high-precision carrier source
+used such an index for its closing link. A preserved unchanged-versus-fixed
+IAS comparison shows the old source failing its root assertion; explicit
+positive indices reproduce **every printed digit** of both saved 70-digit
+root records. The narrow source repair and old-README explanation are
+authorized; the historical numerical file and separate analytic all-n
+proof are preserved. This corrects reproducibility, not the root values
+or the analytic theorem. The
+[runtime comparison](../unbounded_d9_numerics_20261128/data/m3_raw/compatibility.json)
+records version, source hashes and both outcomes.
+
 ## Coordination and next decisions
 
 The five managers own disjoint contribution folders and synchronize Git

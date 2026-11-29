@@ -11,7 +11,7 @@
       "directory": "contrib/unbounded_smaller_d_20261128/",
       "threadId": "01a22488-5fd9-74f3-8795-02ff66ebf9a1",
       "hostId": "local",
-      "status": "active; three successful worker launches recorded; first research and independent audits underway",
+      "status": "first assignment and n3 follow-up completed; owned findings committed and pushed; no jobs active",
       "workers": [
         "/root/compression_rules",
         "/root/candidate_checks",
@@ -19,7 +19,11 @@
       ],
       "worker_model_requested": "gpt-6-astra",
       "worker_reasoning_requested": "max",
-      "launch_evidence": "contrib/unbounded_smaller_d_20261128/PROGRESS.md"
+      "launch_evidence": "contrib/unbounded_smaller_d_20261128/PROGRESS.md",
+      "published_checkpoints": [
+        "9054e32d",
+        "d1c0d003"
+      ]
     },
     {
       "team": "B",
@@ -27,7 +31,7 @@
       "directory": "contrib/unbounded_minimality_20261128/",
       "threadId": "01a22488-7cec-7f02-8f79-0452124a9efc",
       "hostId": "local",
-      "status": "active; three successful worker launches recorded; first research and independent audits underway",
+      "status": "first assignment and independent n3 audit completed; owned findings committed and pushed; no jobs active",
       "workers": [
         "/root/restricted_obstructions",
         "/root/alternate_routes",
@@ -35,7 +39,11 @@
       ],
       "worker_model_requested": "gpt-6-astra",
       "worker_reasoning_requested": "max",
-      "launch_evidence": "contrib/unbounded_minimality_20261128/PROGRESS.md"
+      "launch_evidence": "contrib/unbounded_minimality_20261128/PROGRESS.md",
+      "published_checkpoints": [
+        "19335b93",
+        "94d2cca2"
+      ]
     },
     {
       "team": "C",
@@ -43,7 +51,7 @@
       "directory": "contrib/unbounded_d9_ir_20261128/",
       "threadId": "01a22488-87d2-7fc2-a5c7-c798d075bacb",
       "hostId": "local",
-      "status": "active; three successful worker launches recorded; first research and independent audits underway",
+      "status": "first checkpoint completed and pushed; focused connected-three-cell follow-up active",
       "workers": [
         "/root/channels",
         "/root/matching",
@@ -51,7 +59,11 @@
       ],
       "worker_model_requested": "gpt-6-astra",
       "worker_reasoning_requested": "max",
-      "launch_evidence": "contrib/unbounded_d9_ir_20261128/PROGRESS.md"
+      "launch_evidence": "contrib/unbounded_d9_ir_20261128/PROGRESS.md",
+      "published_checkpoints": [
+        "9afdb030",
+        "b4565177"
+      ]
     },
     {
       "team": "D",
@@ -59,7 +71,7 @@
       "directory": "contrib/unbounded_d9_numerics_20261128/",
       "threadId": "01a22488-9e2a-7c71-8de5-5277844d3678",
       "hostId": "local",
-      "status": "active; three successful worker launches recorded; first research and independent audits underway",
+      "status": "finite-cluster and precision checks passed; polished three-cell validation and prior-source correction active",
       "workers": [
         "/root/literal",
         "/root/solver",
@@ -67,7 +79,11 @@
       ],
       "worker_model_requested": "gpt-6-astra",
       "worker_reasoning_requested": "max",
-      "launch_evidence": "contrib/unbounded_d9_numerics_20261128/PROGRESS.md"
+      "launch_evidence": "contrib/unbounded_d9_numerics_20261128/PROGRESS.md",
+      "published_checkpoints": [
+        "cb38891e",
+        "9189bd07"
+      ]
     },
     {
       "team": "E",
@@ -75,7 +91,7 @@
       "directory": "contrib/unbounded_d10_numerics_20261128/",
       "threadId": "01a22488-aa25-78d2-b776-ed6975d3a937",
       "hostId": "local",
-      "status": "active; three successful worker launches recorded; first research and independent audits underway",
+      "status": "N10/N12 and source theorems published; N14 submitted, final response not yet verified during gateway failures",
       "workers": [
         "/root/response_theory",
         "/root/response_compute",
@@ -83,8 +99,13 @@
       ],
       "worker_model_requested": "gpt-6-astra",
       "worker_reasoning_requested": "max",
-      "launch_evidence": "contrib/unbounded_d10_numerics_20261128/PROGRESS.md"
+      "launch_evidence": "contrib/unbounded_d10_numerics_20261128/PROGRESS.md",
+      "published_checkpoints": [
+        "5f773c53",
+        "da30e1f4"
+      ]
     }
   ],
-  "worker_verification": "Coordinator read all five actual-launch ledgers; successful explicit model selections recorded, not independent backend model attestation."
+  "worker_verification": "Coordinator read all five actual-launch ledgers; successful explicit model selections recorded, not independent backend model attestation.",
+  "scientific_status": "Finite physical-d=7 leading seeds at n=2 and n=3 now independently certified; arbitrary-n d7 and all microscopic unbounded-c CFT conclusions remain open."
 }
