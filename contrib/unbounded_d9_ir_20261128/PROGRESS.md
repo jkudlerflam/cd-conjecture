@@ -144,3 +144,10 @@ exceptions are now published in the owned INTERFACE.md working copy.
   preserved in verification_followup.json. Python syntax and local document
   links passed. The bounded follow-up is frozen for publication; sixth
   order remains a recommendation, with no additional calculation started.
+
+The completed follow-up was committed and pushed as `94b256e5`
+(`Derive and audit complete d9 three-cell fourth order`). With the shared
+checkout otherwise clean, pull with rebase succeeded; the push was
+fast-forward and HEAD versus upstream was verified as 0 ahead/0 behind.
+The manager held and released only its owned atomic synchronization lock.
+No Team C job remains active and no further calculation was launched.
