@@ -1,0 +1,588 @@
+{
+  "seed": 112955,
+  "interpolation_steps": 12,
+  "target_count": 48,
+  "branches": [
+    {
+      "mass": "2",
+      "branch": 0,
+      "ordered_bands": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "resolved": 47,
+      "total": 48,
+      "min_abs_fifth_cosine": 80415.85478623472,
+      "max_abs_fifth_cosine": 81150.89186793996,
+      "max_literal_control_displacement": 0.0006540637278206751,
+      "max_cosine_error": 0.00012101095686255463,
+      "base": {
+        "reached": true,
+        "physical_real_controls": [
+          0.02376754372036333,
+          -0.0725152326786601,
+          -0.04397022710087215,
+          0.13593724866052032
+        ],
+        "maximum_literal_control_displacement": 0.0,
+        "target_cosines": [
+          0.9238795325112867,
+          0.38268343236508984,
+          -0.3826834323650897,
+          -0.9238795325112867
+        ],
+        "max_eigenvalue_residual": 4.63303789036734e-17,
+        "max_linearized_cosine_error": 5.743125602225002e-08,
+        "fifth_cosine": -80687.70926910639,
+        "fifth_cosine_gradient": [
+          -124.92768328341934,
+          -125.75213079608922,
+          -126.75062352033025,
+          -127.34767847871989
+        ],
+        "min_singular_value": 2.5207417687206266e-06
+      },
+      "nearest": {
+        "reached": true,
+        "physical_real_controls": [
+          0.023752785125331032,
+          -0.07241141222650695,
+          -0.043876970029972984,
+          0.13555490943495072
+        ],
+        "maximum_literal_control_displacement": 0.0003823392255696001,
+        "target_cosines": [
+          0.05276884811086924,
+          -0.3560667202467187,
+          -0.9104055695322132,
+          -0.9694532412742818
+        ],
+        "max_eigenvalue_residual": 5.310646703490533e-17,
+        "max_linearized_cosine_error": 1.2902600748170158e-06,
+        "fifth_cosine": -80415.85478623472,
+        "fifth_cosine_gradient": [
+          -122.70640783942318,
+          -123.3685730084651,
+          -124.17699967005777,
+          -124.25602540677498
+        ],
+        "min_singular_value": 1.428238622109899e-07
+      },
+      "widest": {
+        "reached": true,
+        "physical_real_controls": [
+          0.023794132515772896,
+          -0.07269530198035828,
+          -0.044130860185647325,
+          0.136591312388341
+        ],
+        "maximum_literal_control_displacement": 0.0006540637278206751,
+        "target_cosines": [
+          0.98,
+          0.94,
+          0.89,
+          0.8
+        ],
+        "max_eigenvalue_residual": 7.981013710728511e-17,
+        "max_linearized_cosine_error": 0.00012101095686255463,
+        "fifth_cosine": -81150.89186793996,
+        "fifth_cosine_gradient": [
+          -129.76485081214284,
+          -129.65963036438325,
+          -129.49776069575293,
+          -129.69465027502872
+        ],
+        "min_singular_value": 1.8145367890772808e-09
+      },
+      "unresolved": [
+        2
+      ]
+    },
+    {
+      "mass": "2",
+      "branch": 1,
+      "ordered_bands": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "resolved": 48,
+      "total": 48,
+      "min_abs_fifth_cosine": 50425.17901036416,
+      "max_abs_fifth_cosine": 50538.22856954817,
+      "max_literal_control_displacement": 4.7740061780900817e-05,
+      "max_cosine_error": 0.00012388990711709625,
+      "base": {
+        "reached": true,
+        "physical_real_controls": [
+          0.011504769049608312,
+          -0.06837769894986845,
+          -0.014628901104635666,
+          -0.059600753606892
+        ],
+        "maximum_literal_control_displacement": 0.0,
+        "target_cosines": [
+          0.9238795325112867,
+          0.38268343236508984,
+          -0.3826834323650897,
+          -0.9238795325112867
+        ],
+        "max_eigenvalue_residual": 9.94099715426953e-18,
+        "max_linearized_cosine_error": 1.0252617312021731e-08,
+        "fifth_cosine": 50479.17126004361,
+        "fifth_cosine_gradient": [
+          -16.088267571058953,
+          -15.917441871997244,
+          -15.622710708976461,
+          -15.353369127775965
+        ],
+        "min_singular_value": 2.0372390696621513e-05
+      },
+      "nearest": {
+        "reached": true,
+        "physical_real_controls": [
+          0.011547358666009935,
+          -0.06846802862805097,
+          -0.014625264183125701,
+          -0.05957280071736728
+        ],
+        "maximum_literal_control_displacement": 4.7740061780900817e-05,
+        "target_cosines": [
+          0.98,
+          0.94,
+          0.89,
+          0.8
+        ],
+        "max_eigenvalue_residual": 5.129094510671035e-17,
+        "max_linearized_cosine_error": 0.00012388990711709625,
+        "fifth_cosine": 50425.17901036416,
+        "fifth_cosine_gradient": [
+          -14.380010449911174,
+          -14.384952393936423,
+          -14.361684997373162,
+          -14.310024604082997
+        ],
+        "min_singular_value": 1.026076072495873e-08
+      },
+      "widest": {
+        "reached": true,
+        "physical_real_controls": [
+          0.011547358666009935,
+          -0.06846802862805097,
+          -0.014625264183125701,
+          -0.05957280071736728
+        ],
+        "maximum_literal_control_displacement": 4.7740061780900817e-05,
+        "target_cosines": [
+          0.98,
+          0.94,
+          0.89,
+          0.8
+        ],
+        "max_eigenvalue_residual": 5.129094510671035e-17,
+        "max_linearized_cosine_error": 0.00012388990711709625,
+        "fifth_cosine": 50425.17901036416,
+        "fifth_cosine_gradient": [
+          -14.380010449911174,
+          -14.384952393936423,
+          -14.361684997373162,
+          -14.310024604082997
+        ],
+        "min_singular_value": 1.026076072495873e-08
+      },
+      "unresolved": []
+    },
+    {
+      "mass": "2",
+      "branch": 2,
+      "ordered_bands": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "resolved": 46,
+      "total": 48,
+      "min_abs_fifth_cosine": 86247.70744144058,
+      "max_abs_fifth_cosine": 86264.62794968674,
+      "max_literal_control_displacement": 0.00011039168771767582,
+      "max_cosine_error": 2.294204880920578e-05,
+      "base": {
+        "reached": true,
+        "physical_real_controls": [
+          0.08621486406356758,
+          -0.11786015330449881,
+          0.04932127546702005,
+          0.010883557778121979
+        ],
+        "maximum_literal_control_displacement": 1.2566198082097912e-12,
+        "target_cosines": [
+          0.9238795325112867,
+          0.38268343236508984,
+          -0.3826834323650897,
+          -0.9238795325112867
+        ],
+        "max_eigenvalue_residual": 4.7068852997770045e-17,
+        "max_linearized_cosine_error": 5.2306505330556286e-08,
+        "fifth_cosine": -86255.59267204965,
+        "fifth_cosine_gradient": [
+          4.010475493565503,
+          3.702202786755893,
+          3.4045570753419403,
+          3.2540114553230293
+        ],
+        "min_singular_value": 8.238464894736515e-06
+      },
+      "nearest": {
+        "reached": true,
+        "physical_real_controls": [
+          0.08610447237710653,
+          -0.1176981243158611,
+          0.04931081318105024,
+          0.010882409171013522
+        ],
+        "maximum_literal_control_displacement": 0.00011039168771767582,
+        "target_cosines": [
+          0.9221022228259793,
+          0.7825603144030236,
+          0.43251708158354385,
+          0.38809982881278215
+        ],
+        "max_eigenvalue_residual": 6.774852272822987e-17,
+        "max_linearized_cosine_error": 2.3066480438987964e-06,
+        "fifth_cosine": -86247.70744144058,
+        "fifth_cosine_gradient": [
+          3.018915883147981,
+          2.973054125371476,
+          2.8753611626858144,
+          2.864109944590279
+        ],
+        "min_singular_value": 1.4710310485347164e-07
+      },
+      "widest": {
+        "reached": true,
+        "physical_real_controls": [
+          0.08610447237710653,
+          -0.1176981243158611,
+          0.04931081318105024,
+          0.010882409171013522
+        ],
+        "maximum_literal_control_displacement": 0.00011039168771767582,
+        "target_cosines": [
+          0.9221022228259793,
+          0.7825603144030236,
+          0.43251708158354385,
+          0.38809982881278215
+        ],
+        "max_eigenvalue_residual": 6.774852272822987e-17,
+        "max_linearized_cosine_error": 2.3066480438987964e-06,
+        "fifth_cosine": -86247.70744144058,
+        "fifth_cosine_gradient": [
+          3.018915883147981,
+          2.973054125371476,
+          2.8753611626858144,
+          2.864109944590279
+        ],
+        "min_singular_value": 1.4710310485347164e-07
+      },
+      "unresolved": [
+        1,
+        2
+      ]
+    },
+    {
+      "mass": "1.89",
+      "branch": 0,
+      "ordered_bands": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "resolved": 47,
+      "total": 48,
+      "min_abs_fifth_cosine": 171476.7599735574,
+      "max_abs_fifth_cosine": 171579.10953201435,
+      "max_literal_control_displacement": 0.0006259741219306614,
+      "max_cosine_error": 6.774841211366393e-05,
+      "base": {
+        "reached": true,
+        "physical_real_controls": [
+          0.519222899259238,
+          -0.7262404793329241,
+          0.3226573640797117,
+          0.0976054769233981
+        ],
+        "maximum_literal_control_displacement": 5.822009541134321e-13,
+        "target_cosines": [
+          0.9238795325112867,
+          0.38268343236508984,
+          -0.3826834323650897,
+          -0.9238795325112867
+        ],
+        "max_eigenvalue_residual": 1.4806839340488233e-16,
+        "max_linearized_cosine_error": 1.601006448918426e-08,
+        "fifth_cosine": -171539.65273381953,
+        "fifth_cosine_gradient": [
+          17.90973961630032,
+          17.44855045881267,
+          17.378740846876937,
+          17.39741294542044
+        ],
+        "min_singular_value": 1.671510104163832e-05
+      },
+      "nearest": {
+        "reached": true,
+        "physical_real_controls": [
+          0.5185969251367252,
+          -0.7253020008813859,
+          0.3224997344356088,
+          0.09761724989864907
+        ],
+        "maximum_literal_control_displacement": 0.0006259741219306614,
+        "target_cosines": [
+          0.98,
+          0.94,
+          0.89,
+          0.8
+        ],
+        "max_eigenvalue_residual": 1.2843425818847492e-15,
+        "max_linearized_cosine_error": 6.774841211366393e-05,
+        "fifth_cosine": -171476.7599735574,
+        "fifth_cosine_gradient": [
+          17.46693664426998,
+          17.47476224172616,
+          17.475097166166517,
+          17.484925626932878
+        ],
+        "min_singular_value": 4.1730258336174373e-08
+      },
+      "widest": {
+        "reached": true,
+        "physical_real_controls": [
+          0.5185969251367252,
+          -0.7253020008813859,
+          0.3224997344356088,
+          0.09761724989864907
+        ],
+        "maximum_literal_control_displacement": 0.0006259741219306614,
+        "target_cosines": [
+          0.98,
+          0.94,
+          0.89,
+          0.8
+        ],
+        "max_eigenvalue_residual": 1.2843425818847492e-15,
+        "max_linearized_cosine_error": 6.774841211366393e-05,
+        "fifth_cosine": -171476.7599735574,
+        "fifth_cosine_gradient": [
+          17.46693664426998,
+          17.47476224172616,
+          17.475097166166517,
+          17.484925626932878
+        ],
+        "min_singular_value": 4.1730258336174373e-08
+      },
+      "unresolved": [
+        2
+      ]
+    },
+    {
+      "mass": "1.89",
+      "branch": 1,
+      "ordered_bands": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "resolved": 46,
+      "total": 48,
+      "min_abs_fifth_cosine": 101592.1389362418,
+      "max_abs_fifth_cosine": 101676.53005489733,
+      "max_literal_control_displacement": 0.000694707504467762,
+      "max_cosine_error": 0.0001232569800659756,
+      "base": {
+        "reached": true,
+        "physical_real_controls": [
+          0.32058388568141044,
+          0.20962945296659402,
+          0.5177514419814804,
+          0.002614316317216149
+        ],
+        "maximum_literal_control_displacement": 0.0,
+        "target_cosines": [
+          0.9238795325112867,
+          0.38268343236508984,
+          -0.3826834323650897,
+          -0.9238795325112867
+        ],
+        "max_eigenvalue_residual": 1.773435167812613e-16,
+        "max_linearized_cosine_error": 1.1722112923878123e-07,
+        "fifth_cosine": -101654.18527736823,
+        "fifth_cosine_gradient": [
+          -24.97421197846924,
+          -16.14860028336211,
+          -11.66965785480082,
+          -10.142914072700876
+        ],
+        "min_singular_value": 2.6938228654539777e-06
+      },
+      "nearest": {
+        "reached": true,
+        "physical_real_controls": [
+          0.3210170104320678,
+          0.20883365635215925,
+          0.5175617261360159,
+          0.0026574838266172794
+        ],
+        "maximum_literal_control_displacement": 0.00043312475065737654,
+        "target_cosines": [
+          0.05230811860585316,
+          -0.5892801685304347,
+          -0.7098666721212818,
+          -0.9091988088944949
+        ],
+        "max_eigenvalue_residual": 8.81466940106675e-16,
+        "max_linearized_cosine_error": 1.1300951605928612e-05,
+        "fifth_cosine": -101592.1389362418,
+        "fifth_cosine_gradient": [
+          -46.84966797126861,
+          -34.77353888247601,
+          -33.236082953381676,
+          -31.012896615050256
+        ],
+        "min_singular_value": 8.087854951458171e-08
+      },
+      "widest": {
+        "reached": true,
+        "physical_real_controls": [
+          0.3198891781769427,
+          0.21049559129721981,
+          0.5177197175234058,
+          0.0025517022637440196
+        ],
+        "maximum_literal_control_displacement": 0.000694707504467762,
+        "target_cosines": [
+          0.9221022228259793,
+          0.7825603144030236,
+          0.43251708158354385,
+          0.38809982881278215
+        ],
+        "max_eigenvalue_residual": 6.797096895639672e-16,
+        "max_linearized_cosine_error": 1.9622391879355354e-05,
+        "fifth_cosine": -101676.53005489733,
+        "fifth_cosine_gradient": [
+          -8.045749113524707,
+          -7.381940576532472,
+          -6.395569457752747,
+          -6.312450891552641
+        ],
+        "min_singular_value": 5.741808708728507e-08
+      },
+      "unresolved": [
+        1,
+        2
+      ]
+    },
+    {
+      "mass": "1.89",
+      "branch": 2,
+      "ordered_bands": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "resolved": 48,
+      "total": 48,
+      "min_abs_fifth_cosine": 116291.54299906394,
+      "max_abs_fifth_cosine": 116370.40735445378,
+      "max_literal_control_displacement": 0.0002300212912348873,
+      "max_cosine_error": 0.00017894851317969533,
+      "base": {
+        "reached": true,
+        "physical_real_controls": [
+          0.053641275546195494,
+          -0.41037430544677594,
+          -0.11739835970591693,
+          -0.4768410747808187
+        ],
+        "maximum_literal_control_displacement": 0.0,
+        "target_cosines": [
+          0.9238795325112867,
+          0.38268343236508984,
+          -0.3826834323650897,
+          -0.9238795325112867
+        ],
+        "max_eigenvalue_residual": 1.209715069337344e-16,
+        "max_linearized_cosine_error": 1.9257750442703318e-08,
+        "fifth_cosine": 116328.64114036005,
+        "fifth_cosine_gradient": [
+          -11.47418850116072,
+          -11.417378684474869,
+          -11.23277906105746,
+          -10.83165284620405
+        ],
+        "min_singular_value": 2.1696395459477204e-05
+      },
+      "nearest": {
+        "reached": true,
+        "physical_real_controls": [
+          0.05386679919557615,
+          -0.41082974021233465,
+          -0.11738745013558148,
+          -0.4768236164945879
+        ],
+        "maximum_literal_control_displacement": 0.00022991111617804566,
+        "target_cosines": [
+          0.98,
+          0.94,
+          0.89,
+          0.8
+        ],
+        "max_eigenvalue_residual": 6.198284866071721e-16,
+        "max_linearized_cosine_error": 0.00017894851317969533,
+        "fifth_cosine": 116291.54299906394,
+        "fifth_cosine_gradient": [
+          -9.442532246557144,
+          -9.426212092823517,
+          -9.361800973973509,
+          -9.27608124466527
+        ],
+        "min_singular_value": 8.908027252332837e-09
+      },
+      "widest": {
+        "reached": true,
+        "physical_real_controls": [
+          0.053411254254960606,
+          -0.40991483263734485,
+          -0.11740637537164907,
+          -0.4768834741347229
+        ],
+        "maximum_literal_control_displacement": 0.0002300212912348873,
+        "target_cosines": [
+          -0.8,
+          -0.8899999999999999,
+          -0.94,
+          -0.98
+        ],
+        "max_eigenvalue_residual": 4.810706022475788e-16,
+        "max_linearized_cosine_error": 7.980535604454768e-05,
+        "fifth_cosine": 116370.40735445378,
+        "fifth_cosine_gradient": [
+          -11.690833213138692,
+          -11.686036033065886,
+          -11.687254116993309,
+          -11.682380428169752
+        ],
+        "min_singular_value": 3.0905679463413935e-08
+      },
+      "unresolved": []
+    }
+  ],
+  "elapsed_seconds": 1.0468267872929573
+}

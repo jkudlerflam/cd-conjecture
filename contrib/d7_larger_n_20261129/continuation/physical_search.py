@@ -83,6 +83,8 @@ def maximize_grid_count(grid, values):
     The resulting intervals contain levels with certified-by-sign lower
     counts once their endpoint eigenvalues are validated independently.
     """
+    if len(grid) != len(values):
+        raise ValueError('Every wave number requires one ordered spectrum')
     following = np.roll(values, -1, axis=0)
     lower = np.minimum(values, following).reshape(-1)
     upper = np.maximum(values, following).reshape(-1)
@@ -120,6 +122,8 @@ def crossings(symbol, shape, level, grid, values):
                          'eigenvalue_residual':float(abs(energies[band]-level)*symbol.scale)})
     products = [np.exp(1j*(a['k']+b['k'])) for a,b in combinations_with_replacement(hits,2)]
     margin = min((abs(a-b) for a,b in combinations(products,2)), default=0.0)
+    if len(hits)>2 and not np.any(shape[3:]):
+        margin = 0.0   # distinct reciprocal pairs both have unit product
     return hits, float(margin)
 
 
@@ -164,7 +168,11 @@ def evaluate_candidate(symbol, shape, grid):
     best, level, width = maximize_grid_count(grid, curve)
     # Include a literal (finite decimal in JSON) and normalized coordinates
     # for convenient reruns. Coefficients below are in units tau.
-    return dict(number=best, level=level, width=float(width*symbol.scale),
+    width=float(width*symbol.scale)
+    floor=100*np.finfo(float).eps*(1+abs(level))*symbol.scale
+    return dict(number=best, level=level, width=width,
+                resolved_grid_cut=bool(best<=2*symbol.n and best%2==0 and width>floor),
+                double_precision_width_floor=float(floor),
                 normalized_shape=list(map(float,shape)),
                 physical_controls=symbol.coefficients(level,shape)), curve
 
@@ -207,8 +215,10 @@ def search(args):
         def update(shape, context):
             nonlocal best
             candidate, values = evaluate_candidate(model,shape,grid)
-            key = str(candidate['number'])
+            key = str(candidate['number']) if candidate['resolved_grid_cut'] else 'unresolved'
             record['trial_counts'][key] = record['trial_counts'].get(key, 0)+1
+            if not candidate['resolved_grid_cut']:
+                return candidate
             rank = (candidate['number'],candidate['width'])
             if best is None or rank > (best['number'],best['width']):
                 candidate['roots'], candidate['pair_chord'] = crossings(model,shape,candidate['level'],grid,values)
@@ -243,7 +253,7 @@ def search(args):
                                        target_k=angles.tolist(),scaled_residual=residual))
             # A tiny imaginary component splits reciprocal pairs, with its
             # amplitude tied to the measured level interval in this fit.
-            if not args.complex and fitted['number'] >= 4:
+            if not args.complex and fitted['resolved_grid_cut'] and fitted['number'] >= 4:
                 for multiplier in (1,10,100):
                     scale = max(4e-15,multiplier*fitted['width']/model.scale)
                     update(np.r_[shape,scale*np.array([.375,1.0])],
@@ -251,7 +261,10 @@ def search(args):
         result['elapsed_seconds'] = time.perf_counter()-started
         save(args.output,result)
         b=record['best']
-        print(f"n={args.n} mass={mass} roots={b['number']} width={b['width']:.6g} chord={b['pair_chord']:.6g} {b['physical_controls']}",flush=True)
+        if b is None:
+            print(f'n={args.n} mass={mass} no resolved horizontal cut',flush=True)
+        else:
+            print(f"n={args.n} mass={mass} roots={b['number']} width={b['width']:.6g} chord={b['pair_chord']:.6g} {b['physical_controls']}",flush=True)
     return result
 
 

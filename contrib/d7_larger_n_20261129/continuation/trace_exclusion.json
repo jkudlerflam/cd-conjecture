@@ -1,0 +1,172 @@
+{
+  "scope": "Fixed rational mass, the two imaginary swaps unrestricted, four exact real-control centres and displacements in units tau. Each box excludes ten unit-circle roots. Outside is unclassified.",
+  "necessary_bound": "abs(Re tr(T^-1 M)) <= 10",
+  "physical_field_order": [
+    "mu+eta",
+    "mu",
+    "Re(kappaL)",
+    "Re(kappaR)"
+  ],
+  "anchors": {
+    "2": [
+      {
+        "mu_eta_coordinates": {
+          "centre": [
+            "2376754372036333/100000000000000000",
+            "-725152326786601/10000000000000000",
+            "-879404542017443/20000000000000000",
+            "212401951032063/1562500000000000"
+          ],
+          "abs_trace_lower": 161375,
+          "L1_functional_norm_strict_upper": 9266798,
+          "excluded_closed_max_norm_radius": "2176661/125000000",
+          "radius_decimal": 0.017413288
+        },
+        "physical_field_coordinates": {
+          "centre": [
+            "-4874768895829677/100000000000000000",
+            "2376754372036333/100000000000000000",
+            "-879404542017443/20000000000000000",
+            "212401951032063/1562500000000000"
+          ],
+          "abs_trace_lower": 161375,
+          "L1_functional_norm_strict_upper": 7853896,
+          "excluded_closed_max_norm_radius": "20545909/1000000000",
+          "radius_decimal": 0.020545909
+        }
+      },
+      {
+        "mu_eta_coordinates": {
+          "centre": [
+            "1438096131201039/125000000000000000",
+            "-3418884947493423/50000000000000000",
+            "-7314450552317833/500000000000000000",
+            "-5960075360689201/100000000000000000"
+          ],
+          "abs_trace_lower": 100958,
+          "L1_functional_norm_strict_upper": 9266798,
+          "excluded_closed_max_norm_radius": "680847/62500000",
+          "radius_decimal": 0.010893552
+        },
+        "physical_field_coordinates": {
+          "centre": [
+            "-14218232475065037/250000000000000000",
+            "1438096131201039/125000000000000000",
+            "-7314450552317833/500000000000000000",
+            "-5960075360689201/100000000000000000"
+          ],
+          "abs_trace_lower": 100958,
+          "L1_functional_norm_strict_upper": 7853896,
+          "excluded_closed_max_norm_radius": "12853283/1000000000",
+          "radius_decimal": 0.012853283
+        }
+      },
+      {
+        "mu_eta_coordinates": {
+          "centre": [
+            "431074320324121/5000000000000000",
+            "-23572030661269/200000000000000",
+            "246606377335747/5000000000000000",
+            "10883557778131/1000000000000000"
+          ],
+          "abs_trace_lower": 172511,
+          "L1_functional_norm_strict_upper": 9266798,
+          "excluded_closed_max_norm_radius": "18614973/1000000000",
+          "radius_decimal": 0.018614973
+        },
+        "physical_field_coordinates": {
+          "centre": [
+            "-39556611551901/1250000000000000",
+            "431074320324121/5000000000000000",
+            "246606377335747/5000000000000000",
+            "10883557778131/1000000000000000"
+          ],
+          "abs_trace_lower": 172511,
+          "L1_functional_norm_strict_upper": 7853896,
+          "excluded_closed_max_norm_radius": "10981887/500000000",
+          "radius_decimal": 0.021963774
+        }
+      }
+    ],
+    "1.89": [
+      {
+        "mu_eta_coordinates": {
+          "centre": [
+            "2596114496293279/5000000000000000",
+            "-7262404793320391/10000000000000000",
+            "3226573640795957/10000000000000000",
+            "976054769234387/10000000000000000"
+          ],
+          "abs_trace_lower": 343079,
+          "L1_functional_norm_strict_upper": 2777071,
+          "excluded_closed_max_norm_radius": "61768203/500000000",
+          "radius_decimal": 0.123536406
+        },
+        "physical_field_coordinates": {
+          "centre": [
+            "-2070175800733833/10000000000000000",
+            "2596114496293279/5000000000000000",
+            "3226573640795957/10000000000000000",
+            "976054769234387/10000000000000000"
+          ],
+          "abs_trace_lower": 343079,
+          "L1_functional_norm_strict_upper": 2313425,
+          "excluded_closed_max_norm_radius": "148294997/1000000000",
+          "radius_decimal": 0.148294997
+        }
+      },
+      {
+        "mu_eta_coordinates": {
+          "centre": [
+            "8014597142035261/25000000000000000",
+            "10481472648329701/50000000000000000",
+            "1294378604953701/2500000000000000",
+            "2614316317216149/1000000000000000000"
+          ],
+          "abs_trace_lower": 203308,
+          "L1_functional_norm_strict_upper": 2777071,
+          "excluded_closed_max_norm_radius": "36603027/500000000",
+          "radius_decimal": 0.073206054
+        },
+        "physical_field_coordinates": {
+          "centre": [
+            "26510666932400223/50000000000000000",
+            "8014597142035261/25000000000000000",
+            "1294378604953701/2500000000000000",
+            "2614316317216149/1000000000000000000"
+          ],
+          "abs_trace_lower": 203308,
+          "L1_functional_norm_strict_upper": 2313425,
+          "excluded_closed_max_norm_radius": "8787767/100000000",
+          "radius_decimal": 0.08787767
+        }
+      },
+      {
+        "mu_eta_coordinates": {
+          "centre": [
+            "26820637773097747/500000000000000000",
+            "-20518715272338797/50000000000000000",
+            "-5869917985295847/50000000000000000",
+            "-1192102686952047/2500000000000000"
+          ],
+          "abs_trace_lower": 232657,
+          "L1_functional_norm_strict_upper": 2777071,
+          "excluded_closed_max_norm_radius": "83774353/1000000000",
+          "radius_decimal": 0.083774353
+        },
+        "physical_field_coordinates": {
+          "centre": [
+            "-178366514950290223/500000000000000000",
+            "26820637773097747/500000000000000000",
+            "-5869917985295847/50000000000000000",
+            "-1192102686952047/2500000000000000"
+          ],
+          "abs_trace_lower": 232657,
+          "L1_functional_norm_strict_upper": 2313425,
+          "excluded_closed_max_norm_radius": "50282009/500000000",
+          "radius_decimal": 0.100564018
+        }
+      }
+    ]
+  }
+}

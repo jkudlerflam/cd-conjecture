@@ -1,9 +1,10 @@
 # Independent seven-state leading-symbol audit
 
-2026-11-29. **[Proved and checked, finite leading symbol.]** The two
-independently proposed mass-two four-flavour tuples in this directory both
-have eight simple Fermi points. Each of their 36 unordered momentum-pair
-products (including repetitions) is distinct. Team A's independent
+2026-11-29. **[Proved and checked, finite leading symbol.]** The three
+four-flavour tuples and two of the five-flavour tuples in this directory
+each have eight simple Fermi points. All their 36 unordered momentum-pair
+products (including repetitions) are distinct. The remaining five-flavour
+tuple has six simple Fermi points and 21 distinct products. Team A's independent
 auditor was `/root/certifier29`, GPT-6.2 Astra, max reasoning. No human
 audit is implied.
 
@@ -12,6 +13,8 @@ audit is implied.
 | [Manager, first tuple](input_n4_first.json) | .5572754 | .01911280 | 7.16444e-11 | 4.482635 | 5.402613e8 |
 | [Continuation researcher, second tuple](input_n4_second.json) | .6692892 | .00237911 | 8.44193e-11 | 247.9020 | 1.3903351e9 |
 | [Continuation, n=4 mass 1.85](input_n4_mass185.json) | .6795391 | .00140645 | 6.92400e-10 | 240.0399 | 6.322627e9 |
+| [Inverse search, n=5 mass two, eight crossings](input_n5_eight.json) | .5711870 | .010069355 | 7.3319505e-10 | 7.921570 | 1.428889e7 |
+| [Inverse search, n=5 mass two, one imaginary exchange](input_n5_one_chiral.json) | .3884500 | .014893478 | 5.204566e-10 | 5.180526 | 5.9600754e6 |
 | [Continuation, n=5 mass 1.89, six crossings](input_n5_partial.json) | .6562932 | .04389005 | 1.314461e-8 | 3.378164 | 2.000539e6 |
 
 The weak spreads use the four literal coefficients
@@ -109,6 +112,15 @@ unit-circle centre and a disc radius bounded by its interval width,
 using `|dz/dq|<=2`. Product-disc radii add. Rational square-root lower
 bounds minus those radii give the quoted chord margins.
 
+At every zero the code also certifies the signs of the first n−1 leading
+principal minors of D by controlling the matrix perturbation over the
+root interval. Their Hermitian pivots give the inertia of that block,
+and the final Schur pivot vanishes. The four-flavour crossings are all
+in the highest band. In increasing energy order the n=5 eight-crossing
+members use the second band (two complex exchanges) and the fourth band
+(one complex exchange), respectively. The n=5 six-crossing member uses
+the highest band.
+
 The [first certificate](certificate_n4_first.json) and
 [second certificate](certificate_n4_second.json) include exact input,
 T, M, primitive determinant, rational brackets and physical-slope
@@ -124,6 +136,10 @@ python3 certify.py input_n4_first.json -o certificate_n4_first.json
 python3 certify.py input_n4_second.json -o certificate_n4_second.json
 python3 certify.py input_n4_mass185.json -o certificate_n4_mass185.json
 python3 algebraic_n5.py input_n5_partial.json -o certificate_n5_partial.json
+python3 algebraic_n5.py input_n5_eight.json -o certificate_n5_eight.json
+python3 algebraic_n5.py input_n5_one_chiral.json -o certificate_n5_one_chiral.json
+python3 box_check.py
+python3 trace_box_check.py
 ```
 
 Each uses only the Python standard library and small exact matrices.
@@ -131,9 +147,12 @@ No cluster job was submitted by the auditor. Finite-coupling sector
 selection, interaction control, thermodynamic matching and unbounded
 microscopic unitary compact Virasoro c are separate open steps.
 
-## Five-flavour cubic clock and a partial result
+## Five-flavour cubic clock
 
-**[Proved and checked, finite leading symbol.]** At the literal
+**[Proved and checked, finite leading symbol.]** The mass-two
+[six-control](certificate_n5_eight.json) and
+[single-imaginary-exchange](certificate_n5_one_chiral.json)
+certificates each have exactly eight simple real momenta. At the literal
 [m=1.89 n=5 tuple](input_n5_partial.json), the algebraic-clock
 [certificate](certificate_n5_partial.json) finds exactly six simple Fermi
 points. The degree-ten secular polynomial has four further nonreal
@@ -172,3 +191,62 @@ refined before the slope and unit-circle product checks. The coverage
 proves the exact real count even when fewer than ten momenta cross.
 Every numerical projection or determinant in this certificate is backed
 by rational enclosures.
+
+At the two eight-crossing points only one off-circle Bloch pair remains.
+Vieta's relations for the highest three Cayley coefficients and intervals
+for the eight real q determine the sum and product of the other two.
+Their positive imaginary part and its negative are distinct. Under
+`z=(1+iq)/(1−iq)` the resulting two moduli are enclosed near
+5.7967256e-6 and 172511.18534 for the six-control tuple, and 9.9050754e-6
+and 100958.34271 for the one-phase tuple. The certificates contain their
+rational bounds. The six-point tuple's four nonreal degrees are counted
+with multiplicity.
+
+## Independent robustness and exclusion checks
+
+For the first mass-two n=4 tuple the
+[manager's joint mass/control box](../algebra/robust_box.json) uses
+16 rational guard momenta around the eight nominal crossings.
+[box_check.py](box_check.py) directly inverts the real symmetric
+8-by-8 representation of h at each guard. Its exact inverse row-sum
+norm gives the same lower bound on the smallest absolute eigenvalue
+as the manager's adjugate calculation at all 16 endpoints. Symmetric
+elimination checks the determinant signs. The worst guard (fourth
+crossing, left endpoint) is 1.0777233605874306e-13 to the digits shown.
+The guards lie at angular offsets ±2 atan(s) from their centres,
+`s=1/1024`, so their squared chord distance is precisely
+`4s²/(1+s²)`. The [independent squared-distance checks](box_check.json)
+retain root chord greater than .553369 and pair-product chord greater
+than .0113003 across the guard arcs.
+
+For simultaneous changes up to epsilon in each of
+`mu,eta,Re/Im(kappaL),Re/Im(kappaR)`, the diagonal changes by at most
+2 epsilon and each adjacent exchange by at most sqrt(2) epsilon, as
+the LL/RR profiles sum to at most one. The physical onsite norm change
+is at most 5 epsilon. Throughout the quoted mass interval
+`m−sqrt(3)>1/4`, so the pair-carrier resolvent norm is bounded by 2
+and its mass derivative `R'=-2R²` by 8. The U and V conversion columns
+are restrictions of x to disjoint rows or columns. Their operator norms
+are at most 2 and their derivative norms at most 8. Differentiating
+`T=-2 U^T R V` bounds its operator derivative by 192 and the two
+Hermitian Bloch hopping terms together by 384. The joint six weak
+halfwidths `guard/20` and mass halfwidth `guard/1536` spend exactly
+half of the guard on this norm budget. The eight disjoint sign changes
+therefore persist and exhaust the degree. These are sufficient widths
+for the leading symbol.
+
+At n=5, writing the Laurent harmonics as F_j, expansion at z=infinity
+gives `F_4/F_5=tr(T^-1 M)`. If all ten Laurent roots lie on the unit
+circle, Vieta requires the magnitude of this trace to be at most ten.
+The trace moduli at the six-control and single-imaginary-exchange
+eight-point tuples exceed 172511 and 100958, respectively. The real
+part of the trace is linear in the four real literal field/exchange
+coefficients and independent of both imaginary exchanges. For the
+[continuation team's six exclusion boxes](../continuation/trace_exclusion.json),
+[trace_box_check.py](trace_box_check.py) checks the 16 physical-field
+corners independently at 180 cubic-clock bits. At fixed m=2 every point
+within max-norm radius .021963774 of the first eight-point tuple, in
+`(mu+eta,mu,Re(kappaL),Re(kappaR))` coordinates, has
+`|Re tr(T^-1 M)|>10.00393863`, for arbitrary imaginary swaps. The
+[other five corner checks](trace_box_check.json) also keep this absolute
+real trace strictly above ten. Other parameter regions remain open.

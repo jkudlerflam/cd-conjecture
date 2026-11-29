@@ -57,3 +57,24 @@ exceeds 7.3319505e-10. The weak complex-amplitude and real-quadrature
 spreads are 7.92 and 1.43e7. A separate [mass-1.89 tuple](audit/input_n5_partial.json)
 has exactly six crossings, with pair chord above 0.04389005 and minimum
 absolute slope above 1.314461e-8.
+
+For a simpler n=5 mass-two input use the five nonzero quadratures
+μ=.011504769, η=−.068377699, κL=−.014628901, κR=−.059600754+1e−8 i.
+It has eight simple crossings, a minimum pair chord above .014893478,
+a minimum physical slope magnitude above 5.204566e−10 and weak
+real-quadrature spread 5,960,075.4. All eight crossings are in the
+second-highest band. [Literal input](audit/input_n5_one_chiral.json) ·
+[Certificate](audit/certificate_n5_one_chiral.json)
+
+For perturbative comparison at n=4, all 16 certified arc endpoints
+of the primary mass-two tuple have an absolute normalized eigenvalue
+guard above 1.07772336e−13. The full seven-variable box preserves
+eight roots and pair chord above 0.0113003. [Exact guard and physical
+widths](ROBUSTNESS.md)
+
+The fixed-mass neighbourhood of the first n=5 eight-root tuple gives a
+quantitative exclusion. Change the four actual real coefficients
+(μ+η, μ, Re κL, Re κR) independently by up to .021963774 in tau units
+and take either imaginary exchange arbitrarily. Throughout this region
+ten unit roots would violate |Re tr(T⁻¹ M)|≤10. This leaves other real
+control regions and carrier masses available. [Exact box](continuation/trace_exclusion.json) · [Independent check](audit/trace_box_check.json)

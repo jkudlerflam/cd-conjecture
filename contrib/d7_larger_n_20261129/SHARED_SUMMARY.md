@@ -12,3 +12,12 @@ real-quadrature ratio is 5.40e8 and complex-amplitude ratio 4.48.
 The full physical hierarchy and the dressed infrared matching remain
 open. The auditor independently certified a second continuation seed.
 At n=5, a different mass-two tuple on the same physical controls already has eight simple crossings, pair chord above 0.010069355 and minimum absolute slope above 7.3319505e-10. The reciprocal construction leaves the fifth cosine unconstrained. Ten real crossings remain open.
+
+The one-phase n=5 tuple in `audit/input_n5_one_chiral.json` has
+eight independently certified crossings, pair chord above .014893478
+and a weak real-generator ratio of 5.96e6. For the first n=5 tuple,
+all ten unit roots are excluded throughout a real-coefficient box of
+radius .021963774 at mass two, with unrestricted imaginary exchanges.
+The n=4 eight-crossing region has an audited endpoint spectral guard
+above 1.07772336e−13. LITERAL_MEMBERS.md gives explicit zero-penalty
+microscopic coefficients satisfying the compatible-ring selector.

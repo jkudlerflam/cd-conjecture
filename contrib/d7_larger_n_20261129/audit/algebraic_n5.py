@@ -9,9 +9,9 @@ import json
 import math
 from pathlib import Path
 
-from certify import (add_band_inertias, evaluate, interval_eval, lagrange_basis, summary_roots,
-                     symbol_polynomials)
-from physical import carrier_hopping, gaussian_det, matrix_at, onsite_matrix
+from certify import (add_band_inertias, evaluate, interval_eval, lagrange_basis, quotient,
+                     sqrt_lower, summary_roots, symbol_polynomials, times)
+from physical import carrier_hopping, gaussian_det, inverse, matrix_at, onsite_matrix
 
 
 def cubic_clock(bits):
@@ -118,6 +118,58 @@ def isolate_chart(poly, bits):
     return sorted(boxes), checks
 
 
+def residual_pair(p, boxes):
+    """Enclose the two nonreal Cayley roots by Vieta after the eight real ones."""
+    def add(x, y):
+        return x[0]+y[0], x[1]+y[1]
+
+    def subtract(x, y):
+        return x[0]-y[1], x[1]-y[0]
+
+    def square(x):
+        lower = 0 if x[0] <= 0 <= x[1] else min(z*z for z in x)
+        return F(lower), max(z*z for z in x)
+
+    def sqrt_bounds(x):
+        assert x[0] > 0
+        return sqrt_lower(x[0], 60), sqrt_lower(x[1], 60)+F(1, 10**60)
+
+    one = (F(1), F(1))
+    real_sum, real_e2 = (F(0), F(0)), (F(0), F(0))
+    for chart, a, b in boxes:
+        q = (a, b) if chart == 'tan' else quotient(one, (a, b))
+        real_e2 = add(real_e2, times(real_sum, q))
+        real_sum = add(real_sum, q)
+    total_sum = quotient((-p[-2][1], -p[-2][0]), p[-1])
+    total_e2 = quotient(p[-3], p[-1])
+    missing_sum = subtract(total_sum, real_sum)
+    missing_product = subtract(subtract(total_e2, real_e2), times(real_sum, missing_sum))
+    re = tuple(v/2 for v in missing_sum)
+    im = sqrt_bounds(subtract(missing_product, square(re)))
+    modulus = sqrt_bounds(quotient(add(square(subtract(one, im)), square(re)),
+                                   add(square(add(one, im)), square(re))))
+    outside = quotient(one, modulus)
+    # Distinct reciprocal moduli correspond to z=(1+iq)/(1-iq).
+    assert 0 < modulus[0] <= modulus[1] < 1 < outside[0]
+    return dict(cayley_real_part=[str(v) for v in re], cayley_positive_imag_part=[str(v) for v in im],
+                inside_bloch_modulus=[str(v) for v in modulus],
+                inside_modulus_decimal=float(sum(modulus)/2), outside_bloch_modulus=[str(v) for v in outside],
+                outside_modulus_decimal=float(sum(outside)/2))
+
+
+def next_highest_harmonic(t, m, onsite_error):
+    """F_(n-1)/F_n = tr(T^-1 M), with a certified modulus lower bound."""
+    n = len(t)
+    ti = inverse(t)
+    components = [sum(ti[i][j]*m[j][i][k] for i in range(n) for j in range(n)) for k in [0, 1]]
+    norm = max(sum(abs(x) for x in row) for row in ti)
+    norm = max(norm, max(sum(abs(x) for x in col) for col in zip(*ti)))
+    error = n*norm*onsite_error
+    lower = sqrt_lower(sum(x*x for x in components), 50)-error
+    return dict(modulus_lower_bound=str(lower), modulus_lower_decimal=float(lower),
+                all_unit_circle_necessary_ceiling=2*n)
+
+
 def certify(data, clock_bits=320, root_bits=80):
     assert data['n'] == 5
     mass, mu, eta = (F(data[key]) for key in ['mass', 'mu', 'eta'])
@@ -140,6 +192,9 @@ def certify(data, clock_bits=320, root_bits=80):
         audit[chart] = counts
     roots = summary_roots(boxes, p, c)
     add_band_inertias(roots, t, m, norm_error)
+    harmonic = next_highest_harmonic(t, m, norm_error)
+    if len(boxes) == 8:
+        roots['residual_complex_pair'] = residual_pair(p, boxes)
     mags2 = [mu**2, (mu+eta)**2, sum(x*x for x in kl), sum(x*x for x in kr)]
     quadratures = [abs(x) for x in [mu, mu+eta, *kl, *kr] if x]
     return dict(controls=data, physical_states=7, clock_bits=clock_bits, root_bits=root_bits,
@@ -150,6 +205,7 @@ def certify(data, clock_bits=320, root_bits=80):
                 C_coefficient_intervals=[[str(x) for x in v] for v in c],
                 finite_polynomial_degree=10, k_pi_multiplicity=0, finite_nonreal_degree=10-len(boxes),
                 simple_real_momenta=len(boxes), charts=audit, **roots,
+                next_highest_harmonic=harmonic,
                 weak_matrix_unit_magnitude_ratio=math.sqrt(float(max(mags2)/min(x for x in mags2 if x))),
                 weak_real_quadrature_magnitude_ratio=float(max(quadratures)/min(quadratures)))
 

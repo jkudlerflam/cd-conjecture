@@ -25,12 +25,12 @@ def imaginary_directions(model, shape, grid, band):
 
 
 def describe(model, shape, candidate, grid, curve):
+    if not candidate['resolved_grid_cut']:
+        return dict(number=None,unresolved=True,observed_grid_count=candidate['number'],
+                    width=candidate['width'],physical_controls=candidate['physical_controls'])
     roots, chord = crossings(model,shape,candidate['level'],grid,curve)
     if len(roots) != candidate['number']:
         return dict(level_degeneracy=True,number=len(roots))
-    # Opposite real-background root pairs have exactly coincident products.
-    if len(roots) > 2 and all(v == 0 for v in shape[3:]):
-        chord = 0.0
     p=candidate['physical_controls']
     quadratures = [p['mu']+p['eta'],p['mu'],p['re_L'],p['im_L'],p['re_R'],p['im_R']]
     magnitude = [quadratures[0],quadratures[1],abs(complex(p['re_L'],p['im_L'])),
@@ -71,17 +71,17 @@ def track(args):
             # Below this precision floor, double-precision eigenvalue ripples
             # make horizontal level sweeps unsuitable as evidence. Preserve the
             # continuation shape/level for independent high-precision analysis.
-            noise=100*np.finfo(float).eps*(1+abs(central['level']))*model.scale
+            noise=central['double_precision_width_floor']
             point['double_precision_width_floor']=float(noise)
             path['points'].append(point)
-            if central['number']>=6 and central['width']>noise:
+            if central['number']>=6 and central['resolved_grid_cut']:
                 directions=imaginary_directions(model,shape,grid,band)
                 for direction,strength in directions:
                     for fraction in (.2,.5,1.):
                         step=min(.03,fraction*central['width']/model.scale/max(strength,1e-15))
                         chiral=np.r_[shape,step*direction]
                         candidate,ccurve=evaluate_candidate(model,chiral,grid)
-                        if candidate['number'] < central['number'] or candidate['width']<=noise:
+                        if candidate['number'] < central['number'] or not candidate['resolved_grid_cut']:
                             continue
                         desc=describe(model,chiral,candidate,grid,ccurve)
                         if desc.get('level_degeneracy') or desc['pair_chord'] < 1e-5:

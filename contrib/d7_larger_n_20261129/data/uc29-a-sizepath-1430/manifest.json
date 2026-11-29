@@ -1,0 +1,39 @@
+{
+  "run": "uc29-a-sizepath-1430",
+  "host": "ias-cluster",
+  "remote_dir": "~/cd-conjecture/runs/uc29-a-sizepath-1430",
+  "git_head": "3de171ee2f181f5efcf703c280bcf26fdd3b8c6c",
+  "git_status_selected": [
+    "?? contrib/d7_larger_n_20261129/continuation/continue_mass.py",
+    "?? contrib/d7_larger_n_20261129/continuation/n4_chiral.json",
+    "?? contrib/d7_larger_n_20261129/continuation/physical_search.py",
+    "?? contrib/d7_larger_n_20261129/continuation/size_path.job.json",
+    "?? contrib/d7_larger_n_20261129/continuation/size_path.py"
+  ],
+  "recipe": "contrib/d7_larger_n_20261129/continuation/size_path.job.json",
+  "files": [
+    "contrib/d7_larger_n_20261129/continuation/continue_mass.py",
+    "contrib/d7_larger_n_20261129/continuation/n4_chiral.json",
+    "contrib/d7_larger_n_20261129/continuation/physical_search.py",
+    "contrib/d7_larger_n_20261129/continuation/size_path.job.json",
+    "contrib/d7_larger_n_20261129/continuation/size_path.py"
+  ],
+  "command": [
+    "python",
+    "contrib/d7_larger_n_20261129/continuation/size_path.py",
+    "--output",
+    "../results/size_paths.json"
+  ],
+  "cwd": "src",
+  "seed": null,
+  "resources": {
+    "account": "physics",
+    "partition": "typhon",
+    "nodes": 1,
+    "ntasks": 1,
+    "cpus-per-task": 1,
+    "mem": "2G",
+    "time": "00:05:00",
+    "qos": "short"
+  }
+}

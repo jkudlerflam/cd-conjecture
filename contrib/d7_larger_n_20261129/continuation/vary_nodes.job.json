@@ -1,0 +1,13 @@
+{
+  "files": [
+    "contrib/d7_larger_n_20261129/continuation/physical_search.py",
+    "contrib/d7_larger_n_20261129/continuation/vary_nodes.py",
+    "contrib/d7_larger_n_20261129/continuation/anchors5.json"
+  ],
+  "command": [
+    "python", "contrib/d7_larger_n_20261129/continuation/vary_nodes.py",
+    "--output", "../results/varied_nodes.json"
+  ],
+  "seed": 112955,
+  "resources": {"cpus-per-task": 1, "mem": "2G", "time": "00:05:00", "qos": "short"}
+}

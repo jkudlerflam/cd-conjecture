@@ -35,8 +35,9 @@ The bit-zero/bit-one A walk has coefficients −1/+1. The B and W walks
 have coefficient −1, the conversion `A R1 → B R0` has coefficient g,
 and `WW → BA−AB` has coefficient lambda. Add the adjoints. The physical
 L1 and R1 field coefficients are tau times `mu+eta` and `mu`. The two
-swap coefficients are tau times `kappaL,kappaR`. The on-site head cost
-and illegal-pair penalty follow the original selector conditions. All
+swap coefficients are tau times `kappaL,kappaR`. The on-site head cost and optional illegal-pair penalty follow the
+nonzero-port selector conditions. Explicit fixed-scale, zero-penalty
+members are given in [LITERAL_MEMBERS.md](LITERAL_MEMBERS.md). All
 coefficients of any fixed microscopic member are chosen before L→∞.
 
 The model still uses 11 Hermitian transition supports, or 22 directed
@@ -62,3 +63,20 @@ dressed momentum and velocity bounds, and unbounded mode growth remain
 open. At five flavours, the mass-two tuple in INTERFACE.md has eight simple crossings. Two roots of its degree-ten polynomial lie off the real momentum chart. The certified mass-1.89 tuple has six crossings.
 
 [Literal source tuple](candidate4_initial.json) · [Exact central certificate](audit/certificate_n4_first.json) · [Independent checker](audit/certify.py) · [Alternative certified seed](audit/certificate_n4_second.json)
+
+
+The one-phase five-flavour tuple μ=.011504769, η=−.068377699,
+κL=−.014628901, κR=−.059600754+i·10⁻⁸ gives eight simple crossings
+in the second-highest band. Its closest pair-product chord exceeds
+.014893478, its smallest normalized physical slope magnitude exceeds
+5.204566e−10 and its weak real-generator spread is about 5.96e6. The
+two remaining complex Bloch roots have moduli near 9.91e−6 and 100958.
+[One-phase input](audit/input_n5_one_chiral.json) · [Exact certificate](audit/certificate_n5_one_chiral.json)
+
+The four-flavour proof also gives a seven-parameter neighbourhood,
+with a normalized spectral guard above 1.07772336e−13 at the endpoints
+of the eight crossing arcs. At n=5 a complementary fixed-mass exclusion
+shows that ten unit roots require a change in the real coefficients
+larger than .021963774 in sup norm from the first mass-two centre.
+Both imaginary swaps may vary freely in this exclusion.
+[Four-flavour robustness](ROBUSTNESS.md) · [Five-flavour exclusion](continuation/trace_exclusion.json)

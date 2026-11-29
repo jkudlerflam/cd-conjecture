@@ -27,16 +27,16 @@ def endpoint(model,x,grid):
     shape=x[1:]
     central,curve=evaluate_candidate(model,shape,grid)
     real=describe(model,shape,central,grid,curve)
-    noise=100*np.finfo(float).eps*(1+abs(central['level']))*model.scale
+    noise=central['double_precision_width_floor']
     output=dict(reciprocal=real,double_width_floor=noise,chiral=None)
-    if central['number']>2*model.n or central['width']<=noise:
+    if not central['resolved_grid_cut']:
         return output
     for direction,strength in imaginary_directions(model,shape,grid,4):
         for fraction in (.2,.55,.95):
             step=min(.03,fraction*central['width']/model.scale/max(strength,1e-15))
             chiral=np.r_[shape,step*direction]
             candidate,curve=evaluate_candidate(model,chiral,grid)
-            if candidate['number']<central['number'] or candidate['width']<noise:
+            if candidate['number']<central['number'] or not candidate['resolved_grid_cut']:
                 continue
             info=describe(model,chiral,candidate,grid,curve)
             if info.get('level_degeneracy') or info['pair_chord']<1e-5:
