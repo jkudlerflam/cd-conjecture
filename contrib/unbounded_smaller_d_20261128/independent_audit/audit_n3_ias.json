@@ -1,0 +1,20 @@
+{
+  "scope": "Independent read-only comparison of archived literal n=3 formal coefficients with exact scalar T",
+  "job_id": "17797354",
+  "allocation_state": "COMPLETED",
+  "exit_code": "0:0",
+  "alloc_cpus": "1",
+  "requested_memory": "2G",
+  "elapsed": "00:00:01",
+  "archived_result": "contrib/unbounded_smaller_d_20261128/data/d7_n3_pilot/full_fock7_n3.json",
+  "archived_result_sha256": "4d998b4ddb5b5f239c693fd9c93fa9b2bce0c64ce80f4738428dd26b77ce49eb",
+  "exact_T_matching_max": 1.0408340855860843e-17,
+  "combined_onsite_max": 2.168404344971009e-19,
+  "combined_onsite_over_T": 5.3028508352245e-16,
+  "full64_Fock_K2_residual": 4.336808689942018e-19,
+  "full64_Fock_K4_residual": 8.673617379884035e-19,
+  "resolvent_solve_max": 2.7755575615628914e-17,
+  "background_projection_max": 4.440892098500626e-16,
+  "bare_no_background_root_count": 2,
+  "coefficient_convention": "lam=g=1 are differentiation units, not a finite-coupling CFT point"
+}

@@ -31,6 +31,26 @@ def main():
         "required_ring_lengths": "multiples of 3",
         "nonzero_port_selection": "not established",
     }
+    n3 = json.loads((base / "independent_audit/audit_n3_controls.json").read_text())
+    c3 = n3["physical_controls"]
+    b3 = 4
+    nu3 = 2 - (delta(b3) + delta(b3 - 1)) / 2
+    density3 = lambda k: (nu3 - 2 + a(k)) / k
+    gamma3 = min(density3(b3 - 1) - density3(b3),
+                 density3(b3 + 1) - density3(b3), -density3(b3))
+    kappa_l = math.hypot(c3["kappaL"]["real"], c3["kappaL"]["imag"])
+    kappa_r = math.hypot(c3["kappaR"]["real"], c3["kappaR"]["imag"])
+    c_bg3 = max(abs(c3["mu"]), abs(c3["mu"] + c3["eta"])) + max(kappa_l, kappa_r)
+    out["n3_same_support_six_control_seed"] = {
+        "b_star": b3, "nu": nu3, "density": density3(b3), "density_gap": gamma3,
+        "Delta": 2 - 2 * math.cos(math.pi / 5),
+        "background_norm_per_site_over_abs_t_bg": c_bg3,
+        "sufficient_abs_t_bg_upper_bound_strict": gamma3 / (2 * c_bg3),
+        "required_ring_lengths": "multiples of 4",
+        "condition_on_conversion": "abs(g) < Delta",
+        "extra_WR1_projector": False,
+        "nonzero_port_selection": "not established",
+    }
     target = base / "selection_budget.json"
     target.write_text(json.dumps(out, indent=2) + "\n")
     print(json.dumps(out, indent=2))

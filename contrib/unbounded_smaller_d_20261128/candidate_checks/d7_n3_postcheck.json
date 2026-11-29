@@ -1,0 +1,32 @@
+{
+  "input": "contrib/unbounded_smaller_d_20261128/data/d7_n3_pilot/full_fock7_n3.json",
+  "input_sha256": "4d998b4ddb5b5f239c693fd9c93fa9b2bce0c64ce80f4738428dd26b77ce49eb",
+  "exact_scalar_T_vs_literal_residual": 1.0408340855860843e-17,
+  "exact_candidate_local_checks": {
+    "d": 7,
+    "hermiticity_max": 0.0,
+    "charge_commutator_max": 0.0,
+    "forbidden_count_violations": 0,
+    "literal_hermitian_transitions": 11,
+    "directed_offdiagonal_matrix_units": 22,
+    "extra_diagonal_bond_matrix_units": 0
+  },
+  "literal_two_cell_code_count": 64,
+  "h2_gaussian_residual_over_T": 1.0605701670449e-15,
+  "h4_full_fock_quartic_residual": 8.673617379884035e-19,
+  "normalized_quartic_two_particle_operator_norm": 0.06412165729970751,
+  "normalized_quartic_norm_scope": "Two-particle coefficient W after removing constant/quadratic pieces, divided by alpha_clock^4; not a many-cell interaction norm.",
+  "background_projection_residuals": {
+    "mu": 4.440892098500626e-16,
+    "eta": 2.220446049250313e-16,
+    "zeta": 1.1102230246251565e-16,
+    "kappaL": 1.1102230246251565e-16,
+    "kappaR": 1.1102230246251565e-16,
+    "kappaL_imag": 1.1102230246251565e-16,
+    "kappaR_imag": 1.1102230246251565e-16
+  },
+  "weak_complex_matrix_unit_magnitude_spread": 2.5520458807359736,
+  "weak_real_Hermitian_basis_coefficient_spread": 28964.744214201997,
+  "coefficient_spread_scope": "Only the weak controls after dividing by common tau; the complete microscopic hierarchy including g,lambda,K is not certified here.",
+  "optional_zeta": "The pilot also tested WR1 projection. The certified candidate has zeta=0 and does not use that extra diagonal monomial."
+}

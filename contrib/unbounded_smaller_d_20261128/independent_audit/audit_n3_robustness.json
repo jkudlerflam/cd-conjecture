@@ -1,0 +1,22 @@
+{
+  "scope": "Conservative sufficient six-control leading-symbol box, fixed mass two; not necessary tuning",
+  "independent_absolute_control_halfwidth": "1/10000000000000",
+  "controls": [
+    "mu",
+    "eta",
+    "Re(kappaL)",
+    "Im(kappaL)",
+    "Re(kappaR)",
+    "Im(kappaR)"
+  ],
+  "norm_bound": "10564237081/71874000000",
+  "perturbation_norm_bound": "3/5000000000000",
+  "endpoint_determinant_margin": "69179160953767531298673588099450571/235287391436870264279976748056750000000000000000",
+  "determinant_perturbation_bound": "697519406900193605916103101903907/17937055125000000000000000000000000000000000000",
+  "endpoint_determinant_margin_decimal": 2.9401983902026865e-13,
+  "determinant_perturbation_bound_decimal": 3.8887063792763675e-14,
+  "six_simple_roots_throughout_box": true,
+  "all_21_pair_sum_chords_exactly_greater_than": "1/40",
+  "author_sharper_chord_bound_source_audited": 0.029624098910474298,
+  "limitations": "No hopping/mass variation, finite-port or higher-conversion errors, interacting IR or arbitrary-n conclusion."
+}

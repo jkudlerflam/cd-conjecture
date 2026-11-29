@@ -62,6 +62,42 @@ No substitute model was requested.
   scalar selector and independent n2 physical/Fock audit successfully.
   Auditor completed its initial task, then received a distinct follow-up
   to challenge n=3 controls and certificates independently.
+- First publication: **9054e32d**, seven-state n2 audited seed and d8
+  pilot provenance, pushed to main. Foreign tracked edits required a
+  fetch instead of rebase at that instant; HEAD/upstream were verified
+  equal (`0 0`). Other chats' files and index entries were preserved.
+- 23:55–23:57 UTC: Auditor independently certified the n3 six-control
+  same-support seed: six simple roots, all 21 pair sums separated by
+  chord >1/40, actual physical control projection and eigenvalue slopes.
+  No WR1 projector or additional state is used. The matched four-control
+  restriction and expanded seven-control option remain distinguished.
+- 23:57:05 UTC: IAS job **17797354** COMPLETED 0:0; status/logs/fetch,
+  source snapshot hashes and all 64 Fock-state residuals checked. Raw
+  data copied to `data/d7_n3_pilot/`. Manager's independent comparison
+  against the auditor's exact T gives maximum difference 1.05e-17.
+  No Team A job remains active.
+- The manager reran both the exact n3 certificate and independent n3
+  control audit. `verify_pilots.py` passes archive/allocation/residual
+  checks for both completed runs. Team B's independent n2 audits were
+  read and agree on the finite result and scope limits.
+- All initial worker assignments and a substantive independent n3
+  follow-up are complete or being frozen for the second checkpoint.
+  The continuation target is n4 within the same six-control support,
+  followed by an arbitrary-n mechanism and microscopic matching.
+- Worker completion: compression and candidate researchers have frozen
+  all sources; the independent auditor separately certified the n3
+  six-control box and the IAS-to-rational matching, then froze its files.
+  All three workers report no active jobs. Every requested role produced
+  a substantive checked result and communicated concrete data to peers.
+- Final checks: both source snapshots and allocations pass
+  `verify_pilots.py`; exact n3 roots and the independent six-control
+  robustness proof pass; all Python sources compile; the owned diff has
+  no whitespace errors. The robustness audit requires the documented
+  NumPy/SciPy interpreter through its helper import; a rerun in that
+  environment passed after plain system Python lacked NumPy.
+- The first attempt at the second publication yielded to Team E's active
+  campaign Git lock; no overlapping mutation was attempted and its lock
+  was preserved. The manager then retried at the next safe checkpoint.
 
 The coordinator exclusively owns shared REPORT/UPDATES/STATUS/README and
 the campaign registry. Team A will provide SHARED_SUMMARY.md for integration.

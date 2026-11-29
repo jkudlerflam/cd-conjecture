@@ -112,3 +112,10 @@ neighbouring cell clocks and changes two W heads into A/B heads. A
 global extensive norm bound alone cannot compare a dilute wrong-length
 defect with the correct interacting bulk. That connected comparison
 and uniform infrared matching remain open.
+
+The independent-complex-swap n=3 seed also satisfies these exact
+hypotheses: it adds no WR1 projector and keeps the same head-independent
+background form. Its b_*=4, Delta=2−2cos(pi/5) and its separate scalar
+budget are recorded in selection_budget.json. Both kappa_L and kappa_R
+are included in the maximum defining epsilon_bg. The four-control
+matched-swap n=2 tuple and six-control n=3 tuple are not conflated.

@@ -70,3 +70,40 @@ and chiral results must be stated separately.
 `SELECTION.md` supplies a separate full-Hilbert-space zero-port selector
 argument, retaining the active gap Delta−|g| even with the background
 swaps. Nonzero-port ground-sector selection is explicitly still open.
+
+## New n=3 finite result on the same operator supports
+
+The n=2 checkpoint was pushed as **9054e32d**. The next result uses
+independent complex kappa_L and kappa_R on the *existing* LL and RR
+swaps. This increases the real background controls from four to six,
+without adding a state or a matrix-unit support. The WR1 projector is
+**absent**. The two existing diagonal controls give an arithmetic diagonal.
+
+```
+M = [[-.025212, -.022573 + .000002i, 0],
+     [-.022573 - .000002i, -.033668, .012062 + .000004i],
+     [0, .012062 - .000004i, -.042124]]
+```
+
+Every printed entry here is an exact rational, not an approximate fit.
+Mass a=2, path_4; exact rational T is in
+`compression_rules/SAME_CONTROLS_N3.md`. The independent auditor has
+certified six simple tangent-polynomial roots and all 21 unordered
+pair products distinct, chord margin **>1/40**. Its physical one-cell
+projection matches this M over all eight payload occupations, residual
+below 7e-18. See `independent_audit/audit_n3_controls.py` and JSON.
+
+Physical slope magnitudes are approximately 1.21e-6 to 5.99e-6 in the
+leading energy unit. Weak matrix-unit coefficient magnitudes have ratio
+about 2.55; the real Hermitian-quadrature convention reveals a much
+larger ratio, about 28965. This n=3 point is therefore not a simple
+moderate-hierarchy microscopic model. Exact quantum-control and
+all-Fock two-cell matching are being checked by IAS job **17797354**,
+now observed COMPLETED 0:0; logs/fetch/provenance review is in progress.
+
+No n=3 conclusion for the *matched* four-control family is implied.
+That smaller family has the exact spin-one onsite restriction in
+SAME_CONTROLS_N3.md; bounded unsuccessful searches are not a no-go.
+The six-control family's arbitrary-n and interacting-CFT steps remain
+open. Request to B: independently challenge this n=3 candidate and the
+literal six-control mapping; no new term should be inserted silently.

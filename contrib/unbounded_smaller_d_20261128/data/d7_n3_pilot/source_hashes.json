@@ -1,0 +1,10 @@
+{
+  "src/contrib/unbounded_smaller_d_20261128/candidate_checks/bond7_background.py": "7f3ccb474a05f281c8ac08ed26ee8337b78f76696ec88c80d610a27f1025ee60",
+  "src/contrib/unbounded_smaller_d_20261128/candidate_checks/bond8.py": "dd504d0c1f26653387aa04bfeb829fcde6d0e05da89e0c951128e15e8815f831",
+  "src/contrib/unbounded_smaller_d_20261128/candidate_checks/full_fock7.py": "9159d2b3ef49763ea81ff7ecb76aa4d21ae03abea1eee29a0e50ce4094411438",
+  "src/contrib/unbounded_smaller_d_20261128/candidate_checks/full_fock8.py": "55179c829e471b45d1bd8537c254d17849f1eeb6f4c1617845145e356aae4bc0",
+  "src/contrib/unbounded_smaller_d_20261128/pilot7_n3.job.json": "5fca6aa17787063a92bf76a24500b022996bbee4b21bc066d4215983949f9dd2",
+  "manifest.json": "086b5ed8c670277e5f071290531a8b3957c9c93e552b1177242d349c1261b2bd",
+  "batch.sh": "9a5b10cabac8fab5a196637ad98699501fad767182078e51c55b8f6eabc16f1e",
+  "environment.sh": "1414eca5bdeff9ebe6b77506b3db65002f70d65352d7850642b7854fc5b3fbfd"
+}

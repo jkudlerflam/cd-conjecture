@@ -15,5 +15,18 @@
   "background_norm_per_site_over_abs_t_bg": 0.04921807267341564,
   "sufficient_abs_t_bg_upper_bound_strict": 0.2671695636483337,
   "required_ring_lengths": "multiples of 3",
-  "nonzero_port_selection": "not established"
+  "nonzero_port_selection": "not established",
+  "n3_same_support_six_control_seed": {
+    "b_star": 4,
+    "nu": 0.9823594983583304,
+    "density": -0.15891862259789113,
+    "density_gap": 0.008980360755781736,
+    "Delta": 0.3819660112501051,
+    "background_norm_per_site_over_abs_t_bg": 0.10145322062928044,
+    "sufficient_abs_t_bg_upper_bound_strict": 0.04425862826275774,
+    "required_ring_lengths": "multiples of 4",
+    "condition_on_conversion": "abs(g) < Delta",
+    "extra_WR1_projector": false,
+    "nonzero_port_selection": "not established"
+  }
 }
