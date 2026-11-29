@@ -1,0 +1,14 @@
+{
+  "archive": "6339fe32e089784777c3eaccd3e3d536c9a644b8bc2e2ca1070ace0a0298ecdf",
+  "snapshot_source": {
+    "contrib/d7_microscopic_checks_20261129/finite/finite_conversion.py": "d9fa408d90e2109469ced862d88a578c6871f1aaaa03108c5636a2525ab25e8d",
+    "contrib/d7_microscopic_checks_20261129/finite/pilot.job.json": "969e8a7fe1181c0ef38eb1a6f4c8f40d8b0f040c09b50938998e8fab14935da9",
+    "contrib/d7_microscopic_checks_20261129/finite/pilot_input.json": "937941b181851bbb48e2dc6de85208aad655a765e992056bc76d44a9bae56b7b",
+    "contrib/unbounded_smaller_d_20261128/candidate_checks/bond7_background.py": "7f3ccb474a05f281c8ac08ed26ee8337b78f76696ec88c80d610a27f1025ee60",
+    "contrib/unbounded_smaller_d_20261128/candidate_checks/bond8.py": "dd504d0c1f26653387aa04bfeb829fcde6d0e05da89e0c951128e15e8815f831",
+    "contrib/unbounded_smaller_d_20261128/candidate_checks/exact_seed7_n3.json": "800fe3dcb5c7e4f9d0c775f24766112d4567f4a1a10f1e13d5580f8a0837cd79",
+    "contrib/unbounded_smaller_d_20261128/candidate_checks/full_fock7.py": "9159d2b3ef49763ea81ff7ecb76aa4d21ae03abea1eee29a0e50ce4094411438",
+    "contrib/unbounded_smaller_d_20261128/candidate_checks/full_fock8.py": "55179c829e471b45d1bd8537c254d17849f1eeb6f4c1617845145e356aae4bc0"
+  },
+  "result": "b99e65bcc43071cb68adb75dc8d74ec974f509510a1d6db6e090ede3e53e40ab"
+}

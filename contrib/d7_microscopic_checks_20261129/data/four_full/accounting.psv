@@ -1,0 +1,2 @@
+JobIDRaw|JobName|State|ExitCode|Elapsed|AllocCPUS|ReqMem|Timelimit|NodeList|Partition|Account|QOS|Submit|Start|End
+17809535|cd-d7-micro-four-all-20261129T1431Z|COMPLETED|0:0|00:00:04|1|2G|00:05:00|typhon-node30|typhon|physics|short|2026-11-29T09:30:20|2026-11-29T09:30:21|2026-11-29T09:30:25

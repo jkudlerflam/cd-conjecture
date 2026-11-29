@@ -1,0 +1,42 @@
+{
+  "run": "d7-micro-product-20261129T1425Z",
+  "host": "ias-cluster",
+  "remote_dir": "~/cd-conjecture/runs/d7-micro-product-20261129T1425Z",
+  "git_head": "aaed4b38804c339e64cedb31533e5f82f81850bf",
+  "git_status_selected": [
+    "?? contrib/d7_microscopic_checks_20261129/audit.job.json",
+    "?? contrib/d7_microscopic_checks_20261129/auditor/green_audit.py",
+    "?? contrib/d7_microscopic_checks_20261129/auditor/spectral_audit.py"
+  ],
+  "recipe": "contrib/d7_microscopic_checks_20261129/audit.job.json",
+  "files": [
+    "contrib/d7_microscopic_checks_20261129/audit.job.json",
+    "contrib/d7_microscopic_checks_20261129/auditor/green_audit.py",
+    "contrib/d7_microscopic_checks_20261129/auditor/spectral_audit.py"
+  ],
+  "command": [
+    "python",
+    "contrib/d7_microscopic_checks_20261129/auditor/spectral_audit.py",
+    "--g",
+    ".001",
+    ".01",
+    "--digits",
+    "50",
+    "--repeat-digits",
+    "35",
+    "--output",
+    "../results/spectral_audit.json"
+  ],
+  "cwd": "src",
+  "seed": null,
+  "resources": {
+    "account": "physics",
+    "partition": "typhon",
+    "nodes": 1,
+    "ntasks": 1,
+    "cpus-per-task": 1,
+    "mem": "2G",
+    "time": "00:05:00",
+    "qos": "short"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "archive": "fbeb984d807ceb3446ecef00fae81c99da24a191bfb74d8d38efa485a030eeeb",
+  "snapshot_source": {
+    "contrib/d7_microscopic_checks_20261129/audit.job.json": "1d58efd68ab995ef8a86482400ab81f85f1656c15b8c25812ab2acf1b0044c8b",
+    "contrib/d7_microscopic_checks_20261129/auditor/green_audit.py": "8c2a153ba56f38e3643b238c05ee8a41a64bbf9a3ae0e6b7c2c81e6c1992b684",
+    "contrib/d7_microscopic_checks_20261129/auditor/spectral_audit.py": "ba43f44b359dfe5ae48cfeeb6cb69c016f3dae61f4b1d37510c967f7c05bd15b"
+  },
+  "result": "90111d6c5028dbbabba00a4e4c7f0a8aa06c4cd80b26203a23c346f9a6279989"
+}

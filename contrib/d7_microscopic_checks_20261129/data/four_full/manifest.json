@@ -1,0 +1,43 @@
+{
+  "run": "d7-micro-four-all-20261129T1431Z",
+  "host": "ias-cluster",
+  "remote_dir": "~/cd-conjecture/runs/d7-micro-four-all-20261129T1431Z",
+  "git_head": "6e9e494819d40d925db1113ded0157ab911b7c34",
+  "git_status_selected": [
+    "?? contrib/d7_microscopic_checks_20261129/data/four/n4_order4.json",
+    "?? contrib/d7_microscopic_checks_20261129/literal/full_conversion.py",
+    "?? contrib/d7_microscopic_checks_20261129/literal/n4_conversions.json",
+    "?? contrib/d7_microscopic_checks_20261129/literal/n4_order4_cases.json",
+    "?? contrib/d7_microscopic_checks_20261129/n4-full-conversion.job.json"
+  ],
+  "recipe": "contrib/d7_microscopic_checks_20261129/n4-full-conversion.job.json",
+  "files": [
+    "contrib/d7_microscopic_checks_20261129/data/four/n4_order4.json",
+    "contrib/d7_microscopic_checks_20261129/literal/bond_projection.py",
+    "contrib/d7_microscopic_checks_20261129/literal/full_conversion.py",
+    "contrib/d7_microscopic_checks_20261129/literal/n4_conversions.json",
+    "contrib/d7_microscopic_checks_20261129/literal/n4_order4_cases.json",
+    "contrib/d7_microscopic_checks_20261129/n4-full-conversion.job.json"
+  ],
+  "command": [
+    "python",
+    "contrib/d7_microscopic_checks_20261129/literal/full_conversion.py",
+    "contrib/d7_microscopic_checks_20261129/literal/n4_order4_cases.json",
+    "contrib/d7_microscopic_checks_20261129/literal/n4_conversions.json",
+    "contrib/d7_microscopic_checks_20261129/data/four/n4_order4.json",
+    "--output",
+    "../results/full_conversion.json"
+  ],
+  "cwd": "src",
+  "seed": null,
+  "resources": {
+    "account": "physics",
+    "partition": "typhon",
+    "nodes": 1,
+    "ntasks": 1,
+    "cpus-per-task": 1,
+    "mem": "2G",
+    "time": "00:05:00",
+    "qos": "short"
+  }
+}

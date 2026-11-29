@@ -21,3 +21,19 @@ the three distinct task IDs above without an availability error.
 rational and physical four-flavour hopping agree within 2.09e−17 per
 entry. Team A supplied a mass-two candidate with eight leading crossings.
 Both physical and high-precision checks are underway.
+
+14:24–14:26 UTC. The sparse n=3 charged resolvent (17809524) found six
+normal-ordered crossings at g=.001 and four at .01. The independent
+50-digit product spectral calculation (17809526) reproduced them.
+Team A supplied its first n=4 seed. The direct literal K2 and independent
+rational matrix both have eight roots. The four-flavour K4 pilot (17809528)
+measured the full 256-state interaction.
+
+14:27–14:30 UTC. The finite-conversion researcher bounded omitted orders
+with an exact rational grid recurrence and verified the entire real
+momentum chart. The dedicated auditor independently checked the tail,
+the determinant and the interval transformations, and reproduced the
+n=4 finite-g 8,8,0 result with high-precision product spectra (17809533).
+A separate 256-state physical run (17809535) measured the nonquadratic
+norm at the same couplings. The auditor also checked the coordinator's
+finite-port sector comparison and the manager's two-open-cell bound.

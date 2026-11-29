@@ -1,0 +1,35 @@
+{
+  "run": "d7-micro-four-20261129T1426Z",
+  "host": "ias-cluster",
+  "remote_dir": "~/cd-conjecture/runs/d7-micro-four-20261129T1426Z",
+  "git_head": "3de171ee2f181f5efcf703c280bcf26fdd3b8c6c",
+  "git_status_selected": [
+    "?? contrib/d7_microscopic_checks_20261129/literal/n4_order4_cases.json",
+    "?? contrib/d7_microscopic_checks_20261129/n4-order4.job.json"
+  ],
+  "recipe": "contrib/d7_microscopic_checks_20261129/n4-order4.job.json",
+  "files": [
+    "contrib/d7_microscopic_checks_20261129/literal/bond_projection.py",
+    "contrib/d7_microscopic_checks_20261129/literal/n4_order4_cases.json",
+    "contrib/d7_microscopic_checks_20261129/n4-order4.job.json"
+  ],
+  "command": [
+    "python",
+    "contrib/d7_microscopic_checks_20261129/literal/bond_projection.py",
+    "contrib/d7_microscopic_checks_20261129/literal/n4_order4_cases.json",
+    "--output",
+    "../results/n4_order4.json"
+  ],
+  "cwd": "src",
+  "seed": null,
+  "resources": {
+    "account": "physics",
+    "partition": "typhon",
+    "nodes": 1,
+    "ntasks": 1,
+    "cpus-per-task": 1,
+    "mem": "2G",
+    "time": "00:05:00",
+    "qos": "short"
+  }
+}

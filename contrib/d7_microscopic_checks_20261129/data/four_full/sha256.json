@@ -1,0 +1,12 @@
+{
+  "archive": "33c3c465e2160c7b4eb0c0b2275dc08bc485ed499f45ab3b4f78f7d0f9d190d7",
+  "snapshot_source": {
+    "contrib/d7_microscopic_checks_20261129/data/four/n4_order4.json": "d5621775a57af558e10382d2420b96c8b1024aa12b6f8698b2dae0326c446ba1",
+    "contrib/d7_microscopic_checks_20261129/literal/bond_projection.py": "213124e9e7063008c70a9d7d97b6620dfdc513ea74ac117e48e80a1c1c040207",
+    "contrib/d7_microscopic_checks_20261129/literal/full_conversion.py": "c155c566a3054803c48da807f09e76cef7f2f5288009438dcfd88e6144996540",
+    "contrib/d7_microscopic_checks_20261129/literal/n4_conversions.json": "83338e7ef599aff8dc435c2c0439a7124d744ff72d6e17bd40752c402c080d36",
+    "contrib/d7_microscopic_checks_20261129/literal/n4_order4_cases.json": "c4a1310d1f40574be2485052aaa826a1d9a33d3370a5c650bdcde288a6d129cb",
+    "contrib/d7_microscopic_checks_20261129/n4-full-conversion.job.json": "92ed0af462118dcc23b1d8a887ea92f7cbd27db008f6e0522bbda85946788bca"
+  },
+  "result": "ff6cfb1f3282fea8ee4a07bb0825389ed5416ccc6d1b12f770f3d622bc59f99f"
+}

@@ -33,3 +33,45 @@ The sparse checker takes a literal parameter [JSON](literal/pilot_cases.json).
 Its charge-0,1 option constructs the entire one-particle Bloch matrix
 without the exponential Fock basis. Full Fock comparisons require all
 charges. See [run record](RUNS.md).
+
+## Finite conversion and the first four-flavour candidate
+
+We froze [Team A's first mass-two tuple](../d7_larger_n_20261129/candidate4_initial.json)
+at SHA-256 `4477fe95ba9e8f027dc8adae126d945708a6e3f3c68f32ee3522050410442132`.
+Two independent rational calculations confirm eight simple zeros of
+the leading physical symbol, four per orientation, in the highest
+band. Minimum slope exceeds 7.16444e−11 t₀ and the 36 unordered
+pair products have minimum chord greater than .01911280. Literal
+word coefficients in binary64 move individual roots by up to 1.45e−7
+cell radians relative to the exact rational map. [Literal root and
+precision checks](literal/candidate4_initial_check.json) · [Independent
+Pfaffian check](auditor/n4_pfaffian.json).
+
+At n=3 and fixed weak controls in t₀ units, two independent IAS
+solvers on all 64 payloads agree on six vacuum-normal-ordered quadratic
+crossings at g=.001 and four at g=.01. The nonquadratic term at port
+order two has norm 9.26752e−8 and 9.27036e−6 t₀, respectively, or
+.07642 and 7.64462 times the original slowest slope. The pair chords
+at these two points are .01528164 and .01489737. Weak fields and swaps
+scale with t₀ when g changes. [Sparse resolvent](data/conversion/) ·
+[Independent spectral reconstruction](data/spectral/).
+
+At n=4, rational series with a bound on every omitted conversion order
+give eight simple quadratic zeros at g=1e−6, 3e−6, 1e−5 and 3e−5.
+Their minimum pair chords exceed .01908, .01894, .01525 and .00731.
+The same calculation excludes any quadratic zeros at g=1e−4, 3e−4
+and .001 with these physical controls. These statements are for the
+one-body part of the exact second port-order coefficient. The separate spectral solver reproduced counts 8, 8 and 0 at g=1e−6,
+1e−5 and 1e−4. Its root angles agree with the rational truncation to
+4.45e−16 cell radians. The auditor independently derived the series
+remainder and checked the complete real-root coverage.
+[Finite-conversion enclosures](finite/rational_results.json).
+
+The full 256-state four-flavour quartic term has nonquadratic norm
+.16990660 g² t₀ at leading order in g. The two-particle block alone
+gives .10855042 g² t₀. The complete local nonquadratic norms at finite g are
+1.6990660341e−13 t₀ at 1e−6, 1.6990660350e−11 t₀ at 1e−5, and
+1.6990661218e−9 t₀ at 1e−4. At the first two points these are about
+.00237 and .240 times the actual finite-g slowest slope.
+[All 256 payloads](data/four_full/) · [Independent low-charge audit](data/four_spectral/). [Fourth-order conversion data](data/four/n4_order4.json) ·
+[Two-cell finite-port bound](FINITE_PORT.md).

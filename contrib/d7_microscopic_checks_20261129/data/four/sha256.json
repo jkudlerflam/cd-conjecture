@@ -1,0 +1,9 @@
+{
+  "archive": "79b4bbf509f1a38095bffd14642318b26899a26fcf3b47c9ff7b807a069e7310",
+  "snapshot_source": {
+    "contrib/d7_microscopic_checks_20261129/literal/bond_projection.py": "213124e9e7063008c70a9d7d97b6620dfdc513ea74ac117e48e80a1c1c040207",
+    "contrib/d7_microscopic_checks_20261129/literal/n4_order4_cases.json": "c4a1310d1f40574be2485052aaa826a1d9a33d3370a5c650bdcde288a6d129cb",
+    "contrib/d7_microscopic_checks_20261129/n4-order4.job.json": "d405981de2104a09689aeecd71a89c9a6964f7937345deadc4c09cc34170ee95"
+  },
+  "result": "d5621775a57af558e10382d2420b96c8b1024aa12b6f8698b2dae0326c446ba1"
+}

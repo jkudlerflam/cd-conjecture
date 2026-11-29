@@ -1,0 +1,4 @@
+{
+  "seed": "contrib/unbounded_smaller_d_20261128/candidate_checks/exact_seed7_n3.json",
+  "conversions": [0.0001, 0.001, 0.003, 0.01, 0.03, 0.1]
+}

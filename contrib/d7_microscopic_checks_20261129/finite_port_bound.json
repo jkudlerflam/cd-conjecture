@@ -1,0 +1,86 @@
+[
+  {
+    "n": 3,
+    "g": "1/10000",
+    "port": "1/10000000000",
+    "code_dimension": 64,
+    "alpha4_bounds": [
+      "1909/100000",
+      "191/10000"
+    ],
+    "delta_active_head_lower": "3819/10000",
+    "W_clock_gap_lower": "1",
+    "physical_weak_density_multiplier_upper": "51/500",
+    "tau_bounds": [
+      1.909e-30,
+      1.91e-30
+    ],
+    "normalized_ordered_energy_error_upper": 8.299585322323189e-10,
+    "normalized_gap_error_upper": 1.6599170644646378e-09,
+    "physical_energy_error_upper": 1.5843908380314967e-39,
+    "energy_error_over_readout_slope_upper": 0.000691632110193599,
+    "reference_lower_value_for_slow_slope": "0.0000012",
+    "compatible_ring_selector": {
+      "nu": 0.9823594983583304,
+      "sigma": 0.04490180377890862,
+      "gamma": 0.008980360755781725,
+      "wrong_cell_margin": 0.04490180349606591
+    }
+  },
+  {
+    "n": 3,
+    "g": "1/1000",
+    "port": "1/1000000000",
+    "code_dimension": 64,
+    "alpha4_bounds": [
+      "1909/100000",
+      "191/10000"
+    ],
+    "delta_active_head_lower": "3819/10000",
+    "W_clock_gap_lower": "1",
+    "physical_weak_density_multiplier_upper": "51/500",
+    "tau_bounds": [
+      1.909e-26,
+      1.91e-26
+    ],
+    "normalized_ordered_energy_error_upper": 8.350024865444278e-10,
+    "normalized_gap_error_upper": 1.6700049730888556e-09,
+    "physical_energy_error_upper": 1.5940197468133126e-35,
+    "energy_error_over_readout_slope_upper": 0.0006958354054536898,
+    "reference_lower_value_for_slow_slope": "0.0000012",
+    "compatible_ring_selector": {
+      "nu": 0.9823594983583304,
+      "sigma": 0.04490180377890862,
+      "gamma": 0.008980360755781725,
+      "wrong_cell_margin": 0.0449018009504815
+    }
+  },
+  {
+    "n": 4,
+    "g": "1/1000000",
+    "port": "1/1000000000000000",
+    "code_dimension": 256,
+    "alpha4_bounds": [
+      "1/144",
+      "1/144"
+    ],
+    "delta_active_head_lower": "2679/10000",
+    "W_clock_gap_lower": "183/250",
+    "physical_weak_density_multiplier_upper": "77/500",
+    "tau_bounds": [
+      6.944444444444445e-45,
+      6.944444444444445e-45
+    ],
+    "normalized_ordered_energy_error_upper": 6.485720070438709e-15,
+    "normalized_gap_error_upper": 1.2971440140877418e-14,
+    "physical_energy_error_upper": 4.503972271137992e-59,
+    "energy_error_over_readout_slope_upper": 9.058268254802666e-05,
+    "reference_lower_value_for_slow_slope": "0.0000000000716",
+    "compatible_ring_selector": {
+      "nu": 1.2722914399315188,
+      "sigma": 0.022064945291510818,
+      "gamma": 0.0036774908819184695,
+      "wrong_cell_margin": 0.02206494529150799
+    }
+  }
+]

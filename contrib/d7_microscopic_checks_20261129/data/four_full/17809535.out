@@ -1,0 +1,4 @@
+1e-06 8 1.6990660341217542e-13 {'shifted_relative_residual': 2.9441562774239917e-15, 'normalized_tail_identity_error': 1.1102230246251565e-16, 'odd_fifth_coefficient_max': 0.0, 'hermiticity_error': 1.3877787807814457e-16}
+1e-05 8 1.6990660349895238e-11 {'shifted_relative_residual': 2.7365856676212165e-15, 'normalized_tail_identity_error': 8.326672684688674e-17, 'odd_fifth_coefficient_max': 0.0, 'hermiticity_error': 1.6653345369377348e-16}
+0.0001 0 1.6990661217666126e-09 {'shifted_relative_residual': 3.1926832788914195e-15, 'normalized_tail_identity_error': 1.1102230246251565e-16, 'odd_fifth_coefficient_max': 0.0, 'hermiticity_error': 1.6653345369377348e-16}
+0.001 0 1.699074799515029e-07 {'shifted_relative_residual': 3.5347564873440715e-15, 'normalized_tail_identity_error': 1.1102230246251565e-16, 'odd_fifth_coefficient_max': 0.0, 'hermiticity_error': 2.220446049250313e-16}

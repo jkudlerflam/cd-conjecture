@@ -1,0 +1,13 @@
+{
+  "files": [
+    "contrib/d7_microscopic_checks_20261129/auditor/green_audit.py",
+    "contrib/d7_microscopic_checks_20261129/auditor/spectral_audit.py"
+  ],
+  "command": [
+    "python", "contrib/d7_microscopic_checks_20261129/auditor/spectral_audit.py",
+    "--g", ".001", ".01", "--digits", "50", "--repeat-digits", "35",
+    "--output", "../results/spectral_audit.json"
+  ],
+  "seed": null,
+  "resources": {"cpus-per-task": 1, "mem": "2G", "time": "00:05:00", "qos": "short"}
+}

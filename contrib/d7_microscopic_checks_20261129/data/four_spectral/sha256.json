@@ -1,0 +1,12 @@
+{
+  "archive": "d51d0ae76c4e1b98b9a8fa48516de8c1b87d204a8f50f2d070e29d9a5bb516a2",
+  "snapshot_source": {
+    "contrib/d7_larger_n_20261129/candidate4_initial.json": "4477fe95ba9e8f027dc8adae126d945708a6e3f3c68f32ee3522050410442132",
+    "contrib/d7_microscopic_checks_20261129/auditor/green_audit.py": "8c2a153ba56f38e3643b238c05ee8a41a64bbf9a3ae0e6b7c2c81e6c1992b684",
+    "contrib/d7_microscopic_checks_20261129/auditor/n4_spectral.py": "ae54a07de856dce19a588b6ecd0e24dd3aa405952afd25e4efdc7a52e69b0bab",
+    "contrib/d7_microscopic_checks_20261129/auditor/pfaffian_band.py": "bff86e8a94200cb7c3f05674769994ea8b86116f7f0c4f75ad4c1db54d4f925a",
+    "contrib/d7_microscopic_checks_20261129/auditor/spectral_audit.py": "ba43f44b359dfe5ae48cfeeb6cb69c016f3dae61f4b1d37510c967f7c05bd15b",
+    "contrib/d7_microscopic_checks_20261129/n4-spectral.job.json": "435a91fcd8d3b5d7fa11c1d7df17938258c1b7f129886e85a1c27bf64171c612"
+  },
+  "result": "16b2091f3cb2f238d472f204422096fc541d40ff6540024f92aa5fa1ee22ee1b"
+}

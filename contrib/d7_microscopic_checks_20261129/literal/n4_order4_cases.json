@@ -1,0 +1,20 @@
+[
+  {
+    "name": "first_n4_peer_candidate_full_fock_order4",
+    "n": 4,
+    "mass": 2.0,
+    "walk_phases_rad": {"A": [0, 0], "B": [0, 0]},
+    "port": {"AB": [-1, 0], "BA": [1, 0]},
+    "conversion_phase_rad": 0.0,
+    "background": {
+      "mu": -0.0365133268355059,
+      "eta": -0.0576298939015913,
+      "kL_re": -0.0210017601954765,
+      "kL_im": 3.11169613983285e-10,
+      "kR_re": -0.0591949114590202,
+      "kR_im": -1.74254983830639e-10
+    },
+    "charges": "full",
+    "fourth": true
+  }
+]
