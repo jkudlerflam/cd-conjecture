@@ -4492,9 +4492,16 @@ greater than 1/4. The dedicated auditor and a separate team independently
 check the seed. Its reciprocal version has a tested unfavorable leading
 quartet-flow criterion. Neither the chiral finite seed nor this negative
 test establishes the full microscopic infrared theory. The same physical
-controls do not span arbitrary onsite matrices at growing n; the next
-test is n=3, with arbitrary-n band construction, nonzero-port selection
-and exact interacting matching still open.
+controls do not span arbitrary onsite matrices at growing n. A follow-up
+with independent complex LL/RR coefficients on the same operator supports
+now passes n=3: six simple roots and all 21 pair sums distinct, with
+certified chord margin greater than 1/40. This has six real background
+controls, compared with four for matched swaps. IAS job 17797354 checks
+all 64 payload states and the leading self-energy cancellation; the
+second-order Gaussian residual is 4.34e-19. Small leading slopes and a
+roughly 28,965 ratio among real background quadrature coefficients remain
+costs. Arbitrary-n construction, nonzero-port selection and exact interacting
+matching are still open.
 
 The minimality team proves that zero-onsite reflection-positive hopping
 T=JS has free c=n-2 rank(B), where B is the cross-parity block of S.

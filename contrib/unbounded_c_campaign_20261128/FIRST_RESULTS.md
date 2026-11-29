@@ -8,8 +8,8 @@ agent calculation is not independent human review.
 
 **No microscopic unbounded-c theorem or minimal physical dimension has
 been established.** The modified d=9 family retains the strongest existing
-arbitrary-n leading-band result. The new d=7 result below is a finite
-two-mode seed, not an arbitrary-c family or a measured c=2 microscopic CFT.
+arbitrary-n leading-band result. The new d=7 results below are finite
+two- and three-mode seeds, not an arbitrary-c family or measured microscopic CFTs.
 See the [overview](README.md) for the hypotheses and evidence ladder.
 
 ## 1. A concrete seven-state route has opened
@@ -40,17 +40,39 @@ one-particle guess, but still a leading-order statement. The reciprocal
 seed's tested interaction fails its leading stability criterion; that
 negative result is specific to the reciprocal case and its approximation.
 
-The coordinator assigned the next test: extend the **same physical control
-family** to n=3. At n=2 the controls span all Hermitian 2-by-2 onsite
-matrices; they do not provide arbitrary n-by-n matrices as n grows.
-Counting available controls alone is not an obstruction to many roots.
-Team A is testing the extension and Team B is auditing its accessible
-matrices. Full nonzero-port sector selection and microscopic IR matching
-remain separate tasks. Added swap/field terms and coefficient hierarchy
-must be counted when comparing simplicity with d=9.
+The coordinator's n=3 follow-up has also passed an independent finite
+certificate. It uses the same seven states and operator supports, allowing
+the LL and RR swaps to have independent complex coefficients. This gives
+six real background controls, compared with four in the matched-swap
+subfamily. The three-flavour symbol has six simple roots and all 21
+unordered pair sums distinct, with certified chord margin greater than
+1/40. Team B independently checks the scalar resolvent, accessible controls,
+roots, pair products and positive velocities.
+
+IAS job **17797354** completed with exit `0:0` in one second. Its two-cell
+calculation retains all 64 payload states; the second-order Gaussian lift
+has residual 4.34e-19, about 1.1e-15 relative to hopping. The complete
+fourth-order quadratic-plus-quartic lift has residual 8.67e-19. One-cell
+physical control projections and the leading self-energy cancellation
+were checked separately. This does not certify all orders in the physical
+background/port amplitudes.
+
+At n=2 the controls span all Hermitian 2-by-2 onsite matrices; they do
+not provide arbitrary n-by-n matrices as n grows. The n=3 example disproves
+a six-root obstruction based only on that restricted matrix shape, but is
+not an arbitrary-n theorem. Its leading slopes are only about 1.2e-6 to
+6.0e-6 in their stated energy unit. Among the weak background coefficients,
+the magnitude ratio in the real Hermitian quadrature basis is about
+28,965; grouping each complex matrix-unit amplitude hides this phase
+adjustment. The eventual full microscopic scale hierarchy is an additional
+cost. Full nonzero-port selection and microscopic IR matching remain open.
+The next discriminator is n>=4 within this explicitly stated six-control
+family, together with a structural route to arbitrary n.
 
 Sources: [Team A](../unbounded_smaller_d_20261128/README.md),
 [independent full-Fock and root audit](../unbounded_smaller_d_20261128/independent_audit/audit_d7_n2.json),
+[three-mode audit](../unbounded_smaller_d_20261128/independent_audit/N3_AUDIT.md),
+[independent cross-team certificate](../unbounded_minimality_20261128/audit/TEAM_A_N3_AUDIT.md),
 [Team B interface](../unbounded_minimality_20261128/INTERFACE.md).
 
 ## 2. There is no nine-state minimality argument from reflection alone
@@ -104,6 +126,16 @@ diagnostic, unsuitable for ordinary double-precision microscopic gap
 fitting. A distinct, more resolvable point is being tested by Team D;
 the conservative selector theorem does not apply to that point.
 
+The distinction between leading and interacting data matters here. At
+the D=8 point with g=.13, the quadratic part extracted around the empty
+vacuum from the full second-order Fock matrix has only two roots. Reducing
+g restores four numerically, and normal-ordering changes the quadratic
+part, so this is not a proof of an interacting loss of modes. At Team D's
+more resolvable point, the full finite-g quadratic part and a checked
+one-pass filled-sea contraction both retain four roots. The projected
+forward norm is about .0344, but this is still a partial coupling budget,
+not an all-scale stability certificate.
+
 Sources: [Gaussian proof](../unbounded_d9_ir_20261128/GAUSSIAN_BUDGET.md),
 [finite-order budget](../unbounded_d9_ir_20261128/FINITE_COUPLING.md),
 [parameter scope](../unbounded_d9_ir_20261128/INTERFACE.md).
@@ -115,9 +147,15 @@ five seconds on one CPU. It reproduced all six groups of prior literal
 and coefficient checks. The n=2 hopping relative error was 3.1e-16;
 the n=1 finite-coupling error decreased by about 64 when lambda was
 halved, consistent with the sixth-order remainder. These are calibration
-results, not a new central-charge extraction. New periodic-sector and
-competing-tiling checks are in progress; a failed JSON serialization
-attempt is documented separately and is not counted as a successful run.
+results, not a new central-charge extraction. The subsequent independent
+finite-cluster suite, job **17797333**, completed with exit `0:0` in ten
+seconds. Independent periodic spectra agree to 2.7e-15 and complete
+second-/fourth-order coefficients to 1.3e-17. One same-length wrong tiling
+lies higher at fixed couplings, without exhausting all sectors. The
+two-cell ring has a large winding correction, so its levels cannot be
+read as bulk-mode evidence. A three-cell comparison is in progress.
+A failed JSON serialization attempt is preserved separately and is not
+counted as a successful numerical run.
 
 For the original d=10 mobile model, the N10 reproduction and N12
 continuation both completed with exit `0:0` on one CPU. The coordinator
@@ -163,8 +201,9 @@ Source: [balanced-defect result and exact scope](../unbounded_d10_numerics_20261
 
 The five managers own disjoint contribution folders and synchronize Git
 under a common atomic lock. The coordinator owns shared top-level summaries.
-The first follow-ups are: n=3 for the same seven-state bond and an independent
-control-family audit; actual finite-g interactions and three-cell d=9 spectra;
-and a measured N14 response continuation plus the remaining d10 uniform
+The first follow-ups have extended the seven-state seed to n=3 and supplied
+an independent control-family audit. Work continues on actual finite-g
+interactions and three-cell d=9 spectra, a measured N14 response continuation,
+and the remaining d10 uniform
 response/remainder questions. Successful finite seeds and pilot runs are
 kept distinct from a microscopic unbounded-c conclusion.

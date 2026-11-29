@@ -109,7 +109,7 @@ These are explicit cell constructions. Gapped cells of length n carry logical pa
 Numerics on the logical vacancy model give c = 2.0, 2.9 ± 0.1 and 3.98 ± 0.05 at n = 1, 2, 3, and the projected d = 4464 chain gives c = 3.00 ± 0.02 at n = 2. Intermediate versions (a d = 12 mobile proposal, d = 20 and 22 all-n families, a d = 24 one-vacancy chain) are kept in `contrib/` and described in UPDATES.md.
 
 The [November 28 campaign](contrib/unbounded_c_campaign_20261128/FIRST_RESULTS.md)
-adds a physical-d=7 chiral **finite two-mode leading-band seed**, independently
+adds physical-d=7 chiral **finite two- and three-mode leading-band seeds**, independently
 checked in the full payload Fock space. It has no arbitrary-n or microscopic
 CFT theorem yet, so it does not replace the d=9/10 families above. The five
 teams also sharpen interaction/defect estimates and extend IAS numerical

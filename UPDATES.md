@@ -5,8 +5,8 @@ Announcements of each research round, newest first. They were moved here from th
 ## 2026-11-28: first results from the five unbounded-c teams
 
 The [monitored synthesis](contrib/unbounded_c_campaign_20261128/FIRST_RESULTS.md)
-records a new physical-d=7 chiral two-flavour leading-band seed: full-Fock
-matching and exact four-root/pair-sum checks pass, but arbitrary n and
+records new physical-d=7 chiral two- and three-flavour leading-band seeds:
+full-Fock matching and exact root/pair-sum checks pass, but arbitrary n and
 microscopic CFT matching remain open. A separate team independently checked
 the seed and showed that reflection positivity alone cannot exclude smaller
 alphabets. The d=9 team sharpened the finite Gaussian and actual L1-readout
@@ -15,7 +15,8 @@ vacancy response to N=12 (1,352,078 states), with residual below 8e-13.
 The balanced-defect source calculation also gives a much smaller adverse
 second-order bound, with higher connected terms still unresolved. All
 five managers launched two researchers and a dedicated auditor; follow-ups
-target the same seven-state rules at n=3, finite-coupling d=9 rings, and a
+have passed n=3 with independent LL/RR coefficients and target larger n,
+finite-coupling d=9 rings, and a
 measured N14 response continuation. No unbounded-c or minimal-d theorem
 is claimed (REPORT §9.221).
 
