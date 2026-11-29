@@ -10,7 +10,7 @@ Local work is limited to small algebra, code calibration and certificate verific
 | `uc29-a-sizepath-1430` | 17809532 | Completed 0:0 on typhon-node11, 1 CPU/2GB, 3 s elapsed. None of 24 paths attained the physical n=5 endpoint. |
 | `uc29-a-partial5-1431` | 17809534 | Completed 0:0 on typhon-node11, 1 CPU/2GB, 10 s elapsed. The four-node reciprocal search recovered 93 directions at 30 masses. The smallest remaining cosine magnitude was about 26169.86. |
 | `uc29-a-nodes5-1434` | 17809541 | Completed 0:0 on typhon-node30, 1 CPU/2GB, 2 s elapsed. The varying four prescribed cosine positions left the fifth cosine far outside the real momentum range on all 282 accepted paths. |
-| `uc29-a-five6-1435` | 17809542 | Bounded 30-mass probe for five Fermi pairs in the physical six-flavour symbol, 1 CPU/2GB, five-minute limit. |
+| `uc29-a-five6-1435` | 17809542 | Completed 0:0 on typhon-node30, 1 CPU/2GB, 8 s elapsed. Thirty masses recovered 126 projective directions and three brackets for the constant harmonic. Exact interval arithmetic subsequently validated a ten-root n=6 decimal point in the first bracket. |
 
 For the completed runs the manager inspected status and logs, fetched
 the run directory and verified the archived sources and exit code.

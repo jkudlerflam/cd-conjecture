@@ -1,4 +1,4 @@
-# Four and five flavours on the seven-state bond
+# Five Fermi pairs on the physical seven-state bond
 
 November 29, 2026. The question is whether the nearest-neighbour bond on
 `L0,L1,R0,R1,W,A,B` supports additional simple Fermi crossings as its
@@ -9,6 +9,19 @@ starts at four flavours. The target infrared charge is the total unitary
 compact Virasoro central charge.
 
 [Prior literal bond and n=3 certificate](../unbounded_smaller_d_20261128/candidate_checks/README.md) · [Current hypotheses and inputs](INTERFACE.md) · [Progress](PROGRESS.md) · [Claim status](CLAIMS.md) · [IAS runs](RUNS.md) · [Coordinator summary](SHARED_SUMMARY.md)
+
+**[Proved finite leading symbol, independently checked.]** With the original
+seven physical states, the number of certified Fermi pairs reaches
+**four at n=4, four at n=5, and five at n=6**. No clock, port, conversion,
+or exchange operator was added. At six flavours a single imaginary
+RR swap of 10⁻¹⁴, in units of τ, suffices to distinguish all 55
+unordered pairs of real Fermi momenta. The two remaining Bloch roots
+of the degree-twelve polynomial lie inside and outside the unit circle.
+An exact split-prime calculation also finds all 78 products of the
+twelve complex roots distinct. The minimum normalized physical slope
+exceeds 1.3166301e−16 at this point. Unbounded pair growth and
+thermodynamic matching to a microscopic compact CFT remain open.
+[Six-flavour literal source](audit/input_n6_chiral.json) · [Independent physical slope and root certificate](audit/certificate_n6_chiral.json) · [Separate modular check](algebra/n6_discriminant_chiral.json)
 
 **[Proved finite leading symbol, independently checked.]** At `n=4`, the
 original seven-state bond with six real weak controls has a member with
@@ -80,3 +93,10 @@ shows that ten unit roots require a change in the real coefficients
 larger than .021963774 in sup norm from the first mass-two centre.
 Both imaginary swaps may vary freely in this exclusion.
 [Four-flavour robustness](ROBUSTNESS.md) · [Five-flavour exclusion](continuation/trace_exclusion.json)
+
+At n=5 an alternative mass-1.8785271086641 member deletes the entire
+RR exchange. Ten Hermitian transitions suffice. Its eight simple
+lowest-band crossings have minimum slope above 1.5350318e−9 and
+pair-product chord above .00048505669. Its three remaining physical
+weak amplitudes have ratio 1.78817, while its four nonzero real
+quadratures have ratio 6.78e6. [Deleted-exchange source](audit/input_n5_one_swap.json) · [Certificate](audit/certificate_n5_one_swap.json)

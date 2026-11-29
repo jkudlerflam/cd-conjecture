@@ -21,3 +21,11 @@ radius .021963774 at mass two, with unrestricted imaginary exchanges.
 The n=4 eight-crossing region has an audited endpoint spectral guard
 above 1.07772336e−13. LITERAL_MEMBERS.md gives explicit zero-penalty
 microscopic coefficients satisfying the compatible-ring selector.
+
+**New growth.** The same d=7 rules now give five pairs at n=6,
+above the four pairs at n=4 and n=5. At the actual rational mass
+2.036580773717873 a single imaginary RR amplitude of 10⁻¹⁴
+lifts the five reciprocal pair coincidences. Ten simple Fermi points
+and all 55 distinct pair products have been independently certified
+in the physical symbol. The normalized minimum slope exceeds 1.3166301e−16, and the minimum pair chord exceeds .00063478343.
+[Exact inputs and convention](INTERFACE.md)

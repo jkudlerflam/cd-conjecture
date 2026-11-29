@@ -68,3 +68,22 @@ sites. The same coefficients apply at every ring size. Dressed Fermi
 momenta, corrections of higher order in the port, and the infrared
 limit of the interacting selected sector require additional estimates.
 [Nonzero-port length comparison](../d7_campaign_20261129/NONZERO_PORT.md) · [Literal bond implementation](../unbounded_smaller_d_20261128/candidate_checks/bond7_background.py)
+
+## Six-flavour five-pair example
+
+In the same rule table use the [six-flavour one-phase source](audit/input_n6_chiral.json),
+ν=8/5, g=λ=10⁻⁶, K=0, Δ=2.036580773717873−2cos(π/8) and
+w₀=(2−√2)/16. The literal weak complex-amplitude and real-quadrature
+spreads are 18.2713 and 7.57138e12. The full real coefficient spread at
+these fixed couplings is about 1.33453e41. For b=7 the two adjacent
+length excesses exceed 0.01042 and 0.00376, respectively. The
+corresponding adjacent density gaps each exceed 0.00047. Thus the
+same nonzero-port selector applies on compatible rings. The certified
+leading symbol has five Fermi pairs in its lowest physical band.
+[Ten-root certificate](audit/certificate_n6_chiral.json)
+
+The five-flavour [deleted RR exchange](audit/input_n5_one_swap.json)
+uses exactly the same table after its final row is removed. It has
+ten Hermitian transition supports, or twenty directed off-diagonal
+matrix units, plus the on-site projectors. The sole remaining exchange
+has two real quadratures. Both L1 and R1 fields are present.

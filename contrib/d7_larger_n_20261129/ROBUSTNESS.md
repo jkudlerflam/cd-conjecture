@@ -48,3 +48,15 @@ Both the arcs and the parameter widths concern the normalized leading
 symbol. They can be compared with a separately bounded microscopic
 self-energy in the same units.
 [Exact endpoints and guards](algebra/robust_box.json) · [Manager checker](algebra/robust_box.py) · [Independent verification](audit/box_check.py)
+
+A tighter entrywise estimate permits simultaneous widths **10⁻¹⁴**
+in each weak control and **10⁻¹³** in carrier mass. In the gapped
+domain R has nonnegative entries and alternating derivative signs by
+its convergent adjacency expansion. Each −T_ij is a sum of products
+of three such entries with nonnegative coefficients, so T′_ij≥0
+and T′_ij decreases with a. The exact entrywise secant from a=1.998
+to 1.999 bounds T′ throughout the stated interval. The row sum of
+that secant plus its transpose is below .514. The actual three clock
+profiles give the weak norm bound (91/24)e. Together these yield a
+perturbation upper bound 8.923e−14, below the same endpoint guard.
+[Independent exact secant and field bounds](audit/box_check.json)

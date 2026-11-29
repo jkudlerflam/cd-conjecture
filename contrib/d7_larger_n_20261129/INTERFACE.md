@@ -78,3 +78,34 @@ quantitative exclusion. Change the four actual real coefficients
 and take either imaginary exchange arbitrarily. Throughout this region
 ten unit roots would violate |Re tr(T⁻¹ M)|≤10. This leaves other real
 control regions and carrier masses available. [Exact box](continuation/trace_exclusion.json) · [Independent check](audit/trace_box_check.json)
+
+## Ten crossings on the same seven physical states at n=6
+
+**[Independently certified.]** Use carrier mass a=2.036580773717873,
+μ=.0757138454526473, η=−.01417061978855009,
+κL=.058813128188646854, and κR=.004143871117145559+10⁻¹⁴ i.
+These are exact terminating decimals in the same physical background
+units. For the seven-site cell the clock probabilities are
+(2−√2, 2, 2+√2, 4, 2+√2, 2, 2−√2)/16 and τ=λ²g²w₀².
+Take Δ=a−2cos(π/8). The unchanged walk, port, conversion and swap
+orientations are in [LITERAL_MEMBERS.md](LITERAL_MEMBERS.md).
+
+Two real projective charts of the degree-twelve Cayley polynomial give
+**ten simple zeros in the lowest physical band**. The two other roots
+are nonreal in the Cayley coordinate. The 55 unordered momentum-pair
+products have minimum chord greater than .00063478343. Root chord
+exceeds .30904872, and each normalized physical slope magnitude exceeds
+1.3166301e−16. The real quadrature spread is 7.57139e12. Setting the
+imaginary swap to zero leaves ten roots and gives five coincident
+opposite-momentum products. [One-phase source](audit/input_n6_chiral.json) · [One-phase certificate](audit/certificate_n6_chiral.json) · [Full 78-product modular check](algebra/n6_discriminant_chiral.json) · [Reciprocal source](audit/input_n6_pilot.json)
+· [Reciprocal proof](audit/certificate_n6_pilot.json) · [Six-flavour checker](audit/algebraic_n6.py)
+
+### Removing an entire exchange at n=5
+
+At a=1.8785271086641, take μ=.379273288039976, η=.298930218585108,
+κL=.654841381340062+10⁻⁷ i and **κR=0**. Eight lowest-band
+zeros remain, with root chord >.7327167, minimum pair-product chord
+>.00048505669 and minimum normalized physical slope magnitude
+>1.5350318e−9. There are ten Hermitian transition supports. The three
+remaining literal weak magnitudes have ratio 1.78817. The four nonzero
+real weak quadratures have ratio 6.78204e6. [Literal input](audit/input_n5_one_swap.json) · [Independent exact certificate](audit/certificate_n5_one_swap.json)
