@@ -8,5 +8,8 @@
     "contrib/d7_microscopic_checks_20261129/literal/n4_order4_cases.json": "c4a1310d1f40574be2485052aaa826a1d9a33d3370a5c650bdcde288a6d129cb",
     "contrib/d7_microscopic_checks_20261129/n4-full-conversion.job.json": "92ed0af462118dcc23b1d8a887ea92f7cbd27db008f6e0522bbda85946788bca"
   },
-  "result": "ff6cfb1f3282fea8ee4a07bb0825389ed5416ccc6d1b12f770f3d622bc59f99f"
+  "result": "ff6cfb1f3282fea8ee4a07bb0825389ed5416ccc6d1b12f770f3d622bc59f99f",
+  "result_files": {
+    "full_conversion.json": "ff6cfb1f3282fea8ee4a07bb0825389ed5416ccc6d1b12f770f3d622bc59f99f"
+  }
 }

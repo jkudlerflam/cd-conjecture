@@ -1,0 +1,74 @@
+{
+  "n3_full_payload_comparison": [
+    {
+      "g": ".001",
+      "roots": 6,
+      "max_delta_one_body_difference": 9.09712227298261e-18,
+      "nonquadratic_norm_difference": 3.7962534388280046e-17,
+      "max_momentum_difference": 1.4488021893299674e-11,
+      "max_slope_difference": 6.591949208711867e-17,
+      "pair_chord_difference": 5.1911287768380276e-11
+    },
+    {
+      "g": ".01",
+      "roots": 4,
+      "max_delta_one_body_difference": 9.560460875659288e-18,
+      "nonquadratic_norm_difference": 2.7350693866841358e-17,
+      "max_momentum_difference": 5.913713962968359e-12,
+      "max_slope_difference": 3.0357660829594124e-17,
+      "pair_chord_difference": 1.3349189809108708e-11
+    }
+  ],
+  "n4_low_charge_comparison": [
+    {
+      "g": ".000001",
+      "roots": 8,
+      "max_momentum_difference": 4.440892098500626e-16,
+      "max_slope_difference": 0.0,
+      "rational_bloch_tail_upper": 2.147492237968952e-63,
+      "high_low_precision_drift": 2.720382561760692e-27,
+      "spectral_pair_chord": 0.01909553259625255,
+      "rational_pair_chord_lower": 0.019087534841251735
+    },
+    {
+      "g": ".00001",
+      "roots": 8,
+      "max_momentum_difference": 2.220446049250313e-16,
+      "max_slope_difference": 0.0,
+      "rational_bloch_tail_upper": 2.1475695507820314e-51,
+      "high_low_precision_drift": 2.8950256963269745e-29,
+      "spectral_pair_chord": 0.015264306527236952,
+      "rational_pair_chord_lower": 0.01525630663520239
+    },
+    {
+      "g": ".0001",
+      "roots": 0,
+      "max_momentum_difference": null,
+      "max_slope_difference": null,
+      "rational_bloch_tail_upper": 2.1483429851940778e-39,
+      "high_low_precision_drift": 6.133123174975726e-31,
+      "spectral_pair_chord": null,
+      "rational_pair_chord_lower": null
+    }
+  ],
+  "retuned_n4": {
+    "g": ".0001",
+    "roots": 8,
+    "signed_slopes": [
+      1.1739040532767846e-10,
+      -1.3336503771925058e-10,
+      9.853681993053814e-11,
+      -7.334824294231311e-11,
+      8.43421506011687e-11,
+      -1.1054763762874888e-10,
+      1.3345445766357814e-10,
+      -1.275664377207635e-10
+    ],
+    "every_signed_speed_inside_certified_interval": true,
+    "max_momentum_difference": 4.440892098500626e-16,
+    "spectral_pair_chord": 0.006508817574691756,
+    "rigorous_chord_lower": 0.00650081777580334,
+    "nonquadratic_fullFock_norm": 1.6990661217666126e-09,
+    "norm_over_slowest_readout_speed": 23.164373863773307
+  }
+}

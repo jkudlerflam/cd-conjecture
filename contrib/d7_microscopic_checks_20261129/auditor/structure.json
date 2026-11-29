@@ -1,0 +1,29 @@
+{
+  "d": 7,
+  "conjugate_offdiagonal_supports": 11,
+  "four_site_contexts": 1078,
+  "grammar": {
+    "2": {
+      "no_boundary": 8,
+      "live_factors": 42,
+      "headless_factors": 8
+    },
+    "3": {
+      "no_boundary": 16,
+      "live_factors": 441,
+      "headless_factors": 84
+    },
+    "4": {
+      "no_boundary": 32,
+      "live_factors": 4116,
+      "headless_factors": 784
+    }
+  },
+  "signed_swap_cases": {
+    "1": 0,
+    "2": 4,
+    "3": 24,
+    "4": 96,
+    "5": 320
+  }
+}

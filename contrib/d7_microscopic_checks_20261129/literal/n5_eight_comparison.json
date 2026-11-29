@@ -1,0 +1,46 @@
+{
+  "n": 5,
+  "mass": 2,
+  "physical_d": 7,
+  "finite_order": "lambda^2 g^2",
+  "input_sha256": {
+    "n5_eight.json": "b537b7673c3c6d83baa1467425bb0cc06d70a29e9dbbfdec040c590349a47e06",
+    "certificate_n5_eight.json": "cb1a0dfe9e193b5e7def421112707c652245bcf51d631ab627d7ea358c0a690b"
+  },
+  "alpha4": 0.0028930597817219536,
+  "energy_unit": "tau=lambda^2 g^2 alpha4, cell momentum",
+  "payloads_checked": 11,
+  "total_payloads": 1024,
+  "active_words": 2808,
+  "max_gram_error": 1.1102230246251565e-16,
+  "max_relative_solve_residual": 2.1357087366418153e-16,
+  "max_T_entry_error_vs_exact": 7.576906540771423e-18,
+  "simple_crossings": 8,
+  "other_nonreal_degree": 2,
+  "literal_momenta": [
+    -2.752886334782084,
+    -2.001757199224904,
+    -1.0545925141426715,
+    -0.47534112493981684,
+    0.33236384426605664,
+    1.2912544235099002,
+    1.9160160293411876,
+    2.7449426227911147
+  ],
+  "max_momentum_error_vs_peer": 3.035462370348796e-08,
+  "literal_slopes_tau": [
+    -7.418606443672544e-10,
+    9.003792490226703e-10,
+    -8.999601200983948e-10,
+    9.489630455137427e-10,
+    -1.353346006441325e-09,
+    9.388389755286136e-10,
+    -7.331950550165667e-10,
+    7.505506970052409e-10
+  ],
+  "max_slope_error_vs_peer": 3.405020418301758e-17,
+  "literal_pair_chord": 0.010069368338195371,
+  "peer_pair_chord_lower": 0.010069355155967293,
+  "literal_min_abs_slope_tau": 7.331950550165667e-10,
+  "scope": "exact physical charge 0/2 reduction; tests 11 payloads for the one-body matrix"
+}

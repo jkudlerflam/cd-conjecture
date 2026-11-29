@@ -1,0 +1,124 @@
+[
+  {
+    "n": 3,
+    "zero_based_sorted_root_indices": [
+      2,
+      5,
+      3,
+      4
+    ],
+    "g_lo": "1288869/500000000",
+    "g_hi": "128887/50000000",
+    "g_lo_decimal": 0.002577738,
+    "g_hi_decimal": 0.00257774,
+    "fixed_boxes_t": [
+      [
+        "-46737/20000",
+        "-46697/20000"
+      ],
+      [
+        "-3176/3125",
+        "-12679/12500"
+      ],
+      [
+        "-4873/20000",
+        "-4833/20000"
+      ],
+      [
+        "23493/100000",
+        "23693/100000"
+      ],
+      [
+        "46339/50000",
+        "46439/50000"
+      ],
+      [
+        "135617/50000",
+        "135717/50000"
+      ]
+    ],
+    "guaranteed_simple_roots_throughout": 6,
+    "minimum_endpoint_eigengap_lower": 1.0666296797583395e-09,
+    "worst_bloch_variation_upper": 2.8794226979443574e-12,
+    "endpoint_phase_bounds": [
+      {
+        "imag_lo": -8.352783460536036e-08,
+        "imag_hi": -8.35176399526176e-08,
+        "real_lo": 0.9999999999948992
+      },
+      {
+        "imag_lo": 4.5702658642557936e-08,
+        "imag_hi": 4.5712853295353854e-08,
+        "real_lo": 0.9999999999949016
+      }
+    ],
+    "uniform_relative_phase_real_lower": 0.9948997371078834,
+    "statement": "For some g strictly inside the stated interval the products of the first and last two distinct Fermi phases coincide. All roots stay simple throughout. This concerns momenta of the finite-g order-lambda^2 one-body part and does not establish a nonzero interaction or its RG flow.",
+    "controls_sha256": "800fe3dcb5c7e4f9d0c775f24766112d4567f4a1a10f1e13d5580f8a0837cd79"
+  },
+  {
+    "n": 4,
+    "zero_based_sorted_root_indices": [
+      1,
+      6,
+      3,
+      4
+    ],
+    "g_lo": "1709579/62500000000",
+    "g_hi": "13676633/500000000000",
+    "g_lo_decimal": 2.7353264e-05,
+    "g_hi_decimal": 2.7353266e-05,
+    "fixed_boxes_t": [
+      [
+        "-192383/50000",
+        "-192283/50000"
+      ],
+      [
+        "-189003/100000",
+        "-188803/100000"
+      ],
+      [
+        "-47907/100000",
+        "-47707/100000"
+      ],
+      [
+        "-1363/5000",
+        "-1353/5000"
+      ],
+      [
+        "5619/25000",
+        "5669/25000"
+      ],
+      [
+        "6959/12500",
+        "1746/3125"
+      ],
+      [
+        "1066/625",
+        "4269/2500"
+      ],
+      [
+        "425437/100000",
+        "425637/100000"
+      ]
+    ],
+    "guaranteed_simple_roots_throughout": 8,
+    "minimum_endpoint_eigengap_lower": 9.548298172010273e-15,
+    "worst_bloch_variation_upper": 5.465111275127351e-17,
+    "endpoint_phase_bounds": [
+      {
+        "imag_lo": -2.5409717065587782e-09,
+        "imag_hi": -2.531542542725254e-09,
+        "real_lo": 0.9999999999952854
+      },
+      {
+        "imag_lo": 1.955454496445771e-09,
+        "imag_hi": 1.964883660217589e-09,
+        "real_lo": 0.9999999999952854
+      }
+    ],
+    "uniform_relative_phase_real_lower": 0.9952828529054779,
+    "statement": "For some g strictly inside the stated interval the products of the first and last two distinct Fermi phases coincide. All roots stay simple throughout. This concerns momenta of the finite-g order-lambda^2 one-body part and does not establish a nonzero interaction or its RG flow.",
+    "controls_sha256": "4477fe95ba9e8f027dc8adae126d945708a6e3f3c68f32ee3522050410442132"
+  }
+]

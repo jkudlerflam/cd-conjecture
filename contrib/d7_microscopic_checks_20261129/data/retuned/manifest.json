@@ -1,0 +1,44 @@
+{
+  "run": "d7-micro-retuned-20261129T1437Z",
+  "host": "ias-cluster",
+  "remote_dir": "~/cd-conjecture/runs/d7-micro-retuned-20261129T1437Z",
+  "git_head": "4d601ce684b5f57cbeb240e97d9007c825393f96",
+  "git_status_selected": [
+    " M contrib/d7_microscopic_checks_20261129/finite/rational_conversion.py",
+    "?? contrib/d7_microscopic_checks_20261129/data/exact/fock_enclosure.json",
+    "?? contrib/d7_microscopic_checks_20261129/fock_enclosure.py",
+    "?? contrib/d7_microscopic_checks_20261129/n4-retuned.job.json",
+    "?? contrib/d7_microscopic_checks_20261129/quartic_norm.py",
+    "?? contrib/d7_microscopic_checks_20261129/retuned_n4.json"
+  ],
+  "recipe": "contrib/d7_microscopic_checks_20261129/n4-retuned.job.json",
+  "files": [
+    "contrib/d7_microscopic_checks_20261129/auditor/green_audit.py",
+    "contrib/d7_microscopic_checks_20261129/auditor/n4_spectral.py",
+    "contrib/d7_microscopic_checks_20261129/auditor/pfaffian_band.py",
+    "contrib/d7_microscopic_checks_20261129/auditor/spectral_audit.py",
+    "contrib/d7_microscopic_checks_20261129/data/exact/fock_enclosure.json",
+    "contrib/d7_microscopic_checks_20261129/finite/rational_conversion.py",
+    "contrib/d7_microscopic_checks_20261129/fock_enclosure.py",
+    "contrib/d7_microscopic_checks_20261129/n4-retuned.job.json",
+    "contrib/d7_microscopic_checks_20261129/quartic_norm.py",
+    "contrib/d7_microscopic_checks_20261129/retuned_n4.json"
+  ],
+  "command": [
+    "bash",
+    "-ec",
+    "python contrib/d7_microscopic_checks_20261129/auditor/n4_spectral.py contrib/d7_microscopic_checks_20261129/retuned_n4.json --g .0001 --output ../results/retuned_spectral.json && python contrib/d7_microscopic_checks_20261129/quartic_norm.py contrib/d7_microscopic_checks_20261129/data/exact/fock_enclosure.json --output ../results/norm.json"
+  ],
+  "cwd": "src",
+  "seed": null,
+  "resources": {
+    "account": "physics",
+    "partition": "typhon",
+    "nodes": 1,
+    "ntasks": 1,
+    "cpus-per-task": 1,
+    "mem": "2G",
+    "time": "00:05:00",
+    "qos": "short"
+  }
+}

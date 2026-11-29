@@ -73,12 +73,37 @@ and are a separate statement about the periodic ring.
 | 3 | 1e−4 | 1e−10 | 1.910e−30 | <8.300e−10 | <1.660e−9 |
 | 3 | .001 | 1e−9 | 1.910e−26 | <8.351e−10 | <1.671e−9 |
 | 4 | 1e−6 | 1e−15 | 6.944e−45 | <6.486e−15 | <1.298e−14 |
+| 4, density retuned | 1e−4 | 1e−13 | 6.944e−37 | <6.492e−15 | <1.299e−14 |
 
-The n=4 energy bound is about 9.1e−5 times the slowest leading slope,
+The first n=4 energy bound is about 9.1e−5 times the slowest leading slope,
 quoted per unit cell momentum. This is an energy-scale comparison for
 the two-cell cluster. The small λ values make the bounds explicit and
 show the microscopic hierarchy required by these sufficient estimates.
 The largest admissible port remains undetermined.
+
+## Physical coefficient counts
+
+There are eleven Hermitian off-diagonal transition pairs in every
+example above. They consist of six head walks, two ports, one conversion
+and two physical exchanges. The weak fields on L1 and R1 and the real
+and imaginary parts of the two exchanges give six independent weak
+controls. Taking K=0 removes the illegal-pair projector.
+
+In the per-state onsite basis use Pₛ−I/7 for the five nonzero fields
+(L1, R1, W, A, B), fixing L0 and R0 as the reference. In the
+off-diagonal basis use the real and imaginary Hermitian quadratures
+of each transition. This removes the irrelevant onsite constant.
+There are no telescoping terms and the walk amplitude fixes the common
+positive scale. The n=3 weak moduli span a factor of 2.552. The real
+quadratures including fields span 28,965. For Team A's first n=4 tuple
+these factors are 4.483 and 5.40e8. In the displayed microscopic
+finite-port examples the largest onsite coefficient is ν+Δ, while
+the smallest quadrature is t₀ times the smaller absolute chiral exchange.
+The full microscopic spreads are 3.69e31 at n=3, g=.001, λ=1e−9,
+1.27e54 at n=4, g=1e−6, λ=1e−15, and 1.27e46 for the n=4 retuned
+point at g=.0001, λ=1e−13. These are spreads for these sufficient
+port choices in the stated basis. The emergent small branch velocities
+are measured separately.
 
 This comparison fixes two cells with open ends. At second order in the
 port a periodic ring of at least three selected cells can return to the

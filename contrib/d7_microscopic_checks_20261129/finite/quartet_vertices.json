@@ -1,0 +1,104 @@
+[
+  {
+    "n": 3,
+    "sorted_root_indices": [
+      2,
+      5,
+      3,
+      4
+    ],
+    "g_bracket": [
+      "1288869/500000000",
+      "128887/50000000"
+    ],
+    "gamma_abs_lower": "155968670603/6250000000000000000",
+    "gamma_abs_upper": "3660258142249/100000000000000000000",
+    "gamma_abs_central": 3.077878435948498e-08,
+    "gamma_abs_error_upper": 5.823797062996215e-09,
+    "lower_decimal": 2.495498729648e-08,
+    "upper_decimal": 3.660258142249e-08,
+    "full_quartic_operator_truncation_and_variation_upper": 6.501252933834536e-12,
+    "one_body_g_variation_and_tail_upper": 1.4397116282504867e-12,
+    "minimum_root_box_endpoint_gap": 3.215390716241465e-11,
+    "mode_bounds": [
+      {
+        "root": 2,
+        "reference_unit_vector_residual_upper": 3.0612080983049138e-19,
+        "wave_distance_upper": 0.001060180022835058,
+        "gap_at_actual_root_lower": 0.009995541919571306
+      },
+      {
+        "root": 5,
+        "reference_unit_vector_residual_upper": 3.5036801079725795e-19,
+        "wave_distance_upper": 0.00013419824247275797,
+        "gap_at_actual_root_lower": 0.009999435485295567
+      },
+      {
+        "root": 3,
+        "reference_unit_vector_residual_upper": 1.685169778067132e-19,
+        "wave_distance_upper": 0.0010634094215491573,
+        "gap_at_actual_root_lower": 0.00999552834562652
+      },
+      {
+        "root": 4,
+        "reference_unit_vector_residual_upper": 2.1793256627849424e-19,
+        "wave_distance_upper": 0.0006031966318267181,
+        "gap_at_actual_root_lower": 0.009997463083347207
+      }
+    ],
+    "raw_K4_check_with_archived_literal_fock": 2.6020852139652106e-17,
+    "units": "t0=lambda^2*v0^4*g^2, bare normal-ordered two-body matrix element per cell",
+    "scope": "Numerical values accompany an exact rational nonvanishing proof over the entire bracket. It concerns the bare order-lambda\u00b2 quartic in the vacuum normal ordering, projected onto the specified one-body states. It does not establish an instability, interacting Fermi momenta, or a microscopic CFT."
+  },
+  {
+    "n": 4,
+    "sorted_root_indices": [
+      1,
+      6,
+      3,
+      4
+    ],
+    "g_bracket": [
+      "1709579/62500000000",
+      "13676633/500000000000"
+    ],
+    "gamma_abs_lower": "89074417/100000000000000000000",
+    "gamma_abs_upper": "16922023/10000000000000000000",
+    "gamma_abs_central": 1.2914732351926815e-12,
+    "gamma_abs_error_upper": 4.007290596749776e-13,
+    "lower_decimal": 8.9074417e-13,
+    "upper_decimal": 1.6922023e-12,
+    "full_quartic_operator_truncation_and_variation_upper": 9.141367841167915e-18,
+    "one_body_g_variation_and_tail_upper": 2.7325556875130267e-17,
+    "minimum_root_box_endpoint_gap": 2.877052684800026e-16,
+    "mode_bounds": [
+      {
+        "root": 1,
+        "reference_unit_vector_residual_upper": 4.175230447318307e-19,
+        "wave_distance_upper": 8.455699003149176e-05,
+        "gap_at_actual_root_lower": 0.03999873029735692
+      },
+      {
+        "root": 6,
+        "reference_unit_vector_residual_upper": 4.460898100611244e-19,
+        "wave_distance_upper": 9.873376718128632e-05,
+        "gap_at_actual_root_lower": 0.03999851742639418
+      },
+      {
+        "root": 3,
+        "reference_unit_vector_residual_upper": 6.577385021189148e-19,
+        "wave_distance_upper": 0.00035978268933808255,
+        "gap_at_actual_root_lower": 0.039994597996367356
+      },
+      {
+        "root": 4,
+        "reference_unit_vector_residual_upper": 6.654203362275237e-19,
+        "wave_distance_upper": 0.0003675873385513743,
+        "gap_at_actual_root_lower": 0.03999448082611226
+      }
+    ],
+    "raw_K4_check_with_archived_literal_fock": 5.637851296924623e-17,
+    "units": "t0=lambda^2*v0^4*g^2, bare normal-ordered two-body matrix element per cell",
+    "scope": "Numerical values accompany an exact rational nonvanishing proof over the entire bracket. It concerns the bare order-lambda\u00b2 quartic in the vacuum normal ordering, projected onto the specified one-body states. It does not establish an instability, interacting Fermi momenta, or a microscopic CFT."
+  }
+]

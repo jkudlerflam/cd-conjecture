@@ -1,0 +1,21 @@
+[
+  {
+    "name": "n5_eight_crossings_peer_candidate_charge_zero_one",
+    "n": 5,
+    "mass": 2.0,
+    "walk_phases_rad": {"A": [0, 0], "B": [0, 0]},
+    "port": {"AB": [-1, 0], "BA": [1, 0]},
+    "conversion_phase_rad": 0.0,
+    "background": {
+      "mu": 0.0862148640648242,
+      "eta": -0.117860153306345,
+      "kL_re": 0.0493212754671494,
+      "kL_im": 0.0000000107744638318496,
+      "kR_re": 0.010883557778131,
+      "kR_im": -0.00000000603369974583578
+    },
+    "charges": [0, 1],
+    "fourth": false,
+    "momentum_mesh": 16384
+  }
+]

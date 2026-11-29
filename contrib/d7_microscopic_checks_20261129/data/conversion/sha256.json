@@ -10,5 +10,8 @@
     "contrib/unbounded_smaller_d_20261128/candidate_checks/full_fock7.py": "9159d2b3ef49763ea81ff7ecb76aa4d21ae03abea1eee29a0e50ce4094411438",
     "contrib/unbounded_smaller_d_20261128/candidate_checks/full_fock8.py": "55179c829e471b45d1bd8537c254d17849f1eeb6f4c1617845145e356aae4bc0"
   },
-  "result": "b99e65bcc43071cb68adb75dc8d74ec974f509510a1d6db6e090ede3e53e40ab"
+  "result": "b99e65bcc43071cb68adb75dc8d74ec974f509510a1d6db6e090ede3e53e40ab",
+  "result_files": {
+    "finite_conversion.json": "b99e65bcc43071cb68adb75dc8d74ec974f509510a1d6db6e090ede3e53e40ab"
+  }
 }

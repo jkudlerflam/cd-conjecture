@@ -81,6 +81,36 @@
       "sigma": 0.022064945291510818,
       "gamma": 0.0036774908819184695,
       "wrong_cell_margin": 0.02206494529150799
-    }
+    },
+    "controls": "first mass-two seed"
+  },
+  {
+    "n": 4,
+    "g": "1/10000",
+    "port": "1/10000000000000",
+    "code_dimension": 256,
+    "alpha4_bounds": [
+      "1/144",
+      "1/144"
+    ],
+    "delta_active_head_lower": "2679/10000",
+    "W_clock_gap_lower": "183/250",
+    "physical_weak_density_multiplier_upper": "77/500",
+    "tau_bounds": [
+      6.944444444444444e-37,
+      6.944444444444444e-37
+    ],
+    "normalized_ordered_energy_error_upper": 6.491901591565871e-15,
+    "normalized_gap_error_upper": 1.2983803183131742e-14,
+    "physical_energy_error_upper": 4.508264994142966e-51,
+    "energy_error_over_readout_slope_upper": 8.856618815233112e-05,
+    "reference_lower_value_for_slow_slope": "0.0000000000733",
+    "compatible_ring_selector": {
+      "nu": 1.2722914399315188,
+      "sigma": 0.022064945291510818,
+      "gamma": 0.0036774908819184695,
+      "wrong_cell_margin": 0.022064945291227975
+    },
+    "controls": "retuned_n4.json, common density increment 1e-10"
   }
 ]

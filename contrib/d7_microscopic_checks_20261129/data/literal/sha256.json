@@ -6,5 +6,8 @@
     "contrib/d7_microscopic_checks_20261129/literal.job.json": "181492479e3329ca414a81168118a6702ac7b2bd7c905c6a6713db452557dc25",
     "contrib/unbounded_smaller_d_20261128/data/d7_n3_pilot/full_fock7_n3.json": "4d998b4ddb5b5f239c693fd9c93fa9b2bce0c64ce80f4738428dd26b77ce49eb"
   },
-  "result": "882239f406c4a5786c096814ea65e4d188f237dbf3ff952e98be5cac1b150dae"
+  "result": "882239f406c4a5786c096814ea65e4d188f237dbf3ff952e98be5cac1b150dae",
+  "result_files": {
+    "literal_projection.json": "882239f406c4a5786c096814ea65e4d188f237dbf3ff952e98be5cac1b150dae"
+  }
 }

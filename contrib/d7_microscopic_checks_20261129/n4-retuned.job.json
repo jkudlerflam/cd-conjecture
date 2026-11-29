@@ -1,0 +1,19 @@
+{
+  "files": [
+    "contrib/d7_microscopic_checks_20261129/retuned_n4.json",
+    "contrib/d7_microscopic_checks_20261129/auditor/n4_spectral.py",
+    "contrib/d7_microscopic_checks_20261129/auditor/pfaffian_band.py",
+    "contrib/d7_microscopic_checks_20261129/auditor/spectral_audit.py",
+    "contrib/d7_microscopic_checks_20261129/auditor/green_audit.py",
+    "contrib/d7_microscopic_checks_20261129/quartic_norm.py",
+    "contrib/d7_microscopic_checks_20261129/fock_enclosure.py",
+    "contrib/d7_microscopic_checks_20261129/finite/rational_conversion.py",
+    "contrib/d7_microscopic_checks_20261129/data/exact/fock_enclosure.json"
+  ],
+  "command": [
+    "bash", "-ec",
+    "python contrib/d7_microscopic_checks_20261129/auditor/n4_spectral.py contrib/d7_microscopic_checks_20261129/retuned_n4.json --g .0001 --output ../results/retuned_spectral.json && python contrib/d7_microscopic_checks_20261129/quartic_norm.py contrib/d7_microscopic_checks_20261129/data/exact/fock_enclosure.json --output ../results/norm.json"
+  ],
+  "seed": null,
+  "resources": {"cpus-per-task": 1, "mem": "2G", "time": "00:05:00", "qos": "short"}
+}

@@ -106,9 +106,8 @@ class Carrier:
                           for b in range(j, s*s, s)), self.den**3)
                  for j in range(n)] for i in range(n)]
 
-    def coefficients(self, order):
-        cols = [self.source(bits) for bits in [0]+[1 << i for i in range(2*self.n)]]
-        out = []
+    def kernels(self, masks, order):
+        cols = [self.source(bits) for bits in masks]
         def gram(left, right):
             return sum(a*b for key, v in left.items() if key in right
                        for a, b in zip(v, right[key]))
@@ -118,6 +117,11 @@ class Carrier:
             scale = self.den**(2*m+1)
             k = [[F(-gram(v, rv), scale) for rv in image] for v in cols]
             assert all(k[i][j] == k[j][i] for i in range(len(k)) for j in range(i))
+            yield k
+
+    def coefficients(self, order):
+        out = []
+        for k in self.kernels([0]+[1 << i for i in range(2*self.n)], order):
             assert not any(k[0][1:])
             one = [[k[i][j]-(k[0][0] if i == j else 0) for j in range(1, len(k))]
                    for i in range(1, len(k))]

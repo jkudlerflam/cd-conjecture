@@ -1,0 +1,16 @@
+{
+  "archive": "92a2fb1ad01953098338f4710d28539ebd7c2fa1ffab6ebdafc27bafb2a7ec57",
+  "snapshot_source": {
+    "contrib/d7_microscopic_checks_20261129/finite/rational_conversion.py": "4338f0dbc258994dcfffd9d7a3b6ae2a670e7ee5a823278c9df7fec722adf2ab",
+    "contrib/d7_microscopic_checks_20261129/fock-enclosure.job.json": "4c098be1956d435a947d40ede041bedf68d816075b3466d2b403d16a2549c3d4",
+    "contrib/d7_microscopic_checks_20261129/fock_enclosure.py": "f7b0e67ac08f33aeb26c778f2266094e3c5e3ef55e2091a0b88dc74108de7ace",
+    "contrib/d7_microscopic_checks_20261129/literal/bond_projection.py": "213124e9e7063008c70a9d7d97b6620dfdc513ea74ac117e48e80a1c1c040207",
+    "contrib/d7_microscopic_checks_20261129/literal/n5_eight_cases.json": "d582c000a9c7e5f89ace0601742ce4adc5aabcd105720e9ce60f44662e3802db"
+  },
+  "result": "f5b5ba922d36fa9105500e4fa4a6a6ddc8ea6e27fc5a711ac9f53b61a03e7ed4",
+  "n5_eight.json": "b537b7673c3c6d83baa1467425bb0cc06d70a29e9dbbfdec040c590349a47e06",
+  "result_files": {
+    "fock_enclosure.json": "f5b5ba922d36fa9105500e4fa4a6a6ddc8ea6e27fc5a711ac9f53b61a03e7ed4",
+    "n5_eight.json": "b537b7673c3c6d83baa1467425bb0cc06d70a29e9dbbfdec040c590349a47e06"
+  }
+}

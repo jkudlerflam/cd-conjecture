@@ -75,3 +75,48 @@ gives .10855042 g² t₀. The complete local nonquadratic norms at finite g are
 .00237 and .240 times the actual finite-g slowest slope.
 [All 256 payloads](data/four_full/) · [Independent low-charge audit](data/four_spectral/). [Fourth-order conversion data](data/four/n4_order4.json) ·
 [Two-cell finite-port bound](FINITE_PORT.md).
+
+## Density retuning at g=10⁻⁴
+
+For the first n=4 seed, adding exactly δμ=g²/100=10⁻¹⁰ in t₀ units
+raises both physical data fields. The new normalized μ is
+−0.0365133267355059. No state or transition is added. The unretuned
+quadratic coefficient has zero crossings. The retuned point has eight
+simple crossings with minimum pair-product chord greater than
+.0065008177758 and slowest slope 7.3348243e−11 t₀ per unit cell
+momentum. The all-orders-in-g tail in the Bloch matrix is below
+2.149e−39 t₀. The same full nonquadratic norm, 1.69906612e−9 t₀, is
+about 23.16 times that slope. A common quadratic density shift can
+restore the crossings even when the local interaction norm exceeds
+the slowest slope. The retuning is a single verified parameter point.
+[Physical input](retuned_n4.json) · [Rational certificate](finite/retuned_n4_result.json).
+
+The independent 50/38-digit retuned calculation gave the same eight
+angles to 4.45e−16 cell radians, pair chord .00650881757469 and slowest
+slope 7.334824294231311e−11 t₀. The all-orders rational enclosure puts
+the normalized slope between 7.3348242941572e−11 and 7.3348242943054e−11.
+The full interaction-to-slope ratio is rigorously in (22.985,23.344).
+[Independent retuned spectrum](data/retuned/retuned_spectral.json) ·
+[Exact full-Fock norm bounds](FOCK_NORMS.md).
+
+## Additional comparisons
+
+* At both n=3 and n=4, fixed physical weak controls admit a conversion
+  inside a narrow interval where all one-body roots are simple and
+  two disjoint pairs have identical total momentum. For n=3 the
+  bracket is (.002577738,.002577740). At n=4 it is
+  (.000027353264,.000027353266). On these four specific branches the
+  local full-conversion quartic matrix element in t₀ units has magnitude
+  between 2.4954e−8 and 3.6603e−8 for n=3, and between 8.9074e−13 and
+  1.6923e−12 for n=4. [Resonance and vertex checks](finite/README.md).
+* The second mass-two n=4 tuple also gives eight literal quadratic
+  crossings, with minimum slope 8.44194e−11 t₀ and pair chord above
+  .00237911. The n=5 six-site-cell tuple gives eight crossings in its
+  exact vacuum and one-particle sector. Its 25 physical hopping entries
+  agree within 7.58e−18 of the independent reconstruction. [Literal
+  comparisons](literal/README.md).
+* The separate coordinator proof for the original seven-state bond
+  meets the active gap, cut, parity and compatible-ring hypotheses
+  for the finite examples in FINITE_PORT.md. It minimizes over total
+  charge. No bound on the interacting payload gap is assumed.
+  [Independent sector proof review](auditor/PROOF_REVIEW.md).

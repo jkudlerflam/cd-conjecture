@@ -37,3 +37,25 @@ n=4 finite-g 8,8,0 result with high-precision product spectra (17809533).
 A separate 256-state physical run (17809535) measured the nonquadratic
 norm at the same couplings. The auditor also checked the coordinator's
 finite-port sector comparison and the manager's two-open-cell bound.
+
+14:32–14:34 UTC. The full integer reconstruction (17809539) verified K₂
+and K₄ on all 64 and 256 payloads at n=3 and n=4. The same allocation
+reproduced the n=5 eight-crossing physical seed on the vacuum and one
+particle. The literal researcher compared its coefficient matrix and
+momenta directly with Team A. The finite researcher and auditor checked
+two genuine quartet collisions by different projector calculations.
+
+14:35–14:37 UTC. At the coordinator's request the group tested a
+common density shift at the first n=4 seed and g=.0001. Exact rational
+enclosures and independent 50/38-digit product spectra (17809543)
+recovered eight crossings at μ+1e−10. The same job checked exact
+positive semidefiniteness and the full quartic norm on every occupation.
+The independent auditor checked the inertia, phase continuity, Fock
+normal ordering, finite-g tail and shifted density. All allocations
+finished with exit 0:0. Worker-to-worker comparisons, assumptions and
+scope are documented in the auditor's review.
+
+Git checkpoints included `7cf8d441` (physical projection) and
+`a388f33f` (finite conversion and two-cell comparison), both pushed
+under the shared lock. The final checkpoint includes the retuning,
+exact norm, resonance and n=5 records.

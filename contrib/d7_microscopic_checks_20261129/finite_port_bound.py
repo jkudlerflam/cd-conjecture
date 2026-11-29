@@ -50,6 +50,10 @@ def main():
     # With the first mass-two n=4 seed, max diagonal field plus max |swap| < .154.
     cases.append(evaluate(4,F(1,10**6),F(1,10**15),F(".2679"),F(".732"),
                           F(1,144),F(1,144),F(".154"),"0.0000000000716"))
+    cases[-1]["controls"] = "first mass-two seed"
+    cases.append(evaluate(4,F(1,10**4),F(1,10**13),F(".2679"),F(".732"),
+                          F(1,144),F(1,144),F(".154"),"0.0000000000733"))
+    cases[-1]["controls"] = "retuned_n4.json, common density increment 1e-10"
     dest = Path(__file__).with_suffix(".json")
     dest.write_text(json.dumps(cases,indent=2)+"\n")
 

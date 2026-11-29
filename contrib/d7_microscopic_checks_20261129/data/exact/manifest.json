@@ -1,0 +1,37 @@
+{
+  "run": "d7-micro-exact-fock-20261129T1433Z",
+  "host": "ias-cluster",
+  "remote_dir": "~/cd-conjecture/runs/d7-micro-exact-fock-20261129T1433Z",
+  "git_head": "dbe86c1420dafb36a8486b15610859fc8b81e89e",
+  "git_status_selected": [
+    "?? contrib/d7_microscopic_checks_20261129/finite/rational_conversion.py",
+    "?? contrib/d7_microscopic_checks_20261129/fock-enclosure.job.json",
+    "?? contrib/d7_microscopic_checks_20261129/fock_enclosure.py",
+    "?? contrib/d7_microscopic_checks_20261129/literal/n5_eight_cases.json"
+  ],
+  "recipe": "contrib/d7_microscopic_checks_20261129/fock-enclosure.job.json",
+  "files": [
+    "contrib/d7_microscopic_checks_20261129/finite/rational_conversion.py",
+    "contrib/d7_microscopic_checks_20261129/fock-enclosure.job.json",
+    "contrib/d7_microscopic_checks_20261129/fock_enclosure.py",
+    "contrib/d7_microscopic_checks_20261129/literal/bond_projection.py",
+    "contrib/d7_microscopic_checks_20261129/literal/n5_eight_cases.json"
+  ],
+  "command": [
+    "bash",
+    "-ec",
+    "python contrib/d7_microscopic_checks_20261129/fock_enclosure.py --output ../results/fock_enclosure.json && python contrib/d7_microscopic_checks_20261129/literal/bond_projection.py contrib/d7_microscopic_checks_20261129/literal/n5_eight_cases.json --output ../results/n5_eight.json"
+  ],
+  "cwd": "src",
+  "seed": null,
+  "resources": {
+    "account": "physics",
+    "partition": "typhon",
+    "nodes": 1,
+    "ntasks": 1,
+    "cpus-per-task": 1,
+    "mem": "2G",
+    "time": "00:05:00",
+    "qos": "short"
+  }
+}

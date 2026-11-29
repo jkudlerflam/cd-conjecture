@@ -1,0 +1,158 @@
+{
+  "n": 4,
+  "physical_d": 7,
+  "g": "1/10000",
+  "normalized_mu_shift": "1/10000000000",
+  "source_sha256": "d12558b41277ac5afceea435baff62a57e08b13eee396113733592cdade41afb",
+  "original_sha256": "4477fe95ba9e8f027dc8adae126d945708a6e3f3c68f32ee3522050410442132",
+  "exact_other_controls_unchanged": true,
+  "original": {
+    "g": "1/10000",
+    "retained_even_kernel_order": 12,
+    "certified_real_root_count": 0,
+    "t_boxes": [],
+    "root_k_truncated_approx": [],
+    "eigenvalue_slopes_truncated_approx": [],
+    "minimum_pair_chord_strict_lower_bound": null,
+    "minimum_pair_chord_lower_decimal": null,
+    "one_body_local_tail_upper": 1.0741714925970389e-39,
+    "bloch_tail_upper": 2.1483429851940778e-39,
+    "determinant_coefficient_error_upper": 2.810455194298747e-39,
+    "descartes_leaf_counts": [
+      2,
+      2
+    ],
+    "no_pi_root": true
+  },
+  "retuned": {
+    "g": "1/10000",
+    "retained_even_kernel_order": 12,
+    "certified_real_root_count": 8,
+    "t_boxes": [
+      [
+        "-128308809/25000000",
+        "-128308759/25000000"
+      ],
+      [
+        "-83704113/50000000",
+        "-83704013/50000000"
+      ],
+      [
+        "-27607469/50000000",
+        "-27607369/50000000"
+      ],
+      [
+        "-9981213/50000000",
+        "-9981113/50000000"
+      ],
+      [
+        "3392433/20000000",
+        "3392473/20000000"
+      ],
+      [
+        "62168747/100000000",
+        "62168947/100000000"
+      ],
+      [
+        "76720503/50000000",
+        "76720603/50000000"
+      ],
+      [
+        "14055319/2500000",
+        "3513831/625000"
+      ]
+    ],
+    "root_k_truncated_approx": [
+      -2.756729632191036,
+      -2.0646662208128257,
+      -1.008982281287444,
+      -0.3940665670376866,
+      0.3360467651963316,
+      1.112428892728486,
+      1.9864316678364642,
+      2.7895373755677104
+    ],
+    "eigenvalue_slopes_truncated_approx": [
+      1.1739040532767846e-10,
+      -1.3336503771925058e-10,
+      9.853681993053814e-11,
+      -7.334824294231311e-11,
+      8.43421506011687e-11,
+      -1.1054763762874888e-10,
+      1.3345445766357814e-10,
+      -1.275664377207635e-10
+    ],
+    "minimum_pair_chord_strict_lower_bound": "325040888790167/50000000000000000",
+    "minimum_pair_chord_lower_decimal": 0.00650081777580334,
+    "one_body_local_tail_upper": 1.0741714925970389e-39,
+    "bloch_tail_upper": 2.1483429851940778e-39,
+    "determinant_coefficient_error_upper": 2.8104551898513357e-39,
+    "descartes_leaf_counts": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "no_pi_root": true
+  },
+  "certified_retuned_slopes": {
+    "signed_intervals": [
+      [
+        "117390405327237/1000000000000000000000000",
+        "117390405328119/1000000000000000000000000"
+      ],
+      [
+        "-8335314857531/62500000000000000000000",
+        "-133365037718003/1000000000000000000000000"
+      ],
+      [
+        "19707363985813/200000000000000000000000",
+        "6158551245751/62500000000000000000000"
+      ],
+      [
+        "-36674121471527/500000000000000000000000",
+        "-18337060735393/250000000000000000000000"
+      ],
+      [
+        "42171075300223/500000000000000000000000",
+        "84342150601889/1000000000000000000000000"
+      ],
+      [
+        "-55273818815157/500000000000000000000000",
+        "-55273818813593/500000000000000000000000"
+      ],
+      [
+        "2085225900973/15625000000000000000000",
+        "16681807208111/125000000000000000000000"
+      ],
+      [
+        "-318916094303/2500000000000000000000",
+        "-15945804715041/125000000000000000000000"
+      ]
+    ],
+    "slowest_absolute_interval": [
+      "18337060735393/250000000000000000000000",
+      "36674121471527/500000000000000000000000"
+    ],
+    "slowest_absolute_decimal": [
+      7.3348242941572e-11,
+      7.3348242943054e-11
+    ],
+    "units": "t0 per radian of cell momentum; multiply by five for site-coordinate velocity",
+    "method": "Rational interval for the determinant derivative and trace adjugate over the true finite-g root boxes, with coefficient errors bounded by Cauchy."
+  },
+  "scope": "Full phase/root count for the one-body part of the finite-g order-lambda\u00b2 coefficient. Nonquadratic terms are identical between these two controls at this port order. All angles and slopes listed outside interval bounds refer to the high-accuracy rational truncation."
+}
