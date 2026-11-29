@@ -1,6 +1,6 @@
 # Where the c–d conjecture stands
 
-Last updated 2026-11-28. This page lists only the main results and what is open. [REPORT.md](REPORT.md) is the chronological record, [UPDATES.md](UPDATES.md) keeps the dated announcements of each research round, and [STATUS_DETAIL.md](STATUS_DETAIL.md) is an earlier long version. The standard is theoretical physics (standard RG, controlled perturbation theory, calibrated numerics), and nothing has had independent human review. Conditional infrared predictions are not counted as established microscopic counterexamples.
+Last updated 2026-11-29. This page lists only the main results and what is open. [REPORT.md](REPORT.md) is the chronological record, [UPDATES.md](UPDATES.md) keeps the dated announcements of each research round, and [STATUS_DETAIL.md](STATUS_DETAIL.md) is an earlier long version. The standard is theoretical physics (standard RG, controlled perturbation theory, calibrated numerics), and nothing has had independent human review. Conditional infrared predictions are not counted as established microscopic counterexamples.
 
 Latorre and Sierra ([arXiv:2403.17242](https://arxiv.org/abs/2403.17242)) conjecture c ≤ d − 1 for translation-invariant nearest-neighbour chains on (ℂ^d)^⊗L whose low-energy spectrum is a unitary CFT.
 
@@ -12,17 +12,24 @@ Latorre and Sierra ([arXiv:2403.17242](https://arxiv.org/abs/2403.17242)) conjec
 
 Current priority (set 2026-11-17): large c at d = 2, and unbounded c at the smallest fixed d, while tracking term counts, coefficient hierarchy and strength of evidence.
 
-The [November 28 five-team campaign](contrib/unbounded_c_campaign_20261128/FIRST_RESULTS.md)
-adds explicit physical-d=7 finite leading seeds at n=2 and n=3, with
-independent exact root/pair-sum certificates and full-Fock checks. Arbitrary
-n and the microscopic CFT remain open; the three-mode seed still has finely
-adjusted phases. The modified d=9 family retains the smallest-d all-n
-leading-band proof. New local bounds and complete three-cell fourth-order
-matching strengthen its finite-coupling evidence. Original d=10 response
-is now checked through N=14 (20,058,300 gap states), and a signed balanced-
-defect bound removes the need for adverse nonzero-harmonic bounds in that
+At **d=7** the original bond now has exact certificates for eight
+simple Fermi points and all 36 distinct momentum pair sums at n=4
+and n=5. A separate all-size proof gives two nonresonant leading modes
+for every n≥3. It also bounds the count in its specified large-mass
+regime. At n=3 the six real weak coefficients can lie within a factor
+of 1.65, and alternatives with fewer terms or tied swap phases are
+available. The full microscopic coefficient hierarchy and interacting
+infrared matching remain material. A nonzero-port comparison selects
+the original cell pattern on compatible rings with K=0.
+[November 29 work and evidence](contrib/d7_campaign_20261129/README.md)
+
+The modified **d=9** family still has the smallest physical dimension
+in this project with an all-n proof of a *diverging* leading mode count.
+Local bounds and complete three-cell fourth-order matching strengthen its
+finite-coupling evidence. The original d=10 response is checked through
+N=14 (20,058,300 gap states), and a signed defect bound simplifies the
 second-cumulant comparison. Uniform response and higher connected terms
-remain open. No new microscopic central charge or minimal-d theorem is claimed.
+remain open. [November 28 results](contrib/unbounded_c_campaign_20261128/FIRST_RESULTS.md)
 
 ## d = 2: a candidate counterexample with c = 2
 
@@ -101,7 +108,7 @@ At d = 3 to 7, nothing above d − 1 in symmetric families. A Casimir-type bound
 
 1. An independent reproduction of the d = 2 candidate. Either Hamiltonian above, any DMRG code, L = 128 and 256 at bond dimension 768 or more.
 2. The missing qubit measurements in the [prioritized list](contrib/qubit_ir_cft_team_20261123/TODO.md), above all the two bulk velocities, the compactification, and the quartet's charge and locking amplitude. The pair momentum is now measured (REPORT §9.216).
-3. Extend the seven-state leading family beyond n=3 within its actual six-control support, and identify an arbitrary-n mechanism while reducing phase/coefficient hierarchy.
+3. Find a growing number of seven-state crossings beyond the regimes covered by the two-mode large-mass theorem. Compare the physical coefficient spreads, perturbation windows and finite-conversion spectra for competing schedules.
 4. Constructive RG and microscopic matching for the cell constructions: resolve the modified d=9 sixth-order correction, and control the original d=10 local susceptibility and higher connected remainder. The [campaign overview](contrib/unbounded_c_campaign_20261128/README.md) and [audited results](contrib/unbounded_c_campaign_20261128/FIRST_RESULTS.md) distinguish the hypotheses and remaining numerical tasks.
 5. A general proof of the replacement bound (a finite C(d) at any d ≥ 2 beyond the classes above), or a reasonable constant on −1/√2 ≤ J_z/J ≤ 0 at d = 2.
 

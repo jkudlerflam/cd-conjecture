@@ -53,3 +53,27 @@ with the other two roots of the degree-ten tangent polynomial nonreal.
 The smallest slope is above 7.33e-10 in its leading unit and the 36 pair
 products have minimum chord above 0.01006. This extends the cell size at
 the four-mode count. [Five-flavour certificate](../d7_larger_n_20261129/audit/certificate_n5_eight.json)
+
+At every fixed n≥3 there is also an analytic parameter schedule with
+exactly four simple Fermi points and all ten pair sums distinct. Two
+physical fields cancel the zeroth and first Fourier coefficients of the
+determinant, leaving a dominant second harmonic. Both Fermi pockets are
+in a single band. For each fixed n at sufficiently large carrier mass,
+bounded normalized controls with the swap vector bounded away from zero
+yield at most four Fermi points. This identifies a regime in which the
+two-mode construction is already optimal.
+[Arbitrary-size proof](../d7_all_n_20261129/flow/README.md) and
+[precise upper-bound hypotheses](../d7_all_n_20261129/audit/HIGH_MASS_CAP.md)
+
+At three flavours, physical backgrounds with comparable real coefficients
+and backgrounds with fewer matrix units are both available. One audited
+point has a largest-to-smallest weak real coefficient ratio of 1.64853.
+A second ties both swap phases: in units of $U=\lambda^2g^2/24929$ the
+data fields are $(-47,84)$ and the swaps are $(-60,98)(1-i)$. Its weak
+real coefficient ratio is $98/47$. A field-free point uses just two
+swaps, with weak real ratio 5000 and a larger minimum slope. The full
+bond includes the walk, the active-head cost, the conversion, the port
+and the common weak scale. The certificates include simultaneous
+perturbation boxes for the mass and the individual weak coefficients.
+[Audited seeds](../d7_simple_coefficients_20261129/audit/README.md) and
+[term counts and full coefficient spreads](../d7_simple_coefficients_20261129/physical/README.md)

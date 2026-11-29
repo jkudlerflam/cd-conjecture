@@ -4572,3 +4572,28 @@ background removes exact coincidences from any open region of simple
 Fermi points. This residual calculation does not count real crossings at
 the larger sizes. [Physical four-flavour certificate](contrib/d7_larger_n_20261129/audit/certificate_n4_first.json)
 and [generic nonresonance proof](contrib/d7_campaign_20261129/NONRESONANCE.md).
+
+At n=5 two roots of the degree-ten tangent polynomial are nonreal
+at the verified eight-crossing points. One tuple needs just one
+imaginary swap quadrature. The coordinator reran that five-flavour
+certificate and the first four-flavour certificate from the literal
+inputs. At every n≥3 a separate analytic schedule produces exactly
+four simple Fermi momenta with every pair sum separated. Two fields
+cancel the constant and first determinant harmonics. The second
+harmonic survives and its two Fermi pockets lie in one band. A
+large-mass bound shows this count saturates that regime for compact
+sets of normalized controls with nonvanishing swap vector.
+[Finite-size certificates](contrib/d7_larger_n_20261129/README.md) and
+[all-size theorem and restrictions](contrib/d7_all_n_20261129/README.md).
+
+Three-flavour examples now admit both sparse and balanced physical
+backgrounds. One uses two swaps and zero data fields, with 15 real
+Hermitian terms including onsite terms in the stated fixed gauge.
+Another has six nonzero real weak quadratures within a factor 1.64853.
+A third ties the phases of the two swaps and gives a weak spread 98/47.
+The large factor separating those weak terms from the microscopic walk
+persists in all three examples. Direct momentum and mass certificate
+boxes, operator counts in a specified basis and full coefficient
+spreads at finite couplings are tabulated in the
+[independent simplification audit](contrib/d7_simple_coefficients_20261129/audit/README.md)
+and [physical coefficient accounting](contrib/d7_simple_coefficients_20261129/physical/README.md).

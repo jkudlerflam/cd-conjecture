@@ -73,7 +73,7 @@ These are spelled out in [CONTRIBUTING.md](CONTRIBUTING.md). In brief, tag every
 
 ## Where things stand
 
-Last updated 2026-11-28. No counterexample to c ≤ d − 1 is established, and no general proof exists. There are explicit chains that predict a violation, at d = 2 from numerics and at d ≥ 9 conditionally on standard infrared inputs, and there is a proposed replacement bound that is proved in several classes.
+Last updated 2026-11-29. No counterexample to c ≤ d − 1 is established, and no general proof exists. There are explicit chains that predict a violation, at d = 2 from numerics and at d ≥ 9 conditionally on standard infrared inputs, and there is a proposed replacement bound that is proved in several classes.
 
 The working standard is theoretical physics (standard RG, controlled perturbation theory, calibrated numerics), not mathematical rigor. Nothing here has had independent human review, and a conditional infrared prediction is not counted as an established counterexample. [STATUS.md](STATUS.md) has more detail and the list of where help is most useful, [REPORT.md](REPORT.md) is the chronological record, and [UPDATES.md](UPDATES.md) keeps the dated announcements of each research round that used to sit in this section.
 
@@ -108,13 +108,16 @@ These are explicit cell constructions. Gapped cells of length n carry logical pa
 
 Numerics on the logical vacancy model give c = 2.0, 2.9 ± 0.1 and 3.98 ± 0.05 at n = 1, 2, 3, and the projected d = 4464 chain gives c = 3.00 ± 0.02 at n = 2. Intermediate versions (a d = 12 mobile proposal, d = 20 and 22 all-n families, a d = 24 one-vacancy chain) are kept in `contrib/` and described in UPDATES.md.
 
-The [November 28 campaign](contrib/unbounded_c_campaign_20261128/FIRST_RESULTS.md)
-adds physical-d=7 chiral **finite two- and three-mode leading-band seeds**, independently
-checked in the full payload Fock space. It has no arbitrary-n or microscopic
-CFT theorem yet, so it does not replace the d=9/10 families above. The five
-teams also sharpen interaction/defect estimates and extend IAS numerical
-checks of the existing constructions; their pilots are not central-charge
-measurements of the full microscopic chains.
+At physical **d=7**, the original bond has four leading modes at both
+n=4 and n=5. A separate analytic construction gives exactly two
+nonresonant leading modes for every n≥3. Independent checks include the
+full two-cell Fock space through n=4. A three-mode finite member has a
+ratio below 1.65 among its six weak real coefficients, with a separate
+hierarchy between those coefficients and the walks. For a sufficiently
+small nonzero port the original bond selects the intended cell length on
+compatible rings even with zero illegal-pair penalty. A diverging number
+of modes at d=7 and the microscopic CFT are open.
+[Seven-state results](contrib/d7_campaign_20261129/README.md)
 
 ### Growing d with c/d → ∞ (conditional)
 

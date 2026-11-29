@@ -13,7 +13,12 @@ six sites. The original bond now has an exact four-flavour leading
 certificate with eight simple crossings and 36 distinct momentum pair
 sums. At mass two, separate algebraic witnesses through n=20 show that
 simple crossings can be perturbed off exact pair-sum coincidences with
-the physical background controls. [Round overview](contrib/d7_campaign_20261129/README.md)
+the physical background controls. The same seven states give a separate
+construction with exactly two nonresonant modes for every n≥3. At
+three flavours an audited six-root example has a weak real coefficient
+spread below 1.65, and another ties both swap phases with integer
+amplitudes and spread 98/47. The full microscopic bond still spans a
+large range of energies. [Round overview](contrib/d7_campaign_20261129/README.md)
 
 ## 2026-11-28: first results from the five unbounded-c teams
 

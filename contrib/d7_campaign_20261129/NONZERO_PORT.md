@@ -158,4 +158,8 @@ Run `OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python3 contrib/d7_campaign_202611
 with NumPy and SciPy. The [full output](selector_checks.json) includes
 the margins and every wrong-cell-count minimum. The proof and numerical
 assembly were prepared by the GPT-6.2 Astra coordinator. The microscopic
-team was asked to challenge the proof independently.
+team's [independent proof review](../d7_microscopic_checks_20261129/auditor/PROOF_REVIEW.md)
+checks the midpoint comparison, including complex swaps, headless sectors,
+active-head parity and the smallest rings. The simplification team
+independently evaluated the [interior-plateau bounds and finite parameter
+examples](../d7_simple_coefficients_20261129/physical/README.md).
