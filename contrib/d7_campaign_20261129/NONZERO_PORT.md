@@ -138,6 +138,32 @@ two apply to the zero-penalty simplified seeds at their actual head
 chemical potentials. The physical port and background strengths must
 still satisfy (1).
 
+## Adding one diagonal head readout
+
+In the five-flavour variant, add $h\sum_i |W R1\rangle\langle W R1|_{i,i+1}$
+in physical units. This is one diagonal matrix unit on each bond. It is
+intracell, preserves the open-run active parity, and annihilates the
+zero-bit W trial. In a fixed one-head cell its norm is at most $|h|$
+regardless of its length, since only the bond immediately to the right
+of that one W head can contribute. No headless cell or all-L/all-R ring
+supports this term. Keep it in each selected open run before the
+variational replacement. The isolated wrong live cell lower bound (2)
+can decrease by at most $\max(0,-h)$, by the operator inequality for
+the signed projector. Thus the same global selection conclusion holds
+under the explicit sufficient condition
+
+    epsilon < gamma,    sigma (1−epsilon/gamma) − 2B > max(0,−h).
+
+This derivation uses the original charged-sector bound before adding
+the readout. It does not require the W and active isolated-cell
+Hamiltonians to remain gauge copies after the readout is added.
+Projection of the new term on the neutral clock gives the diagonal
+logical operator $h\sum_{j=0}^{n-1}|v_j|^2 f_j^\dagger f_j$.
+This follows for every occupation word from the probability that the
+head lies immediately before bit $j$. The extra physical coupling
+therefore has a specified profile, with no independent choice of the $n$
+diagonal entries.
+
 ## Finite-ring check and provenance
 
 The coordinator derived this comparison and tested three small compatible

@@ -4597,3 +4597,30 @@ boxes, operator counts in a specified basis and full coefficient
 spreads at finite couplings are tabulated in the
 [independent simplification audit](contrib/d7_simple_coefficients_20261129/audit/README.md)
 and [physical coefficient accounting](contrib/d7_simple_coefficients_20261129/physical/README.md).
+
+The original bond reaches five leading modes at n=6. One imaginary
+RR-swap quadrature splits the 55 pair sums, with minimum chord above
+0.00063478. The slowest branch has slope about 1.32e-16 in the weak
+energy unit per unit of cell momentum. A variant with one extra literal
+diagonal projector onto W R1 gives ten simple roots already at n=5
+with pair chord above 0.00026619 and minimum slope above 7.67e-13
+in its own leading unit at the first audited point. The coordinator
+reproduced both certificates. The additional term also admits an explicit
+finite-port sector-selection bound. All couplings are fixed before taking
+the chain-length limit at each size. These are finite leading-band
+results. The interacting central charges and a diverging mode-count
+sequence at d=7 remain open. [Original n=6 certificate](contrib/d7_larger_n_20261129/audit/certificate_n6_chiral.json)
+and [five-flavour variant](contrib/d7_clock_variants_20261129/n5/audit/certificate_first.json).
+
+Two coordinated exchange phases on the original n=6 bond reduce the weak
+real coefficient ratio from 7.57e12 to 7.95e10 while improving the
+minimum pair-product chord to more than 0.00817. Both phases can instead
+be set to zero for a real Hamiltonian with weak ratio 18.27. Its five
+opposite-momentum pairs are resonant. Independent literal and interval
+calculations show that all ten off-diagonal transfers between these pairs
+are present at order $\lambda^2g^4$. Deciding their infrared flow would
+test the simpler real candidate. In the n=5 projector family the fastest
+certified member has minimum slope above 1.629e-11 in its leading
+unit. [Six-flavour phase comparison](contrib/d7_larger_n_20261129/PHASE_HIERARCHY.md),
+[pair transfers](contrib/d7_microscopic_checks_20261129/COOPER_N6.md) and
+[five-flavour certificates](contrib/d7_clock_variants_20261129/n5/audit/README.md).

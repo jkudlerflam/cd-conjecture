@@ -96,3 +96,9 @@ The inputs, splitting primes and gcd degrees are in
 with NumPy. The coordinator derived the criterion and wrote the
 calculation with GPT-6.2 Astra. Root separation at a given finite
 coupling and the interacting Virasoro central charge need further input.
+
+The arbitrary-size team independently reconstructed both swap-only
+witnesses for $n=2,3,4,5,6$ using its separate rational transfer solver,
+a different prime (2521), a quadratic companion pencil and a Hankel
+discriminant. It also checked the algebraic implication and the
+finite-exception statement as mass varies. [Independent calculation](../d7_all_n_20261129/MODULAR_AUDIT.md)

@@ -13,10 +13,16 @@ Latorre and Sierra ([arXiv:2403.17242](https://arxiv.org/abs/2403.17242)) conjec
 Current priority (set 2026-11-17): large c at d = 2, and unbounded c at the smallest fixed d, while tracking term counts, coefficient hierarchy and strength of evidence.
 
 At **d=7** the original bond now has exact certificates for eight
-simple Fermi points and all 36 distinct momentum pair sums at n=4
-and n=5. A separate all-size proof gives two nonresonant leading modes
-for every n≥3. It also bounds the count in its specified large-mass
-regime. At n=3 the six real weak coefficients can lie within a factor
+simple Fermi points at n=4 and n=5, and ten at n=6. Adding one
+diagonal two-site projector yields ten already at n=5. Both five-mode
+examples separate all 55 momentum pair sums. Their small slopes and
+sensitive coefficients remain a practical limitation. Directly reusing
+the two tested six-bit mass and control tuples at n=7 gives zero
+crossings. A separate
+all-size proof gives two nonresonant leading modes for every n≥3.
+The two swap magnitudes can approach equality and can be exactly equal
+on n divisible by four. The proof also bounds the count in its specified
+large-mass regime. At n=3 the six real weak coefficients can lie within a factor
 of 1.65, and alternatives with fewer terms or tied swap phases are
 available. The full microscopic coefficient hierarchy and interacting
 infrared matching remain material. A nonzero-port comparison selects

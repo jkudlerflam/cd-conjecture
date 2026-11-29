@@ -1,0 +1,20 @@
+[
+  {
+    "six_bit_input": "input_n6_chiral.json",
+    "input_sha256": "0c0ad61817b1bdc48539bcc202190cb6da82d95511f71ff488d5cb01bb65cfda",
+    "target_payload_bits": 7,
+    "dyadic_bits": 192,
+    "oscillation_over_constant_upper_millionths": 39784,
+    "min_abs_energy_lower_in_1e_minus_15_tau": 33562446032,
+    "fermi_points_at_inherited_controls": 0
+  },
+  {
+    "six_bit_input": "input_n6_high_mass.json",
+    "input_sha256": "e0a84a70146644cab51380b04506161f08019984f5aba8f845cdf277981ca9ec",
+    "target_payload_bits": 7,
+    "dyadic_bits": 192,
+    "oscillation_over_constant_upper_millionths": 989,
+    "min_abs_energy_lower_in_1e_minus_15_tau": 487914,
+    "fermi_points_at_inherited_controls": 0
+  }
+]

@@ -4,17 +4,23 @@ Announcements of each research round, newest first. They were moved here from th
 
 ## 2026-11-29 — Growing the seven-state family
 
-Five continuing teams are testing larger cells, arbitrary-size crossing
+Five continuing teams investigated larger cells, arbitrary-size crossing
 arguments, alternative clocks, microscopic matching and simpler physical
 coefficients. A new variational comparison selects the intended cell
 length at a nonzero port on compatible rings with the illegal-pair penalty
 set to zero. Exhaustive finite-ring checks include all 117,649 states at
-six sites. The original bond now has an exact four-flavour leading
-certificate with eight simple crossings and 36 distinct momentum pair
-sums. At mass two, separate algebraic witnesses through n=20 show that
+six sites. The original bond now has ten simple crossings at n=6.
+One extra diagonal projector yields ten at n=5. Both five-mode
+certificates separate all 55 momentum pair sums. The original n=4
+and n=5 bonds also have eight-crossing examples. At mass two,
+separate algebraic witnesses through n=20 show that
 simple crossings can be perturbed off exact pair-sum coincidences with
 the physical background controls. The same seven states give a separate
-construction with exactly two nonresonant modes for every n≥3. At
+construction with exactly two nonresonant modes for every n≥3, with a
+uniform pair-product margin and exactly equal swap magnitudes when n
+is divisible by four. A real six-flavour member with weak ratio 18.27
+retains ten crossings. All ten off-diagonal transfers between its five
+resonant opposite-momentum pairs are present at order $\lambda^2g^4$. At
 three flavours an audited six-root example has a weak real coefficient
 spread below 1.65, and another ties both swap phases with integer
 amplitudes and spread 98/47. The full microscopic bond still spans a

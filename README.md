@@ -108,8 +108,10 @@ These are explicit cell constructions. Gapped cells of length n carry logical pa
 
 Numerics on the logical vacancy model give c = 2.0, 2.9 ± 0.1 and 3.98 ± 0.05 at n = 1, 2, 3, and the projected d = 4464 chain gives c = 3.00 ± 0.02 at n = 2. Intermediate versions (a d = 12 mobile proposal, d = 20 and 22 all-n families, a d = 24 one-vacancy chain) are kept in `contrib/` and described in UPDATES.md.
 
-At physical **d=7**, the original bond has four leading modes at both
-n=4 and n=5. A separate analytic construction gives exactly two
+At physical **d=7**, the original bond has five leading modes at n=6.
+One additional diagonal nearest-neighbour projector yields five at n=5.
+Both examples have ten simple Fermi points and 55 distinct momentum
+pair sums. A separate analytic construction gives exactly two
 nonresonant leading modes for every n≥3. Independent checks include the
 full two-cell Fock space through n=4. A three-mode finite member has a
 ratio below 1.65 among its six weak real coefficients, with a separate
