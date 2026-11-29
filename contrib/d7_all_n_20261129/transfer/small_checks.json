@@ -1,0 +1,203 @@
+{
+  "method": "Exact rational two-path grid; independent decimal partial fractions and direct heat integrals.",
+  "decimal_precision": 90,
+  "scope": "Leading seven-state quadratic transfer only. No finite-coupling or infrared assertion.",
+  "finite_cases": [
+    {
+      "n": 2,
+      "a": 2,
+      "w": 1,
+      "exact_G": [
+        [
+          "95239/1404928",
+          "12343/702464",
+          "4071/1404928"
+        ],
+        [
+          "12343/702464",
+          "9/1024",
+          "1367/702464"
+        ],
+        [
+          "4071/1404928",
+          "1367/702464",
+          "711/1404928"
+        ]
+      ],
+      "spectral_vs_rational_max_abs": "5E-91",
+      "largest_upper_bound_fraction": 0.7986232251979983,
+      "corner_gauge_max_entry_residual": 1.5515838457795457e-17,
+      "prior_exact_T": {
+        "file": "unbounded_smaller_d_20261128/compression_rules/exact_seed7.json",
+        "sha256": "208bfd40f174b2dd78a2b89dccf12493942d04d262a0ebf728f7b49499e33d13",
+        "all_entries_equal": true
+      },
+      "pole": {
+        "delta^3_frob_limit": 0.0048828125,
+        "delta^4_wedge2_frob_limit": 2.288818359375e-05,
+        "B_over_A": [
+          3.5355339059327378,
+          -0.7071067811865476,
+          -2.1213203435596424
+        ],
+        "finite_gap_diagnostics": [
+          {
+            "delta": "0.01",
+            "delta^3_frob_over_limit": 0.9916472899059111,
+            "delta^4_wedge2_frob_over_limit": 0.9381219716469825
+          },
+          {
+            "delta": "0.0001",
+            "delta^3_frob_over_limit": 0.9999151603868702,
+            "delta^4_wedge2_frob_over_limit": 0.9993586010637295
+          },
+          {
+            "delta": "0.000001",
+            "delta^3_frob_over_limit": 0.9999991514731825,
+            "delta^4_wedge2_frob_over_limit": 0.9999935836841953
+          }
+        ]
+      }
+    },
+    {
+      "n": 3,
+      "a": 2,
+      "w": 1,
+      "exact_G": [
+        [
+          "2049374923/28749600000",
+          "205185509/9583200000",
+          "53812309/9583200000",
+          "29114923/28749600000"
+        ],
+        [
+          "205185509/9583200000",
+          "187880969/14374800000",
+          "69800369/14374800000",
+          "9838709/9583200000"
+        ],
+        [
+          "53812309/9583200000",
+          "69800369/14374800000",
+          "32305769/14374800000",
+          "5117509/9583200000"
+        ],
+        [
+          "29114923/28749600000",
+          "9838709/9583200000",
+          "5117509/9583200000",
+          "3902923/28749600000"
+        ]
+      ],
+      "spectral_vs_rational_max_abs": "2.1E-90",
+      "largest_upper_bound_fraction": 0.8397901730695106,
+      "corner_gauge_max_entry_residual": 1.3877787807814457e-17,
+      "prior_exact_T": {
+        "file": "unbounded_smaller_d_20261128/candidate_checks/exact_seed7_n3.json",
+        "sha256": "800fe3dcb5c7e4f9d0c775f24766112d4567f4a1a10f1e13d5580f8a0837cd79",
+        "all_entries_equal": true
+      },
+      "pole": {
+        "delta^3_frob_limit": 0.001341186271093947,
+        "delta^4_wedge2_frob_limit": 7.089949997731693e-06,
+        "B_over_A": [
+          8.195742752749558,
+          0.4875388202501893,
+          -2.276393202250021,
+          -3.5124611797498106
+        ],
+        "finite_gap_diagnostics": [
+          {
+            "delta": "0.01",
+            "delta^3_frob_over_limit": 0.9870372135210026,
+            "delta^4_wedge2_frob_over_limit": 0.9374728392399173,
+            "wedge3_frob_over_wedge2_frob": 0.0010587532775569743
+          },
+          {
+            "delta": "0.0001",
+            "delta^3_frob_over_limit": 0.9998651702244239,
+            "delta^4_wedge2_frob_over_limit": 0.9993528374052612,
+            "wedge3_frob_over_wedge2_frob": 0.0012121805997822599
+          },
+          {
+            "delta": "0.000001",
+            "delta^3_frob_over_limit": 0.9999986511866036,
+            "delta^4_wedge2_frob_over_limit": 0.9999935261352333,
+            "wedge3_frob_over_wedge2_frob": 0.00121383774803813
+          }
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "a": 2,
+      "w": 1,
+      "exact_G": [
+        [
+          "13234113250433/181909069056000",
+          "2118970543457/90954534528000",
+          "658046440577/90954534528000",
+          "192826403537/90954534528000",
+          "75283406273/181909069056000"
+        ],
+        [
+          "2118970543457/90954534528000",
+          "1145053/73598976",
+          "637503234707/90954534528000",
+          "181981/73598976",
+          "47906977457/90954534528000"
+        ],
+        [
+          "658046440577/90954534528000",
+          "637503234707/90954534528000",
+          "2277/562432",
+          "150793948787/90954534528000",
+          "34733670497/90954534528000"
+        ],
+        [
+          "192826403537/90954534528000",
+          "181981/73598976",
+          "150793948787/90954534528000",
+          "55261/73598976",
+          "16648973537/90954534528000"
+        ],
+        [
+          "75283406273/181909069056000",
+          "47906977457/90954534528000",
+          "34733670497/90954534528000",
+          "16648973537/90954534528000",
+          "8394138113/181909069056000"
+        ]
+      ],
+      "spectral_vs_rational_max_abs": "2.2E-90",
+      "largest_upper_bound_fraction": 0.857080615410193,
+      "corner_gauge_max_entry_residual": 3.1031676915590914e-17
+    }
+  ],
+  "temporal_TP3_test": {
+    "n": 4,
+    "w": 1,
+    "columns": [
+      0,
+      1,
+      2
+    ],
+    "times": [
+      [
+        "0.02",
+        "0.04",
+        "0.06"
+      ],
+      [
+        "30",
+        "31",
+        "32"
+      ]
+    ],
+    "det_after_exp_minus_lambda0_t_row_scaling": [
+      4.1624686572017847e-16,
+      -3.741729069653566e-15
+    ],
+    "scope": "Numerical examples. The two signs follow analytically at sufficiently early and late times."
+  }
+}

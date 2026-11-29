@@ -1,0 +1,21 @@
+# Two Fermi pairs at every cell length in the seven-state chain
+
+November 29, 2026. **[Proved, independently checked at leading order]** Every fixed cell size $n\ge3$ of the original seven-state Hermitian, one-site-translation-invariant, nearest-neighbour construction admits an open region with four simple Fermi points. All ten unordered pair sums of the four momenta are distinct modulo $2\pi$. The two Fermi pockets belong to one band. This gives two nonresonant free modes for arbitrary cell length. Growth of the mode count and the thermodynamic, interacting Virasoro central charge remain open.
+
+## Physical family and assumptions
+
+The physical letters are $L_0,L_1,R_0,R_1,W,A,B$. Use the original unbiased vacuum path, equal real charged path strength $w=1$, opposite equal-magnitude ports, and the original conversion rule. The two physical fields and two independent complex LL/RR swaps project to six real control directions. Each cell has $n$ payloads and one clock head. Set $a=\Delta+2\cos[\pi/(n+2)]$, $u=(1/(2a))^2$, $s=4u/(2a)^3$, and $W=\lambda^2g^2p_0^2$, where $p_j=2\sin^2[\pi(j+1)/(n+2)]/(n+2)$. All chosen Hamiltonian coefficients are finite at fixed $n$ and fixed before any chain-length limit. The balanced real carriers make the leading same-cell self-energy scalar. The weak microscopic fields and swaps in the construction are in units $Ws$. [Physical bond](../unbounded_smaller_d_20261128/compression_rules/README.md) · [Control profiles](../unbounded_minimality_20261128/restricted/TEAM_A_CONTROLS.md) · [Same-cell proof](../unbounded_minimality_20261128/alternatives/N3_AUDIT.md)
+
+The result concerns the leading quadratic symbol in the chosen sector. On rings of length divisible by $n+1$, the separate [nonzero-port selection theorem](../d7_campaign_20261129/NONZERO_PORT.md) applies with sufficiently small physical coefficients satisfying its explicit inequalities. Volume-uniform matching of this symbol to the microscopic interacting spectrum remains open.
+
+## Results and proofs
+
+- A real swap ratio cuts one projected link. Two physical fields cancel the zeroth and first Fourier coefficients of the determinant. Its second harmonic survives at order $u^n$, while higher harmonics are $O_n(u^{2n})$. Perturbing physical fields and a swap phase separates the ten pair sums. [Construction and high-precision fixture](flow/README.md) · [Independent proof](audit/FOURIER_CUT.md)
+- The construction saturates a restricted bound. At fixed $n$ and sufficiently large mass, every compact set of controls in units $Ws$ whose swap vector stays away from zero permits at most four unit roots, counted with multiplicity. With zero onsite matrix and sufficiently large mass, even $n$ gives zero roots, odd $n$ gives two. [Proofs](LARGE_MASS.md)
+- The full grid gives a strictly positive endpoint Gram. The physical transfer is its shifted submatrix. One linear solve of dimension $2(n+1)$ computes every rational transfer entry. [Exact algorithm](COMPANION.md) · [Physical derivation](transfer/README.md)
+- On Team A's mass-2 $n=4$ source, the fourth determinant harmonic dominates the sum of all lower harmonics. The margin $2-1.910>0$ certifies eight simple Fermi points and gives a test for larger-cell physical searches. [Exact output](n4_harmonics.json) · [Independent grid and Fourier check](audit/checks.json)
+- At $a\ge2w$ the total measure of common-field settings with at least $2p$ transverse points is at most $(4-\pi)/(p w^3)$ in units $W$. At the finite-path pole only two transfer singular values diverge at fixed $n$. [Uniform field-width bound](transfer/CORNER_BOUNDS.md) · [Pole asymptotics and a failed positivity route](transfer/POLE_AND_MINORS.md)
+
+## Checks and attribution
+
+The team manager, two researchers and dedicated independent auditor used GPT-6.2 Astra at maximum reasoning. The auditor reconstructed the rational physical grid and the second-harmonic minor independently. Eleven exact settings include $n=1,\ldots,5$, three carrier masses and nonunit path hopping. A second implementation certified a rational four-root, mass-8 point by a Sturm count and interval bounds. All inputs, code and small outputs are local. [Worker assignments and timestamps](PROGRESS.md) · [Team interface](INTERFACE.md)

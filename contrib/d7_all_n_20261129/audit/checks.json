@@ -1,0 +1,335 @@
+{
+  "method": "Independent square-grid rational LDL solve at physical source (n,0), including virtual extended row/column. Physical active i,j<n.",
+  "direct_grid": [
+    {
+      "n": 1,
+      "mass": "2",
+      "walk": "1",
+      "extended_companion_gram_equal": true,
+      "gram_positive_definite": true,
+      "prior_active_transfer_equal": null,
+      "inertia_at_zero": [
+        0,
+        1
+      ],
+      "open_interval_cosine_roots": 1,
+      "simple_root_at_half_pi": true,
+      "no_endpoint_roots": true
+    },
+    {
+      "n": 1,
+      "mass": "8",
+      "walk": "1",
+      "extended_companion_gram_equal": true,
+      "gram_positive_definite": true,
+      "prior_active_transfer_equal": null,
+      "inertia_at_zero": [
+        0,
+        1
+      ],
+      "open_interval_cosine_roots": 1,
+      "simple_root_at_half_pi": true,
+      "no_endpoint_roots": true
+    },
+    {
+      "n": 2,
+      "mass": "2",
+      "walk": "1",
+      "extended_companion_gram_equal": true,
+      "gram_positive_definite": true,
+      "prior_active_transfer_equal": true,
+      "inertia_at_zero": [
+        1,
+        1
+      ],
+      "open_interval_cosine_roots": 0,
+      "simple_root_at_half_pi": false,
+      "no_endpoint_roots": true
+    },
+    {
+      "n": 2,
+      "mass": "8",
+      "walk": "1",
+      "extended_companion_gram_equal": true,
+      "gram_positive_definite": true,
+      "prior_active_transfer_equal": null,
+      "inertia_at_zero": [
+        1,
+        1
+      ],
+      "open_interval_cosine_roots": 0,
+      "simple_root_at_half_pi": false,
+      "no_endpoint_roots": true
+    },
+    {
+      "n": 3,
+      "mass": "2",
+      "walk": "1",
+      "extended_companion_gram_equal": true,
+      "gram_positive_definite": true,
+      "prior_active_transfer_equal": true,
+      "inertia_at_zero": [
+        1,
+        2
+      ],
+      "open_interval_cosine_roots": 1,
+      "simple_root_at_half_pi": true,
+      "no_endpoint_roots": true
+    },
+    {
+      "n": 3,
+      "mass": "8",
+      "walk": "1",
+      "extended_companion_gram_equal": true,
+      "gram_positive_definite": true,
+      "prior_active_transfer_equal": null,
+      "inertia_at_zero": [
+        1,
+        2
+      ],
+      "open_interval_cosine_roots": 1,
+      "simple_root_at_half_pi": true,
+      "no_endpoint_roots": true
+    },
+    {
+      "n": 4,
+      "mass": "2",
+      "walk": "1",
+      "extended_companion_gram_equal": true,
+      "gram_positive_definite": true,
+      "prior_active_transfer_equal": null,
+      "inertia_at_zero": [
+        2,
+        2
+      ],
+      "open_interval_cosine_roots": 0,
+      "simple_root_at_half_pi": false,
+      "no_endpoint_roots": true
+    },
+    {
+      "n": 4,
+      "mass": "8",
+      "walk": "1",
+      "extended_companion_gram_equal": true,
+      "gram_positive_definite": true,
+      "prior_active_transfer_equal": null,
+      "inertia_at_zero": [
+        2,
+        2
+      ],
+      "open_interval_cosine_roots": 0,
+      "simple_root_at_half_pi": false,
+      "no_endpoint_roots": true
+    },
+    {
+      "n": 5,
+      "mass": "2",
+      "walk": "1",
+      "extended_companion_gram_equal": true,
+      "gram_positive_definite": true,
+      "prior_active_transfer_equal": null,
+      "inertia_at_zero": [
+        2,
+        3
+      ],
+      "open_interval_cosine_roots": 1,
+      "simple_root_at_half_pi": true,
+      "no_endpoint_roots": true
+    },
+    {
+      "n": 5,
+      "mass": "8",
+      "walk": "1",
+      "extended_companion_gram_equal": true,
+      "gram_positive_definite": true,
+      "prior_active_transfer_equal": null,
+      "inertia_at_zero": [
+        2,
+        3
+      ],
+      "open_interval_cosine_roots": 1,
+      "simple_root_at_half_pi": true,
+      "no_endpoint_roots": true
+    },
+    {
+      "n": 4,
+      "mass": "3",
+      "walk": "7/5",
+      "extended_companion_gram_equal": true,
+      "gram_positive_definite": true,
+      "prior_active_transfer_equal": null,
+      "inertia_at_zero": [
+        2,
+        2
+      ],
+      "open_interval_cosine_roots": 0,
+      "simple_root_at_half_pi": false,
+      "no_endpoint_roots": true
+    }
+  ],
+  "cut_valuations": [
+    {
+      "n": 3,
+      "missing_projected_link": 0,
+      "valuation_lower_bounds_for_q_ge_2": [
+        3,
+        6
+      ],
+      "cut_d2_coefficient_divided_by_uncut_link_product": "20",
+      "unsigned_2x2_minor_divided_by_16": "20"
+    },
+    {
+      "n": 3,
+      "missing_projected_link": 1,
+      "valuation_lower_bounds_for_q_ge_2": [
+        3,
+        6
+      ],
+      "cut_d2_coefficient_divided_by_uncut_link_product": "42",
+      "unsigned_2x2_minor_divided_by_16": "42"
+    },
+    {
+      "n": 4,
+      "missing_projected_link": 0,
+      "valuation_lower_bounds_for_q_ge_2": [
+        4,
+        8,
+        12
+      ],
+      "cut_d2_coefficient_divided_by_uncut_link_product": "-85/2",
+      "unsigned_2x2_minor_divided_by_16": "85/2"
+    },
+    {
+      "n": 4,
+      "missing_projected_link": 1,
+      "valuation_lower_bounds_for_q_ge_2": [
+        4,
+        8,
+        12
+      ],
+      "cut_d2_coefficient_divided_by_uncut_link_product": "-170",
+      "unsigned_2x2_minor_divided_by_16": "170"
+    },
+    {
+      "n": 4,
+      "missing_projected_link": 2,
+      "valuation_lower_bounds_for_q_ge_2": [
+        4,
+        8,
+        12
+      ],
+      "cut_d2_coefficient_divided_by_uncut_link_product": "-153",
+      "unsigned_2x2_minor_divided_by_16": "153"
+    },
+    {
+      "n": 5,
+      "missing_projected_link": 0,
+      "valuation_lower_bounds_for_q_ge_2": [
+        5,
+        10,
+        15,
+        20
+      ],
+      "cut_d2_coefficient_divided_by_uncut_link_product": "76",
+      "unsigned_2x2_minor_divided_by_16": "76"
+    },
+    {
+      "n": 5,
+      "missing_projected_link": 1,
+      "valuation_lower_bounds_for_q_ge_2": [
+        5,
+        10,
+        15,
+        20
+      ],
+      "cut_d2_coefficient_divided_by_uncut_link_product": "931/2",
+      "unsigned_2x2_minor_divided_by_16": "931/2"
+    },
+    {
+      "n": 5,
+      "missing_projected_link": 2,
+      "valuation_lower_bounds_for_q_ge_2": [
+        5,
+        10,
+        15,
+        20
+      ],
+      "cut_d2_coefficient_divided_by_uncut_link_product": "798",
+      "unsigned_2x2_minor_divided_by_16": "798"
+    },
+    {
+      "n": 5,
+      "missing_projected_link": 3,
+      "valuation_lower_bounds_for_q_ge_2": [
+        5,
+        10,
+        15,
+        20
+      ],
+      "cut_d2_coefficient_divided_by_uncut_link_product": "418",
+      "unsigned_2x2_minor_divided_by_16": "418"
+    }
+  ],
+  "finite_n4_witness": {
+    "all_harmonics_equal_manager": true,
+    "det_T": "15660193604152217207/2075673619690537424267929190400000",
+    "lower_harmonics_norm_sum_upper": "18255363913240960029798444576597998828088214980134950963351004922939657111593089933461315487566776293692729/9558223635346812260131835937500000000000000000000000000000000000000000000000000000000000000000000000000000",
+    "upper_decimal": 1.9099117796042842,
+    "alternating_signs_at_pi_over_four": [
+      1,
+      -1,
+      1,
+      -1,
+      1,
+      -1,
+      1,
+      -1
+    ]
+  },
+  "finite_n4_high_mass_cut": {
+    "n": 4,
+    "mass": "8",
+    "walk": "1",
+    "microscopic_scale_relative_to_W": "1/262144",
+    "physical_control_order": [
+      "mu",
+      "eta",
+      "Re_kappa_L",
+      "Im_kappa_L",
+      "Re_kappa_R",
+      "Im_kappa_R"
+    ],
+    "controls_in_normalized_units": [
+      "-5.6731194967",
+      "6.1900305241",
+      "1",
+      "0",
+      "-8",
+      "4.6e-9"
+    ],
+    "all_four_tangent_boxes": [
+      [
+        "-5670959535429/2199023255552",
+        "-11341919070857/4398046511104"
+      ],
+      [
+        "-6827149104633/17592186044416",
+        "-853393638079/2199023255552"
+      ],
+      [
+        "7057290955659/17592186044416",
+        "1764322738915/4398046511104"
+      ],
+      [
+        "10971843933711/4398046511104",
+        "685740245857/274877906944"
+      ]
+    ],
+    "tangent_derivative_excludes_zero_in_each_box": true,
+    "root_at_k_pi": false,
+    "all_ten_pair_products_distinct": true,
+    "minimum_pair_chord_lower_bound": "2309574640935996523/2147483648000000000000",
+    "chord_lower_decimal": 0.0010754795004315658
+  },
+  "comparison_source_sha256": "32c70bf66d828ea11297b611d61a050f893f6d5dd41da17257eecce8f2edf213"
+}
