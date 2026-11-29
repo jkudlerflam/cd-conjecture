@@ -1,5 +1,19 @@
 # Seven-state clock and port variants for the larger-cell and asymptotic teams
 
+**New finite n=5 result.** The original unbiased right-rung family plus
+one diagonal matrix unit τζ|W R1><W R1| has ten simple roots at mass
+2. Independent cubic-clock intervals certify minimum root chord
+>.26730598, pair chord >.00026619858 over all 55 unordered products,
+and minimum physical cell slope >7.6725190e−13 in normalized units.
+ζ multiplies w_i, the probability that W precedes bit i, and the
+right terminal clock site stays in the inverse. Impose F₄=0 in the
+five real controls before applying the four-Chebyshev-node projective
+solver; F₀=F₁=F₂=0,F₃=F₅ then supplies the extra cosine at zero.
+Use the [exact-decimal physical input](n5/projective/input_n5_first.json)
+and [certificate](n5/audit/certificate_first.json). This sixth-site cell
+has five payload flavours and physical site dimension seven. Its tiny
+swap quadrature and slopes remain important for robustness and IR.
+
 November 29, 2026. First checked interface. These statements concern the
 leading quadratic coefficient in an exactly invariant equal-cell sector.
 

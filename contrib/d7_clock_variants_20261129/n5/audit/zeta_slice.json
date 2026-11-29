@@ -1,0 +1,133 @@
+{
+  "scope": "n=5 unbiased path. Only the WR1 coefficient varies independently over all reals on each specified line.",
+  "unit": "tau=lambda^2 g^2 |v_0 v_5|^2",
+  "sources_sha256": {
+    "zeta_slice.py": "0c8b326e1adbdab05ce9bbee713e28cd6ed6be8c3b0b1076544a606541e12ab2",
+    "certify_wr1.py": "ede25761acc3c861d9ccdbe8e34a69c9dfe9a9c384c6e1fc778edab1207fd6ea",
+    "physical.py": "e7616e4c58643029b50bf5b8d76c1e2544cf56ca96f5c3cea253c8b2f08cb3bf",
+    "certify.py": "762f269fd5929babc9373aef094bf2aaa670a61fe133d4c350f74f34738bd8be",
+    "algebraic_n5.py": "cd34655af56c3a3e35ded35f6f28050afcaa7907cd8cfea35301249831f026dd"
+  },
+  "lines": [
+    {
+      "source": "audit/input_n5_eight.json",
+      "source_sha256": "786384986206278f43e3d3b656ff00f9c94e533fbce7d5d6182bed988ae523de",
+      "fixed_physical_controls": {
+        "n": 5,
+        "mass": "2",
+        "mu": "0.0862148640648242",
+        "eta": "-0.117860153306345",
+        "kappaL": [
+          "0.0493212754671494",
+          "0.0000000107744638318496"
+        ],
+        "kappaR": [
+          "0.010883557778131",
+          "-0.00000000603369974583578"
+        ]
+      },
+      "trace_intercept_real_interval": [
+        "17251118534421/100000000",
+        "8625559267211/50000000"
+      ],
+      "trace_WR1_slope_interval": [
+        "-46466451673921/100000000",
+        "-145207661481/312500"
+      ],
+      "all_ten_unit_roots_require_zeta_in": [
+        "92809532001/250000000000",
+        "371281169811/1000000000000"
+      ],
+      "zeta_interval_decimal": [
+        0.371238128004,
+        0.371281169811
+      ],
+      "second_coefficient_real_interval_on_entire_recorded_zeta_window": [
+        "585926036",
+        "586107639"
+      ],
+      "max_allowed_second_coefficient_modulus_for_ten_unit_roots": 45,
+      "ten_unit_roots_excluded_for_every_real_zeta": true
+    },
+    {
+      "source": "audit/input_n5_one_chiral.json",
+      "source_sha256": "602b6ddcaf5acdd617542cbbb90d44b5832c682fdc16114ceab4502df8d9c3ac",
+      "fixed_physical_controls": {
+        "n": 5,
+        "mass": "2",
+        "mu": "0.011504769",
+        "eta": "-0.068377699",
+        "kappaL": [
+          "-0.014628901",
+          "0"
+        ],
+        "kappaR": [
+          "-0.059600754",
+          "0.00000001"
+        ]
+      },
+      "trace_intercept_real_interval": [
+        "-10095834274387/100000000",
+        "-5047917137193/50000000"
+      ],
+      "trace_WR1_slope_interval": [
+        "-46466451673921/100000000",
+        "-145207661481/312500"
+      ],
+      "all_ten_unit_roots_require_zeta_in": [
+        "-108646495597/500000000000",
+        "-217249949387/1000000000000"
+      ],
+      "zeta_interval_decimal": [
+        -0.217292991194,
+        -0.217249949387
+      ],
+      "second_coefficient_real_interval_on_entire_recorded_zeta_window": [
+        "-54161396",
+        "-54084155"
+      ],
+      "max_allowed_second_coefficient_modulus_for_ten_unit_roots": 45,
+      "ten_unit_roots_excluded_for_every_real_zeta": true
+    },
+    {
+      "source": "audit/input_n5_partial.json",
+      "source_sha256": "3b9a9ba9a3a420c6e00bbb3e65ef62bc0e5ea9a44b55c0ea0d4d5c7b45181231",
+      "fixed_physical_controls": {
+        "n": 5,
+        "mass": "1.89",
+        "mu": "-6.108625006138",
+        "eta": "1.496247254151",
+        "kappaL": [
+          "-5.646008883358",
+          "0.0000030534894"
+        ],
+        "kappaR": [
+          "1.808267942439",
+          "0.0000100393875"
+        ]
+      },
+      "trace_intercept_real_interval": [
+        "-817846273133/781250",
+        "-104684322961023/100000000"
+      ],
+      "trace_WR1_slope_interval": [
+        "-466919424947/3125000",
+        "-14941421598303/100000000"
+      ],
+      "all_ten_unit_roots_require_zeta_in": [
+        "-3503191522717/500000000000",
+        "-7006249189361/1000000000000"
+      ],
+      "zeta_interval_decimal": [
+        -7.006383045434,
+        -7.006249189361
+      ],
+      "second_coefficient_real_interval_on_entire_recorded_zeta_window": [
+        "108413913460",
+        "108415747425"
+      ],
+      "max_allowed_second_coefficient_modulus_for_ten_unit_roots": 45,
+      "ten_unit_roots_excluded_for_every_real_zeta": true
+    }
+  ]
+}

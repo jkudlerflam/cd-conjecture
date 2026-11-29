@@ -9,3 +9,4 @@
 | Simpler n=2 finite seed | Right conversion only, direct complex RL swap and uniform charge field. Four simple nonresonant leading roots in an independent ±3% weak box. Separate exact Sturm and full-Fock checks. |
 | Wrong-cell energy margin | Stated flat or one-ended biased clock, compatible rings, total charge unrestricted, positive inequality in SELECTOR.md. Independent variational review. |
 | Physical d and infrared | Literal one-site dimension seven throughout. Uniform interacting matching and unbounded unitary compact Virasoro c remain open. |
+| Five-flavour WR1 member | Original unbiased right-only carrier, plus one physical WR1 projector, exact n=5 input, fixed mass 2. Independent cubic interval certificate proves ten simple roots, 55 distinct pair products, positive orthonormal speeds. Formal leading coefficient only. |

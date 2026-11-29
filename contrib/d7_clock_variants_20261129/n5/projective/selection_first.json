@@ -1,0 +1,16 @@
+{
+  "tau": 1.7243980060350618e-10,
+  "weight0": 0.053787171163038064,
+  "delta": 0.1980622641951617,
+  "nu": 1.45481296344375,
+  "g": 0.125,
+  "lam": 0.001953125,
+  "sigma": 0.012032799509112846,
+  "gamma": 0.0017189713584446922,
+  "epsilon": 2.2617233399631305e-11,
+  "active_gap_after_conversion_lower": 0.07306226419516171,
+  "selector_margin_lower": 0.00650852762277231,
+  "check": "Hermitian 49x49 and positive selection inequalities",
+  "input_sha256": "a42eff988e9e8a693e60f6040cd65490a800b197c5b2b73c39ad8c7c90c90104",
+  "literal_normalized_nonzero_weak_quadrature_spread": 39188410808.24574
+}

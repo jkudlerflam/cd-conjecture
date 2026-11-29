@@ -46,3 +46,12 @@ All times below are UTC on November 29.
   literal extra WR1 projector. Same workers resumed in disjoint
   `n5/search/`, `n5/conditioning/` and `n5/audit/` folders. The manager
   will test a complementary four-variable trace-kernel construction.
+- 14:36. Published the full first checkpoint in `4d601ce6`. The shared
+  checkout had foreign edits, so the manager fetched after the declined
+  rebase, verified fast-forward ancestry, pushed, and checked 0 ahead/behind.
+- 14:37–14:39. The manager found a five-cosine trace-kernel branch and
+  handed literal input to the auditor. Interval root certificates on
+  both charts prove all ten simple crossings and 55 separated pair
+  products. The manager independently reran the certificate, reproducing
+  it exactly. The one-CPU IAS pilot 17809544 and 18-path continuation
+  17809546 completed 0:0 with validated snapshots and precision records.

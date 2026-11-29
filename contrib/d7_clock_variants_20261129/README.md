@@ -2,6 +2,11 @@
 
 November 29, 2026. **[Proved finite leading-band and selection statements,
 checked by independent AI-agent derivations and exact finite certificates.]**
+Adding the single physical WR1 diagonal projector to the unbiased
+seven-state bond gives a certified five-flavour member with ten simple
+leading Fermi points and 55 distinct pair products.
+[Five-mode result and source](n5/README.md)
+
 For equal charged clocks and balanced ports, switching on a fixed complex
 second conversion or a physical active endpoint bias still gives zero
 leading Fermi points for even n and two for odd n in the slow-walk limit.
