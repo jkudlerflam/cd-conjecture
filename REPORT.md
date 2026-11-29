@@ -4560,3 +4560,15 @@ sufficiently small. The proof uses the active-head parity of an open run
 and a trial state at the same total length. The physical penalty on LR
 pairs can be set to zero. Full-ring checks cover target cell lengths
 two, three and four. [Proof and numerical checks](contrib/d7_campaign_20261129/NONZERO_PORT.md)
+
+The original seven-state physical controls give eight simple Fermi points at
+four flavours. An exact Sturm chain and interval bounds certify all 36
+pair products are separated by chord distance above 0.01911280 at the
+first mass-two point. Its smallest slope is about 7.16e-11 in the weak
+energy unit per unit cell momentum. A separate modular calculation for
+each n=2 through 20 at mass two gives a sparse physical background whose
+complex Bloch root products are all distinct. Interpolation toward that
+background removes exact coincidences from any open region of simple
+Fermi points. This residual calculation does not count real crossings at
+the larger sizes. [Physical four-flavour certificate](contrib/d7_larger_n_20261129/audit/certificate_n4_first.json)
+and [generic nonresonance proof](contrib/d7_campaign_20261129/NONRESONANCE.md).

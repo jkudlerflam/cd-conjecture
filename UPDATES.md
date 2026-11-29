@@ -9,7 +9,11 @@ arguments, alternative clocks, microscopic matching and simpler physical
 coefficients. A new variational comparison selects the intended cell
 length at a nonzero port on compatible rings with the illegal-pair penalty
 set to zero. Exhaustive finite-ring checks include all 117,649 states at
-six sites. [Round overview](contrib/d7_campaign_20261129/README.md)
+six sites. The original bond now has an exact four-flavour leading
+certificate with eight simple crossings and 36 distinct momentum pair
+sums. At mass two, separate algebraic witnesses through n=20 show that
+simple crossings can be perturbed off exact pair-sum coincidences with
+the physical background controls. [Round overview](contrib/d7_campaign_20261129/README.md)
 
 ## 2026-11-28: first results from the five unbounded-c teams
 

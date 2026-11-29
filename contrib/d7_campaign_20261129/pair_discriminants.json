@@ -1,0 +1,294 @@
+{
+  "controls_order": [
+    "mu",
+    "eta",
+    "ReL",
+    "ImL",
+    "ReR",
+    "ImR"
+  ],
+  "witnesses": {
+    "density_and_imaginary_LL": [
+      1,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    "two_swaps_and_no_fields": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      1
+    ],
+    "one_complex_LL_swap": [
+      0,
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    "pure_imaginary_swaps_control": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      -1
+    ]
+  },
+  "mass": 2,
+  "cases": [
+    {
+      "n": 2,
+      "prime": 65029,
+      "cyclotomic_generator": 32642,
+      "determinant_leading_mod_p": 22972,
+      "number_of_pair_products": 10,
+      "gcd_degrees": {
+        "density_and_imaginary_LL": 0,
+        "two_swaps_and_no_fields": 0,
+        "one_complex_LL_swap": 0,
+        "pure_imaginary_swaps_control": 4
+      }
+    },
+    {
+      "n": 3,
+      "prime": 65101,
+      "cyclotomic_generator": 12882,
+      "determinant_leading_mod_p": 14107,
+      "number_of_pair_products": 21,
+      "gcd_degrees": {
+        "density_and_imaginary_LL": 0,
+        "two_swaps_and_no_fields": 0,
+        "one_complex_LL_swap": 0,
+        "pure_imaginary_swaps_control": 3
+      }
+    },
+    {
+      "n": 4,
+      "prime": 65029,
+      "cyclotomic_generator": 56329,
+      "determinant_leading_mod_p": 33998,
+      "number_of_pair_products": 36,
+      "gcd_degrees": {
+        "density_and_imaginary_LL": 0,
+        "two_swaps_and_no_fields": 0,
+        "one_complex_LL_swap": 0,
+        "pure_imaginary_swaps_control": 3
+      }
+    },
+    {
+      "n": 5,
+      "prime": 65101,
+      "cyclotomic_generator": 34317,
+      "determinant_leading_mod_p": 48654,
+      "number_of_pair_products": 55,
+      "gcd_degrees": {
+        "density_and_imaginary_LL": 0,
+        "two_swaps_and_no_fields": 0,
+        "one_complex_LL_swap": 0,
+        "pure_imaginary_swaps_control": 5
+      }
+    },
+    {
+      "n": 6,
+      "prime": 65033,
+      "cyclotomic_generator": 60012,
+      "determinant_leading_mod_p": 57172,
+      "number_of_pair_products": 78,
+      "gcd_degrees": {
+        "density_and_imaginary_LL": 0,
+        "two_swaps_and_no_fields": 0,
+        "one_complex_LL_swap": 0,
+        "pure_imaginary_swaps_control": 5
+      }
+    },
+    {
+      "n": 7,
+      "prime": 65053,
+      "cyclotomic_generator": 48348,
+      "determinant_leading_mod_p": 16925,
+      "number_of_pair_products": 105,
+      "gcd_degrees": {
+        "density_and_imaginary_LL": 0,
+        "two_swaps_and_no_fields": 0,
+        "one_complex_LL_swap": 0,
+        "pure_imaginary_swaps_control": 7
+      }
+    },
+    {
+      "n": 8,
+      "prime": 65101,
+      "cyclotomic_generator": 12882,
+      "determinant_leading_mod_p": 4061,
+      "number_of_pair_products": 136,
+      "gcd_degrees": {
+        "density_and_imaginary_LL": 0,
+        "two_swaps_and_no_fields": 0,
+        "one_complex_LL_swap": 0,
+        "pure_imaginary_swaps_control": 7
+      }
+    },
+    {
+      "n": 9,
+      "prime": 65033,
+      "cyclotomic_generator": 62316,
+      "determinant_leading_mod_p": 7590,
+      "number_of_pair_products": 171,
+      "gcd_degrees": {
+        "density_and_imaginary_LL": 0,
+        "two_swaps_and_no_fields": 0,
+        "one_complex_LL_swap": 0,
+        "pure_imaginary_swaps_control": 9
+      }
+    },
+    {
+      "n": 10,
+      "prime": 65029,
+      "cyclotomic_generator": 56329,
+      "determinant_leading_mod_p": 63756,
+      "number_of_pair_products": 210,
+      "gcd_degrees": {
+        "density_and_imaginary_LL": 0,
+        "two_swaps_and_no_fields": 0,
+        "one_complex_LL_swap": 0,
+        "pure_imaginary_swaps_control": 9
+      }
+    },
+    {
+      "n": 11,
+      "prime": 65053,
+      "cyclotomic_generator": 21443,
+      "determinant_leading_mod_p": 42441,
+      "number_of_pair_products": 253,
+      "gcd_degrees": {
+        "density_and_imaginary_LL": 0,
+        "two_swaps_and_no_fields": 0,
+        "one_complex_LL_swap": 0,
+        "pure_imaginary_swaps_control": 11
+      }
+    },
+    {
+      "n": 12,
+      "prime": 65101,
+      "cyclotomic_generator": 34317,
+      "determinant_leading_mod_p": 10308,
+      "number_of_pair_products": 300,
+      "gcd_degrees": {
+        "density_and_imaginary_LL": 0,
+        "two_swaps_and_no_fields": 0,
+        "one_complex_LL_swap": 0,
+        "pure_imaginary_swaps_control": 11
+      }
+    },
+    {
+      "n": 13,
+      "prime": 65101,
+      "cyclotomic_generator": 32905,
+      "determinant_leading_mod_p": 38698,
+      "number_of_pair_products": 351,
+      "gcd_degrees": {
+        "density_and_imaginary_LL": 0,
+        "two_swaps_and_no_fields": 0,
+        "one_complex_LL_swap": 0,
+        "pure_imaginary_swaps_control": 13
+      }
+    },
+    {
+      "n": 14,
+      "prime": 65089,
+      "cyclotomic_generator": 41107,
+      "determinant_leading_mod_p": 20068,
+      "number_of_pair_products": 406,
+      "gcd_degrees": {
+        "density_and_imaginary_LL": 0,
+        "two_swaps_and_no_fields": 0,
+        "one_complex_LL_swap": 0,
+        "pure_imaginary_swaps_control": 13
+      }
+    },
+    {
+      "n": 15,
+      "prime": 65213,
+      "cyclotomic_generator": 29632,
+      "determinant_leading_mod_p": 57840,
+      "number_of_pair_products": 465,
+      "gcd_degrees": {
+        "density_and_imaginary_LL": 0,
+        "two_swaps_and_no_fields": 0,
+        "one_complex_LL_swap": 0,
+        "pure_imaginary_swaps_control": 15
+      }
+    },
+    {
+      "n": 16,
+      "prime": 65053,
+      "cyclotomic_generator": 48348,
+      "determinant_leading_mod_p": 8793,
+      "number_of_pair_products": 528,
+      "gcd_degrees": {
+        "density_and_imaginary_LL": 0,
+        "two_swaps_and_no_fields": 0,
+        "one_complex_LL_swap": 0,
+        "pure_imaginary_swaps_control": 15
+      }
+    },
+    {
+      "n": 17,
+      "prime": 65437,
+      "cyclotomic_generator": 11393,
+      "determinant_leading_mod_p": 63745,
+      "number_of_pair_products": 595,
+      "gcd_degrees": {
+        "density_and_imaginary_LL": 0,
+        "two_swaps_and_no_fields": 0,
+        "one_complex_LL_swap": 0,
+        "pure_imaginary_swaps_control": 17
+      }
+    },
+    {
+      "n": 18,
+      "prime": 65101,
+      "cyclotomic_generator": 12882,
+      "determinant_leading_mod_p": 10155,
+      "number_of_pair_products": 666,
+      "gcd_degrees": {
+        "density_and_imaginary_LL": 0,
+        "two_swaps_and_no_fields": 0,
+        "one_complex_LL_swap": 0,
+        "pure_imaginary_swaps_control": 17
+      }
+    },
+    {
+      "n": 19,
+      "prime": 65101,
+      "cyclotomic_generator": 4033,
+      "determinant_leading_mod_p": 36996,
+      "number_of_pair_products": 741,
+      "gcd_degrees": {
+        "density_and_imaginary_LL": 0,
+        "two_swaps_and_no_fields": 0,
+        "one_complex_LL_swap": 0,
+        "pure_imaginary_swaps_control": 19
+      }
+    },
+    {
+      "n": 20,
+      "prime": 65033,
+      "cyclotomic_generator": 62316,
+      "determinant_leading_mod_p": 27968,
+      "number_of_pair_products": 820,
+      "gcd_degrees": {
+        "density_and_imaginary_LL": 0,
+        "two_swaps_and_no_fields": 0,
+        "one_complex_LL_swap": 0,
+        "pure_imaginary_swaps_control": 19
+      }
+    }
+  ]
+}

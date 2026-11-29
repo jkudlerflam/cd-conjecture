@@ -117,6 +117,27 @@ include the stated clock, the data-independent walks up to gauge, and
 the two head-independent swaps. Changed clocks, fields on the heads,
 mobile vacancies or imposed charge sectors need their own checks.
 
+## Simple choices for the head chemical potential
+
+The midpoint formula makes the left and right wrong-cell costs equal.
+The same proof works at **every** $2-D_{b-1}<\nu<2-D_b$.
+With $F$ and $e_*$ evaluated at that $\nu$, take
+
+    sigma = min(F(b−1), F(b+1), −e_*),
+    gamma = min(F(b−1)/(b−1), F(b+1)/(b+1), −e_*).
+
+Both constants are positive. Convexity gives the first lower bound
+for every wrong live cell, monotonicity of the densities gives the
+second, and the inclusion of $-e_*$ covers every headless interval.
+All other steps of the comparison are identical. For example, the
+stored-clock sectors $n=2,3,4,5$ admit the simple choices
+$\nu=1/2,1,5/4,3/2$ respectively. Their $(\sigma,\gamma)$ values are
+approximately $(.100917,.025229)$, $(.040492,.008098)$,
+$(.017607,.004402)$ and $(.004502,.000643)$. In particular the first
+two apply to the zero-penalty simplified seeds at their actual head
+chemical potentials. The physical port and background strengths must
+still satisfy (1).
+
 ## Finite-ring check and provenance
 
 The coordinator derived this comparison and tested three small compatible

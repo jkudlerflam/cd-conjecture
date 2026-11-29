@@ -17,13 +17,39 @@ needed to turn on these backgrounds supplies a further scale.
 | D, microscopic checks | How closely do the physical matrix elements and finite-coupling corrections match the proposed symbols? Rebuild the projection independently and validate the highest credible seed. |
 | E, simpler coefficients | How many independent controls, transition terms and small real quadratures can be removed? Look for coarse coefficients and verify a region of stability in physical parameters. |
 
-The same five chats listed in the [original registry](../unbounded_c_campaign_20261128/REGISTRY.json)
-accepted explicit GPT-6.2 Astra, Max reasoning, overrides for this round.
-Each manager is also asked to launch two researchers and a dedicated
-auditor with those settings. The coordinator follows the calculations and
-their independent checks and maintains the shared project summaries.
+The five existing chats accepted explicit GPT-6.2 Astra, Max reasoning
+overrides for this round. Each launched two fresh researchers and a
+dedicated auditor with the same explicit settings, fifteen workers in
+total. The coordinator verified the successful dispatches and all five
+worker launch records. The [chat identifiers](../unbounded_c_campaign_20261128/REGISTRY.json)
+are stable across rounds. The new launch records are in
+[A](../d7_larger_n_20261129/PROGRESS.md),
+[B](../d7_all_n_20261129/PROGRESS.md),
+[C](../d7_clock_variants_20261129/PROGRESS.md),
+[D](../d7_microscopic_checks_20261129/PROGRESS.md) and
+[E](../d7_simple_coefficients_20261129/PROGRESS.md).
 
 The [sector comparison](NONZERO_PORT.md) adapts a finite-ring variational
 argument to the seven-state bond with both complex swaps. It concerns which
 physical cell pattern minimizes energy. The number of Fermi points and
 the interacting Virasoro central charge require additional arguments.
+
+The [pair-product criterion](NONRESONANCE.md) gives exact nonresonance
+witnesses for every size from two through twenty at mass two. Any open
+region with simple Fermi points at one of these sizes contains points
+with separated momentum pairs. A single complex physical swap suffices
+as the interpolation target. Locating an increasing number of unit-circle
+roots is the remaining leading-band question.
+
+At four flavours the first independently certified mass-two point has
+eight simple unit-circle roots and all 36 pair products separated by
+chord distance above 0.01911280. The smallest leading slope is just above
+7.16e-11 in the weak energy unit per unit of cell momentum. The physical
+Hamiltonian keeps its seven states and the two fields and LL/RR swaps.
+[Larger-size certificate](../d7_larger_n_20261129/audit/certificate_n4_first.json)
+
+At five flavours an exact certificate gives eight simple Fermi points,
+with the other two roots of the degree-ten tangent polynomial nonreal.
+The smallest slope is above 7.33e-10 in its leading unit and the 36 pair
+products have minimum chord above 0.01006. This extends the cell size at
+the four-mode count. [Five-flavour certificate](../d7_larger_n_20261129/audit/certificate_n5_eight.json)
