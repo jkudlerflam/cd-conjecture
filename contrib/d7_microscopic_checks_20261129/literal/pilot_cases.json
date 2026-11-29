@@ -1,0 +1,26 @@
+[
+  {
+    "name": "published_n3",
+    "n": 3,
+    "mass": 2.0,
+    "walk_phases_rad": {"A": [0, 0], "B": [0, 0]},
+    "port": {"AB": [-1, 0], "BA": [1, 0]},
+    "conversion_phase_rad": 0.0,
+    "background": "published_n3",
+    "charges": "full",
+    "fourth": true
+  },
+  {
+    "name": "unbiased_n4_zero_background",
+    "n": 4,
+    "mass": 2.0,
+    "walk_phases_rad": {"A": [0, 0], "B": [0, 0]},
+    "port": {"AB": [-1, 0], "BA": [1, 0]},
+    "conversion_phase_rad": 0.0,
+    "background": {
+      "mu": 0, "eta": 0, "kL_re": 0, "kL_im": 0, "kR_re": 0, "kR_im": 0
+    },
+    "charges": "full",
+    "fourth": false
+  }
+]
