@@ -56,6 +56,12 @@ For smaller literal vacuum words `(3,3)` and `(2,4)` at N=V=6 and the same nu10,
 
 These are small-clock diagnostics, not the n=9 target patch. The higher-cumulant remainder is nonzero; no uniform remainder constant is inferred. Eigenpair residuals are at most 3.29e-13. [Raw audit](audit/independent_checks.json).
 
+## A checked route toward compatible larger baths
+
+An exact Cauchy–Binet identity plus a roots-of-unity filter replaces the complete Bethe-subset heat-kernel sum at each q by L determinants of size N. Its time integral is the contact susceptibility. A polynomial-size minimum-energy recurrence also supplies finite-sector gaps and the positive tail bound K_q(T)/delta_q. [Derivation and limitations](theory/HEAT_KERNEL.md).
+
+Independent N4/N6 checks verify the formula and finite-sector gaps. Short-time integration plus the explicitly enumerated tiny-spectrum tail agrees with the independent susceptibilities within 8.61e-15. Naive double precision fails at long imaginary time: at N6,q=pi,tau=16, a true kernel about 1.43e-17 has an absolute error about 4.2e-5. Separate 50/80-digit checks repair selected tiny cases. These results identify the precision problem; no stable N20 susceptibility integral is claimed.
+
 ## Reproduction and attribution
 
 The [source certificate](theory/source_certificate.py), [independent rational audit](audit/certificate_audit.py) and [artifact verifier](verify_results.py) use only the standard library. Other scripts use numpy/scipy. The source certificate takes about five seconds; independent rational recertification about nine seconds. Tiny audits used `/private/tmp/quartet-20261125-venv/bin/python`; sustained many-body work ran on IAS. Commands are in [compute/README.md](compute/README.md) and [audit/AUDIT.md](audit/AUDIT.md).

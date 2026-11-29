@@ -1,0 +1,403 @@
+{
+  "scope": "N4/N6 short-time determinant integral plus exact enumerated tail; no scalable large-N integral or interval certification",
+  "source_sha256": "ab76cb57c49b106d4f3a5e962069d3e637c42d2d4cf3cf388520c0355a574ba5",
+  "kernel_source_sha256": "78ce61a0aa3fa58a9c1d16c17689729851793d8ff00ac73d7ea164cd91be19a5",
+  "independent_gamma_source": "/Users/pace/Documents/GitHub/cd-conjecture/contrib/unbounded_d10_numerics_20261128/audit/independent_checks.json",
+  "independent_gamma_source_sha256": "7d0b3a7bbe792694e5684a6a354560ccf8fb07768a14116d55bc6d44b6722d4b",
+  "rows": [
+    {
+      "N": 4,
+      "ell": 0,
+      "state_count": 10,
+      "cutoff": 4.0,
+      "gap_DP": 3.061467458920718,
+      "gap_full_spectrum": 3.061467458920718,
+      "lowest_two_subset_energies": [
+        -5.226251859505506,
+        -2.1647844005847885
+      ],
+      "filtered_integral_to_cutoff": 0.024536833157663886,
+      "quadrature_reported_absolute_error": 6.47941014155606e-15,
+      "exact_tiny_spectrum_tail": 7.14736731291148e-08,
+      "numerical_tail_bound_KT_over_gap": 7.14792637867369e-08,
+      "numerical_tail_bound_K0_exponential": 1.5134655654995858e-07,
+      "integral_plus_exact_tail": 0.024536904631337016,
+      "complete_Bethe_gamma": 0.024536904631338098,
+      "independent_gap_bath_gamma": 0.024536904631337918,
+      "error_against_independent_gap_bath": 9.020562075079397e-16
+    },
+    {
+      "N": 4,
+      "ell": 1,
+      "state_count": 8,
+      "cutoff": 4.0,
+      "gap_DP": 1.6017420740939543,
+      "gap_full_spectrum": 1.6017420740939543,
+      "lowest_two_subset_energies": [
+        -3.624509785411552,
+        -1.2727585805728339
+      ],
+      "filtered_integral_to_cutoff": 0.09615622257139834,
+      "quadrature_reported_absolute_error": 2.1823796093965678e-15,
+      "exact_tiny_spectrum_tail": 0.00011794105130892768,
+      "numerical_tail_bound_KT_over_gap": 0.00011794402889376521,
+      "numerical_tail_bound_K0_exponential": 0.00022810485028011031,
+      "integral_plus_exact_tail": 0.09627416362270727,
+      "complete_Bethe_gamma": 0.09627416362270864,
+      "independent_gap_bath_gamma": 0.0962741636227086,
+      "error_against_independent_gap_bath": 1.3322676295501878e-15
+    },
+    {
+      "N": 4,
+      "ell": 2,
+      "state_count": 9,
+      "cutoff": 4.0,
+      "gap_DP": 2.3978247347593165,
+      "gap_full_spectrum": 2.3978247347593165,
+      "lowest_two_subset_energies": [
+        -2.82842712474619,
+        -2.0000000000000004
+      ],
+      "filtered_integral_to_cutoff": 0.09281902570809508,
+      "quadrature_reported_absolute_error": 1.252948008615491e-15,
+      "exact_tiny_spectrum_tail": 3.2451537352761597e-06,
+      "numerical_tail_bound_KT_over_gap": 3.277921380129396e-06,
+      "numerical_tail_bound_K0_exponential": 7.937201701554746e-06,
+      "integral_plus_exact_tail": 0.09282227086183036,
+      "complete_Bethe_gamma": 0.09282227086182658,
+      "independent_gap_bath_gamma": 0.09282227086182646,
+      "error_against_independent_gap_bath": 3.899658373995862e-15
+    },
+    {
+      "N": 4,
+      "ell": 3,
+      "state_count": 8,
+      "cutoff": 4.0,
+      "gap_DP": 1.6017420740939547,
+      "gap_full_spectrum": 1.6017420740939547,
+      "lowest_two_subset_energies": [
+        -3.6245097854115516,
+        -1.2727585805728343
+      ],
+      "filtered_integral_to_cutoff": 0.09615622257140047,
+      "quadrature_reported_absolute_error": 2.1826308369698996e-15,
+      "exact_tiny_spectrum_tail": 0.00011794105130892744,
+      "numerical_tail_bound_KT_over_gap": 0.00011794402889376499,
+      "numerical_tail_bound_K0_exponential": 0.00022810485028010983,
+      "integral_plus_exact_tail": 0.0962741636227094,
+      "complete_Bethe_gamma": 0.09627416362270863,
+      "independent_gap_bath_gamma": 0.0962741636227086,
+      "error_against_independent_gap_bath": 7.91033905045424e-16
+    },
+    {
+      "N": 6,
+      "ell": 0,
+      "state_count": 80,
+      "cutoff": 4.0,
+      "gap_DP": 2.070552360820166,
+      "gap_full_spectrum": 2.070552360820166,
+      "lowest_two_subset_energies": [
+        -7.7274066103125465,
+        -5.656854249492381
+      ],
+      "filtered_integral_to_cutoff": 0.02497056362118008,
+      "quadrature_reported_absolute_error": 5.035098859035354e-15,
+      "exact_tiny_spectrum_tail": 1.9715303444310323e-06,
+      "numerical_tail_bound_KT_over_gap": 1.9732107926435153e-06,
+      "numerical_tail_bound_K0_exponential": 1.1373770597471919e-05,
+      "integral_plus_exact_tail": 0.024972535151524512,
+      "complete_Bethe_gamma": 0.024972535151528148,
+      "independent_gap_bath_gamma": 0.024972535151528134,
+      "error_against_independent_gap_bath": 3.622102617839573e-15
+    },
+    {
+      "N": 6,
+      "ell": 1,
+      "state_count": 75,
+      "cutoff": 4.0,
+      "gap_DP": 1.0607417571052782,
+      "gap_full_spectrum": 1.0607417571052782,
+      "lowest_two_subset_energies": [
+        -6.666664853207268,
+        -4.787279611635451
+      ],
+      "filtered_integral_to_cutoff": 0.09872227403850972,
+      "quadrature_reported_absolute_error": 2.9210489400629122e-15,
+      "exact_tiny_spectrum_tail": 0.0010544242931009543,
+      "numerical_tail_bound_KT_over_gap": 0.0010545741906090368,
+      "numerical_tail_bound_K0_exponential": 0.0024593623079570775,
+      "integral_plus_exact_tail": 0.09977669833161068,
+      "complete_Bethe_gamma": 0.09977669833160217,
+      "independent_gap_bath_gamma": 0.0997766983316022,
+      "error_against_independent_gap_bath": 8.479328350574633e-15
+    },
+    {
+      "N": 6,
+      "ell": 2,
+      "state_count": 78,
+      "cutoff": 4.0,
+      "gap_DP": 1.930012243872265,
+      "gap_full_spectrum": 1.930012243872265,
+      "lowest_two_subset_energies": [
+        -5.797394366440281,
+        -5.617620544330091
+      ],
+      "filtered_integral_to_cutoff": 0.09548378603919287,
+      "quadrature_reported_absolute_error": 1.6361455913238107e-15,
+      "exact_tiny_spectrum_tail": 2.2893680530547045e-05,
+      "numerical_tail_bound_KT_over_gap": 2.3404030211922392e-05,
+      "numerical_tail_bound_K0_exponential": 5.821411619698348e-05,
+      "integral_plus_exact_tail": 0.09550667971972342,
+      "complete_Bethe_gamma": 0.09550667971971519,
+      "independent_gap_bath_gamma": 0.095506679719715,
+      "error_against_independent_gap_bath": 8.409939411535561e-15
+    },
+    {
+      "N": 6,
+      "ell": 3,
+      "state_count": 76,
+      "cutoff": 4.0,
+      "gap_DP": 2.2633049951747912,
+      "gap_full_spectrum": 2.2633049951747912,
+      "lowest_two_subset_energies": [
+        -5.464101615137755,
+        -4.7320508075688785
+      ],
+      "filtered_integral_to_cutoff": 0.09345942179157032,
+      "quadrature_reported_absolute_error": 1.2730767972104415e-15,
+      "exact_tiny_spectrum_tail": 4.239526236683172e-06,
+      "numerical_tail_bound_KT_over_gap": 4.331444279045493e-06,
+      "numerical_tail_bound_K0_exponential": 1.444948087285418e-05,
+      "integral_plus_exact_tail": 0.093463661317807,
+      "complete_Bethe_gamma": 0.09346366131780556,
+      "independent_gap_bath_gamma": 0.09346366131780544,
+      "error_against_independent_gap_bath": 1.5681900222830336e-15
+    },
+    {
+      "N": 6,
+      "ell": 4,
+      "state_count": 78,
+      "cutoff": 4.0,
+      "gap_DP": 1.9300122438722633,
+      "gap_full_spectrum": 1.9300122438722633,
+      "lowest_two_subset_energies": [
+        -5.797394366440283,
+        -5.617620544330092
+      ],
+      "filtered_integral_to_cutoff": 0.09548378603917586,
+      "quadrature_reported_absolute_error": 1.6211740929023695e-15,
+      "exact_tiny_spectrum_tail": 2.289368053054732e-05,
+      "numerical_tail_bound_KT_over_gap": 2.340403021192266e-05,
+      "numerical_tail_bound_K0_exponential": 5.8214116196984064e-05,
+      "integral_plus_exact_tail": 0.0955066797197064,
+      "complete_Bethe_gamma": 0.09550667971971546,
+      "independent_gap_bath_gamma": 0.095506679719715,
+      "error_against_independent_gap_bath": 8.604228440844963e-15
+    },
+    {
+      "N": 6,
+      "ell": 5,
+      "state_count": 75,
+      "cutoff": 4.0,
+      "gap_DP": 1.060741757105279,
+      "gap_full_spectrum": 1.060741757105279,
+      "lowest_two_subset_energies": [
+        -6.666664853207267,
+        -4.7872796116354515
+      ],
+      "filtered_integral_to_cutoff": 0.09872227403849451,
+      "quadrature_reported_absolute_error": 2.9206021479676188e-15,
+      "exact_tiny_spectrum_tail": 0.00105442429310095,
+      "numerical_tail_bound_KT_over_gap": 0.0010545741906090324,
+      "numerical_tail_bound_K0_exponential": 0.0024593623079570684,
+      "integral_plus_exact_tail": 0.09977669833159546,
+      "complete_Bethe_gamma": 0.09977669833160221,
+      "independent_gap_bath_gamma": 0.0997766983316022,
+      "error_against_independent_gap_bath": 6.744604874597826e-15
+    }
+  ],
+  "conditioning": [
+    {
+      "N": 4,
+      "ell": 0,
+      "tau": 4.0,
+      "max_B_condition_estimate": 1074.944929999952,
+      "root_filter_amplification_estimate": 0.9999999999999954,
+      "ground_subtraction_amplification": 1501544.6399307062,
+      "scope": "Numerical conditioning diagnostics; exact denominator taken from complete tiny spectrum"
+    },
+    {
+      "N": 4,
+      "ell": 0,
+      "tau": 16.0,
+      "max_B_condition_estimate": 464632215.7930272,
+      "root_filter_amplification_estimate": 1.0000000038104704,
+      "ground_subtraction_amplification": 1.3538204159028058e+22,
+      "scope": "Numerical conditioning diagnostics; exact denominator taken from complete tiny spectrum"
+    },
+    {
+      "N": 4,
+      "ell": 1,
+      "tau": 4.0,
+      "max_B_condition_estimate": 4451.924734420448,
+      "root_filter_amplification_estimate": 1076.0800285287494,
+      "ground_subtraction_amplification": 1.0,
+      "scope": "Numerical conditioning diagnostics; exact denominator taken from complete tiny spectrum"
+    },
+    {
+      "N": 4,
+      "ell": 1,
+      "tau": 16.0,
+      "max_B_condition_estimate": 651732649124.1266,
+      "root_filter_amplification_estimate": 71787305247.89458,
+      "ground_subtraction_amplification": 1.0,
+      "scope": "Numerical conditioning diagnostics; exact denominator taken from complete tiny spectrum"
+    },
+    {
+      "N": 4,
+      "ell": 2,
+      "tau": 4.0,
+      "max_B_condition_estimate": 6116483.291188496,
+      "root_filter_amplification_estimate": 6228.9369099934775,
+      "ground_subtraction_amplification": 1.0,
+      "scope": "Numerical conditioning diagnostics; exact denominator taken from complete tiny spectrum"
+    },
+    {
+      "N": 4,
+      "ell": 2,
+      "tau": 16.0,
+      "max_B_condition_estimate": 3.61469294080332e+17,
+      "root_filter_amplification_estimate": 170525000590016.56,
+      "ground_subtraction_amplification": 1.0,
+      "scope": "Numerical conditioning diagnostics; exact denominator taken from complete tiny spectrum"
+    },
+    {
+      "N": 4,
+      "ell": 3,
+      "tau": 4.0,
+      "max_B_condition_estimate": 4451.924734420561,
+      "root_filter_amplification_estimate": 1076.080028528726,
+      "ground_subtraction_amplification": 1.0,
+      "scope": "Numerical conditioning diagnostics; exact denominator taken from complete tiny spectrum"
+    },
+    {
+      "N": 4,
+      "ell": 3,
+      "tau": 16.0,
+      "max_B_condition_estimate": 651710259444.321,
+      "root_filter_amplification_estimate": 71787265338.71935,
+      "ground_subtraction_amplification": 1.0,
+      "scope": "Numerical conditioning diagnostics; exact denominator taken from complete tiny spectrum"
+    },
+    {
+      "N": 6,
+      "ell": 0,
+      "tau": 4.0,
+      "max_B_condition_estimate": 2542.783765310034,
+      "root_filter_amplification_estimate": 0.9999999999999812,
+      "ground_subtraction_amplification": 125786.24377773744,
+      "scope": "Numerical conditioning diagnostics; exact denominator taken from complete tiny spectrum"
+    },
+    {
+      "N": 6,
+      "ell": 0,
+      "tau": 16.0,
+      "max_B_condition_estimate": 58458810365.103325,
+      "root_filter_amplification_estimate": 0.9999997244150849,
+      "ground_subtraction_amplification": 7783581545404434.0,
+      "scope": "Numerical conditioning diagnostics; exact denominator taken from complete tiny spectrum"
+    },
+    {
+      "N": 6,
+      "ell": 1,
+      "tau": 4.0,
+      "max_B_condition_estimate": 4294.416319000638,
+      "root_filter_amplification_estimate": 385.92108330968335,
+      "ground_subtraction_amplification": 1.0,
+      "scope": "Numerical conditioning diagnostics; exact denominator taken from complete tiny spectrum"
+    },
+    {
+      "N": 6,
+      "ell": 1,
+      "tau": 16.0,
+      "max_B_condition_estimate": 1048595472554.1388,
+      "root_filter_amplification_estimate": 91502097.43229468,
+      "ground_subtraction_amplification": 1.0,
+      "scope": "Numerical conditioning diagnostics; exact denominator taken from complete tiny spectrum"
+    },
+    {
+      "N": 6,
+      "ell": 2,
+      "tau": 4.0,
+      "max_B_condition_estimate": 13124.312088522056,
+      "root_filter_amplification_estimate": 5668.439924462462,
+      "ground_subtraction_amplification": 1.0,
+      "scope": "Numerical conditioning diagnostics; exact denominator taken from complete tiny spectrum"
+    },
+    {
+      "N": 6,
+      "ell": 2,
+      "tau": 16.0,
+      "max_B_condition_estimate": 32913703371201.45,
+      "root_filter_amplification_estimate": 20337522535352.66,
+      "ground_subtraction_amplification": 1.0,
+      "scope": "Numerical conditioning diagnostics; exact denominator taken from complete tiny spectrum"
+    },
+    {
+      "N": 6,
+      "ell": 3,
+      "tau": 4.0,
+      "max_B_condition_estimate": 1995838.859757724,
+      "root_filter_amplification_estimate": 11077.594608421225,
+      "ground_subtraction_amplification": 1.0,
+      "scope": "Numerical conditioning diagnostics; exact denominator taken from complete tiny spectrum"
+    },
+    {
+      "N": 6,
+      "ell": 3,
+      "tau": 16.0,
+      "max_B_condition_estimate": 5.3926359800585176e+16,
+      "root_filter_amplification_estimate": 319914197651496.94,
+      "ground_subtraction_amplification": 1.0,
+      "scope": "Numerical conditioning diagnostics; exact denominator taken from complete tiny spectrum"
+    },
+    {
+      "N": 6,
+      "ell": 4,
+      "tau": 4.0,
+      "max_B_condition_estimate": 13124.31208852644,
+      "root_filter_amplification_estimate": 5668.4399244613105,
+      "ground_subtraction_amplification": 1.0,
+      "scope": "Numerical conditioning diagnostics; exact denominator taken from complete tiny spectrum"
+    },
+    {
+      "N": 6,
+      "ell": 4,
+      "tau": 16.0,
+      "max_B_condition_estimate": 32913072186478.87,
+      "root_filter_amplification_estimate": 20339244739191.715,
+      "ground_subtraction_amplification": 1.0,
+      "scope": "Numerical conditioning diagnostics; exact denominator taken from complete tiny spectrum"
+    },
+    {
+      "N": 6,
+      "ell": 5,
+      "tau": 4.0,
+      "max_B_condition_estimate": 4294.416318997691,
+      "root_filter_amplification_estimate": 385.9210833097051,
+      "ground_subtraction_amplification": 1.0,
+      "scope": "Numerical conditioning diagnostics; exact denominator taken from complete tiny spectrum"
+    },
+    {
+      "N": 6,
+      "ell": 5,
+      "tau": 16.0,
+      "max_B_condition_estimate": 1048556464484.744,
+      "root_filter_amplification_estimate": 91502913.43015271,
+      "ground_subtraction_amplification": 1.0,
+      "scope": "Numerical conditioning diagnostics; exact denominator taken from complete tiny spectrum"
+    }
+  ],
+  "max_integrated_error_vs_independent_gap": 8.604228440844963e-15,
+  "seconds": 0.043804500019177794
+}

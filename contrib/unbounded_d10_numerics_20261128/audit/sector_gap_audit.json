@@ -1,0 +1,91 @@
+{
+  "timestamp": "2026-11-28T23:58:16.226337+00:00",
+  "checked_source_sha256": "6c80ba4fe96eac6f9c9aeb2a3fdbad457ca119d8a02f6db3e2283bde81c91d19",
+  "checked_result_sha256": "e8040a398ab42616c4f2a899b96ca12b6b0147ac7ac2dc2b3670675fce519c01",
+  "method": "Independent boson-coordinate H, explicit translation-orbit character bases, complete sector eigensystems",
+  "rows": [
+    {
+      "N": 4,
+      "ell": 0,
+      "independent_sector_dimension": 10,
+      "independent_gap": 3.061467458920719,
+      "interval_reported_gap": 3.0614674589207183,
+      "absolute_error": 8.881784197001252e-16
+    },
+    {
+      "N": 4,
+      "ell": 1,
+      "independent_sector_dimension": 8,
+      "independent_gap": 1.6017420740939565,
+      "interval_reported_gap": 1.6017420740939547,
+      "absolute_error": 1.7763568394002505e-15
+    },
+    {
+      "N": 4,
+      "ell": 2,
+      "independent_sector_dimension": 9,
+      "independent_gap": 2.397824734759317,
+      "interval_reported_gap": 2.397824734759316,
+      "absolute_error": 8.881784197001252e-16
+    },
+    {
+      "N": 4,
+      "ell": 3,
+      "independent_sector_dimension": 8,
+      "independent_gap": 1.6017420740939565,
+      "interval_reported_gap": 1.6017420740939547,
+      "absolute_error": 1.7763568394002505e-15
+    },
+    {
+      "N": 6,
+      "ell": 0,
+      "independent_sector_dimension": 80,
+      "independent_gap": 2.070552360820158,
+      "interval_reported_gap": 2.070552360820166,
+      "absolute_error": 7.993605777301127e-15
+    },
+    {
+      "N": 6,
+      "ell": 1,
+      "independent_sector_dimension": 75,
+      "independent_gap": 1.0607417571052693,
+      "interval_reported_gap": 1.0607417571052786,
+      "absolute_error": 9.325873406851315e-15
+    },
+    {
+      "N": 6,
+      "ell": 2,
+      "independent_sector_dimension": 78,
+      "independent_gap": 1.9300122438722553,
+      "interval_reported_gap": 1.9300122438722642,
+      "absolute_error": 8.881784197001252e-15
+    },
+    {
+      "N": 6,
+      "ell": 3,
+      "independent_sector_dimension": 76,
+      "independent_gap": 2.2633049951747903,
+      "interval_reported_gap": 2.2633049951747917,
+      "absolute_error": 1.3322676295501878e-15
+    },
+    {
+      "N": 6,
+      "ell": 4,
+      "independent_sector_dimension": 78,
+      "independent_gap": 1.930012243872258,
+      "interval_reported_gap": 1.9300122438722642,
+      "absolute_error": 6.217248937900877e-15
+    },
+    {
+      "N": 6,
+      "ell": 5,
+      "independent_sector_dimension": 75,
+      "independent_gap": 1.0607417571052666,
+      "interval_reported_gap": 1.0607417571052786,
+      "absolute_error": 1.199040866595169e-14
+    }
+  ],
+  "maximum_gap_error": 1.199040866595169e-14,
+  "elapsed_seconds": 0.020480207982473075,
+  "scope": "Independent tiny N4,N6 finite-sector spectrum check; no uniform spectral gap."
+}

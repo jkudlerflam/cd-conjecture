@@ -8,4 +8,6 @@ This reduces the balanced lower-bound task to a uniform local susceptibility bou
 
 **Independent diagnostic:** full N4/N6 determinants and nine tiny compact-basis cases pass. Small `(3,3)->(2,4)` exact finite-J clocks have a nonzero exact-minus-second-cumulant remainder (1.37e-5 at J/t=.2), without a uniform remainder inference.
 
-All four participants were explicitly launched as GPT-6 Astra/Max; actual IDs in PROGRESS.md. No human review is implied. The coordinator explicitly requested a measured N14 assessment after publishing this checkpoint. Both existing jobs are done; N14 not yet submitted.
+All four participants were explicitly launched as GPT-6 Astra/Max; actual IDs in PROGRESS.md. No human review is implied. The coordinator explicitly requested a measured N14 assessment after publishing this checkpoint. Checkpoint published as5f773c53. Both previous jobs are done; N14 submitted as uc28-e-n14-20261129t0000, Slurm17797368,1CPU24G10min and is being monitored.
+
+**Checked algorithmic follow-up:** exact Cauchy–Binet/root-filter heat formula uses L size-N determinants per momentum/time, with a finite-sector minimum-energy recurrence for tail bounds. Independent tiny-system checks pass; naive float64 long-time filtering fails and selected 50/80-digit checks repair it. No N20 response integral is claimed. N14 monitoring is currently hindered by transient IAS SSH banner timeouts; the last confirmed ground residual was1.01e-14 at9.03GB peak.

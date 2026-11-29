@@ -190,3 +190,51 @@ logical bands, or a compact unitary CFT with unbounded Virasoro c. The
 new source certificate covers the balanced patch only. It changes no
 physical dimension, literal term count, independent coupling count or
 microscopic coefficient hierarchy.
+
+## 5. Follow-up: determinant heat kernel and precision failure
+
+After the first published checkpoint, the compute researcher derived a
+roots-of-unity-filtered Cauchy–Binet expression for the exact fixed-q
+connected heat kernel. The auditor independently checked its prefactor
+`L^2/N`, residue `ell+N(L-1)/2 mod L`, and subtraction of `N alpha_N^2`
+only for the canonical q=0 channel. The filter retains every Bethe subset;
+it does not repeat the invalid nonzero-q two-particle-hole truncation.
+
+[`determinant_kernel_audit.py`](determinant_kernel_audit.py) compares that
+formula with the independently diagonalized gap bath, using normalized
+Fourier sources rather than Bethe form factors. Every N=4,6 momentum
+agrees at tau=0,.25,1,4 within `3.03e-14`. It independently reproduces
+the large-time float64 failure: at tau=16 the maximum absolute error is
+`4.20e-5`, despite a positive exact kernel many orders smaller.
+
+An independently implemented Decimal complex LU determinant, trigonometric
+Taylor series and Machin pi calculation then recomputes four selected
+tau=16 cases at 50 and 80 decimal digits. The worst relative change is
+`1.1e-20`, and all agree with the dense-bath spectral values within
+`2e-14` relative error. In particular, at N=6,q=pi the kernel is
+`1.434504390964001937639071...e-17`; its 50-to-80-digit change is
+`1.86e-22` relative. This tiny check took about .30 s and requires no
+additional high-precision package. These precision comparisons are not
+outward-rounded interval enclosures.
+
+The theory researcher's finite-sector-gap dynamic program is also checked
+independently in [`sector_gap_audit.py`](sector_gap_audit.py). This audit
+constructs translation-orbit character bases directly from the gap
+Hamiltonian, diagonalizes every N=4,6 momentum block, and checks their
+dimensions and first excited energies. Every sector dimension matches
+the DP, and the gap values agree within `1.2e-14`. The DP's endpointwise
+interval minimum, residue constraint and exclusion of the unique q=0
+ground subset were reviewed. The positive spectral kernel implies the
+finite-N tail bound `integral_T^infinity K_q(tau) d tau <= K_q(T)/delta_q`.
+It uses a sector gap at that finite size, never a uniform bath gap.
+
+This follow-up validates an identity, exhibits a failed ordinary-precision
+implementation, and repairs selected tiny cases. It does not provide an
+integrated susceptibility, stable large-N quadrature, controlled tail
+evaluation, or an N=20 period-10 result. Those remain a next algorithmic
+task. Reproduce the new checks with the same numerical environment:
+
+```sh
+/private/tmp/quartet-20261125-venv/bin/python contrib/unbounded_d10_numerics_20261128/audit/determinant_kernel_audit.py
+/private/tmp/quartet-20261125-venv/bin/python contrib/unbounded_d10_numerics_20261128/audit/sector_gap_audit.py
+```

@@ -20,3 +20,5 @@ Stronger formulas retain +J²C_N and +2C_N, where C_N=sum_r c_r gamma(2pi r/10)>
 **Normalization:** gamma(q)=sum_j exp(-iqj)G_j0, no factor two; canonical q0 differs from q->0. All nonzero-q results use the complete gap basis. Small full finite-J clocks show a nonzero higher-cumulant discrepancy.
 
 **Useful next input:** analytic control of local T_N or the connected balanced remainder is more valuable here than an unweighted all-momentum upper bound. Existing physical complexity/hierarchy is unchanged.
+
+**Scalable-method follow-up:** exact root-filtered contact heat kernel uses L small determinants per q and time. A finite-sector minimum-energy recurrence gives certified tail constants; all N4/N6 sectors independently checked. Float64 long-time filtering fails even at N6; selected 50/80-digit checks repair it. A precision-controlled integral and tail are required before N20 use. [Derivation](theory/HEAT_KERNEL.md).

@@ -12,6 +12,8 @@
 | E6 | At N=V=6,nu10, `(3,3)` versus `(2,4)`, exact eta1 finite-J energies have stated nonzero discrepancies from second-cumulant predictions for J/t=.025,.05,.1,.2. | numerical diagnostic | Independent full quantum-clock assembly; residuals<=3.29e-13; eta finite-difference check |
 | E7 | A uniform local T_N bound and connected eta>=3 relative remainder imply the conditional balanced selector interval in theory/RESULT.md. | conditional | Algebra checked; hypotheses remain unproved |
 
+Additional checked follow-up E8: the exact finite-volume heat-kernel determinant identity and positive spectral tail inequality are proved by finite algebra. All N4/N6 sector gaps are rationally enclosed and independently checked against translation-character blocks. Short-time integration uses an explicitly enumerated tail; it is numerical validation only. Naive float64 long-time evaluation fails, while selected 50/80-digit tiny cases agree. No N20 integral or uniform susceptibility result follows. See theory/HEAT_KERNEL.md and audit/AUDIT.md section 5.
+
 Excluded transfers and failed shortcuts:
 
 - The same-grid two-particle-hole rule fails at nonzero q; independent complete determinant sums reproduce discarded positive weights.
