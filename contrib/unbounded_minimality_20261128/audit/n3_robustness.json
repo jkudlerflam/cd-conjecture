@@ -1,0 +1,11 @@
+{
+  "endpoint_determinant_margin": "110373178561630134517686841236797/80129999157901908616341047250000000000000000",
+  "endpoint_determinant_margin_decimal": 1.3774264285730475e-12,
+  "uniform_symbol_norm_bound": "290842483/2874960000",
+  "uniform_symbol_norm_bound_decimal": 0.10116401028188218,
+  "sufficient_uniform_symbol_perturbation_radius": "110373178561630134517686841236797/11480881858512888094805030272114200234375000",
+  "sufficient_uniform_symbol_perturbation_radius_decimal": 9.613649885247292e-12,
+  "coarse_pair_chord_lower_bound": "53123735896774551528269609375/2104584607814558775287437204253",
+  "coarse_pair_chord_lower_bound_decimal": 0.02524191030359158,
+  "hypotheses": "Hermitian 3x3 nearest-neighbour symbols; operator norm difference uniform in k strictly smaller than radius; sufficient radius, not required precision"
+}

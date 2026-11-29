@@ -1,0 +1,115 @@
+{
+  "physical_dimension": 7,
+  "payload_flavours": 2,
+  "clock_vertices": 3,
+  "mass": 2,
+  "port": "+|B,A><W,W|-|A,B><W,W| + Hermitian conjugate",
+  "T": [
+    [
+      "-4071/1404928",
+      "-1367/702464"
+    ],
+    [
+      "-12343/702464",
+      "-9/1024"
+    ]
+  ],
+  "detS": "-4302981/61681958912",
+  "detT": "-538213/61681958912",
+  "rho_squared": "3764768/4302981",
+  "x0": "538213/21514905",
+  "epsilon_squared": "571599106903088/154297045719675",
+  "cos_roots": [
+    "-7/15",
+    "13/15"
+  ],
+  "identity": "det h(k)=4*(-detS)*(1-rho_squared)*(radius^2-(cos(k)-center)^2)",
+  "exact_inverse_and_root_checks": true,
+  "M_decimal": [
+    [
+      0.016514292838349258,
+      0.011255203041159555
+    ],
+    [
+      0.011255203041159555,
+      0.023309283033219986
+    ]
+  ],
+  "physical_controls_decimal": {
+    "mu": 0.026706778130655348,
+    "eta": -0.013589980389741456,
+    "kappa": 0.02251040608231911
+  },
+  "projected_profiles": {
+    "left": [
+      "3/4",
+      "1/4"
+    ],
+    "matched_swap": "1/2"
+  },
+  "chiral_certificate": {
+    "delta": "1/10000",
+    "quartic_descending": [
+      "-8411998333/242020800000000",
+      "-1/160000",
+      "664221140227/6776582400000000",
+      "-1/160000",
+      "-92640891023/13553164800000000"
+    ],
+    "tan_half_angle_boxes": [
+      [
+        "-32893602511794377983/18446744073709551616",
+        "-16446801255897188991/9223372036854775808"
+      ],
+      [
+        "-4327290847530797405/18446744073709551616",
+        "-8654581695061594809/36893488147419103232"
+      ],
+      [
+        "1416332443331569541/4611686018427387904",
+        "11330659546652556329/36893488147419103232"
+      ],
+      [
+        "14119252072495801011/9223372036854775808",
+        "28238504144991602023/18446744073709551616"
+      ]
+    ],
+    "root_angles_decimal": [
+      -2.119397853253471,
+      -0.46083331817366946,
+      0.5959486784447471,
+      1.9842824929823937
+    ],
+    "four_simple_real_roots_exact": true,
+    "all_10_pair_sums_distinct_exact": true,
+    "minimum_pair_chord_lower_bound": "320160747134633095027167/1208925819614629174706176",
+    "minimum_pair_chord_lower_bound_decimal": 0.2648307629302608,
+    "closest_pairs": [
+      [
+        0,
+        1
+      ],
+      [
+        3,
+        3
+      ]
+    ],
+    "pair_center_difference_derivative_at_zero": "1445670912/538213"
+  },
+  "independent_control_box": {
+    "controls": [
+      "mu",
+      "eta",
+      "Re kappa",
+      "Im kappa"
+    ],
+    "independent_absolute_halfwidth": "1/1000000",
+    "fixed_hopping": "The exact mass-2 path_3 T; higher perturbative orders are excluded.",
+    "all_four_roots_simple_and_all_pair_sums_distinct": true,
+    "central_endpoint_determinant_minimum_decimal": 6.823879806922588e-07,
+    "worst_case_determinant_perturbation": "480009/1000000000000",
+    "minimum_pair_chord_lower_bound_decimal": 0.1347158819316531
+  },
+  "elapsed_seconds": 0.004660540958866477,
+  "scope": "Leading quadratic coefficient only; no arbitrary-n or microscopic CFT theorem."
+}

@@ -1,0 +1,237 @@
+{
+  "scope": "Exact microscopic-quadratic controls and abstract logical reflection symbols; no microscopic d7 CFT inference.",
+  "bdg": {
+    "maximum_determinant_error": 8.881784197001252e-16,
+    "maximum_particle_hole_error": 0.0,
+    "ising": {
+      "determinant_laurent": {
+        "-1": "1",
+        "0": "-2",
+        "1": "1"
+      },
+      "root": 0,
+      "root_multiplicity": 2,
+      "kernel_dimension": 2,
+      "slopes": [
+        -1,
+        1
+      ],
+      "central_charge": 0.5
+    },
+    "tilted_paired": {
+      "determinant_laurent": {
+        "-2": "-1",
+        "0": "1",
+        "2": "-1"
+      },
+      "roots": [
+        0.5235987755982988,
+        2.6179938779914944,
+        3.665191429188092,
+        5.759586531581287
+      ],
+      "kernel_dimensions": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "signed_slopes": [
+        1.7320508075688774,
+        -1.7320508075688774,
+        -1.7320508075688776,
+        1.7320508075688767
+      ],
+      "central_charge": 1
+    }
+  },
+  "sharpness": [
+    {
+      "q": 1,
+      "range": 1,
+      "roots": [
+        1.5707963267948966,
+        4.71238898038469
+      ],
+      "kernel_dimension_each": 2,
+      "determinant_laurent": {
+        "-2": "-1/4",
+        "0": "-1/2",
+        "2": "-1/4"
+      },
+      "total_zero_multiplicity": 4,
+      "central_charge": 1,
+      "maximum_zero_error": 1.8369701987210297e-16,
+      "bound_saturated": true
+    },
+    {
+      "q": 1,
+      "range": 4,
+      "roots": [
+        0.39269908169872414,
+        1.1780972450961724,
+        1.9634954084936207,
+        2.748893571891069,
+        3.5342917352885173,
+        4.319689898685965,
+        5.105088062083414,
+        5.890486225480862
+      ],
+      "kernel_dimension_each": 2,
+      "determinant_laurent": {
+        "-8": "-1/4",
+        "0": "-1/2",
+        "8": "-1/4"
+      },
+      "total_zero_multiplicity": 16,
+      "central_charge": 4,
+      "maximum_zero_error": 2.6948419387607653e-15,
+      "bound_saturated": true
+    },
+    {
+      "q": 2,
+      "range": 1,
+      "roots": [
+        1.5707963267948966,
+        4.71238898038469
+      ],
+      "kernel_dimension_each": 4,
+      "determinant_laurent": {
+        "-4": "1/16",
+        "-2": "1/4",
+        "0": "3/8",
+        "2": "1/4",
+        "4": "1/16"
+      },
+      "total_zero_multiplicity": 8,
+      "central_charge": 2,
+      "maximum_zero_error": 1.8369701987210297e-16,
+      "bound_saturated": true
+    },
+    {
+      "q": 2,
+      "range": 3,
+      "roots": [
+        0.5235987755982988,
+        1.5707963267948966,
+        2.6179938779914944,
+        3.665191429188092,
+        4.71238898038469,
+        5.759586531581287
+      ],
+      "kernel_dimension_each": 4,
+      "determinant_laurent": {
+        "-12": "1/16",
+        "-6": "1/4",
+        "0": "3/8",
+        "6": "1/4",
+        "12": "1/16"
+      },
+      "total_zero_multiplicity": 24,
+      "central_charge": 6,
+      "maximum_zero_error": 2.4499125789312946e-15,
+      "bound_saturated": true
+    },
+    {
+      "q": 3,
+      "range": 2,
+      "roots": [
+        0.7853981633974483,
+        2.356194490192345,
+        3.9269908169872414,
+        5.497787143782138
+      ],
+      "kernel_dimension_each": 6,
+      "determinant_laurent": {
+        "-12": "-1/64",
+        "-8": "-3/32",
+        "-4": "-15/64",
+        "0": "-5/16",
+        "4": "-15/64",
+        "8": "-3/32",
+        "12": "-1/64"
+      },
+      "total_zero_multiplicity": 24,
+      "central_charge": 6,
+      "maximum_zero_error": 4.286263797015736e-16,
+      "bound_saturated": true
+    }
+  ],
+  "reflection": {
+    "S": [
+      [
+        2,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "T": [
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "f": "4/5",
+    "reflection_parity_offdiagonal": "1/2",
+    "determinant_laurent": {
+      "-2": "-1",
+      "-1": "8/5",
+      "0": "-59/25",
+      "1": "8/5",
+      "2": "-1"
+    },
+    "determinant_error": 2.220446049250313e-15,
+    "cosine_roots": [
+      0.13542486889354083,
+      0.6645751311064592
+    ],
+    "roots": [
+      -1.4349540575406847,
+      -0.8438712510329355,
+      0.8438712510329355,
+      1.4349540575406847
+    ],
+    "signed_slopes": [
+      0.9791766474847877,
+      -0.37140866301085323,
+      0.37140866301085323,
+      -0.9791766474847877
+    ],
+    "minimum_absolute_speed": 0.37140866301085323,
+    "central_charge": 2,
+    "maximum_root_residual": 0.0,
+    "finite_difference_velocity_error": 1.4702622452844594e-10,
+    "zero_field_gap": 0.7071067811865475,
+    "commuting_control": {
+      "S": [
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "T_eigenvalues": [
+        3,
+        -1
+      ],
+      "zero_field_kernel_dimensions": [
+        2,
+        2
+      ],
+      "central_charge": 2
+    }
+  },
+  "all_checks_passed": true,
+  "elapsed_seconds": 0.0003892499953508377,
+  "source_sha256": "dc28f744b9a75611677cb941ccb170c55d02c131328891ee9cdc278423a2e695"
+}

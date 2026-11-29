@@ -1,0 +1,219 @@
+{
+  "scope": "Projected physical background controls, not carrier elimination or CFT.",
+  "projections": [
+    {
+      "n": 1,
+      "code_dimension": 2,
+      "clock_probabilities": [
+        0.4999999999999999,
+        0.5
+      ],
+      "gamma": [
+        0.5
+      ],
+      "LL": [],
+      "RR": [],
+      "full_Fock_residuals": {
+        "NL": 0.0,
+        "NR": 1.1102230246251565e-16,
+        "LLreal": 0.0,
+        "RRreal": 0.0,
+        "LLimag": 0.0,
+        "RRimag": 0.0
+      }
+    },
+    {
+      "n": 2,
+      "code_dimension": 4,
+      "clock_probabilities": [
+        0.24999999999999994,
+        0.5,
+        0.25000000000000006
+      ],
+      "gamma": [
+        0.75,
+        0.25000000000000006
+      ],
+      "LL": [
+        0.25000000000000006
+      ],
+      "RR": [
+        0.24999999999999994
+      ],
+      "full_Fock_residuals": {
+        "NL": 0.0,
+        "NR": 1.1102230246251565e-16,
+        "LLreal": 0.0,
+        "RRreal": 0.0,
+        "LLimag": 0.0,
+        "RRimag": 0.0
+      }
+    },
+    {
+      "n": 3,
+      "code_dimension": 8,
+      "clock_probabilities": [
+        0.1381966011250105,
+        0.36180339887498947,
+        0.3618033988749896,
+        0.1381966011250106
+      ],
+      "gamma": [
+        0.8618033988749896,
+        0.5000000000000002,
+        0.1381966011250106
+      ],
+      "LL": [
+        0.5000000000000002,
+        0.1381966011250106
+      ],
+      "RR": [
+        0.1381966011250105,
+        0.5
+      ],
+      "full_Fock_residuals": {
+        "NL": 2.220446049250313e-16,
+        "NR": 4.440892098500626e-16,
+        "LLreal": 0.0,
+        "RRreal": 0.0,
+        "LLimag": 0.0,
+        "RRimag": 0.0
+      }
+    },
+    {
+      "n": 4,
+      "code_dimension": 16,
+      "clock_probabilities": [
+        0.08333333333333331,
+        0.24999999999999994,
+        0.3333333333333333,
+        0.25,
+        0.08333333333333331
+      ],
+      "gamma": [
+        0.9166666666666665,
+        0.6666666666666666,
+        0.3333333333333333,
+        0.08333333333333331
+      ],
+      "LL": [
+        0.6666666666666666,
+        0.3333333333333333,
+        0.08333333333333331
+      ],
+      "RR": [
+        0.08333333333333331,
+        0.33333333333333326,
+        0.6666666666666665
+      ],
+      "full_Fock_residuals": {
+        "NL": 2.220446049250313e-16,
+        "NR": 4.440892098500626e-16,
+        "LLreal": 1.1102230246251565e-16,
+        "RRreal": 0.0,
+        "LLimag": 1.1102230246251565e-16,
+        "RRimag": 0.0
+      }
+    },
+    {
+      "n": 5,
+      "code_dimension": 32,
+      "clock_probabilities": [
+        0.053787171163038064,
+        0.1746458477080449,
+        0.27156698112891703,
+        0.27156698112891703,
+        0.17464584770804495,
+        0.05378717116303809
+      ],
+      "gamma": [
+        0.946212828836962,
+        0.7715669811289171,
+        0.5000000000000001,
+        0.22843301887108303,
+        0.05378717116303809
+      ],
+      "LL": [
+        0.7715669811289171,
+        0.5000000000000001,
+        0.22843301887108303,
+        0.05378717116303809
+      ],
+      "RR": [
+        0.053787171163038064,
+        0.22843301887108297,
+        0.5,
+        0.771566981128917
+      ],
+      "full_Fock_residuals": {
+        "NL": 4.440892098500626e-16,
+        "NR": 4.440892098500626e-16,
+        "LLreal": 0.0,
+        "RRreal": 0.0,
+        "LLimag": 0.0,
+        "RRimag": 0.0
+      }
+    }
+  ],
+  "ranks": [
+    {
+      "n": 1,
+      "matched_real": 1,
+      "matched_complex": 1,
+      "independent_real": 1,
+      "independent_complex": 1
+    },
+    {
+      "n": 2,
+      "matched_real": 3,
+      "matched_complex": 4,
+      "independent_real": 3,
+      "independent_complex": 4
+    },
+    {
+      "n": 3,
+      "matched_real": 3,
+      "matched_complex": 4,
+      "independent_real": 4,
+      "independent_complex": 6
+    },
+    {
+      "n": 4,
+      "matched_real": 3,
+      "matched_complex": 4,
+      "independent_real": 4,
+      "independent_complex": 6
+    },
+    {
+      "n": 5,
+      "matched_real": 3,
+      "matched_complex": 4,
+      "independent_real": 4,
+      "independent_complex": 6
+    },
+    {
+      "n": 6,
+      "matched_real": 3,
+      "matched_complex": 4,
+      "independent_real": 4,
+      "independent_complex": 6
+    },
+    {
+      "n": 7,
+      "matched_real": 3,
+      "matched_complex": 4,
+      "independent_real": 4,
+      "independent_complex": 6
+    },
+    {
+      "n": 8,
+      "matched_real": 3,
+      "matched_complex": 4,
+      "independent_real": 4,
+      "independent_complex": 6
+    }
+  ],
+  "all_checks_passed": true,
+  "elapsed_seconds": 0.001970625016838312,
+  "source_sha256": "e959687a6e2e43e729e909e7887e3ca5ac7c268667e7d9a365a72b24520627f6"
+}

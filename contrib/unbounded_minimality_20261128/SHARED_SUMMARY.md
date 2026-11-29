@@ -22,9 +22,22 @@ as its nonzero coefficient spread tends to two. Compactness, a bound on
 additional explicit hypotheses before supplying a c bound or a fixed-bond
 thermodynamic CFT transfer. The only dimension-only exclusion here is d=1.
 
-All three explicitly requested GPT-6 Astra / Max workers ran and exchanged
-independent proofs and counterexamples. Small exact-arithmetic checks passed
-and the manager reran two separate implementations; no IAS job was needed.
-Team A's new finite d7 seed is under separate cross-audit. No literature-wide
-smallest-d statement, all-n seven-state claim or microscopic unbounded-c
-theorem is made. See CLAIMS.md, INTERFACE.md and the independent audit folder.
+The subsequent A/B cross-audit independently confirms **finite n=2 and n=3
+leading-band seeds at physical d=7**, including all ten and 21 pair-sum
+separations. At n=3 the actual independent complex LL/RR control family
+reaches the supplied rational 3-by-3 matrix; the independent certificate
+has six simple roots, pair-product chord margin >1/40 and normalized branch
+speeds >1e-7. The matching background control family is explicitly derived
+for every n. The equal-real-carrier, equal-port-magnitude source has a
+formal all-n leading onsite cancellation by the CAR; this does not cancel
+higher-order interactions. The n3 point has weak Hermitian-quadrature spread
+about 2.90e4 and small velocities, so it is not reported as a simplicity win.
+
+All three explicitly requested GPT-6 Astra / Max workers ran, communicated
+and independently derived decisive results. Small exact-arithmetic checks
+passed and were rerun by the manager; no IAS job was needed. A failed bounded
+probe that missed the six-root point is retained with its precise scope.
+No literature-wide smallest-d statement, arbitrary-n seven-state band claim
+or microscopic unbounded-c theorem is made. The next substantive question is
+an arbitrary-n theorem for the actual restricted controls, together with
+microscopic interacting/sector matching. See CLAIMS.md and INTERFACE.md.

@@ -1,0 +1,128 @@
+{
+  "scope": "Exact physical-control membership and independent normalized leading speeds, not a CFT or root certificate.",
+  "physical_d": 7,
+  "payload_n": 3,
+  "exact_Qsqrt5_membership": true,
+  "mu_Qsqrt5": [
+    "-6851/125000",
+    "1057/250000"
+  ],
+  "eta_Qsqrt5": [
+    "1057/25000",
+    "-1057/125000"
+  ],
+  "kappaL_real_imag_Qsqrt5": [
+    [
+      "-206259/2200000",
+      "185237/11000000"
+    ],
+    [
+      "-1/1100000",
+      "7/5500000"
+    ]
+  ],
+  "kappaR_real_imag_Qsqrt5": [
+    [
+      "87363/1100000",
+      "-48937/2750000"
+    ],
+    [
+      "1/110000",
+      "-1/1375000"
+    ]
+  ],
+  "microscopic_background_coefficients_in_W_units": {
+    "L1": -0.021982095408869112,
+    "R1": -0.045353904591130895,
+    "kappaL": [
+      -0.056099316004715585,
+      1.9368137895451874e-06
+    ],
+    "kappaR": [
+      0.039629469594579206,
+      7.4646778345456075e-06
+    ]
+  },
+  "independent_background_real_controls": 6,
+  "background_directed_matrix_units": 6,
+  "background_real_Hermitian_basis_elements": 6,
+  "weak_complex_matrix_unit_magnitude_ratio": 2.552045880735973,
+  "weak_real_Hermitian_quadrature_ratio": 28964.744214201983,
+  "same_physical_operator_supports_as_matched_seed": true,
+  "full_literal_counts_at_K_zero": {
+    "hermitian_transition_pairs": 11,
+    "directed_offdiagonal_matrix_units": 22,
+    "onsite_diagonal_matrix_units": 5,
+    "mixed_complex_matrix_unit_monomials": 27,
+    "real_Hermitian_basis_components": 18,
+    "convention": "L0 and R0 onsite reference energies zero; unit walk strength; independent LL/RR complex coefficients; generic nonzero heads/fields."
+  },
+  "matched_swap_membership": false,
+  "matched_swap_failure": "At n3 b0=b1, matched controls require M01=M12, violated by the candidate.",
+  "roots": [
+    {
+      "k": -2.3177630643347884,
+      "determinant_residual": 8.470329472543003e-22,
+      "slope_from_determinant_over_e2": 4.264281476517772e-06,
+      "other_eigenvalues_from_trace_and_e2": [
+        -0.07107642467583472,
+        -0.015355187299015027
+      ]
+    },
+    {
+      "k": -1.5774889467500652,
+      "determinant_residual": 1.73412413178557e-21,
+      "slope_from_determinant_over_e2": -1.7314115894454005e-06,
+      "other_eigenvalues_from_trace_and_e2": [
+        -0.0717086348130605,
+        -0.02915182029723843
+      ]
+    },
+    {
+      "k": -0.5147149138532434,
+      "determinant_residual": 3.4144989710325696e-21,
+      "slope_from_determinant_over_e2": 1.2289757271472956e-06,
+      "other_eigenvalues_from_trace_and_e2": [
+        -0.07593141802239908,
+        -0.043741975604990345
+      ]
+    },
+    {
+      "k": 0.5025774428803323,
+      "determinant_residual": 6.828997942065139e-21,
+      "slope_from_determinant_over_e2": -1.2126651567386526e-06,
+      "other_eigenvalues_from_trace_and_e2": [
+        -0.07598459382444497,
+        -0.04381557815031689
+      ]
+    },
+    {
+      "k": 1.485665502562905,
+      "determinant_residual": 1.7072494855162848e-21,
+      "slope_from_determinant_over_e2": 1.919395104349836e-06,
+      "other_eigenvalues_from_trace_and_e2": [
+        -0.07192335345611583,
+        -0.030904361465391328
+      ]
+    },
+    {
+      "k": 2.42172397949486,
+      "determinant_residual": 1.6940658945086007e-21,
+      "slope_from_determinant_over_e2": -5.988170058050012e-06,
+      "other_eigenvalues_from_trace_and_e2": [
+        -0.07107870303730626,
+        -0.013798412999320088
+      ]
+    }
+  ],
+  "minimum_normalized_cell_momentum_speed": 1.2126651567386526e-06,
+  "normalized_speed_ratio": 4.938024338189633,
+  "port_visibility_alpha4": 0.01909830056250525,
+  "W": "alpha4 * lambda^2 * g^2",
+  "minimum_microscopic_lattice_speed_per_lambda2_g2": 9.263937458028931e-08,
+  "physical_speed_conversion": "v_physical=4 W * d epsilon/d k_cell, with physical lattice spacing one.",
+  "all_checks_passed": true,
+  "elapsed_seconds": 0.0002357501070946455,
+  "source_sha256": "9e085a0e7eb4b72f16dbd0d58560fb99a28d6af0bf6d37f1566713505887a1a5",
+  "T_source_sha256": "554a1f1f19aeb9ed40447b01e9e9d48bd14e038f9e8428c65dd9d05d17fd2319"
+}

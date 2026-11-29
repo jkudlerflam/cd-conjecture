@@ -1,0 +1,94 @@
+{
+  "exact_T": [
+    [
+      "-4071/1404928",
+      "-1367/702464"
+    ],
+    [
+      "-12343/702464",
+      "-9/1024"
+    ]
+  ],
+  "exact_detS": "-4302981/61681958912",
+  "exact_detT": "-538213/61681958912",
+  "exact_rho_squared": "3764768/4302981",
+  "exact_x0": "538213/21514905",
+  "exact_epsilon_squared": "571599106903088/154297045719675",
+  "nonchiral_root_cosines": [
+    "-7/15",
+    "13/15"
+  ],
+  "literal_background_projection": {
+    "physical_words": 12,
+    "full_payload_dimension": 4,
+    "projected_number_diagonal": [
+      "0",
+      "1",
+      "1",
+      "2"
+    ],
+    "projected_left_diagonal": [
+      "0",
+      "1/4",
+      "3/4",
+      "1"
+    ],
+    "projected_oriented_swap": "(1/2) |10><01|",
+    "all_four_Fock_states_exact": true,
+    "physical_controls": "diag(mu+3 eta/4,mu+eta/4); upper offdiag kappa/2",
+    "full_Hermitian_2x2_controllability": true
+  },
+  "local_context_audit": {
+    "directed_transitions": 22,
+    "exact_contexts": 1078,
+    "conserved": "Every LR indicator, every B_i, total head count, total charge"
+  },
+  "chiral": {
+    "delta": "1/10000",
+    "antisymmetric_carrier_entry": "1/128",
+    "rational_quartic": [
+      "-8411998333/242020800000000",
+      "-1/160000",
+      "664221140227/6776582400000000",
+      "-1/160000",
+      "-92640891023/13553164800000000"
+    ],
+    "rational_half_angle_brackets": [
+      [
+        "-3921222986197/2199023255552",
+        "-7842445972393/4398046511104"
+      ],
+      [
+        "-2063413070455/8796093022208",
+        "-1031706535227/4398046511104"
+      ],
+      [
+        "675359937349/2199023255552",
+        "2701439749397/8796093022208"
+      ],
+      [
+        "3366292017101/2199023255552",
+        "6732584034203/4398046511104"
+      ]
+    ],
+    "exact_four_simple_roots": true,
+    "exact_all_ten_pair_products_separate": true,
+    "pair_product_comparisons": 45,
+    "certified_min_pair_chord_lower_bound": "1/4",
+    "diagnostic_min_rectangular_chord_bound": 0.2648307629291516,
+    "approximate_root_angles": [
+      -2.11939785325346,
+      -0.4608333181735665,
+      0.595948678444756,
+      1.9842824929823963
+    ],
+    "pair_center_derivative_difference": "1445670912/538213",
+    "method": "Exact rational rectangle propagation; no imported candidate code"
+  },
+  "compared_candidate_artifact": "inputs/team_a_exact_seed7_snapshot.json",
+  "original_candidate_artifact": "contrib/unbounded_smaller_d_20261128/compression_rules/exact_seed7.json",
+  "candidate_artifact_sha256": "208bfd40f174b2dd78a2b89dccf12493942d04d262a0ebf728f7b49499e33d13",
+  "source_sha256": "a66559cf48ad4c54cc87af9d226ed2f84154e07e7074df64313929ee08cc9ca3",
+  "elapsed_seconds": 0.007392207975499332,
+  "scope": "Finite n=2 leading coefficient and background projection; not all-n or a microscopic CFT"
+}

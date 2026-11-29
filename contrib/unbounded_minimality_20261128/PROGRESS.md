@@ -46,6 +46,34 @@ Git or submits IAS jobs. No further user-facing chat was created.
 - Cross-team follow-up: read Team A's published d8 rules and exact d7 n=2
   seed; assigned its clock/profile, determinant and general-n controllability
   checks to our researchers. No all-n or CFT status is transferred.
+- 23:51–23:52: first substantive checkpoint committed and pushed as
+  `19335b93`; `HEAD` and `origin/main` matched, counts `0 0`. Foreign tracked
+  edits were preserved; the checkpoint fetched rather than attempting a
+  rebase over those edits. The startup clean-tree pull had already succeeded.
+- 23:52: independent d7 cross-checks succeeded: exact T via the auditor's
+  Cayley-Hamilton reconstruction, n=2 control projections, and chiral
+  four-root/all-pair certificates with conservative chord bounds >1/5 and
+  >1/4 from separate methods. These concern the leading finite symbol only.
+- Coordinator follow-up: continue to the actual general-n controls and n3
+  test. Derived the weighted tridiagonal M family and its matched-swap spin-one
+  specialization at n3; assigned complementary structural and counterexample
+  searches, with an independent audit. A control-space dimension count is
+  explicitly not treated as a root-count obstruction.
+- 23:57–23:59: Team A supplied its positive n3 point. Researchers independently
+  verified physical membership and source/gauge CAR identities; the auditor's
+  different path-four polynomial inverse and interval method certified all
+  six roots and 21 pair sums. Stopped the bounded unsuccessful probe rather
+  than treating it as an obstruction. Equal-real-carrier leading onsite
+  cancellation was independently derived by manager, researcher 2 and auditor.
+- 2026-11-29 00:03 UTC (still November 28 locally): manager reran the n3
+  certificate, exact physical/CAR reconstruction, membership/velocity check
+  and the separately audited narrow centered-root lemma. All passed. The
+  auditor also independently reproduced a conservative sufficient quadratic
+  perturbation radius of 9.613649885e-12.
+- All three workers delivered final stable files. No n4 search was launched;
+  no Team B IAS job or unattended calculation remains. The first checkpoint
+  already meets the requested audited-result objective; the final publication
+  adds the coordinator-requested n3 cross-audit and complete provenance.
 
 ## Resource state
 

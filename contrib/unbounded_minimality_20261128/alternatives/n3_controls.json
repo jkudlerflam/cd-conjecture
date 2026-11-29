@@ -1,0 +1,102 @@
+{
+  "physical_controls": {
+    "exact_profile_determinant": {
+      "rational": "7/40",
+      "sqrt5_coefficient": "1/40",
+      "decimal": 0.23090169943749472
+    },
+    "exact_control_reconstruction": true,
+    "mu": {
+      "rational": "-6851/125000",
+      "sqrt5_coefficient": "1057/250000",
+      "decimal": -0.045353904591130895
+    },
+    "eta": {
+      "rational": "1057/25000",
+      "sqrt5_coefficient": "-1057/125000",
+      "decimal": 0.023371809182261775
+    },
+    "kappaL": {
+      "real": {
+        "rational": "-206259/2200000",
+        "sqrt5_coefficient": "185237/11000000",
+        "decimal": -0.056099316004715585
+      },
+      "imag": {
+        "rational": "-1/1100000",
+        "sqrt5_coefficient": "7/5500000",
+        "decimal": 1.9368137895451874e-06
+      }
+    },
+    "kappaR": {
+      "real": {
+        "rational": "87363/1100000",
+        "sqrt5_coefficient": "-48937/2750000",
+        "decimal": 0.039629469594579206
+      },
+      "imag": {
+        "rational": "1/110000",
+        "sqrt5_coefficient": "-1/1375000",
+        "decimal": 7.4646778345456075e-06
+      }
+    },
+    "tau_prefactor": {
+      "rational": "3/40",
+      "sqrt5_coefficient": "-1/40",
+      "decimal": 0.01909830056250525
+    },
+    "tau": "lambda^2*g^2*(3-sqrt(5))/40",
+    "largest_to_smallest_background_Hermitian_coefficient_ratio": 28964.744214201983,
+    "full_microscopic_ratio": "Not a fixed number until lambda, g, nu, Delta are chosen",
+    "matched_swaps_suffice": false
+  },
+  "literal_gauge": {
+    "payload_lengths": [
+      1,
+      6
+    ],
+    "exact_walk_gauge_checks": 1284,
+    "exact_conversion_gauge_checks": 642,
+    "exact_two_cell_source_gauge_checks": 5460,
+    "gauged_source": "|BA> tensor I - |AB> tensor P_L"
+  },
+  "leading_coefficient": {
+    "payload_length": 3,
+    "carrier_vertices": 4,
+    "scalar_product_matrix_dimension": 16,
+    "real_symmetric_onsite_kernels_exact": true,
+    "full_one_cell_Fock_dimension": 8,
+    "exact_same_cell_CAR_cancellation": true,
+    "scalar_left_trace": "234727397/19166400000",
+    "scalar_right_trace": "990453797/19166400000",
+    "full_two_cell_Fock_dimension": 64,
+    "exact_source_parity_cross_hopping_check": true,
+    "exact_T": [
+      [
+        "-29114923/28749600000",
+        "-9838709/9583200000",
+        "-5117509/9583200000"
+      ],
+      [
+        "-53812309/9583200000",
+        "-69800369/14374800000",
+        "-32305769/14374800000"
+      ],
+      [
+        "-205185509/9583200000",
+        "-187880969/14374800000",
+        "-69800369/14374800000"
+      ]
+    ]
+  },
+  "input_snapshot": "inputs/team_a_n3_snapshot.json",
+  "original_candidate_source": "contrib/unbounded_smaller_d_20261128/candidate_checks/exact_seed7_n3.json",
+  "candidate_snapshot_sha256": "3c550433d31aa221804134f0fc160826972e6394dfef47285e5c18f2543558cc",
+  "source_sha256": {
+    "n3_controls.py": "d976d29d1fe9829187cc8204024a1067af913be28c58ee6b02423dd23eb6acd4",
+    "checks.py": "c360e4f6257f95bc225156ed8d9164d6cac11cd9abee9d3e686cf2ba8f55f35d",
+    "seven_state_checks.py": "a66559cf48ad4c54cc87af9d226ed2f84154e07e7074df64313929ee08cc9ca3"
+  },
+  "elapsed_seconds": 0.03243699995800853,
+  "scope": "Exact leading coefficient and physical-control map; no all-n band, thermodynamic matching or CFT claim"
+}

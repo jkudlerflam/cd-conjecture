@@ -36,17 +36,29 @@ Two complementary researchers and a separate auditor independently derived
 the decisive claims and communicated counterexamples to one another.
 [PROGRESS.md](PROGRESS.md) records actual identifiers and settings;
 [CLAIMS.md](CLAIMS.md) records exact scope and audit status. No universal
-d>=9 claim follows. Team A's new finite two-flavour d7 seed is under a
-separate cross-audit; a successful finite seed is not an arbitrary-n family.
+d>=9 claim follows. A separate cross-audit now independently certifies
+Team A's **n=2 and n=3 leading symbols at physical d=7**, including all
+unordered pair-sum separations. At n=3 independent complex LL/RR swaps
+are essential for the supplied point. The exact general-n projected-control
+family and the formal leading onsite cancellation have also been proved.
+See [n3 audit](audit/TEAM_A_N3_AUDIT.md) and
+[the physical control limits](restricted/TEAM_A_CONTROLS.md).
+
+These are two finite leading-band members. Neither identifies a microscopic
+CFT or proves arbitrary n. The n3 point has small velocities and weak
+real/imaginary coefficient spread about 2.90e4; its seven-state count is
+therefore reported separately from simplicity and robustness. A bounded
+scan that missed this point is retained as a documented failed route.
 
 Workers own `restricted/`, `alternatives/`, and `audit/` respectively. The manager
 owns the files at this directory's top level, handles all Git synchronization,
 and would handle any IAS submission. No substantial numerical job is planned
 until an analytic or small exact check establishes a need.
 
-The exact-arithmetic checks in [RUNS.md](RUNS.md) take milliseconds, use only
-Python's standard library, and have no many-body size extrapolation. The
-manager reran the independent auditor's and alternate researcher's scripts.
+The exact-arithmetic checks in [RUNS.md](RUNS.md) use only Python's standard
+library and have no many-body size extrapolation. Preserved input snapshots
+and hashes make the peer audits reproducible. The manager reran the relevant
+independent implementations. No Team B IAS job was needed or remains active.
 
 [INTERFACE.md](INTERFACE.md) supplies compact results and requests to other teams.
 [SHARED_SUMMARY.md](SHARED_SUMMARY.md) is the coordinator's integration input.

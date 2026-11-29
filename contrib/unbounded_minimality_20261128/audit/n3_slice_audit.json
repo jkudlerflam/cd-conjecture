@@ -1,0 +1,63 @@
+{
+  "status": "independent exact audit passed",
+  "source": "/Users/pace/Documents/GitHub/cd-conjecture/contrib/unbounded_minimality_20261128/restricted/TEAM_A_n3_slice.py",
+  "source_sha256": "554a1f1f19aeb9ed40447b01e9e9d48bd14e038f9e8428c65dd9d05d17fd2319",
+  "unisolvent_control_grid_size": 64,
+  "reduced_identity_grid_size": 16,
+  "uniform_interval_checks": [
+    {
+      "r_box": [
+        "-1017/1000",
+        "-203/200"
+      ],
+      "Q_lower": "1321006099050804711288571700891059602972551/4661384458797743182305294402725261400000000000",
+      "signs_at_s_zero_one": [
+        [
+          -1,
+          1
+        ],
+        [
+          -1,
+          1
+        ]
+      ]
+    },
+    {
+      "r_box": [
+        "1/100",
+        "11/1000"
+      ],
+      "Q_lower": "6628403343518928746360461269569189873310571/569724767186390833392869315888643060000000000",
+      "signs_at_s_zero_one": [
+        [
+          1,
+          -1
+        ],
+        [
+          1,
+          -1
+        ]
+      ]
+    },
+    {
+      "r_box": [
+        "1211/1000",
+        "1213/1000"
+      ],
+      "Q_lower": "54689011233995575032545645926339705593127981/51275229046775175005358238429977875400000000000",
+      "signs_at_s_zero_one": [
+        [
+          -1,
+          1
+        ],
+        [
+          -1,
+          1
+        ]
+      ]
+    }
+  ],
+  "z_zero_forced_rho_squared": "5618140480695889783023161957806688736850242325734277063938651104/10939218012504645175418974238312335158322707298100010799113101",
+  "scope": "Real matched-swap n3 family, prescribed cosine root triple {-rho,0,rho}, 0<=rho<=1 only; not all real matched controls or independent complex swaps",
+  "elapsed_seconds": 0.037136832950636744
+}

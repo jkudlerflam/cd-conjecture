@@ -1,0 +1,94 @@
+{
+  "status": "all independent exact assertions passed",
+  "microscopic_dimension_claim": 7,
+  "payload_flavours_checked": 2,
+  "scope": "scalar leading coefficient, physical first-order control projections, finite band nonresonance; not full microscopic IR",
+  "source": "contrib/unbounded_minimality_20261128/audit/inputs/team_a_seed7_20261128.json",
+  "source_sha256": "208bfd40f174b2dd78a2b89dccf12493942d04d262a0ebf728f7b49499e33d13",
+  "original_peer_source": "contrib/unbounded_smaller_d_20261128/compression_rules/exact_seed7.json",
+  "original_peer_sha256": "208bfd40f174b2dd78a2b89dccf12493942d04d262a0ebf728f7b49499e33d13",
+  "live_peer_comparison_requested": false,
+  "resolvent_method": "Cayley-Hamilton polynomial, no inversion or imported candidate implementation",
+  "minimal_polynomial_ascending": [
+    -448,
+    816,
+    -520,
+    150,
+    -20,
+    1
+  ],
+  "T": [
+    [
+      "-4071/1404928",
+      "-1367/702464"
+    ],
+    [
+      "-12343/702464",
+      "-9/1024"
+    ]
+  ],
+  "T_matches_team_a_exactly": true,
+  "physical_control_profiles": {
+    "left_number_profile": [
+      "3/4",
+      "1/4"
+    ],
+    "same_complex_swap_profile": "1/2",
+    "imaginary_microscopic_to_logical_factor": "1/2",
+    "real_controls": "mu I+eta diag(3/4,1/4)+(Re kappa/2) sigma_x",
+    "imaginary_control": "upper offdiagonal +Im(kappa)/2 times i"
+  },
+  "chiral_band_certificate": {
+    "det_s": "-4302981/61681958912",
+    "det_t": "-538213/61681958912",
+    "antisymmetric_coefficient": "1/128",
+    "quartic_descending": [
+      "-8411998333/242020800000000",
+      "-1/160000",
+      "664221140227/6776582400000000",
+      "-1/160000",
+      "-92640891023/13553164800000000"
+    ],
+    "independent_tangent_boxes": [
+      [
+        "-50191654223319059/28147497671065600",
+        "-25095827111659529/14073748835532800"
+      ],
+      [
+        "-6602921825455929/28147497671065600",
+        "-825365228181991/3518437208883200"
+      ],
+      [
+        "8644607198068661/28147497671065600",
+        "4322303599034331/14073748835532800"
+      ],
+      [
+        "43088537818895877/28147497671065600",
+        "21544268909447939/14073748835532800"
+      ]
+    ],
+    "root_angles_decimal": [
+      -2.119397853253471,
+      -0.4608333181736694,
+      0.595948678444747,
+      1.9842824929823937
+    ],
+    "all_four_roots_simple_exact": true,
+    "all_10_pair_products_distinct_exact": true,
+    "comparisons": 45,
+    "chord_lower_bound": "378458045147030645616986209032393489522131244781282017822087578408177807346165831521639631923417622288651441035775318582886400/1859329295243617772304793140615274414282864567152608666600242955652819306706024719854252460160756467594302316223972085589025289",
+    "chord_lower_bound_decimal": 0.2035454645474423,
+    "simple_rational_chord_lower_bound": "1/5",
+    "closest_pair_boxes": [
+      [
+        0,
+        1
+      ],
+      [
+        3,
+        3
+      ]
+    ]
+  },
+  "elapsed_seconds": 0.0035272910026833415
+}

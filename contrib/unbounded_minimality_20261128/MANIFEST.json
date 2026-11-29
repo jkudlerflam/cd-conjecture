@@ -1,0 +1,170 @@
+{
+  "scope": "Team B final checkpoint source and small computational outputs; metadata only, no IAS jobs",
+  "created_utc": "2026-11-29T00:05:21+00:00",
+  "python_compilation_checks": [
+    "alternatives/checks.py",
+    "alternatives/n3_controls.py",
+    "alternatives/n3_probe.py",
+    "alternatives/seven_state_checks.py",
+    "audit/exact_checks.py",
+    "audit/n3_exact.py",
+    "audit/n3_slice_audit.py",
+    "audit/team_a_exact.py",
+    "restricted/TEAM_A_controls.py",
+    "restricted/TEAM_A_n3_membership.py",
+    "restricted/TEAM_A_n3_slice.py",
+    "restricted/checks.py"
+  ],
+  "files": [
+    {
+      "path": "alternatives/checks.json",
+      "bytes": 2072,
+      "sha256": "7c2cda3306af682d3d2b99743c7c07bfd57bfa071d836beaeeac1ce7e6fd1d04"
+    },
+    {
+      "path": "alternatives/checks.py",
+      "bytes": 7522,
+      "sha256": "c360e4f6257f95bc225156ed8d9164d6cac11cd9abee9d3e686cf2ba8f55f35d"
+    },
+    {
+      "path": "alternatives/inputs/team_a_exact_seed7_snapshot.json",
+      "bytes": 3017,
+      "sha256": "208bfd40f174b2dd78a2b89dccf12493942d04d262a0ebf728f7b49499e33d13"
+    },
+    {
+      "path": "alternatives/inputs/team_a_n3_snapshot.json",
+      "bytes": 5853,
+      "sha256": "3c550433d31aa221804134f0fc160826972e6394dfef47285e5c18f2543558cc"
+    },
+    {
+      "path": "alternatives/n3_controls.json",
+      "bytes": 3287,
+      "sha256": "2419c84aecfe30fcc6a590c2f91bd2767fb74e4884341654613f40bcb57a9d80"
+    },
+    {
+      "path": "alternatives/n3_controls.py",
+      "bytes": 9096,
+      "sha256": "d976d29d1fe9829187cc8204024a1067af913be28c58ee6b02423dd23eb6acd4"
+    },
+    {
+      "path": "alternatives/n3_probe.json",
+      "bytes": 1315,
+      "sha256": "4b4482b583e63963e3baece79eef58b231e6778193b0f36f0a4c83b49f517dad"
+    },
+    {
+      "path": "alternatives/n3_probe.py",
+      "bytes": 3483,
+      "sha256": "2eff946e013e4ae6e69d09d8b2edde389da7520905c6243037c5ef30651b6a81"
+    },
+    {
+      "path": "alternatives/seven_state_checks.json",
+      "bytes": 2803,
+      "sha256": "90c4fc5013cec7e6a7f5175142e4e732f166662d764c59c6f2ed96b8299b9428"
+    },
+    {
+      "path": "alternatives/seven_state_checks.py",
+      "bytes": 10910,
+      "sha256": "a66559cf48ad4c54cc87af9d226ed2f84154e07e7074df64313929ee08cc9ca3"
+    },
+    {
+      "path": "audit/checks.json",
+      "bytes": 4357,
+      "sha256": "2d177ecca0817a7a58b1e528018d6b298f3d6f980a72caf0a4a6b27f1b214f76"
+    },
+    {
+      "path": "audit/exact_checks.py",
+      "bytes": 7949,
+      "sha256": "57ff2145191f398ebc7f60cb7d490a4f51d4e4c03243f900a0f9bf4f165723e8"
+    },
+    {
+      "path": "audit/inputs/team_a_seed7_20261128.json",
+      "bytes": 3017,
+      "sha256": "208bfd40f174b2dd78a2b89dccf12493942d04d262a0ebf728f7b49499e33d13"
+    },
+    {
+      "path": "audit/inputs/team_a_seed7_n3_20261128.json",
+      "bytes": 5853,
+      "sha256": "3c550433d31aa221804134f0fc160826972e6394dfef47285e5c18f2543558cc"
+    },
+    {
+      "path": "audit/n3_candidate_audit.json",
+      "bytes": 4528,
+      "sha256": "a5cc216fb1daa3b58501f737fbd24fd2afbf81c8878902425ac21421fe70bd4c"
+    },
+    {
+      "path": "audit/n3_exact.json",
+      "bytes": 718,
+      "sha256": "8a77df21d7e1b643eb5a4adf38ed2e95d51de908b4bd189673298e051a0330af"
+    },
+    {
+      "path": "audit/n3_exact.py",
+      "bytes": 10641,
+      "sha256": "3b98adfd56d945dfd8e4b9b49d42e47fe243a84131585f09f0af43c12f578416"
+    },
+    {
+      "path": "audit/n3_robustness.json",
+      "bytes": 847,
+      "sha256": "5491c902169b61cb8a615a7233ae260f30b434c93ab895628d8ef39f37c723dd"
+    },
+    {
+      "path": "audit/n3_slice_audit.json",
+      "bytes": 1702,
+      "sha256": "99501441a6f3aa47e0624e33851182c631219beee46ba269e3e2dbaeb17efdfc"
+    },
+    {
+      "path": "audit/n3_slice_audit.py",
+      "bytes": 4059,
+      "sha256": "ddd3241c7c7c8e87fc043c2bf76637bdc44feb018edf34e4e5ca5eac2f8dbe96"
+    },
+    {
+      "path": "audit/team_a_exact.json",
+      "bytes": 2968,
+      "sha256": "dd2aa2e6694483214ec2e6d11e9cb0a69b0f429c67233a7a4db6449a2cbcdc1c"
+    },
+    {
+      "path": "audit/team_a_exact.py",
+      "bytes": 9284,
+      "sha256": "22590364e5e1c8d21c0dc6d197e9d4d3121a865ae63f7c6eea8d8df0adf7b939"
+    },
+    {
+      "path": "restricted/TEAM_A_controls.json",
+      "bytes": 4693,
+      "sha256": "56c32f7eba3a9f1ad6438cf8bab5d1a10befe9294e4a3350afd734572657fe19"
+    },
+    {
+      "path": "restricted/TEAM_A_controls.py",
+      "bytes": 4963,
+      "sha256": "e959687a6e2e43e729e909e7887e3ca5ac7c268667e7d9a365a72b24520627f6"
+    },
+    {
+      "path": "restricted/TEAM_A_n3_membership.json",
+      "bytes": 4062,
+      "sha256": "ebf83fe6fbb33b84ca483eddd3d4eca097eb3b359c15f1bcfaa49410a22e7cdf"
+    },
+    {
+      "path": "restricted/TEAM_A_n3_membership.py",
+      "bytes": 7213,
+      "sha256": "9e085a0e7eb4b72f16dbd0d58560fb99a28d6af0bf6d37f1566713505887a1a5"
+    },
+    {
+      "path": "restricted/TEAM_A_n3_slice.json",
+      "bytes": 3238,
+      "sha256": "7e17fd4cf54793ecb88625d88605c5c64226c62cb058ba6eb771d06a6811070c"
+    },
+    {
+      "path": "restricted/TEAM_A_n3_slice.py",
+      "bytes": 6195,
+      "sha256": "554a1f1f19aeb9ed40447b01e9e9d48bd14e038f9e8428c65dd9d05d17fd2319"
+    },
+    {
+      "path": "restricted/checks.json",
+      "bytes": 5053,
+      "sha256": "c9741d4776d6118febeb88f90ef813af95b172bf82cd087093620dc6ea92edc9"
+    },
+    {
+      "path": "restricted/checks.py",
+      "bytes": 5805,
+      "sha256": "dc28f744b9a75611677cb941ccb170c55d02c131328891ee9cdc278423a2e695"
+    }
+  ]
+}
