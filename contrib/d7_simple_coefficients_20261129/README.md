@@ -21,7 +21,7 @@ $w_0=1/4$ at two flavours and $(5-\sqrt5)/20$ at three.
 
 ### Three independently certified choices
 
-| Choice | Physical parameters | Weak real spread | Weak modulus spread | Minimum $|v|/\tau$ | Minimum pair chord |
+| Choice | Physical parameters | Weak real spread | Weak modulus spread | Minimum $\lvert v\rvert/\tau$ | Minimum pair chord |
 |---|---|---:|---:|---:|---:|
 | Tied swaps, $n=3$ | $\nu=1,\ \Delta=4/27,\ U=P/24929$. Fields $(-47,84)U$, swaps $(-60,98)(1-i)U$ | $98/47=2.0851$ | $98\sqrt2/47=2.9488$ | $>2.86569\,10^{-5}$ | $>.04634713$ |
 | Zero fields, $n=3$ | $\nu=1,\ \Delta=1/16,\ U=P/230$. Swaps $(1/1000+3i,-5i)U$ | $5000$ | $1.6667$ | $>1.52738\,10^{-4}$ | $>.05061181$ |
@@ -78,16 +78,48 @@ energy units. The ratio is a local comparison.
 | Small integers, $\Delta=6/31$ | 0 | 6 | 6 | 6 | 0.01665 |
 | Balanced, $\Delta=1/4$ | 0 | 6 | 6 | 6 | 0.01507 |
 
-The roots at $g=1/32$ show why the finite selector witness alone does
-not certify the leading Fermi points. At fixed $\lambda=1/128$, changing
+All twenty finite-conversion counts in the table now have **rigorous
+certificates**. A separately assembled physical-word solve bounds its
+error by a positive quadratic form in the residual. Rational sign,
+derivative and eigenvalue-gap tests then control the true Bloch
+determinant. In particular, the tied member has six simple roots at
+$g=1/512$, pair chord $>.04168401$, and a numerical minimum slope
+$1.69494\,10^{-5}\tau$. It retains six and a pair chord $>.014$
+when $\Delta$, $g$ and every physical weak quadrature vary simultaneously
+by $7.0\,10^{-13}$, $1.4\,10^{-11}$ and $3.4\,10^{-9}\tau_0$,
+respectively. All four three-flavour members have a certified absence of
+quadratic crossings at $g=1/32$, where the nonzero-port selector still
+has a positive margin. [Exact finite certificates](audit/finite_certificates.json)
+and [physical perturbation bounds](constraints/CONTINUATION.md)
+
+At fixed $\lambda=1/128$, changing
 $g$ from $1/32$ to $1/512$ multiplies the tied full coefficient ratio
-by 256. The first grid point with six tied crossings still has a local
+by 256, to $2.616\,10^{12}$. The first grid point with six tied crossings still has a local
 nonquadratic/slow-slope ratio of 1.1323. Independent signed-word Schur
 complements reproduce all 20 crossing counts. This calculation concerns
 the coefficient of $\lambda^2$ in the selected sector. The many-body
 thermodynamic matching, interacting infrared theory and an unbounded
 sequence at fixed $d$ remain open. [IAS data](data/finite_conversion.json)
 and [independent finite-conversion audit](audit/finite_check.json)
+
+For a direct simplicity comparison, evaluate each three-flavour point at
+the **largest tested conversion with six certified quadratic crossings**,
+fixing $\lambda=1/128$. The full weak-to-walk hierarchy depends on this
+choice. The table uses the minimal-range physical basis described above.
+
+| Member | $g$ | Full real spread | Full complex-modulus spread | Local interaction / leading slow slope |
+|---|---:|---:|---:|---:|
+| Small integers, $\Delta=6/31$ | $1/128$ | $4.430\,10^{11}$ | $4.430\,10^{11}$ | 4.266 |
+| Balanced, $\Delta=1/4$ | $1/128$ | $4.658\,10^{11}$ | $4.658\,10^{11}$ | 3.859 |
+| Tied swaps, $\Delta=4/27$ | $1/512$ | $2.616\,10^{12}$ | $2.616\,10^{12}$ | 1.132 |
+| Zero fields, $\Delta=1/16$ | $1/2048$ | $1.679\,10^{16}$ | $5.598\,10^{12}$ | 0.944 |
+
+The two field-free swaps also illustrate a constraint on simplicity.
+With both fields zero at $\Delta=1/16$, if solely the LL swap has a
+nonzero real part, any six-root point requires real-quadrature spread
+above 325 in the original real-walk basis. If the sole real part is on
+RR, the bound is 225. This holds for arbitrary magnitudes of both
+imaginary swaps. [Independent exact coefficient proof](audit/sparse_necessary.json)
 
 ### Transfer to four flavours
 

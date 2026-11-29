@@ -183,7 +183,46 @@ records the result. Different slopes of the two imaginary swaps,
 untied real parts, extra fields, or different masses are outside this
 two-real-dimensional obstruction.
 
+### Necessary weak hierarchy for the sparse three-flavour pattern
+
+Keep $n=3,\Delta=1/16$, zero fields, and exactly one nonzero real
+swap quadrature in the original real-walk basis. Allow *both*
+imaginary quadratures to vary independently. Six unit roots force
+the weak real-quadrature ratio above **325** if the real part is
+on LL and above **225** if it is on RR. The search researcher supplied
+the coefficient inequality. The auditor rebuilt it from physical
+signed-word hopping and multilinear row determinants.
+[Independent calculation](sparse_necessary.py) and [bounds](sparse_necessary.json).
+
+For normalized $\det[T+sM+s^2T^T]/\det T$, six unit roots imply
+absolute bounds 6, 15 and 20 on the first three coefficients.
+Write $x$ for the one real part and $p,q$ for the two imaginary
+parts in $\tau$ units. The real part of the first coefficient
+bounds $|x|$, as does the third coefficient. The latter is
+real-linear in $x$, because the zero-diagonal three-site tridiagonal
+$M$ has determinant zero, and the other middle terms are linear in
+$M$ with real symmetric coefficient. The imaginary part of the first
+coefficient gives $q=r p+e$ with $|e|$ bounded explicitly.
+Substitution into the real second coefficient gives a constant and
+four terms proportional to $x^2,p^2,pe,e^2$. If $|p|\le127/200$,
+the exact row coefficients and the previous bounds force that second
+coefficient above 15 in both cases. Therefore $|p|>127/200$ and the
+lower bound on $|q|/|x|$ gives the stated ratios. The two field-free
+swaps have a distinct basis-choice tradeoff under a nonuniform
+charge twist, discussed below.
+
 ## Finite conversion check
+
+**[Proved finite algebra.]** The following crossing counts are certified
+at all twenty points for the **quadratic part** of the two-cell port
+coefficient, exact in $g$ and at order $\lambda^2$. Every surviving
+crossing is simple and all its unordered pair sums are distinct. For
+the tied point at $g=1/512$ the minimum pair chord exceeds .04168401.
+For the small-integer and balanced points at $g=1/128$ the chords
+exceed .06071276 and .02096243 respectively. The field-free point at
+$g=1/2048$ has chord above .02818616. Each of the four three-flavour
+points has a strictly nonvanishing determinant for every momentum at
+$g=1/32$. [Exact finite-conversion certificates](finite_certificates.json).
 
 The manager's IAS calculation keeps the conversion strength $g$
 exact at order $\lambda^2$. The two-cell active matrix $A+gC$
@@ -234,12 +273,81 @@ agree with the exact audit within $3.05\times10^{-15}$.
 | Six balanced quadratures $n=3$ | 0 | 6 | 6 | 6 |
 | Single swap $n=2$ | 4 | 4 | 4 | 4 |
 
-The table counts numerical zero-energy crossings of the one-particle
-coefficient of an interacting operator. The actual finite-conversion
-operator has higher-degree fermion terms. The IAS full-Fock local
-interaction norms and leading lift residuals are retained in the
-check file. This audit independently computes the vacuum and
-one-particle portions.
+The actual finite-conversion operator has higher-degree fermion terms.
+The IAS full-Fock local interaction norms and leading lift residuals
+are retained in the check file. This audit independently computes and
+certifies the vacuum and one-particle portions.
+
+### Exact a posteriori enclosure
+
+[finite_certificate.py](finite_certificate.py) builds the charge-zero
+and charge-two physical words. Let $A_g=A+gC$ and now take
+$Y=C R_0 S_e$ with the bare endpoint port. In units $\tau$, after
+removing the order-$g^0$ scalar, the relevant operator in each
+charge sector is exactly $-Y^T A_g^{-1}Y$. The signed-word green
+function gives $Y$ in the real quadratic field. The sparse solver
+proposes columns $Z$, rounded to integers times $2^{-48}$. Set
+$R=Y-A_gZ$. Direct expansion gives
+
+```
+−Yᵀ Ag^(-1) Y = −Yᵀ Z − Zᵀ R − Rᵀ Ag^(-1) R.
+```
+
+The first two terms are computed exactly. If the residual has $d$
+rows and $c$ columns, the last term lies in $[-\eta I,0]$ with
+$\eta=dc\,\max_{i,j}|R_{ij}|^2/[2(\Delta-|g|)]$. Its lower bound
+uses the microscopic gap of the full charged pair. The code evaluates
+every residual entry in the quadratic field and takes rational
+enclosures. Subtracting the vacuum scalar from the single-payload
+block gives an error of norm at most $\max(\eta_0,\eta_1)$
+because both errors are negative semidefinite. The map
+$V(k)=[I,e^{ik}I]^T$ from one cell to the pair obeys
+$\|V(k)\|^2=2$. Consequently the Bloch matrix is enclosed in norm
+uniformly by $2\max(\eta_0,\eta_1)$, below $9\times10^{-24}$ in $\tau$
+units for every case. No interval guarantee for the sparse solver
+itself is needed.
+
+For a full $2n$ crossings, rational sign brackets of the variational
+matrix exhaust the maximum degree. Their endpoint gaps exceed the
+error bound, so the true matrix has all the same bracket signs. For
+partial or zero counts the two Cayley charts $|t|\le1$ at phases
+$z(t)$ and $-z(t)$ cover the circle. If the matrix error is $e$ and
+the variational Bloch norm is bounded by $B$, the determinant error
+is at most $d=(B+e)^n-B^n$. The numerator error on a chart is at
+most $2^n d$. The difference of determinants is a trigonometric
+polynomial of degree at most $n$, each of whose Fourier coefficients
+is bounded by $d$. Its $k$ derivative has norm at most $n(n+1)d$.
+The chain rule therefore bounds the chart numerator derivative error
+by $2^n n(n+2)d$. Interval Horner arithmetic on a subdivision of
+both charts excludes zero or proves strict monotonicity with certified
+endpoint signs on each piece. This counts all the actual roots,
+including the two intermediate nonextremal cases.
+
+The output provides additional broad sign-change brackets, a rational
+floor for the **actual** endpoint spectral gap after the matrix error,
+and a pair-chord floor for every point with crossings. For full
+$2n$ cases a further uniform Bloch perturbation below that endpoint
+floor preserves the crossing and separation statements within the
+nearest-neighbour quadratic family. For partial counts it preserves
+at least those bracketed crossings, while excluding additional roots
+requires the complement and derivative estimates as well.
+
+The independent source review also checks the manager's joint
+finite-conversion box. Differentiating $F=-Y^T A_g^{-1}Y$
+uses $\|Y\|\le\sqrt2/d$ and $\|\partial_\Delta Y\|\le\sqrt2/d^2$
+when $\Delta\ge d>h\ge|g|$. The vacuum subtraction and Bloch
+embedding cost at most four. On the definite species-parity source,
+$D=R_0^{1/2} C R_0^{1/2}$ enters the resolvent through
+$(I-g^2 D^2)^{-1}$. These inequalities give both derivative rates
+in the manager's calculation. The normalized weak coefficients
+vary also through $(g_0/g)^2$ at fixed absolute physical amplitudes.
+For the tied point at $g_0=1/512$, changing $\Delta$ by at most
+$7\times10^{-13}$, $g$ by at most $1.4\times10^{-11}$ and all
+six physical weak entries independently by at most
+$3.4\times10^{-9}\tau_0$ keeps the full six-root count and pair
+chord above .014. The total normalized symbol motion is below
+$8.16\times10^{-8}$ against the certified endpoint gap
+$1.1\times10^{-7}$. [Finite-conversion boxes](../constraints/finite_boxes.json).
 
 ## Phases, physical scale and scope
 
@@ -267,9 +375,15 @@ relative swap phase or the small full-bond scale $P\ll1$.
 
 The zero-port selection proof assumes $\Delta>|g|$, the correct
 cell-length plateau, and a weak background below the density margin.
-The present band and mass boxes do not establish ground-sector
-selection at nonzero port, an all-orders microscopic match, dressed
-Fermi slopes, or a compact unitary CFT. They concern finite members.
+The coordinator's separate nonzero-port comparison selects the
+target cell pattern on compatible finite rings when its explicit
+margin is positive. The physical researcher evaluated the
+interior-plateau margin for the rational chemical potentials used
+here. Both results apply to the original seven states with $K=0$.
+An all-orders interacting microscopic match, dressed Fermi slopes
+and a compact unitary CFT remain open. These certificates concern
+finite members. [Nonzero-port comparison](../../d7_campaign_20261129/NONZERO_PORT.md)
+and [rational plateau budgets](../physical/README.md).
 
 ## Reproduction
 
@@ -278,6 +392,7 @@ Run these commands from the audit directory using the Python standard library.
 ```sh
 python3 certify.py candidates.json --output roots.json
 python3 obstruction_n4.py
+python3 sparse_necessary.py
 ```
 
 The five seed certificates together took 4.97 seconds and the independent
@@ -291,3 +406,9 @@ the manager's IAS JSON. Run
 `python3 check_finite.py <finite_conversion.json> --output finite_check.json`
 from this directory. The separate charge-sector calculation took 0.17
 seconds with one BLAS thread.
+
+Run `python3 finite_certificate.py` independently to regenerate all twenty
+exact finite-$g$ certificates from the local physical definitions. It
+requires NumPy and SciPy as proposal generators. The mathematical
+checks use standard-library rationals and quadratic-field arithmetic.
+The full twenty-point run took 6.87 seconds with one BLAS thread.

@@ -68,6 +68,9 @@ def inspect(run):
                 assert abs(value['min_abs_slope_tau']-r['minimum_abs_slope_tau_lower']) < 1e-12
         else:
             assert output.name=='collinear_n3.json'
+            assert raw['gap_count'] == 2061 and raw['maximum_integer'] == 48
+            assert raw['counts'] == {'shapes':3942000,'vieta_candidates':8578,'six_changes':0}
+            assert raw['best'] == {}
         result['search_counts'] = raw['counts']
     return result
 

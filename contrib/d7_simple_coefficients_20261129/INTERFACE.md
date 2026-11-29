@@ -29,7 +29,11 @@ simple roots and pair chord $>.015$. [Certificate](audit/roots.json)
   lose all six at $1/32$ and recover them at $1/2048$. At the latter
   point the tied local nonquadratic norm is 0.07076 times its
   smallest leading slope. The finite-ring sector bound still holds
-  at $1/32$. [Full data](data/finite_conversion.json)
+  at $1/32$. All twenty root counts are certified by exact residual
+  and interval inequalities. For the tied member the finite-$g$ pair
+  chord exceeds .04168401 at $1/512$ and .05160188 at $1/2048$.
+  [Finite certificates](audit/finite_certificates.json) and
+  [physical perturbation boxes](constraints/CONTINUATION.md)
 * **Larger-cell screen.** Eight unit roots require
   $|\mathrm{tr}(T^{-1}M)|\le8$ and $|a_6|\le28$ in the monic Bloch
   determinant. With zero fields, $\kappa_L=x+3iy,\kappa_R=-5iy$,

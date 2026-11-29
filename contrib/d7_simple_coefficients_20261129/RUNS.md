@@ -30,7 +30,10 @@ Fock space. This avoids subtracting nearly equal leading energies to
 infer the first omitted coefficient. A direct unsimplified solve checks
 the identity. The auditor independently eliminated the AA/BB block in
 the zero- and one-payload physical sectors and recovered all twenty
-quadratic root counts. [Independent result](audit/finite_check.json)
+quadratic root counts. An exact rational residual bound followed by
+interval polynomial tests certifies each count. The nonquadratic
+local norms remain numerical. [Independent numerical result](audit/finite_check.json)
+and [exact finite-conversion proof](audit/finite_certificates.json)
 
 To reproduce, submit a fresh run with the appropriate recipe
 (`search/integer.job.json`, `finite.job.json` or `search/collinear.job.json`).

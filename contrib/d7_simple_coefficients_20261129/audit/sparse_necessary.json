@@ -1,0 +1,27 @@
+{
+  "n": 3,
+  "delta": "1/16",
+  "fields_zero": true,
+  "one_real_swap_quadrature": true,
+  "independent_imaginary_swaps": true,
+  "rows": [
+    {
+      "real_swap": "LL",
+      "abs_real_upper": 0.0031533092262339907,
+      "abs_Im_kL_strictly_above": "127/200",
+      "abs_Im_kR_lower": 1.0363344171775812,
+      "weak_quadrature_spread_floor": 325,
+      "sharper_spread_floor": 328.6497906883935,
+      "normalized_real_a4_lower_if_abs_Im_kL_at_most_127_over_200": 15.076906939325717
+    },
+    {
+      "real_swap": "RR",
+      "abs_real_upper": 0.004558280017794846,
+      "abs_Im_kL_strictly_above": "127/200",
+      "abs_Im_kR_lower": 1.0363344171775812,
+      "weak_quadrature_spread_floor": 225,
+      "sharper_spread_floor": 227.35207427623712,
+      "normalized_real_a4_lower_if_abs_Im_kL_at_most_127_over_200": 15.101191228109958
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "tied_n3": [
+    {
+      "g": "1/512",
+      "delta_halfwidth_walk": "7/10000000000000",
+      "g_halfwidth_walk": "7/500000000000",
+      "six_weak_halfwidth_nominal_tau": "17/5000000000",
+      "nominal_endpoint_gap_lower_tau": "11/100000000",
+      "symbol_motion_upper_tau": 8.157339152814794e-08,
+      "pair_chord_lower": "7/500"
+    },
+    {
+      "g": "1/2048",
+      "delta_halfwidth_walk": "3/2000000000000",
+      "g_halfwidth_walk": "23/2500000000000",
+      "six_weak_halfwidth_nominal_tau": "71/10000000000",
+      "nominal_endpoint_gap_lower_tau": "23/100000000",
+      "symbol_motion_upper_tau": 1.7151144429152593e-07,
+      "pair_chord_lower": "2/125"
+    }
+  ],
+  "field_free_n3": [
+    {
+      "g": "1/2048",
+      "delta_halfwidth_walk": "3/25000000000000",
+      "g_halfwidth_walk": "7/1000000000000",
+      "six_weak_halfwidth_nominal_tau": "19/1000000000",
+      "nominal_endpoint_gap_lower_tau": "61/100000000",
+      "symbol_motion_upper_tau": 4.490225334341457e-07,
+      "pair_chord_lower": "19/2000"
+    }
+  ],
+  "small_integers_n3": [
+    {
+      "g": "1/128",
+      "delta_halfwidth_walk": "1/200000000000",
+      "g_halfwidth_walk": "11/100000000000",
+      "six_weak_halfwidth_nominal_tau": "87/10000000000",
+      "nominal_endpoint_gap_lower_tau": "7/25000000",
+      "symbol_motion_upper_tau": 2.0391037757358122e-07,
+      "pair_chord_lower": "9/500"
+    },
+    {
+      "g": "1/512",
+      "delta_halfwidth_walk": "43/10000000000000",
+      "g_halfwidth_walk": "39/500000000000",
+      "six_weak_halfwidth_nominal_tau": "71/10000000000",
+      "nominal_endpoint_gap_lower_tau": "23/100000000",
+      "symbol_motion_upper_tau": 1.709078632778103e-07,
+      "pair_chord_lower": "13/1000"
+    },
+    {
+      "g": "1/2048",
+      "delta_halfwidth_walk": "59/10000000000000",
+      "g_halfwidth_walk": "3/100000000000",
+      "six_weak_halfwidth_nominal_tau": "3/312500000",
+      "nominal_endpoint_gap_lower_tau": "31/100000000",
+      "symbol_motion_upper_tau": 2.2984412082731168e-07,
+      "pair_chord_lower": "9/500"
+    }
+  ],
+  "balanced_n3": [
+    {
+      "g": "1/128",
+      "delta_halfwidth_walk": "3/1000000000000",
+      "g_halfwidth_walk": "33/500000000000",
+      "six_weak_halfwidth_nominal_tau": "19/10000000000",
+      "nominal_endpoint_gap_lower_tau": "61/1000000000",
+      "symbol_motion_upper_tau": 4.51909293400386e-08,
+      "pair_chord_lower": "9/1250"
+    },
+    {
+      "g": "1/512",
+      "delta_halfwidth_walk": "39/10000000000000",
+      "g_halfwidth_walk": "39/1000000000000",
+      "six_weak_halfwidth_nominal_tau": "23/10000000000",
+      "nominal_endpoint_gap_lower_tau": "37/500000000",
+      "symbol_motion_upper_tau": 5.531649370625083e-08,
+      "pair_chord_lower": "13/1000"
+    },
+    {
+      "g": "1/2048",
+      "delta_halfwidth_walk": "37/10000000000000",
+      "g_halfwidth_walk": "99/10000000000000",
+      "six_weak_halfwidth_nominal_tau": "11/5000000000",
+      "nominal_endpoint_gap_lower_tau": "71/1000000000",
+      "symbol_motion_upper_tau": 5.257670516108092e-08,
+      "pair_chord_lower": "13/1000"
+    }
+  ],
+  "single_rail_n2": [
+    {
+      "g": "1/32",
+      "delta_halfwidth_walk": "19/2500000000",
+      "g_halfwidth_walk": "13/200000000",
+      "six_weak_halfwidth_nominal_tau": "31/100000000",
+      "nominal_endpoint_gap_lower_tau": "1/100000",
+      "symbol_motion_upper_tau": 7.436695190567377e-06,
+      "pair_chord_lower": "19/250"
+    },
+    {
+      "g": "1/128",
+      "delta_halfwidth_walk": "11/2500000000",
+      "g_halfwidth_walk": "7/500000000",
+      "six_weak_halfwidth_nominal_tau": "1/6250000",
+      "nominal_endpoint_gap_lower_tau": "27/5000000",
+      "symbol_motion_upper_tau": 3.947616289973764e-06,
+      "pair_chord_lower": "3/50"
+    },
+    {
+      "g": "1/512",
+      "delta_halfwidth_walk": "19/5000000000",
+      "g_halfwidth_walk": "3/1000000000",
+      "six_weak_halfwidth_nominal_tau": "7/50000000",
+      "nominal_endpoint_gap_lower_tau": "9/2000000",
+      "symbol_motion_upper_tau": 3.351274711998583e-06,
+      "pair_chord_lower": "59/1000"
+    },
+    {
+      "g": "1/2048",
+      "delta_halfwidth_walk": "37/10000000000",
+      "g_halfwidth_walk": "37/50000000000",
+      "six_weak_halfwidth_nominal_tau": "13/100000000",
+      "nominal_endpoint_gap_lower_tau": "11/2500000",
+      "symbol_motion_upper_tau": 3.2192020311050934e-06,
+      "pair_chord_lower": "57/1000"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+[
+  {
+    "seed": "tied_n3",
+    "common_relative_halfwidth": "19/500000",
+    "generic_abs_g_max": "1/524288",
+    "certified_endpoint_gap_tau_floor": "21/100000000",
+    "bloch_shift_tau_at_max": 1.0195511636637214e-07,
+    "nonquadratic_two_cell_tau_upper_at_max": 3.5684290728230244e-07,
+    "common_pair_chord_floor": "3/200"
+  },
+  {
+    "seed": "small_integers_n3",
+    "common_relative_halfwidth": "39/1000000",
+    "generic_abs_g_max": "1/262144",
+    "certified_endpoint_gap_tau_floor": "31/100000000",
+    "bloch_shift_tau_at_max": 1.0715251506531586e-07,
+    "nonquadratic_two_cell_tau_upper_at_max": 3.750338027286055e-07,
+    "common_pair_chord_floor": "17/1000"
+  },
+  {
+    "seed": "field_free_n3",
+    "common_relative_halfwidth": "63/1000000",
+    "generic_abs_g_max": "1/2097152",
+    "certified_endpoint_gap_tau_floor": "3/2500000",
+    "bloch_shift_tau_at_max": 4.768371582308806e-07,
+    "nonquadratic_two_cell_tau_upper_at_max": 1.668930053808082e-06,
+    "common_pair_chord_floor": "2/125"
+  },
+  {
+    "seed": "single_rail_n2",
+    "common_relative_halfwidth": "9/25000",
+    "generic_abs_g_max": "1/4096",
+    "certified_endpoint_gap_tau_floor": "11/2500000",
+    "bloch_shift_tau_at_max": 3.814698175119919e-06,
+    "nonquadratic_two_cell_tau_upper_at_max": 9.536745437799797e-06,
+    "common_pair_chord_floor": "57/1000"
+  },
+  {
+    "seed": "balanced_n3",
+    "common_relative_halfwidth": "11/1000000",
+    "generic_abs_g_max": "1/262144",
+    "certified_endpoint_gap_tau_floor": "71/1000000000",
+    "bloch_shift_tau_at_max": 2.9802322394634206e-08,
+    "nonquadratic_two_cell_tau_upper_at_max": 1.0430812838121972e-07,
+    "common_pair_chord_floor": "13/1000"
+  }
+]

@@ -23,8 +23,15 @@ root count to 0, 4, 6, 6 as $g$ decreases through $1/32,1/128,1/512,
 1/2048$. At the last point the local nonquadratic norm is 0.07076
 times the slow leading slope. For the field-free point it is 0.9436.
 All four tested $n=3$ points have zero quadratic crossings at $g=1/32$.
-The physical sector can be selected at that witness. These tests give
-no many-body thermodynamic CFT certificate. [Finite-conversion data](data/finite_conversion.json)
+The physical sector can be selected at that witness. All twenty quadratic
+root counts are now certified by exact physical residual bounds and
+interval polynomial tests. At $g=1/512$ the tied six roots have minimum
+pair chord $>.04168401$; they persist in an independent physical
+weak/$g$/$\Delta$ box. At $\lambda=1/128$ the complete minimal-range
+spread there is $2.616\,10^{12}$. The local interactions and higher
+orders in $\lambda$ still require thermodynamic control.
+[Finite certificates](audit/finite_certificates.json) and
+[perturbation proof](constraints/CONTINUATION.md)
 
 Four-flavour reuse of the field-free, tied, balanced and small-integer
 three-flavour ratios fails the necessary elementary-symmetric coefficient
