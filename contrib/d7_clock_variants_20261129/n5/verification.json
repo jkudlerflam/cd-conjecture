@@ -1,0 +1,85 @@
+{
+  "scope": "Finite n=5 leading coefficient and physical sector selection at named inputs",
+  "python": "3.12.3",
+  "rechecked_cases": {
+    "first": {
+      "physical_input_sha256": "a42eff988e9e8a693e60f6040cd65490a800b197c5b2b73c39ad8c7c90c90104",
+      "roots": 10,
+      "pairs": 55,
+      "minimum_abs_slope_lower": 7.672519052437523e-13,
+      "pair_chord_lower": 0.0002661985806499365
+    },
+    "refine_pilot": {
+      "physical_input_sha256": "a8ca0ce56ec528acfa2300b9003c48bade3d8fb8820fbd65fd46b5d3df60fbbf",
+      "roots": 10,
+      "pairs": 55,
+      "minimum_abs_slope_lower": 1.5014275071757898e-12,
+      "pair_chord_lower": 0.0006546539396107237
+    },
+    "rounded": {
+      "physical_input_sha256": "54d86c2150c24bec0dfd6bedc2d227f0a31c659772939685030da11952bcb2f4",
+      "roots": 10,
+      "pairs": 55,
+      "minimum_abs_slope_lower": 1.6290842156178615e-11,
+      "pair_chord_lower": 0.00024271466083186438
+    },
+    "rounded12": {
+      "physical_input_sha256": "39000cee16abdff70e16832db7b44848e9ead9f9dfccbb789d6e3dde19c4a68d",
+      "roots": 10,
+      "pairs": 55,
+      "minimum_abs_slope_lower": 2.895782108518952e-13,
+      "pair_chord_lower": 0.00111745115835099
+    }
+  },
+  "matched_artifacts": {
+    "calibration": "c4fad12edd3940e3e0d5d903156e763fdcead28897958ff01d5712dc8dd12aea",
+    "audit/certificate_first.json": "d118fb6364164b77d680d7eefe125c739f4c3481e1af66aa06f6d6003f5cd208",
+    "audit/guards_first.json": "cb74f14381d4da8ef6aec4caa3bfd03845a8b2b2bcd8af697fd815e37323879e",
+    "audit/certificate_refine_pilot.json": "ad37e3210ad980b03e0189c6679418c8e4b207c2d6986ec31b9e18dda1f0887c",
+    "audit/guards_refine_pilot.json": "0a1499f519ecd5f0c4e451fbd2edbd6c6f60a7ee455d9d69805028e2dbcc5075",
+    "audit/certificate_rounded.json": "154c05f119f0bf571aee1251396a753801a1c8dd1db1151fc7cd35233ea46e28",
+    "audit/guards_rounded.json": "6509b1fb2b6895c8ad82e8062923024fffee2a22689340abe487f724eea64640",
+    "audit/certificate_rounded12.json": "000e8d9ab4c179e7ce971f3f87dd2b446918f4a1f48157fbfd77450bdf067842",
+    "audit/guards_rounded12.json": "76518f3c2cd9d6747b6c38090b2b396a7cfc0b6c29a797473576e391f29497de",
+    "projective/selection_first.json": "a748977b14262d465b2fc38751e4fac0880581166e524b3531aca74d7df9de8c",
+    "projective/selection_rounded.json": "67bee2a89443d642d06a3a50b496f8d8ee9a99f97261cb737050392fb8b0f4ed",
+    "projective/selection_rounded12.json": "f040a409ca11b42908024e42b5735dafa633b76e8dd5da31da864f48c43d2404",
+    "conditioning/fixed_nodes.json": "f33425cd6090b499e8bd499d384e722a787859800d55b25a0544c88fd15b7055",
+    "conditioning/rounding.json": "8ea6c50e0ecbb347db745264e31c657bd18a3dfedcbd10758abdd5f46577987e",
+    "audit/zeta_slice.json": "edab68c1da39842d6dcdd11c1405ec07530adceb0021ea990302474bb0ee041a",
+    "audit/conditioning_checks.json": "2b60ca0bb5ef02c54db87a630e33095d825a91e6d5ef0ae1d673a1c3b9f0cee1"
+  },
+  "archived_allocations": {
+    "uc29-c-wr1-branches-1438": {
+      "job": "17809546",
+      "state": "COMPLETED",
+      "exit": "0:0",
+      "archive_sha256": "3eb11d6668a884928c16dea1e5545c131a9afcf8027fd73697c707a478849e7d",
+      "sources": 8,
+      "results_sha256": {
+        "follow.json": "cf41203afc9c6900f56d407720563f3fffb1ac61a58eaffb1392414bfd41fe5d"
+      }
+    },
+    "uc29-c-wr1-pilot-1436": {
+      "job": "17809544",
+      "state": "COMPLETED",
+      "exit": "0:0",
+      "archive_sha256": "7304bb5eebdac9c8b2585795305f39ae8b9ab619c71b2e27fe00eb19034461f4",
+      "sources": 7,
+      "results_sha256": {
+        "follow.json": "4d5647978b1cb81da16c26a8718f6c57a0e24eb6f32ee8a5632a01b57c4a4442"
+      }
+    },
+    "uc29-c-wr1-trace-1439": {
+      "job": "17809547",
+      "state": "COMPLETED",
+      "exit": "0:0",
+      "archive_sha256": "43de25dea17e7c729c048e2630b827e423d771e1605d0808e97fd0e7f2e6bac8",
+      "sources": 8,
+      "results_sha256": {
+        "trace_kernel.json": "7f0d25a60905467aed53605b3b1a06931d1238f283eed13fba9f52fa57dc1923"
+      }
+    }
+  },
+  "status": "All checks passed"
+}

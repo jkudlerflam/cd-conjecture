@@ -1,0 +1,33 @@
+{
+  "run": "uc29-c-wr1-pilot-1436",
+  "accounting": {
+    "JobIDRaw": "17809544",
+    "JobName": "cd-uc29-c-wr1-pilot-1436",
+    "State": "COMPLETED",
+    "ExitCode": "0:0",
+    "Elapsed": "00:00:00",
+    "AllocCPUS": "1",
+    "ReqMem": "2G",
+    "Timelimit": "00:05:00",
+    "NodeList": "typhon-node30",
+    "Partition": "typhon",
+    "Account": "physics",
+    "QOS": "short",
+    "Submit": "2026-11-29T09:36:43",
+    "Start": "2026-11-29T09:36:44",
+    "End": "2026-11-29T09:36:44"
+  },
+  "snapshot_sha256": "7304bb5eebdac9c8b2585795305f39ae8b9ab619c71b2e27fe00eb19034461f4",
+  "source_sha256": {
+    "contrib/d7_clock_variants_20261129/n5/search/follow.py": "8f0710084bbcca65047b25645fd4231c8401cc2e7fa912cb39f9a377f4fead80",
+    "contrib/d7_clock_variants_20261129/n5/search/smoke.job.json": "26f252348d9e164e48489ca545988aa54cf378bb4e3c9901da4a407547dc41a7",
+    "contrib/d7_larger_n_20261129/audit/algebraic_n5.py": "cd34655af56c3a3e35ded35f6f28050afcaa7907cd8cfea35301249831f026dd",
+    "contrib/d7_larger_n_20261129/audit/certify.py": "762f269fd5929babc9373aef094bf2aaa670a61fe133d4c350f74f34738bd8be",
+    "contrib/d7_larger_n_20261129/audit/input_n5_eight.json": "786384986206278f43e3d3b656ff00f9c94e533fbce7d5d6182bed988ae523de",
+    "contrib/d7_larger_n_20261129/audit/physical.py": "e7616e4c58643029b50bf5b8d76c1e2544cf56ca96f5c3cea253c8b2f08cb3bf",
+    "contrib/d7_larger_n_20261129/continuation/anchors5.json": "b5fb9c439c18ea1b8e2874060c75fdb2645548d686ee0210b41b7bbded79f48c"
+  },
+  "result_sha256": {
+    "follow.json": "4d5647978b1cb81da16c26a8718f6c57a0e24eb6f32ee8a5632a01b57c4a4442"
+  }
+}

@@ -1,0 +1,157 @@
+{
+  "source": "n5/projective/input_n5_first.json",
+  "physical_real_order": [
+    "mu",
+    "eta",
+    "Re kappaL",
+    "Re kappaR",
+    "zeta"
+  ],
+  "imaginary_swaps": 0,
+  "mass": 2,
+  "records": [
+    {
+      "decimal_places": 7,
+      "reciprocal_fermi_momenta": 0,
+      "bernstein_leaves": 1,
+      "real_integer_numerators": [
+        243149,
+        59878,
+        57125,
+        -8596,
+        -951449
+      ],
+      "common_denominator": 10000000
+    },
+    {
+      "decimal_places": 8,
+      "reciprocal_fermi_momenta": 0,
+      "bernstein_leaves": 1,
+      "real_integer_numerators": [
+        2431490,
+        598784,
+        571255,
+        -85956,
+        -9514488
+      ],
+      "common_denominator": 100000000
+    },
+    {
+      "decimal_places": 9,
+      "reciprocal_fermi_momenta": 0,
+      "bernstein_leaves": 1,
+      "real_integer_numerators": [
+        24314899,
+        5987841,
+        5712546,
+        -859557,
+        -95144883
+      ],
+      "common_denominator": 1000000000
+    },
+    {
+      "decimal_places": 10,
+      "reciprocal_fermi_momenta": 0,
+      "bernstein_leaves": 1,
+      "real_integer_numerators": [
+        243148994,
+        59878407,
+        57125459,
+        -8595567,
+        -951448831
+      ],
+      "common_denominator": 10000000000
+    },
+    {
+      "decimal_places": 11,
+      "reciprocal_fermi_momenta": 0,
+      "bernstein_leaves": 2,
+      "real_integer_numerators": [
+        2431489937,
+        598784069,
+        571254589,
+        -85955666,
+        -9514488311
+      ],
+      "common_denominator": 100000000000
+    },
+    {
+      "decimal_places": 12,
+      "reciprocal_fermi_momenta": 10,
+      "bernstein_leaves": 5,
+      "real_integer_numerators": [
+        24314899372,
+        5987840689,
+        5712545889,
+        -859556661,
+        -95144883110
+      ],
+      "common_denominator": 1000000000000
+    },
+    {
+      "decimal_places": 13,
+      "reciprocal_fermi_momenta": 10,
+      "bernstein_leaves": 5,
+      "real_integer_numerators": [
+        243148993716,
+        59878406885,
+        57125458886,
+        -8595566615,
+        -951448831101
+      ],
+      "common_denominator": 10000000000000
+    },
+    {
+      "decimal_places": 14,
+      "reciprocal_fermi_momenta": 10,
+      "bernstein_leaves": 5,
+      "real_integer_numerators": [
+        2431489937159,
+        598784068855,
+        571254588857,
+        -85955666150,
+        -9514488311015
+      ],
+      "common_denominator": 100000000000000
+    },
+    {
+      "decimal_places": 15,
+      "reciprocal_fermi_momenta": 10,
+      "bernstein_leaves": 5,
+      "real_integer_numerators": [
+        24314899371592,
+        5987840688546,
+        5712545888570,
+        -859556661500,
+        -95144883110149
+      ],
+      "common_denominator": 1000000000000000
+    },
+    {
+      "decimal_places": 16,
+      "reciprocal_fermi_momenta": 10,
+      "bernstein_leaves": 5,
+      "real_integer_numerators": [
+        243148993715918,
+        59878406885456,
+        57125458885697,
+        -8595566614997,
+        -951448831101490
+      ],
+      "common_denominator": 10000000000000000
+    },
+    {
+      "decimal_places": 17,
+      "reciprocal_fermi_momenta": 10,
+      "bernstein_leaves": 5,
+      "real_integer_numerators": [
+        2431489937159177,
+        598784068854560,
+        571254588856972,
+        -85955666149974,
+        -9514488311014898
+      ],
+      "common_denominator": 100000000000000000
+    }
+  ]
+}

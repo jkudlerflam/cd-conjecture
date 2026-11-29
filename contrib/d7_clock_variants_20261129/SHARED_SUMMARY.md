@@ -3,12 +3,16 @@
 The unbiased seven-state bond plus τζ|W R1><W R1| now has a certified
 five-flavour member. The new diagonal projects to w_i at flavour i;
 the extra direction lets one enforce Tr(T⁻¹M)=0 while retaining four
-variables for the remaining projective equations. The exact perturbed
-decimal tuple has ten simple Fermi points with all 55 products
-separated by >.00026619858 and physical |v_min|/τ>7.6725190e−13.
-The physical n=5 Fock projection and two-chart certificate were
-independently reproduced. The weak quadrature ratio is about 3.92e10.
-This is five leading free modes in one finite member. [Result](n5/README.md)
+variables for the remaining projective equations. Four exact tuples
+have ten simple Fermi points with all 55 products distinct. The 13-place
+mass-1.89 tuple has physical |v_min|/τ>1.6290842e−11, pair chord
+>.00024271466 and a weak real-quadrature spread of 2.159e9. Its
+simultaneous certified box has weak halfwidths 2⁻⁵⁶ and mass halfwidth
+2⁻⁷¹. The 12-place mass-2 tuple has the larger pair chord >.00111745115.
+Both use one imaginary LL amplitude. Three IAS allocations completed
+with exit 0:0. The physical Fock projection uses all 32 occupations.
+These are five leading free modes at finite n. [Result](n5/README.md) ·
+[Checked inputs](n5/audit/README.md) · [Runs](RUNS.md)
 
 The physical second conversion and a bit-independent clock bias do not
 give growing leading mode count at fixed conversion ratio in the

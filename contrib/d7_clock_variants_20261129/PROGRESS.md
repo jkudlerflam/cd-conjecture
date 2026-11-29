@@ -55,3 +55,24 @@ All times below are UTC on November 29.
   products. The manager independently reran the certificate, reproducing
   it exactly. The one-CPU IAS pilot 17809544 and 18-path continuation
   17809546 completed 0:0 with validated snapshots and precision records.
+- 14:40. The independent trace-kernel sweep completed on IAS as
+  17809547 at masses 2, 1.89 and 2.1. All three submitted jobs were
+  fetched. The manager checked allocation, exit, convergence and the
+  full source snapshots. No cluster job remained active.
+- 14:41–14:44. The auditor certified the 13-place mass-1.89 input,
+  the 12-place mass-2 schedule and a generic-target mass-2 pilot,
+  including separate simultaneous guard boxes. The route worker's
+  four-node response and rounding checks were independently repeated
+  by the auditor. The first n=5 result and its exact certificate were
+  pushed at `4aba3d15` with zero upstream difference.
+- By 14:46. All three workers froze their second assignments. The
+  manager retained three complete run snapshots and compared the
+  literal length-selection bounds with the new readout. The final
+  replay covers the four exact spectral checks, the perturbation
+  budgets and finite conditioning probes. [Reproduction](RUNS.md)
+- 14:48. The manager replayed all four spectral and all four guard
+  certificates, the unmodified calibration, finite conditioning
+  probes and three physical selection examples. Rational bounds give
+  a wrong-cell margin above .0065085 for all three. All source and
+  output digests from the three IAS allocations matched, and the
+  Python, JSON and local document-link checks passed.

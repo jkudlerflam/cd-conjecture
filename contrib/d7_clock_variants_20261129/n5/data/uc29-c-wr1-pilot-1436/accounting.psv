@@ -1,0 +1,2 @@
+JobIDRaw|JobName|State|ExitCode|Elapsed|AllocCPUS|ReqMem|Timelimit|NodeList|Partition|Account|QOS|Submit|Start|End
+17809544|cd-uc29-c-wr1-pilot-1436|COMPLETED|0:0|00:00:00|1|2G|00:05:00|typhon-node30|typhon|physics|short|2026-11-29T09:36:43|2026-11-29T09:36:44|2026-11-29T09:36:44

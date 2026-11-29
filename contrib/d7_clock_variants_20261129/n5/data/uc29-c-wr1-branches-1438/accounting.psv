@@ -1,0 +1,2 @@
+JobIDRaw|JobName|State|ExitCode|Elapsed|AllocCPUS|ReqMem|Timelimit|NodeList|Partition|Account|QOS|Submit|Start|End
+17809546|cd-uc29-c-wr1-branches-1438|COMPLETED|0:0|00:00:03|1|2G|00:05:00|typhon-node59|typhon|physics|short|2026-11-29T09:38:42|2026-11-29T09:38:43|2026-11-29T09:38:46

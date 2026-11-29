@@ -1,0 +1,25 @@
+{
+  "files": [
+    "contrib/d7_clock_variants_20261129/n5/search/follow.py",
+    "contrib/d7_larger_n_20261129/audit/algebraic_n5.py",
+    "contrib/d7_larger_n_20261129/audit/certify.py",
+    "contrib/d7_larger_n_20261129/audit/physical.py",
+    "contrib/d7_larger_n_20261129/audit/input_n5_eight.json",
+    "contrib/d7_larger_n_20261129/continuation/anchors5.json"
+  ],
+  "command": [
+    "python",
+    "contrib/d7_clock_variants_20261129/n5/search/follow.py",
+    "--mode",
+    "smoke",
+    "--output",
+    "../results/follow.json"
+  ],
+  "seed": null,
+  "resources": {
+    "cpus-per-task": 1,
+    "mem": "2G",
+    "time": "00:05:00",
+    "qos": "short"
+  }
+}

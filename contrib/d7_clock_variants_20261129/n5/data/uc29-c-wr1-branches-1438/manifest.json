@@ -1,0 +1,41 @@
+{
+  "run": "uc29-c-wr1-branches-1438",
+  "host": "ias-cluster",
+  "remote_dir": "~/cd-conjecture/runs/uc29-c-wr1-branches-1438",
+  "git_head": "a53ceeb61ca94f4de24add7214336ce4841d287b",
+  "git_status_selected": [
+    "?? contrib/d7_clock_variants_20261129/n5/search/follow.py",
+    "?? contrib/d7_clock_variants_20261129/n5/search/production.job.json"
+  ],
+  "recipe": "contrib/d7_clock_variants_20261129/n5/search/production.job.json",
+  "files": [
+    "contrib/d7_clock_variants_20261129/n5/search/follow.py",
+    "contrib/d7_clock_variants_20261129/n5/search/production.job.json",
+    "contrib/d7_larger_n_20261129/audit/algebraic_n5.py",
+    "contrib/d7_larger_n_20261129/audit/certify.py",
+    "contrib/d7_larger_n_20261129/audit/input_n5_eight.json",
+    "contrib/d7_larger_n_20261129/audit/physical.py",
+    "contrib/d7_larger_n_20261129/continuation/anchors5.json",
+    "contrib/d7_larger_n_20261129/data/uc29-a-partial5-1431/results/partial5.json"
+  ],
+  "command": [
+    "python",
+    "contrib/d7_clock_variants_20261129/n5/search/follow.py",
+    "--mode",
+    "production",
+    "--output",
+    "../results/follow.json"
+  ],
+  "cwd": "src",
+  "seed": null,
+  "resources": {
+    "account": "physics",
+    "partition": "typhon",
+    "nodes": 1,
+    "ntasks": 1,
+    "cpus-per-task": 1,
+    "mem": "2G",
+    "time": "00:05:00",
+    "qos": "short"
+  }
+}

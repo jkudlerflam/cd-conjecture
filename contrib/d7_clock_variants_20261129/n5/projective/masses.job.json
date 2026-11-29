@@ -1,0 +1,16 @@
+{
+  "files": [
+    "contrib/d7_clock_variants_20261129/n5/projective/search.py",
+    "contrib/d7_clock_variants_20261129/n5/search/follow.py",
+    "contrib/d7_larger_n_20261129/inverse_search/inverse.py",
+    "contrib/d7_larger_n_20261129/inverse_search/partial.py",
+    "contrib/d7_larger_n_20261129/audit/algebraic_n5.py",
+    "contrib/d7_larger_n_20261129/audit/certify.py",
+    "contrib/d7_larger_n_20261129/audit/physical.py"
+  ],
+  "command": ["python", "contrib/d7_clock_variants_20261129/n5/projective/search.py",
+              "--masses", "2", "1.89", "2.1", "--seed", "42905",
+              "--output", "../results/trace_kernel.json"],
+  "seed": 42905,
+  "resources": {"cpus-per-task": 1, "mem": "2G", "time": "00:05:00", "qos": "short"}
+}

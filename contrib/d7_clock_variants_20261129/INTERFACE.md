@@ -1,16 +1,30 @@
 # Seven-state clock and port variants for the larger-cell and asymptotic teams
 
-**New finite n=5 result.** The original unbiased right-rung family plus
-one diagonal matrix unit τζ|W R1><W R1| has ten simple roots at mass
-2. Independent cubic-clock intervals certify minimum root chord
->.26730598, pair chord >.00026619858 over all 55 unordered products,
-and minimum physical cell slope >7.6725190e−13 in normalized units.
+**Five leading pairs in a six-site cell.** The original unbiased right-rung
+family plus one diagonal matrix unit τζ|W R1><W R1| has ten simple
+Fermi points and 55 distinct unordered momentum-pair products including
+repeats. For the rounded mass-1.89 input take μ=.0479894313994,
+η=.0199973651358, κ_L=.0159155869895+9.21e−11 i, κ_R=−.0031071574328,
+ζ=−.1987655454269. Its certified absolute slowest slope exceeds
+1.6290842e−11 τ per cell momentum and the pair chord exceeds .00024271466.
+Across independent weak halfwidths 2⁻⁵⁶ and mass halfwidth 2⁻⁷¹,
+all ten roots persist with pair chord >.00018167950.
+[Exact mass-1.89 controls](n5/projective/input_n5_rounded.json) ·
+[Certificate](n5/audit/certificate_rounded.json) · [Guards](n5/audit/guards_rounded.json)
+
+For larger pair separation use the 12-decimal mass-2 point. Its minimum
+55-product chord exceeds .00111745115 and minimum physical cell slope
+exceeds 2.8957821e−13 τ. At each n the coefficients stay fixed with
+ring length. All numbers here concern the quadratic leading coefficient.
+[Mass-2 controls](n5/conditioning/input_n5_rounded12.json) ·
+[Certificate](n5/audit/certificate_rounded12.json)
+
 ζ multiplies w_i, the probability that W precedes bit i, and the
 right terminal clock site stays in the inverse. Impose F₄=0 in the
 five real controls before applying the four-Chebyshev-node projective
 solver; F₀=F₁=F₂=0,F₃=F₅ then supplies the extra cosine at zero.
 Use the [exact-decimal physical input](n5/projective/input_n5_first.json)
-and [certificate](n5/audit/certificate_first.json). This sixth-site cell
+and [certificate](n5/audit/certificate_first.json). This six-site cell
 has five payload flavours and physical site dimension seven. Its tiny
 swap quadrature and slopes remain important for robustness and IR.
 

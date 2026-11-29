@@ -1,0 +1,584 @@
+{
+  "scope": "Local real four-node branches at mass 2, zeta=0, with WR1 readout",
+  "seeds_source": "d7_larger_n_20261129/continuation/anchors5.json, mass-2 input order",
+  "control_order": [
+    "mu",
+    "eta",
+    "real_kappa_L",
+    "real_kappa_R",
+    "zeta"
+  ],
+  "momenta": "(1,3,5,7) pi/8",
+  "trig_enclosure_bits": 208,
+  "zero_readout_team_a_anchors": [
+    {
+      "reciprocal_controls_45dp": [
+        "23767543720363719964003977970140741350544760",
+        "-72515232678661030822944137999353553517391850",
+        "-43970227100872610583772627313524762012689066",
+        "135937248660521629305456492150915617915461729"
+      ],
+      "centre_decimal_denominator": 1000000000000000000000000000000000000000000000,
+      "certified_control_radius": "1/100000000000000000000000000000",
+      "fixed_zeta": "0",
+      "contraction_upper": 1.7629503535813087e-14,
+      "newton_displacement_upper": 2.365553898880539e-46,
+      "x5": -80687.70926903542,
+      "x5_certified_interval": [
+        "-80687.709269035411542",
+        "-80687.709269035411541"
+      ],
+      "certified_simple_reciprocal_roots": 8,
+      "derivative_controls_per_zeta": [
+        -0.5727461314180249,
+        0.8425680530399887,
+        0.28858822498573783,
+        -0.8426079556786124
+      ],
+      "derivative_controls_certified_max_error": 1.9262135817893945e-14,
+      "x5_derivative_along_four_nodes": 502993.73088965117,
+      "derivative_certified_interval": [
+        "502993.73088956",
+        "502993.73088975"
+      ],
+      "tangent_abs_zeta_for_unit_cosine_change": 1.988096349096216e-06,
+      "unconstrained_x5_trace_row": [
+        1124096.519059106,
+        706451.013126638,
+        -1805570.374346,
+        -997280.7569754765,
+        232332.2583696042
+      ],
+      "fifth_zero_linear_predictor_zeta": 0.1604149402147062,
+      "condition_4x4_physical_nodes": 902929.5325101175,
+      "condition_5x5_physical_nodes_unit_trace_row": 1620307.1116536797,
+      "simple_band_product_other_eigenvalues": [
+        -1.2191604175458993e-05,
+        -1.3582845249169769e-05,
+        -1.6050566656907202e-05,
+        -1.8146449818771263e-05
+      ],
+      "spectral_energy_matching_one_fifth_harmonic": [
+        6.431812110403247e-16,
+        5.77302516096566e-16,
+        4.885441682971064e-16,
+        4.3211817277804896e-16
+      ]
+    },
+    {
+      "reciprocal_controls_45dp": [
+        "11504769049608220990121783264620060630796510",
+        "-68377698949868089154035973818888271499148063",
+        "-14628901104635565565344948093054269482788430",
+        "-59600753606891622319861097393073467361813680"
+      ],
+      "centre_decimal_denominator": 1000000000000000000000000000000000000000000000,
+      "certified_control_radius": "1/100000000000000000000000000000",
+      "fixed_zeta": "0",
+      "contraction_upper": 3.869570887882277e-15,
+      "newton_displacement_upper": 1.3725685232689286e-46,
+      "x5": 50479.17125999816,
+      "x5_certified_interval": [
+        "50479.171259998162664",
+        "50479.171259998162665"
+      ],
+      "certified_simple_reciprocal_roots": 8,
+      "derivative_controls_per_zeta": [
+        -0.3570336150730154,
+        0.3705547854144472,
+        -0.0014560230427125246,
+        0.2573958502683945
+      ],
+      "derivative_controls_certified_max_error": 2.4012807319757874e-15,
+      "x5_derivative_along_four_nodes": -161296.15827382496,
+      "derivative_certified_interval": [
+        "-161296.15827384",
+        "-161296.15827381"
+      ],
+      "tangent_abs_zeta_for_unit_cosine_change": 6.19977568407021e-06,
+      "unconstrained_x5_trace_row": [
+        1124096.519059106,
+        706451.013126638,
+        -1805570.374346,
+        -997280.7569754765,
+        232332.2583696042
+      ],
+      "fifth_zero_linear_predictor_zeta": 0.3129595385297524,
+      "condition_4x4_physical_nodes": 112262.98838067646,
+      "condition_5x5_physical_nodes_unit_trace_row": 502540.5032571924,
+      "simple_band_product_other_eigenvalues": [
+        -9.163278871111704e-06,
+        -8.323351522354566e-06,
+        -7.069995588696239e-06,
+        -6.138471878862539e-06
+      ],
+      "spectral_energy_matching_one_fifth_harmonic": [
+        8.557428894603381e-16,
+        9.420977495706878e-16,
+        1.1091111217428655e-15,
+        1.2774206500965533e-15
+      ]
+    },
+    {
+      "reciprocal_controls_45dp": [
+        "86214864064818168721262458739748352764774830",
+        "-117860153306336857296347540526169500653245334",
+        "49321275467146325571480791679894693536677268",
+        "10883557778130217880801235045883880438424752"
+      ],
+      "centre_decimal_denominator": 1000000000000000000000000000000000000000000000,
+      "certified_control_radius": "1/100000000000000000000000000000",
+      "fixed_zeta": "0",
+      "contraction_upper": 5.937305189371809e-15,
+      "newton_displacement_upper": 2.643980076989667e-46,
+      "x5": -86255.59267210406,
+      "x5_certified_interval": [
+        "-86255.592672104055920",
+        "-86255.592672104055919"
+      ],
+      "certified_simple_reciprocal_roots": 8,
+      "derivative_controls_per_zeta": [
+        -0.2093656232132381,
+        0.029570506597869604,
+        0.1351406577669413,
+        -0.014690796858967188
+      ],
+      "derivative_controls_certified_max_error": 2.7273938985229897e-15,
+      "x5_derivative_along_four_nodes": -211479.91457184128,
+      "derivative_certified_interval": [
+        "-211479.91457186",
+        "-211479.91457182"
+      ],
+      "tangent_abs_zeta_for_unit_cosine_change": 4.72858144483642e-06,
+      "unconstrained_x5_trace_row": [
+        1124096.519059106,
+        706451.013126638,
+        -1805570.374346,
+        -997280.7569754765,
+        232332.2583696042
+      ],
+      "fifth_zero_linear_predictor_zeta": -0.4078665950226795,
+      "condition_4x4_physical_nodes": 299732.39549603296,
+      "condition_5x5_physical_nodes_unit_trace_row": 332878.0996681362,
+      "simple_band_product_other_eigenvalues": [
+        -9.127725997629523e-06,
+        -1.0788123092607092e-05,
+        -1.3016861125687452e-05,
+        -1.4507080381486271e-05
+      ],
+      "spectral_energy_matching_one_fifth_harmonic": [
+        8.590760437081937e-16,
+        7.268558831581718e-16,
+        6.024041174274933e-16,
+        5.405230088959245e-16
+      ]
+    }
+  ],
+  "compensated_readout_checks_near_new_real_seed": [
+    {
+      "reciprocal_controls_45dp": [
+        "24314899371591769940935075208963112691896952",
+        "5987840688545595199501958505845923439852231",
+        "5712545888569723767369222843769136925409063",
+        "-859556661499735488573888229442154620013918"
+      ],
+      "centre_decimal_denominator": 1000000000000000000000000000000000000000000000,
+      "certified_control_radius": "1/100000000000000000000000000000",
+      "fixed_zeta": "-4757244155507449135503852274379408773024721516975560367969/50000000000000000000000000000000000000000000000000000000000",
+      "contraction_upper": 4.541984998212461e-13,
+      "newton_displacement_upper": 4.732311191356331e-46,
+      "x5": -3.07174463174038e-40,
+      "x5_certified_interval": [
+        "-0.000000000000001",
+        "0.000000000000001"
+      ],
+      "certified_simple_reciprocal_roots": 10,
+      "derivative_controls_per_zeta": [
+        -0.21473276424052343,
+        0.1412050208630107,
+        0.24268503518849766,
+        0.0174346664340401
+      ],
+      "derivative_controls_certified_max_error": 2.2377680386709511e-13,
+      "x5_derivative_along_four_nodes": -364865.83156628814,
+      "derivative_certified_interval": [
+        "-364865.83156733",
+        "-364865.83156525"
+      ],
+      "tangent_abs_zeta_for_unit_cosine_change": 2.740733479227752e-06,
+      "unconstrained_x5_trace_row": [
+        1124096.519059106,
+        706451.013126638,
+        -1805570.374346,
+        -997280.7569754765,
+        232332.2583696042
+      ],
+      "fifth_zero_linear_predictor_zeta": -8.418833351848982e-46,
+      "condition_4x4_physical_nodes": 74773.71796387986,
+      "condition_5x5_physical_nodes_unit_trace_row": 145662.5593522863,
+      "simple_band_product_other_eigenvalues": [
+        -1.5224192894689148e-08,
+        -2.5298238490149994e-08,
+        -4.2785533107892956e-08,
+        -5.7600022037619857e-08
+      ],
+      "spectral_energy_matching_one_fifth_harmonic": [
+        5.150624924643076e-13,
+        3.099587641704418e-13,
+        1.832724794692212e-13,
+        1.3613555100681378e-13
+      ],
+      "finite_decimal_root_proof": {
+        "cosine_brackets": [
+          [
+            "-463/500",
+            "-461/500"
+          ],
+          [
+            "-77/200",
+            "-381/1000"
+          ],
+          [
+            "-1/500",
+            "1/500"
+          ],
+          [
+            "381/1000",
+            "77/200"
+          ],
+          [
+            "461/500",
+            "463/500"
+          ]
+        ],
+        "roots_on_physical_circle": 10,
+        "smallest_endpoint_determinant_guard": 6.272927851164862e-23
+      },
+      "readout_displacement": "0"
+    },
+    {
+      "reciprocal_controls_45dp": [
+        "24315114114774914021844874011505768494626099",
+        "5987699499695647639874177940633356133673737",
+        "5712303223718689610246485039334817716804069",
+        "-859574084312972387040389610238080882493419"
+      ],
+      "centre_decimal_denominator": 1000000000000000000000000000000000000000000000,
+      "certified_control_radius": "1/100000000000000000000000000000",
+      "fixed_zeta": "-4757294155507449135503852274379408773024721516975560367969/50000000000000000000000000000000000000000000000000000000000",
+      "contraction_upper": 4.540228989603782e-13,
+      "newton_displacement_upper": 4.447872255046313e-46,
+      "x5": 0.36484070250258666,
+      "x5_certified_interval": [
+        "0.364840702502586",
+        "0.364840702502587"
+      ],
+      "certified_simple_reciprocal_roots": 10,
+      "derivative_controls_per_zeta": [
+        -0.2147536020043207,
+        0.1411726943707859,
+        0.24264467738194473,
+        0.017410962658401908
+      ],
+      "derivative_controls_certified_max_error": 2.2367196458245235e-13,
+      "x5_derivative_along_four_nodes": -364815.58412802353,
+      "derivative_certified_interval": [
+        "-364815.58412906",
+        "-364815.58412698"
+      ],
+      "tangent_abs_zeta_for_unit_cosine_change": 2.7411109708763793e-06,
+      "unconstrained_x5_trace_row": [
+        1124096.519059106,
+        706451.013126638,
+        -1805570.374346,
+        -997280.7569754765,
+        232332.2583696042
+      ],
+      "fifth_zero_linear_predictor_zeta": 1.0000688522520857e-06,
+      "condition_4x4_physical_nodes": 74744.43414009438,
+      "condition_5x5_physical_nodes_unit_trace_row": 145629.7562140841,
+      "simple_band_product_other_eigenvalues": [
+        -1.522320572315388e-08,
+        -2.529749674507767e-08,
+        -4.278521045792175e-08,
+        -5.7600052944663695e-08
+      ],
+      "spectral_energy_matching_one_fifth_harmonic": [
+        5.150958924616992e-13,
+        3.099678524366945e-13,
+        1.8327386155568497e-13,
+        1.3613547795918225e-13
+      ],
+      "finite_decimal_root_proof": {
+        "cosine_brackets": [
+          [
+            "-463/500",
+            "-461/500"
+          ],
+          [
+            "-77/200",
+            "-381/1000"
+          ],
+          [
+            "363/1000",
+            "367/1000"
+          ],
+          [
+            "381/1000",
+            "77/200"
+          ],
+          [
+            "461/500",
+            "463/500"
+          ]
+        ],
+        "roots_on_physical_circle": 10,
+        "smallest_endpoint_determinant_guard": 3.692747279132091e-24
+      },
+      "readout_displacement": "-1/1000000"
+    },
+    {
+      "reciprocal_controls_45dp": [
+        "24314684649246517926390314544403958430276447",
+        "5987981909768084513284575363860514133333354",
+        "5712788593810091441377231415915115626080312",
+        "-859539214974862554907606782902123478749996"
+      ],
+      "centre_decimal_denominator": 1000000000000000000000000000000000000000000000,
+      "certified_control_radius": "1/100000000000000000000000000000",
+      "fixed_zeta": "-4757194155507449135503852274379408773024721516975560367969/50000000000000000000000000000000000000000000000000000000000",
+      "contraction_upper": 4.543743291885275e-13,
+      "newton_displacement_upper": 3.980887863783949e-46,
+      "x5": -0.3648909820281026,
+      "x5_certified_interval": [
+        "-0.364890982028103",
+        "-0.364890982028102"
+      ],
+      "certified_simple_reciprocal_roots": 10,
+      "derivative_controls_per_zeta": [
+        -0.21471192622187332,
+        0.1412374394878107,
+        0.24272545606956927,
+        0.017458385934936357
+      ],
+      "derivative_controls_certified_max_error": 2.2388179857582355e-13,
+      "x5_derivative_along_four_nodes": -364916.14319890214,
+      "derivative_certified_interval": [
+        "-364916.14319994",
+        "-364916.14319786"
+      ],
+      "tangent_abs_zeta_for_unit_cosine_change": 2.7403556094665215e-06,
+      "unconstrained_x5_trace_row": [
+        1124096.519059106,
+        706451.013126638,
+        -1805570.374346,
+        -997280.7569754765,
+        232332.2583696042
+      ],
+      "fifth_zero_linear_predictor_zeta": -9.999310494444588e-07,
+      "condition_4x4_physical_nodes": 74803.03881718394,
+      "condition_5x5_physical_nodes_unit_trace_row": 145695.38743870964,
+      "simple_band_product_other_eigenvalues": [
+        -1.522518054368498e-08,
+        -2.52989806474363e-08,
+        -4.278585608842726e-08,
+        -5.759999141034249e-08
+      ],
+      "spectral_energy_matching_one_fifth_harmonic": [
+        5.150290806468246e-13,
+        3.099496713868831e-13,
+        1.832710959876515e-13,
+        1.3613562339330512e-13
+      ],
+      "finite_decimal_root_proof": {
+        "cosine_brackets": [
+          [
+            "-463/500",
+            "-461/500"
+          ],
+          [
+            "-77/200",
+            "-381/1000"
+          ],
+          [
+            "-367/1000",
+            "-363/1000"
+          ],
+          [
+            "381/1000",
+            "77/200"
+          ],
+          [
+            "461/500",
+            "463/500"
+          ]
+        ],
+        "roots_on_physical_circle": 10,
+        "smallest_endpoint_determinant_guard": 3.681257325371739e-24
+      },
+      "readout_displacement": "1/1000000"
+    },
+    {
+      "reciprocal_controls_45dp": [
+        "24315543663653828704445287676775028215029354",
+        "5987417218745449822339019276571264171201035",
+        "5711818014932693848509672784945339829644396",
+        "-859608858867358870740719110039774059940109"
+      ],
+      "centre_decimal_denominator": 1000000000000000000000000000000000000000000000,
+      "certified_control_radius": "1/100000000000000000000000000000",
+      "fixed_zeta": "-4757394155507449135503852274379408773024721516975560367969/50000000000000000000000000000000000000000000000000000000000",
+      "contraction_upper": 4.536723809148938e-13,
+      "newton_displacement_upper": 4.001572264902885e-46,
+      "x5": 1.094371525351889,
+      "x5_certified_interval": [
+        "1.094371525351889",
+        "1.094371525351890"
+      ],
+      "certified_simple_reciprocal_roots": 8,
+      "derivative_controls_per_zeta": [
+        -0.21479527672703316,
+        0.14110831698138776,
+        0.2425641504992192,
+        0.01736360217596587
+      ],
+      "derivative_controls_certified_max_error": 2.2346275091040424e-13,
+      "x5_derivative_along_four_nodes": -364715.281359158,
+      "derivative_certified_interval": [
+        "-364715.28136020",
+        "-364715.28135812"
+      ],
+      "tangent_abs_zeta_for_unit_cosine_change": 2.741864821987641e-06,
+      "unconstrained_x5_trace_row": [
+        1124096.519059106,
+        706451.013126638,
+        -1805570.374346,
+        -997280.7569754765,
+        232332.2583696042
+      ],
+      "fifth_zero_linear_predictor_zeta": 3.0006187875473004e-06,
+      "condition_4x4_physical_nodes": 74685.97728601034,
+      "condition_5x5_physical_nodes_unit_trace_row": 145564.2246335508,
+      "simple_band_product_other_eigenvalues": [
+        -1.522123281025556e-08,
+        -2.52960144896315e-08,
+        -4.278456614803858e-08,
+        -5.760011559660048e-08
+      ],
+      "spectral_energy_matching_one_fifth_harmonic": [
+        5.151626570492184e-13,
+        3.0998601543773174e-13,
+        1.8327662155002308e-13,
+        1.36135329883935e-13
+      ],
+      "finite_decimal_root_proof": {
+        "cosine_brackets": [
+          [
+            "-463/500",
+            "-461/500"
+          ],
+          [
+            "-77/200",
+            "-381/1000"
+          ],
+          [
+            "381/1000",
+            "77/200"
+          ],
+          [
+            "461/500",
+            "463/500"
+          ],
+          [
+            "273/250",
+            "137/125"
+          ]
+        ],
+        "roots_on_physical_circle": 8,
+        "smallest_endpoint_determinant_guard": 1.0558733103274334e-22
+      },
+      "readout_displacement": "-3/1000000"
+    },
+    {
+      "reciprocal_controls_45dp": [
+        "24314255267070679101378044348629192468584080",
+        "5988264449699822960911397177718190625434642",
+        "5713274125711496608222815398841967846907197",
+        "-859504250727227083430967178547983861322630"
+      ],
+      "centre_decimal_denominator": 1000000000000000000000000000000000000000000000,
+      "certified_control_radius": "1/100000000000000000000000000000",
+      "fixed_zeta": "-4757094155507449135503852274379408773024721516975560367969/50000000000000000000000000000000000000000000000000000000000",
+      "contraction_upper": 4.5472667529298725e-13,
+      "newton_displacement_upper": 4.242495754601185e-46,
+      "x5": -1.094824041796018,
+      "x5_certified_interval": [
+        "-1.094824041796019",
+        "-1.094824041796018"
+      ],
+      "certified_simple_reciprocal_roots": 8,
+      "derivative_controls_per_zeta": [
+        -0.21467024946058907,
+        0.1413025539412607,
+        0.24280648755045445,
+        0.017505872219844426
+      ],
+      "derivative_controls_certified_max_error": 2.2409225564673497e-13,
+      "x5_derivative_along_four_nodes": -365016.9595244427,
+      "derivative_certified_interval": [
+        "-365016.95952549",
+        "-365016.95952340"
+      ],
+      "tangent_abs_zeta_for_unit_cosine_change": 2.739598733447444e-06,
+      "unconstrained_x5_trace_row": [
+        1124096.519059106,
+        706451.013126638,
+        -1805570.374346,
+        -997280.7569754765,
+        232332.2583696042
+      ],
+      "fifth_zero_linear_predictor_zeta": -2.9993785582521824e-06,
+      "condition_4x4_physical_nodes": 74861.79190820699,
+      "condition_5x5_physical_nodes_unit_trace_row": 145761.11860835727,
+      "simple_band_product_other_eigenvalues": [
+        -1.5227157276274194e-08,
+        -2.5300466200600028e-08,
+        -4.2786503042820045e-08,
+        -5.759993099654194e-08
+      ],
+      "spectral_energy_matching_one_fifth_harmonic": [
+        5.149622214984204e-13,
+        3.099314722473386e-13,
+        1.832683248324463e-13,
+        1.361357661794206e-13
+      ],
+      "finite_decimal_root_proof": {
+        "cosine_brackets": [
+          [
+            "-1097/1000",
+            "-1093/1000"
+          ],
+          [
+            "-463/500",
+            "-461/500"
+          ],
+          [
+            "-77/200",
+            "-381/1000"
+          ],
+          [
+            "381/1000",
+            "77/200"
+          ],
+          [
+            "461/500",
+            "463/500"
+          ]
+        ],
+        "roots_on_physical_circle": 8,
+        "smallest_endpoint_determinant_guard": 1.0586452300796351e-22
+      },
+      "readout_displacement": "3/1000000"
+    }
+  ]
+}

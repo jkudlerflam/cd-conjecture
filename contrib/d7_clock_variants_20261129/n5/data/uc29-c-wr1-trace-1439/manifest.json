@@ -1,0 +1,46 @@
+{
+  "run": "uc29-c-wr1-trace-1439",
+  "host": "ias-cluster",
+  "remote_dir": "~/cd-conjecture/runs/uc29-c-wr1-trace-1439",
+  "git_head": "a53ceeb61ca94f4de24add7214336ce4841d287b",
+  "git_status_selected": [
+    "?? contrib/d7_clock_variants_20261129/n5/projective/masses.job.json",
+    "?? contrib/d7_clock_variants_20261129/n5/projective/search.py",
+    "?? contrib/d7_clock_variants_20261129/n5/search/follow.py"
+  ],
+  "recipe": "contrib/d7_clock_variants_20261129/n5/projective/masses.job.json",
+  "files": [
+    "contrib/d7_clock_variants_20261129/n5/projective/masses.job.json",
+    "contrib/d7_clock_variants_20261129/n5/projective/search.py",
+    "contrib/d7_clock_variants_20261129/n5/search/follow.py",
+    "contrib/d7_larger_n_20261129/audit/algebraic_n5.py",
+    "contrib/d7_larger_n_20261129/audit/certify.py",
+    "contrib/d7_larger_n_20261129/audit/physical.py",
+    "contrib/d7_larger_n_20261129/inverse_search/inverse.py",
+    "contrib/d7_larger_n_20261129/inverse_search/partial.py"
+  ],
+  "command": [
+    "python",
+    "contrib/d7_clock_variants_20261129/n5/projective/search.py",
+    "--masses",
+    "2",
+    "1.89",
+    "2.1",
+    "--seed",
+    "42905",
+    "--output",
+    "../results/trace_kernel.json"
+  ],
+  "cwd": "src",
+  "seed": 42905,
+  "resources": {
+    "account": "physics",
+    "partition": "typhon",
+    "nodes": 1,
+    "ntasks": 1,
+    "cpus-per-task": 1,
+    "mem": "2G",
+    "time": "00:05:00",
+    "qos": "short"
+  }
+}

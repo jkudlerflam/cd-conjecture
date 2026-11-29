@@ -1,0 +1,57 @@
+{
+  "source_sha256": "f33425cd6090b499e8bd499d384e722a787859800d55b25a0544c88fd15b7055",
+  "checker_sha256": "fa082c4fdd699fd1690848f283524ea92615bae80f0d026d139f65d6c27f48f2",
+  "scope": "Real reciprocal refits only, distinct from chiral pair separation test",
+  "records": [
+    {
+      "readout_displacement": "0",
+      "all_real_roots_at_rational_rounded_centres": 10,
+      "fifth_cosine_on_source_contraction_box": [
+        "-1/1000000000000000",
+        "1/1000000000000000"
+      ],
+      "fifth_cosine_midpoint_decimal": -3.0717446317403785e-40,
+      "source_interval_consistent": true
+    },
+    {
+      "readout_displacement": "-1/1000000",
+      "all_real_roots_at_rational_rounded_centres": 10,
+      "fifth_cosine_on_source_contraction_box": [
+        "182420351251293/500000000000000",
+        "364840702502587/1000000000000000"
+      ],
+      "fifth_cosine_midpoint_decimal": 0.36484070250258666,
+      "source_interval_consistent": true
+    },
+    {
+      "readout_displacement": "1/1000000",
+      "all_real_roots_at_rational_rounded_centres": 10,
+      "fifth_cosine_on_source_contraction_box": [
+        "-364890982028103/1000000000000000",
+        "-182445491014051/500000000000000"
+      ],
+      "fifth_cosine_midpoint_decimal": -0.3648909820281026,
+      "source_interval_consistent": true
+    },
+    {
+      "readout_displacement": "-3/1000000",
+      "all_real_roots_at_rational_rounded_centres": 8,
+      "fifth_cosine_on_source_contraction_box": [
+        "1094371525351889/1000000000000000",
+        "109437152535189/100000000000000"
+      ],
+      "fifth_cosine_midpoint_decimal": 1.094371525351889,
+      "source_interval_consistent": true
+    },
+    {
+      "readout_displacement": "3/1000000",
+      "all_real_roots_at_rational_rounded_centres": 8,
+      "fifth_cosine_on_source_contraction_box": [
+        "-1094824041796019/1000000000000000",
+        "-547412020898009/500000000000000"
+      ],
+      "fifth_cosine_midpoint_decimal": -1.094824041796018,
+      "source_interval_consistent": true
+    }
+  ]
+}
