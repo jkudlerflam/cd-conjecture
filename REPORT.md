@@ -4531,3 +4531,20 @@ static second coefficient by 0.0107*T_N and the specified clock-retaining
 finite-J second-cumulant contribution by 0.011*T_N. The unchanged exterior
 has favorable sign; the higher connected physical-coupling remainder,
 other defects and microscopic CFT identification remain unresolved.
+
+The completed follow-up gives the full connected d=9 fourth-order
+coefficient from two-cell resolvents and a clock inverse, improving its
+local bound to O(n*zeta^2). Independent reconstructions agree. In the
+polished three-cell IAS calculation (job 17797422), all 84,672 even-token
+states and 64 logical Fock states are retained. Errors against the full
+second-order matrix are 1.9078e-11 and 1.1896e-12 at lambda=.1 and .05;
+the complete fourth-order correction reduces them to 5.93e-14 and 1.03e-15,
+below the declared numerical floor. No sixth-order coefficient or
+thermodynamic CFT is resolved. The original high-precision mp_blocks
+endpoint-index bug is also fixed: unchanged source fails on mpmath 1.3.0,
+while the explicit-index rerun reproduces every printed digit of the
+historical 70-digit roots. Saved output and the analytic all-n proof are
+preserved. All five manager chats and their selected follow-ups completed
+and published; no campaign cluster job remains running. See the
+[complete three-cell checkpoint](contrib/unbounded_d9_ir_20261128/THREE_CELL_CHECKPOINT.md)
+and [campaign synthesis](contrib/unbounded_c_campaign_20261128/FIRST_RESULTS.md).

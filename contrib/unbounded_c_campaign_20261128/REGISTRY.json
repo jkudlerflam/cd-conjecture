@@ -51,7 +51,7 @@
       "directory": "contrib/unbounded_d9_ir_20261128/",
       "threadId": "01a22488-87d2-7fc2-a5c7-c798d075bacb",
       "hostId": "local",
-      "status": "first checkpoint completed and pushed; focused connected-three-cell follow-up active",
+      "status": "first assignment and complete connected-three-cell follow-up completed; all checks passed; findings committed and pushed",
       "workers": [
         "/root/channels",
         "/root/matching",
@@ -62,7 +62,9 @@
       "launch_evidence": "contrib/unbounded_d9_ir_20261128/PROGRESS.md",
       "published_checkpoints": [
         "9afdb030",
-        "b4565177"
+        "b4565177",
+        "94b256e5",
+        "3b732347"
       ]
     },
     {
@@ -71,7 +73,7 @@
       "directory": "contrib/unbounded_d9_numerics_20261128/",
       "threadId": "01a22488-9e2a-7c71-8de5-5277844d3678",
       "hostId": "local",
-      "status": "finite-cluster and precision checks passed; polished three-cell validation and prior-source correction active",
+      "status": "literal finite-cluster, precision and polished three-cell checks completed; all jobs finished; findings and source fix committed and pushed",
       "workers": [
         "/root/literal",
         "/root/solver",
@@ -82,7 +84,8 @@
       "launch_evidence": "contrib/unbounded_d9_numerics_20261128/PROGRESS.md",
       "published_checkpoints": [
         "cb38891e",
-        "9189bd07"
+        "9189bd07",
+        "e8b4ace1"
       ]
     },
     {
@@ -108,5 +111,6 @@
     }
   ],
   "worker_verification": "Coordinator read all five actual-launch ledgers; successful explicit model selections recorded, not independent backend model attestation.",
-  "scientific_status": "Finite physical-d=7 leading seeds at n=2 and n=3 now independently certified; arbitrary-n d7 and all microscopic unbounded-c CFT conclusions remain open."
+  "scientific_status": "Finite physical-d=7 leading seeds at n=2 and n=3 now independently certified; arbitrary-n d7 and all microscopic unbounded-c CFT conclusions remain open.",
+  "campaign_status": "All five initial assignments and selected follow-ups completed and published; all campaign cluster jobs finished. Further research recommendations are in FIRST_RESULTS.md."
 }

@@ -24,9 +24,11 @@ unequal velocities, reporting their total nonchiral Virasoro c. A common
 spacetime velocity is a separate property. Do not count ordered vacua,
 markers, blocked degrees of freedom or transient entropy as extra c.
 
-**Yes: d=9 frozen and d=10 mobile are the smallest explicit candidate
-families currently sourced in this repository. They are not proved
-minimal, and neither has a complete microscopic unbounded-c theorem.**
+**The developed pre-campaign small-d candidates were d=9 frozen and d=10
+mobile. The modified d=9 model remains the smallest alphabet here with
+an arbitrary-n leading-band proof. This campaign has added explicit d=7
+finite leading seeds at n=2 and n=3, with arbitrary-n growth still open.
+None is proved minimal or has a complete microscopic unbounded-c theorem.**
 The user's phrase “d=1 or 10” is interpreted as “d=9 or 10.” Literally,
 d=1 gives a one-dimensional many-body Hilbert space and only scalar
 Hamiltonians, so it has no nontrivial critical bulk or positive c.
@@ -45,6 +47,7 @@ The original nearest-neighbour question is stated by
 
 | Construction | Mechanism and intended c | Established ingredients | Remaining issue |
 |---|---|---|---|
+| New d=7 finite seeds | Single rail with physical data swaps and fields; leading n=2,3 modes | Independent exact nonresonant root certificates, full-Fock matching, zero-port selection | Arbitrary-n growth, nonzero-port selection and microscopic interacting IR; phase hierarchy remains |
 | Original frozen d=9 | A selected cell of n+1 sites holds n payload bits; virtual carriers generate n gapless fermion bands, predicting c=n | Exact legal-sector invariance; literal cluster checks; logical band certificates at n=9,10,11,12,14,16,20 | Original schedule is not proved for every n; microscopic interacting IR matching remains conditional |
 | Modified frozen d=9 | Biased vacuum clock and L1 readout give an arbitrary-n leading-band family | All-n simple roots and distinct pair sums; local fourth-order interaction bounds; exact nonzero-port ground-sector selection on compatible rings | All-scale interacting matching, dressed momentum margins and CFT identification; incompatible sizes require care |
 | Original mobile d=10 | Add one transparent vacancy to the original nine-state alphabet; predict n payload modes plus one density mode, c=n+1 | Corrected contact-weighted bond; finite sector certificates; a uniform canonical contact-response channel | Full thermodynamic mobile selection and finite-J/t matching; higher response channels and remainders |
@@ -182,6 +185,8 @@ report anything still uncommitted, unpushed or numerically running.
 ## Deployment status
 
 Prepared against main `c012f7c5` on November 28. Chat identifiers and
-observed startup/progress will be recorded in REGISTRY.json. Initial
+observed completion are recorded in REGISTRY.json. All five initial
+assignments and the selected follow-ups have completed; all campaign
+cluster jobs have finished. Results are in FIRST_RESULTS.md. Initial
 overview: OpenAI Codex, GPT-6 family, with repository review and the
 primary papers linked above. This deployment creates no new theorem.

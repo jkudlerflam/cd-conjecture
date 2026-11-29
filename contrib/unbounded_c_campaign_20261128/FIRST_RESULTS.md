@@ -69,6 +69,12 @@ cost. Full nonzero-port selection and microscopic IR matching remain open.
 The next discriminator is n>=4 within this explicitly stated six-control
 family, together with a structural route to arbitrary n.
 
+Team B also independently proves the formal leading onsite cancellation
+for every n under equal real A/B carriers and equal port magnitudes.
+The CAR reduce the two same-cell conversion branches to a scalar.
+This removes an unverified leading self-energy assumption in that family;
+it does not cancel higher conversion orders or prove arbitrary-n root growth.
+
 Sources: [Team A](../unbounded_smaller_d_20261128/README.md),
 [independent full-Fock and root audit](../unbounded_smaller_d_20261128/independent_audit/audit_d7_n2.json),
 [three-mode audit](../unbounded_smaller_d_20261128/independent_audit/N3_AUDIT.md),
@@ -136,6 +142,23 @@ one-pass filled-sea contraction both retain four roots. The projected
 forward norm is about .0344, but this is still a partial coupling budget,
 not an all-scale stability certificate.
 
+The focused follow-up derives the **complete connected three-cell
+fourth-order coefficient** from two-cell resolvents and a clock inverse.
+Its bound improves from leading O(zeta) to O(n zeta^2). Two researchers
+and the dedicated auditor reconstruct the coefficient independently.
+Odd port orders vanish, and the three-cell ring has no fourth-order
+triangle winding; sixth order is the first allowed three-edge contribution.
+Small rings of other lengths have their own exceptions.
+
+For the fixed diagnostic, the complete fourth-order model agrees with
+the accepted literal three-cell matrices within the declared numerical
+resolution. This is a finite-cluster check. The bulk local fourth-order
+norm is about 0.729 and 0.182 of the slow reference scale at lambda=.1
+and .05, respectively; a smaller ring norm cannot replace that local
+budget in a thermodynamic argument. Sixth order is not resolved by the
+remaining numerical discrepancies. See the
+[audited three-cell checkpoint](../unbounded_d9_ir_20261128/THREE_CELL_CHECKPOINT.md).
+
 Sources: [Gaussian proof](../unbounded_d9_ir_20261128/GAUSSIAN_BUDGET.md),
 [finite-order budget](../unbounded_d9_ir_20261128/FINITE_COUPLING.md),
 [parameter scope](../unbounded_d9_ir_20261128/INTERFACE.md).
@@ -153,7 +176,14 @@ seconds. Independent periodic spectra agree to 2.7e-15 and complete
 second-/fourth-order coefficients to 1.3e-17. One same-length wrong tiling
 lies higher at fixed couplings, without exhausting all sectors. The
 two-cell ring has a large winding correction, so its levels cannot be
-read as bulk-mode evidence. A three-cell comparison is in progress.
+read as bulk-mode evidence. The polished three-cell run, job **17797422**,
+also completed with exit `0:0`. It retains all 84,672 even-token states
+and all 64 logical Fock states. The vacuum-centered matrix errors against
+the full second-order model are 1.9078e-11 and 1.1896e-12 at lambda=.1
+and .05, a ratio 16.04. Including the independently derived complete
+fourth-order coefficient reduces them to 5.93e-14 and 1.03e-15, both below
+the declared diagnostic floor. The first, insufficiently orthogonal
+eigenvector output is preserved but superseded by this polished run.
 A failed JSON serialization attempt is preserved separately and is not
 counted as a successful numerical run.
 
@@ -220,7 +250,7 @@ used such an index for its closing link. A preserved unchanged-versus-fixed
 IAS comparison shows the old source failing its root assertion; explicit
 positive indices reproduce **every printed digit** of both saved 70-digit
 root records. The narrow source repair and old-README explanation are
-authorized; the historical numerical file and separate analytic all-n
+committed and pushed; the historical numerical file and separate analytic all-n
 proof are preserved. This corrects reproducibility, not the root values
 or the analytic theorem. The
 [runtime comparison](../unbounded_d9_numerics_20261128/data/m3_raw/compatibility.json)
@@ -230,9 +260,12 @@ records version, source hashes and both outcomes.
 
 The five managers own disjoint contribution folders and synchronize Git
 under a common atomic lock. The coordinator owns shared top-level summaries.
-The first follow-ups have extended the seven-state seed to n=3 and supplied
-an independent control-family audit. Work continues on actual finite-g
-interactions and three-cell d=9 spectra. The measured N14 response
-continuation is complete. Uniform d10 response bounds and control of
-higher-order remainders remain open. Successful finite seeds and pilot runs are
-kept distinct from a microscopic unbounded-c conclusion.
+All five initial assignments and selected follow-ups are complete and
+published, with no campaign cluster job left running. The follow-ups
+extended the seven-state seed to n=3, independently audited its control
+family, matched the complete d=9 three-cell fourth order, and completed
+the measured N14 response continuation. The next recommendations are
+n>=4 and a structural arbitrary-n mechanism at d=7; a resolved complete
+sixth-order d=9 comparison; and controlled determinant response evaluation
+plus uniform d10 response/remainder bounds. These are next research tasks,
+not claims that the microscopic unbounded-c problem is settled.

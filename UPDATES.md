@@ -16,8 +16,11 @@ The balanced-defect source calculation also gives a much smaller adverse
 second-order bound, with higher connected terms still unresolved. All
 five managers launched two researchers and a dedicated auditor; follow-ups
 have passed n=3 with independent LL/RR coefficients and completed the
-measured N14 continuation; further work targets larger n and the connected
-finite-coupling d=9 ring correction. No unbounded-c or minimal-d theorem
+measured N14 continuation. The complete connected d=9 fourth-order model
+now matches the 84,672-state three-cell calculation within its numerical
+resolution; a prior high-precision source fix reproduces the saved roots.
+All five first rounds and selected follow-ups are published, with no
+campaign cluster jobs still running. No unbounded-c or minimal-d theorem
 is claimed (REPORT §9.221).
 
 ## 2026-11-28: five teams for fixed-d unbounded central charge
