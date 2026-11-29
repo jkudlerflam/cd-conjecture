@@ -11,6 +11,7 @@ import json
 from pathlib import Path
 
 import numpy as np
+from scipy.linalg import eig
 from scipy.sparse import csc_matrix
 from scipy.sparse.linalg import splu
 
@@ -180,6 +181,83 @@ def direct_swap(n, v):
     return {"n": n, "clock": v.tolist(), "factor": float(factor), "full_Fock_max_abs_error": float(err)}
 
 
+def rational_inverse(matrix):
+    dim = len(matrix)
+    work = [row.copy() + [Fraction(i == j) for j in range(dim)] for i, row in enumerate(matrix)]
+    for j in range(dim):
+        pivot = next(i for i in range(j, dim) if work[i][j])
+        work[j], work[pivot] = work[pivot], work[j]
+        work[j] = [x / work[j][j] for x in work[j]]
+        for i in range(dim):
+            if i != j:
+                scale = work[i][j]
+                work[i] = [x - scale * y for x, y in zip(work[i], work[j])]
+    result = [row[dim:] for row in work]
+    assert all(sum(a * b for a, b in zip(matrix[i], (row[j] for row in result))) == int(i == j)
+               for i, j in product(range(dim), repeat=2))
+    return result
+
+
+def exact_corner():
+    # p=q=g_R=1, g_L=-1; mass=2, walk=1/2. C_i=P_i+P_(i+1).
+    square = list(product(range(3), repeat=2))
+    pair = [[Fraction(4 * (a == b)) - Fraction(sum(abs(u - v) for u, v in zip(a, b)) == 1, 2)
+             for b in square] for a in square]
+    r = rational_inverse(pair)
+    x = [row[square.index((2, 0))] for row in r]
+    t = [[2 * sum(x[u] * r[u][v] * x[v] for u, a in enumerate(square) if a[0] in (i, i + 1)
+                for v, b in enumerate(square) if b[1] in (j, j + 1))
+          for j in range(2)] for i in range(2)]
+    s = t[::-1]
+    a, off = s[0]
+    b = s[1][1]
+    assert s[1][0] == off and a > 0 and b > 0 and off > 0 and a * b - off ** 2 > 0
+    beta = -a - b
+    assert t[1][0] + beta == -b and t == [[off, b], [a, off]]
+    return {"scope": "Leading hopping T=JS, with AB and BA port coefficients +1",
+            "mass": "2", "walk": "1/2", "right_rung": "1", "left_rung": "-1",
+            "S": [[str(v) for v in row] for row in s], "beta": str(beta),
+            "energies": "2(s cos(k) ± b sin(k)), s=S01>0, b=S11>0",
+            "linear_root_count": 4, "opposite_pair_sums_collide": True}
+
+
+def numerical_corner():
+    n, mass, walk = 4, 2, 0.9
+    _, _, h = scalar_blocks(n, mass, walk, 1, 1, -1, 1)
+    t = h[:n, n:].real
+    s = t[::-1]
+    err = np.linalg.norm(s - s.T, 2)
+    assert err < 1e-14 and np.min(np.linalg.eigvalsh(s)) > 0
+    beta = -1.5 / np.linalg.inv(s)[0, 0]
+    qmat = s.copy()
+    qmat[0, 0] += beta
+    bmat = qmat[::-1, ::-1]
+    vals, vecs = eig(qmat, bmat)
+    errs = [np.linalg.norm(qmat @ u - v * (bmat @ u)) for v, u in zip(vals, vecs.T)]
+    unit = [v for v in vals if abs(abs(v) - 1) < 1e-10]
+    assert len(unit) == 2 and min(abs(np.imag(v)) for v in unit) > 0.3
+    hopping = qmat[::-1, :]
+    slopes, roots = [], []
+    for xi in unit:
+        for branch in (0, 1):
+            k = (np.pi - np.angle(xi)) / 2 - np.pi * branch
+            phase = np.exp(1j * k)
+            symbol = phase * hopping + np.conj(phase) * hopping.T
+            levels, modes = np.linalg.eigh(symbol)
+            near = np.argmin(abs(levels))
+            assert abs(levels[near]) < 1e-13 and np.sort(abs(levels))[1] > 1e-6
+            u = modes[:, near]
+            velocity = np.vdot(u, (1j * phase * hopping - 1j * np.conj(phase) * hopping.T) @ u).real
+            assert abs(velocity) > 1e-6
+            roots.append(float(k))
+            slopes.append(float(velocity))
+    return {"n": n, "mass": mass, "walk": walk, "right_rung": 1, "left_rung": 1,
+            "AB_port": -1, "BA_port": 1, "beta_recipe": "-1.5/(S^-1)00", "beta": float(beta),
+            "S_symmetry_residual": float(err), "eigenvalues": [as_pair(v) for v in vals],
+            "pencil_max_abs_residual": float(max(errs)), "unit_root_angles": roots,
+            "orthonormal_bloch_slopes": slopes}
+
+
 def as_pair(value):
     return [float(np.real(value)), float(np.imag(value))]
 
@@ -198,6 +276,8 @@ def main():
         "direct_RL_exchange": [direct_swap(n, v / np.linalg.norm(v)) for n, v in (
             (1, np.ones(2)), (2, np.array([4, 2, 1])), (3, np.array([8, 4, 2, 1])),
         )],
+        "matched_real_rungs_extra_RL_exchange_n2": exact_corner(),
+        "matched_real_rungs_extra_RL_exchange_n4": numerical_corner(),
     }
     destination = Path(__file__).with_name("clock_variant_checks.json")
     destination.write_text(json.dumps(result, indent=2) + "\n")

@@ -1,0 +1,85 @@
+{
+  "verified_at_utc": "2026-11-29T14:35:03.378555+00:00",
+  "python": "3.12.3",
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "workers": 1,
+  "processes": [
+    {
+      "script": "clock/check_rungs.py",
+      "exit": 0,
+      "time_seconds": 0.1497,
+      "reference": "clock/check_rungs.json",
+      "reference_matches": true
+    },
+    {
+      "script": "clock/check_bias.py",
+      "exit": 0,
+      "time_seconds": 0.0967,
+      "reference": "clock/check_bias.json",
+      "reference_matches": true
+    },
+    {
+      "script": "route/corner_bond.py",
+      "exit": 0,
+      "time_seconds": 0.0299,
+      "reference": null,
+      "reference_matches": null
+    },
+    {
+      "script": "route/corner_seed.py",
+      "exit": 0,
+      "time_seconds": 0.59,
+      "reference": "route/corner_seed.json",
+      "reference_matches": true
+    },
+    {
+      "script": "audit/check_clock_variants.py",
+      "exit": 0,
+      "time_seconds": 0.293,
+      "reference": null,
+      "reference_matches": null
+    },
+    {
+      "script": "audit/check_corner_seed.py",
+      "exit": 0,
+      "time_seconds": 0.4465,
+      "reference": null,
+      "reference_matches": null
+    },
+    {
+      "script": "critical_rung.py",
+      "exit": 0,
+      "time_seconds": 0.1762,
+      "reference": "critical_rung.json",
+      "reference_matches": true
+    },
+    {
+      "script": "selector_checks.py",
+      "exit": 0,
+      "time_seconds": 0.0921,
+      "reference": "selector_checks.json",
+      "reference_matches": true
+    }
+  ],
+  "local_markdown_links": "passed",
+  "python_syntax": "passed",
+  "sha256": {
+    "audit/check_clock_variants.py": "9c5ad8ba8f19dcdbe56677c8379d99971d212d355ee83d738ce29530d861e586",
+    "audit/check_corner_seed.py": "8538616354f32eeef0805ae761f975dc36a60d5795134d3f55ef3a6a32b16641",
+    "audit/clock_variant_checks.json": "bd92fbdb81478104371ebacd6c995037e0832ddf03829aca936cf9b4846c7949",
+    "audit/corner_seed_checks.json": "b43d29f51c06e6481cd147e88b856a42d77fc6fe62cb876ae09eb707051cb30e",
+    "bond.py": "2945790e06bea06d2213222fc82bef8eeaa90ccb1779ee843dd9f90008c22205",
+    "clock/check_bias.json": "c8623308e05184ec1e0fe41fd6c38d9f90248638bc08babf5a1abddbf88d358c",
+    "clock/check_bias.py": "60d632d6c76047ebb24fb9e0d2cf3d9d8ca488b9a82c5b695a09bd0c09bb4f33",
+    "clock/check_rungs.json": "a0f2abf667a3350114b5778d1ee858d28a95214bdeb974f5309369fb5c80ea31",
+    "clock/check_rungs.py": "86638afc2d8018098e9a6d0b134e2d6740f4b7474ed669c734c2c38feea505dd",
+    "critical_rung.json": "731645b978eee3dc613f440cb0cb36ce1517b773c77ebd7dba2105067aaf3e9e",
+    "critical_rung.py": "d345cf374e99b3b4f21ee6aad657ec00ea53d057957ded991517c4ef04465d0e",
+    "route/corner_bond.py": "bea13f69ec5b67f192562f0a7cc8f658935a202caf2b85dd965aac60013d3fac",
+    "route/corner_seed.json": "9e2331abf3b75dab187fd5b62089ba66b9090e1989c80636b385a6bfb54b327b",
+    "route/corner_seed.py": "32c955e69fd59324deb7c1462689f34fb31a25cbb3664a2bca89f1303ba24887",
+    "selector_checks.json": "0a4899568946bf05c30c0a5b33199782a5601e5ec9808fdd54633f296899d1c6",
+    "selector_checks.py": "ec347fe5b5c4644b8f2ceb9e0e041b305109cabb9e2401d43de52f9262e72081"
+  }
+}

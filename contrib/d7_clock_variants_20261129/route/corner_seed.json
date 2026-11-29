@@ -1,0 +1,79 @@
+{
+  "mass": 2,
+  "active_walk": 1,
+  "vacuum_walk": 1,
+  "n": 2,
+  "T0": [
+    [
+      "-4071/1404928",
+      "-1367/702464"
+    ],
+    [
+      "-12343/702464",
+      "-9/1024"
+    ]
+  ],
+  "direct_RL_visibility": "9/16",
+  "weak_units": "tau=lambda^2*g^2/16",
+  "physical_controls": [
+    "1/256",
+    "1/32",
+    "1/256"
+  ],
+  "control_order": [
+    "Q/2",
+    "RL real",
+    "RL imaginary"
+  ],
+  "tangent_half_angle_brackets": [
+    [
+      "-97/100",
+      "-21/25"
+    ],
+    [
+      "-12/25",
+      "-197/500"
+    ],
+    [
+      "3/20",
+      "31/100"
+    ],
+    [
+      "89/100",
+      "99/100"
+    ]
+  ],
+  "robustness": [
+    {
+      "relative_radius": "1/50",
+      "subboxes": 27,
+      "coarse_endpoint_polynomial_margin": 2.2495685180638955e-06,
+      "certified_pair_product_chord_lower": 0.10000196459342539
+    },
+    {
+      "relative_radius": "3/100",
+      "subboxes": 64,
+      "coarse_endpoint_polynomial_margin": 1.5556777784261046e-06,
+      "certified_pair_product_chord_lower": 0.03378283619037118
+    }
+  ],
+  "point_certified_pair_product_chord_lower": 0.2356581641066416,
+  "point_angles": [
+    -1.466754798449298,
+    -0.8282939072212705,
+    0.45681744624945986,
+    1.5057218994172312
+  ],
+  "point_slopes_in_tau": [
+    -0.009845313660181917,
+    -0.00447337909813794,
+    0.003864486100044085,
+    0.01507177026312758
+  ],
+  "reciprocal_seed": {
+    "projected_RL_exact": "6855/351232",
+    "physical_RL_over_tau": "2285/65856",
+    "certified_speed_lower_in_tau": 0.009342422390546468
+  },
+  "strong_parameter_audit": "t_W=w=1, Delta=2-sqrt(2), g and lambda variable"
+}

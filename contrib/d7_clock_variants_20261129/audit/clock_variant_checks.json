@@ -189,5 +189,69 @@
       "factor": 0.24415224913494812,
       "full_Fock_max_abs_error": 2.7755575615628914e-17
     }
-  ]
+  ],
+  "matched_real_rungs_extra_RL_exchange_n2": {
+    "scope": "Leading hopping T=JS, with AB and BA port coefficients +1",
+    "mass": "2",
+    "walk": "1/2",
+    "right_rung": "1",
+    "left_rung": "-1",
+    "S": [
+      [
+        "1609493129/41854210048",
+        "59897865/41854210048"
+      ],
+      [
+        "59897865/41854210048",
+        "5095817/41854210048"
+      ]
+    ],
+    "beta": "-807294473/20927105024",
+    "energies": "2(s cos(k) \u00b1 b sin(k)), s=S01>0, b=S11>0",
+    "linear_root_count": 4,
+    "opposite_pair_sums_collide": true
+  },
+  "matched_real_rungs_extra_RL_exchange_n4": {
+    "n": 4,
+    "mass": 2,
+    "walk": 0.9,
+    "right_rung": 1,
+    "left_rung": 1,
+    "AB_port": -1,
+    "BA_port": 1,
+    "beta_recipe": "-1.5/(S^-1)00",
+    "beta": -0.02535531556308509,
+    "S_symmetry_residual": 4.384616271224156e-18,
+    "eigenvalues": [
+      [
+        1900.467622206899,
+        0.0
+      ],
+      [
+        0.9437125619707479,
+        0.33076668571457796
+      ],
+      [
+        0.9437125619707478,
+        -0.33076668571457796
+      ],
+      [
+        0.000526186286109295,
+        0.0
+      ]
+    ],
+    "pencil_max_abs_residual": 1.5721029813373044e-16,
+    "unit_root_angles": [
+      1.4022383897689277,
+      -1.7393542638208654,
+      1.7393542638208654,
+      -1.4022383897689277
+    ],
+    "orthonormal_bloch_slopes": [
+      -0.0003500135051755295,
+      0.00035001350517552927,
+      -0.00035001350517552927,
+      0.0003500135051755295
+    ]
+  }
 }

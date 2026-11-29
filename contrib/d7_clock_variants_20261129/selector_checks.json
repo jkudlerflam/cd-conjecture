@@ -1,0 +1,136 @@
+{
+  "all_supported_moves": {
+    "d": 7,
+    "hermitian_bond_shape": [
+      49,
+      49
+    ],
+    "nonzero_hermitian_transitions": 13,
+    "directed_offdiagonal_matrix_units": 26,
+    "directed_four_site_contexts": 1274,
+    "violations": 0
+  },
+  "active_and_neutral_clock_bias": [
+    {
+      "payload_bits": 0,
+      "single_endpoint_ev": -1.0,
+      "double_endpoint_ev": -1.0625,
+      "geometric_vector_residual": 0.0
+    },
+    {
+      "payload_bits": 1,
+      "single_endpoint_ev": -1.0590169943749475,
+      "double_endpoint_ev": -1.0625,
+      "geometric_vector_residual": 0.0
+    },
+    {
+      "payload_bits": 2,
+      "single_endpoint_ev": -1.0622851345323874,
+      "double_endpoint_ev": -1.0625,
+      "geometric_vector_residual": 8.673617379884035e-18
+    },
+    {
+      "payload_bits": 3,
+      "single_endpoint_ev": -1.0624865874454659,
+      "double_endpoint_ev": -1.0625,
+      "geometric_vector_residual": 0.0
+    },
+    {
+      "payload_bits": 4,
+      "single_endpoint_ev": -1.0624991618022888,
+      "double_endpoint_ev": -1.0625,
+      "geometric_vector_residual": 1.734723475976807e-18
+    },
+    {
+      "payload_bits": 5,
+      "single_endpoint_ev": -1.0624999476130699,
+      "double_endpoint_ev": -1.0625,
+      "geometric_vector_residual": 0.0
+    },
+    {
+      "payload_bits": 6,
+      "single_endpoint_ev": -1.0624999967258197,
+      "double_endpoint_ev": -1.0625000000000004,
+      "geometric_vector_residual": 1.0842021724855044e-19
+    },
+    {
+      "payload_bits": 7,
+      "single_endpoint_ev": -1.062499999795364,
+      "double_endpoint_ev": -1.0625,
+      "geometric_vector_residual": 0.0
+    },
+    {
+      "payload_bits": 8,
+      "single_endpoint_ev": -1.0624999999872102,
+      "double_endpoint_ev": -1.0625,
+      "geometric_vector_residual": 0.0
+    }
+  ],
+  "finite_coupling_selection_examples": [
+    {
+      "n": 2,
+      "physical_length_per_cell": 3,
+      "a": 2,
+      "Delta": 0.5857864376269049,
+      "W_walk": 1,
+      "active_walk": 1,
+      "nu": 0.48716257924825324,
+      "g": 0.25,
+      "lam": 0.03125,
+      "visibility": 0.06249999999999997,
+      "tau": 3.8146972656249983e-06,
+      "sigma": 0.10519656799814758,
+      "gamma": 0.026299141999536896,
+      "isolated_weak_norm_per_site_upper": 1.490116119384765e-08,
+      "cut_norm_upper": 0.044194293961161514,
+      "energy_margin_per_wrong_cell_lower": 0.01680792047117978,
+      "nonzero_onsite_projectors": 5,
+      "full_modulus_spread": 72004390.15240872,
+      "full_real_quadrature_spread": 72004390.15240872,
+      "invariants": {
+        "d": 7,
+        "hermitian_bond_shape": [
+          49,
+          49
+        ],
+        "nonzero_hermitian_transitions": 10,
+        "directed_offdiagonal_matrix_units": 20,
+        "directed_four_site_contexts": 980,
+        "violations": 0
+      }
+    },
+    {
+      "n": 4,
+      "physical_length_per_cell": 5,
+      "a": 2,
+      "Delta": 0.2679491924311226,
+      "W_walk": 1,
+      "active_walk": 0.25,
+      "nu": 1.2722914399315188,
+      "g": 0.25,
+      "lam": 0.00390625,
+      "visibility": 0.0069444444444444415,
+      "tau": 6.622738308376733e-09,
+      "sigma": 0.022064945291510818,
+      "gamma": 0.0036774908819184695,
+      "isolated_weak_norm_per_site_upper": 0.0,
+      "cut_norm_upper": 0.005524271728019903,
+      "energy_margin_per_wrong_cell_lower": 0.011016401835471012,
+      "nonzero_onsite_projectors": 3,
+      "full_modulus_spread": 734.5782581522051,
+      "full_real_quadrature_spread": 1577.2064075393448,
+      "invariants": {
+        "d": 7,
+        "hermitian_bond_shape": [
+          49,
+          49
+        ],
+        "nonzero_hermitian_transitions": 10,
+        "directed_offdiagonal_matrix_units": 20,
+        "directed_four_site_contexts": 980,
+        "violations": 0
+      }
+    }
+  ],
+  "scope": "Selector witnesses. Central charge and finite-coupling spectral matching remain open."
+}

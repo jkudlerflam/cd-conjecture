@@ -31,3 +31,18 @@ All times below are UTC on November 29.
   literal-vs-CAR entry error was below 6e-17. The fixed-rung large-mass
   obstruction is available in the interface. Manager is checking scaled
   tridiagonal readouts and the critical relative-rung tuning.
+- 14:25. First interface and literal Fock audit pushed to main as
+  `3de171ee`. Upstream comparison was 0 ahead/0 behind.
+- By 14:31. Independent proofs and exact certificates verified a tuned
+  n=4 four-crossing escape and a simpler n=2 nonresonant dyadic seed
+  with an independent ±3% robustness box. The active endpoint bias
+  proof includes positive path profiles with different endpoint filters.
+- By 14:35. The three workers froze their first-checkpoint records.
+  Manager reran eight scripts, also checking hashes, source syntax and
+  document links. The selector extension includes the new RL corner,
+  both rungs, positive active bias and optionally one W endpoint.
+  No Team C IAS job was needed for this first checkpoint.
+- 14:33–14:35. The coordinator requested one separate n=5 test with the
+  literal extra WR1 projector. Same workers resumed in disjoint
+  `n5/search/`, `n5/conditioning/` and `n5/audit/` folders. The manager
+  will test a complementary four-variable trace-kernel construction.

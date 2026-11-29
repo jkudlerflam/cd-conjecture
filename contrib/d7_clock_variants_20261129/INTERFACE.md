@@ -63,3 +63,26 @@ For this tuning use the moment matrix `C_(a+1,b)−conjugate(nu) C_(a,b)`
 and one additional common power `x`; its leading square minor can be singular
 only at a finite set of `nu`. This gives concrete exceptional parameters
 to probe. No interacting central charge follows from this coefficient.
+
+At n=4 the exceptional block determinant is 8(13−11t+3t²) with
+t=conjugate(nu). Taking ν(x) on the rank-one block curve through either
+simple exceptional root leaves two distinct cosine phases to first order
+in the reduced kernel. This gives **four simple resonant crossings** for
+all sufficiently slow positive walking along the curve. At the rational
+point a=2,w=1/4,r=1,l=(19/10+i)/256, independent exact Sturm counts both
+give four roots and Euclidean slopes of magnitude 1.65e−10 to 4.18e−10 in
+τ units. [Proof and interval data](CRITICAL_RUNG.md)
+
+The simpler nonresonant n=2 point uses a=2,w=q_W=1,p=−1,q=1,r=1,l=0,
+K=0, h_Q/τ=1/256 and t_RL/τ=(8+i)/256. The physical corner projection
+is 9/16 and τ=λ²g²/16. Four simple roots and all ten distinct products
+are certified with chord >.23565 at the point and >.03378 throughout
+independent relative ±3% tolerances on the three weak real controls.
+This uses ten Hermitian transition supports. [Full certificate](route/README.md)
+
+The [fixed-charge variational replacement](SELECTOR.md) covers both new
+physical rungs and the direct RL exchange at positive port on compatible
+rings, including a one-ended biased neutral clock. Adding a second
+matched endpoint bias makes the W clock exactly geometric and removes
+the bare length selector. All tuples in these results keep their
+coefficients fixed as the chain length grows.
