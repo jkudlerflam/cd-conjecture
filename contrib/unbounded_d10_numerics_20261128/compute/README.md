@@ -81,13 +81,14 @@ D=1,352,078 and 16,930,368 entries; the CSR alone uses 208,572,732
 bytes. Contacts use 16,224,936 bytes and separators use 14,872,858 bytes.
 Construction buffers, the transpose used for a symmetry check, and CG
 vectors add memory; actual peak RSS must be read from the pilot.
-Both validated IAS jobs used one CPU, 2 GB, five-minute allocations.
+The N10 and N12 validated IAS jobs used one CPU, 2 GB, five-minute allocations.
 The N10 pilot justified the N12 continuation at the same limits.
 
 | N=V | build seconds | ground-vector seconds | total solver seconds | peak RSS bytes | final CG relative residual |
 | ---: | ---: | ---: | ---: | ---: | ---: |
 | 10 | 0.1617 | 0.1568 | 0.5972 | 109,035,520 | 7.29e−13 |
 | 12 | 1.5830 | 1.2692 | 6.6917 | 625,856,512 | 7.37e−13 |
+| 14 | 36.8127 | 48.5961 | 245.8755 | 9,033,125,888 | 8.51e−13 |
 
 Slurm jobs 17797316 and 17797323 both completed with exit 0:0 and
 eight-second allocation elapsed time. They ran on typhon-node11 with
@@ -96,7 +97,7 @@ thread. The small raw results, accounting, manifests and uploaded
 snapshots are preserved in the parent contribution's `results/` folder.
 The source SHA-256 is
 `ca27c231ea0d1fe0b92bff888158d1670f7901816dfe51f045f7466207b65fa2`
-for both runs and the audited source. No large vectors were fetched.
+for all three runs and the audited source. No large vectors were fetched.
 
 After these measurements, the coordinator requested a resource estimate
 and prepared N14 continuation, to be considered only after publishing
@@ -112,11 +113,16 @@ scaling predicts about 121 seconds, with checkpoint and filesystem
 variability still to be measured. Each response-vector checkpoint is
 160,466,400 bytes and stays remotely outside `results/`.
 
-The prepared `n14.job.json` retains the exact audited solver. Creating
-the estimate and recipe is not a submission or a numerical N14 result;
-the manager alone decides and records any fresh run after the publication
-checkpoint. This is a measured continuation rather than an unchecked
-size escalation. N14, like N12, is incompatible with period ten.
+After the N10/N12 checkpoint was published, the manager submitted the
+unchanged solver using `n14.job.json` (Slurm job 17797368). The N14 allocation completed
+with exit 0:0 in 249 seconds. Actual solver time was 245.88 seconds,
+about 2.04 times the simple 120.57-second prediction, and actual peak
+RSS was 9.03 GB, below both the 10.73-GB scaled estimate and the
+24-GB allocation. The slower scaling is visible separately in basis
+construction, the ground-vector product, and the two CG stages
+(104.30 and 43.63 seconds). This measured outcome should replace the
+simple timing model in any subsequent planning. No larger run is
+requested. N14, like N12, is incompatible with period ten.
 
 Two solves at relative tolerances 1e−9 and 1e−12 record actual residuals
 and changes in every gamma. The second starts from the first solution.
@@ -166,8 +172,9 @@ python3 tools/typhon/typhon.py submit FRESH_RUN_NAME \
   contrib/unbounded_d10_numerics_20261128/compute/n10.job.json
 ```
 
-The N12 recipe is analogous and must follow the validated N10 pilot.
-Both recipes list the actual source/input files, direct small output to
+The N12 recipe is analogous and followed the validated N10 pilot.
+The N14 recipe was prepared from the measured N12 costs and submitted
+only after the first published checkpoint. All recipes list the actual source/input files, direct small output to
 `../results/response.json`, and place vectors in `../checkpoints`.
 Use the driver's status, logs and fetch commands; completion requires
 Slurm allocation state `COMPLETED`, exit `0:0`, and passing numerical
@@ -185,6 +192,7 @@ To regenerate the published summary, table and CSV from preserved results:
 python3 contrib/unbounded_d10_numerics_20261128/compute/summarize_response.py \
   contrib/unbounded_d10_numerics_20261128/results/uc28-e-n10-20261128t2347/results/response.json \
   contrib/unbounded_d10_numerics_20261128/results/uc28-e-n12-20261128t2349/results/response.json \
+  contrib/unbounded_d10_numerics_20261128/results/uc28-e-n14-20261129t0000/results/response.json \
   --prior contrib/markerless_thermodynamic_selector_20261118/checks.json \
   --output contrib/unbounded_d10_numerics_20261128/compute/response_summary.json \
   --markdown contrib/unbounded_d10_numerics_20261128/compute/response_table.md \
@@ -194,12 +202,18 @@ python3 contrib/unbounded_d10_numerics_20261128/compute/summarize_response.py \
 The prior N4,6,8 rows are explicitly labeled 2026-11-18 saved results.
 Their relative residuals are reconstructed from the reported absolute
 residual and sqrt(alpha(1−alpha)); unavailable source-snapshot and
-tolerance-comparison fields are left empty. N10 and N12 are the new
+tolerance-comparison fields are left empty. N10, N12 and N14 are the new
 IAS results. The N10 all-q vector agrees with the prior saved vector
 within 2.33e−14. The new N12 ground residual is 7.66e−15, contact error
 8.33e−16, canonical q=0 reference error 8.81e−15, and maximum change
 when tightening CG tolerance is 3.49e−11. Its conservative residual
 diagnostic bounds are recorded in `response_summary.json`.
+
+For N14 the ground residual is 1.01e−14, maximum contact error
+7.44e−15, canonical q=0 reference error 1.65e−14, and maximum change
+when tightening CG tolerance is 1.42e−11. Source snapshots, successful
+allocation exits, direct DFTs, positivity and CSR size formulas were
+rechecked for all three fetched runs in `fetched_checks.json`.
 
 The independent auditor compared the entire compact operator with a
 separately constructed boson-coordinate operator in nine small (N,V)
@@ -218,16 +232,26 @@ it is not an extrapolation theorem or a bound.
 
 The [finite-size table](response_table.md) and
 [CSV with provenance](finite_size_response.csv) extend the local and
-nonzero-q response data to N12. At N12,
+nonzero-q response data to N14. At N12,
 T_N=0.0920060129432, M_N=0.192285638772,
 gamma(2pi/N)=0.102689298422 and gamma(pi)=0.0938513883357.
 Both the maximum response and the fixed-pi response rise from N10;
 their changes have different meanings because q1 moves with N.
+At N14, T_N=0.0930051516542, M_N=0.192394862592,
+gamma(2pi/N)=0.102990156465 and gamma(pi)=0.0938862734541.
 
-N12 is incompatible with the original period-10 background. Its q values
+N12 and N14 are incompatible with the original period-10 background. Their q values
 must not be interpolated and labeled exact period-10 harmonics. N10 is
 compatible but cannot contain the actual 20-site balanced patch plus
 unchanged exterior, so its free-bath response also is not a literal
 thermodynamic selector comparison. A different scalable algorithm would
 be required for compatible larger sizes such as N20. Finite response
 saturation proves neither a uniform bound nor a microscopic CFT.
+
+The possible next algorithm is described in
+[DETERMINANT_ROUTE.md](DETERMINANT_ROUTE.md) and
+[DETERMINANT_HEAT_CHECKS.md](DETERMINANT_HEAT_CHECKS.md): a roots-filtered
+Cauchy–Binet representation of the exact contact heat kernel, with
+independent tiny-case normalization, precision and sector-gap checks.
+Naive float64 evaluation fails at long imaginary time, and no compatible
+N20 susceptibility integral is claimed.

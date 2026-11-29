@@ -16,5 +16,14 @@
     "csr_size_formula_matches": true,
     "positive_response": true,
     "source_sha256": "ca27c231ea0d1fe0b92bff888158d1670f7901816dfe51f045f7466207b65fa2"
+  },
+  {
+    "run": "uc28-e-n14-20261129t0000",
+    "archive_source_matches": true,
+    "allocation_completed_zero_exit": true,
+    "independent_direct_DFT_error": 1.936859739743747e-16,
+    "csr_size_formula_matches": true,
+    "positive_response": true,
+    "source_sha256": "ca27c231ea0d1fe0b92bff888158d1670f7901816dfe51f045f7466207b65fa2"
   }
 ]

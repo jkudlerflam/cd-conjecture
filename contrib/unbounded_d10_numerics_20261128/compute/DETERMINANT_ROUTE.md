@@ -67,8 +67,10 @@ The full rows and source hash are preserved in `determinant_time.json`.
 The problem is not missing particle-hole states. Complex root filtering
 must cancel unconstrained subset contributions, while weighted Gram
 matrices become ill-conditioned and the q=0 connected kernel subtracts
-a constant ground contribution. High-precision determinants, explicit
-low-state subtraction, a stable representation or a controlled spectral
-tail may repair this, but none is yet implemented or certified. This
+a constant ground contribution. The auditor's separate 50/80-digit
+implementation repairs selected tiny tau=16 cases. A validated large-N
+scheme combining adequate precision, explicit low-state subtraction or
+another stable representation with a controlled spectral tail remains
+unimplemented. This
 failure is specific to naive float64 evaluation at long imaginary time;
 it neither refutes the exact identity nor proves a divergent response.

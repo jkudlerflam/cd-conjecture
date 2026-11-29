@@ -46,5 +46,29 @@
     "neighbor_M": 0.19228563877158825,
     "total_solver_seconds": 6.691697146743536,
     "peak_rss_bytes": 625856512
+  },
+  {
+    "run": "uc28-e-n14-20261129t0000",
+    "job": "17797368",
+    "state": "COMPLETED",
+    "exit_code": "0:0",
+    "snapshot_sha256": "c43eb03914932a809655937102f38da19a313a655e806499c0f9527ba9936c62",
+    "source_sha256": "ca27c231ea0d1fe0b92bff888158d1670f7901816dfe51f045f7466207b65fa2",
+    "input_sha256": "c4381315ae2b764e68a44c814599ef554a0229cb45fc198bcd09fa30ee6e35bc",
+    "response_sha256": "e304163f93436dbe82131517aaa4f1b3831d597f2b29eeef1539e33ffbe3dcd9",
+    "N": 14,
+    "V": 14,
+    "dimension": 20058300,
+    "ground_residual": 1.0083055059087937e-14,
+    "true_relative_response_residual": 8.51375933565429e-13,
+    "max_gamma_tolerance_change": 1.4183487717644994e-11,
+    "prior_N10_max_error": null,
+    "local_T": 0.09300515165415159,
+    "gamma_zero": 0.025254866064419214,
+    "gamma_q1": 0.10299015646524412,
+    "gamma_pi": 0.09388627345409548,
+    "neighbor_M": 0.19239486259166366,
+    "total_solver_seconds": 245.8755025267601,
+    "peak_rss_bytes": 9033125888
   }
 ]

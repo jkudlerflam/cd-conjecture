@@ -1,0 +1,7 @@
+{"phase": "building", "N": 14, "V": 14, "dimension": 20058300}
+{"phase": "ground_ready", "N": 14, "timings": {"build_seconds": 36.81270423159003, "ground_seconds": 48.59608528390527}, "ground_residual": 1.0083055059087937e-14, "peak_rss_bytes": 9033125888}
+{"phase": "cg", "N": 14, "rtol": 1e-09, "iterations": 20, "seconds": 38.34551211819053}
+{"phase": "cg", "N": 14, "rtol": 1e-09, "iterations": 40, "seconds": 76.80641173198819}
+{"phase": "cg_complete", "N": 14, "rtol": 1e-09, "info": 0, "iterations": 52, "seconds": 104.2977810241282, "true_relative_residual": 7.904280672926914e-10, "local_T": 0.09300515165415149, "gamma_max": 0.10299015646478127}
+{"phase": "cg_complete", "N": 14, "rtol": 1e-12, "info": 0, "iterations": 19, "seconds": 43.63488667085767, "true_relative_residual": 8.51375933565429e-13, "local_T": 0.09300515165415159, "gamma_max": 0.10299015646524412}
+{"status": "completed", "output": "../results/response.json", "total_seconds": 245.8755025267601, "peak_rss_bytes": 9033125888}

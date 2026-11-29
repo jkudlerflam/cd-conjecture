@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-28T23:52:21.003105+00:00",
+  "timestamp": "2026-11-29T00:04:47.022247+00:00",
   "records": [
     {
       "run": "uc28-e-n10-20261128t2347",
@@ -72,6 +72,42 @@
       "period_10_compatible": false,
       "elapsed_seconds": 6.691697146743536,
       "peak_rss_bytes": 625856512
+    },
+    {
+      "run": "uc28-e-n14-20261129t0000",
+      "N": 14,
+      "V": 14,
+      "dimension": 20058300,
+      "job_id": "17797368",
+      "state": "COMPLETED",
+      "exit_code": "0:0",
+      "allocation_cpus": 1,
+      "requested_memory": "24G",
+      "snapshot_sha256": "c43eb03914932a809655937102f38da19a313a655e806499c0f9527ba9936c62",
+      "source_sha256": "ca27c231ea0d1fe0b92bff888158d1670f7901816dfe51f045f7466207b65fa2",
+      "config_sha256": "c4381315ae2b764e68a44c814599ef554a0229cb45fc198bcd09fa30ee6e35bc",
+      "snapshot_and_provenance_verified": true,
+      "stderr_empty": true,
+      "raw_ground_norm": 0.999999999999983,
+      "ground_residual": 1.0083055059087937e-14,
+      "cg_true_residual": 3.8883732804269665e-13,
+      "cg_true_relative_residual": 8.51375933565429e-13,
+      "last_tolerance_gamma_change": 1.4183487717644994e-11,
+      "independent_DFT_max_error": 1.9905951886833861e-16,
+      "independent_uniform_gamma": 0.02525486606443562,
+      "reported_uniform_gamma": 0.025254866064419214,
+      "independent_uniform_error": 1.640701463578864e-14,
+      "smallest_nonzero_q": 0.4487989505128276,
+      "gamma_smallest_nonzero_q": 0.10299015646524412,
+      "local_T": 0.09300515165415159,
+      "neighbor_M": 0.19239486259166366,
+      "finite_N_gap_lower": 0.002294552782085419,
+      "residual_only_T_error_estimate": 7.739563690008416e-11,
+      "residual_only_gamma_error_estimate": 1.0835389166011783e-09,
+      "error_estimate_scope": "Floating residual diagnostic only; no interval roundoff or exact ground-state enclosure. Lower gap is finite-N and tends to zero.",
+      "period_10_compatible": false,
+      "elapsed_seconds": 245.8755025267601,
+      "peak_rss_bytes": 9033125888
     }
   ],
   "scope": "Read-only independent artifact/provenance, exact dimension/count and finite-N normalization checks. No thermodynamic extrapolation or new many-body solve."

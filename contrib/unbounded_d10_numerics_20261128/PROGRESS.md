@@ -64,3 +64,13 @@ Submitted uc28-e-n14-20261129t0000, Slurm17797368,1CPU24G10min after the publish
 ## 2026-11-29 00:01 UTC — N14 live checkpoint and connection retry
 
 Last successful N14 log: build36.81s, analytic ground48.60s, residual1.0083e-14, peakRSS9,033,125,888B. Since00:00UTC IAS status/log connections have intermittently timed out during SSH banner exchange or been closed by the login route. This is a monitoring connection failure, not a reported Slurm failure. Manager is retrying without duplicate submission; final N14 response remains unverified.
+
+## 2026-11-29 00:05 UTC — N14 completed, fetched and checked
+
+IAS access recovered. Slurm 17797368 completed exit 0:0 in249 allocated seconds; solver245.8755s, peakRSS9,033,125,888B. Final result fetched; actual archive/source/input SHA256 and residual/tolerance controls pass. T14=.09300515165415159/t; gamma(q1)=.10299015646524412/t; ground residual1.0083e-14; response relative residual8.5138e-13. Compute and auditor were assigned independent final postprocessing and provenance/DFT/canonical checks. All three jobs have completed, with large checkpoints left remotely.
+
+The exact heat-kernel identity, independently checked finite-sector gaps and documented double-precision failure were published as da30e1f4 while access recovered. Final publication will include N14 and the completed run state. No further numerical jobs are planned for this checkpoint.
+
+## 2026-11-29 00:07 UTC — final independent N14 audit
+
+The auditor independently passed the N14 accounting/source/config/archive checks, scalar DFT (error1.99e-16), and canonical q0 response (error1.64e-14). Compute independently checked fetched outputs and regenerated the complete N4/6/8/10/12/14 table with provenance and residual diagnostics. All worker files are frozen. All three workers completed their assigned research/audit and follow-ups; no further job is running or planned. Final publication includes the N14 artifacts and current claim/run summaries.

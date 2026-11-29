@@ -1,4 +1,4 @@
-# A sharper balanced-defect bound and N12 mobile response
+# A sharper balanced-defect bound and N14 mobile response
 
 2026-11-28. **[Proved with rational certificates; independently agent-checked; finite-size numerics.]** Team E studies the corrected ORIGINAL markerless d=10 mobile model. No modified d=9 clock/readout is imported. The microscopic bond remains Hermitian, one-site translation invariant and nearest neighbour, with coefficients fixed before physical length tends to infinity. No physical states, terms or controls are added; the existing coefficient hierarchy is unchanged.
 
@@ -27,7 +27,7 @@ The proof covers every momentum and every x=J alpha/omega>=0, including the infi
 
 ## Half-occupancy response
 
-The exact free vacancy bath at N=V has physical length L=2N. Compact combinatorial ranking and an analytic positive ground vector avoid a Python state dictionary and a ground-state Krylov basis. IAS reproduced N10 and completed N12 with no nonzero-q particle-hole truncation. Values below have units 1/t; t=1. The momentum q1=2pi/N changes with N, while pi is fixed.
+The exact free vacancy bath at N=V has physical length L=2N. Compact combinatorial ranking and an analytic positive ground vector avoid a Python state dictionary and a ground-state Krylov basis. IAS reproduced N10, completed N12, and then completed a measured N14 continuation with no nonzero-q particle-hole truncation. Values below have units 1/t; t=1. The momentum q1=2pi/N changes with N, while pi is fixed.
 
 | N=V | gap states | gamma(0) | gamma(q1) | gamma(pi) | local T_N |
 | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -36,12 +36,13 @@ The exact free vacancy bath at N=V has physical length L=2N. Compact combinatori
 | 8 | 6,435 | 0.02512405350 | 0.10137895627 | 0.09368862638 | 0.08845364047 |
 | 10 | 92,378 | 0.02519402286 | 0.10220945174 | 0.09379382076 | 0.09059470494 |
 | 12 | 1,352,078 | 0.02523198842 | 0.10268929842 | 0.09385138834 | 0.09200601294 |
+| 14 | 20,058,300 | 0.02525486606 | 0.10299015647 | 0.09388627345 | 0.09300515165 |
 
-N4/N6 were independently recomputed; N8 is the prior saved response. N10/N12 are new IAS runs. N10 agrees with the prior all-q table within 2.33e-14. New ground residuals are 4.43e-15 and 7.66e-15; true relative response residuals are 7.29e-13 and 7.37e-13. Tightening CG tolerance from 1e-9 to 1e-12 changes any gamma by at most 2.98e-11 and 3.49e-11. These are floating diagnostics, not interval-certified observables.
+N4/N6 were independently recomputed; N8 is the prior saved response. N10/N12/N14 are new IAS runs. N10 agrees with the prior all-q table within 2.33e-14. New ground residuals are 4.43e-15 and 7.66e-15; true relative response residuals are 7.29e-13 and 7.37e-13. Tightening CG tolerance from 1e-9 to 1e-12 changes any gamma by at most 2.98e-11 and 3.49e-11. These are floating diagnostics, not interval-certified observables.
 
-N12 used 6.69 solver seconds and 625,856,512 bytes peak RSS on one IAS CPU. Both allocations completed exit0:0. [RUNS.md](RUNS.md) links frozen sources, allocation records, raw output and hashes. The independent compact-builder audit checks nine tiny cases entry by entry; complete N4/N6 determinant sums agree within 3.9e-16.
+N12 used 6.69 solver seconds and 625,856,512 bytes peak RSS on one IAS CPU. Those two allocations completed exit 0:0. [RUNS.md](RUNS.md) links frozen sources, allocation records, raw output and hashes. The independent compact-builder audit checks nine tiny cases entry by entry; complete N4/N6 determinant sums agree within 3.9e-16.
 
-Canonical q=0 differs from q->0. N12 has no exact period-10 harmonics; N10 cannot contain the actual balanced patch plus exterior. These points imply neither a uniform T_N bound nor an interacting selector margin. The coordinator explicitly requested a measured N14 continuation assessment after this checkpoint; see the run ledger.
+Canonical q=0 differs from q->0. N12 has no exact period-10 harmonics; N10 cannot contain the actual balanced patch plus exterior. These points imply neither a uniform T_N bound nor an interacting selector margin. The coordinator explicitly requested N14 after reviewing the N10/N12 costs. It completed on one CPU in 245.88 solver seconds (249 allocated seconds), with 9.03 GB peak RSS under a 24 GB cap. Its ground residual is 1.01e-14, true relative response residual 8.51e-13, and maximum gamma change after tightening tolerance 1.42e-11. The frozen solver is unchanged. N14 also lacks period-10 harmonics. All three jobs are complete and fetched; no job remains active.
 
 ## Exact finite-J diagnostic
 

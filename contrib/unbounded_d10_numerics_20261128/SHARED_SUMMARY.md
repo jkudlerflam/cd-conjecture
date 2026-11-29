@@ -1,13 +1,24 @@
-# Coordinator summary — Team E first audited checkpoint
+# Coordinator summary — Team E audited results through N14
 
-**New proved, agent-checked result:** ORIGINAL d10 balanced `(10,10)->(9,11)`, exact nu10, zero port/field, compatible N>=20. The finite-J second-cumulant difference obeys `Delta E_res>=J alpha Delta-.011J²T_N` and `Delta E_res''>=-.022T_N`, with actual quantum-clock denominators. All ten unchanged-exterior cross coefficients are favorable. Static constant improves to.0107. Rational certificates cover all q and x>=0; an independent exact-Fraction implementation recertifies781 boxes and the tail, and checks all27 mode/gap pairings.
+**New proved, independently agent-checked result.** For the ORIGINAL d=10 balanced replacement `(10,10)->(9,11)`, exact nu10, zero port and field, and compatible N>=20, the defined finite-J second-cumulant difference obeys
 
-This reduces the balanced lower-bound task to a uniform local susceptibility bound plus the connected eta>=3 remainder. It does NOT prove the full selector, head-number comparisons, dressed bands or microscopic unbounded c. [Theorem](theory/RESULT.md), [claim ledger](CLAIMS.md).
+```
+Delta E_res >= J alpha_N Delta - .011 J² T_N,
+Delta E_res'' >= -.022 T_N.
+```
 
-**Numerics:** IAS N10 reproduction (prior all-q error2.33e-14) and N12 completed exit0:0 on one CPU. N12:1,352,078 states, T=.09200601294315042/t, gamma(2pi/12)=.10268929842211189/t, gamma(pi)=.09385138833567785/t, response relative residual7.37e-13,6.69 solver seconds,626MB peak. Frozen sources/configs/archives and diagnostics pass verification. N12 supplies no exact period10 data.
+The proof retains actual quantum-clock denominators. All ten exterior cross coefficients are favorable. The static constant improves to .0107. Rational certificates cover all momenta and x>=0; a separate exact-Fraction implementation recertifies all 781 boxes and the tail. Independent source construction checks all 27 mode/gap pairings. This reduces the balanced lower-bound task to a uniform local susceptibility bound plus the connected eta>=3 remainder. Neither hypothesis is proved. Head-number selection, dressed bands and microscopic unbounded c remain open. [Theorem](theory/RESULT.md), [claim ledger](CLAIMS.md).
 
-**Independent diagnostic:** full N4/N6 determinants and nine tiny compact-basis cases pass. Small `(3,3)->(2,4)` exact finite-J clocks have a nonzero exact-minus-second-cumulant remainder (1.37e-5 at J/t=.2), without a uniform remainder inference.
+**Verified IAS continuation.** N10 reproduces the prior all-q table within 2.33e-14. The measured N12 pilot justified the coordinator's explicit N14 follow-up. All three jobs completed exit 0:0 and were fetched; the solver source is unchanged.
 
-All four participants were explicitly launched as GPT-6 Astra/Max; actual IDs in PROGRESS.md. No human review is implied. The coordinator explicitly requested a measured N14 assessment after publishing this checkpoint. Checkpoint published as5f773c53. Both previous jobs are done; N14 submitted as uc28-e-n14-20261129t0000, Slurm17797368,1CPU24G10min and is being monitored.
+| N=V | gap states | T_N t | gamma(2pi/N) t | relative response residual | solver time | peak RSS |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 10 | 92,378 | .09059470494 | .10220945174 | 7.29e-13 | .60s | 109MB |
+| 12 | 1,352,078 | .09200601294 | .10268929842 | 7.37e-13 | 6.69s | 626MB |
+| 14 | 20,058,300 | .09300515165 | .10299015647 | 8.51e-13 | 245.88s | 9.03GB |
 
-**Checked algorithmic follow-up:** exact Cauchy–Binet/root-filter heat formula uses L size-N determinants per momentum/time, with a finite-sector minimum-energy recurrence for tail bounds. Independent tiny-system checks pass; naive float64 long-time filtering fails and selected 50/80-digit checks repair it. No N20 response integral is claimed. N14 monitoring is currently hindered by transient IAS SSH banner timeouts; the last confirmed ground residual was1.01e-14 at9.03GB peak.
+N14's fixed-pi response is .09388627345409548/t. Its allocation was one CPU, 24GB, ten minutes; observed allocation time was 249 seconds. Independent archive/source/input hashes, DFT normalization, canonical response, residual and tolerance checks pass. N12/N14 provide no exact period-10 harmonics, uniform bound or CFT measurement. [Run ledger](RUNS.md).
+
+**Further checked results.** Independent full N4/N6 determinant sums and nine tiny compact-basis cases pass. Small exact finite-J clocks show a nonzero higher-cumulant discrepancy. An exact Cauchy–Binet/root-filter identity replaces the contact heat kernel by L size-N determinants per momentum/time; finite-sector energy recurrences supply positive tail bounds. Naive float64 long-time filtering fails even at N6, while selected 50/80-digit checks repair it. No controlled N20 susceptibility integral is claimed. [Heat-kernel derivation](theory/HEAT_KERNEL.md).
+
+All four participants were explicitly launched as GPT-6 Astra/Max; actual IDs are in PROGRESS.md. Agent auditing is not human review. The theorem/N12 checkpoint was pushed as 5f773c53 and the heat-kernel follow-up as da30e1f4. Final N14 artifacts are audited and ready for publication. All Team E jobs are complete; transient IAS gateway failures resolved. Large checkpoints remain remote.

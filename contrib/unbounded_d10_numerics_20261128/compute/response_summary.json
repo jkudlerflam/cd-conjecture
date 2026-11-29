@@ -203,6 +203,56 @@
         "scope": "Exact-arithmetic residual inequality evaluated in floating arithmetic; not an interval certificate; ground/energy rounding separately reported"
       },
       "hydrodynamic_diagnostic_T_plus_C_over_N": 0.09855399606750709
+    },
+    {
+      "N": 14,
+      "V": 14,
+      "dimension": 20058300,
+      "input_result": "contrib/unbounded_d10_numerics_20261128/results/uc28-e-n14-20261129t0000/results/response.json",
+      "input_result_sha256": "e304163f93436dbe82131517aaa4f1b3831d597f2b29eeef1539e33ffbe3dcd9",
+      "solver_source_sha256": "ca27c231ea0d1fe0b92bff888158d1670f7901816dfe51f045f7466207b65fa2",
+      "evidence_origin": "2026-11-28 IAS exact gap-space solve; preserved source snapshot",
+      "slurm_job_id": "17797368",
+      "gamma_zero": 0.025254866064419214,
+      "smallest_nonzero_q": 0.4487989505128276,
+      "gamma_smallest_nonzero_q": 0.10299015646524412,
+      "gamma_pi": 0.09388627345409548,
+      "gamma_max": 0.10299015646524412,
+      "local_T": 0.09300515165415159,
+      "neighbor_M": 0.19239486259166366,
+      "gamma": [
+        0.025254866064419214,
+        0.10299015646524412,
+        0.10153434477894963,
+        0.09955908664495383,
+        0.09745049089228873,
+        0.0955973972584222,
+        0.09433401577994527,
+        0.09388627345409548,
+        0.09433401577994527,
+        0.0955973972584222,
+        0.09745049089228873,
+        0.09955908664495383,
+        0.10153434477894963,
+        0.10299015646524412
+      ],
+      "true_residual_norm": 3.8883732804269665e-13,
+      "true_relative_residual": 8.51375933565429e-13,
+      "max_gamma_tolerance_change": 1.4183487717644994e-11,
+      "ground_residual_norm": 1.0083055059087937e-14,
+      "ground_alpha_max_error": 7.438494264988549e-15,
+      "canonical_reference_error": 1.6403545188836688e-14,
+      "total_seconds": 245.8755025267601,
+      "peak_rss_bytes": 9033125888,
+      "period_10_compatible": false,
+      "residual_diagnostic": {
+        "analytic_finite_volume_gap_lower_bound": 0.002294552782085419,
+        "T_error_bound_from_floating_residual": 7.739563690008416e-11,
+        "each_gamma_error_bound_from_floating_residual": 1.0835389166011783e-09,
+        "M_error_bound_from_floating_residual": 3.0958254760033665e-10,
+        "scope": "Exact-arithmetic residual inequality evaluated in floating arithmetic; not an interval certificate; ground/energy rounding separately reported"
+      },
+      "hydrodynamic_diagnostic_T_plus_C_over_N": 0.09861770861788588
     }
   ]
 }

@@ -8,7 +8,7 @@ calculation. All assertions below concern the **original** corrected d=10
 model, never the modified nine-state clock/readout.
 
 **[Checked]** The tiny bath implementation and normalization, the compact
-large-basis operator, both fetched N=10/N=12 calculations, the balanced
+large-basis operator, the fetched N=10/N=12/N=14 calculations, the balanced
 source identity, and the static and finite-J source certificates pass the
 independent checks described below. The finite-J bound is a theorem about
 the defined second-cumulant expression. It is not a microscopic sector
@@ -85,12 +85,19 @@ No large calculation is rerun locally.
 | ---: | ---: | ---: | ---: | ---: | ---: |
 | 10 | 92,378 | .0251940228629384 | .1022094517400196 | .0905947049368222 | 7.29e-13 |
 | 12 | 1,352,078 | .0252319884164401 | .1026892984221119 | .0920060129431504 | 7.37e-13 |
+| 14 | 20,058,300 | .0252548660644192 | .1029901564652441 | .0930051516541516 | 8.51e-13 |
 
-Both jobs completed with exit `0:0` on one allocated CPU and 2 GB; stderr
-is empty. Peak reported RSS was about 109 MB and 626 MB, and solver times
-were .60 s and 6.69 s. Tightening the CG tolerance from `1e-9` to `1e-12`
+All three jobs completed with exit `0:0`; stderr is empty. The initial
+N=10,12 jobs each used one allocated CPU and 2 GB. Their peak reported RSS
+was about 109 MB and 626 MB, and solver times were .60 s and 6.69 s.
+After that checkpoint was published, the coordinator explicitly requested
+a measured N=14 continuation. Its one-CPU, 24 GB, ten-minute allocation
+was justified by the N=12 measurements and a conservative temporary-storage
+estimate. It completed in 245.88 solver seconds with 9,033,125,888 bytes
+peak RSS. The archived solver SHA is unchanged across all three jobs.
+Tightening the CG tolerance from `1e-9` to `1e-12`
 changed any gamma by at most `3.49e-11`. The independent canonical sums
-agree within `8.9e-15`; the analytic-ground residuals are below `7.7e-15`.
+agree within `1.65e-14`; the analytic-ground residuals are below `1.01e-14`.
 Full provenance hashes and result diagnostics are retained in
 [`ias_result_audit.json`](ias_result_audit.json).
 
@@ -113,9 +120,16 @@ The N=12 estimates are `4.22e-11` and `5.06e-10`. They remain floating-point
 diagnostics because rounding errors and the exact ground state are not
 enclosed by intervals.
 
-N=12 is not period-10 compatible. N=10 contains no two-cell balanced
-patch either. Neither result is an exact target-defect energy comparison,
-and neither permits interpolation of period-10 harmonics at N=12. The
+For N=14 the same independently reviewed finite-gap diagnostic gives
+`7.74e-11` for T and `1.09e-9` for each gamma. Its independently reconstructed
+DFT agrees within `2e-16`, and the canonical reference differs by
+`1.65e-14`. The separate audit checked its allocation, empty stderr,
+20,058,300-state dimension, exact edge count and all source/input/archive
+hashes without rerunning the many-body calculation locally.
+
+N=12 and N=14 are not period-10 compatible. N=10 contains no two-cell balanced
+patch either. No listed result is an exact target-defect energy comparison,
+and the new sizes do not permit interpolation of period-10 harmonics. The
 growing local-response table does not establish `sup_N t T_N < infinity`.
 
 ## 3. Independent source algebra and rational certificate checks

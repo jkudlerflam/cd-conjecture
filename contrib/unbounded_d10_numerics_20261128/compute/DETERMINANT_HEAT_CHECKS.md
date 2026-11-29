@@ -37,6 +37,11 @@ levels are degenerate. The recursion is exact for exact input energies,
 with polynomial time and storage. Its float64 implementation agrees
 with complete Bethe enumeration within 2e−14 in all tested sectors.
 These numerical energies are not interval certificates.
+A separate implementation in `../theory/heat_kernel_gaps.py` now
+certifies the N4/N6 sector gaps using rational trigonometric enclosures
+and a ground-subset exclusion flag; the auditor checks their sector
+identification independently. This does not upgrade the floating gaps
+in this script into certificates or supply large-N kernel integration.
 
 For any proved positive sector gap delta and positive spectral kernel K,
 
