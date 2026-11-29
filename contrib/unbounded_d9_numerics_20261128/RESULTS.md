@@ -1,7 +1,55 @@
-# First independently audited finite-coupling result
+# Audited literal finite-coupling results at physical d=9
 
 2026-11-28. **[Numerical; independently implemented AI audit; no human
 review, no thermodynamic CFT identification.]**
+
+## Accepted three-cell result
+
+The completed calculation reaches three n=2 cells: **nine physical sites,
+84,672 exact even-token states and all 64 physical code states**. It uses
+the resolvable parameter table below without changing coefficients between
+cell counts. [Final IAS job 17797422](data/m3/accounting.psv) completed
+with exit 0:0 in 82 seconds, one CPU and 4 GB. The complete low band is
+compared with the full, exact-in-g, second-order-in-lambda Fock operator,
+including every interaction. It is not a comparison only of one-particle
+levels or free bands.
+
+| Port lambda | Centered full-Fock error against lambda² K2 | Largest eigenpair residual | Auxiliary gap |
+|---|---:|---:|---:|
+| .1 | 1.90780329e-11 | 9.99e-15 | .73274575 |
+| .05 | 1.18960846e-12 | 9.32e-15 | .73249555 |
+
+The error ratio is 16.03724, corresponding to power 4.00335, consistent
+with the omitted fourth-order terms. Both matrices have their own vacuum
+scalar removed before this comparison; scalar dressing remains in the
+raw outputs and is restored in sector-energy comparisons. All physical
+code Gram errors are below 3.4e-16. Complex ARPACK's nearly degenerate
+vectors were QR-orthonormalized and Rayleigh–Ritz diagonalized before
+forming the polar frame. The final Gram error is below 3.3e-13 and the
+smallest input-basis singular value exceeds .99973. The earlier unpolished
+run is preserved in `data/m3_raw/` and is superseded for these quantities.
+
+The exact and effective ground states both have logical particle number
+two. Their particle-addition gaps are about 1.1e-11 at lambda=.1 and
+2.7e-12 at .05. Individual smallest adjacent spacings are only 33 and 9
+times the measured residual, below our deliberately conservative 100-times
+diagnostic floor. The smaller full-matrix error is only 1.28 times that
+floor. Thus the data support finite-coupling matching, **not resolved
+sub-percent gap corrections, thermodynamic mode counting or a c fit**.
+[Full comparison](data/m3/three_cell_comparison.json),
+[independent solver convention check](solver/RESULTS.md).
+
+An independently derived finite-sector bound also justifies targeting
+this band. For three cells the distinct edge-port supports are disjoint,
+so the total unit-port norm is sqrt(2). A rational clock trial and weighted
+Gershgorin estimate give charged-cell gap delta*=7329/43670. Min–max
+then proves that the **complete 216,000-state selected tiling**, including
+odd parity, has exactly 64 low states, all even, separated from the rest
+by at least delta*−sqrt(2)|lambda|−6hL, exceeding .0264 and .0971.
+This is a proved finite selected-sector statement, independently checked
+by the auditor; other tilings are not covered.
+[Proof](auditor/THREE_CELL_PARITY.md),
+[exact rational/support check](auditor/three_cell_parity_check.json).
 
 ## What is computed
 
@@ -101,16 +149,62 @@ not relabelled as local interactions. The next bulk comparison uses
 three cells, where distinct edges create distinct charged-head patterns
 at second order.
 
-## One actual sector comparison
+## Specific full-sector comparisons on six sites
 
 At identical physical L=6, fixed family phases and common nu_head, the
 three one-bit-cell even-token sector lies above the intended two
 two-bit-cell even-token sector by .0704940096 at lambda=.1 and
 .0718208082 at .05. Independent implementations agree on those spectra.
 Headless all-R0 has energy zero, above the selected even-sector energy
-(-.0566641050 and -.0564786706). Omitted parity and one-cell competitors
-are being tested separately. These finite comparisons do not exhaust
-all cell tilings, incompatible sizes or the thermodynamic limit.
+(-.0566641050 and -.0564786706). Independent follow-up diagonalization
+found the selected odd-sector minimum about +.309789 and the wrong-length
+odd-sector minimum above +.5195. The complete one-cell length-six sector,
+including all charged heads and payloads, has minimum -.0374737768.
+Thus all parities of these three specific live-cell tilings are compared.
+[Raw finite competitors](data/precision/competitor_grounds.json),
+[restored-energy audit](auditor/sector_gaps.json).
+These tests do not exhaust all tilings, incompatible sizes or the
+thermodynamic limit.
+
+## High-precision interactions and the normal-ordering reference
+
+An independent single-cell spectral construction obtains the full physical
+two-cell K2 without a conversion expansion. At 60 and 80 decimal digits,
+even the smallest scalar-subtracted higher-Fock remainder agrees to
+relative 2.1e-38 or better. The full matrices agree with literal double
+assembly within 6.42e-17 at the resolvable point and 8.40e-19 at Team C's
+D=8 point. [Precision evidence](data/precision/precision_comparison.json).
+
+At the resolvable point the exact-in-g empty-vacuum quadratic component
+has four roots and minimum cell slope 4.73714e-9 per lambda²; its full
+local nonquadratic norm is 5.78265e-9 per lambda². This norm is comparable
+with the slowest velocity. A projected forward-interaction norm is a
+different, smaller quantity and does not include all matching errors.
+
+At Team C's g=.13 point, extracting only the empty-vacuum quadratic part
+leaves two roots. This is **not an interacting no-go**: contracting the
+retained quartic term in the leading free-sea reference restores four
+roots, with pair-sum margin about .0012199863. This is a Wick reorganization
+of the same operator and the same microscopic field; no counterterm is
+added. The auditor independently integrated the analytic 2x2 occupied
+projector and differentiated its Gaussian interaction energy, reproducing
+the four roots within 1.13e-12. The complete-K2 higher-degree reorganization
+also retains four roots. It is still a reference-Gaussian calculation,
+not an interacting self-consistency or infrared theorem.
+[Solver results](solver/RESULTS.md),
+[independent sea audit](auditor/wick_team_c_audit.json).
+
+## Reproducibility correction to prior source
+
+On IAS mpmath 1.3.0, negative matrix indices do not select the last vertex.
+The existing arbitrary-precision `mp_blocks` source therefore omitted the
+closing link. We preserved the unchanged source and its failed check,
+tested an explicit-index correction, and reproduced **every printed digit
+of both historical 70-digit root records**. The authorized source fix
+changes only those endpoints and adds an explanatory README note; the
+old `checks.json` and analytic proof are unchanged.
+[Unchanged/corrected audit](data/m3_raw/compatibility.json),
+[rerun of the actual corrected source](data/m3/fixed_roots.json).
 
 ## Simplicity and scope
 

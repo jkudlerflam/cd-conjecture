@@ -1,0 +1,91 @@
+{
+  "scope": "Final independently recomputed finite-sector diagnostics; no global tiling/CFT claim",
+  "input_hashes": {
+    "data/m3/ring_three_cell.json": "b9d1c82154302f2ddff2a7cdd7a7852379dca29d844c2e8648e5729c061f950b",
+    "data/m3/three_cell_comparison.json": "597ec9cec0086591db2f4e946c9c5ef789590df1025aede8f0d5c6d7d2ad4264",
+    "data/m3/resolvable_open_audit.json": "14b8905846dba40eb690ea713bf04ee1163ab0c866993c1113f890836b2613f7",
+    "data/m3/fixed_roots.json": "6a31da1cc3ae7b10fea3f6369905daae506bcab8c1c0d294dd17979b9e8e55ae",
+    "data/precision/resolvable_80.json": "2f4544aec97bf99644fbd6b0ecf0f9b208dc7cc1681e80bb4abb09a25d501214",
+    "data/precision/effective_chain.json": "88d16afc37e7ddbbe275efca315f2952685c6007dc0821b6e749d8de0f2a6c31"
+  },
+  "rows": [
+    {
+      "lam": 0.1,
+      "recovered_states": 64,
+      "charge_counts": [
+        1,
+        6,
+        15,
+        20,
+        15,
+        6,
+        1
+      ],
+      "discrepancy_norm_numerical_Schatten_bounds": [
+        1.9071727271099938e-11,
+        1.907803290249455e-11
+      ],
+      "reported_operator_norm": 1.907803290249455e-11,
+      "charge_gap_recomputation_error": 5.515131608426868e-19,
+      "largest_raw_Gram_error": 6.585360296497654e-05,
+      "largest_polished_Gram_error": 2.9952331914310604e-13,
+      "smallest_raw_basis_singular_value": 0.9999681463821952,
+      "largest_raw_basis_condition": 1.0000647819407575,
+      "largest_retained_eigenpair_residual": 9.983395410469334e-15,
+      "minimum_code_overlap": 0.9998797920316471,
+      "smallest_adjacent_gap": 3.3034328311004613e-13,
+      "smallest_adjacent_gap_over_residual": 33.08927168843012,
+      "literal_ground_particle_number": 2,
+      "physical_selected_full_band_gap_rational_lower": "16139399908293/611380000000000"
+    },
+    {
+      "lam": 0.05,
+      "recovered_states": 64,
+      "charge_counts": [
+        1,
+        6,
+        15,
+        20,
+        15,
+        6,
+        1
+      ],
+      "discrepancy_norm_numerical_Schatten_bounds": [
+        1.1892152685578467e-12,
+        1.1896084554478318e-12
+      ],
+      "reported_operator_norm": 1.1896084554478316e-12,
+      "charge_gap_recomputation_error": 9.452627129465038e-20,
+      "largest_raw_Gram_error": 0.0005342990637596369,
+      "largest_polished_Gram_error": 3.2125811058462094e-13,
+      "smallest_raw_basis_singular_value": 0.999732968362293,
+      "largest_raw_basis_condition": 1.0005342881665245,
+      "largest_retained_eigenpair_residual": 9.311110037838646e-15,
+      "minimum_code_overlap": 0.999970320817687,
+      "smallest_adjacent_gap": 8.248940809932326e-14,
+      "smallest_adjacent_gap_over_residual": 8.85924532779673,
+      "literal_ground_particle_number": 2,
+      "physical_selected_full_band_gap_rational_lower": "237490799908293/2445520000000000"
+    }
+  ],
+  "scaling": {
+    "independently_recomputed_error_ratio": 16.0372371389312,
+    "independently_recomputed_exponent": 4.003353713657143,
+    "exponent_bounds_from_independent_norm_powers": [
+      4.002876798301233,
+      4.003830629013051
+    ]
+  },
+  "independent_literal_vs_mp_pair": {
+    "maximum_full_Fock_entry_difference": 6.418476861114186e-17,
+    "Frobenius_difference_upper_bound": 2.358413595946978e-16,
+    "field_subtraction": "chi sum_{cell,i} gamma_i n_(cell,i); no fitted scalar",
+    "independent_source": "auditor/independent_audit.py with alternate physical basis and literal rules"
+  },
+  "fixed_prior_roots": {
+    "passed": true,
+    "every_printed_root_and_delta4_exactly_matches_saved": true,
+    "actual_mpmath_version": "1.3.0"
+  },
+  "audit_status": "PASS at declared finite-sector scope; all internal tiny spacings are not certified"
+}

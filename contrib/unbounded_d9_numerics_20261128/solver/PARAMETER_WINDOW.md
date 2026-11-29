@@ -70,3 +70,15 @@ or more cells the two distinct edges cannot annihilate the charged-head
 pattern made by one port at second order. The complete K2 is consequently
 the sum of the open-pair matrices plus the readout once per cell. This
 does not extend to K4: connected three-cell contributions must be kept.
+
+## Simplicity remains limited
+
+At the resolvable point the conventional head chemical potential
+nu_head=1+q^2-(n+2)E_n is 1.21238860818403. After the documented diagonal
+rewriting of the boundary bias, the onsite coefficients are nu_head-1
+on W, nu_head+Delta on A/B, nu_head+Delta+D on XA/XB, and h_L on L1.
+The unit express/switch amplitude fixes the common scale. The largest
+of these nonzero coefficients divided by h_L is about 1.085e11 at
+lambda=.1 and 4.340e11 at lambda=.05. This diagnostic improves visibility
+but is not a near-uniform-coefficient construction. These are microscopic
+coefficient ratios, separate from the small emergent mode velocities.

@@ -1,0 +1,22 @@
+{
+  "src/contrib/markerless_all_n_20261118/checks.json": "c50c89d612658c271c5f064d62382d2b588676df3a351428c1d9e0d5b639ff0b",
+  "src/contrib/markerless_all_n_20261118/checks.py": "54ffbde6016fe3bede276a54714845a9150741927f33a5a30c7556bc9d132964",
+  "src/contrib/markerless_all_n_20261118/model.py": "5b429122bc8031c722caa109a3d6b623acab828b0148ec3336451455a6d36fe6",
+  "src/contrib/markerless_all_n_20261118/moments.py": "ccd13296ca9eb6814d5f9a8e83d2ae60ec92c1edbab4d425035358a00566426e",
+  "src/contrib/markerless_all_n_20261118/response.py": "ea3df4f37bfcceca2aa49058f0d8b7b9453fecb7fbdfcf128dcfc834909d2d7f",
+  "src/contrib/markerless_uniform_matching_20261118/cluster.py": "410ba1bd0545f0366da00c03d94fc65f26c19a926ade7b816da8a6cf3e55acfe",
+  "src/contrib/unbounded_d9_numerics_20261128/auditor/independent_audit.py": "ddc0937b8d0584229d2b7bb40f7bc9f7a8da7be8dafd5760871bc6f906fa4305",
+  "src/contrib/unbounded_d9_numerics_20261128/auditor/mpmath_compatibility.py": "d714625d356ab924733a2d58956a49689033811657fc1391a58a2409b8878014",
+  "src/contrib/unbounded_d9_numerics_20261128/auditor/ring_parameters.json": "e6d350fa3ba76979df5e99d2a29e0a2a4f38b04356be916e57045f692bf4ac99",
+  "src/contrib/unbounded_d9_numerics_20261128/data/precision/effective_chain.json": "88d16afc37e7ddbbe275efca315f2952685c6007dc0821b6e749d8de0f2a6c31",
+  "src/contrib/unbounded_d9_numerics_20261128/data/precision/resolvable_80.json": "2f4544aec97bf99644fbd6b0ecf0f9b208dc7cc1681e80bb4abb09a25d501214",
+  "src/contrib/unbounded_d9_numerics_20261128/literal/compare_three_cell.py": "9e5d30cc9419062449769ef2fb524e7f001d16f650485e5460dbf85253e52757",
+  "src/contrib/unbounded_d9_numerics_20261128/literal/finite_cluster.py": "59558f585a1417a9688751b70384973ec160f0fcc1f3b1e598cfaeda8c6b5e19",
+  "src/contrib/unbounded_d9_numerics_20261128/literal/ring_three_cell.json": "a44137a66db50f87aaa9a7912a42b1d9c12a9ab60caaea30320ff038101d9e18",
+  "src/contrib/unbounded_d9_numerics_20261128/many_cell_suite.job.json": "81dc25285c9d365828c0f511403517fce7236559785a8c50a3edd40dad55341e",
+  "src/contrib/unbounded_d9_numerics_20261128/many_cell_suite.py": "23ae70afcb272c523867044c37935c60e5f12dc525d386e8d63daf2390b28642",
+  "src/contrib/unbounded_d9_numerics_20261128/validate_fixed_roots.py": "ae3fe35668212139c1d296cddcb2198bbc8ab0022d8a96c20e58188d6c052579",
+  "manifest.json": "e2df4da5b150b4f7512599da8e72e32132945001b337e5dfc203ea5320b5efa9",
+  "batch.sh": "9a5b10cabac8fab5a196637ad98699501fad767182078e51c55b8f6eabc16f1e",
+  "environment.sh": "1414eca5bdeff9ebe6b77506b3db65002f70d65352d7850642b7854fc5b3fbfd"
+}

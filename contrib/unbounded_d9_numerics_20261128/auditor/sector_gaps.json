@@ -1,0 +1,41 @@
+{
+  "scope": "independently assembled exact even sectors; fixed physical L6 and identical parameters; not exhaustive sector comparison",
+  "nu_head": 1.21238860818403,
+  "clock_energy_two_bit": -1.2405971520460075,
+  "clock_energy_one_bit": -1.2071067811865475,
+  "parameters": {
+    "q": 0.5,
+    "w": 0.8,
+    "D": 1.0,
+    "Delta": 0.5,
+    "g": 0.1,
+    "td": 0.01,
+    "phiA": 0.7853981633974483,
+    "phiB": 0.0,
+    "psiA": 3.141592653589793,
+    "psiB": 1.5707963267948966,
+    "lam": 0.0,
+    "hL": 0.0,
+    "nu_head": 0.0
+  },
+  "rows": [
+    {
+      "lam": 0.1,
+      "hL": 2.5000000000000004e-11,
+      "selected_even_physical_energy": -0.05666410502926751,
+      "wrong_even_physical_energy": 0.01382990457240281,
+      "wrong_minus_selected": 0.07049400960167032,
+      "selected_residual": 5.487543770787371e-15,
+      "wrong_residual": 7.001775317519071e-15
+    },
+    {
+      "lam": 0.05,
+      "hL": 6.250000000000001e-12,
+      "selected_even_physical_energy": -0.05647867062157977,
+      "wrong_even_physical_energy": 0.015342137580813826,
+      "wrong_minus_selected": 0.07182080820239359,
+      "selected_residual": 5.7301128413425086e-15,
+      "wrong_residual": 4.7638194111505184e-15
+    }
+  ]
+}

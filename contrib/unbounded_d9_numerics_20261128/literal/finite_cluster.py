@@ -164,6 +164,27 @@ def spectrum_by_charge(H, P, states, bits, tol=2e-13, dense_max=1600):
                          v0=start, ncv=min(len(inds), max(4*(count+1)+8, 40)), maxiter=10000)
             order = np.argsort(e); e, U = e[order], U[:, order]
             method = 'sparse Hermitian eigsh SA'
+        # Complex ARPACK can return individually accurate but nonorthogonal
+        # vectors inside a nearly degenerate Hermitian cluster.  Preserve the
+        # entire returned subspace (including the extra auxiliary vector),
+        # orthonormalize it, and diagonalize the literal H in that subspace.
+        # Trimming before this step can corrupt the code polar-frame metric.
+        raw_e = e.copy()
+        raw_residuals = la.norm(block@U-U*e, axis=0)
+        raw_gram = opnorm(U.conj().T@U-np.eye(U.shape[1]))
+        Q, triangular = la.qr(U, mode='economic')
+        basis_singular_values = la.svdvals(triangular)
+        basis_min_singular = float(basis_singular_values[-1])
+        basis_condition = float(basis_singular_values[0]/basis_singular_values[-1])
+        assert basis_min_singular > .5 and basis_condition < 3., (charge, basis_min_singular, basis_condition)
+        rayleigh = Q.conj().T@(block@Q)
+        rayleigh_hermiticity = opnorm(rayleigh-rayleigh.conj().T)
+        e, rotations = la.eigh((rayleigh+rayleigh.conj().T)/2)
+        U = Q@rotations
+        polished_gram = opnorm(U.conj().T@U-np.eye(U.shape[1]))
+        polished_all_residuals = la.norm(block@U-U*e, axis=0)
+        assert polished_gram < 1e-11, (charge, polished_gram)
+        polish_shift = float(max(abs(e-raw_e)))
         auxiliary_gap = float(e[count]-e[count-1])
         e, U = e[:count], U[:, :count]
         residuals = la.norm(block@U-U*e, axis=0)
@@ -179,6 +200,16 @@ def spectrum_by_charge(H, P, states, bits, tol=2e-13, dense_max=1600):
                          max_residual=float(max(residuals)), auxiliary_gap=auxiliary_gap,
                          min_code_overlap=float(metric[0]),
                          orthonormality_error=opnorm(U.conj().T@U-np.eye(count)),
+                         raw_all_eigenpair_residuals=raw_residuals.tolist(),
+                         raw_all_orthonormality_error=raw_gram,
+                         raw_basis_singular_values=basis_singular_values.tolist(),
+                         raw_basis_min_singular_value=basis_min_singular,
+                         raw_basis_condition_number=basis_condition,
+                         polished_all_eigenpair_residuals=polished_all_residuals.tolist(),
+                         polished_all_orthonormality_error=polished_gram,
+                         rayleigh_ritz_hermiticity_error=rayleigh_hermiticity,
+                         rayleigh_ritz_max_eigenvalue_shift=polish_shift,
+                         polishing='QR of all requested count+1 vectors, Hermitian Rayleigh-Ritz, then trim',
                          polar_unitarity_error=opnorm(polar@polar.conj().T-np.eye(count)),
                          method=method, seconds=time.monotonic()-t0))
         print('charge', charge, 'dim', len(inds), 'low', count,

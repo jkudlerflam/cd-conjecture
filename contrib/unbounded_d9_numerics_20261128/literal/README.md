@@ -4,8 +4,10 @@
 reasoning max. The team's auditor independently reconstructed the literal
 bond and reproduced the first finite-coupling spectra and K2/K4 operators;
 no independent human review is implied. [RESULTS.md](RESULTS.md) records
-completed IAS job 17797333, its numerical controls and the two-cell winding
-artifact. [M3_DESIGN.md](M3_DESIGN.md) records the bounded follow-up design.
+completed IAS jobs 17797333 and 17797422, their numerical controls, the
+two-cell winding artifact and the accepted three-cell full-Fock bridge.
+[M3_DESIGN.md](M3_DESIGN.md) records the follow-up design, the required
+eigenspace polishing and the completed outcome.
 
 ## Exact object
 

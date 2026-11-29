@@ -1,0 +1,13 @@
+{
+  "src/contrib/markerless_all_n_20261118/model.py": "5b429122bc8031c722caa109a3d6b623acab828b0148ec3336451455a6d36fe6",
+  "src/contrib/markerless_uniform_matching_20261118/cluster.py": "410ba1bd0545f0366da00c03d94fc65f26c19a926ade7b816da8a6cf3e55acfe",
+  "src/contrib/unbounded_d9_numerics_20261128/auditor/competitor_grounds.py": "e7b721fabac6716ed877952c5905b36d7b05ba39d76345063184ac73e1907eed",
+  "src/contrib/unbounded_d9_numerics_20261128/auditor/independent_audit.py": "ddc0937b8d0584229d2b7bb40f7bc9f7a8da7be8dafd5760871bc6f906fa4305",
+  "src/contrib/unbounded_d9_numerics_20261128/precision_suite.job.json": "72545f727b4ce2c8d4e7e20d002d500f015af55b9c3a7d721c92ba8d3ffc8e0a",
+  "src/contrib/unbounded_d9_numerics_20261128/precision_suite.py": "cc2b3136f42a5f7620a7299d04655a7550a62b0cb12a2e0a9b256c5c4b8e0ac6",
+  "src/contrib/unbounded_d9_numerics_20261128/solver/effective_chain.py": "ed7b70fb7381e77cbfee1430ccf96d16edc0e53810f48c96635ea24976a3e4ba",
+  "src/contrib/unbounded_d9_numerics_20261128/solver/port2_mp.py": "185ff7e58c5bcc6fa903e1a4d6e1d8733f197f19dfad4fcb25ec3e4c978ad8d2",
+  "manifest.json": "1d11c63557840e358394b0cbdda650228149e610c8b8b083288760e386d212b1",
+  "batch.sh": "9a5b10cabac8fab5a196637ad98699501fad767182078e51c55b8f6eabc16f1e",
+  "environment.sh": "1414eca5bdeff9ebe6b77506b3db65002f70d65352d7850642b7854fc5b3fbfd"
+}

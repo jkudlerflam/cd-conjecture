@@ -35,3 +35,27 @@ subfolder. No additional user-facing chats are created by this team.
   decisive root, spectrum and coefficient reproductions. Large M2 winding
   term discovered; M3 needed for a meaningful bulk comparison. Precision
   suite submitted next, with odd-parity and one-cell competitors.
+
+- 23:55:35 UTC: corrected precision job17797361 submitted, completed0:0
+  in13s;60/80-digit convergence and direct literal K2 comparison passed.
+  Independent odd-parity and full one-cell L6 competitors completed.
+- 23:58:33 UTC: three-cell job17797377 submitted; completed0:0 in49s,
+ 84672 states/64 code states. Manager found raw eigensolver Gram defect;
+ literal and auditor agreed QR/Rayleigh–Ritz repair and exact same-parameter rerun.
+- 23:59–00:02 UTC: source compatibility audit reproduced historical70-digit
+ roots exactly after explicit-endpoint fix. Coordinator authorized narrow
+ oldchecks.py correction and README note; historical output preserved.
+- 00:03 UTC Nov29: polished M3 job17797422 submitted, including full-rank
+ and orthonormality diagnostics, fixed-source root check and independent
+ new-point open-pair comparison. No physical coefficient retuned.
+
+- 00:04:40 UTC Nov29: final polished job17797422 completed0:0 in82s.
+  Fetched final accounting/snapshot/results; no Team D job remains active.
+- 00:07–00:10 UTC: all three workers checked final outputs/conventions;
+  auditor independently reproduced matrix errors, open-pair MP comparison,
+  saved roots and rational finite-sector64-band proof. Worker files frozen
+  for final publication. Root coordinator owns the joint M3 K4 follow-up.
+- Manager checkpoints already published: cb38891e (baseline) and9189bd07
+  (independent finite-coupling audit). Final publication includes the
+  coordinator-authorized oldsource endpoint fix, tested on IAS without
+  altering historicaldata or the analyticproof.

@@ -1,0 +1,46 @@
+/home/pace/cd-conjecture/runs/uc28-d-precision-20261128t2354/src/contrib/unbounded_d9_numerics_20261128/solver/port2_mp.py:188: RuntimeWarning: invalid value encountered in divide
+  A = np.block([[-M/scale, -T.conj().T/scale], [np.eye(n), np.zeros((n, n))]])
+/home/pace/cd-conjecture/runs/uc28-d-precision-20261128t2354/src/contrib/unbounded_d9_numerics_20261128/solver/port2_mp.py:189: RuntimeWarning: invalid value encountered in divide
+  B = la.block_diag(T/scale, np.eye(n))
+Traceback (most recent call last):
+  File "/home/pace/cd-conjecture/runs/uc28-d-precision-20261128t2354/src/contrib/unbounded_d9_numerics_20261128/solver/port2_mp.py", line 256, in <module>
+    main()
+    ~~~~^^
+  File "/home/pace/cd-conjecture/runs/uc28-d-precision-20261128t2354/src/contrib/unbounded_d9_numerics_20261128/solver/port2_mp.py", line 249, in main
+    out = report(args.point, p)
+  File "/home/pace/cd-conjecture/runs/uc28-d-precision-20261128t2354/src/contrib/unbounded_d9_numerics_20261128/solver/port2_mp.py", line 231, in report
+    quadratic_symbol=symbol(dense(T), dense(M)),
+                     ~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/home/pace/cd-conjecture/runs/uc28-d-precision-20261128t2354/src/contrib/unbounded_d9_numerics_20261128/solver/port2_mp.py", line 190, in symbol
+    zs = la.eigvals(A, B)
+  File "/opt/sns/anaconda3/2025.06/lib/python3.13/site-packages/scipy/_lib/_util.py", line 1226, in wrapper
+    return f(*arrays, *other_args, **kwargs)
+  File "/opt/sns/anaconda3/2025.06/lib/python3.13/site-packages/scipy/linalg/_decomp.py", line 912, in eigvals
+    return eig(a, b=b, left=0, right=0, overwrite_a=overwrite_a,
+               check_finite=check_finite,
+               homogeneous_eigvals=homogeneous_eigvals)
+  File "/opt/sns/anaconda3/2025.06/lib/python3.13/site-packages/scipy/_lib/_util.py", line 1226, in wrapper
+    return f(*arrays, *other_args, **kwargs)
+  File "/opt/sns/anaconda3/2025.06/lib/python3.13/site-packages/scipy/linalg/_decomp.py", line 213, in eig
+    a1 = _asarray_validated(a, check_finite=check_finite)
+  File "/opt/sns/anaconda3/2025.06/lib/python3.13/site-packages/scipy/_lib/_util.py", line 448, in _asarray_validated
+    a = toarray(a)
+  File "/opt/sns/anaconda3/2025.06/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py", line 656, in asarray_chkfinite
+    raise ValueError(
+        "array must not contain infs or NaNs")
+ValueError: array must not contain infs or NaNs
+Traceback (most recent call last):
+  File "/home/pace/cd-conjecture/runs/uc28-d-precision-20261128t2354/src/contrib/unbounded_d9_numerics_20261128/precision_suite.py", line 73, in <module>
+    main()
+    ~~~~^^
+  File "/home/pace/cd-conjecture/runs/uc28-d-precision-20261128t2354/src/contrib/unbounded_d9_numerics_20261128/precision_suite.py", line 31, in main
+    subprocess.run([sys.executable, str(base/'solver/port2_mp.py'),
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                    '--point', point, '--dps', str(dps), '--output',
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                    str(args.output_dir/f'{point}_{dps}.json')], check=True)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/sns/anaconda3/2025.06/lib/python3.13/subprocess.py", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['/home/pace/cd-conjecture/envs/numerics-v1/bin/python', 'contrib/unbounded_d9_numerics_20261128/solver/port2_mp.py', '--point', 'team_c', '--dps', '60', '--output', '../results/team_c_60.json']' returned non-zero exit status 1.

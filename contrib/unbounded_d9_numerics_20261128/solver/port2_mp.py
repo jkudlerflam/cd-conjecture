@@ -108,7 +108,10 @@ def coefficient(raw_params):
     p = {k: (int(v) if k == 'n' else mp.mpf(v)) for k, v in raw_params.items()}
     n = p['n']
     ev, v, gamma = clock(n, p['q'])
-    zeta = (v[0]*v[-1])**2
+    # mpmath matrices do not implement Python's negative-index convention.
+    # The physical endpoint is the explicit clock coordinate n.
+    zeta = (v[0]*v[n])**2
+    assert zeta > 0, 'The physical clock endpoint visibility must be positive.'
     if 'chi' not in p:
         p['chi'] = p['g']**2*zeta*p['D']**(-2*n-2)*p['epsilon']/p['q']**2
     states, idx, H, eigen, residual, orthogonal = charged_cell(p, ev)
@@ -127,12 +130,14 @@ def coefficient(raw_params):
                     left, right = bits[col][:n], bits[col][n:]
                     a = mp.conj(ua.get(idx['XA', n, left], 0))*mp.conj(ub.get(idx['B', 0, right], 0))
                     b = mp.conj(ua.get(idx['XB', n, left], 0))*mp.conj(ub.get(idx['A', 0, right], 0))
-                    source.append(v[0]*v[-1]*(phase_a*a+phase_b*b))
+                    source.append(v[0]*v[n]*(phase_a*a+phase_b*b))
                 denominator = ea+eb
                 for i, row in enumerate(columns):
                     for j, col in enumerate(columns):
                         K2[row, col] -= mp.conj(source[i])*source[j]/denominator
                 max_solve = max(max_solve, max((abs(x) for x in source), default=0)/abs(denominator))
+    assert max_solve > 0, 'The literal port must have a nonzero physical source.'
+    assert mp.norm(K2) > 0, 'A nonzero port source gives a nonzero K2.'
     return p, K2, bits, dict(clock_energy=ev, gamma=gamma, zeta=zeta,
         charged_cell_gap=min(x[1] for x in eigen),
         eigensystem_residual=residual, orthogonality_residual=orthogonal,
@@ -185,6 +190,7 @@ def symbol(T, M):
     """Well-scaled polynomial pencil; velocities use physical flavour norm."""
     T, M = np.asarray(T), np.asarray(M)
     n = len(T); scale = max(la.norm(T, 2), la.norm(M, 2))
+    assert np.isfinite(scale) and scale > 0, 'The symbol cannot be scaled by zero or NaN.'
     A = np.block([[-M/scale, -T.conj().T/scale], [np.eye(n), np.zeros((n, n))]])
     B = la.block_diag(T/scale, np.eye(n))
     zs = la.eigvals(A, B)

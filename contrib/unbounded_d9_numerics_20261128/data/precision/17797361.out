@@ -1,0 +1,292 @@
+{
+  "point": "resolvable",
+  "dps": 60,
+  "normal_ordered_norms": {
+    "quadratic_lift": 1.7576277174494353e-07,
+    "quartic": 5.0563010972364425e-09,
+    "quartic_lift": 5.782633474015787e-09,
+    "higher": 1.4537031154312939e-13,
+    "nonquadratic": 5.782648009198454e-09
+  },
+  "quadratic_symbol": {
+    "roots": [
+      {
+        "k": -2.607978030631422,
+        "slope_per_lambda_squared": -4.737137946749691e-09,
+        "physical_null_residual": 2.694690334902714e-23,
+        "eigenvector": {
+          "real": [
+            -0.31890926708655215,
+            0.9284246664451886
+          ],
+          "imaginary": [
+            0.0,
+            -0.19058992130345806
+          ]
+        }
+      },
+      {
+        "k": -0.5908643315381752,
+        "slope_per_lambda_squared": -5.182208297008141e-09,
+        "physical_null_residual": 1.0147938927961695e-23,
+        "eigenvector": {
+          "real": [
+            -0.3226714700076286,
+            0.923774743422428
+          ],
+          "imaginary": [
+            0.0,
+            0.20621189552967895
+          ]
+        }
+      },
+      {
+        "k": 0.6441670943776319,
+        "slope_per_lambda_squared": 5.180696402672864e-09,
+        "physical_null_residual": 3.309036961856859e-24,
+        "eigenvector": {
+          "real": [
+            -0.32266098209227395,
+            0.9238209256713765
+          ],
+          "imaginary": [
+            0.0,
+            -0.20602132881556337
+          ]
+        }
+      },
+      {
+        "k": 2.553703303498799,
+        "slope_per_lambda_squared": 4.738402002902024e-09,
+        "physical_null_residual": 3.3274245683264725e-23,
+        "eigenvector": {
+          "real": [
+            -0.3189179626726447,
+            0.9283827353179789
+          ],
+          "imaginary": [
+            0.0,
+            0.19077953204743145
+          ]
+        }
+      }
+    ],
+    "root_count": 4,
+    "polynomial_radii": [
+      1.0000000000000018,
+      1.000000000000001,
+      0.9999999999999991,
+      0.9999999999999997
+    ],
+    "delta2": 1.1215039730493652,
+    "delta4": 0.00594996289436267,
+    "min_abs_slope_per_lambda_squared": 4.737137946749691e-09
+  },
+  "runtime_seconds": 0.8546667657792568
+}
+{
+  "point": "resolvable",
+  "dps": 80,
+  "normal_ordered_norms": {
+    "quadratic_lift": 1.7576277174494353e-07,
+    "quartic": 5.0563010972364425e-09,
+    "quartic_lift": 5.7826334740157855e-09,
+    "higher": 1.4537031154312939e-13,
+    "nonquadratic": 5.782648009198454e-09
+  },
+  "quadratic_symbol": {
+    "roots": [
+      {
+        "k": -2.607978030631422,
+        "slope_per_lambda_squared": -4.737137946749691e-09,
+        "physical_null_residual": 2.694690334902714e-23,
+        "eigenvector": {
+          "real": [
+            -0.31890926708655215,
+            0.9284246664451886
+          ],
+          "imaginary": [
+            0.0,
+            -0.19058992130345806
+          ]
+        }
+      },
+      {
+        "k": -0.5908643315381752,
+        "slope_per_lambda_squared": -5.182208297008141e-09,
+        "physical_null_residual": 1.0147938927961695e-23,
+        "eigenvector": {
+          "real": [
+            -0.3226714700076286,
+            0.923774743422428
+          ],
+          "imaginary": [
+            0.0,
+            0.20621189552967895
+          ]
+        }
+      },
+      {
+        "k": 0.6441670943776319,
+        "slope_per_lambda_squared": 5.180696402672864e-09,
+        "physical_null_residual": 3.309036961856859e-24,
+        "eigenvector": {
+          "real": [
+            -0.32266098209227395,
+            0.9238209256713765
+          ],
+          "imaginary": [
+            0.0,
+            -0.20602132881556337
+          ]
+        }
+      },
+      {
+        "k": 2.553703303498799,
+        "slope_per_lambda_squared": 4.738402002902024e-09,
+        "physical_null_residual": 3.3274245683264725e-23,
+        "eigenvector": {
+          "real": [
+            -0.3189179626726447,
+            0.9283827353179789
+          ],
+          "imaginary": [
+            0.0,
+            0.19077953204743145
+          ]
+        }
+      }
+    ],
+    "root_count": 4,
+    "polynomial_radii": [
+      1.0000000000000018,
+      1.000000000000001,
+      0.9999999999999991,
+      0.9999999999999997
+    ],
+    "delta2": 1.1215039730493652,
+    "delta4": 0.00594996289436267,
+    "min_abs_slope_per_lambda_squared": 4.737137946749691e-09
+  },
+  "runtime_seconds": 0.897060688585043
+}
+{
+  "point": "team_c",
+  "dps": 60,
+  "normal_ordered_norms": {
+    "quadratic_lift": 1.7766333223317943e-14,
+    "quartic": 6.03346461009452e-16,
+    "quartic_lift": 6.033464610094521e-16,
+    "higher": 1.1120544588351759e-26,
+    "nonquadratic": 6.033464610094521e-16
+  },
+  "quadratic_symbol": {
+    "roots": [
+      {
+        "k": -1.5668324402830323,
+        "slope_per_lambda_squared": -2.440116887422322e-14,
+        "physical_null_residual": 1.6544405878926064e-31,
+        "eigenvector": {
+          "real": [
+            -0.8389975335520928,
+            -0.004475763042860348
+          ],
+          "imaginary": [
+            0.0,
+            -0.5441168130454058
+          ]
+        }
+      },
+      {
+        "k": 1.566827022706388,
+        "slope_per_lambda_squared": 2.4411893169708486e-14,
+        "physical_null_residual": 2.5532035680701587e-31,
+        "eigenvector": {
+          "real": [
+            -0.839181886038357,
+            -0.004481173399101923
+          ],
+          "imaginary": [
+            0.0,
+            0.5438324017839256
+          ]
+        }
+      }
+    ],
+    "root_count": 2,
+    "polynomial_radii": [
+      412.26382511376977,
+      1.0,
+      1.0,
+      0.002425631207695793
+    ],
+    "delta2": 3.1336594629894203,
+    "delta4": 0.015866381200745572,
+    "min_abs_slope_per_lambda_squared": 2.440116887422322e-14
+  },
+  "runtime_seconds": 0.8486535176634789
+}
+{
+  "point": "team_c",
+  "dps": 80,
+  "normal_ordered_norms": {
+    "quadratic_lift": 1.7766333223317943e-14,
+    "quartic": 6.033464610094522e-16,
+    "quartic_lift": 6.033464610094521e-16,
+    "higher": 1.1120544588351759e-26,
+    "nonquadratic": 6.033464610094521e-16
+  },
+  "quadratic_symbol": {
+    "roots": [
+      {
+        "k": -1.5668324402830323,
+        "slope_per_lambda_squared": -2.440116887422322e-14,
+        "physical_null_residual": 1.6544405878926064e-31,
+        "eigenvector": {
+          "real": [
+            -0.8389975335520928,
+            -0.004475763042860348
+          ],
+          "imaginary": [
+            0.0,
+            -0.5441168130454058
+          ]
+        }
+      },
+      {
+        "k": 1.566827022706388,
+        "slope_per_lambda_squared": 2.4411893169708486e-14,
+        "physical_null_residual": 2.5532035680701587e-31,
+        "eigenvector": {
+          "real": [
+            -0.839181886038357,
+            -0.004481173399101923
+          ],
+          "imaginary": [
+            0.0,
+            0.5438324017839256
+          ]
+        }
+      }
+    ],
+    "root_count": 2,
+    "polynomial_radii": [
+      412.26382511376977,
+      1.0,
+      1.0,
+      0.002425631207695793
+    ],
+    "delta2": 3.1336594629894203,
+    "delta4": 0.015866381200745572,
+    "min_abs_slope_per_lambda_squared": 2.440116887422322e-14
+  },
+  "runtime_seconds": 0.9035022519528866
+}
+{"cells": 3, "ground_number": 2, "nonquadratic_ring_norm": 1.5984998581421447e-08, "hermiticity_residual": 0.0}
+{"cells": 4, "ground_number": 4, "nonquadratic_ring_norm": 2.1313331441895265e-08, "hermiticity_residual": 0.0}
+{"cells": 5, "ground_number": 4, "nonquadratic_ring_norm": 2.6641664302369083e-08, "hermiticity_residual": 0.0}
+selected tiling, omitted odd charged parity 1152 states checked
+wrong length tiling, omitted odd charged parity 4864 states checked
+one length-six cell, all head types and payloads 960 states checked
+competitor audit complete 3.354268178343773
+PRECISION SUITE PASS {"scope": "Full-Fock finite-order coefficient and finite-sector diagnostics; no CFT claim.", "comparisons": {"resolvable": {"matrix_K2": {"max_absolute": "7.3511173014466758516e-62", "max_relative": "5.99804812055182375058988836769e-60"}, "quadratic": {"max_absolute": "9.2249692504697347830026387e-63", "max_relative": "6.04844981276421267238180424981e-56"}, "quartic": {"max_absolute": "1.174467907881103807017416417e-62", "max_relative": "2.99167351008918115450042052477e-54"}, "higher": {"max_absolute": "1.76456778712758884160570396499e-62", "max_relative": "1.34869572287528049606420151284e-49"}, "literal_double_full_K2_difference": 6.418623373306189e-17, "literal_double_full_K2_relative_difference": 5.23711823350346e-15}, "team_c": {"matrix_K2": {"max_absolute": "6.5217911351206611314e-64", "max_relative": "3.20362371493361335728425603804e-60"}, "quadratic": {"max_absolute": "2.96643601723557467607569730911e-64", "max_relative": "1.71167096402159907460565407234e-50"}, "quartic": {"max_absolute": "2.24218743167239682203582607322e-64", "max_relative": "3.7162518993167183608042012851e-49"}, "higher": {"max_absolute": "1.94342743290983058657786536992e-64", "max_relative": "2.08793159802209857149370972751e-38"}, "literal_double_full_K2_difference": 8.403659711429016e-19, "literal_double_full_K2_relative_difference": 4.1280321592199765e-15}}, "runtime_seconds": 12.91080804914236}

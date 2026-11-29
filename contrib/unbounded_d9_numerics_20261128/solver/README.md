@@ -32,3 +32,19 @@ The scripts were syntax-checked locally. The manager runs numerical
 validation on IAS, including 60/80-digit agreement and a direct comparison
 with the literal pair coefficient. The local Python environments lack
 mpmath; no unreported local many-body run was used to populate results.
+
+The first precision job (17797344) failed: mpmath matrices do not use
+NumPy's negative-index convention, so `v[-1]` incorrectly produced a zero
+source. Both endpoint references were corrected to `v[n]`; the code now
+asserts positive clock visibility, a nonzero source and K2, and a finite
+nonzero symbol scale. The failed all-zero outputs carry no scientific
+meaning. The corrected job 17797361 passed the literal-matrix and 60/80-digit
+precision checks. See [RESULTS.md](RESULTS.md) for actual numerical values.
+
+`project_quartic.py` and `wick_frames.py` postprocess those IAS matrices
+using physical Bloch root vectors and the leading free-sea covariance.
+The auditor independently checked their retained-quartic normalization,
+integral and root restoration with different algorithms. `fock_wick.py`
+also provides the complete finite-K2 Wick reorganization, including
+the small higher Fock degrees. These reference Gaussian reorganizations
+do not establish an interacting self-energy or an infrared CFT.

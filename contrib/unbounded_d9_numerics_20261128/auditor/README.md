@@ -9,6 +9,15 @@ and uniform-matching sources, and the original two-cell/ring checks for
 comparison. No original-model hypothesis is transferred to the modified
 family.
 
+The completed audit is in [`AUDIT.md`](AUDIT.md). The final independently
+recomputed checks are in [`final_audit.json`](final_audit.json): the
+polished n=2 three-cell literal band matches the complete finite-g K2
+model with fourth-order port error; an independent full-Fock coefficient
+matches the 80-digit implementation; and the corrected prior root source
+reproduces its saved numbers. [`THREE_CELL_PARITY.md`](THREE_CELL_PARITY.md)
+proves exactly 64 low states in this complete selected finite sector.
+Global tiling selection and CFT matching remain open.
+
 ## Independent implementation
 
 `independent_audit.py` reconstructs the nine-letter Hermitian bond without

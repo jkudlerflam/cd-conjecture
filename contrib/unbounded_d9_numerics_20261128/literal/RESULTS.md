@@ -95,12 +95,112 @@ other cell partitions are not excluded by this table. The point violates
 the published selector's q, w and Delta hypotheses; this comparison is
 finite evidence against one competitor only.
 
-## Next discriminating calculation
+## Why the three-cell comparison is discriminating
 
 The fixed-parameter three-cell ring is the first size at which two
 different edges cannot annihilate the charged-head pattern created by one
 port. Its exact K2 is therefore the sum of the open-pair K2 operators,
 with the physical field added once per cell. It avoids the two-cell
-winding artifact at this order. The proposed literal calculation and
-precision gates are in [M3_DESIGN.md](M3_DESIGN.md); its numerical outcome
-must be recorded before making any further claim.
+winding artifact at this order. The implemented literal calculation and
+precision gates are in [M3_DESIGN.md](M3_DESIGN.md); its accepted result
+is recorded below.
+
+## Coefficient simplicity at the diagnostic point
+
+The literal support is unchanged: in the mixed on-site/two-site
+matrix-unit basis of the modified model, reducing the boundary bias gives
+90 literal matrix units, or 53 real Hermitian basis elements, at n=2.
+These are basis-dependent operator counts, distinct from independent
+coupling controls. No simplification of that support has been made.
+
+Using the same reduced-bias convention, zero data-state energy reference
+and unit express/switch scale, the largest nonzero listed coefficient at
+the finite diagnostic is `nu+Delta+D=2.71238860818403`. The smallest is
+hL=2.5e-11 at lambda=.1, or 6.25e-12 at lambda=.05, giving spreads of about
+1.08496e11 and 4.33982e11. Thus the measurable point still has substantial
+microscopic hierarchy. Its rounded couplings and larger emergent mode
+scales do not establish a robust parameter region. In particular Delta
+has been fixed to .5 instead of the proof schedule's 3, which loses the
+published ground-sector guarantee.
+
+## Additional parity and one-cell competitors
+
+The subsequent independent IAS precision suite, job **17797361**,
+completed `0:0` and checked the omitted odd parity of both L=6 tilings.
+The selected tiling's odd-sector minimum is .30978903695, with its port
+operator exactly zero; the wrong-length tiling's odd minimum is
+.51951059412 at lambda=.1 and .52002519154 at lambda=.05. Hence the even
+minima above are also the minima over both charged-token parities of
+these two specified tilings.
+
+The same suite retained all 960 physical states of the single length-six
+cell (five data bits) at the same coefficients and family phases. Its
+minimum is -.0374737767975, above the selected two-cell minimum at both
+lambdas; the lowest charged-head energy is positive (.1782489043).
+The all-R0 headless state has energy zero. Largest residual among these
+new checks is 8.60e-15. These finite comparisons exclude the named
+competitors only, not every physical sector or a thermodynamic defect.
+
+## Accepted three-cell literal/full-Fock bridge
+
+2026-11-29 UTC. **[Numerical; independent coefficient implementation,
+explicit eigenspace controls, and an independently proved finite-sector
+band-selection bound.]** IAS run `uc28-d-m3-polished-20261129t0003`,
+Slurm **17797422**, completed `0:0` in 82 seconds on `typhon-node46`, one
+CPU / 4 GB. The actual literal M3 solve used 74.53 seconds. No physical
+coefficient changed from the M2 ring, including the phases, g=.1,
+chi=2.5e-9 and lambda=.1,.05.
+
+The nine-site calculation retained all 84,672 even-token physical states
+and all 64 low Fock states. The comparison uses the complete finite-g
+port-second-order 64-by-64 Fock matrix, assembled from independently
+computed 80-digit physical open-pair coefficients. It includes the
+interactions and physical wrapping parity. Each exact polar-frame matrix
+and each reference have their own vacuum scalar removed before the
+primary operator comparison.
+
+| lambda | Full-Fock operator error against lambda² K2 | Error / lambda⁴ | Largest low eigenpair residual |
+|---:|---:|---:|---:|
+| .1 | 1.90780329e-11 | 1.90780329e-7 | 9.98e-15 |
+| .05 | 1.18960846e-12 | 1.90337353e-7 | 9.31e-15 |
+
+The error ratio is 16.0372 when lambda is halved, consistent with the
+expected fourth-order difference; the fitted two-point power is about
+4.00. Both matrix errors exceed the declared 100-times-residual diagnostic
+floor. This establishes a calibrated finite-coupling bridge for the full
+Fock operator at this finite size. It does not supply the connected M3 K4
+coefficient, a uniform approximation theorem, or an infrared CFT result.
+
+QR/Rayleigh-Ritz polishing lowered the returned spectral Gram error from
+as much as 5.34e-4 to at most 3.22e-13. The smallest singular value of the
+raw requested subspace exceeded .9997329 and its condition number was
+below 1.000535, so no nearly dependent vector was silently repaired.
+The minimum physical-code overlaps are .999879792 and .999970321 at
+lambda=.1 and .05; the measured even-sector auxiliary gaps exceed .7324.
+
+Both literal and full-Fock K2 spectra have their ground state in logical
+particle number N=2 (physical charge 4). For example, the N=3 charge gap
+is 1.09477e-11 versus the K2 value 1.08956e-11 at lambda=.1; at lambda=.05
+it is 2.72717e-12 versus 2.72390e-12. The latter discrepancy, 3.27e-15,
+is below the measured eigenpair residual scale and is not a resolved
+correction. The smallest adjacent gaps anywhere in the 64-level spectrum
+are 3.30e-13 and 8.25e-14, only 33.1 and 8.9 residuals; these are below the
+conservative 100-times-residual gate. No detailed level-count or central
+charge inference is based on those spacings.
+
+The auditor also proved that the complete **216,000-state selected
+three-cell sector**, including odd charged parity, has exactly these 64
+lowest states: a weighted Gershgorin bound gives the full charged-cell
+cost `7329/43670`, while the complete three-cycle port has norm sqrt(2)
+by disjoint basis supports. The resulting separation from every remaining
+state exceeds .0264055270 at lambda=.1 and .0971162052 at lambda=.05.
+The physical L1 readout is included. This validates the even-parity
+restriction for the selected sector; other microscopic tilings remain
+outside that proof. See the independently derived
+[finite-sector bound](../auditor/THREE_CELL_PARITY.md).
+
+Saved evidence: [operator and charge-resolved comparison](../data/m3/three_cell_comparison.json),
+[literal spectra and raw/polished metrics](../data/m3/ring_three_cell.json),
+[accounting](../data/m3/accounting.psv), and
+[source hashes](../data/m3/source_hashes.json). The raw unpolished M3 run
+is preserved separately and superseded for accepted matrix/overlap claims.

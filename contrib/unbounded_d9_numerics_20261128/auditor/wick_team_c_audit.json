@@ -1,0 +1,64 @@
+{
+  "scope": "Independent leading-free-sea covariance and retained-quartic Wick identity; no interacting self-energy or CFT claim",
+  "method": "analytic 2x2 projectors, composite Gauss-Legendre, direct Wick-energy derivatives, real determinant bisection",
+  "point": "team_c",
+  "rows": [
+    {
+      "subdivisions": 16,
+      "nodes_per_piece": 24,
+      "covariance_max_entry_difference_from_scipy": 9.638012898882664e-08,
+      "covariance_max_entry_change": null,
+      "derivative_contraction_max_entry_difference": 6.18194777396792e-23,
+      "independently_bracketed_roots": [
+        -2.5912135248930674,
+        -0.4866712429174346,
+        0.48728121775354016,
+        2.590603505637647
+      ],
+      "maximum_root_difference": 4.3190381987689985e-05
+    },
+    {
+      "subdivisions": 32,
+      "nodes_per_piece": 24,
+      "covariance_max_entry_difference_from_scipy": 1.1584877002855099e-10,
+      "covariance_max_entry_change": 9.64494586419562e-08,
+      "derivative_contraction_max_entry_difference": 4.446946973389257e-26,
+      "independently_bracketed_roots": [
+        -2.591250824319072,
+        -0.48671446436782106,
+        0.4873244352862669,
+        2.5906408089826147
+      ],
+      "maximum_root_difference": 3.1068398798073105e-08
+    },
+    {
+      "subdivisions": 64,
+      "nodes_per_piece": 24,
+      "covariance_max_entry_difference_from_scipy": 8.104628079763643e-15,
+      "covariance_max_entry_change": 1.1584873706859125e-10,
+      "derivative_contraction_max_entry_difference": 4.8810768510550105e-30,
+      "independently_bracketed_roots": [
+        -2.5912507975109076,
+        -0.4867144333032969,
+        0.48732440422670764,
+        2.5906407821694852
+      ],
+      "maximum_root_difference": 3.874622844790565e-12
+    },
+    {
+      "subdivisions": 128,
+      "nodes_per_piece": 24,
+      "covariance_max_entry_difference_from_scipy": 4.884981331982986e-15,
+      "covariance_max_entry_change": 6.161737786669619e-15,
+      "derivative_contraction_max_entry_difference": 2.958228408776716e-30,
+      "independently_bracketed_roots": [
+        -2.5912507975085344,
+        -0.48671443330054665,
+        0.4873244042239564,
+        2.590640782167111
+      ],
+      "maximum_root_difference": 1.1243783681891273e-12
+    }
+  ],
+  "runtime_seconds": 0.054095915984362364
+}

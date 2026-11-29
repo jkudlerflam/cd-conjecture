@@ -1,0 +1,23 @@
+{
+  "files": [
+    "contrib/unbounded_d9_numerics_20261128/many_cell_suite.py",
+    "contrib/unbounded_d9_numerics_20261128/validate_fixed_roots.py",
+    "contrib/unbounded_d9_numerics_20261128/auditor/independent_audit.py",
+    "contrib/unbounded_d9_numerics_20261128/auditor/ring_parameters.json",
+    "contrib/unbounded_d9_numerics_20261128/literal/finite_cluster.py",
+    "contrib/unbounded_d9_numerics_20261128/literal/ring_three_cell.json",
+    "contrib/unbounded_d9_numerics_20261128/literal/compare_three_cell.py",
+    "contrib/unbounded_d9_numerics_20261128/data/precision/effective_chain.json",
+    "contrib/unbounded_d9_numerics_20261128/data/precision/resolvable_80.json",
+    "contrib/unbounded_d9_numerics_20261128/auditor/mpmath_compatibility.py",
+    "contrib/markerless_uniform_matching_20261118/cluster.py",
+    "contrib/markerless_all_n_20261118/model.py",
+    "contrib/markerless_all_n_20261118/response.py",
+    "contrib/markerless_all_n_20261118/moments.py",
+    "contrib/markerless_all_n_20261118/checks.py",
+    "contrib/markerless_all_n_20261118/checks.json"
+  ],
+  "command": ["python", "contrib/unbounded_d9_numerics_20261128/many_cell_suite.py", "--output-dir", "../results"],
+  "seed": {"n2_M3_charge_sectors": "20261128 + charge + 1009*6; no-code sectors use deterministic linspace"},
+  "resources": {"mem": "4G"}
+}

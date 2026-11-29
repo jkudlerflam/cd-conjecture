@@ -272,7 +272,8 @@ def mp_blocks(n, D, w, a, td):
         H[j, j+1] = H[j+1, j] = -w
         H[p+j, p+j+1] = H[p+j+1, p+j] = -1
     H[0, p] = H[p, 0] = -1
-    H[-1, n], H[n, -1] = -1j*td, 1j*td
+    # mpmath matrices do not normalize negative indices like NumPy arrays.
+    H[s-1, n], H[n, s-1] = -1j*td, 1j*td
     L = mp.matrix(s*s)
     for i, j, k, l in product(range(s), repeat=4):
         L[i*s+j, k*s+l] = H[i, k]*(j == l)+(i == k)*H[j, l]

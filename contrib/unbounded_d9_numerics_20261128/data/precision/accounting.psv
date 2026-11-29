@@ -1,0 +1,2 @@
+JobIDRaw|JobName|State|ExitCode|Elapsed|AllocCPUS|ReqMem|Timelimit|NodeList|Partition|Account|QOS|Submit|Start|End
+17797361|cd-uc28-d-precision-v2-20261128t2356|COMPLETED|0:0|00:00:13|1|2G|00:05:00|typhon-node26|typhon|physics|short|2026-11-28T18:55:35|2026-11-28T18:55:36|2026-11-28T18:55:49

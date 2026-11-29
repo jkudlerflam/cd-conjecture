@@ -1,0 +1,59 @@
+FIXED ROOT CHECK PASS [{"eta": "0.000001", "maximum_printed_root_difference": "0.0", "saved_delta4": "0.0000002977075478254269417942074286447999140851308025875662217860693717812968", "new_delta4": "0.0000002977075478254269417942074286447999140851308025875662217860693717812968"}, {"eta": "0.0000005", "maximum_printed_root_difference": "0.0", "saved_delta4": "0.0000001488537742501997058790281069501963779516476479770582547074284407756426", "new_delta4": "0.0000001488537742501997058790281069501963779516476479770582547074284407756426"}]
+fixed_roots complete 4.196381218731403
+{
+  "output": "../results/resolvable_open_audit.json",
+  "runtime_seconds": 0.6814781352877617,
+  "cluster_states": 2448,
+  "comparison": null
+}
+independent_open complete 1.2151353135704994
+charge 0 dim 2619 low 1 residual 6.829537153452794e-15 seconds 0.2015209160745144
+charge 2 dim 9234 low 6 residual 6.497747581871784e-15 seconds 0.7831897623836994
+charge 4 dim 18549 low 15 residual 9.093502608795223e-15 seconds 7.449530124664307
+charge 6 dim 23220 low 20 residual 9.983395410469334e-15 seconds 19.808970842510462
+charge 8 dim 18549 low 15 residual 8.058990983942793e-15 seconds 7.382895514369011
+charge 10 dim 9234 low 6 residual 7.750682542845529e-15 seconds 0.7092108502984047
+charge 12 dim 2619 low 1 residual 4.421163700853221e-15 seconds 0.3757265768945217
+lambda 0.1 complete seconds 36.92050198838115
+charge 0 dim 2619 low 1 residual 6.2363782263148545e-15 seconds 0.16474619135260582
+charge 2 dim 9234 low 6 residual 9.311110037838646e-15 seconds 0.7618452869355679
+charge 4 dim 18549 low 15 residual 6.7722127550197286e-15 seconds 6.924065139144659
+charge 6 dim 23220 low 20 residual 8.463729398173188e-15 seconds 20.18468451499939
+charge 8 dim 18549 low 15 residual 8.925575248258272e-15 seconds 5.841433975845575
+charge 10 dim 9234 low 6 residual 7.909554135710393e-15 seconds 0.5551448725163937
+charge 12 dim 2619 low 1 residual 5.053083360283459e-15 seconds 0.14318425580859184
+lambda 0.05 complete seconds 34.78072103112936
+complete ../results/ring_three_cell.json seconds 73.95246110484004
+literal_M3 complete 74.53324994072318
+{
+  "rows": [
+    {
+      "lam": 0.1,
+      "vacuum_subtracted_full_Fock_operator_error": 1.907803290249455e-11,
+      "vacuum_subtracted_error_over_lambda4": 1.9078032902494546e-07,
+      "largest_literal_eigenpair_residual": 9.983395410469334e-15,
+      "literal_ground_particle_number": 2,
+      "second_order_ground_particle_number": 2
+    },
+    {
+      "lam": 0.05,
+      "vacuum_subtracted_full_Fock_operator_error": 1.1896084554478316e-12,
+      "vacuum_subtracted_error_over_lambda4": 1.9033735287165302e-07,
+      "largest_literal_eigenpair_residual": 9.311110037838646e-15,
+      "literal_ground_particle_number": 2,
+      "second_order_ground_particle_number": 2
+    }
+  ],
+  "scaling": [
+    {
+      "larger_lambda": 0.1,
+      "smaller_lambda": 0.05,
+      "error_ratio": 16.0372371389312,
+      "observed_power": 4.003353713657143,
+      "expected_leading_power": 4,
+      "both_errors_above_diagnostic_floor": true
+    }
+  ]
+}
+M3_matching complete 0.700607605278492
+MANY CELL SUITE COMPLETE 80.65389649197459

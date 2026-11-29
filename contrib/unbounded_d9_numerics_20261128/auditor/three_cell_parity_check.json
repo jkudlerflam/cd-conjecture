@@ -1,0 +1,37 @@
+{
+  "scope": "exact finite selected-sector support and rational gap bound",
+  "head_clock_labels": 3375,
+  "edge_support_counts": [
+    {
+      "sources": 15,
+      "targets": 30
+    },
+    {
+      "sources": 15,
+      "targets": 30
+    },
+    {
+      "sources": 15,
+      "targets": 30
+    }
+  ],
+  "distinct_port_supports_disjoint": true,
+  "total_port_norm": "sqrt(2)",
+  "charged_gap_lower": "7329/43670",
+  "charged_gap_lower_decimal": 0.16782688344401192,
+  "clock_gap_rational_lower": "21063/39700",
+  "low_band_dimension": 64,
+  "complete_selected_sector_dimension": 216000,
+  "odd_energy_rational_lower_using_sqrt2_lt_99_over70": [
+    "80697/3056900",
+    "593727/6113800"
+  ],
+  "odd_energy_decimal_lower": [
+    0.02640552720670239,
+    0.09711620532535715
+  ],
+  "full_selected_low_band_gap_rational_lower": [
+    "16139399908293/611380000000000",
+    "237490799908293/2445520000000000"
+  ]
+}

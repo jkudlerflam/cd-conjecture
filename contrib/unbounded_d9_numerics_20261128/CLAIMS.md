@@ -1,40 +1,51 @@
 # Claims and audit status
 
-1. **[Prior proved; independently reimplemented local numerical audit]**
-   The modified bond has physical d=9, Hermitian one-site-TI nearest-neighbour
-   extension and exact conserved cell-boundary/charge labels. 6642 local
-   transition contexts were independently checked. No encoded dimension
-   replaces physical d.
-2. **[Numerical reproduction passed]** Existing n=1,2 literal coefficients,
-   finite-lambda matching and L=2,3 full-word selector checks passed IAS
-   baseline17797308. This is prior-code reproduction, separately labelled.
-3. **[Numerical; independently checked by audit agent]** New full-Fock n=2
-   finite-lambda spectra and canonical K2/K4 coefficients agree between
-   independent assemblies. Sixth-order remainder scaling is observed on
-   the stated finite open/ring clusters. Exact parameters and residuals:
-   [RESULTS.md](RESULTS.md), [audit](auditor/AUDIT.md).
-4. **[Refuted at these parameters; independently checked]** The old
-   q=.21,w=.4,D2,Delta3,td=.08 point is a two-mode leading band at zero or
-   chi=.2 readout. Its independent reciprocal-root radii stay off the unit
-   circle. This refutes this use of that diagnostic, not the all-n family.
-5. **[Numerical; independently checked]** At the new q=.5,w=.8,D1,
-   Delta=.5,g=.1,td=.01,chi=2.5e-9 point, the M2 periodic cross-port K2
-   winding term dominates the local hopping scale. A naive sum of open
-   pairs is not the M2 ring coefficient. Its levels do not establish bulk
-   modes, and periodic Jordan-Wigner twists must not be called interactions.
-6. **[Numerical; independently checked]** On L6 the tested wrong-length
-   three n=1 cell even-token sector is above the two n=2 cell even-token
-   sector at lambda=.1,.05 and exactly identical microscopic coefficients,
-   including one restored nu_head. Omitted parities and other tilings remain
-   distinct questions; the published selector theorem does not apply to
-   q=.5,w=.8,Delta=.5.
-7. **[Pending]** Arbitrary-precision exact-in-g local K2 interaction
-   extraction, remaining specific finite-ring competitors and literal
-   n2/M3 comparison at fixed coefficients. These do not themselves imply
-   a thermodynamic CFT.
+1. **[Checked literal structure]** Physical d=9, Hermitian one-site-TI
+   nearest-neighbour extension; exact boundary-pattern, head-number and
+   charge conservation. Independent local-rule assembly checks 6642
+   transition contexts. Physical d is never replaced by an encoded dimension.
+2. **[Numerical, independently checked]** Complete two-cell n=2 Fock spectra,
+   K2/K4 coefficients and sixth-order remainder scaling agree between
+   independent assemblies, resolvents/wave recursion and polar constructions.
+3. **[Numerical, independently checked conventions]** On n=2,M=3,L=9,
+   all 84672 even-sector states and all 64 code states are retained. Final
+   polished literal-versus-full-K2 errors are 1.90780329e-11 and
+   1.18960846e-12 at lambda=.1,.05; observed exponent 4.00335. Residuals,
+   Gram conditioning and limits are in [RESULTS.md](RESULTS.md). The smallest
+   spacings and sub-percent gap corrections are not resolved under the
+   stated 100-times-residual diagnostic floor. No c extraction.
+4. **[Proved, independently checked finite sector]** At the stated rational
+   diagnostic parameters, the full 216000-state three-cell selected tiling
+   has exactly 64 low states, all even parity. Disjoint port supports give
+   norm sqrt(2); rational clock/Gershgorin bounds and min–max give positive
+   auxiliary gaps >.0264/.0971. [Proof](auditor/THREE_CELL_PARITY.md).
+   This does not compare other tilings or prove thermodynamic selection.
+5. **[Refuted shortcut, independently checked]** The old D2,td=.08
+   coefficient-test point has no intended leading Fermi crossings at zero
+   or chi=.2 readout. It remains valid as a coefficient diagnostic. This
+   is not a refutation of the all-n family at its different parameters.
+6. **[Numerical, independently checked]** The periodic M2 cross-port
+   second-order winding correction dominates the local hopping scale.
+   A sum of two open-bond coefficients is not the M2 coefficient. Periodic
+   Jordan-Wigner parity terms are not reclassified as local interactions.
+7. **[Numerical finite selection comparisons]** At identical L6 couplings,
+   all parities of the n2/M2 tiling beat the tested n1/M3 and n5/M1 live
+   tilings; inert headless sectors are nonnegative. Other tilings remain
+   untested. Actual q=.5,w=.8,Delta=.5 do not meet the older global selector.
+8. **[High-precision finite-order result]** Exact-in-g local K2 retains all
+   Fock sectors, agrees at 60/80 digits after scalar subtraction and with
+   literal assembly. Team C's two empty-vacuum quadratic roots become four
+   under an independently reproduced leading-free-sea Wick reorganization
+   of the retained quartic. Higher K2 degrees preserve this diagnostic.
+   This changes no physical coupling and is not an interacting ground-state
+   self-consistency, exact self-energy or all-scale RG theorem.
+9. **[Source correction, independently reproduced]** Explicit mpmath
+   endpoint indices repair the old high-precision source; both historical
+   70-digit root records are reproduced exactly. Historical data and the
+   analytic proof were preserved. Unchanged and corrected runs are archived.
 
-No new all-n theorem, compact unitary Virasoro CFT identification, fitted
-microscopic central charge, or transfer to the original d=10 family is
-claimed. Agent auditing is not independent human review. Team C's D8
-selector-compatible point is a separate coefficient-only calculation;
-its ~1e-32 velocities cannot be resolved from raw double-precision spectra.
+No new arbitrary-n CFT theorem, microscopic compact unitary Virasoro c,
+thermodynamic global-sector selection, or transfer to the original d=10
+mobile model is claimed. Independent agent auditing is not human review.
+Team C's D8 selector-compatible point remains a separate coefficient
+calculation with physical scales near 1e-32, unsuitable for raw double ED.

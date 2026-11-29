@@ -1,36 +1,47 @@
-# Literal modified d=9 numerical validation
+# Audited literal d=9 finite-coupling numerics
 
-2026-11-28. **[Independently audited finite-cluster numerics; no new CFT theorem.]** Team D
-of the fixed-dimension campaign. The target is the modified physical
-nine-state, Hermitian, one-site translation-invariant nearest-neighbour
-family. Coefficients are fixed before physical chain length grows.
+2026-11-28 campaign, completed checkpoint 2026-11-29 UTC.
+**[Numerical and proved finite-sector results; independent AI audit;
+no microscopic CFT theorem.]**
 
-The IAS baseline passed, and a new n=2 full-Fock finite-coupling comparison
-has been independently reproduced from literal local rules. See
-[RESULTS.md](RESULTS.md) for spectra, convergence, a two-cell winding
-correction and a same-length wrong-sector comparison. Exact invariant-sector results, finite-order
-effective Hamiltonians and free band calculations are labelled separately.
-No microscopic unitary compact Virasoro central charge is inferred from
-a finite list of levels or logical modes.
+The modified physical nine-state, Hermitian, one-site-TI nearest-neighbour
+model has been tested on three n=2 cells with fixed coefficients: nine
+physical sites, 84,672 exact even-token states and all 64 Fock code states.
+The literal low-band error against the complete finite-g second-order
+operator falls by 16.04 when lambda is halved, consistent with a
+fourth-order correction. An independent rational bound proves that the
+complete 216,000-state selected tiling has exactly these 64 low states,
+all in even parity. Other cell tilings and the thermodynamic limit remain
+separate questions.
 
-## Team and checks
+[RESULTS.md](RESULTS.md) gives the exact parameter tables, residuals,
+precision limits and finite-sector comparisons. [CLAIMS.md](CLAIMS.md)
+labels established statements and remaining gaps. The moderate numerical
+point lies outside the published global selector hypotheses, and its
+microscopic coefficient spread remains about 1e11–4e11. No central charge
+was fitted or assigned.
 
-The requested configuration is GPT-6 Astra, reasoning Max for the manager
-and three communicating workers. Worker spawn calls explicitly used
-`gpt-6-astra`, `max`, `fork_turns=none`; returned canonical IDs are recorded
-in [PROGRESS.md](PROGRESS.md). The manager's actual model setting is not
-exposed by a runtime introspection tool in this chat and is not independently
-verified here. No model substitution was requested. Agent auditing is not
-independent human review.
+The audit also exposed a large two-cell winding correction, confirmed
+that the old coefficient-test point has no leading crossings, and fixed
+an mpmath endpoint-index source bug while exactly reproducing the saved
+70-digit roots. Full-Fock 60/80-digit coefficients and independently
+checked reference-sea Wick contractions are retained; they are not
+substitutes for an interacting infrared theorem.
 
-- [CLAIMS.md](CLAIMS.md): assumptions, status and audit.
-- [RUNS.md](RUNS.md): IAS source snapshots, resources and observed results.
-- [INTERFACE.md](INTERFACE.md): information for Team C and the coordinator.
+- [RUNS.md](RUNS.md): all IAS allocations, failures, source hashes and results.
+- [PROGRESS.md](PROGRESS.md): actual worker IDs, settings, tasks and checkpoints.
+- [INTERFACE.md](INTERFACE.md): the frozen M3 data and conventions for Team C.
 - [SHARED_SUMMARY.md](SHARED_SUMMARY.md): proposed coordinator text.
+- [auditor/AUDIT.md](auditor/AUDIT.md): independent checks and limitations.
 
-Only this directory is owned by Team D. The coordinator owns shared root
-summaries. Previous sources are
-[modified all-n](../markerless_all_n_20261118/README.md),
-[uniform matching](../markerless_uniform_matching_20261118/README.md), and
-[original 9/10](../markerless_d9_d10/README.md), the last for comparison
-without transfer of hypotheses.
+The three workers were explicitly launched with `gpt-6-astra`, reasoning
+`max`, `fork_turns=none`; canonical IDs are `/root/literal`, `/root/solver`
+and `/root/auditor`. The requested manager setting is the same; this chat
+has no runtime introspection tool independently exposing that setting.
+No substitution was requested. Independent agent review is not human review.
+
+Only Team D files and the coordinator-authorized narrow endpoint correction
+in prior `markerless_all_n_20261118/checks.py` and its README were edited.
+Shared project/campaign summaries remain the coordinator's responsibility.
+The modified all-n bond and the original d=9/10 family retain their distinct
+hypotheses; no result is transferred to the mobile model.

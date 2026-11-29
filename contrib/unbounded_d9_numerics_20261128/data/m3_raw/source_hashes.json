@@ -1,0 +1,19 @@
+{
+  "src/contrib/markerless_all_n_20261118/checks.json": "c50c89d612658c271c5f064d62382d2b588676df3a351428c1d9e0d5b639ff0b",
+  "src/contrib/markerless_all_n_20261118/checks.py": "d4343716e6035fe6ea06f8e0baa5a035c1559c8d2071d355476eda723142d2be",
+  "src/contrib/markerless_all_n_20261118/model.py": "5b429122bc8031c722caa109a3d6b623acab828b0148ec3336451455a6d36fe6",
+  "src/contrib/markerless_all_n_20261118/moments.py": "ccd13296ca9eb6814d5f9a8e83d2ae60ec92c1edbab4d425035358a00566426e",
+  "src/contrib/markerless_all_n_20261118/response.py": "ea3df4f37bfcceca2aa49058f0d8b7b9453fecb7fbdfcf128dcfc834909d2d7f",
+  "src/contrib/markerless_uniform_matching_20261118/cluster.py": "410ba1bd0545f0366da00c03d94fc65f26c19a926ade7b816da8a6cf3e55acfe",
+  "src/contrib/unbounded_d9_numerics_20261128/auditor/mpmath_compatibility.py": "23ecf68fe8dd45af4b568e540276cef2298d034d67ee4846d569a8ad85a9a7dc",
+  "src/contrib/unbounded_d9_numerics_20261128/data/precision/effective_chain.json": "88d16afc37e7ddbbe275efca315f2952685c6007dc0821b6e749d8de0f2a6c31",
+  "src/contrib/unbounded_d9_numerics_20261128/data/precision/resolvable_80.json": "2f4544aec97bf99644fbd6b0ecf0f9b208dc7cc1681e80bb4abb09a25d501214",
+  "src/contrib/unbounded_d9_numerics_20261128/literal/compare_three_cell.py": "e9b242705bd6877281589f93753bc1f7974f1ec4de350c837c9b04080c241c60",
+  "src/contrib/unbounded_d9_numerics_20261128/literal/finite_cluster.py": "0cb9326c59dc960a16204e8553e41439bafa39afade98edd7e41af08b4470ff1",
+  "src/contrib/unbounded_d9_numerics_20261128/literal/ring_three_cell.json": "a44137a66db50f87aaa9a7912a42b1d9c12a9ab60caaea30320ff038101d9e18",
+  "src/contrib/unbounded_d9_numerics_20261128/many_cell_suite.job.json": "e0e4ecd11855545d3e2ff3b776dd06a054fdcb25a9d79f85223c49c49ec0c91f",
+  "src/contrib/unbounded_d9_numerics_20261128/many_cell_suite.py": "c5dd0ffcec47a59bd51396a41976d180b80ee2504b004f7bba8d8c0dfa4f350c",
+  "manifest.json": "480fabcfe6739a5effe104614ad00b8927310f0d2e28c64f9a36f5f75a9038e8",
+  "batch.sh": "9a5b10cabac8fab5a196637ad98699501fad767182078e51c55b8f6eabc16f1e",
+  "environment.sh": "1414eca5bdeff9ebe6b77506b3db65002f70d65352d7850642b7854fc5b3fbfd"
+}

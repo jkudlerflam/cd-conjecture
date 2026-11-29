@@ -1,0 +1,421 @@
+{
+  "scope": "Exact specific L=6 sector competitors; not exhaustive ground-sector selection",
+  "family_index": 2,
+  "physical_length": 6,
+  "physical_dimension": 9,
+  "nu_head": 1.21238860818403,
+  "chi": 2.5e-09,
+  "common_parameters": {
+    "q": 0.5,
+    "w": 0.8,
+    "D": 1.0,
+    "Delta": 0.5,
+    "g": 0.1,
+    "td": 0.01,
+    "phiA": 0.7853981633974483,
+    "phiB": 0.0,
+    "psiA": 3.141592653589793,
+    "psiB": 1.5707963267948966,
+    "lam": 0.0,
+    "hL": 0.0,
+    "nu_head": 1.21238860818403
+  },
+  "all_R0_headless_energy": 0.0,
+  "sectors": [
+    {
+      "local_data_bits": 2,
+      "cells": 2,
+      "parity": 1,
+      "label": "selected tiling, omitted odd charged parity",
+      "physical_states": 1152,
+      "full_port_norm_frobenius": 0.0,
+      "rows": [
+        {
+          "minimum": 0.30978903695211857,
+          "charge_blocks": [
+            {
+              "charge": -1,
+              "dimension": 36,
+              "energy": 0.36237256334186807,
+              "residual": 1.9664540692946715e-15
+            },
+            {
+              "charge": 1,
+              "dimension": 180,
+              "energy": 0.30978903695211857,
+              "residual": 1.7479213254603037e-15
+            },
+            {
+              "charge": 3,
+              "dimension": 360,
+              "energy": 0.309789036952859,
+              "residual": 2.7222885940340104e-15
+            },
+            {
+              "charge": 5,
+              "dimension": 360,
+              "energy": 0.30978903695816074,
+              "residual": 2.3068100119619394e-15
+            },
+            {
+              "charge": 7,
+              "dimension": 180,
+              "energy": 0.30978903696608384,
+              "residual": 2.252932182631871e-15
+            },
+            {
+              "charge": 9,
+              "dimension": 36,
+              "energy": 0.3623725633638849,
+              "residual": 9.077019911944115e-16
+            }
+          ],
+          "max_residual": 2.7222885940340104e-15,
+          "lam": 0.1,
+          "hL": 2.5000000000000004e-11
+        },
+        {
+          "minimum": 0.3097890369492119,
+          "charge_blocks": [
+            {
+              "charge": -1,
+              "dimension": 36,
+              "energy": 0.36237256334186807,
+              "residual": 1.9664540692946715e-15
+            },
+            {
+              "charge": 1,
+              "dimension": 180,
+              "energy": 0.3097890369492119,
+              "residual": 1.5525228128653169e-15
+            },
+            {
+              "charge": 3,
+              "dimension": 360,
+              "energy": 0.3097890369493956,
+              "residual": 3.703014357030287e-15
+            },
+            {
+              "charge": 5,
+              "dimension": 360,
+              "energy": 0.30978903695072224,
+              "residual": 1.8627303771744838e-15
+            },
+            {
+              "charge": 7,
+              "dimension": 180,
+              "energy": 0.30978903695270343,
+              "residual": 1.6923220432890876e-15
+            },
+            {
+              "charge": 9,
+              "dimension": 36,
+              "energy": 0.36237256334737333,
+              "residual": 7.537047773754779e-16
+            }
+          ],
+          "max_residual": 3.703014357030287e-15,
+          "lam": 0.05,
+          "hL": 6.250000000000001e-12
+        }
+      ]
+    },
+    {
+      "local_data_bits": 1,
+      "cells": 3,
+      "parity": 1,
+      "label": "wrong length tiling, omitted odd charged parity",
+      "physical_states": 4864,
+      "full_port_norm_frobenius": 27.712812921102035,
+      "rows": [
+        {
+          "minimum": 0.5195105941201108,
+          "charge_blocks": [
+            {
+              "charge": -3,
+              "dimension": 64,
+              "energy": 1.6913264451039174,
+              "residual": 2.7781713422132093e-15
+            },
+            {
+              "charge": -1,
+              "dimension": 432,
+              "energy": 0.5736443919784185,
+              "residual": 3.9998734893967646e-15
+            },
+            {
+              "charge": 1,
+              "dimension": 1152,
+              "energy": 0.5195116914724623,
+              "residual": 4.369706680597984e-15
+            },
+            {
+              "charge": 3,
+              "dimension": 1568,
+              "energy": 0.5195105941201108,
+              "residual": 6.36089585681295e-15
+            },
+            {
+              "charge": 5,
+              "dimension": 1152,
+              "energy": 0.5195150871784262,
+              "residual": 6.466132285360593e-15
+            },
+            {
+              "charge": 7,
+              "dimension": 432,
+              "energy": 0.5722269770693965,
+              "residual": 4.408914674853046e-15
+            },
+            {
+              "charge": 9,
+              "dimension": 64,
+              "energy": 1.6870562427821207,
+              "residual": 4.0420515069151e-15
+            }
+          ],
+          "max_residual": 6.466132285360593e-15,
+          "lam": 0.1,
+          "hL": 2.5000000000000004e-11
+        },
+        {
+          "minimum": 0.5200251915358838,
+          "charge_blocks": [
+            {
+              "charge": -3,
+              "dimension": 64,
+              "energy": 1.6913264451039174,
+              "residual": 2.7781713422132093e-15
+            },
+            {
+              "charge": -1,
+              "dimension": 432,
+              "energy": 0.5741658311391717,
+              "residual": 5.329680564936322e-15
+            },
+            {
+              "charge": 1,
+              "dimension": 1152,
+              "energy": 0.5200254652791614,
+              "residual": 4.811238737768343e-15
+            },
+            {
+              "charge": 3,
+              "dimension": 1568,
+              "energy": 0.5200251915358838,
+              "residual": 8.596045367742823e-15
+            },
+            {
+              "charge": 5,
+              "dimension": 1152,
+              "energy": 0.5200263109126957,
+              "residual": 4.879315279313601e-15
+            },
+            {
+              "charge": 7,
+              "dimension": 432,
+              "energy": 0.5727439211218325,
+              "residual": 5.7741723829738274e-15
+            },
+            {
+              "charge": 9,
+              "dimension": 64,
+              "energy": 1.6870562427656415,
+              "residual": 2.2451369842961793e-15
+            }
+          ],
+          "max_residual": 8.596045367742823e-15,
+          "lam": 0.05,
+          "hL": 6.250000000000001e-12
+        }
+      ]
+    },
+    {
+      "local_data_bits": 5,
+      "cells": 1,
+      "parity": null,
+      "label": "one length-six cell, all head types and payloads",
+      "physical_states": 960,
+      "full_port_norm_frobenius": 0.0,
+      "rows": [
+        {
+          "minimum": -0.03747377679751919,
+          "charge_blocks": [
+            {
+              "charge": -1,
+              "dimension": 12,
+              "energy": 0.22417200244092494,
+              "residual": 1.1358125262286037e-15
+            },
+            {
+              "charge": 0,
+              "dimension": 6,
+              "energy": -0.03747377679751919,
+              "residual": 1.0412067133808555e-16
+            },
+            {
+              "charge": 1,
+              "dimension": 72,
+              "energy": 0.17824971107752868,
+              "residual": 1.3716092356247543e-15
+            },
+            {
+              "charge": 2,
+              "dimension": 30,
+              "energy": -0.03747377679750874,
+              "residual": 4.121751096956136e-17
+            },
+            {
+              "charge": 3,
+              "dimension": 180,
+              "energy": 0.1782865734047677,
+              "residual": 1.7098105192334327e-15
+            },
+            {
+              "charge": 4,
+              "dimension": 60,
+              "energy": -0.03747377679743387,
+              "residual": 5.730867470482491e-17
+            },
+            {
+              "charge": 5,
+              "dimension": 240,
+              "energy": 0.1783195105332814,
+              "residual": 1.8036349185857025e-15
+            },
+            {
+              "charge": 6,
+              "dimension": 60,
+              "energy": -0.0374737767970741,
+              "residual": 3.829137459808885e-17
+            },
+            {
+              "charge": 7,
+              "dimension": 180,
+              "energy": 0.17828593027342948,
+              "residual": 2.7015294119930804e-15
+            },
+            {
+              "charge": 8,
+              "dimension": 30,
+              "energy": -0.03747377679554818,
+              "residual": 1.248549540815751e-16
+            },
+            {
+              "charge": 9,
+              "dimension": 72,
+              "energy": 0.17824890433518054,
+              "residual": 2.1334872246791916e-15
+            },
+            {
+              "charge": 10,
+              "dimension": 6,
+              "energy": -0.03747377678933139,
+              "residual": 3.723725468170244e-17
+            },
+            {
+              "charge": 11,
+              "dimension": 12,
+              "energy": 0.22418391992626863,
+              "residual": 7.393563589065777e-16
+            }
+          ],
+          "max_residual": 2.7015294119930804e-15,
+          "lam": 0.1,
+          "hL": 2.5000000000000004e-11,
+          "vacuum_all_zero_energy": -0.03747377679751862,
+          "charged_minimum": 0.17824890433518054
+        },
+        {
+          "minimum": -0.03747377679751919,
+          "charge_blocks": [
+            {
+              "charge": -1,
+              "dimension": 12,
+              "energy": 0.22417200244092494,
+              "residual": 1.1358125262286037e-15
+            },
+            {
+              "charge": 0,
+              "dimension": 6,
+              "energy": -0.03747377679751919,
+              "residual": 1.0412067133808555e-16
+            },
+            {
+              "charge": 1,
+              "dimension": 72,
+              "energy": 0.17824971107430554,
+              "residual": 1.9286546625082904e-15
+            },
+            {
+              "charge": 2,
+              "dimension": 30,
+              "energy": -0.03747377679751644,
+              "residual": 1.289644698004624e-16
+            },
+            {
+              "charge": 3,
+              "dimension": 180,
+              "energy": 0.17828657339923415,
+              "residual": 1.7053131786450976e-15
+            },
+            {
+              "charge": 4,
+              "dimension": 60,
+              "energy": -0.03747377679749764,
+              "residual": 1.5935750913551674e-16
+            },
+            {
+              "charge": 5,
+              "dimension": 240,
+              "energy": 0.17831951051473574,
+              "residual": 1.90831556308099e-15
+            },
+            {
+              "charge": 6,
+              "dimension": 60,
+              "energy": -0.03747377679740797,
+              "residual": 1.7534790707888193e-16
+            },
+            {
+              "charge": 7,
+              "dimension": 180,
+              "energy": 0.17828593024294487,
+              "residual": 2.1930619937760798e-15
+            },
+            {
+              "charge": 8,
+              "dimension": 30,
+              "energy": -0.03747377679702611,
+              "residual": 2.4235440137087783e-16
+            },
+            {
+              "charge": 9,
+              "dimension": 72,
+              "energy": 0.17824890430236476,
+              "residual": 8.058760299042468e-16
+            },
+            {
+              "charge": 10,
+              "dimension": 6,
+              "energy": -0.03747377679547216,
+              "residual": 5.008697214540325e-17
+            },
+            {
+              "charge": 11,
+              "dimension": 12,
+              "energy": 0.22418391989008885,
+              "residual": 1.0112625117744189e-15
+            }
+          ],
+          "max_residual": 2.1930619937760798e-15,
+          "lam": 0.05,
+          "hL": 6.250000000000001e-12,
+          "vacuum_all_zero_energy": -0.03747377679751862,
+          "charged_minimum": 0.17824890430236476
+        }
+      ]
+    }
+  ],
+  "runtime_seconds": 3.354268178343773
+}

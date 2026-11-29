@@ -1,0 +1,50 @@
+{
+  "point": "resolvable",
+  "dps": 60,
+  "normal_ordered_norms": {
+    "quadratic_lift": 0.0,
+    "quartic": 0.0,
+    "quartic_lift": 0.0,
+    "higher": 0.0,
+    "nonquadratic": 0.0
+  },
+  "quadratic_symbol": {
+    "roots": [],
+    "root_count": 0,
+    "polynomial_radii": [
+      0.0,
+      Infinity,
+      0.0,
+      Infinity
+    ],
+    "delta2": null,
+    "delta4": null,
+    "min_abs_slope_per_lambda_squared": null
+  },
+  "runtime_seconds": 0.7882166430354118
+}
+{
+  "point": "resolvable",
+  "dps": 80,
+  "normal_ordered_norms": {
+    "quadratic_lift": 0.0,
+    "quartic": 0.0,
+    "quartic_lift": 0.0,
+    "higher": 0.0,
+    "nonquadratic": 0.0
+  },
+  "quadratic_symbol": {
+    "roots": [],
+    "root_count": 0,
+    "polynomial_radii": [
+      0.0,
+      Infinity,
+      0.0,
+      Infinity
+    ],
+    "delta2": null,
+    "delta4": null,
+    "min_abs_slope_per_lambda_squared": null
+  },
+  "runtime_seconds": 0.8223215155303478
+}

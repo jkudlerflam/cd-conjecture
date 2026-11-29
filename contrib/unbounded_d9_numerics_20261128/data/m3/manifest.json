@@ -1,0 +1,57 @@
+{
+  "run": "uc28-d-m3-polished-20261129t0003",
+  "host": "ias-cluster",
+  "remote_dir": "~/cd-conjecture/runs/uc28-d-m3-polished-20261129t0003",
+  "git_head": "da30e1f4fb38c496878f63963c6f961f0f9c3857",
+  "git_status_selected": [
+    " M contrib/markerless_all_n_20261118/checks.py",
+    " M contrib/unbounded_d9_numerics_20261128/literal/finite_cluster.py",
+    "?? contrib/unbounded_d9_numerics_20261128/auditor/mpmath_compatibility.py",
+    "?? contrib/unbounded_d9_numerics_20261128/data/precision/effective_chain.json",
+    "?? contrib/unbounded_d9_numerics_20261128/data/precision/resolvable_80.json",
+    "?? contrib/unbounded_d9_numerics_20261128/literal/compare_three_cell.py",
+    "?? contrib/unbounded_d9_numerics_20261128/many_cell_suite.job.json",
+    "?? contrib/unbounded_d9_numerics_20261128/many_cell_suite.py",
+    "?? contrib/unbounded_d9_numerics_20261128/validate_fixed_roots.py"
+  ],
+  "recipe": "contrib/unbounded_d9_numerics_20261128/many_cell_suite.job.json",
+  "files": [
+    "contrib/markerless_all_n_20261118/checks.json",
+    "contrib/markerless_all_n_20261118/checks.py",
+    "contrib/markerless_all_n_20261118/model.py",
+    "contrib/markerless_all_n_20261118/moments.py",
+    "contrib/markerless_all_n_20261118/response.py",
+    "contrib/markerless_uniform_matching_20261118/cluster.py",
+    "contrib/unbounded_d9_numerics_20261128/auditor/independent_audit.py",
+    "contrib/unbounded_d9_numerics_20261128/auditor/mpmath_compatibility.py",
+    "contrib/unbounded_d9_numerics_20261128/auditor/ring_parameters.json",
+    "contrib/unbounded_d9_numerics_20261128/data/precision/effective_chain.json",
+    "contrib/unbounded_d9_numerics_20261128/data/precision/resolvable_80.json",
+    "contrib/unbounded_d9_numerics_20261128/literal/compare_three_cell.py",
+    "contrib/unbounded_d9_numerics_20261128/literal/finite_cluster.py",
+    "contrib/unbounded_d9_numerics_20261128/literal/ring_three_cell.json",
+    "contrib/unbounded_d9_numerics_20261128/many_cell_suite.job.json",
+    "contrib/unbounded_d9_numerics_20261128/many_cell_suite.py",
+    "contrib/unbounded_d9_numerics_20261128/validate_fixed_roots.py"
+  ],
+  "command": [
+    "python",
+    "contrib/unbounded_d9_numerics_20261128/many_cell_suite.py",
+    "--output-dir",
+    "../results"
+  ],
+  "cwd": "src",
+  "seed": {
+    "n2_M3_charge_sectors": "20261128 + charge + 1009*6; no-code sectors use deterministic linspace"
+  },
+  "resources": {
+    "account": "physics",
+    "partition": "typhon",
+    "nodes": 1,
+    "ntasks": 1,
+    "cpus-per-task": 1,
+    "mem": "4G",
+    "time": "00:05:00",
+    "qos": "short"
+  }
+}

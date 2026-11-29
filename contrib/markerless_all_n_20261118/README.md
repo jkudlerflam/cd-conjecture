@@ -50,6 +50,17 @@ root scans.
 
 ## Verification and reproduction
 
+**2026-11-28 reproducibility correction.** The arbitrary-precision carrier
+check now uses explicit last-vertex indices for its closing link. On IAS
+mpmath 1.3.0, negative matrix indices silently store entries outside the
+ordinary matrix operations. An independently run unchanged-versus-corrected
+comparison found that the old source fails its root assertion, while the
+explicit-index version reproduces every printed digit of both saved
+70-digit root records. The historical `checks.json` is preserved and the
+analytic proof is unchanged. Source snapshots, version, both outcomes and
+the saved-record comparison are retained in
+[Team D's compatibility audit](../unbounded_d9_numerics_20261128/data/m3_raw/compatibility.json).
+
 Author and AI assistance: OpenAI Codex, user-requested GPT-6 Astra / Max.
 No additional agents were used. The exact sign proof and its finite
 arithmetic implementation were developed here. The scalar resolvent method
