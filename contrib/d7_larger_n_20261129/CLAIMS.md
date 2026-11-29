@@ -1,0 +1,13 @@
+# Claim ledger
+
+| Claim | Status |
+|---|---|
+| The n=4 literal control space has the displayed two field profiles and two complex swap profiles | Derived directly from unbiased-clock occupation probabilities |
+| Finite n=4 roots and physical slopes | Proved and independently checked at two masses |
+| n=5 crossing count | Eight simple crossings at mass 2 and six at mass 1.89, independently certified. Ten crossings remain open. |
+| Arbitrary-n band mechanism and microscopic fixed-d unbounded Virasoro c | Open |
+
+- **[Proved finite, checked]** The mass-two tuple in candidate4_initial.json has eight simple roots, four positive and four negative physical slopes and all 36 pair sums distinct. Evidence is the auditor's independent rational carrier calculation, literal control projection and Sturm/cofactor certificate.
+- **[Proved finite, checked]** The independent continuation tuple in audit/input_n4_second.json also has eight simple roots and pair-product chord above 0.00237911.
+- **[Numerical]** A bounded n=4 pilot found eight floating sign changes at each of a=1.76,1.85,2,2.3,3. Independent exact proofs cover two tuples at mass two and one at mass 1.85. n=3 is the inherited solver calibration.
+- **[Proved finite, checked]** The exact n=5 mass-two tuple in audit/input_n5_eight.json has eight simple real crossings and two nonreal polynomial roots. The 36 pair-product chords exceed 0.010069355 and each absolute normalized slope exceeds 7.3319505e-10. At mass 1.89, audit/input_n5_partial.json has six simple real crossings with 21 distinct pair products. The cubic-clock Bernstein certificates cover both real projective charts.

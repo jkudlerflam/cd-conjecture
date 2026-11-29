@@ -1,0 +1,39 @@
+{
+  "run": "uc29-a-masspath-1424",
+  "host": "ias-cluster",
+  "remote_dir": "~/cd-conjecture/runs/uc29-a-masspath-1424",
+  "git_head": "aaed4b38804c339e64cedb31533e5f82f81850bf",
+  "git_status_selected": [
+    "?? contrib/d7_larger_n_20261129/continuation/continue_mass.py",
+    "?? contrib/d7_larger_n_20261129/continuation/mass_path.job.json",
+    "?? contrib/d7_larger_n_20261129/continuation/n4_chiral.json",
+    "?? contrib/d7_larger_n_20261129/continuation/physical_search.py"
+  ],
+  "recipe": "contrib/d7_larger_n_20261129/continuation/mass_path.job.json",
+  "files": [
+    "contrib/d7_larger_n_20261129/continuation/continue_mass.py",
+    "contrib/d7_larger_n_20261129/continuation/mass_path.job.json",
+    "contrib/d7_larger_n_20261129/continuation/n4_chiral.json",
+    "contrib/d7_larger_n_20261129/continuation/physical_search.py",
+    "contrib/unbounded_smaller_d_20261128/candidate_checks/exact_seed7_n3.json"
+  ],
+  "command": [
+    "python",
+    "contrib/d7_larger_n_20261129/continuation/continue_mass.py",
+    "--second-branch",
+    "--output",
+    "../results/mass_paths.json"
+  ],
+  "cwd": "src",
+  "seed": null,
+  "resources": {
+    "account": "physics",
+    "partition": "typhon",
+    "nodes": 1,
+    "ntasks": 1,
+    "cpus-per-task": 1,
+    "mem": "2G",
+    "time": "00:05:00",
+    "qos": "short"
+  }
+}

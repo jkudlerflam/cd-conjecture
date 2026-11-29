@@ -1,0 +1,14 @@
+{
+  "files": [
+    "contrib/d7_larger_n_20261129/continuation/physical_search.py",
+    "contrib/d7_larger_n_20261129/continuation/continue_mass.py",
+    "contrib/d7_larger_n_20261129/continuation/n4_chiral.json",
+    "contrib/unbounded_smaller_d_20261128/candidate_checks/exact_seed7_n3.json"
+  ],
+  "command": [
+    "python", "contrib/d7_larger_n_20261129/continuation/continue_mass.py",
+    "--second-branch", "--output", "../results/mass_paths.json"
+  ],
+  "seed": null,
+  "resources": {"cpus-per-task": 1, "mem": "2G", "time": "00:05:00", "qos": "short"}
+}

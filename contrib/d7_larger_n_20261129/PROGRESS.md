@@ -1,0 +1,21 @@
+# Research log
+
+This manager is chat `01a22488-5fd9-74f3-8795-02ff66ebf9a1`. The November
+29 dispatch specifies `gpt-6.2-astra`, reasoning `max`, for this turn.
+The manager's runtime model is identified as `gpt-6.2-astra`. All three
+new worker launches succeeded with explicit `model="gpt-6.2-astra"`,
+`reasoning_effort="max"`, `fork_turns="none"`. The tool returned the
+canonical identifiers below. Each worker has a disjoint output directory.
+
+| Actual canonical identifier | Work assignment | Directory |
+|---|---|---|
+| `/root/inverse_search29` | Fit reciprocal determinant harmonics, vary mass, then split resonances | `inverse_search/` |
+| `/root/continuation29` | Continue lower-size seeds, optimize physical crossings, check partial counts | `continuation/` |
+| `/root/certifier29` | Independently reconstruct hopping, physical control profiles, roots, pair sums and slopes | `audit/` |
+
+- 14:17 UTC. Inspected clean main at `0ecf4303`, read repository research and synchronization instructions and the n=3 source and audit.
+- 14:18 UTC. Launched all three fresh researchers/auditor, supplied peer addresses and requested exchange of exact candidate tuples. The manager's locked start-of-work `git pull --rebase` succeeded with zero upstream divergence.
+- 14:19 UTC. Manager is preparing an algebraic alternative to multistart search at n=4. Only the manager submits IAS jobs and mutates Git for this team.
+- 14:21–14:23 UTC. Macaulay and eigenvector continuation produced distinct physical mass-two n=4 tuples with eight floating roots. Published the exact primary control decimals to INTERFACE.md and sent them directly to the auditor. The calibrated IAS pilot returned eight floating crossings across five masses.
+- 14:24–14:25 UTC. Auditor independently verified two mass-two n=4 candidates by exact rational Sturm chains and cofactor slopes. The primary pair chord is greater than 0.01911280 and every slope exceeds 7.16444e-11 in magnitude. IAS 17809522 and 17809525 completed, were fetched, and passed provenance checks. The additional bounded n=5 job is Slurm 17809527.
+- 14:27–14:30 UTC. Independent cubic-clock interval certificates give eight n=5 crossings at mass 2 and six at 1.89. Sent the exact physical inputs through the interface. The five-harmonic projective sweep returned no sign brackets at 37 masses. The next size-homotopy job is 17809532.

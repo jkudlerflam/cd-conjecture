@@ -1,0 +1,31 @@
+{
+  "run": "uc29-a-masspath-1424",
+  "accounting": {
+    "JobIDRaw": "17809525",
+    "JobName": "cd-uc29-a-masspath-1424",
+    "State": "COMPLETED",
+    "ExitCode": "0:0",
+    "Elapsed": "00:00:04",
+    "AllocCPUS": "1",
+    "ReqMem": "2G",
+    "Timelimit": "00:05:00",
+    "NodeList": "typhon-node11",
+    "Partition": "typhon",
+    "Account": "physics",
+    "QOS": "short",
+    "Submit": "2026-11-29T09:24:26",
+    "Start": "2026-11-29T09:24:27",
+    "End": "2026-11-29T09:24:31"
+  },
+  "snapshot_sha256": "187e3efe4071d74680e08936d3609dde4d4a44eb5c26ee9b4558a90c7eca5e72",
+  "source_sha256": {
+    "contrib/d7_larger_n_20261129/continuation/continue_mass.py": "cee3ec433f819b77e569ccd5e9a703a2e52b7fe25c88da25178ddef5f6c131d7",
+    "contrib/d7_larger_n_20261129/continuation/mass_path.job.json": "389d312de79b809c3783bd6ad1c0443f5bb3475274f1dce84eeb1d84622e0076",
+    "contrib/d7_larger_n_20261129/continuation/n4_chiral.json": "b75158f3389a92f7a3bcf4375a0e87614063ab15664a19c7c8b954bae8c1ff29",
+    "contrib/d7_larger_n_20261129/continuation/physical_search.py": "d7e2dd897b28087450d7d4e155d129a878f87dfe0215e59f1dc2b2ba9ea6496b",
+    "contrib/unbounded_smaller_d_20261128/candidate_checks/exact_seed7_n3.json": "800fe3dcb5c7e4f9d0c775f24766112d4567f4a1a10f1e13d5580f8a0837cd79"
+  },
+  "result_sha256": {
+    "mass_paths.json": "6f2270a8fed358d64d8c69852de6ea9e9b91a4c717c9681a81e37c5b8553c40d"
+  }
+}

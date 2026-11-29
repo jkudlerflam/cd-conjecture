@@ -1,0 +1,29 @@
+{
+  "run": "uc29-a-projective5-1426",
+  "accounting": {
+    "JobIDRaw": "17809527",
+    "JobName": "cd-uc29-a-projective5-1426",
+    "State": "COMPLETED",
+    "ExitCode": "0:0",
+    "Elapsed": "00:00:04",
+    "AllocCPUS": "1",
+    "ReqMem": "2G",
+    "Timelimit": "00:05:00",
+    "NodeList": "typhon-node11",
+    "Partition": "typhon",
+    "Account": "physics",
+    "QOS": "short",
+    "Submit": "2026-11-29T09:25:12",
+    "Start": "2026-11-29T09:25:13",
+    "End": "2026-11-29T09:25:17"
+  },
+  "snapshot_sha256": "873b7cd102e17d2c5da3048698406201503415fa6942d976dc6f7dd47fdc0347",
+  "source_sha256": {
+    "contrib/d7_larger_n_20261129/inverse_search/inverse.py": "0d365ea8ce3e22d80d8a9a2d61534bddb8ffe2c82c5a3cfbf7f0a9d1cd3a5ef9",
+    "contrib/d7_larger_n_20261129/inverse_search/projective.py": "8e2603b5cbe9e3be6feeaa0d4098759e9b31c4157878f5fe63a3db6dd875e664",
+    "contrib/d7_larger_n_20261129/projective5.job.json": "93fa8ea7789a35ff50daa367a2283c6cab402ba2ee588dd6a5a6e2bbe5d4c98c"
+  },
+  "result_sha256": {
+    "projective5.json": "ad510405d5c0e1ae5ba90077f6fa01e3d896c290b0b0ef71f90a0248951a81c6"
+  }
+}

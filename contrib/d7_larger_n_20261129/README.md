@@ -1,0 +1,64 @@
+# Four and five flavours on the seven-state bond
+
+November 29, 2026. The question is whether the nearest-neighbour bond on
+`L0,L1,R0,R1,W,A,B` supports additional simple Fermi crossings as its
+cell length increases. Its physical controls are two real data fields
+and independent complex LL and RR swaps. Its two- and three-flavour
+leading symbols are the published calibration inputs. This contribution
+starts at four flavours. The target infrared charge is the total unitary
+compact Virasoro central charge.
+
+[Prior literal bond and n=3 certificate](../unbounded_smaller_d_20261128/candidate_checks/README.md) · [Current hypotheses and inputs](INTERFACE.md) · [Progress](PROGRESS.md) · [Claim status](CLAIMS.md) · [IAS runs](RUNS.md) · [Coordinator summary](SHARED_SUMMARY.md)
+
+**[Proved finite leading symbol, independently checked.]** At `n=4`, the
+original seven-state bond with six real weak controls has a member with
+**eight simple Fermi points**. They give four left and four right movers.
+All 36 unordered momentum-pair sums, including repeated indices, differ
+modulo 2π. The independent rational lower bound for their pair-product
+chord is 0.01911280. The smallest absolute normalized physical slope
+exceeds 7.16444e-11 in the energy unit `tau=lambda²g²/144` and cell
+momentum. The cell has five physical sites. The site-coordinate group
+velocity is five times the tabulated cell slope times tau.
+
+| Physical control in units of tau | Exact terminating decimal |
+|---|---:|
+| mu | −0.0365133268355059 |
+| eta | −0.0576298939015913 |
+| Re kappaL | −0.0210017601954765 |
+| Im kappaL | 0.000000000311169613983285 |
+| Re kappaR | −0.0591949114590202 |
+| Im kappaR | −0.000000000174254983830639 |
+
+Only the data fields and swap terms are multiplied by tau. The carrier
+mass is `a=2`, the common walk amplitude is one and `Delta=2−sqrt(3)`.
+The bit-zero/bit-one A walk has coefficients −1/+1. The B and W walks
+have coefficient −1, the conversion `A R1 → B R0` has coefficient g,
+and `WW → BA−AB` has coefficient lambda. Add the adjoints. The physical
+L1 and R1 field coefficients are tau times `mu+eta` and `mu`. The two
+swap coefficients are tau times `kappaL,kappaR`. The on-site head cost
+and illegal-pair penalty follow the original selector conditions. All
+coefficients of any fixed microscopic member are chosen before L→∞.
+
+The model still uses 11 Hermitian transition supports, or 22 directed
+off-diagonal matrix units, and six real background controls. Counting
+all coefficients of the displayed family gives eleven independent real
+parameters after the common positive walk scale is fixed. At the above
+point, the weak coefficient ratio in the real Hermitian quadrature
+basis is about **5.40e8**. Using complex matrix-unit magnitudes gives
+4.48. These ratios omit tau, conversion and port hierarchy. The ratio
+and the very small slopes limit finite-coupling interpretation.
+
+The manager obtained the tuple by solving the reciprocal determinant
+coefficient equations through a finite-dimensional multiplication
+pencil. Two physical imaginary swaps split the momentum sums. The
+independent auditor reconstructed the exact rational hopping by a
+Dirichlet grid recurrence. A Sturm count of the tangent polynomial gives
+eight real simple roots and excludes a root at k=π. The derivative divided
+by the sum of diagonal cofactors bounds the physical eigenvalue slopes
+in the orthonormal code. A second seed was found by continuing physical
+eigenvectors and independently certified. These calculations concern
+the leading quadratic Hamiltonian. Interacting compact-CFT matching,
+dressed momentum and velocity bounds, and unbounded mode growth remain
+open. At five flavours, the mass-two tuple in INTERFACE.md has eight simple crossings. Two roots of its degree-ten polynomial lie off the real momentum chart. The certified mass-1.89 tuple has six crossings.
+
+[Literal source tuple](candidate4_initial.json) · [Exact central certificate](audit/certificate_n4_first.json) · [Independent checker](audit/certify.py) · [Alternative certified seed](audit/certificate_n4_second.json)

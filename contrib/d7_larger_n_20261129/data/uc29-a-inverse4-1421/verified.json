@@ -1,0 +1,28 @@
+{
+  "run": "uc29-a-inverse4-1421",
+  "accounting": {
+    "JobIDRaw": "17809522",
+    "JobName": "cd-uc29-a-inverse4-1421",
+    "State": "COMPLETED",
+    "ExitCode": "0:0",
+    "Elapsed": "00:00:06",
+    "AllocCPUS": "1",
+    "ReqMem": "2G",
+    "Timelimit": "00:05:00",
+    "NodeList": "typhon-node30",
+    "Partition": "typhon",
+    "Account": "physics",
+    "QOS": "short",
+    "Submit": "2026-11-29T09:20:56",
+    "Start": "2026-11-29T09:20:59",
+    "End": "2026-11-29T09:21:05"
+  },
+  "snapshot_sha256": "0d546a14cda49b98d580f6725997af88a9f1ec76c3a7d8518fc23fc28f788be2",
+  "source_sha256": {
+    "contrib/d7_larger_n_20261129/inverse4.job.json": "ec28a294ec160d31c82369f9986e87ece76de0c37bff1b3abb529c1b5b46f69d",
+    "contrib/d7_larger_n_20261129/inverse_search/inverse.py": "0d365ea8ce3e22d80d8a9a2d61534bddb8ffe2c82c5a3cfbf7f0a9d1cd3a5ef9"
+  },
+  "result_sha256": {
+    "inverse.json": "92e99c5228e03b3e146b2386a638f7c3896044392b993464444dcfc73e16bbf3"
+  }
+}

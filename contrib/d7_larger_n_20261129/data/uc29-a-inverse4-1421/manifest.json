@@ -1,0 +1,47 @@
+{
+  "run": "uc29-a-inverse4-1421",
+  "host": "ias-cluster",
+  "remote_dir": "~/cd-conjecture/runs/uc29-a-inverse4-1421",
+  "git_head": "0ecf4303fbf69bf6e59ed2996a1bf590ed9317b3",
+  "git_status_selected": [
+    "?? contrib/d7_larger_n_20261129/inverse4.job.json",
+    "?? contrib/d7_larger_n_20261129/inverse_search/inverse.py"
+  ],
+  "recipe": "contrib/d7_larger_n_20261129/inverse4.job.json",
+  "files": [
+    "contrib/d7_larger_n_20261129/inverse4.job.json",
+    "contrib/d7_larger_n_20261129/inverse_search/inverse.py"
+  ],
+  "command": [
+    "python",
+    "contrib/d7_larger_n_20261129/inverse_search/inverse.py",
+    "--n",
+    "4",
+    "--masses",
+    "1.76",
+    "1.85",
+    "2",
+    "2.3",
+    "3",
+    "--trials",
+    "96",
+    "--maxfev",
+    "170",
+    "--seed",
+    "291104",
+    "--output",
+    "../results/inverse.json"
+  ],
+  "cwd": "src",
+  "seed": 291104,
+  "resources": {
+    "account": "physics",
+    "partition": "typhon",
+    "nodes": 1,
+    "ntasks": 1,
+    "cpus-per-task": 1,
+    "mem": "2G",
+    "time": "00:05:00",
+    "qos": "short"
+  }
+}

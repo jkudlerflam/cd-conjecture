@@ -1,0 +1,11 @@
+{
+  "files": ["contrib/d7_larger_n_20261129/inverse_search/inverse.py"],
+  "command": [
+    "python", "contrib/d7_larger_n_20261129/inverse_search/inverse.py",
+    "--n", "4", "--masses", "1.76", "1.85", "2", "2.3", "3",
+    "--trials", "96", "--maxfev", "170", "--seed", "291104",
+    "--output", "../results/inverse.json"
+  ],
+  "seed": 291104,
+  "resources": {"cpus-per-task": 1, "mem": "2G", "time": "00:05:00", "qos": "short"}
+}
