@@ -1,0 +1,14 @@
+{
+  "archive": "1adcb63109b8d4754375199b0506aae49c8ad47fa6d39be3fea0677e214637c4",
+  "snapshot_source": {
+    "contrib/d7_larger_n_20261129/audit/certificate_n6_pilot.json": "c3387e77011c061556f824051170312689400a96bbf93ee7446dbce33f2721a1",
+    "contrib/d7_larger_n_20261129/audit/input_n6_pilot.json": "53bd65b5fb8bcb1c090a84f52b138eb0c972aa3957681788f6af8e766c8410d5",
+    "contrib/d7_microscopic_checks_20261129/auditor/cooper_audit.py": "96cfed6d20b0bfd3b22af81b06c3a8e1c2331c0ef2a9f75e025db3b558c109b0",
+    "contrib/d7_microscopic_checks_20261129/data/cooper/n6_reciprocal.json": "fc4279ca6585a7f7789ddc7d6d47f5710b11909c9d394f7d3ab727c852aacd9e",
+    "contrib/d7_microscopic_checks_20261129/n6-audit.job.json": "b36859648352be96387d8b1a3c3e23cd33f1fede228e28fdc144172d411ff066"
+  },
+  "result": "ec970a2dc8277abf20bf252bcccc6afb3fc93aef3d6095cc4e8f16802afe05ef",
+  "result_files": {
+    "n6_cooper_audit.json": "ec970a2dc8277abf20bf252bcccc6afb3fc93aef3d6095cc4e8f16802afe05ef"
+  }
+}

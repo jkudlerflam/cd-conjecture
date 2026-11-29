@@ -314,7 +314,10 @@ def run(case):
     h, order2 = fock_check(n, blocks, numbers, 2)
     t = h[:n,n:]/alpha4
     shifts = (h[:n,:n]+h[n:,n:])/alpha4
-    root = band_diagnostics(onsite+shifts, t, case.get("momentum_mesh", 4096))
+    if "skip_band_scan_reason" in case:
+        root = dict(detected_crossings=None, skip_reason=case["skip_band_scan_reason"])
+    else:
+        root = band_diagnostics(onsite+shifts, t, case.get("momentum_mesh", 4096))
     output = dict(case=case["name"], inputs=case, units="walk=1, raw coefficients per lambda^2 g^r",
                   controls_tau=coeff, alpha4=alpha4, Delta=mass-2*math.cos(math.pi/(n+2)),
                   local=invariants, physical_control_projection=projected, charge_blocks=diagnostics,

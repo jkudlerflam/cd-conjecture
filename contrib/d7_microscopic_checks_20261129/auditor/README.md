@@ -24,6 +24,12 @@ a normalized slope into original-site coordinates multiply by
 \((n+1)t_0\). [Exact leading check](n4_pfaffian.json) ·
 [Cross-method finite results](verification.json)
 
+At the reciprocal six-flavour seed, independent contraction of five
+physical opposite-momentum pair sources verifies all ten signed
+off-diagonal Cooper transfers. Their coefficients are between
+\(1.72677\times10^{-5}\) and \(1.62601\times10^{-4}\) in
+\(g^2t_0\) units. [Six-flavour audit](N6_COOPER.md)
+
 ## Physical reductions
 
 Each payload \(s\) has an orthonormal W-code state

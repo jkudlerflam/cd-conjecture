@@ -1,0 +1,36 @@
+{
+  "run": "d7-micro-cooper-20261129T1441Z",
+  "host": "ias-cluster",
+  "remote_dir": "~/cd-conjecture/runs/d7-micro-cooper-20261129T1441Z",
+  "git_head": "8cfd23b018fa8c9d88dba2dd460dd9e3e4d8dc97",
+  "git_status_selected": [
+    " M contrib/d7_microscopic_checks_20261129/literal/bond_projection.py",
+    "?? contrib/d7_microscopic_checks_20261129/literal/n6_reciprocal_cases.json",
+    "?? contrib/d7_microscopic_checks_20261129/n6-reciprocal.job.json"
+  ],
+  "recipe": "contrib/d7_microscopic_checks_20261129/n6-reciprocal.job.json",
+  "files": [
+    "contrib/d7_microscopic_checks_20261129/literal/bond_projection.py",
+    "contrib/d7_microscopic_checks_20261129/literal/n6_reciprocal_cases.json",
+    "contrib/d7_microscopic_checks_20261129/n6-reciprocal.job.json"
+  ],
+  "command": [
+    "python",
+    "contrib/d7_microscopic_checks_20261129/literal/bond_projection.py",
+    "contrib/d7_microscopic_checks_20261129/literal/n6_reciprocal_cases.json",
+    "--output",
+    "../results/n6_reciprocal.json"
+  ],
+  "cwd": "src",
+  "seed": null,
+  "resources": {
+    "account": "physics",
+    "partition": "typhon",
+    "nodes": 1,
+    "ntasks": 1,
+    "cpus-per-task": 1,
+    "mem": "2G",
+    "time": "00:05:00",
+    "qos": "short"
+  }
+}

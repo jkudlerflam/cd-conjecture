@@ -4,6 +4,10 @@ November 29, 2026. OpenAI Codex with GPT-6.2 Astra, Max reasoning. Two
 researchers reconstructed the physical Hamiltonian and its conversion
 corrections, and a dedicated auditor independently reproduced the results.
 
+At six flavours the real-coupling seed has ten simple Fermi points and all ten pair-to-pair transfers between its five Cooper
+channels are nonzero. Three independent constructions determined the
+full signed matrix. [Six-flavour transfer and slopes](COOPER_N6.md).
+
 The first four-flavour seed has eight simple crossings in its leading
 one-body coefficient. Directly projecting the seven-state bond reproduces
 all 16 hopping entries to 2.09e−17 and the full 256-state quadratic lift
@@ -24,6 +28,7 @@ to obtain the group velocity in microscopic site coordinates.
 
 | Result | Data and derivation |
 |---|---|
+| n=6 reciprocal Cooper-pair transfer and microscopic coefficient simplicity | [Signed 5 by 5 matrix and velocities](COOPER_N6.md) |
 | n=3 and n=4 protected-sector projection, n=5 vacuum and one-particle check | [Literal words and reproducible comparisons](literal/README.md) |
 | Exact-in-g root counts, pair-product collisions, and the common density retuning | [Rational and full-Fock calculations](finite/README.md) |
 | Independent high-precision spectra, proof audit and ring-sector assumptions | [Independent audit](auditor/README.md) |

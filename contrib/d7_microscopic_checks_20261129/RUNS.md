@@ -17,6 +17,9 @@ are retained in its data directory. Times are UTC on 2026-11-29.
 | [17809535](data/four_full/accounting.psv) | 14:30:20 | node30 | 4 s | n=4 all 256 payloads at four nonzero conversions. [Data and hashes](data/four_full/) |
 | [17809539](data/exact/accounting.psv) | 14:32:38 | node30 | 2 s | Exact integer n=3/4 K₂ and K₄ in every occupation, then n=5 physical vacuum/one-particle leading coefficient. [Data and hashes](data/exact/) |
 | [17809543](data/retuned/accounting.psv) | 14:36:01 | node30 | 5 s | Independent 50/38-digit retuned n=4 spectrum, followed by exact semidefinite full-Fock norm checks. [Data and hashes](data/retuned/) |
+| [17809548](data/cooper/accounting.psv) | 14:41:18 | node59 | 2 s | Six-flavour physical vacuum, one- and two-particle blocks and the 66-dimensional quartic. [Data and hashes](data/cooper/) |
+| [17809551](data/cooper_bounds/accounting.psv) | 14:43:07 | node59 | 4 s | Residual-certified 120-bit Green inverse and signed intervals for all 25 Cooper entries. [Data and hashes](data/cooper_bounds/) |
+| [17809552](data/cooper_audit/accounting.psv) | 14:43:57 | node59 | 1 s | Directly propagate five pair sources with independent spectral Green functions and compare signs. [Data and hashes](data/cooper_audit/) |
 
 The first pilot used 0.42 seconds of application time for the four-flavour
 full-Fock leading coefficient. The fourth-order run then used 0.58 s.
@@ -34,10 +37,15 @@ The n=5 charge-block maximum relative solve residual was 2.14e−16.
 The retuned spectral coefficient drift at 50 versus 38 digits was
 6.14e−31. Both independent finite-g spectral audits agreed with the
 rational counts and all computed n=4 angles within 4.45e−16 radians.
-The eight allocations used 30 elapsed seconds in total. No jobs remain
+The eleven allocations used 37 elapsed seconds in total. No jobs remain
 active. The Typhon run names and exact input files are recorded in each
 linked manifest.
 
 Run `python3 contrib/d7_microscopic_checks_20261129/verify_archives.py`
 from the repository root to check all source and output digests against
 the retained snapshots, including input versions edited after their IAS run.
+
+The six-flavour physical solves used 79 code states. The largest relative
+residual was 1.58e−15. The separate contracted-source audit agrees in
+all 25 signs. Each result lies within its rational interval, with a
+maximum difference from the interval calculation of 1.46e−16.

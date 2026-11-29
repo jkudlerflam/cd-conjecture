@@ -1,0 +1,41 @@
+{
+  "run": "d7-micro-cooper-audit-20261129T1444Z",
+  "host": "ias-cluster",
+  "remote_dir": "~/cd-conjecture/runs/d7-micro-cooper-audit-20261129T1444Z",
+  "git_head": "4aba3d1512c6164716a1b7bffa62710bf6deba14",
+  "git_status_selected": [
+    "?? contrib/d7_microscopic_checks_20261129/auditor/cooper_audit.py",
+    "?? contrib/d7_microscopic_checks_20261129/data/cooper/n6_reciprocal.json",
+    "?? contrib/d7_microscopic_checks_20261129/n6-audit.job.json"
+  ],
+  "recipe": "contrib/d7_microscopic_checks_20261129/n6-audit.job.json",
+  "files": [
+    "contrib/d7_larger_n_20261129/audit/certificate_n6_pilot.json",
+    "contrib/d7_larger_n_20261129/audit/input_n6_pilot.json",
+    "contrib/d7_microscopic_checks_20261129/auditor/cooper_audit.py",
+    "contrib/d7_microscopic_checks_20261129/data/cooper/n6_reciprocal.json",
+    "contrib/d7_microscopic_checks_20261129/n6-audit.job.json"
+  ],
+  "command": [
+    "python",
+    "contrib/d7_microscopic_checks_20261129/auditor/cooper_audit.py",
+    "contrib/d7_larger_n_20261129/audit/input_n6_pilot.json",
+    "contrib/d7_larger_n_20261129/audit/certificate_n6_pilot.json",
+    "--reference",
+    "contrib/d7_microscopic_checks_20261129/data/cooper/n6_reciprocal.json",
+    "--output",
+    "../results/n6_cooper_audit.json"
+  ],
+  "cwd": "src",
+  "seed": null,
+  "resources": {
+    "account": "physics",
+    "partition": "typhon",
+    "nodes": 1,
+    "ntasks": 1,
+    "cpus-per-task": 1,
+    "mem": "2G",
+    "time": "00:05:00",
+    "qos": "short"
+  }
+}

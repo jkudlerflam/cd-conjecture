@@ -1,0 +1,2 @@
+JobIDRaw|JobName|State|ExitCode|Elapsed|AllocCPUS|ReqMem|Timelimit|NodeList|Partition|Account|QOS|Submit|Start|End
+17809548|cd-d7-micro-cooper-20261129T1441Z|COMPLETED|0:0|00:00:02|1|2G|00:05:00|typhon-node59|typhon|physics|short|2026-11-29T09:41:18|2026-11-29T09:41:18|2026-11-29T09:41:20

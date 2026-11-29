@@ -87,6 +87,28 @@ At the two root-bearing g values the local nonquadratic norm divided by the cont
 
 For Team A's separate mass-two five-bit tuple, the q=0,1 calculation includes all 11 vacuum and one-particle payloads, 2,808 active words and the actual six physical weak couplings. The 25 normalized hopping entries match the independent rational coefficients within 7.58×10⁻¹⁸. All eight crossings have the same ordered band index and slope signs as the independent certificate. The crossing momenta differ by at most 3.04×10⁻⁸ radians, with minimum absolute slope 7.33195055×10⁻¹⁰ τ and minimum pair chord 0.0100693683. The remaining polynomial degree two is nonreal. The larger cell realizes four leading pairs again. Its other 1,013 payload occupations are outside this one-body check. The maximum relative solve residual is 2.14×10⁻¹⁶. [Direct comparison](n5_eight_comparison.json) · [Physical IAS output](../data/exact/n5_eight.json) · [Peer algebraic certificate](../../d7_larger_n_20261129/audit/certificate_n5_eight.json)
 
+## Reciprocal six-bit seed and Cooper transfers
+
+The separate six-bit tuple has mass 2.036580773717873, real swap coefficients and ten certified crossings forming five time-reversed pairs. Their total cell momenta all vanish. We use the exact physical charges 0, 2 and 4 to extract the 12-orbital one-body matrix and the complete normal-ordered two-particle quartic W at fourth conversion order. These charges contain 79 of the 4,096 code occupations. The spectral norm of the 66×66 two-particle coefficient, in units $g^2\tau$, is 0.09185842408. The largest active charge block has 17,836 physical words and 66 code sources. The largest relative solve residual is 1.58×10⁻¹⁵. [Physical IAS output](../data/cooper/n6_reciprocal.json) · [Physical source and exact band certificate](../../d7_larger_n_20261129/audit/certificate_n6_pilot.json)
+
+At each independently certified positive root we form the one-body spectral projector $P=uu^\dagger$ by the adjugate of $h-EI$ divided by its trace at the eigenvalue $E$ nearest zero. The eigenvalue uses Newton iteration at 45 and 80 decimal digits. Channels are ordered by increasing positive momentum $k$. We choose pair creation order $(+k,-k)$ and $u(-k)=\overline{u(k)}$. A normalized single-cell eigenvector has amplitudes $(u,e^{ik}u)$ over the two cells of the interface. For a cell index $s_i\in\{0,1\}$ and bit index $a_i$, the antisymmetric two-particle coefficient for $i<j$ is $i\beta_{ij}$ with
+
+$$
+\beta_{ij}=2\,\mathrm{Im}\!\left[e^{ik(s_i-s_j)} P_{a_i a_j}\right].
+$$
+
+The time-reversed wedge is invariant under the remaining phase choice of $u(+k)$. In the normalized matrix-unit basis the bare pair transfer is $\beta_i^T W\beta_j$. The following table gives the signed result in units of $10^{-5}g^2\tau$, without velocity or volume factors.
+
+| Positive $k$ | 0.35785 | 0.89689 | 1.62047 | 2.14646 | 2.88263 |
+|---:|---:|---:|---:|---:|---:|
+| 0.35785 | 2.42882 | 5.39247 | 6.82380 | 5.69024 | 1.72678 |
+| 0.89689 | 5.39247 | 11.98644 | 15.20581 | 12.70262 | 3.86061 |
+| 1.62047 | 6.82380 | 15.20581 | 19.39124 | 16.26002 | 4.95739 |
+| 2.14646 | 5.69024 | 12.70262 | 16.26002 | 13.67090 | 4.17731 |
+| 2.88263 | 1.72678 | 3.86061 | 4.95739 | 4.17731 | 1.27880 |
+
+All ten off-diagonal entries are positive in this convention. The maximum slope difference between the measured and certified source matrices at the certified root momenta is $5.52\times 10^{-20}\tau$. Their intercell and onsite coefficient discrepancies reach $1.07\times10^{-17}\tau$ and $2.98\times10^{-17}\tau$. The binary64 source matrix evaluated in high precision has energy offsets near $-2.58\times10^{-17}\tau$ at these momenta. This matters because the minimum certified absolute slope is $1.81\times10^{-16}\tau$. The pilot therefore omitted a binary64 root count. Changing the eigenprojectors from certified-input to literal-input moves the displayed Cooper entries by at most $2.72\times10^{-20}$ in $g^2\tau$ units. The 45- and 80-digit calculations agree at the stored precision. This comparison concerns the bare transfer matrix. An interacting five-channel RG flow and a microscopic central-charge determination require additional information. [Projector computation and precision records](n6_cooper.json) · [Projector algorithm](n6_cooper.py)
+
 ## Reproduction and incoming candidates
 
 Python 3.10+, NumPy and SciPy suffice. The [baseline recipe](../literal.job.json) and [fourth-order recipe](../n4-order4.job.json) run the many-body physical computation on Typhon. The former took 0.11 and 0.42 seconds of Python wall time at n=3 and n=4, the later full fourth-order n=4 run took 0.58 seconds. The worker was OpenAI Codex `/root/d7_literal`, launched as GPT-6.2 Astra with max reasoning. The independent team auditor supplied a separately constructed rational Green recurrence and a real Pfaffian root audit. No independent human review is claimed. [Team run register](../RUNS.md) · [Independent Pfaffian audit](../auditor/n4_pfaffian.json)

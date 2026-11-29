@@ -120,3 +120,26 @@ The full interaction-to-slope ratio is rigorously in (22.985,23.344).
   for the finite examples in FINITE_PORT.md. It minimizes over total
   charge. No bound on the interacting payload gap is assumed.
   [Independent sector proof review](auditor/PROOF_REVIEW.md).
+
+## Reciprocal n=6 Cooper-pair transfer
+
+Direct application of the seven-state transitions at Team A's real
+mass-2.036580773717873 seed gives a two-particle interaction on 66
+ordered orbital pairs. This uses 79 code states in the vacuum, one- and
+two-particle sectors. The largest active block has 17,836 physical
+words. Slurm 17809548 completed with exit 0:0 in 2 s and maximum
+relative residual 1.58e−15. The five positive k values are paired with
+their negatives, with (+k,−k) in that order.
+
+The first physical contraction gives ten positive off-diagonal entries
+between 1.72678e−5 and 1.62600e−4. Entries multiply g²t₀; the matrix
+element on M periodically repeated cells carries a further 1/M. These
+are the leading two-body vertices. The independent root certificate
+gives |dE/dk|/t₀ between 1.80877e−16 and 2.04323e−16 on the five
+channels. The literal calculation uses those root brackets for the
+projectors. The small slope precludes a trustworthy sign scan on a
+binary64 projection. Three independent calculations agree. All 25 entries lie in strictly
+positive rational intervals of width at most 8.10e−16. The direct
+contracted-source check agrees to 1.46e−16. [Signed matrix and
+separate slope table](COOPER_N6.md). [Physical contraction](literal/n6_cooper.json) ·
+[Reciprocal physical input](../d7_larger_n_20261129/audit/input_n6_pilot.json).

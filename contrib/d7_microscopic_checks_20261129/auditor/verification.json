@@ -70,5 +70,18 @@
     "rigorous_chord_lower": 0.00650081777580334,
     "nonquadratic_fullFock_norm": 1.6990661217666126e-09,
     "norm_over_slowest_readout_speed": 23.164373863773307
+  },
+  "reciprocal_n6": {
+    "positive_transfer_pairs": 10,
+    "signed_matrix_inside_all_25_enclosures": true,
+    "minimum_lower": 1.7267784659394194e-05,
+    "maximum_upper": 0.00016260016543542994,
+    "interval_midpoint_max_difference": 1.454999315475547e-16,
+    "literal_pair_kernel_max_difference": 1.9895109865109006e-16,
+    "charged_dimensions": [
+      686,
+      4459,
+      17836
+    ]
   }
 }

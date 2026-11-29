@@ -74,7 +74,26 @@ def verify(base):
                           rigorous_chord_lower=exact["retuned"]["minimum_pair_chord_lower_decimal"],
                           nonquadratic_fullFock_norm=opnorm,
                           norm_over_slowest_readout_speed=opnorm/shift["min_abs_speed_lower"])
-    return dict(n3_full_payload_comparison=rows, n4_low_charge_comparison=n4, retuned_n4=retune_summary)
+    cooper = read(base/"data/cooper_audit/n6_cooper_audit.json")
+    certified = read(base/"data/cooper_bounds/cooper_n6_interval.json")
+    matrix = cooper["signed_vertex"]
+    lower, upper = certified["signed_intervals_lower"], certified["signed_intervals_upper"]
+    assert len(matrix) == len(lower) == len(upper) == 5
+    assert all(len(row) == 5 for row in matrix)
+    assert all(F(lower[i][j]) < F(matrix[i][j]) < F(upper[i][j])
+               for i in range(5) for j in range(5))
+    off = [(F(lower[i][j]), F(upper[i][j])) for i in range(5) for j in range(i+1,5)]
+    assert all(lo > 0 for lo, hi in off)
+    diff = max(abs(matrix[i][j]-float((F(lower[i][j])+F(upper[i][j]))/2))
+               for i in range(5) for j in range(5))
+    cooper_summary = dict(positive_transfer_pairs=len(off), signed_matrix_inside_all_25_enclosures=True,
+                          minimum_lower=float(min(lo for lo,_ in off)),
+                          maximum_upper=float(max(hi for _,hi in off)),
+                          interval_midpoint_max_difference=diff,
+                          literal_pair_kernel_max_difference=cooper["independent_literal_W_projection_error"],
+                          charged_dimensions=cooper["charge_block_dimensions"])
+    return dict(n3_full_payload_comparison=rows, n4_low_charge_comparison=n4,
+                retuned_n4=retune_summary, reciprocal_n6=cooper_summary)
 
 
 if __name__ == "__main__":

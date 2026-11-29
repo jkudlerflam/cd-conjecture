@@ -1,0 +1,12 @@
+{
+  "archive": "fb4ae2f95ee4700af4a014712ac61c5d5a23b5262646d04357b60a72fb5027d3",
+  "snapshot_source": {
+    "contrib/d7_microscopic_checks_20261129/literal/bond_projection.py": "ea50b7840d164166181e37b488017224e7a6bdf1ebcf2a8a6815148c3f09bca8",
+    "contrib/d7_microscopic_checks_20261129/literal/n6_reciprocal_cases.json": "93d2da6a7e42fb318981cb3e544042c850aa8505f5ac6cf6a28c5ad93a3c8fd5",
+    "contrib/d7_microscopic_checks_20261129/n6-reciprocal.job.json": "31bae2ecf0224030dae6a57d16f7eac9362b6f78795600e607c106a086162837"
+  },
+  "result": "fc4279ca6585a7f7789ddc7d6d47f5710b11909c9d394f7d3ab727c852aacd9e",
+  "result_files": {
+    "n6_reciprocal.json": "fc4279ca6585a7f7789ddc7d6d47f5710b11909c9d394f7d3ab727c852aacd9e"
+  }
+}

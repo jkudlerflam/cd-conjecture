@@ -1,5 +1,15 @@
 # Seven-state microscopic results
 
+The coefficient-simple reciprocal n=6 seed has ten simple Fermi points
+and permits transfer between **all ten pairs of distinct Cooper
+channels**. Its weak real coefficient spread is 18.27. In the
+(+k,−k) creation convention every off-diagonal transfer is positive,
+from 1.72678e−5 to 1.62600e−4 times g²t₀. The smallest physical
+cell-momentum slope has magnitude 1.80877e−16 t₀. Three independent
+calculations agree in all 25 matrix entries. The real symmetry
+allows the resonant processes at this leading order. [Signed matrix,
+microscopic inputs and separate slopes](COOPER_N6.md).
+
 The first four-flavour model produces eight simple one-body crossings
 when assembled from its seven physical states. With the same six weak
 controls, rescaled by t₀=λ²g²v₀⁴, changing g eventually removes all

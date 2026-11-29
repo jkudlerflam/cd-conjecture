@@ -59,3 +59,24 @@ Git checkpoints included `7cf8d441` (physical projection) and
 `a388f33f` (finite conversion and two-cell comparison), both pushed
 under the shared lock. The final checkpoint includes the retuning,
 exact norm, resonance and n=5 records.
+
+14:40 UTC. The coordinator requested a closing six-flavour reciprocal
+Cooper-pair comparison. The retuning and full-Fock results were pushed at
+`8cfd23b0`. The same three GPT-6.2 Astra Max workers resumed in their
+own directories. The literal researcher builds the vacuum, one- and
+two-particle return from the bond. The finite researcher contracts an
+independent kernel, and the auditor checks the opposite-momentum
+projectors, canonical pair signs and Fourier normalization. IAS
+17809548 contains 79 code vectors and 17,836 active words in its
+largest charge block. The ten momenta are supplied by Team A's rigorous
+certificate because these slopes approach the binary64 error scale.
+
+14:41–14:45 UTC. The literal 66-pair matrix and five canonical wedges
+gave ten positive off-diagonal transfers. A 120-bit certified Green
+inverse and inertia-based spinor enclosures (17809551) proved the
+signs of all 25 entries. A separate direct propagation of the five
+two-payload sources (17809552) agrees with each interval. The auditor
+checked the order (+k,−k), the 1/M normalization for finite-ring
+momentum states, and the absence of a spatial-inversion assumption.
+All eleven allocations ended successfully. The three workers' reports
+and all source snapshots are available under the owned directory.

@@ -1,0 +1,42 @@
+{
+  "run": "d7-micro-cooper-cert-20261129T1443Z",
+  "host": "ias-cluster",
+  "remote_dir": "~/cd-conjecture/runs/d7-micro-cooper-cert-20261129T1443Z",
+  "git_head": "8cfd23b018fa8c9d88dba2dd460dd9e3e4d8dc97",
+  "git_status_selected": [
+    "?? contrib/d7_microscopic_checks_20261129/finite/cooper_n6.job.json",
+    "?? contrib/d7_microscopic_checks_20261129/finite/cooper_n6.py"
+  ],
+  "recipe": "contrib/d7_microscopic_checks_20261129/finite/cooper_n6.job.json",
+  "files": [
+    "contrib/d7_larger_n_20261129/audit/certificate_n6_pilot.json",
+    "contrib/d7_larger_n_20261129/audit/input_n6_pilot.json",
+    "contrib/d7_microscopic_checks_20261129/finite/cooper_n6.job.json",
+    "contrib/d7_microscopic_checks_20261129/finite/cooper_n6.py",
+    "contrib/d7_microscopic_checks_20261129/finite/quartet_collision.py",
+    "contrib/d7_microscopic_checks_20261129/finite/quartet_vertex.py",
+    "contrib/d7_microscopic_checks_20261129/finite/rational_conversion.py"
+  ],
+  "command": [
+    "python",
+    "contrib/d7_microscopic_checks_20261129/finite/cooper_n6.py",
+    "--input",
+    "contrib/d7_larger_n_20261129/audit/input_n6_pilot.json",
+    "--certificate",
+    "contrib/d7_larger_n_20261129/audit/certificate_n6_pilot.json",
+    "--output",
+    "../results/cooper_n6_interval.json"
+  ],
+  "cwd": "src",
+  "seed": null,
+  "resources": {
+    "account": "physics",
+    "partition": "typhon",
+    "nodes": 1,
+    "ntasks": 1,
+    "cpus-per-task": 1,
+    "mem": "2G",
+    "time": "00:05:00",
+    "qos": "short"
+  }
+}

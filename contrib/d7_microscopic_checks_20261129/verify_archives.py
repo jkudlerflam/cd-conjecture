@@ -34,5 +34,5 @@ def check(directory):
 if __name__ == "__main__":
     data = Path(__file__).parent/"data"
     checked = [check(folder) for folder in sorted(data.iterdir()) if folder.is_dir()]
-    assert len(checked) == len(set(x[0] for x in checked)) == 8
-    print("Verified eight allocations, source snapshots and result files",sorted(checked))
+    assert len(checked) == len(set(x[0] for x in checked)) == 11
+    print("Verified eleven allocations, source snapshots and result files",sorted(checked))

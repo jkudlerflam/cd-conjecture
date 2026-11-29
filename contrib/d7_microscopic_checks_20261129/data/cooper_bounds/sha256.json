@@ -1,0 +1,16 @@
+{
+  "archive": "197ed3a8e3e4d66eb347de12dd8ac7947f215cc8a16a9d581fe694b6135982bb",
+  "snapshot_source": {
+    "contrib/d7_larger_n_20261129/audit/certificate_n6_pilot.json": "c3387e77011c061556f824051170312689400a96bbf93ee7446dbce33f2721a1",
+    "contrib/d7_larger_n_20261129/audit/input_n6_pilot.json": "53bd65b5fb8bcb1c090a84f52b138eb0c972aa3957681788f6af8e766c8410d5",
+    "contrib/d7_microscopic_checks_20261129/finite/cooper_n6.job.json": "4125558c0033c0df9c9af0004c79e050b462b824c445cbddcddf98f872294800",
+    "contrib/d7_microscopic_checks_20261129/finite/cooper_n6.py": "3fba50cbcd55e40d9cc4da432a03fdf415a5ec0edcd54c07017a907d6dbda238",
+    "contrib/d7_microscopic_checks_20261129/finite/quartet_collision.py": "2ce4a33a3bd365d081c8930e1699b3f3f57eacece014758b6dc0345901ec3cd9",
+    "contrib/d7_microscopic_checks_20261129/finite/quartet_vertex.py": "fb9327ba5462b9db7419865d9548363647c469225f05042daf337d2f36efcfd4",
+    "contrib/d7_microscopic_checks_20261129/finite/rational_conversion.py": "cf3e620feed1d005e4d5134a658a6c06c66c4d1b14f582926219e7997e4af963"
+  },
+  "result": "ac4b1396bed409a2224e8038e28455ae742c256b09b43d7045433cecf09419f9",
+  "result_files": {
+    "cooper_n6_interval.json": "ac4b1396bed409a2224e8038e28455ae742c256b09b43d7045433cecf09419f9"
+  }
+}

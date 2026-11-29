@@ -92,7 +92,27 @@ The spinor comparison uses exact inertia to put a single reference eigenvalue in
 
 The independent auditor repeated the four endpoint phase checks with Pfaffians, and projected the literal two-cell `K4` kernel using eigenprojector traces. At the midpoint values of `g` this gives `|Gamma4|=.004631962874485757` and `.0017261044143343093` for three and four flavours, before multiplying by `g²`. The auditor also reviewed the finite-g tail and eigenvector-angle estimates. [Independent audit](../auditor/quartet_check.py)
 
-These are microscopic coefficient comparisons and finite-`g` one-body statements. The interacting finite-port bulk spectrum, ground-sector selection, infrared fixed point and unbounded central charge remain open.
+## Reciprocal six-payload point and five Cooper channels
+
+The reciprocal `n=6` input has ten simple leading roots on a ring of cells with seven microscopic sites per cell. The five positive cell momenta are approximately 0.35785217, 0.89688571, 1.62046752, 2.14645973 and 2.88262784. Each forms a momentum-zero pair with its negative. **All ten transfers between distinct pairs have a strictly positive leading matrix element** in the time-reversal convention below. The lower bound on the smallest is `1.72677846593e-5`; the upper bound on the largest is `1.62600165436e-4`. The matrix entries multiply `g² t0 = lambda² g⁴ v0⁴`, where `v0⁴=(2-sqrt(2))²/256`. [Exact input](../../d7_larger_n_20261129/audit/input_n6_pilot.json) · [Ten-root certificate](../../d7_larger_n_20261129/audit/certificate_n6_pilot.json) · [Signed transfer intervals](../data/cooper_bounds/cooper_n6_interval.json)
+
+Channels below are in increasing positive momentum. For readability the table is in units of `10^-5 g² t0`.
+
+| From / to | 1 | 2 | 3 | 4 | 5 |
+|---|---:|---:|---:|---:|---:|
+| 1 | 2.428824 | 5.392471 | 6.823799 | 5.690241 | 1.726778 |
+| 2 | 5.392471 | 11.986437 | 15.205805 | 12.702618 | 3.860613 |
+| 3 | 6.823799 | 15.205805 | 19.391242 | 16.260017 | 4.957386 |
+| 4 | 5.690241 | 12.702618 | 16.260017 | 13.670896 | 4.177313 |
+| 5 | 1.726778 | 3.860613 | 4.957386 | 4.177313 | 1.278797 |
+
+Each ordered pair is created as `c†(+k)c†(-k)`, with `u(-k)=conj u(+k)` in the orthonormal physical-code metric. The two-cell wave is `J=(u,exp(ik)u)`. Its pair vector has component `(J wedge conj J)_ab=2i Im(J_a conj J_b)` for `a<b`; the arbitrary phase of the positive-momentum spinor cancels. The table is the per-cell coefficient of the ordered Fourier-space matrix element with the usual momentum-conserving volume factor removed. Converting from this ordering to right-then-left movers requires reversing each pair whose positive-`k` slope is negative, multiplying its corresponding row and column by minus one. The signed entries alone do not determine the eigenvalue signs or an interacting RG flow.
+
+The interval calculation reconstructs the complete zero-, one- and two-payload sectors that determine the normal-ordered two-body matrix. They contain 79 code states, `1+12+66`; the full two-cell code has 4096. The pair resolvent restricted to each head/payload configuration is a parity-gauged copy of the 49-dimensional clock Green function. The program computes a symmetric 120-bit dyadic approximation and bounds its residual in exact arithmetic. The pair gap exceeds `2a-3.7>1/3`, at `a=2.036580773717873`. The inverse-error bound is `1.97e-34`. Telescoping the five Green factors in `K4` and bounding the error after subtracting its scalar and quadratic parts gives a two-body norm error below `9.75e-30`. For each certified root, inertia and an explicit rational adjugate spinor give a pair-vector error below `6.37e-16`. The largest width of the resulting signed intervals, in `g² t0` units, is `8.097e-16`. [Implementation](cooper_n6.py) · [IAS recipe](cooper_n6.job.json)
+
+IAS job **17809551** completed with exit 0:0 on one CPU, using a 2 GB request and four seconds. The independent 45/80-digit eigenprojector contraction of the literal physical `K4` puts every one of its 25 values inside our intervals, with maximum difference of `7.16e-17` from their centres. [Allocation](../data/cooper_bounds/accounting.psv) · [Literal signed matrix](../literal/n6_cooper.json)
+
+These calculations use the equal-length frozen cell sector. A separate nonzero-port proof gives compatible-ring ground-sector selection under a quantitative physical-coupling budget. The thermodynamic interacting spectrum and unbounded central charge remain open. [Ground-sector selection theorem](../../d7_campaign_20261129/NONZERO_PORT.md)
 
 Reproduce the exact certificates with standard Python from the repository root.
 
