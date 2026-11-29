@@ -1,0 +1,64 @@
+{
+  "scope": "Full literal finite rings with K=0, independent real fields and complex swaps, for a selection diagnostic",
+  "cases": [
+    {
+      "length": 4,
+      "selected_cell_length": 2,
+      "physical_states": 2401,
+      "transition_components": 693,
+      "largest_component": 32,
+      "selection_margin_per_wrong_cell": 0.20236619573035247,
+      "least_slack_over_bound": 0.1765882488107876,
+      "selected_energy": -2.82848304347204,
+      "lowest_competing_gap": 0.5813206402714926,
+      "lowest_gap_by_number_of_wrong_cells": {
+        "1": 0.7884712704021908,
+        "2": 0.5813206402714926,
+        "3": 1.992210845139199,
+        "4": 1.1702895018439081
+      },
+      "no_boundary_gap": 2.7920054997370314,
+      "lambda_physical": 0.01294417382415922
+    },
+    {
+      "length": 4,
+      "selected_cell_length": 4,
+      "physical_states": 2401,
+      "transition_components": 693,
+      "largest_component": 32,
+      "selection_margin_per_wrong_cell": 0.031023617579742948,
+      "least_slack_over_bound": 0.5390533131383588,
+      "selected_energy": -0.6363828657971231,
+      "lowest_competing_gap": 0.6011005482978447,
+      "lowest_gap_by_number_of_wrong_cells": {
+        "1": 0.6339870434704715,
+        "2": 0.6011005482978447,
+        "3": 2.583448223436157,
+        "4": 4.565789357163453
+      },
+      "no_boundary_gap": 0.6330275661740837,
+      "lambda_physical": 0.0019843981212233804
+    },
+    {
+      "length": 6,
+      "selected_cell_length": 3,
+      "physical_states": 117649,
+      "transition_components": 16476,
+      "largest_component": 304,
+      "selection_margin_per_wrong_cell": 0.0726825610914304,
+      "least_slack_over_bound": 0.06532220003162037,
+      "selected_energy": -1.8564760345353244,
+      "lowest_competing_gap": 0.21068732221448117,
+      "lowest_gap_by_number_of_wrong_cells": {
+        "1": 0.5371951621838782,
+        "2": 0.21068732221448117,
+        "3": 0.3179485928524286,
+        "4": 1.8050491868038505,
+        "5": 3.2921303818587617,
+        "6": 4.779192176825117
+      },
+      "no_boundary_gap": 1.8418766408233498,
+      "lambda_physical": 0.004649075411815114
+    }
+  ]
+}

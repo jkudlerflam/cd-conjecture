@@ -4548,3 +4548,15 @@ preserved. All five manager chats and their selected follow-ups completed
 and published; no campaign cluster job remains running. See the
 [complete three-cell checkpoint](contrib/unbounded_d9_ir_20261128/THREE_CELL_CHECKPOINT.md)
 and [campaign synthesis](contrib/unbounded_c_campaign_20261128/FIRST_RESULTS.md).
+
+### 9.222. Seven-state constructions at larger cell sizes (2026-11-29)
+
+The five teams continued on the existing seven-state bond, its physical
+coefficient cost, and variants with a different clock. Each manager was
+dispatched with GPT-6.2 Astra and Max reasoning. The coordinator's
+finite-port sector comparison gives an explicit positive cost per wrong
+cell on compatible rings when both fields and both complex swaps are
+sufficiently small. The proof uses the active-head parity of an open run
+and a trial state at the same total length. The physical penalty on LR
+pairs can be set to zero. Full-ring checks cover target cell lengths
+two, three and four. [Proof and numerical checks](contrib/d7_campaign_20261129/NONZERO_PORT.md)

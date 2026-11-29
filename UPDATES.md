@@ -2,6 +2,15 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-11-29 — Growing the seven-state family
+
+Five continuing teams are testing larger cells, arbitrary-size crossing
+arguments, alternative clocks, microscopic matching and simpler physical
+coefficients. A new variational comparison selects the intended cell
+length at a nonzero port on compatible rings with the illegal-pair penalty
+set to zero. Exhaustive finite-ring checks include all 117,649 states at
+six sites. [Round overview](contrib/d7_campaign_20261129/README.md)
+
 ## 2026-11-28: first results from the five unbounded-c teams
 
 The [monitored synthesis](contrib/unbounded_c_campaign_20261128/FIRST_RESULTS.md)
