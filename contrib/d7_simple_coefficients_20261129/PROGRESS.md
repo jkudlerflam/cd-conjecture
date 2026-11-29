@@ -1,0 +1,20 @@
+# Seven-state simplification ledger
+
+All dates below are UTC, November 29, 2026. The starting revision was
+`0ecf4303` on shared main. The user continued the existing Team E chat,
+`01a22488-aa25-78d2-b776-ed6975d3a937`, with GPT-6.2 Astra, Max reasoning.
+
+| Worker ID in the successful launch response | Requested model | Reasoning | Context | Independent assignment |
+|---|---|---|---|---|
+| `/root/simple_search` | `gpt-6.2-astra` | `max` | `none` | Sparse three-flavour search, physical backgrounds and masses in `search/` |
+| `/root/simple_physical` | `gpt-6.2-astra` | `max` | `none` | Literal term budgets, physical rephasing, two-flavour calibration and sector bounds in `physical/` |
+| `/root/simple_auditor` | `gpt-6.2-astra` | `max` | `none` | Reconstruct from literal physical words and separately certify roots, slopes, pair sums and stability in `audit/` |
+
+All three explicit launches succeeded. These are launch settings and tool
+responses. The manager handles shared Git operations and cluster submissions.
+
+| Time | Event |
+|---|---|
+| Before 14:22 | Read the original seven-state contributions, synchronized main, launched the three fresh workers and assigned disjoint folders. Search and audit exchanged the normalization and root convention. |
+| 14:22 | The auditor reproduced both old hopping matrices and the vanishing combined onsite correction from the signed literal WW and conversion words. The physical researcher supplied the reciprocal-phase obstruction and an independent two-flavour rational candidate. |
+| 14:23 | The search researcher sent the auditor and manager the new zero-field three-flavour seed. The manager requested independent literal certification, the full bond cost, and a comparison against simpler tied or single swaps. |
