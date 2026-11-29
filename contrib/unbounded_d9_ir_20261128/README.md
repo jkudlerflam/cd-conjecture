@@ -1,5 +1,12 @@
 # Modified d=9: interactions and physical stability budget
 
+**Focused follow-up:** [Complete three-cell fourth order](THREE_CELL_CHECKPOINT.md)
+is now derived and checked against Team D's polished literal data. The
+connected coefficient uses only two-cell resolvents and has a new
+O(n zeta^2) full-operator bound. Including the complete K4 brings the
+finite-cluster discrepancies below the declared numerical floor; a
+sixth-order coefficient remains unresolved.
+
 2026-11-28. **[Proved local and Gaussian bounds; numerical coefficient
 checks; independent AI-agent audit, no independent human review.]**
 

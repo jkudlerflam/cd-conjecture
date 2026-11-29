@@ -319,3 +319,17 @@ side, the missing result is still an exact low-energy/RG theorem controlling
 dressed momenta and the unprojected auxiliary residual at arbitrarily long
 distances. A local norm bound uniform in volume is necessary but does not
 by itself supply that theorem.
+
+## Follow-up: the complete three-cell fourth coefficient
+
+The subsequent [three-cell comparison](THREE_CELL.md) uses Team D's
+polished IAS job17797422 and the exact connected fourth-order formula
+derived with the channels agent. At lambda=.1, including the complete
+K4 reduces the vacuum-centered full64-state error from `1.9078e-11` to
+`5.9252e-14`; at `.05`, from `1.1896e-12` to `1.0258e-15`.
+These residuals are below the declared numerical comparison floor,
+so they do not establish a resolved sixth-order coefficient or a CFT.
+The first unpolished M3 run is explicitly rejected by the postprocessor.
+The same follow-up resolves the forward-eta discrepancy: `.03666753`
+uses leading bands, while `.03440321` uses finite-g vacuum-quadratic
+bands for the same physical quartic tensor.

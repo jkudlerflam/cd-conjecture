@@ -1,6 +1,7 @@
 # Team C progress and audit log
 
-All times below are UTC on 2026-11-28. Physical target: the modified
+Initial-checkpoint times below are UTC on 2026-11-28; the follow-up is
+explicitly dated November 29 UTC. Physical target: the modified
 microscopic d=9 nearest-neighbour family at fixed coefficients before the
 thermodynamic limit. No microscopic CFT conclusion is asserted.
 
@@ -96,3 +97,50 @@ the manager fetched, verified origin/main was an ancestor, pushed without
 rewriting history, and verified HEAD versus origin/main as 0 ahead/0 behind.
 No foreign edit was staged, stashed, discarded or committed. All Team C
 files were clean after the push; no Team C numerical job remains active.
+
+## Focused three-cell follow-up
+
+At 2026-11-29 00:00 UTC (November 28 evening in America/New_York), the
+coordinator requested one bounded follow-up on Team D's exact M3 result.
+The manager inspected D's INTERFACE/RUNS, design and postprocessor, then
+reactivated the same three canonical workers with their existing model
+settings. Channels derives the connected K4 and return-word structure;
+matching independently postprocesses raw polar matrices and uncertainty;
+auditor independently checks winding, normalization and a decisive result.
+No extra agent or user-facing chat was created. The shared checkout was
+inspected and routine synchronization attempted under the common lock.
+
+Matching located the fetched completed M3 results under
+`runs/typhon/uc28-d-m3-20261129t0000/`, job 17797377. Team C will use these
+inputs and avoid duplicating D's microscopic cluster job. The requested
+observable, physical normalization, fixed parameters and short-ring
+exceptions are now published in the owned INTERFACE.md working copy.
+
+- 00:02–00:05 UTC November 29: Channels derived the complete connected
+  fourth-order coefficient from pair A/B matrices. Auditor independently
+  derived it and the exact clock identity r=-Tr(Rv), giving the improved
+  O(n zeta^2) full-operator bound. All workers communicated the formulas,
+  field-square multiplicity correction and triangle return-word proof.
+- By 00:06: Matching rejected the initial M3 polar matrices after detecting
+  missing polishing records and Gram defects up to 5.34e-4. Team D was
+  already running a same-parameter QR/Rayleigh-Ritz rerun; Team C submitted
+  no duplicate job. Earlier provisional comparisons were superseded.
+- By 00:10: Accepted polished job 17797422 was fetched by Team D and verified
+  by C's matching worker and auditor as COMPLETED 0:0. The complete K4
+  reduces the observed full 64-state errors to 5.93e-14 and 1.03e-15, below
+  the diagnostic floors. Exact n1 literal controls and independent n2
+  pair-factor assembly reproduce the entire fourth-order matrix.
+- By 00:12: Manager's finite-M3 isolation proof uses an exact rational LDL
+  certificate; auditor independently checks all leading Sylvester minors
+  with integer Bareiss elimination. The finite zero-port even-sector gap
+  is at least 3/5, and the code remains isolated at lambda=.1/.05. This is
+  explicitly not a thermodynamic or tiling-selection statement.
+- Workers then froze their follow-up artifacts. The next recommended
+  calculation is complete fixed-n2 sixth order with cycle terms and a
+  demonstrated precision budget. No Team C IAS job is active or was added.
+- 00:14 UTC: The manager reran all five follow-up scripts and the rejected-
+  input guard. All positive checks passed and the unpolished input was
+  rejected as required. Source/output hashes, versions and runtimes are
+  preserved in verification_followup.json. Python syntax and local document
+  links passed. The bounded follow-up is frozen for publication; sixth
+  order remains a recommendation, with no additional calculation started.

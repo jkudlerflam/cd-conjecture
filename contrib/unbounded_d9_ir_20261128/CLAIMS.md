@@ -2,6 +2,25 @@
 
 2026-11-28. No independent human review is implied.
 
+## Focused three-cell follow-up
+
+| Claim | Exact scope | Status and check |
+|---|---|---|
+| Complete connected K4 factorization | Fixed finite n, finite g, positive local clock/charged gaps, actual nearest-neighbour pair port and Hermitian direct-rotation frame | **[Proved, checked]** C=Tr(Rv){Be,Bf}+{Ae,Bf}/2+{Af,Be}/2; independent wave-operator and pair-factor reproductions |
+| Improved full connected bound | Same hypotheses, pair gap G and clock gap delta | **[Proved, checked]** Norm<=8zeta^2[n/(delta G^2)+1/G^3]; no system-size dependence |
+| M3 order-four completeness | Actual WW<->charged-charged kinematics, n>=1; actual L1 readout and field-square multiplicity | **[Proved, checked]** No triangle order3 or extra three-edge order 4 term; first allowed three-edge order 6. Actual n=1 sixth-order numerical witness is separate from n=2 |
+| Finite 64-state code isolation at diagnostic point | n2,M3,even charged-head sector only; q=.5,w=.8,D1,Delta.5,g.1,td.01,chi2.5e-9,lambda.1/.05 | **[Proved, checked]** Rational carrier positivity, H0gap>=.6, port norm sqrt(2); no thermodynamic/sector-selection transfer |
+| Complete K4 explains literal M3 mismatch | Accepted polished IAS job 17797422, exact same coefficients, full physical tensor basis and own-vacuum scalar subtraction | **[Numerical, independently reproduced]** K2+K4 residuals 5.93e-14 and 1.03e-15; both below the declared numerical floor, so no resolved K6 claim |
+
+The first M3 run 17797377 is rejected for the canonical comparison because
+its returned eigenvectors were insufficiently orthonormal. Small individual
+eigenpair residuals did not establish a valid canonical matrix. Full
+periodic-CAR quartic/higher pieces also contain wrapping parity strings;
+only open local decompositions are used for bulk interaction norms.
+The complete scope and next calculation are in [THREE_CELL_CHECKPOINT.md](THREE_CELL_CHECKPOINT.md).
+
+## Initial checkpoint
+
 | Claim | Assumptions and scope | Status | Audit |
 |---|---|---|---|
 | Relative endpoint-source control | Finite n>=1, biased W clock, 0<q<=1/4, arbitrary finite nonnegative threshold fields, unlike neighbouring bit profiles | **[Proved, checked]** Explicit polynomial B_i bounds and integrated visibility control | Independently derived currents and finite-field clock reconstruction |

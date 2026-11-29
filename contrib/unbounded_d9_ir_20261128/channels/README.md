@@ -24,6 +24,14 @@ These are finite-order local matching results. They do not prove an exact
 thermodynamic elimination, control the fully dressed Fermi momenta, or
 identify a microscopic compact unitary Virasoro CFT.
 
+**Follow-up, 2026-11-29 — [proved factorization; independently checked
+numerics]:** [CONNECTED_FOURTH.md](CONNECTED_FOURTH.md) gives the complete
+three-cell K4 from pair matrices, including the actual mixed/readout terms,
+the field-square inclusion-exclusion correction, and exact exclusion of
+triangle lambda^3 processes. The connected operator has an improved
+O(n zeta^2) norm bound. At Team D's point the complete M=3 centered K4 norm
+is `1.90188907554e-7` before multiplying by lambda^4.
+
 **[Numerical; independently reproduced from the literal cluster]** At
 Team D's separate moderate-coupling point, the full finite-g quartic has
 forward relative norm `0.0344032` and smallest actual four-distinct-branch
@@ -38,6 +46,7 @@ root using Python with numpy and scipy:
 ```sh
 python contrib/unbounded_d9_ir_20261128/channels/check_channels.py
 python contrib/unbounded_d9_ir_20261128/channels/check_dpoint.py
+python contrib/unbounded_d9_ir_20261128/channels/connected_fourth.py
 ```
 
 The saved run used `/tmp/quartet-20261125-venv/bin/python`, one numerical

@@ -1,0 +1,44 @@
+{
+  "status": "exact rational positivity and finite-cluster perturbation bound",
+  "physical_dimension": 9,
+  "cells": 3,
+  "n": 2,
+  "sector": "even charged-head invariant sector",
+  "carrier_reference_a": "87/50",
+  "carrier_gap_lower": "2/5",
+  "exact_positive_LDL_pivots": [
+    "67/50",
+    "2889/3350",
+    "86363/144450",
+    "2881971/4318150",
+    "121283107/144098550",
+    "6985196019/6064155350",
+    "67/50",
+    "2889/3350",
+    "53615545516877/89689916883960",
+    "16100769815573981/24126995482594650",
+    "677440294292423277/805038490778699050",
+    "5585611311/4851324280"
+  ],
+  "clock_trial_energy": "-160/129",
+  "clock_gap_lower": "191/258",
+  "finite_g_charged_cell_gap_lower": "3/10",
+  "zero_port_even_sector_gap_lower": "3/5",
+  "port_norm": "sqrt(2), exact on this M3 sector with n>=1",
+  "readout_operator_norm_upper": "3/200000000",
+  "rows": [
+    {
+      "lambda_value": 0.1,
+      "perturbation_norm_upper": 0.14142135638730954,
+      "low_band_separation_lower": 0.3171572872253809,
+      "code_angle_sine_upper": 0.30839062908204723
+    },
+    {
+      "lambda_value": 0.05,
+      "perturbation_norm_upper": 0.07071067815615477,
+      "low_band_separation_lower": 0.4585786436876904,
+      "code_angle_sine_upper": 0.13359551239353426
+    }
+  ],
+  "scope": "64-dimensional finite-M3 code band only. No global-sector selection or thermodynamic spectral contour."
+}

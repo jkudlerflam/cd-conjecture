@@ -1,0 +1,127 @@
+{
+  "verified_at_utc": "2026-11-29T00:14:07.115774+00:00",
+  "python": "3.12.3",
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "interpreter": "/tmp/quartet-20261125-venv/bin/python",
+  "numerical_workers": 1,
+  "checks": [
+    {
+      "script": "finite_cluster_gap.py",
+      "args": [],
+      "expected_rejection": false,
+      "exit_code": 0,
+      "passed": true,
+      "wall_seconds": 0.07319416699465364,
+      "stdout": "{\n  \"zero_port_even_sector_gap_lower\": \"3/5\",\n  \"rows\": [\n    {\n      \"lambda_value\": 0.1,\n      \"perturbation_norm_upper\": 0.14142135638730954,\n      \"low_band_separation_lower\": 0.3171572872253809,\n      \"code_angle_sine_upper\": 0.30839062908204723\n    },\n    {\n      \"lambda_value\": 0.05,\n      \"perturbation_norm_upper\": 0.07071067815615477,\n      \"low_band_separation_lower\": 0.4585786436876904,\n      \"code_angle_sine_upper\": 0.13359551239353426\n    }\n  ],\n  \"scope\": \"64-dimensional finite-M3 code band only. No global-sector selection or thermodynamic spectral contour.\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "script": "channels/connected_fourth.py",
+      "args": [],
+      "expected_rejection": false,
+      "exit_code": 0,
+      "passed": true,
+      "wall_seconds": 0.8985597500577569,
+      "stdout": "{\n  \"runtime_seconds\": 0.3029777919873595,\n  \"n1_check\": {\n    \"n\": 1,\n    \"parameters\": {\n      \"q\": 0.21,\n      \"w\": 0.4,\n      \"D\": 2.0,\n      \"Delta\": 3.0,\n      \"g\": 0.13,\n      \"td\": 0.08,\n      \"phiA\": 1.5707963267948966,\n      \"phiB\": 0.0,\n      \"psiA\": 3.141592653589793,\n      \"psiB\": 1.5707963267948966\n    },\n    \"chi\": 0.2,\n    \"literal_states\": 3136,\n    \"errors\": {\n      \"K2\": 1.5626057933874615e-17,\n      \"K4\": 2.1685211619806752e-18,\n      \"connected_inclusion_exclusion\": 2.8189263729039824e-18,\n      \"mixed_three_cell_connected\": 2.255171201543365e-17,\n      \"field_two_cell_connected\": 4.163336342344337e-17,\n      \"factorized_edge_port4\": 6.505218443305977e-19,\n      \"endpoint_trace_identity\": 1.1102230246251565e-16\n    },\n    \"connected_norm\": 0.00011808413907107203,\n    \"connected_centered_norm\": 2.3056339622209954e-11\n  },\n  \"clock\": {\n    \"zeta\": 0.02335001143508149,\n    \"trace_R\": 1.6636362947460297,\n    \"r_direct\": -1.6636362947460308,\n    \"edge_s\": 33.033770501078074\n  },\n  \"open_connected\": {\n    \"full_operator_norm\": 0.0005963836744474824,\n    \"vacuum_scalar\": 0.0005963558959282657,\n    \"centered_operator_norm\": 2.7778519216461148e-08,\n    \"quadratic_one_particle_norm\": 2.5439140441429955e-08,\n    \"quartic_full_Fock_norm\": 1.4649695073594931e-09,\n    \"higher_body_full_Fock_norm\": 2.6702121040756962e-14,\n    \"hermiticity_error\": 0.0\n  },\n  \"ring_K4\": {\n    \"full_operator_norm\": 0.0129518393094365,\n    \"vacuum_scalar\": -0.012951649120528949,\n    \"centered_operator_norm\": 1.9018890755399554e-07,\n    \"quadratic_one_particle_norm\": 1.850445930432091e-07,\n    \"quartic_full_Fock_norm\": 7.406508245975411e-07,\n    \"higher_body_full_Fock_norm\": 7.381538622908565e-07,\n    \"hermiticity_error\": 8.531081934166332e-27\n  },\n  \"physical_trials\": [\n    {\n      \"lam\": 0.1,\n      \"ring_K4_centered_norm\": 1.9018890755399558e-11,\n      \"ring_connected_centered_norm\": 7.339819092188694e-12,\n      \"open_connected_centered_norm\": 2.7778519216461152e-12\n    },\n    {\n      \"lam\": 0.05,\n      \"ring_K4_centered_norm\": 1.1886806722124723e-12,\n      \"ring_connected_centered_norm\": 4.587386932617934e-13,\n      \"open_connected_centered_norm\": 1.736157451028822e-13\n    }\n  ]\n}\n",
+      "stderr": ""
+    },
+    {
+      "script": "matching/reference_projection_check.py",
+      "args": [],
+      "expected_rejection": false,
+      "exit_code": 0,
+      "passed": true,
+      "wall_seconds": 0.9152847090736032,
+      "stdout": "[('leading_g_squared', 0.03666752975918054), ('finite_g_vacuum_extracted', 0.03440320963620781)]\n",
+      "stderr": ""
+    },
+    {
+      "script": "matching/threecell_budget.py",
+      "args": [
+        "--input-dir",
+        "contrib/unbounded_d9_ir_20261128/matching/threecell_inputs"
+      ],
+      "expected_rejection": true,
+      "exit_code": 1,
+      "passed": true,
+      "wall_seconds": 0.8470887909643352,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/Users/pace/Documents/GitHub/cd-conjecture/contrib/unbounded_d9_ir_20261128/matching/threecell_budget.py\", line 166, in <module>\n    main()\n  File \"/Users/pace/Documents/GitHub/cd-conjecture/contrib/unbounded_d9_ir_20261128/matching/threecell_budget.py\", line 61, in main\n    raise ValueError(raw_qa['reason'])\nValueError: A unitary polar matrix does not repair a nonorthonormal Ritz eigenbasis. Canonical K4 comparison requires the corrected QR/Rayleigh-Ritz run.\n"
+    },
+    {
+      "script": "matching/threecell_budget.py",
+      "args": [
+        "--exact-k4",
+        "contrib/unbounded_d9_ir_20261128/channels/connected_fourth_matrices.npz"
+      ],
+      "expected_rejection": false,
+      "exit_code": 0,
+      "passed": true,
+      "wall_seconds": 0.8648038749815896,
+      "stdout": "{\n  \"rows\": [\n    {\n      \"lambda\": 0.1,\n      \"full_Fock_dimension\": 64,\n      \"physical_slow_cell_speed\": 4.737137946749692e-11,\n      \"vacuum_scalar\": -0.00036897454159406955,\n      \"K2_error_full_centered_operator_norm\": 1.907803290249454e-11,\n      \"K2_error_over_physical_slow_speed\": 0.40273331950539065,\n      \"R_lambda_operator_norm\": 1.9078032902494548e-07,\n      \"maximum_eigenpair_residual\": 9.983395410469334e-15,\n      \"combined_eigenpair_residual_Frobenius_bound\": 5.15824125330909e-14,\n      \"smallest_adjacent_literal_gap\": 3.3034328311004613e-13,\n      \"measured_auxiliary_gap\": 0.7327457500135034,\n      \"minimum_code_overlap_squared\": 0.9998797920316471,\n      \"maximum_polar_unitarity_error\": 3.1093108626383117e-13,\n      \"Team_D_empirical_centered_matrix_floor_100_maxres\": 9.983395410469334e-13,\n      \"empirical_floor_scope\": \"A numerical diagnostic, not a proven canonical-matrix or analytic-Hamiltonian error bound.\",\n      \"K2_K4_error_full_centered_operator_norm\": 5.925185088460146e-14,\n      \"K2_K4_error_over_physical_slow_speed\": 0.0012507942886750033,\n      \"K2_K4_error_over_lambda6\": 5.9251850884601445e-08,\n      \"K2_K4_error_over_empirical_floor\": 0.059350399787296365,\n      \"diagnostic_lambda6_coefficient_interval_using_floor\": [\n        0.0,\n        1.0575913919315345e-06\n      ]\n    },\n    {\n      \"lambda\": 0.05,\n      \"full_Fock_dimension\": 64,\n      \"physical_slow_cell_speed\": 1.184284486687423e-11,\n      \"vacuum_scalar\": -9.199985363780466e-05,\n      \"K2_error_full_centered_operator_norm\": 1.1896084554478326e-12,\n      \"K2_error_over_physical_slow_speed\": 0.10044955150728195,\n      \"R_lambda_operator_norm\": 1.9033735287165307e-07,\n      \"maximum_eigenpair_residual\": 9.311110037838646e-15,\n      \"combined_eigenpair_residual_Frobenius_bound\": 5.092636956416624e-14,\n      \"smallest_adjacent_literal_gap\": 8.248940809932326e-14,\n      \"measured_auxiliary_gap\": 0.7324955480822606,\n      \"minimum_code_overlap_squared\": 0.999970320817687,\n      \"maximum_polar_unitarity_error\": 5.252705923420238e-13,\n      \"Team_D_empirical_centered_matrix_floor_100_maxres\": 9.311110037838646e-13,\n      \"empirical_floor_scope\": \"A numerical diagnostic, not a proven canonical-matrix or analytic-Hamiltonian error bound.\",\n      \"K2_K4_error_full_centered_operator_norm\": 1.025781726108924e-15,\n      \"K2_K4_error_over_physical_slow_speed\": 8.66161583335564e-05,\n      \"K2_K4_error_over_lambda6\": 6.565003047097111e-08,\n      \"K2_K4_error_over_empirical_floor\": 0.0011016750118303133,\n      \"diagnostic_lambda6_coefficient_interval_using_floor\": [\n        0.0,\n        5.9656754272638285e-05\n      ]\n    }\n  ],\n  \"K4hat_norm\": 1.9018969448991474e-07,\n  \"K6hat_norm\": 5.9598182731685635e-08,\n  \"exact_K4_comparison\": {\n    \"source\": \"/Users/pace/Documents/GitHub/cd-conjecture/contrib/unbounded_d9_ir_20261128/channels/connected_fourth_matrices.npz\",\n    \"centered_ring_K4_norm\": 1.9018890755399554e-07,\n    \"Richardson_minus_exact_K4_norm\": 3.0704216139126375e-11,\n    \"R_lambda_minus_exact_K4_norms\": [\n      5.925185088460052e-10,\n      1.6412507617743888e-10\n    ],\n    \"scope\": \"Exact finite-order coefficient formula evaluated numerically; connected decomposition and coefficient roundoff checked separately.\"\n  }\n}\n",
+      "stderr": ""
+    },
+    {
+      "script": "auditor/m3_audit_checks.py",
+      "args": [],
+      "expected_rejection": false,
+      "exit_code": 0,
+      "passed": true,
+      "wall_seconds": 1.1114286659285426,
+      "stdout": "{\n  \"status\": \"passed\",\n  \"runtime_seconds\": 0.5212683749850839,\n  \"n1_controls\": [\n    {\n      \"periodic\": false,\n      \"n\": 1,\n      \"literal_states\": 3136,\n      \"chi\": 0.2,\n      \"full_K4_norm\": 0.004041010261752909,\n      \"centered_K4_norm\": 0.002796788588094986,\n      \"full_wave_vs_pair_reduction_error\": 3.044166300381929e-18,\n      \"centered_error\": 3.908420215379111e-18,\n      \"odd_third_order_norm\": 0.0,\n      \"V_cubic_identity_max_error\": 0.0,\n      \"field_corrected_inclusion_exclusion_error\": 2.8279700432453185e-18,\n      \"field_overcount_if_uncorrected\": 0.0013825029193228371\n    },\n    {\n      \"periodic\": true,\n      \"n\": 1,\n      \"literal_states\": 3136,\n      \"chi\": 0.2,\n      \"full_K4_norm\": 0.003638112512809938,\n      \"centered_K4_norm\": 0.004022660555696729,\n      \"full_wave_vs_pair_reduction_error\": 3.0506007218840403e-18,\n      \"centered_error\": 4.353157805252348e-18,\n      \"odd_third_order_norm\": 0.0,\n      \"V_cubic_identity_max_error\": 0.0,\n      \"field_corrected_inclusion_exclusion_error\": 3.2550723982371582e-18,\n      \"field_overcount_if_uncorrected\": 0.004147508757968512\n    }\n  ],\n  \"n2_centered_K4_norm\": 1.9018890755328668e-07,\n  \"n2_endpoint_ratio\": -1.663636294746029\n}\n",
+      "stderr": ""
+    }
+  ],
+  "source_and_output_sha256": {
+    "auditor/audit_checks.json": "14cb9618634af715e0ee1608f136a6d14e161d1e0887088094f905a2b4d3c362",
+    "auditor/audit_checks.py": "459f33657863a55156a45cfe4c3d60563c16824adeedaf2ce97de2984fda0798",
+    "auditor/m3_audit_checks.json": "f2a1e9299b04a77ccf3b9c23a3b4924811f19aca4e9c83bd9bde6a8668a08374",
+    "auditor/m3_audit_checks.py": "e8de8897499b99c6e285452e3984f6475692d7c2cae0b722a30800d3b4ea9250",
+    "channels/check_channels.py": "5d3a01d6eeee858ab697ed427060a478954dae3929e297084b225de313f28901",
+    "channels/check_dpoint.py": "c07b3969e183f6931c93925c18b150bc0b7f9cac5ad54e4d1e0284953aa692c6",
+    "channels/checks.json": "7ae2c521276d0614eb8a9fef4c8669e7398c0dd8478e15d3617078c65467ca34",
+    "channels/connected_fourth.json": "dbcd3b94daa71219e577965c02440f000fd7007a08f98798ee81aeaab6453eff",
+    "channels/connected_fourth.py": "2a343f16d72a87b00b6aaf7ee9d643bbbdc5f800d89d39c90ae446cc98fb4d37",
+    "channels/connected_fourth_matrices.npz": "0268ce8597f3b43c81aa75b971c792d6ba0cf0774bfc8382f7e7cac0a1ba2e2d",
+    "channels/dpoint_checks.json": "939ac3ed14c803cd998bcf7f9bfb1b615e683b7510e6e281ae5497ea386235df",
+    "finite_cluster_gap.json": "4f33c7aa6a30240883c1a40283f7c62277e6f821738897c30a3efb401778dee6",
+    "finite_cluster_gap.py": "de8e51a46bdecc6b9b83b9040e782ddaf7e0f521d35b7e8824e28a6f4d5b5cc1",
+    "matching/common_couplings.json": "b9b279eaa5dbdd527191b07736c13a9f01757bb8fd32d50a2c1c8c69be4c4fc0",
+    "matching/common_couplings.py": "ee7d08bdf54ae72bb68c7806d8cc42e0f7afa535f2bab1e6b9cff5ab3546f8fc",
+    "matching/common_point.json": "273d05788b25eea3973727d5c7bc590888e1ce89bd92406233fa07fa150d2c9d",
+    "matching/d_team_point.json": "30cbf84daa21da763166b747a0c038834aaab6fb9a09af55a635f34d296bb42c",
+    "matching/d_team_point.py": "211c26942c86e0b17076170efe88fa31fc8de2f305fc23b5872a99bed8c096ee",
+    "matching/diagnostic.json": "c387fdf258a444f3f3c16aeb47833d506de89098c9e82cebac356bb2f44a8869",
+    "matching/matching.py": "af8989eec455a3cb47b0e7d1e3708685e98452adc99b80ffb15fbf512e2da0ec",
+    "matching/reference_projection_check.json": "2ba317e05355faef281d1719820ce142454df26a61c5b19929b646a28f2c9959",
+    "matching/reference_projection_check.py": "4233fa5fce08572d4b5036c8bcd2ddcce17455982f4b0564724746ccb97e8d19",
+    "matching/threecell_budget.json": "4d7632655f1ac4458d90f686b0ba955805fc163f3a18ef3aac8936274224328f",
+    "matching/threecell_budget.py": "c1175f2ed593eff8142204439f3cdd8b4ded513a735f1e7479f7f48d81006ac9",
+    "matching/threecell_inputs/accounting.psv": "17b48b9db31369bf0f273dbd8337d7011c3acfc26a3bfbb4588441ff58a2c495",
+    "matching/threecell_inputs/effective_chain.json": "88d16afc37e7ddbbe275efca315f2952685c6007dc0821b6e749d8de0f2a6c31",
+    "matching/threecell_inputs/manifest.json": "480fabcfe6739a5effe104614ad00b8927310f0d2e28c64f9a36f5f75a9038e8",
+    "matching/threecell_inputs/polished_job17797422/accounting.psv": "ee0d5100a190ba701d66d253dcf4fd298d22d3176ef2839464f41f9cbdd0a901",
+    "matching/threecell_inputs/polished_job17797422/effective_chain.json": "88d16afc37e7ddbbe275efca315f2952685c6007dc0821b6e749d8de0f2a6c31",
+    "matching/threecell_inputs/polished_job17797422/leading_symbols.json": "0899e132eecae02960dfb8f1af322f5d1f5118de9308176c52bee4c6aa78dfc1",
+    "matching/threecell_inputs/polished_job17797422/manifest.json": "e2df4da5b150b4f7512599da8e72e32132945001b337e5dfc203ea5320b5efa9",
+    "matching/threecell_inputs/polished_job17797422/resolvable_80.json": "2f4544aec97bf99644fbd6b0ecf0f9b208dc7cc1681e80bb4abb09a25d501214",
+    "matching/threecell_inputs/polished_job17797422/ring_three_cell.json": "b9d1c82154302f2ddff2a7cdd7a7852379dca29d844c2e8648e5729c061f950b",
+    "matching/threecell_inputs/resolvable_80.json": "2f4544aec97bf99644fbd6b0ecf0f9b208dc7cc1681e80bb4abb09a25d501214",
+    "matching/threecell_inputs/ring_three_cell.json": "928fcd05bd9873e6b6d95f136eb42df88b96562d9ae63e9b3e53f3ba27f0e02e",
+    "matching/threecell_rejected_raw_audit.json": "88c029ef1ba78028d0e90378a0abf75e504f3a029948b0f6f521927e264eaae8",
+    "matching/vertices.py": "14582cb34d7150a3524aa02a9c8187fed884a68a910884ee377bafd7116ce52a"
+  },
+  "referenced_source_sha256": {
+    "contrib/markerless_all_n_20261118/model.py": "5b429122bc8031c722caa109a3d6b623acab828b0148ec3336451455a6d36fe6",
+    "contrib/markerless_all_n_20261118/response.py": "ea3df4f37bfcceca2aa49058f0d8b7b9453fecb7fbdfcf128dcfc834909d2d7f",
+    "contrib/markerless_uniform_matching_20261118/cluster.py": "410ba1bd0545f0366da00c03d94fc65f26c19a926ade7b816da8a6cf3e55acfe",
+    "contrib/markerless_d9_d10/bond9.py": "7aee39b7672a0bd3320ce3caaf599c9a4c6984a72d708828615d6b690f26aab7",
+    "contrib/unbounded_d9_numerics_20261128/literal/finite_cluster.py": "59558f585a1417a9688751b70384973ec160f0fcc1f3b1e598cfaeda8c6b5e19",
+    "contrib/unbounded_d9_numerics_20261128/literal/compare_three_cell.py": "9e5d30cc9419062449769ef2fb524e7f001d16f650485e5460dbf85253e52757"
+  },
+  "python_parses": true,
+  "local_document_links_exist": true,
+  "new_IAS_jobs_submitted_by_Team_C": 0,
+  "scope": "Exact identities, bounded local matrices and postprocessing of Team D completed polished job17797422. No all-scale theorem or resolved K6 claim."
+}

@@ -1,0 +1,150 @@
+{
+  "status": "Same exact-in-g quartic tensor, different explicitly specified physical vectors/slopes; neither is a full matching budget.",
+  "rows": [
+    {
+      "reference": "leading_g_squared",
+      "roots": [
+        {
+          "k": -2.5724603381267492,
+          "slope_per_lambda_squared": -4.921487193306663e-09,
+          "null_residual": 8.6854902518573e-24,
+          "eigenvector": {
+            "real": [
+              -0.3188913169620444,
+              0.9255517628966048
+            ],
+            "imaginary": [
+              0.0,
+              -0.2041133561656367
+            ]
+          },
+          "slope": -4.921487193306663e-09
+        },
+        {
+          "k": -0.5174933260919581,
+          "slope_per_lambda_squared": -4.413582796175007e-09,
+          "null_residual": 2.061246260448793e-23,
+          "eigenvector": {
+            "real": [
+              -0.3187507227529089,
+              0.9299294453376176
+            ],
+            "imaginary": [
+              0.0,
+              0.1833826694062689
+            ]
+          },
+          "slope": -4.413582796175007e-09
+        },
+        {
+          "k": 0.5708524266896877,
+          "slope_per_lambda_squared": 4.41152717454693e-09,
+          "null_residual": 2.0277765785528853e-23,
+          "eigenvector": {
+            "real": [
+              -0.31874844075039616,
+              0.9300005174718879
+            ],
+            "imaginary": [
+              0.0,
+              -0.1830258698141102
+            ]
+          },
+          "slope": 4.41152717454693e-09
+        },
+        {
+          "k": 2.519101237529019,
+          "slope_per_lambda_squared": 4.924045669458347e-09,
+          "null_residual": 1.338358439105852e-23,
+          "eigenvector": {
+            "real": [
+              -0.31889393601112903,
+              0.9254702335779527
+            ],
+            "imaginary": [
+              0.0,
+              0.2044786158416077
+            ]
+          },
+          "slope": 4.924045669458347e-09
+        }
+      ],
+      "relative_forward_quartic_norm": 0.03666752975918054
+    },
+    {
+      "reference": "finite_g_vacuum_extracted",
+      "roots": [
+        {
+          "k": -2.607978030631422,
+          "slope_per_lambda_squared": -4.737137946749691e-09,
+          "physical_null_residual": 2.694690334902714e-23,
+          "eigenvector": {
+            "real": [
+              -0.31890926708655215,
+              0.9284246664451886
+            ],
+            "imaginary": [
+              0.0,
+              -0.19058992130345806
+            ]
+          },
+          "slope": -4.737137946749691e-09
+        },
+        {
+          "k": -0.5908643315381752,
+          "slope_per_lambda_squared": -5.182208297008141e-09,
+          "physical_null_residual": 1.0147938927961695e-23,
+          "eigenvector": {
+            "real": [
+              -0.3226714700076286,
+              0.923774743422428
+            ],
+            "imaginary": [
+              0.0,
+              0.20621189552967895
+            ]
+          },
+          "slope": -5.182208297008141e-09
+        },
+        {
+          "k": 0.6441670943776319,
+          "slope_per_lambda_squared": 5.180696402672864e-09,
+          "physical_null_residual": 3.309036961856859e-24,
+          "eigenvector": {
+            "real": [
+              -0.32266098209227395,
+              0.9238209256713765
+            ],
+            "imaginary": [
+              0.0,
+              -0.20602132881556337
+            ]
+          },
+          "slope": 5.180696402672864e-09
+        },
+        {
+          "k": 2.553703303498799,
+          "slope_per_lambda_squared": 4.738402002902024e-09,
+          "physical_null_residual": 3.3274245683264725e-23,
+          "eigenvector": {
+            "real": [
+              -0.3189179626726447,
+              0.9283827353179789
+            ],
+            "imaginary": [
+              0.0,
+              0.19077953204743145
+            ]
+          },
+          "slope": 4.738402002902024e-09
+        }
+      ],
+      "relative_forward_quartic_norm": 0.03440320963620781
+    }
+  ],
+  "conclusion": "The .03666753 versus .03440321 difference comes from leading versus finite-g vacuum-quadratic reference bands, not a factor-of-two or chirality convention.",
+  "source_sha256": {
+    "contrib/unbounded_d9_ir_20261128/matching/threecell_inputs/polished_job17797422/resolvable_80.json": "2f4544aec97bf99644fbd6b0ecf0f9b208dc7cc1681e80bb4abb09a25d501214",
+    "contrib/unbounded_d9_ir_20261128/matching/threecell_inputs/polished_job17797422/leading_symbols.json": "0899e132eecae02960dfb8f1af322f5d1f5118de9308176c52bee4c6aa78dfc1"
+  }
+}

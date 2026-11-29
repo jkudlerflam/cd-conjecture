@@ -1,5 +1,90 @@
 # Team C interface for Team D and coordinator
 
+## Focused three-cell follow-up (November 28 evening, 2026)
+
+The complete connected-fourth-order/error budget uses Team D's accepted
+polished M3 job 17797422, run `uc28-d-m3-polished-20261129t0003`.
+The earlier run 17797377 is rejected for this canonical comparison because
+its eigenvectors had Gram defects up to 5.34e-4. Team C reused D's data and
+submitted no duplicate microscopic calculation. The fixed-sector diagnostic
+is n=2,q=.5,w=.8,D=1,Delta=.5,g=.1,t_d=.01,chi=2.5e-9, with
+h_L=lambda^2 chi and lambda=.1,.05, matched phases pi/4,0,pi,pi/2.
+All physical parameters are unchanged between M=2 and M=3.
+
+The primary observable is the full 64-state Hermitian positive-overlap
+matrix in the same physical product-code basis. Subtract **each matrix's
+own vacuum scalar**, then compare with the complete finite-g K2 Fock
+matrix, retaining all interactions and physical wrapping parity. Report
+
+    D4(lambda)=[H_polar,centered(lambda)-lambda^2 K2_centered]/lambda^4,
+    ||H_polar,centered-lambda^2 K2_centered|| /
+          (lambda^2 * 4.737137946749692e-9).
+
+The denominator is the physical bulk slow cell velocity from the
+finite-g vacuum quadratic reference, a declared comparison scale, not
+the smallest finite-ring many-body gap. Also report measured eigenpair
+residuals, code overlap and smallest adjacent gaps. A Richardson estimate
+of K4 from two lambdas will be labelled an estimator unless its higher
+remainder is separately bounded.
+
+To isolate the full connected coefficient, include the Hermitian folded
+normalization terms, the actual mixed readout and field-square pieces,
+and distinguish the three open two-edge paths from a genuinely winding
+triangle process. The workers independently checked the allowed return
+words. M=2's additional order-lambda^2 cross-port winding cannot
+be used as a bulk coefficient; M=3 triangle and M=4 winding exceptions
+must be stated explicitly. No all-scale matching or sector-selection
+conclusion is sought from this finite cluster.
+
+**New exact reduction, independently derived by channels and auditor:**
+for adjacent edges e,f, with full 16-state pair operators
+B_e=P V_e R V_e P and A_e=P V_e R^2 V_e P, define
+theta_clock=Tr[(H_v-e_v)^+]. Then
+
+    C_ef=theta_clock {B_e,B_f}
+              +{A_e,B_f}/2+{A_f,B_e}/2.
+
+This retains the full Fock space and the folded normalization. The clock
+identity (R_v)_(0,n)/(v_0 v_n)=-theta_clock follows from the constant
+endpoint cofactor of the tridiagonal resolvent. The connected full-operator
+bound is 8 zeta^2[theta_clock/G^2+1/G^3] for a charged-pair gap G>0.
+The exact formula applies to the resolvable point using its actual positive
+gaps, without transferring the old selector conditions. All 64-state K4
+matrices can therefore be computed using small pair inverses. The readout
+mixed terms remain edge terms; field-square terms are counted once per
+cell. When embedding full pair K4 on a three-cell ring, subtract the
+duplicated one-cell field-square contribution.
+
+For M3,n>=1, the port changes charged-head count between zero and two. After any
+first port, only that same edge can act next; the intervening H0 inverse
+preserves the charged-status pattern. Returning words consist of edge
+pairs. Thus there is no lambda^3 term or three-edge lambda^4 winding;
+the first allowed all-three-edge word has order lambda^6. Nonvanishing of
+that centered sixth coefficient at this point has not been computed.
+M4 can have a genuine order lambda^4 cycle through disjoint first ports.
+
+The accepted polished M3 errors against K2 are 1.90780329e-11 at
+lambda=.1 and 1.18960846e-12 at lambda=.05, or .402733 and .100450 times
+their slow reference velocities. Including the complete K4 reduces them
+to 5.92518509e-14 and 1.02578173e-15. Both are below the declared diagnostic
+floor, so no resolved sixth-order coefficient follows. Complete centered
+ring K4 has norm 1.90188907554e-7 before lambda^4. The separate bulk local
+support budget is 3.45539258829e-7, or .729426 and .182357 times the slow
+velocity at these two lambdas; global ring cancellations do not replace it.
+
+The bounded checkpoint is [THREE_CELL_CHECKPOINT.md](THREE_CELL_CHECKPOINT.md),
+with [independent audit](auditor/M3_AUDIT.md) and
+[full error data](matching/threecell_budget.json). The next calculation is
+the complete n=2 sixth-order coefficient at the same couplings, including
+the first allowed cycle-specific term and normalization, followed by a
+comparison at a numerical floor below that predicted correction. Additional
+smaller lambdas in ordinary double precision would worsen that resolution.
+
+The earlier forward-norm discrepancy is resolved: the same high-precision
+quartic gives eta=.03666753 on the leading-g^2 physical vectors, and
+eta=.03440321 on the exact-finite-g vacuum-quadratic vectors. These are
+different declared references, not a chirality or factor-of-two error.
+
 2026-11-28, audited checkpoint. No new microscopic CFT result.
 
 The original D=2, t_d=.08 coefficient-test point does **not** have the
@@ -138,9 +223,10 @@ commutator traces, error 1.92e-24. Individual shifts are as large as .0563,
 but cancel strongly in the pair sum. These facts check the approximation
 and its normalization, not its error against the full interacting chain.
 
-The next discriminating calculation is the **complete connected three-cell
-port-fourth-order operator at this same point**, projected with the actual
-one-body and quartic terms retained. The one-edge non-scalar port K4 norm
+The initial checkpoint identified the **complete connected three-cell
+port-fourth-order operator at this same point** as the next calculation.
+It is now completed in the focused follow-up above, retaining the actual
+one-body and quartic terms. The one-edge non-scalar port K4 norm
 is 1.31167e-7 before lambda^4. Relative to the smallest cell velocity this
 alone is about .277 at lambda=.1 or .0692 at lambda=.05, so it cannot be
 silently omitted. Its quartic-only part is smaller; the full three-cell

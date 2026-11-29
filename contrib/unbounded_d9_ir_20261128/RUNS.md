@@ -1,5 +1,54 @@
 # Calculations and reproducibility
 
+## Focused three-cell follow-up
+
+Team C submitted no new IAS job. The accepted literal matrices come from
+Team D's run `uc28-d-m3-polished-20261129t0003`, Slurm 17797422:
+COMPLETED, exit 0:0, 82 seconds, one CPU, 4 GB. Its same-coefficient
+predecessor 17797377 is retained as rejected provenance because its basis
+was insufficiently orthonormal. The accepted data, accounting, manifest
+and snapshot hash are copied under
+`matching/threecell_inputs/polished_job17797422/`.
+
+At 2026-11-29 00:14:07 UTC, the manager verified the following with Python
+3.12.3, numpy 2.5.5 and scipy 1.18.1, one numerical worker:
+
+| Check | Process wall time including imports | Outcome |
+|---|---:|---|
+| finite_cluster_gap.py | .073s | Rational positivity and finite-M3 isolation passed |
+| channels/connected_fourth.py | .899s | Complete coefficient, literal n1 control and n2 tensor calculation passed |
+| matching/reference_projection_check.py | .915s | Separate physical reference bands reproduce the two eta values |
+| matching/threecell_budget.py, rejected raw input | .847s | Unpolished matrices rejected as required |
+| matching/threecell_budget.py, accepted polished input | .865s | Full-Fock K2+K4 comparison and uncertainty algebra passed |
+| auditor/m3_audit_checks.py | 1.111s | Independent recursion, n2 matrix, polished comparison and integer gap certificate passed |
+
+The coefficient calculation avoids the 84672-state n2M3 inverse; it uses
+the existing 2448-state pair inverse and 64-state matrix products. Its
+literal control is n1 with 3136 states. The complete contribution, including
+small accepted and rejected raw matrices, is about 3 MB. No large checkpoint
+or sustained microscopic solve was run on the Mac.
+
+Reproduce from the repository root, in this order:
+
+```sh
+python3 contrib/unbounded_d9_ir_20261128/finite_cluster_gap.py
+python3 contrib/unbounded_d9_ir_20261128/channels/connected_fourth.py
+python3 contrib/unbounded_d9_ir_20261128/matching/reference_projection_check.py
+python3 contrib/unbounded_d9_ir_20261128/matching/threecell_budget.py --exact-k4 contrib/unbounded_d9_ir_20261128/channels/connected_fourth_matrices.npz
+python3 contrib/unbounded_d9_ir_20261128/auditor/m3_audit_checks.py
+```
+
+The rejection test passes `--input-dir
+contrib/unbounded_d9_ir_20261128/matching/threecell_inputs` explicitly and
+must fail with the nonorthonormal-Ritz diagnostic. The default input is
+the accepted polished subfolder. [verification_followup.json](verification_followup.json)
+records every exit code, source/input/output hash, runtime and dependency
+version. Python syntax and local Markdown links also passed. The observed
+post-K4 residuals lie below the stated numerical floor; the saved apparent
+sixth-order ratios are not promoted to a resolved sixth-order result.
+
+## Initial audited checkpoint
+
 No Team C IAS job was needed or launched. These are bounded finite-matrix
 and local-coefficient calculations, not sustained many-body simulations.
 The largest literal cluster has 2448 states; the independent auditor's
@@ -36,7 +85,7 @@ The much smaller per-script computation times in their JSON files exclude
 interpreter/import overhead. [verification.json](verification.json) records
 all exit codes, stdout, versions, measured runtimes and SHA256 hashes of
 the final scripts, outputs and imported model sources. No large data or
-checkpoint file is included; the whole contribution is below 0.5 MB.
+checkpoint file is included; the initial checkpoint was below 0.5 MB.
 
 ## Precision and convergence limits
 

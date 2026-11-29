@@ -1,0 +1,217 @@
+{
+  "status": "exact finite-order finite-g K4 algebra; numerical 16/64-dimensional matrices, not an IR theorem",
+  "n": 2,
+  "physical_d": 9,
+  "parameters": {
+    "q": 0.5,
+    "w": 0.8,
+    "D": 1.0,
+    "Delta": 0.5,
+    "g": 0.1,
+    "td": 0.01,
+    "phiA": 0.7853981633974483,
+    "phiB": 0.0,
+    "psiA": 3.141592653589793,
+    "psiB": 1.5707963267948966
+  },
+  "chi": 2.5e-09,
+  "normalization": "H_eff=lambda^2 K2+lambda^4 K4+O(lambda^6); raw matrices use the same positive-overlap frame as Team D",
+  "periodic_winding_scope": "M3 has no new three-edge term at order4 and no odd orders; M2 and M4 exceptions are separate",
+  "ring_Fock_decomposition_warning": "The global six-mode CAR decomposition of a physical periodic tensor operator includes wrapping Jordan-Wigner parity strings. Its quartic/higher split is not a bulk local-degree classification; use the full ring matrix/norm for matching.",
+  "scalar_warning": "Raw positive B and A matrices, including their vacuum scalars, are required before products are formed; scalar subtraction is applied only to the completed K2/K4 matrices.",
+  "local_pair_literal_states": 2448,
+  "n2_full_three_cell_inverse_formed": false,
+  "independent_n1_full_three_cell_check": {
+    "n": 1,
+    "parameters": {
+      "q": 0.21,
+      "w": 0.4,
+      "D": 2.0,
+      "Delta": 3.0,
+      "g": 0.13,
+      "td": 0.08,
+      "phiA": 1.5707963267948966,
+      "phiB": 0.0,
+      "psiA": 3.141592653589793,
+      "psiB": 1.5707963267948966
+    },
+    "chi": 0.2,
+    "literal_states": 3136,
+    "errors": {
+      "K2": 1.5626057933874615e-17,
+      "K4": 2.1685211619806752e-18,
+      "connected_inclusion_exclusion": 2.8189263729039824e-18,
+      "mixed_three_cell_connected": 2.255171201543365e-17,
+      "field_two_cell_connected": 4.163336342344337e-17,
+      "factorized_edge_port4": 6.505218443305977e-19,
+      "endpoint_trace_identity": 1.1102230246251565e-16
+    },
+    "connected_norm": 0.00011808413907107203,
+    "connected_centered_norm": 2.3056339622209954e-11
+  },
+  "clock": {
+    "zeta": 0.02335001143508149,
+    "trace_R": 1.6636362947460297,
+    "r_direct": -1.6636362947460308,
+    "edge_s": 33.033770501078074
+  },
+  "pair_factorized_port4_error": 9.541030128159763e-18,
+  "open_connected_bounds": {
+    "G_lower": 0.6375793021316489,
+    "source_bound": 0.034679780297038276,
+    "actual_A_B_norm_bound": 0.0005963924725825633
+  },
+  "bulk_unweighted_local_K4_budget": {
+    "edge_port_plus_mixed_centered_norm": 1.3110185058918557e-07,
+    "open_triple_connected_centered_norm": 2.7778519216461148e-08,
+    "site_field_square_centered_norm": 1.6573933782819536e-18,
+    "local_C4": 3.45539258829412e-07,
+    "formula": "2 edge norms + 3 connected triple norms + 1 field-square site norm; bulk connected-support norm, not a ring-global norm",
+    "smallest_vacuum_extracted_K2_speed_per_lambda2": 4.7371379318275085e-09,
+    "ratios_to_vacuum_extracted_speed": [
+      {
+        "lam": 0.1,
+        "ratio": 0.7294262143135629
+      },
+      {
+        "lam": 0.05,
+        "ratio": 0.18235655357839073
+      }
+    ],
+    "scope": "Finite-order full-Fock local norm; no CAR coefficient conversion, dressed velocity or RG bound is asserted."
+  },
+  "open": {
+    "K2": {
+      "full_operator_norm": 0.024511958559158557,
+      "vacuum_scalar": -0.024511691573922845,
+      "centered_operator_norm": 2.6698523570622596e-07,
+      "quadratic_one_particle_norm": 2.4389290179957426e-07,
+      "quartic_full_Fock_norm": 1.111093794285179e-08,
+      "higher_body_full_Fock_norm": 1.74383627012948e-13,
+      "hermiticity_error": 0.0
+    },
+    "K4": {
+      "full_operator_norm": 0.009230960810101973,
+      "vacuum_scalar": -0.009230788642947565,
+      "centered_operator_norm": 1.721671544118062e-07,
+      "quadratic_one_particle_norm": 1.5696347155780324e-07,
+      "quartic_full_Fock_norm": 6.524151943060218e-09,
+      "higher_body_full_Fock_norm": 9.568580808153753e-14,
+      "hermiticity_error": 8.433539774639269e-27
+    },
+    "connected": {
+      "full_operator_norm": 0.0005963836744474824,
+      "vacuum_scalar": 0.0005963558959282657,
+      "centered_operator_norm": 2.7778519216461148e-08,
+      "quadratic_one_particle_norm": 2.5439140441429955e-08,
+      "quartic_full_Fock_norm": 1.4649695073594931e-09,
+      "higher_body_full_Fock_norm": 2.6702121040756962e-14,
+      "hermiticity_error": 0.0
+    },
+    "port_edge_sum": {
+      "full_operator_norm": 0.009827344574839834,
+      "vacuum_scalar": -0.009827144538876904,
+      "centered_operator_norm": 2.0003596293100756e-07,
+      "quadratic_one_particle_norm": 1.8242578322622352e-07,
+      "quartic_full_Fock_norm": 7.988513677449295e-09,
+      "higher_body_full_Fock_norm": 1.2211193043662574e-13,
+      "hermiticity_error": 0.0
+    },
+    "mixed_sum": {
+      "full_operator_norm": 2.80405366929916e-10,
+      "vacuum_scalar": 1.074405102522708e-15,
+      "centered_operator_norm": 2.80404292524814e-10,
+      "quadratic_one_particle_norm": 8.79354055948299e-11,
+      "quartic_full_Fock_norm": 1.7201864020141896e-15,
+      "higher_body_full_Fock_norm": 8.201573645745107e-17,
+      "hermiticity_error": 8.433539782458734e-27
+    },
+    "field2_sum": {
+      "full_operator_norm": 4.972180134845861e-18,
+      "vacuum_scalar": 0.0,
+      "centered_operator_norm": 4.972180134845861e-18,
+      "quadratic_one_particle_norm": 1.0132640690149364e-18,
+      "quartic_full_Fock_norm": 1.4567222439801195e-18,
+      "higher_body_full_Fock_norm": 5.7777898331617076e-34,
+      "hermiticity_error": 0.0
+    }
+  },
+  "ring": {
+    "K2": {
+      "full_operator_norm": 0.03676788949085437,
+      "vacuum_scalar": -0.03676753736088427,
+      "centered_operator_norm": 3.5212997009833953e-07,
+      "quadratic_one_particle_norm": 3.432452719822955e-07,
+      "quartic_full_Fock_norm": 1.3726878659209977e-06,
+      "higher_body_full_Fock_norm": 1.3667888295639804e-06,
+      "hermiticity_error": 0.0
+    },
+    "K4": {
+      "full_operator_norm": 0.0129518393094365,
+      "vacuum_scalar": -0.012951649120528949,
+      "centered_operator_norm": 1.9018890755399554e-07,
+      "quadratic_one_particle_norm": 1.850445930432091e-07,
+      "quartic_full_Fock_norm": 7.406508245975411e-07,
+      "higher_body_full_Fock_norm": 7.381538622908565e-07,
+      "hermiticity_error": 8.531081934166332e-27
+    },
+    "connected": {
+      "full_operator_norm": 0.001789141085975719,
+      "vacuum_scalar": 0.001789067687784797,
+      "centered_operator_norm": 7.339819092188692e-08,
+      "quadratic_one_particle_norm": 7.15757641810409e-08,
+      "quartic_full_Fock_norm": 2.849008986544409e-07,
+      "higher_body_full_Fock_norm": 2.83226572252823e-07,
+      "hermiticity_error": 0.0
+    },
+    "port_edge_sum": {
+      "full_operator_norm": 0.014740980435893142,
+      "vacuum_scalar": -0.014740716808315357,
+      "centered_operator_norm": 2.6362757778471264e-07,
+      "quadratic_one_particle_norm": 2.5658694266317753e-07,
+      "quartic_full_Fock_norm": 1.0251420974734775e-06,
+      "higher_body_full_Fock_norm": 1.0209627326046858e-06,
+      "hermiticity_error": 0.0
+    },
+    "mixed_sum": {
+      "full_operator_norm": 3.945087490172244e-10,
+      "vacuum_scalar": 1.6116076537840622e-15,
+      "centered_operator_norm": 3.945071374095706e-10,
+      "quadratic_one_particle_norm": 7.381486533438369e-11,
+      "quartic_full_Fock_norm": 7.638330469822302e-15,
+      "higher_body_full_Fock_norm": 8.450841330722257e-15,
+      "hermiticity_error": 8.53108197654205e-27
+    },
+    "field2_sum": {
+      "full_operator_norm": 4.972180134845861e-18,
+      "vacuum_scalar": 0.0,
+      "centered_operator_norm": 4.972180134845861e-18,
+      "quadratic_one_particle_norm": 1.0132640690149364e-18,
+      "quartic_full_Fock_norm": 1.4567222439801195e-18,
+      "higher_body_full_Fock_norm": 5.7777898331617076e-34,
+      "hermiticity_error": 0.0
+    }
+  },
+  "matrix_archive": "connected_fourth_matrices.npz",
+  "physical_trials": [
+    {
+      "lam": 0.1,
+      "ring_K4_centered_norm": 1.9018890755399558e-11,
+      "ring_connected_centered_norm": 7.339819092188694e-12,
+      "open_connected_centered_norm": 2.7778519216461152e-12
+    },
+    {
+      "lam": 0.05,
+      "ring_K4_centered_norm": 1.1886806722124723e-12,
+      "ring_connected_centered_norm": 4.587386932617934e-13,
+      "open_connected_centered_norm": 1.736157451028822e-13
+    }
+  ],
+  "source_sha256": {
+    "contrib/unbounded_d9_ir_20261128/matching/d_team_point.json": "30cbf84daa21da763166b747a0c038834aaab6fb9a09af55a635f34d296bb42c",
+    "contrib/unbounded_d9_ir_20261128/channels/connected_fourth.py": "2a343f16d72a87b00b6aaf7ee9d643bbbdc5f800d89d39c90ae446cc98fb4d37",
+    "contrib/markerless_uniform_matching_20261118/cluster.py": "410ba1bd0545f0366da00c03d94fc65f26c19a926ade7b816da8a6cf3e55acfe",
+    "contrib/markerless_all_n_20261118/model.py": "5b429122bc8031c722caa109a3d6b623acab828b0148ec3336451455a6d36fe6"
+  },
+  "runtime_seconds": 0.3029777919873595
+}
