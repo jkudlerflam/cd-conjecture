@@ -1,0 +1,15 @@
+{
+  "scope": "Finite near-collinear opposite-swap shape/rational mass and scale screen",
+  "seed": null,
+  "Den": 120,
+  "gap_count": 2061,
+  "maximum_integer": 48,
+  "chord_floor": 0.015,
+  "counts": {
+    "shapes": 3942000,
+    "vieta_candidates": 8578,
+    "six_changes": 0
+  },
+  "best": {},
+  "runtime_seconds": 12.208899784833193
+}

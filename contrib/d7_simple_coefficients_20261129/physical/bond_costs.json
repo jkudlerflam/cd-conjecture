@@ -1,0 +1,319 @@
+{
+  "scale": "walk=1, K=0",
+  "g": "1/32",
+  "lambda": "1/128",
+  "members": {
+    "n2_one_rail": {
+      "U": "1/3623878656",
+      "selection": {
+        "sigma_lower": 0.100917427747,
+        "gamma_lower": 0.025229356936,
+        "epsilon_upper": 5.540423422326973e-10,
+        "defect_margin_lower_exact": "23802945231769384875650287/301989888000000000000000000",
+        "defect_margin_lower": 0.078820338619,
+        "compatible_length_multiple": 3
+      },
+      "literal_basis": {
+        "weak_real_hermitian_ratio": 8.0,
+        "weak_complex_modulus_ratio": 1.0077822185373189,
+        "minimal_range": {
+          "offdiagonal_directed": 20,
+          "onsite_projectors": 4,
+          "total_matrix_units": 24,
+          "offdiagonal_real_quadratures": 11,
+          "total_real_terms": 15,
+          "real_spread": 28991029248.0,
+          "complex_modulus_spread": 3623878656.0
+        },
+        "symmetric_split_L0_reference": {
+          "nonzero_diagonals": 40,
+          "directed_matrix_units": 60,
+          "real_terms": 51,
+          "real_spread": 28991029248.0,
+          "complex_modulus_spread": 7247757312.0
+        },
+        "symmetric_split_traceless": {
+          "nonzero_diagonals": 49,
+          "directed_matrix_units": 69,
+          "real_terms": 60,
+          "real_spread": 28991029248.0,
+          "complex_modulus_spread": 3595894618.2436595
+        }
+      },
+      "theta_over_pi": "1/8",
+      "charge_twisted_basis": {
+        "weak_real_hermitian_ratio": 1.6162440712835375,
+        "weak_complex_modulus_ratio": 1.0077822185373186,
+        "minimal_range": {
+          "offdiagonal_directed": 20,
+          "onsite_projectors": 4,
+          "total_matrix_units": 24,
+          "offdiagonal_real_quadratures": 16,
+          "total_real_terms": 20,
+          "real_spread": 5857072392.810954,
+          "complex_modulus_spread": 3623878656.0
+        },
+        "symmetric_split_L0_reference": {
+          "nonzero_diagonals": 40,
+          "directed_matrix_units": 60,
+          "real_terms": 56,
+          "real_spread": 7247757312.0,
+          "complex_modulus_spread": 7247757312.0
+        },
+        "symmetric_split_traceless": {
+          "nonzero_diagonals": 49,
+          "directed_matrix_units": 69,
+          "real_terms": 65,
+          "real_spread": 5857072392.810954,
+          "complex_modulus_spread": 3595894618.24366
+        }
+      }
+    },
+    "n3_no_fields": {
+      "U": "1/3858759680",
+      "selection": {
+        "sigma_lower": 0.040491678368,
+        "gamma_lower": 0.008098335673,
+        "epsilon_upper": 1.2957531472911007e-09,
+        "defect_margin_lower_exact": "617219850800641522714713/33554432000000000000000000",
+        "defect_margin_lower": 0.018394584977,
+        "compatible_length_multiple": 4
+      },
+      "literal_basis": {
+        "weak_real_hermitian_ratio": 4999.999999999999,
+        "weak_complex_modulus_ratio": 1.6666665740740814,
+        "minimal_range": {
+          "offdiagonal_directed": 22,
+          "onsite_projectors": 3,
+          "total_matrix_units": 25,
+          "offdiagonal_real_quadratures": 12,
+          "total_real_terms": 15,
+          "real_spread": 4099932159999.9995,
+          "complex_modulus_spread": 1366643977.4086697
+        },
+        "symmetric_split_L0_reference": {
+          "nonzero_diagonals": 33,
+          "directed_matrix_units": 55,
+          "real_terms": 45,
+          "real_spread": 4099932159999.9995,
+          "complex_modulus_spread": 1366643977.4086697
+        },
+        "symmetric_split_traceless": {
+          "nonzero_diagonals": 49,
+          "directed_matrix_units": 71,
+          "real_terms": 61,
+          "real_spread": 3858759679999.9995,
+          "complex_modulus_spread": 1286253155.2081597
+        }
+      },
+      "theta_over_pi": "1/8",
+      "charge_twisted_basis": {
+        "weak_real_hermitian_ratio": 1.6672224074691562,
+        "weak_complex_modulus_ratio": 1.6666665740740814,
+        "minimal_range": {
+          "offdiagonal_directed": 22,
+          "onsite_projectors": 3,
+          "total_matrix_units": 25,
+          "offdiagonal_real_quadratures": 18,
+          "total_real_terms": 21,
+          "real_spread": 1933371012.164594,
+          "complex_modulus_spread": 1366643977.4086697
+        },
+        "symmetric_split_L0_reference": {
+          "nonzero_diagonals": 33,
+          "directed_matrix_units": 55,
+          "real_terms": 51,
+          "real_spread": 1933371012.164594,
+          "complex_modulus_spread": 1366643977.4086697
+        },
+        "symmetric_split_traceless": {
+          "nonzero_diagonals": 49,
+          "directed_matrix_units": 71,
+          "real_terms": 67,
+          "real_spread": 1819643305.5666766,
+          "complex_modulus_spread": 1286253155.2081597
+        }
+      }
+    },
+    "n3_imaginary_swaps_one_field": {
+      "U": "1/3858759680",
+      "selection": {
+        "sigma_lower": 0.040491678368,
+        "gamma_lower": 0.008098335673,
+        "epsilon_upper": 1.295921865148821e-09,
+        "defect_margin_lower_exact": "42588169703291140067315197/2315255808000000000000000000",
+        "defect_margin_lower": 0.018394584976,
+        "compatible_length_multiple": 4
+      },
+      "literal_basis": {
+        "weak_real_hermitian_ratio": 7680.0,
+        "weak_complex_modulus_ratio": 7680.0,
+        "minimal_range": {
+          "offdiagonal_directed": 22,
+          "onsite_projectors": 4,
+          "total_matrix_units": 26,
+          "offdiagonal_real_quadratures": 11,
+          "total_real_terms": 15,
+          "real_spread": 6297495797760.0,
+          "complex_modulus_spread": 6297495797760.0
+        },
+        "symmetric_split_L0_reference": {
+          "nonzero_diagonals": 40,
+          "directed_matrix_units": 62,
+          "real_terms": 51,
+          "real_spread": 12594991595520.0,
+          "complex_modulus_spread": 12594991595520.0
+        },
+        "symmetric_split_traceless": {
+          "nonzero_diagonals": 49,
+          "directed_matrix_units": 71,
+          "real_terms": 60,
+          "real_spread": 1286253226.6666665,
+          "complex_modulus_spread": 1286253226.6666665
+        }
+      }
+    },
+    "n3_collinear_swaps": {
+      "U": "1/418239217664",
+      "selection": {
+        "sigma_lower": 0.040491678368,
+        "gamma_lower": 0.008098335673,
+        "epsilon_upper": 5.322143876315956e-10,
+        "defect_margin_lower_exact": "1538667685402772748107845537/83647843532800000000000000000",
+        "defect_margin_lower": 0.018394588795,
+        "compatible_length_multiple": 4
+      },
+      "literal_basis": {
+        "weak_real_hermitian_ratio": 2.0851063829787235,
+        "weak_complex_modulus_ratio": 2.9487857257992194,
+        "minimal_range": {
+          "offdiagonal_directed": 22,
+          "onsite_projectors": 5,
+          "total_matrix_units": 27,
+          "offdiagonal_real_quadratures": 13,
+          "total_real_terms": 18,
+          "real_spread": 10217033686.0394,
+          "complex_modulus_spread": 10217033686.0394
+        },
+        "symmetric_split_L0_reference": {
+          "nonzero_diagonals": 45,
+          "directed_matrix_units": 67,
+          "real_terms": 58,
+          "real_spread": 25956788283.451454,
+          "complex_modulus_spread": 25956788283.451454
+        },
+        "symmetric_split_traceless": {
+          "nonzero_diagonals": 49,
+          "directed_matrix_units": 71,
+          "real_terms": 62,
+          "real_spread": 6970653627.733333,
+          "complex_modulus_spread": 4928996449.472847
+        }
+      },
+      "theta_over_pi": "-1/8",
+      "charge_twisted_basis": {
+        "weak_real_hermitian_ratio": 2.9487857257992194,
+        "weak_complex_modulus_ratio": 2.9487857257992194,
+        "minimal_range": {
+          "offdiagonal_directed": 22,
+          "onsite_projectors": 5,
+          "total_matrix_units": 27,
+          "offdiagonal_real_quadratures": 16,
+          "total_real_terms": 21,
+          "real_spread": 10217033686.0394,
+          "complex_modulus_spread": 10217033686.0394
+        },
+        "symmetric_split_L0_reference": {
+          "nonzero_diagonals": 45,
+          "directed_matrix_units": 67,
+          "real_terms": 61,
+          "real_spread": 25956788283.451454,
+          "complex_modulus_spread": 25956788283.451454
+        },
+        "symmetric_split_traceless": {
+          "nonzero_diagonals": 49,
+          "directed_matrix_units": 71,
+          "real_terms": 65,
+          "real_spread": 4928996449.472848,
+          "complex_modulus_spread": 4928996449.472848
+        }
+      }
+    },
+    "n3_small_integers": {
+      "U": "1/278401122304",
+      "selection": {
+        "sigma_lower": 0.040491678368,
+        "gamma_lower": 0.008098335673,
+        "epsilon_upper": 2.1178967210122133e-10,
+        "defect_margin_lower_exact": "512107461097616286099616497/27840112230400000000000000000",
+        "defect_margin_lower": 0.018394590397,
+        "compatible_length_multiple": 4
+      },
+      "literal_basis": {
+        "weak_real_hermitian_ratio": 2.833333333333333,
+        "weak_complex_modulus_ratio": 3.3302068671146805,
+        "minimal_range": {
+          "offdiagonal_directed": 22,
+          "onsite_projectors": 5,
+          "total_matrix_units": 27,
+          "offdiagonal_real_quadratures": 13,
+          "total_real_terms": 18,
+          "real_spread": 27690434207.655914,
+          "complex_modulus_spread": 27690434207.655914
+        },
+        "symmetric_split_L0_reference": {
+          "nonzero_diagonals": 45,
+          "directed_matrix_units": 67,
+          "real_terms": 58,
+          "real_spread": 94938631569.10599,
+          "complex_modulus_spread": 94938631569.10599
+        },
+        "symmetric_split_traceless": {
+          "nonzero_diagonals": 49,
+          "directed_matrix_units": 71,
+          "real_terms": 62,
+          "real_spread": 19885794450.285713,
+          "complex_modulus_spread": 11030654083.668058
+        }
+      }
+    },
+    "n3_balanced": {
+      "U": "1/20132659200",
+      "selection": {
+        "sigma_lower": 0.040491678368,
+        "gamma_lower": 0.008098335673,
+        "epsilon_upper": 1.5564305522643245e-10,
+        "defect_margin_lower_exact": "192572653128764783535317659/10468982784000000000000000000",
+        "defect_margin_lower": 0.018394590678,
+        "compatible_length_multiple": 4
+      },
+      "literal_basis": {
+        "weak_real_hermitian_ratio": 1.648529411764706,
+        "weak_complex_modulus_ratio": 2.2012082756887734,
+        "minimal_range": {
+          "offdiagonal_directed": 22,
+          "onsite_projectors": 5,
+          "total_matrix_units": 27,
+          "offdiagonal_real_quadratures": 13,
+          "total_real_terms": 18,
+          "real_spread": 29113404235.294117,
+          "complex_modulus_spread": 29113404235.294117
+        },
+        "symmetric_split_L0_reference": {
+          "nonzero_diagonals": 45,
+          "directed_matrix_units": 67,
+          "real_terms": 58,
+          "real_spread": 137382113935.94305,
+          "complex_modulus_spread": 137382113935.94305
+        },
+        "symmetric_split_traceless": {
+          "nonzero_diagonals": 49,
+          "directed_matrix_units": 71,
+          "real_terms": 62,
+          "real_spread": 384669919020.6406,
+          "complex_modulus_spread": 384669919020.6406
+        }
+      }
+    }
+  }
+}

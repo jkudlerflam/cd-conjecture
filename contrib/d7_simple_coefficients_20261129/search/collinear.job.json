@@ -1,0 +1,13 @@
+{
+  "files": [
+    "contrib/d7_simple_coefficients_20261129/search/sparse_band.py",
+    "contrib/d7_simple_coefficients_20261129/search/collinear.py"
+  ],
+  "command": [
+    "python", "contrib/d7_simple_coefficients_20261129/search/collinear.py",
+    "--den", "120", "--integer", "48", "--chord", "0.015",
+    "--output", "../results/collinear_n3.json"
+  ],
+  "seed": null,
+  "resources": {"cpus-per-task": 1, "mem": "2G", "time": "00:05:00", "qos": "short"}
+}

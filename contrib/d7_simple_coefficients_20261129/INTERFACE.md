@@ -1,39 +1,43 @@
-# Seven-state coefficient simplification
+# Interface for the other seven-state teams
 
-November 29, 2026, first exchange. Unit unbiased walks for W and B, the original
-signed A walk, conversion `AR1 ↔ BR0`, and the antisymmetric two-channel WW
-port. Seven physical letters. All energies below are in units of the walk.
+The tied six-root seed uses the original signed uniform walks, antisymmetric
+port and AR1/BR0 conversion. Set $K=0,\nu=1,\Delta=4/27$ and
+$U=\lambda^2g^2/24929$. In order
+`(uL,uR,Re kL,Im kL,Re kR,Im kR)` its physical tuple is
+$(-47,84,-60,60,98,-98)U$. The weak real spread is 2.08511. The
+minimum slope is $>2.86569\,10^{-5}\tau$ and minimum pair chord
+$>.04634713$. Here $\tau=((5-\sqrt5)/20)^2\lambda^2g^2$.
+Independent field and quadrature changes $\le3.7\,10^{-8}\tau$
+and simultaneous $|\delta\Delta|\le6.3\,10^{-9}$ preserve all six
+simple roots and pair chord $>.015$. [Certificate](audit/roots.json)
 
-* **Three-flavour candidate, numerical check.** Set the head cost
-  `nu=1`, active increment `Delta=1/16`, and illegal-pair penalty `K=0`.
-  Write `U=lambda^2 g^2/230`. Both data fields vanish. In the upper-band
-  diagonal convention of the original seed, use
-  `kL=(1/1000+3i) U`, `kR=-5i U`.
-  The reported minimum slope is 0.0001527385 in units of
-  `tau=w^2 lambda^2 g^2`, where `w=(5-sqrt(5))/20`.
-  The minimum chord of the 21 unordered momentum-pair products is about
-  0.05061. Among weak transition amplitudes the modulus spread is about
-  5/3 and the real-quadrature spread is 5000. The full microscopic bond
-  contains the much smaller factor `lambda^2 g^2`. An independent literal
-  reconstruction and perturbation certificate are in progress.
-* **Two-flavour calibration, numerical check.** Set `nu=Delta=1/2`,
-  `K=0`, `U=lambda^2 g^2/216`, one R1 field equal to U and just the
-  LL swap `U(1+i/8)`. Minimum pair chord 0.24179 and minimum absolute
-  slope 0.00013162 in units `tau=lambda^2 g^2/16`. Only three nonzero
-  real weak quadratures, weak spread 8. Independent checks in progress.
-* **Search method.** For three flavours start with two purely imaginary
-  swaps and zero fields. Choose their ratio to cancel the imaginary second
-  determinant harmonic, then their squared common scale to cancel the
-  real first harmonic. At the resulting six-root point the pair sums
-  collide. A small real component on an existing swap lifts these
-  collisions. The reproducible search is in [sparse_band.py](search/sparse_band.py).
-* **Filter for larger cells.** For a leading hopping T with nonzero
-  determinant and onsite M, all `2n` roots of
-  `det(T z^2+M z+T^t)` on the unit circle require
-  `|tr(T^{-1} M)| <= 2n`. Each successive normalized coefficient is
-  bounded in magnitude by its corresponding binomial coefficient. This
-  gives quick necessary tests for a proposed schedule before root finding.
+* **Fewer terms.** Three flavours at $\nu=1,\Delta=1/16$ with no data
+  fields, $\kappa_L=(1/1000+3i)\lambda^2g^2/230$ and
+  $\kappa_R=-5i\lambda^2g^2/230$. Minimum slope $>.000152738\tau$,
+  minimum pair chord $>.05061181$. The original real-basis weak spread
+  is 5000. A uniform onsite rephasing preserves both swaps. A winding
+  charge rephasing moves the small component into correlated phases
+  on the oriented walks and ports. [Phase audit](physical/README.md)
+* **Small integers or smallest audited spread.** Three flavours at
+  $\Delta=6/31$ with $(-12,19,-14,21,21,-34)P/16594$, $P=\lambda^2g^2$.
+  A distinct $\Delta=1/4$ tuple has all six real coefficients within
+  1.64853. The two-flavour calibration removes one entire swap and one
+  field. [Literal inputs and units](finite_inputs.json)
+* **Nonzero conversion.** At order $\lambda^2$ with conversion retained
+  exactly, the tied quadratic root counts are 0, 4, 6 and 6 at
+  $g=1/32,1/128,1/512,1/2048$. All four three-flavour seeds studied
+  lose all six at $1/32$ and recover them at $1/2048$. At the latter
+  point the tied local nonquadratic norm is 0.07076 times its
+  smallest leading slope. The finite-ring sector bound still holds
+  at $1/32$. [Full data](data/finite_conversion.json)
+* **Larger-cell screen.** Eight unit roots require
+  $|\mathrm{tr}(T^{-1}M)|\le8$ and $|a_6|\le28$ in the monic Bloch
+  determinant. With zero fields, $\kappa_L=x+3iy,\kappa_R=-5iy$,
+  $\Delta=1/16$, the first inequality forces $\Re a_6>2184.9$.
+  Allowing independent scales on the real and imaginary controls,
+  the tied, small-integer and balanced three-flavour tuples also fail
+  the eight-root bound at their own masses. [Proof](constraints/README.md)
 
-The first coefficients refer to finite leading symbols. The chosen
-seven-state physical sectors and their interacting infrared spectra have
-different verification requirements.
+The search starts with determinant harmonic cancellation and continues
+away from resonant centers to rational physical controls. The two IAS
+screens have finite domains. [Algorithm](search/README.md)

@@ -1,0 +1,225 @@
+{
+  "ias_output_sha256": "2c2d7031b6c7bc23f1a11dde6bec68ad4099094ebb59c9585028bf4ab3bd1ecc",
+  "cases": {
+    "single_rail_n2": {
+      "leading_hopping_max_error": 6.938893903907228e-18,
+      "leading_angle_max_error": 1.1812772982011666e-13,
+      "leading_slope_max_error": 3.5171518475429764e-16,
+      "IAS_leading_full_Fock_lift_residual": 2.7755575615628914e-17,
+      "physical_charge_sector_dimensions": [
+        54,
+        135
+      ],
+      "finite": [
+        {
+          "g": "1/32",
+          "independent_ordinary_polynomial_root_count": 4,
+          "max_momentum_difference": 1.6964207816272392e-13,
+          "max_schur_residual": 1.6653345369377348e-16,
+          "relative_off_degree_Fourier_residual": 2.264276599180119e-15,
+          "IAS_full_Fock_nonquadratic_norm_over_slow_slope": 0.6075923509507898
+        },
+        {
+          "g": "1/128",
+          "independent_ordinary_polynomial_root_count": 4,
+          "max_momentum_difference": 9.814371537686384e-14,
+          "max_schur_residual": 1.3877787807814457e-16,
+          "relative_off_degree_Fourier_residual": 1.2071528228563793e-15,
+          "IAS_full_Fock_nonquadratic_norm_over_slow_slope": 0.03789934353029433
+        },
+        {
+          "g": "1/512",
+          "independent_ordinary_polynomial_root_count": 4,
+          "max_momentum_difference": 1.9095836023552692e-14,
+          "max_schur_residual": 1.6653345369377348e-16,
+          "relative_off_degree_Fourier_residual": 1.2494848527291267e-15,
+          "IAS_full_Fock_nonquadratic_norm_over_slow_slope": 0.002368415803432143
+        },
+        {
+          "g": "1/2048",
+          "independent_ordinary_polynomial_root_count": 4,
+          "max_momentum_difference": 1.1146639167236572e-13,
+          "max_schur_residual": 1.1102230246251565e-16,
+          "relative_off_degree_Fourier_residual": 1.5608553033367652e-15,
+          "IAS_full_Fock_nonquadratic_norm_over_slow_slope": 0.00014802484265157804
+        }
+      ]
+    },
+    "field_free_n3": {
+      "leading_hopping_max_error": 2.042810365310288e-14,
+      "leading_angle_max_error": 2.3734347820436597e-12,
+      "leading_slope_max_error": 3.047692306856753e-15,
+      "IAS_leading_full_Fock_lift_residual": 1.7763568394002505e-15,
+      "physical_charge_sector_dimensions": [
+        128,
+        448
+      ],
+      "finite": [
+        {
+          "g": "1/32",
+          "independent_ordinary_polynomial_root_count": 0,
+          "max_momentum_difference": 0.0,
+          "max_schur_residual": 4.107825191113079e-15,
+          "relative_off_degree_Fourier_residual": 6.331381566740004e-15,
+          "IAS_full_Fock_nonquadratic_norm_over_slow_slope": 4263.05774859974
+        },
+        {
+          "g": "1/128",
+          "independent_ordinary_polynomial_root_count": 0,
+          "max_momentum_difference": 0.0,
+          "max_schur_residual": 5.9396931817445875e-15,
+          "relative_off_degree_Fourier_residual": 8.54421744516308e-14,
+          "IAS_full_Fock_nonquadratic_norm_over_slow_slope": 243.0019434410803
+        },
+        {
+          "g": "1/512",
+          "independent_ordinary_polynomial_root_count": 2,
+          "max_momentum_difference": 3.270139714572906e-11,
+          "max_schur_residual": 5.257516740293473e-15,
+          "relative_off_degree_Fourier_residual": 5.262320077910054e-13,
+          "IAS_full_Fock_nonquadratic_norm_over_slow_slope": 15.103241493045932
+        },
+        {
+          "g": "1/2048",
+          "independent_ordinary_polynomial_root_count": 6,
+          "max_momentum_difference": 5.929678970062469e-11,
+          "max_schur_residual": 2.609024107869118e-15,
+          "relative_off_degree_Fourier_residual": 5.42355791826308e-13,
+          "IAS_full_Fock_nonquadratic_norm_over_slow_slope": 0.9436246036257763
+        }
+      ]
+    },
+    "tied_n3": {
+      "leading_hopping_max_error": 3.608224830031759e-16,
+      "leading_angle_max_error": 1.1395329124752607e-12,
+      "leading_slope_max_error": 1.8009614524520934e-16,
+      "IAS_leading_full_Fock_lift_residual": 2.220446049250313e-16,
+      "physical_charge_sector_dimensions": [
+        128,
+        448
+      ],
+      "finite": [
+        {
+          "g": "1/32",
+          "independent_ordinary_polynomial_root_count": 0,
+          "max_momentum_difference": 0.0,
+          "max_schur_residual": 9.159339953157541e-16,
+          "relative_off_degree_Fourier_residual": 1.028984602146474e-14,
+          "IAS_full_Fock_nonquadratic_norm_over_slow_slope": 295.1922276324246
+        },
+        {
+          "g": "1/128",
+          "independent_ordinary_polynomial_root_count": 4,
+          "max_momentum_difference": 1.1321166226707646e-11,
+          "max_schur_residual": 1.0269562977782698e-15,
+          "relative_off_degree_Fourier_residual": 1.66043047286842e-13,
+          "IAS_full_Fock_nonquadratic_norm_over_slow_slope": 18.135891996164585
+        },
+        {
+          "g": "1/512",
+          "independent_ordinary_polynomial_root_count": 6,
+          "max_momentum_difference": 1.3661072273407626e-11,
+          "max_schur_residual": 6.106226635438361e-16,
+          "relative_off_degree_Fourier_residual": 3.146703437296459e-13,
+          "IAS_full_Fock_nonquadratic_norm_over_slow_slope": 1.1322866065516803
+        },
+        {
+          "g": "1/2048",
+          "independent_ordinary_polynomial_root_count": 6,
+          "max_momentum_difference": 1.5514256546111937e-11,
+          "max_schur_residual": 9.159339953157541e-16,
+          "relative_off_degree_Fourier_residual": 3.0795358104030594e-13,
+          "IAS_full_Fock_nonquadratic_norm_over_slow_slope": 0.07076320389656597
+        }
+      ]
+    },
+    "compact_integer_n3": {
+      "leading_hopping_max_error": 4.163336342344337e-17,
+      "leading_angle_max_error": 1.7670309659933991e-12,
+      "leading_slope_max_error": 1.46543476138572e-16,
+      "IAS_leading_full_Fock_lift_residual": 1.1102230246251565e-16,
+      "physical_charge_sector_dimensions": [
+        128,
+        448
+      ],
+      "finite": [
+        {
+          "g": "1/32",
+          "independent_ordinary_polynomial_root_count": 0,
+          "max_momentum_difference": 0.0,
+          "max_schur_residual": 5.551115123125783e-16,
+          "relative_off_degree_Fourier_residual": 2.1809407905368063e-14,
+          "IAS_full_Fock_nonquadratic_norm_over_slow_slope": 68.96706871734952
+        },
+        {
+          "g": "1/128",
+          "independent_ordinary_polynomial_root_count": 6,
+          "max_momentum_difference": 3.749112131856691e-12,
+          "max_schur_residual": 2.914335439641036e-16,
+          "relative_off_degree_Fourier_residual": 3.2120601732026973e-13,
+          "IAS_full_Fock_nonquadratic_norm_over_slow_slope": 4.266260274285044
+        },
+        {
+          "g": "1/512",
+          "independent_ordinary_polynomial_root_count": 6,
+          "max_momentum_difference": 3.832267836401115e-12,
+          "max_schur_residual": 3.8219509569442797e-16,
+          "relative_off_degree_Fourier_residual": 1.8809289071328423e-13,
+          "IAS_full_Fock_nonquadratic_norm_over_slow_slope": 0.2664702543428046
+        },
+        {
+          "g": "1/2048",
+          "independent_ordinary_polynomial_root_count": 6,
+          "max_momentum_difference": 4.168221323652688e-12,
+          "max_schur_residual": 5.551115123125783e-16,
+          "relative_off_degree_Fourier_residual": 2.1047858217356335e-13,
+          "IAS_full_Fock_nonquadratic_norm_over_slow_slope": 0.01665372325789193
+        }
+      ]
+    },
+    "balanced_n3": {
+      "leading_hopping_max_error": 3.469446951953614e-17,
+      "leading_angle_max_error": 4.340083847864662e-12,
+      "leading_slope_max_error": 3.2201651555766736e-16,
+      "IAS_leading_full_Fock_lift_residual": 1.1102230246251565e-16,
+      "physical_charge_sector_dimensions": [
+        128,
+        448
+      ],
+      "finite": [
+        {
+          "g": "1/32",
+          "independent_ordinary_polynomial_root_count": 0,
+          "max_momentum_difference": 0.0,
+          "max_schur_residual": 7.216449660063518e-16,
+          "relative_off_degree_Fourier_residual": 3.437869881584896e-14,
+          "IAS_full_Fock_nonquadratic_norm_over_slow_slope": 62.139402681629186
+        },
+        {
+          "g": "1/128",
+          "independent_ordinary_polynomial_root_count": 6,
+          "max_momentum_difference": 1.9559909247846008e-12,
+          "max_schur_residual": 3.3306690738754696e-16,
+          "relative_off_degree_Fourier_residual": 2.624867155787037e-13,
+          "IAS_full_Fock_nonquadratic_norm_over_slow_slope": 3.8591789323859387
+        },
+        {
+          "g": "1/512",
+          "independent_ordinary_polynomial_root_count": 6,
+          "max_momentum_difference": 4.767297667740422e-13,
+          "max_schur_residual": 2.220446049250313e-16,
+          "relative_off_degree_Fourier_residual": 3.8436225844221546e-13,
+          "IAS_full_Fock_nonquadratic_norm_over_slow_slope": 0.24110338902050116
+        },
+        {
+          "g": "1/2048",
+          "independent_ordinary_polynomial_root_count": 6,
+          "max_momentum_difference": 2.1366020064306213e-11,
+          "max_schur_residual": 6.661338147750939e-16,
+          "relative_off_degree_Fourier_residual": 2.59947485592558e-13,
+          "IAS_full_Fock_nonquadratic_norm_over_slow_slope": 0.015068589701871752
+        }
+      ]
+    }
+  }
+}

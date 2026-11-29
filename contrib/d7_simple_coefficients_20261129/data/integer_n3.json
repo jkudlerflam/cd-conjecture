@@ -1,0 +1,79 @@
+{
+  "scope": "Strictly finite n=3 leading-symbol search on a subset of the control space",
+  "seed": null,
+  "order": [
+    "uL",
+    "uR",
+    "Re kL",
+    "Im kL",
+    "Re kR",
+    "Im kR"
+  ],
+  "gap_count": 146,
+  "minimum_gap": "1/16",
+  "maximum_gap": "1/2",
+  "amplitude_grid": [
+    0.03,
+    3,
+    701
+  ],
+  "max_Im_kL_integer": 120,
+  "weak_ratio_cap": 3.0,
+  "pair_chord_floor": 0.015,
+  "counts": {
+    "curve_centres": 82850,
+    "rounded_tuples": 9942000,
+    "six_alternating": 7197
+  },
+  "best": {
+    "small_integers": {
+      "Delta": "6/31",
+      "physical_lambda2g2_unit": "1/16594",
+      "integers": [
+        -12,
+        19,
+        -14,
+        21,
+        21,
+        -34
+      ],
+      "weak_quadrature_ratio": 2.8333333333333335,
+      "pair_chord": 0.05644837442254219,
+      "min_abs_slope_tau": 3.3151077937530055e-05,
+      "max_eigenvalue_residual_tau": 5.1300877380086935e-17
+    },
+    "most_ties": {
+      "Delta": "4/27",
+      "physical_lambda2g2_unit": "1/24929",
+      "integers": [
+        -47,
+        84,
+        -60,
+        60,
+        98,
+        -98
+      ],
+      "weak_quadrature_ratio": 2.0851063829787235,
+      "pair_chord": 0.04634713955172668,
+      "min_abs_slope_tau": 2.86569220797981e-05,
+      "max_eigenvalue_residual_tau": 1.3032426750230597e-16
+    },
+    "small_ratio": {
+      "Delta": "11/24",
+      "physical_lambda2g2_unit": "1/783585",
+      "integers": [
+        -162,
+        186,
+        -120,
+        119,
+        140,
+        -188
+      ],
+      "weak_quadrature_ratio": 1.5798319327731092,
+      "pair_chord": 0.036220554275093825,
+      "min_abs_slope_tau": 6.670205220212421e-07,
+      "max_eigenvalue_residual_tau": 7.514838396867268e-18
+    }
+  },
+  "runtime_seconds": 6.952169205993414
+}

@@ -1,0 +1,31 @@
+{
+  "n": 4,
+  "delta": "1/16",
+  "fields": [
+    "0",
+    "0"
+  ],
+  "swaps": [
+    "x+3iy",
+    "-5iy"
+  ],
+  "x_and_y": "arbitrary real in tau units",
+  "degree": 8,
+  "leading_nonzero": true,
+  "normalized_a7": {
+    "real_x": -31948.921872165316,
+    "imag_y": -8397.163545794365
+  },
+  "normalized_real_a6": {
+    "constant": 2240.149563529625,
+    "x_squared": -3641813.0583684375,
+    "y_squared": -60578378.58831073
+  },
+  "real_a6_enclosure_if_abs_a7_at_most_8": [
+    2184.9377200725808,
+    2240.149563529625
+  ],
+  "abs_a6_rational_floor": "21849/10",
+  "eight_unit_roots_require_abs_a6_at_most": 28,
+  "scope": "No eight unit roots in this two-real-parameter n=4 slice at the stated fixed mass."
+}

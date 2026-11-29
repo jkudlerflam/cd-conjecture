@@ -1,0 +1,109 @@
+{
+  "literal_parameters": {
+    "n": 2,
+    "nu": "1/2",
+    "Delta": "1/2",
+    "K": 0,
+    "U": "lambda^2 g^2 / 216",
+    "uL": 0,
+    "uR": "U",
+    "kappaL": "U(1+i/8)",
+    "kappaR": 0
+  },
+  "hopping_mass": "sqrt(2)+1/2",
+  "normalized_energy_unit_tau": "lambda^2 g^2 / 16",
+  "central_q_intervals": [
+    [
+      "342420502801/2147483648000",
+      "5478728044843/34359738368000"
+    ],
+    [
+      "525563672237/1073741824000",
+      "262781836119/536870912000"
+    ],
+    [
+      "17862926481969/6871947673600",
+      "2232865810251/858993459200"
+    ],
+    [
+      "17101469164621/4294967296000",
+      "136811753317391/34359738368000"
+    ]
+  ],
+  "central_k_cell_momenta": [
+    0.3162417360135473,
+    0.9103752481716882,
+    2.40708977911945,
+    2.649478543873955
+  ],
+  "central_v_intervals_tau_units_rounded_out_1e-12": [
+    [
+      -0.001325986916,
+      -0.001325986915
+    ],
+    [
+      0.000612930237,
+      0.000612930238
+    ],
+    [
+      -0.000131625631,
+      -0.00013162563
+    ],
+    [
+      0.000148810569,
+      0.00014881057
+    ]
+  ],
+  "central_pair_chord_lower_rounded_down": 0.241795829512,
+  "independent_box": {
+    "Delta_absolute_halfwidth": "1/1000000",
+    "six_normalized_weak_control_halfwidth": "1/1000000",
+    "weak_coordinates": [
+      "uL",
+      "uR",
+      "Re kappaL",
+      "Im kappaL",
+      "Re kappaR",
+      "Im kappaR"
+    ],
+    "brackets_q": [
+      [
+        "73/500",
+        "173/1000"
+      ],
+      [
+        "237/500",
+        "253/500"
+      ],
+      [
+        "501/200",
+        "27/10"
+      ],
+      [
+        "3781/1000",
+        "1051/250"
+      ]
+    ],
+    "endpoint_signs": [
+      [
+        1,
+        -1
+      ],
+      [
+        -1,
+        1
+      ],
+      [
+        1,
+        -1
+      ],
+      [
+        -1,
+        1
+      ]
+    ],
+    "minimum_endpoint_abs_det_lower_rounded_down": 1.2672571e-07,
+    "pair_chord_lower_rounded_down": 0.132499110879
+  },
+  "level": "Finite leading orthonormal-code symbol. Physical cell momentum, no interacting velocity estimate."
+}

@@ -1,0 +1,143 @@
+[
+  {
+    "n": 3,
+    "delta": "1/16",
+    "second_coefficient_cap": 15,
+    "families": {
+      "LL only": {
+        "floor_lower_bound": 135,
+        "excluded": true
+      },
+      "RR only": {
+        "floor_lower_bound": 135,
+        "excluded": true
+      },
+      "RR = LL": {
+        "floor_lower_bound": 135,
+        "excluded": true
+      },
+      "RR = -LL": {
+        "floor_lower_bound": 134,
+        "excluded": true
+      },
+      "real LL; imaginary 3 LL - 5 RR": {
+        "floor_lower_bound": -96968,
+        "excluded": false
+      }
+    }
+  },
+  {
+    "n": 3,
+    "delta": "1/4",
+    "second_coefficient_cap": 15,
+    "families": {
+      "LL only": {
+        "floor_lower_bound": 297,
+        "excluded": true
+      },
+      "RR only": {
+        "floor_lower_bound": 296,
+        "excluded": true
+      },
+      "RR = LL": {
+        "floor_lower_bound": 297,
+        "excluded": true
+      },
+      "RR = -LL": {
+        "floor_lower_bound": 293,
+        "excluded": true
+      },
+      "real LL; imaginary 3 LL - 5 RR": {
+        "floor_lower_bound": -183,
+        "excluded": false
+      }
+    }
+  },
+  {
+    "n": 3,
+    "delta": "2 - 2cos(pi/(n+2))",
+    "second_coefficient_cap": 15,
+    "families": {
+      "LL only": {
+        "floor_lower_bound": 585,
+        "excluded": true
+      },
+      "RR only": {
+        "floor_lower_bound": 584,
+        "excluded": true
+      },
+      "RR = LL": {
+        "floor_lower_bound": 584,
+        "excluded": true
+      },
+      "RR = -LL": {
+        "floor_lower_bound": 577,
+        "excluded": true
+      },
+      "real LL; imaginary 3 LL - 5 RR": {
+        "floor_lower_bound": 202,
+        "excluded": true
+      }
+    }
+  },
+  {
+    "n": 4,
+    "delta": "1/16",
+    "second_coefficient_cap": 28,
+    "families": {
+      "LL only": {
+        "floor_lower_bound": 2239,
+        "excluded": true
+      },
+      "RR only": {
+        "floor_lower_bound": 2238,
+        "excluded": true
+      },
+      "RR = LL": {
+        "floor_lower_bound": 2238,
+        "excluded": true
+      },
+      "RR = -LL": {
+        "floor_lower_bound": 2234,
+        "excluded": true
+      },
+      "real LL; imaginary 3 LL - 5 RR": {
+        "floor_lower_bound": 2184,
+        "excluded": true
+      }
+    }
+  },
+  {
+    "n": 4,
+    "delta": "4/27",
+    "second_coefficient_cap": 28,
+    "families": {
+      "tied_n3": {
+        "floor_lower_bound": 3881,
+        "excluded": true
+      }
+    }
+  },
+  {
+    "n": 4,
+    "delta": "6/31",
+    "second_coefficient_cap": 28,
+    "families": {
+      "compact_integer_n3": {
+        "floor_lower_bound": 5670,
+        "excluded": true
+      }
+    }
+  },
+  {
+    "n": 4,
+    "delta": "1/4",
+    "second_coefficient_cap": 28,
+    "families": {
+      "balanced_n3": {
+        "floor_lower_bound": 9033,
+        "excluded": true
+      }
+    }
+  }
+]

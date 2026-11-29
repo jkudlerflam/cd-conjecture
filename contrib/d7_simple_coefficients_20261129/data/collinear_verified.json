@@ -1,0 +1,34 @@
+{
+  "run": "uc29-e-collinear-20261129T1431Z",
+  "job": "17809537",
+  "accounting": {
+    "JobIDRaw": "17809537",
+    "JobName": "cd-uc29-e-collinear-20261129T1431Z",
+    "State": "COMPLETED",
+    "ExitCode": "0:0",
+    "Elapsed": "00:00:12",
+    "AllocCPUS": "1",
+    "ReqMem": "2G",
+    "Timelimit": "00:05:00",
+    "NodeList": "typhon-node30",
+    "Partition": "typhon",
+    "Account": "physics",
+    "QOS": "short",
+    "Submit": "2026-11-29T09:31:28",
+    "Start": "2026-11-29T09:31:29",
+    "End": "2026-11-29T09:31:41"
+  },
+  "snapshot_sha256": "c63145b6823f1f44816fb7e5c2ca573ce143dd870589f0caf0bcfce2e9ba2b13",
+  "source_sha256": {
+    "contrib/d7_simple_coefficients_20261129/search/collinear.job.json": "197ff889ed719191d8ff8e098dabbb091bfa228ba316a1310f2479f7628e8069",
+    "contrib/d7_simple_coefficients_20261129/search/collinear.py": "dff8e3762c1686e8948e2396da8b1525b8128bcbf20f3f679fbf0eb429a9b3aa",
+    "contrib/d7_simple_coefficients_20261129/search/sparse_band.py": "a2d87006e0d95e468ff1ab39d3884ac83de9292dbce1a053d954e08ec861b111"
+  },
+  "result": "collinear_n3.json",
+  "result_sha256": "57d752944f1f2a887a89068adb54926b19f7af9a152307b9348b358a94f9a972",
+  "search_counts": {
+    "shapes": 3942000,
+    "vieta_candidates": 8578,
+    "six_changes": 0
+  }
+}

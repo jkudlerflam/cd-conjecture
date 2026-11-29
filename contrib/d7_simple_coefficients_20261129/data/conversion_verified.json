@@ -1,0 +1,36 @@
+{
+  "run": "uc29-e-conversion-20261129T1430Z",
+  "job": "17809536",
+  "accounting": {
+    "JobIDRaw": "17809536",
+    "JobName": "cd-uc29-e-conversion-20261129T1430Z",
+    "State": "COMPLETED",
+    "ExitCode": "0:0",
+    "Elapsed": "00:00:02",
+    "AllocCPUS": "1",
+    "ReqMem": "2G",
+    "Timelimit": "00:05:00",
+    "NodeList": "typhon-node30",
+    "Partition": "typhon",
+    "Account": "physics",
+    "QOS": "short",
+    "Submit": "2026-11-29T09:30:26",
+    "Start": "2026-11-29T09:30:27",
+    "End": "2026-11-29T09:30:29"
+  },
+  "snapshot_sha256": "33c643165ba8cd26d04b0d65726a72e8ea092977691fd9b1d1baeac696998a9d",
+  "source_sha256": {
+    "contrib/d7_simple_coefficients_20261129/finite.job.json": "6855ae2a2b8edb11f465cae35d351ba09a6e7a923146f94060f27cc4f78bcf16",
+    "contrib/d7_simple_coefficients_20261129/finite_conversion.py": "9291539c4b8cd5f19dd3df1ce33e00bb89506ef2dc1649ac26266b48ae1c2f41",
+    "contrib/d7_simple_coefficients_20261129/finite_inputs.json": "860266a2e6fb9e58161eeff6f38d93f08b9f8372f6b2cf6e30d58963ea285dc8",
+    "contrib/unbounded_smaller_d_20261128/candidate_checks/bond7_background.py": "7f3ccb474a05f281c8ac08ed26ee8337b78f76696ec88c80d610a27f1025ee60",
+    "contrib/unbounded_smaller_d_20261128/candidate_checks/bond8.py": "dd504d0c1f26653387aa04bfeb829fcde6d0e05da89e0c951128e15e8815f831",
+    "contrib/unbounded_smaller_d_20261128/candidate_checks/full_fock7.py": "9159d2b3ef49763ea81ff7ecb76aa4d21ae03abea1eee29a0e50ce4094411438",
+    "contrib/unbounded_smaller_d_20261128/candidate_checks/full_fock8.py": "55179c829e471b45d1bd8537c254d17849f1eeb6f4c1617845145e356aae4bc0"
+  },
+  "result": "finite_conversion.json",
+  "result_sha256": "2c2d7031b6c7bc23f1a11dde6bec68ad4099094ebb59c9585028bf4ab3bd1ecc",
+  "max_literal_T_vs_independent": 2.042810365310288e-14,
+  "max_signed_slope_vs_independent": 3.047692306856753e-15,
+  "max_raw_resolvent_identity_residual": 3.122502256758253e-17
+}
