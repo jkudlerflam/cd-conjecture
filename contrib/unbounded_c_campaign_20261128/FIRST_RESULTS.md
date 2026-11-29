@@ -157,8 +157,8 @@ read as bulk-mode evidence. A three-cell comparison is in progress.
 A failed JSON serialization attempt is preserved separately and is not
 counted as a successful numerical run.
 
-For the original d=10 mobile model, the N10 reproduction and N12
-continuation both completed with exit `0:0` on one CPU. The coordinator
+For the original d=10 mobile model, the N10 reproduction and N12/N14
+continuations all completed with exit `0:0` on one CPU. The coordinator
 reran the artifact verifier, including source archive hashes, Slurm
 accounting, ground-vector checks, response residuals and tolerance changes.
 
@@ -166,11 +166,16 @@ accounting, ground-vector checks, response residuals and tolerance changes.
 |---:|---:|---:|---:|---:|---:|
 | 10 | 92,378 | 0.09059470494 | 0.10220945174 | 7.29e-13 | 0.60 s |
 | 12 | 1,352,078 | 0.09200601294 | 0.10268929842 | 7.37e-13 | 6.69 s |
+| 14 | 20,058,300 | 0.09300515165 | 0.10299015647 | 8.51e-13 | 245.88 s |
 
 N12 peak process memory was about 626 MB. N10 agrees with the saved
-reference to 2.4e-14. The efficient compact-basis implementation now
-justifies an N14 resource estimate and, if it fits, one further IAS
-continuation. These sizes probe the free vacancy bath. N12 and N14 do
+reference to 2.4e-14. The measured N14 continuation, job **17797368**,
+completed in 249 seconds of allocated wall time, using about 9.03 GB
+peak process memory within its one-CPU/24-GB/ten-minute cap. The solve
+took about twice the forecast time; no further exponential-basis escalation
+is planned. Temporary gateway failures delayed fetching, but final
+accounting, source provenance and both solver tolerances are verified.
+These sizes probe the free vacancy bath. N12 and N14 do
 not contain exact period-10 background harmonics and cannot be relabelled
 as target-defect or microscopic CFT measurements.
 
@@ -227,7 +232,7 @@ The five managers own disjoint contribution folders and synchronize Git
 under a common atomic lock. The coordinator owns shared top-level summaries.
 The first follow-ups have extended the seven-state seed to n=3 and supplied
 an independent control-family audit. Work continues on actual finite-g
-interactions and three-cell d=9 spectra, a measured N14 response continuation,
-and the remaining d10 uniform
-response/remainder questions. Successful finite seeds and pilot runs are
+interactions and three-cell d=9 spectra. The measured N14 response
+continuation is complete. Uniform d10 response bounds and control of
+higher-order remainders remain open. Successful finite seeds and pilot runs are
 kept distinct from a microscopic unbounded-c conclusion.

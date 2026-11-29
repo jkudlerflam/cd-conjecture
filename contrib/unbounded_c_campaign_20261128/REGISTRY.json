@@ -91,7 +91,7 @@
       "directory": "contrib/unbounded_d10_numerics_20261128/",
       "threadId": "01a22488-aa25-78d2-b776-ed6975d3a937",
       "hostId": "local",
-      "status": "N10/N12 and source theorems published; N14 submitted, final response not yet verified during gateway failures",
+      "status": "first assignment and measured N14 continuation completed; all three jobs verified; findings committed and pushed",
       "workers": [
         "/root/response_theory",
         "/root/response_compute",
@@ -102,7 +102,8 @@
       "launch_evidence": "contrib/unbounded_d10_numerics_20261128/PROGRESS.md",
       "published_checkpoints": [
         "5f773c53",
-        "da30e1f4"
+        "da30e1f4",
+        "2c6801d1"
       ]
     }
   ],

@@ -11,13 +11,13 @@ microscopic CFT matching remain open. A separate team independently checked
 the seed and showed that reflection positivity alone cannot exclude smaller
 alphabets. The d=9 team sharpened the finite Gaussian and actual L1-readout
 bounds. IAS reproduced the d=9 calibration and extended the original d=10
-vacancy response to N=12 (1,352,078 states), with residual below 8e-13.
+vacancy response through N=14 (20,058,300 states), with residual below 9e-13.
 The balanced-defect source calculation also gives a much smaller adverse
 second-order bound, with higher connected terms still unresolved. All
 five managers launched two researchers and a dedicated auditor; follow-ups
-have passed n=3 with independent LL/RR coefficients and target larger n,
-finite-coupling d=9 rings, and a
-measured N14 response continuation. No unbounded-c or minimal-d theorem
+have passed n=3 with independent LL/RR coefficients and completed the
+measured N14 continuation; further work targets larger n and the connected
+finite-coupling d=9 ring correction. No unbounded-c or minimal-d theorem
 is claimed (REPORT §9.221).
 
 ## 2026-11-28: five teams for fixed-d unbounded central charge

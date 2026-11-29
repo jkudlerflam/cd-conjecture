@@ -4521,8 +4521,10 @@ point lacks the intended leading crossings; a selector-compatible alternative
 has unresolvably small ordinary-precision gaps, motivating a separately
 labelled invariant-sector diagnostic. Original d=10 response jobs 17797316
 and 17797323 completed N=V=10 and 12 with verified source snapshots and
-relative response residuals about 7.3e-13. Their t*T_N values are
-0.09059470494 and 0.09200601294. These are free-bath response measurements,
+relative response residuals about 7.3e-13. The measured N14 continuation,
+job 17797368, completed 20,058,300 states with residual 8.51e-13 in
+245.88 solver seconds and about 9.03 GB peak memory. Their t*T_N values
+are 0.09059470494, 0.09200601294 and 0.09300515165. These are free-bath response measurements,
 not central charges or uniform thermodynamic bounds. A signed source
 certificate for the balanced (10,10)->(9,11) defect bounds the adverse
 static second coefficient by 0.0107*T_N and the specified clock-retaining
