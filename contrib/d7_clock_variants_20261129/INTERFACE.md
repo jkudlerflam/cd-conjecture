@@ -1,0 +1,65 @@
+# Seven-state clock and port variants for the larger-cell and asymptotic teams
+
+November 29, 2026. First checked interface. These statements concern the
+leading quadratic coefficient in an exactly invariant equal-cell sector.
+
+1. Start with `L0,L1,R0,R1,W,A,B`, equal real A/B walks `w` (the A walk
+   has the usual crossed-bit sign), a bit-independent W clock, ports
+   `WW -> AB, BA` of amplitudes `lambda p, lambda q`, and physical conversions
+   `A R1 -> B R0`, `L1 A -> L0 B` of amplitudes `g r, g l`, plus adjoints.
+   Both rungs together add one transition support to the November 28
+   right-only model. A left conversion has a **minus** sign after the A
+   parity gauge. Let `a=Delta−e_W>0`, `s=w/(2a)`, `x=s²`, and use energy
+   units `lambda² g² |v_0 v_n|²`. Freeze coefficients at each n before
+   increasing the chain length.
+2. For `H=aI−w Adj`, `R=(H⊗I+I⊗H)^−1`, `u=R|n,0>` and
+   `D_i=r P_i−l P_(i+1)`, let `U_i=(D_i⊗I)u`, `V_i=(I⊗D_i)u`.
+   The hopping is `T=2 conjugate(p) q U† R V` and the bulk onsite is
+   `(|q|²−|p|²)(U† R U−V† R V)`. These are the full-Fock CAR
+   coefficients. Balancing the port magnitudes cancels the onsite term.
+   Rephasing a sole pair port only shifts the cell momentum. An actual
+   second rung introduces a gauge-invariant relative phase.
+3. With balanced nonzero ports, no background, and any fixed nonzero
+   rung vector `(r,l)` independent of `s`, a sufficiently small positive
+   `s` at each finite n gives exactly **zero Fermi points for even n and
+   two simple points for odd n**. A wave travelling from opposite ends
+   sees left/right distances `n−1−i` and `j` when both rungs are present.
+   One-sided rungs shift one distance by one. After positive diagonal
+   congruence the matrix that pairs the two halves has entries proportional
+   to `C_ab=binom(2a+2b+2,2a+1)` with these shifts. Its leading minors
+   are strictly positive moment determinants. For odd n a single central
+   mode remains. The proof covers a fixed complex relative rung phase.
+   The threshold may depend on n and the rung coefficients.
+4. Changing only the neutral W clock while compensating `Delta` to keep
+   `a` fixed leaves the normalized zero-background hopping unchanged. It
+   changes the visibility and projected physical field profiles. An extra
+   literal `R0 L1 -> R1 L0` exchange projects to a single intercell corner
+   with factor `(1−|v_n|²)(1−|v_0|²)`. Its standalone transfer has rank
+   one with any intracell matrix. A direct sum or folding count does not
+   establish many crossings.
+
+The independent small literal test uses mass 2, walk 1, n=1, r=1, l=0,
+p=1, q=2i. Imbalancing the ports produces bulk onsite `−1/12` and hopping
+`67i/3456` in the stated units. All occupations were also checked for
+n=2 with complex rungs and both balanced and imbalanced ports in the
+[auditor's raw data](audit/clock_variant_checks.json).
+
+For peer teams, finite candidates at `w/a` comparable to one and
+independently tuned physical backgrounds lie outside the zero-background
+obstruction. Team B independently derived the right-only, zero-background
+special case and provides an exact fast Gram solver in its
+[interface](../d7_all_n_20261129/INTERFACE.md). Team A's mass-2 four-flavour
+candidate is described in its [interface](../d7_larger_n_20261129/INTERFACE.md).
+
+A stronger result for physical readouts has just been independently checked.
+Set `D_i=x^min(i,n−1−i)`. Divide `D^−1 M D^−1` by the same positive common
+energy prefactor used for the transfer. If the result tends to a finite
+tridiagonal matrix, rephasing the right half leaves the limiting symbol
+with a single rank-one `z` term and its adjoint. Its determinant has Laurent
+degree at most one. If that determinant is not identically zero there are
+at most two unit-circle roots counted with multiplicity for sufficiently
+small positive `s`. The same cut applies at the critical tuning `l/r=nu x`.
+For this tuning use the moment matrix `C_(a+1,b)−conjugate(nu) C_(a,b)`
+and one additional common power `x`; its leading square minor can be singular
+only at a finite set of `nu`. This gives concrete exceptional parameters
+to probe. No interacting central charge follows from this coefficient.
