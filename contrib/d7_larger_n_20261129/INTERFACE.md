@@ -109,3 +109,30 @@ zeros remain, with root chord >.7327167, minimum pair-product chord
 >1.5350318e−9. There are ten Hermitian transition supports. The three
 remaining literal weak magnitudes have ratio 1.78817. The four nonzero
 real weak quadratures have ratio 6.78204e6. [Literal input](audit/input_n5_one_swap.json) · [Independent exact certificate](audit/certificate_n5_one_swap.json)
+
+The [shorter five-flavour deletion](audit/input_n5_one_swap_short.json)
+has mass 1.87853, μ=.379245201, η=.298914441,
+κL=.654798026+10⁻⁷ i and κR=0. The ten transition supports give eight
+certified roots with pair chord >.0068452910 and minimum normalized
+slope magnitude >8.7298644e−10. The three weak magnitudes have spread
+1.78819. [Independent certificate](audit/certificate_n5_one_swap_short.json)
+
+A second certified five-pair n=6 branch has mass near 2.5665254482
+and one imaginary RR amplitude of 1.5e−19. Its ten crossings are
+all in the second-lowest band, with 55-product margin >.00088026056668
+and minimum normalized physical slope >4.34825835e−21. The two
+nonreal Cayley roots remain outside the physical momentum line.
+[Exact input](audit/input_n6_high_mass.json) · [Certificate](audit/certificate_n6_high_mass.json)
+
+## Closing n=6 coefficients for microscopic follow-up
+
+At the mass and real coefficients in the first n=6 source above, choose
+**Im κL=−8.35e−12 and Im κR=+9.52e−13**. Both generators use existing
+exchange supports. This gives five independently certified Fermi pairs
+in the lowest band, root chord >.19000985, 55-product chord >.0081789918,
+and minimum normalized absolute physical slope >7.6479634e−17. The
+weak real-quadrature spread is 7.95314e10, a 95.2-fold reduction from
+the one-phase reference, and the weak matrix-unit magnitude spread is
+18.2713. The alternative phases (−9.83e−12,+1.12e−12) give a 112-fold
+reduction with narrower momentum and slope margins.
+[Exact balanced inputs](audit/input_n6_balanced.json) · [Two-chart certificate](audit/certificate_n6_balanced.json) · [All complex pair products](algebra/n6_discriminant_balanced.json) · [Conditioning and one-phase exclusions](PHASE_HIERARCHY.md)

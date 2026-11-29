@@ -1,0 +1,36 @@
+{
+  "run": "uc29-a-phase6-1442",
+  "host": "ias-cluster",
+  "remote_dir": "~/cd-conjecture/runs/uc29-a-phase6-1442",
+  "git_head": "8cfd23b018fa8c9d88dba2dd460dd9e3e4d8dc97",
+  "git_status_selected": [
+    "?? contrib/d7_larger_n_20261129/inverse_search/phase6.py",
+    "?? contrib/d7_larger_n_20261129/phase6.job.json"
+  ],
+  "recipe": "contrib/d7_larger_n_20261129/phase6.job.json",
+  "files": [
+    "contrib/d7_larger_n_20261129/audit/input_n6_pilot.json",
+    "contrib/d7_larger_n_20261129/inverse_search/phase6.py",
+    "contrib/d7_larger_n_20261129/inverse_search/refine6.py",
+    "contrib/d7_larger_n_20261129/phase6.job.json"
+  ],
+  "command": [
+    "python",
+    "contrib/d7_larger_n_20261129/inverse_search/phase6.py",
+    "contrib/d7_larger_n_20261129/audit/input_n6_pilot.json",
+    "--output",
+    "../results/phase6.json"
+  ],
+  "cwd": "src",
+  "seed": null,
+  "resources": {
+    "account": "physics",
+    "partition": "typhon",
+    "nodes": 1,
+    "ntasks": 1,
+    "cpus-per-task": 1,
+    "mem": "2G",
+    "time": "00:05:00",
+    "qos": "short"
+  }
+}

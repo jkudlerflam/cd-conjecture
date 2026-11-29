@@ -87,3 +87,9 @@ uses exactly the same table after its final row is removed. It has
 ten Hermitian transition supports, or twenty directed off-diagonal
 matrix units, plus the on-site projectors. The sole remaining exchange
 has two real quadratures. Both L1 and R1 fields are present.
+
+At n=6 the balanced pair of phases in `audit/input_n6_balanced.json`
+keeps the same eleven supports and uses both imaginary quadratures.
+Keeping the illustrative g=λ=10⁻⁶ and ν=8/5 reduces the full
+real-coefficient spread from 1.33453e41 to about 1.40182e39. Its
+weak real-quadrature spread is about 7.95e10. [Two-phase source](audit/input_n6_balanced.json)

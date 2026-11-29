@@ -3,11 +3,11 @@
 **[Proved for the leading symbol, independently checked.]** Around
 the mass-two point in `audit/input_n4_first.json`, the following
 closed seven-dimensional box retains eight simple roots and a pair-product
-chord greater than 0.0113003. The six physical controls μ, η and the real
-and imaginary parts of κL and κR may each vary by **5.38861e−15** in tau
+chord greater than 0.0113003. The initial estimate below allows each of the six controls μ, η and the real
+and imaginary parts of κL and κR to vary by **5.38861e−15** in tau
 units. Simultaneously, the carrier mass may vary by **7.01642e−17** in
-walk units. These are sufficient widths. The construction also provides
-a larger perturbation budget when the matrix error itself is available.
+walk units. These are sufficient widths. The sharper entrywise calculation at the end allows 10⁻¹⁴ per weak control
+and 10⁻¹³ in mass. The matrix error itself can be compared with the spectral guard.
 
 Write q=tan(k/2). Approximate each of the eight isolating interval
 midpoints by a rational centre of denominator at most a million. Rotate

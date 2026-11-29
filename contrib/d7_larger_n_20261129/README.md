@@ -12,8 +12,8 @@ compact Virasoro central charge.
 
 **[Proved finite leading symbol, independently checked.]** With the original
 seven physical states, the number of certified Fermi pairs reaches
-**four at n=4, four at n=5, and five at n=6**. No clock, port, conversion,
-or exchange operator was added. At six flavours a single imaginary
+**four at n=4, four at n=5, and five at n=6**. All three members use the original clock, port, conversion and
+exchange supports. At six flavours a single imaginary
 RR swap of 10⁻¹⁴, in units of τ, suffices to distinguish all 55
 unordered pairs of real Fermi momenta. The two remaining Bloch roots
 of the degree-twelve polynomial lie inside and outside the unit circle.
@@ -22,6 +22,15 @@ twelve complex roots distinct. The minimum normalized physical slope
 exceeds 1.3166301e−16 at this point. Unbounded pair growth and
 thermodynamic matching to a microscopic compact CFT remain open.
 [Six-flavour literal source](audit/input_n6_chiral.json) · [Independent physical slope and root certificate](audit/certificate_n6_chiral.json) · [Separate modular check](algebra/n6_discriminant_chiral.json)
+
+The closing test holds the n=6 mass and all four real weak coefficients
+fixed. Two coordinated exchange phases give a 95.2-fold reduction
+of the nonzero real-generator spread, from 7.57e12 to **7.95e10**.
+The selected tuple keeps ten roots and gives minimum 55-product chord
+**.0081789918** and minimum absolute normalized physical slope
+**7.6479634e−17**. A second tuple reduces the spread by 112× with a
+smaller pair margin. The exact interval proof and a separate modular
+calculation both verify the balanced tuple. [Literal balanced source](audit/input_n6_balanced.json) · [Root and slope proof](audit/certificate_n6_balanced.json) · [Hierarchy and partial-root bounds](PHASE_HIERARCHY.md)
 
 **[Proved finite leading symbol, independently checked.]** At `n=4`, the
 original seven-state bond with six real weak controls has a member with

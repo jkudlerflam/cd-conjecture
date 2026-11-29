@@ -1,31 +1,33 @@
-# November 29 coordinator summary
+# November 29 finite seven-state results
 
-Three fresh workers launched successfully on GPT-6.2 Astra Max, with a dedicated independent auditor. The n=4 search uses the literal seven-state bond and its six physical weak controls. The explicit four-flavour profiles are already available in INTERFACE.md. The known n=3 certificate is the pipeline calibration.
+**Five Fermi pairs are certified on the original seven physical states.**
+The unchanged clock, conversion and antisymmetric port, with the two
+physical fields and LL/RR swaps, give four pairs at n=4, four at n=5
+and five at n=6. All selected Fermi points are simple and all unordered
+pair sums, including doubles, are distinct modulo 2π. Each proof uses
+the normalized leading physical quadratic Hamiltonian.
 
-**First new result.** Four flavours on the original literal d=7 alphabet
-now have an independently certified member with eight simple Fermi
-points, four left/right pairs and all 36 pair sums distinct. At mass
-two, the primary exact lower bounds are 0.01911280 for pair-product
-chord and 7.16444e-11 for absolute physical cell slopes in tau units.
-The actual six controls are in `candidate4_initial.json`. The weak
-real-quadrature ratio is 5.40e8 and complex-amplitude ratio 4.48.
-The full physical hierarchy and the dressed infrared matching remain
-open. The auditor independently certified a second continuation seed.
-At n=5, a different mass-two tuple on the same physical controls already has eight simple crossings, pair chord above 0.010069355 and minimum absolute slope above 7.3319505e-10. The reciprocal construction leaves the fifth cosine unconstrained. Ten real crossings remain open.
+| Recommended comparison member | Simple roots | Minimum pair-product chord exceeds | Minimum absolute physical cell slope exceeds, in τ | Nonzero weak real-quadrature spread |
+|---|---:|---:|---:|---:|
+| n=4, a=2 | 8 | .01911280 | 7.16444e−11 | 5.40e8 |
+| n=5, a=1.87853, RR exchange absent | 8 | .0068452910 | 8.7298644e−10 | 6.78e6 |
+| n=6, a=2.036580773717873, two exchange phases | 10 | .0081789918 | 7.6479634e−17 | 7.95e10 |
 
-The one-phase n=5 tuple in `audit/input_n5_one_chiral.json` has
-eight independently certified crossings, pair chord above .014893478
-and a weak real-generator ratio of 5.96e6. For the first n=5 tuple,
-all ten unit roots are excluded throughout a real-coefficient box of
-radius .021963774 at mass two, with unrestricted imaginary exchanges.
-The n=4 eight-crossing region has an audited endpoint spectral guard
-above 1.07772336e−13. LITERAL_MEMBERS.md gives explicit zero-penalty
-microscopic coefficients satisfying the compatible-ring selector.
+The n=5 member uses ten Hermitian off-diagonal supports. Its three weak
+matrix-unit magnitudes have ratio 1.78819. The n=4 and n=6 members use
+eleven such supports. At n=6 a less separated member reduces the
+one-phase real-quadrature spread by 112× to 6.76e10. The preferred
+member in the table reduces it by 95.2× and improves the pair-product
+margin. The fixed-real-control single-phase limits were independently
+derived. At n=5 the absence of a fifth pair has a rigorous explanation
+on an explicit real-control neighbourhood at mass 2 with arbitrary
+imaginary swaps. None of these exclusions is global over physical
+masses and controls.
 
-**New growth.** The same d=7 rules now give five pairs at n=6,
-above the four pairs at n=4 and n=5. At the actual rational mass
-2.036580773717873 a single imaginary RR amplitude of 10⁻¹⁴
-lifts the five reciprocal pair coincidences. Ten simple Fermi points
-and all 55 distinct pair products have been independently certified
-in the physical symbol. The normalized minimum slope exceeds 1.3166301e−16, and the minimum pair chord exceeds .00063478343.
-[Exact inputs and convention](INTERFACE.md)
+Thirteen finite n=4–6 source tuples were independently certified.
+All eight one-CPU IAS jobs completed with exit 0:0 and were fetched,
+including actual source snapshots and small results. The all-n leading
+mechanism and matching to a microscopic compact unitary Virasoro CFT
+remain open. The tiny physical velocities and microscopic coefficient
+hierarchy are quantified separately from the leading root count.
+[Exact literal inputs and peer interface](INTERFACE.md) · [Physical rule table](LITERAL_MEMBERS.md) · [Audit and reproduction](audit/README.md) · [Bounds from the closing test](PHASE_HIERARCHY.md)

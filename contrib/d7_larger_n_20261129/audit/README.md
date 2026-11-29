@@ -1,10 +1,11 @@
 # Independent seven-state leading-symbol audit
 
-2026-11-29. **[Proved and checked, finite leading symbol.]** The three
-four-flavour tuples and two of the five-flavour tuples in this directory
-each have eight simple Fermi points. All their 36 unordered momentum-pair
-products (including repetitions) are distinct. The remaining five-flavour
-tuple has six simple Fermi points and 21 distinct products. Team A's independent
+2026-11-29. **[Proved and checked, finite leading symbol.]** The
+six-flavour physical controls yield ten simple Fermi points and 55
+distinct unordered momentum-pair products at two carrier masses. The
+four-flavour and five-flavour examples include eight-crossing members
+with 36 distinct products. Two five-flavour members use only the LL
+exchange and omit the RR exchange entirely. Team A's independent
 auditor was `/root/certifier29`, GPT-6.2 Astra, max reasoning. No human
 audit is implied.
 
@@ -15,7 +16,14 @@ audit is implied.
 | [Continuation, n=4 mass 1.85](input_n4_mass185.json) | .6795391 | .00140645 | 6.92400e-10 | 240.0399 | 6.322627e9 |
 | [Inverse search, n=5 mass two, eight crossings](input_n5_eight.json) | .5711870 | .010069355 | 7.3319505e-10 | 7.921570 | 1.428889e7 |
 | [Inverse search, n=5 mass two, one imaginary exchange](input_n5_one_chiral.json) | .3884500 | .014893478 | 5.204566e-10 | 5.180526 | 5.9600754e6 |
+| [n=5, RR swap absent](input_n5_one_swap.json) | .7327167 | .00048505669 | 1.5350318e-9 | 1.788166 | 6.7820351e6 |
+| [n=5, RR swap absent, shorter controls](input_n5_one_swap_short.json) | .30002897 | .0068452910 | 8.7298644e-10 | 1.788183 | 6.7815964e6 |
 | [Continuation, n=5 mass 1.89, six crossings](input_n5_partial.json) | .6562932 | .04389005 | 1.314461e-8 | 3.378164 | 2.000539e6 |
+| [n=6, reciprocal pilot](input_n6_pilot.json) | .5121600 | 0 exactly | 1.8087697e-16 | 18.27128 | 18.27128 |
+| [n=6, lower-mass chiral point](input_n6_chiral.json) | .3090487 | .00063478343 | 1.3166301e-16 | 18.27128 | 7.5713845e12 |
+| [n=6, two complex exchanges](input_n6_balanced.json) | .19000985 | .0081789918 | 7.6479634e-17 | 18.27128 | 7.9531350e10 |
+| [n=6, smallest real-quadrature spread in this scan](input_n6_lowest_spread.json) | .07143108 | .00061063495 | 3.1491168e-17 | 18.27128 | 6.7601648e10 |
+| [n=6, higher-mass chiral point](input_n6_high_mass.json) | .2351280 | .00088026056 | 4.3482583e-21 | 28.31406 | 2.6804983e15 |
 
 The weak spreads use the four literal coefficients
 `mu+eta,mu,kappaL,kappaR`, or their six real field/exchange quadratures
@@ -138,6 +146,13 @@ python3 certify.py input_n4_mass185.json -o certificate_n4_mass185.json
 python3 algebraic_n5.py input_n5_partial.json -o certificate_n5_partial.json
 python3 algebraic_n5.py input_n5_eight.json -o certificate_n5_eight.json
 python3 algebraic_n5.py input_n5_one_chiral.json -o certificate_n5_one_chiral.json
+python3 algebraic_n5.py input_n5_one_swap.json -o certificate_n5_one_swap.json
+python3 algebraic_n5.py input_n5_one_swap_short.json -o certificate_n5_one_swap_short.json
+python3 algebraic_n6.py input_n6_pilot.json -o certificate_n6_pilot.json
+python3 algebraic_n6.py input_n6_chiral.json -o certificate_n6_chiral.json
+python3 algebraic_n6.py input_n6_high_mass.json -o certificate_n6_high_mass.json
+python3 algebraic_n6.py input_n6_balanced.json -o certificate_n6_balanced.json
+python3 algebraic_n6.py input_n6_lowest_spread.json -o certificate_n6_lowest_spread.json
 python3 box_check.py
 python3 trace_box_check.py
 ```
@@ -202,6 +217,85 @@ and 100958.34271 for the one-phase tuple. The certificates contain their
 rational bounds. The six-point tuple's four nonreal degrees are counted
 with multiplicity.
 
+The [first](certificate_n5_one_swap.json) and
+[shorter](certificate_n5_one_swap_short.json) exchange-deletion tuples
+also have eight simple real momenta and a conjugate pair of nonreal
+Cayley roots. The literal RR exchange and its Hermitian conjugate are
+absent. This leaves ten off-diagonal Hermitian transition supports
+(20 directed matrix units), with four nonzero physical weak real
+parameters comprising two fields and the real and imaginary LL exchange.
+Each crossing is in the lowest of the five physical bands. The shorter
+point fixes m=1.87853 and the three nonzero weak real field/exchange
+quadratures to nine terminating decimals, with Im(kappaL)=1e-7.
+
+## Six-flavour square-root clock
+
+**[Proved and checked, finite leading symbol.]** At the
+[literal pilot tuple](input_n6_pilot.json) the degree-twelve Cayley
+polynomial has ten simple real roots and one conjugate pair of nonreal
+roots. At this reciprocal point the five opposite-root pairs all have
+sum zero modulo 2pi. A single imaginary RR exchange at the same
+terminating-decimal mass and real controls separates all 55 pair
+products. With Im(kappaR)=1e-14 their chord margin exceeds .00063478343.
+This produces five right- and five left-moving zeros in the lowest
+physical band. The [higher-mass point](certificate_n6_high_mass.json)
+establishes a second ten-point example, this time with all crossings in
+the second-lowest band. Its one imaginary exchange is 1.5e-19. These
+points have five crossing pairs at six flavours. A proof of a sequence
+with unboundedly many pairs remains open.
+
+[algebraic_n6.py](algebraic_n6.py) starts from the physical path-seven
+clock weights
+
+```
+(2−sqrt(2), 2, 2+sqrt(2), 4, 2+sqrt(2), 2, 2−sqrt(2))/16 .
+```
+
+Their common square root is bounded by consecutive dyadic rationals
+using integer square root. The rational transfer solve is exact at the
+specified physical mass. To keep the lengthy mass denominators out
+of the interpolants, the script encloses each computed carrier entry
+between dyadic rationals. The maximum of the absolute row/column sums
+of the error radii bounds the spectral error. The exact carrier is
+nonsingular by the inverse perturbation test recorded in the JSON.
+Twice the hopping error enters the physical-symbol norm enclosure,
+alongside the actual clock-projection error, before the determinant,
+cofactor, inertia and two-chart checks. The
+[reciprocal](certificate_n6_pilot.json) and
+[lower-mass chiral](certificate_n6_chiral.json) certificates contain
+the rational polynomial intervals, physical slopes and remaining complex
+pair. At the latter point the off-circle inner Bloch modulus is about
+5.6423821e-7.
+
+An exact one-coordinate test on the original real pilot gave the
+following outcomes. To reproduce any row, pass its exact decimal to
+`python3 algebraic_n6.py input_n6_pilot.json --kappaR-im VALUE`.
+
+| Im(kappaR) | Simple momenta | Pair-product chord exceeds |
+|---:|---:|---:|
+| 1e-18 | 10 | 1.1768242e-6 |
+| 1e-17 | 10 | 1.1768243e-5 |
+| 1e-16 | 10 | .00011768315 |
+| 1e-14 | 10 | .00063478343 |
+| 3e-14 | 4 | .1703422 |
+
+At the same short lower-mass tuple a bounded scan of the two imaginary
+exchange components reduces the coefficient hierarchy. The
+[two-complex-exchange certificate](certificate_n6_balanced.json) fixes
+Im(kappaL)=−8.35e-12 and Im(kappaR)=9.52e-13. The ratio of the largest
+to the smallest nonzero real weak quadratures is 95.2 times smaller than
+at the one-phase 1e-14 point, while the 55-product chord lower bound
+rises from .00063478343 to .0081789918. The least absolute physical
+slope falls from 1.3166301e-16 to 7.6479634e-17 (rounded down).
+The [smallest spread found](certificate_n6_lowest_spread.json) uses
+−9.83e-12 and +1.12e-12, a 112-fold improvement over the same baseline.
+Its product separation and minimum slope are smaller. Both retain ten
+simple roots in the lowest band on the original seven-state supports.
+The second nonzero imaginary coefficient increases the number of
+nonzero weak quadratures from five to six. All three points keep the
+four-modulus spread near 18.27, and their real-quadrature spreads still
+exceed 6.76e10.
+
 ## Independent robustness and exclusion checks
 
 For the first mass-two n=4 tuple the
@@ -234,6 +328,24 @@ halfwidths `guard/20` and mass halfwidth `guard/1536` spend exactly
 half of the guard on this norm budget. The eight disjoint sign changes
 therefore persist and exhaust the degree. These are sufficient widths
 for the leading symbol.
+
+**[Proved sharper sufficient widths.]** The actual n=4 carrier
+gives a simultaneous box of **1e-14 in each of the six weak controls**
+and **1e-13 in mass**, with the same pair-product chord above .0113003.
+The grid adjacency is entrywise nonnegative and the gap is positive,
+so its Neumann series gives an entrywise nonnegative R. Its derivatives
+are `R'=-2R²` and `R''=8R³`. Each entry of −T is a sum of nonnegative
+triple products of entries of R. The product rule makes each entry of
+T increasing and concave in m. Its derivative for m≥1.999 is at most
+the entrywise secant from 1.998 to 1.999. The independent checker computes
+the maximum row sum of this secant plus its transpose as .5130449137641
+to the digits shown; it bounds the Hermitian Bloch mass derivative.
+The physical field/exchange profiles give a weak row-norm Lipschitz
+constant at most 91/24 using sqrt(2)<3/2. The resulting joint norm
+budget is below 8.922116e-14, leaving more than 1.85511e-14 of the
+endpoint guard. Both researchers independently rederived the entrywise
+secant and profile argument. The
+[exact rational bounds](box_check.json) retain the unrounded constant.
 
 At n=5, writing the Laurent harmonics as F_j, expansion at z=infinity
 gives `F_4/F_5=tr(T^-1 M)`. If all ten Laurent roots lie on the unit

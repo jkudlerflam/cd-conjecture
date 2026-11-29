@@ -1,0 +1,30 @@
+{
+  "run": "uc29-a-phase6-1442",
+  "accounting": {
+    "JobIDRaw": "17809550",
+    "JobName": "cd-uc29-a-phase6-1442",
+    "State": "COMPLETED",
+    "ExitCode": "0:0",
+    "Elapsed": "00:00:05",
+    "AllocCPUS": "1",
+    "ReqMem": "2G",
+    "Timelimit": "00:05:00",
+    "NodeList": "typhon-node59",
+    "Partition": "typhon",
+    "Account": "physics",
+    "QOS": "short",
+    "Submit": "2026-11-29T09:42:22",
+    "Start": "2026-11-29T09:42:23",
+    "End": "2026-11-29T09:42:28"
+  },
+  "snapshot_sha256": "45250057926b2e082af36fda80bc2687edebad993877e9943fa7e9855d12bbc8",
+  "source_sha256": {
+    "contrib/d7_larger_n_20261129/audit/input_n6_pilot.json": "53bd65b5fb8bcb1c090a84f52b138eb0c972aa3957681788f6af8e766c8410d5",
+    "contrib/d7_larger_n_20261129/inverse_search/phase6.py": "a6bde4da66fd4badac99f732bf6ad772875b7e44ffcca7433e990104af512612",
+    "contrib/d7_larger_n_20261129/inverse_search/refine6.py": "00d51f8c98f2d3965bfbf88fc31c79417b84c6a34eefddd412d0d83ea8490c6e",
+    "contrib/d7_larger_n_20261129/phase6.job.json": "84fa14ed2da281aa87f6d655dc69c2730be1bfc80ead47d1ae9845a6284cf427"
+  },
+  "result_sha256": {
+    "phase6.json": "578abf8d18cbdf8d839ff1a5b3b1e0b36a0916e4050ccc7e804a0299c41b759f"
+  }
+}

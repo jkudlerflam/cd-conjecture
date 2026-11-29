@@ -196,6 +196,146 @@ direction of overlap above 0.96 after orienting the control vectors
 consistently. Different targets, unsampled masses and more general
 chiral branches remain available. [Search table](../data/uc29-a-partial5-1431/results/partial5.json)
 
+### Deleting the physical RR swap
+
+**[Proved finite leading result, independently checked.]** The positive
+overlap between the $m=1.87$ and $1.88$ directions on the second
+projective branch is 0.998927. The real $\kappa_R$ changes sign on the
+sampled branch. Numerical continuation locates the reciprocal zero at
+$m\simeq1.8785271086641$. At nearby fixed masses one can remove the RR
+swap exactly, fit three real coefficients to $F_0=F_1=F_2=0$, and check
+the remaining roots. The physical NN rule set has ten Hermitian
+off-diagonal transition supports at $\kappa_R=0$. It has four
+independent weak real controls counting the imaginary left swap.
+
+One exactly verified example is
+
+$$
+m=1.87853,\quad \mu=0.379245201,\quad \eta=0.298914441,\quad
+\kappa_L=0.654798026+10^{-7}i,\quad \kappa_R=0 .
+$$
+
+It retains eight simple physical roots. Its 36 unordered pair products
+are separated by a chord above 0.0068452910, and every physical slope
+has magnitude above $8.7298644\times10^{-10}$. The weak literal
+coefficient magnitudes $|\mu+\eta|,|\mu|,|\kappa_L|$ span a factor of
+1.7882. The real-generator spread is 6,781,596.42. The exact mass
+and controls specify only the normalized leading symbol. The other
+frozen-bond coefficients have distinct scales.
+[Input](../audit/input_n5_one_swap_short.json) ·
+[Independent certificate](../audit/certificate_n5_one_swap_short.json) ·
+[Reproducible branch and nearby mass fits](deleted5.json)
+
+## Five Fermi pairs at six flavours
+
+**[Proved finite leading result, independently checked.]** At $n=6$,
+use the same projective degrees $(3,4,5)$ to impose
+$F_4=F_6$ and $F_3=F_2=F_1=0$. Now
+
+$$
+D(k)=F_0+2(F_5+2F_6\cos k) C_5(\cos k).
+$$
+
+When $|F_0|<2(|F_5|-2|F_6|)$, the determinant signs at the six extrema
+of $C_5$ alternate. Its degree-six cosine polynomial therefore has five
+simple roots in $(-1,1)$. Each bracket contains at least one root of odd
+multiplicity. Five such roots use five polynomial degrees. A triple root
+or an extra even root would use at least seven. An additional simple
+root between two consecutive extrema would contradict the sign change
+unless another root were present in that interval. Hence these five
+cosines give ten cell-momentum roots. This condition makes $F_5$ a
+free leading scale and allows a mass search for a sign change of $F_0$.
+
+Thirty masses in $[1.85,3.5]$ gave 126 floating projective directions
+and three candidate mass brackets. The clusters of nearby directions
+had normalized overlaps above 0.99 in all three brackets. Double
+precision reached the alternating sign test at
+$m=2.036580773717873$, between 2.02 and 2.04. The smallest ratio of
+absolute physical eigenvalues at the extrema was only
+$1.66\times10^{-16}$. The finite claim uses the independent exact
+real-algebraic checker over the $\sqrt 2$ clock field. At that short
+mass with a single imaginary RR coefficient of $10^{-14}$, the auditor
+certifies exactly ten simple roots and two nonreal Cayley roots. See the
+other researcher's independently refined second bracket, around
+$m=2.5665254481842$, for a distinct ten-root point.
+[IAS directions and raw brackets](../data/uc29-a-five6-1435/results/five6.json) ·
+[First exact chiral certificate](../audit/certificate_n6_chiral.json) ·
+[Second bracket certificate](../audit/certificate_n6_high_mass.json)
+
+The 105-digit direct refinement solves the five physical node
+determinants for the four real controls and the carrier mass. It uses
+the $49\times49$ position-space resolvent, the literal
+$\mathbb{Q}(\sqrt 2)$ clock and the exact nested-radical roots of
+$C_5$. In four Newton evaluations their maximum absolute residual goes
+from $2.89\times10^{-23}$ through $7.56\times10^{-36}$ and
+$3.79\times10^{-62}$ to $3.39\times10^{-112}$. After rounding the real
+coefficients and mass to 66 significant digits and adding
+$\mathrm{Im}\,\kappa_R=10^{-14}$, the 55 numerical pair-product
+chords have minimum $1.7582576\times10^{-4}$ and the minimum absolute
+cell slope is $1.6544894\times10^{-16}$. The independent short literal
+has separate exact checks. [Direct high-precision tuple and derivatives](refined6.json)
+
+### Reducing the six-flavour imaginary-swap hierarchy
+
+**[Independently checked finite leading certificates.]** Keep the short
+mass $2.036580773717873$ and all four real coefficients fixed. Use
+$\beta=(\mathrm{Im}\,\kappa_L,\mathrm{Im}\,\kappa_R)$ on the two actual
+swap supports. At a reciprocal simple root $k_i$, the response
+
+$$
+A_{i\ell}=-\frac{\partial_{\beta_\ell}\det h(k_i)}
+                   {\partial_k\det h(k_i)}
+$$
+
+is its physical angular displacement per unit $\beta_\ell$.
+For two nonzero generators normalize $\min_\ell|u_\ell|=1$ and
+minimize $\max_i|(Au)_i|$. On each one-dimensional face with one
+coordinate fixed and the other signed magnitude at least one, this
+maximum is piecewise affine. Evaluating its boundary and all signed
+line intersections attains the linear minimax. The angular-response
+minimizer is $(-8.80615053376,1)$ up to global sign, with maximum
+$1.5970425870\times10^{11}$. Weighting by relative determinant response
+at the extrema of $C_5$ instead gives $(-8.77973729873,1)$ with maximum
+$8.9326983362\times10^{11}$. A separate 90-digit calculation used
+interval feasibility on the signed faces and directly displaced the
+physical roots. [Independent response check](../continuation/phase_response_check.json)
+
+The IAS follow-up evaluated 28 directions and 421 terminating-decimal
+amplitude pairs. The Cayley determinant was evaluated with 83-digit
+Decimal arithmetic before forming the companion-root proposals and
+testing signed brackets. It returned 46 two-root, 62 four-root,
+23 six-root, 68 eight-root and 222 ten-root tuples. The quoted spreads
+divide the largest real physical weak-generator magnitude
+$0.0757138454526473$ by the smallest nonzero imaginary amplitude,
+which is also the smallest nonzero physical generator in the table.
+The finite-coupling microscopic spread additionally depends on the
+strong terms and on $\lambda,g,K$.
+
+| $\mathrm{Im}\,\kappa_L$ | $\mathrm{Im}\,\kappa_R$ | Weak real-generator spread | Minimum pair-product chord | Minimum physical slope magnitude in $\tau$ units |
+|---:|---:|---:|---:|---:|
+| $0$ | $10^{-14}$ | $7.5714\times10^{12}$ | $>0.00063478$ | $>1.3166\times10^{-16}$ |
+| $-8.35\times10^{-12}$ | $9.52\times10^{-13}$ | $7.9531\times10^{10}$ | $>0.0081789918$ | $>7.6479634\times10^{-17}$ |
+| $-9.83\times10^{-12}$ | $1.12\times10^{-12}$ | $6.7602\times10^{10}$ | $>0.00061063495$ | $>3.1491168\times10^{-17}$ |
+
+The auditor independently certified exactly ten real simple roots and
+two nonreal roots for all three literals. The middle row minimizes
+the sampled spread subject to root chord above 0.15 and pair chord
+above 0.001. Its spread is 95.2 times smaller than the reference
+single-RR point. On the same grid, the best single-generator tuple
+meeting both guards was $\beta=(1.21\times10^{-13},0)$, with floating
+spread $6.2573\times10^{11}$ and floating pair chord 0.003891. The
+last row has the smallest spread among ten-root samples with pair
+chord above $10^{-7}$. Its improvement from the single-RR reference
+is a factor of 112. Both two-phase tuples use one additional
+independent real weak coefficient on the existing LL transition.
+Their small cell velocities persist. The signed-line intersection
+argument exhausts the linearized minimax, and the two reported
+directions are independently reproduced numerical values. A global
+nonlinear optimum over masses, real controls and phases remains open.
+[IAS inputs and full scan](../data/uc29-a-phase6-1442/results/phase6.json) ·
+[Middle-row certificate](../audit/certificate_n6_balanced.json) ·
+[Smallest sampled spread certificate](../audit/certificate_n6_lowest_spread.json)
+
 The physical seven-state construction, its effective quadratic symbol,
 thermodynamic selection, control of interactions and unitary compact
 infrared identification have distinct hypotheses. These finite searches
@@ -211,6 +351,11 @@ calibration takes under one second of calculation after package import.
 python inverse.py --n 4 --masses 2 --trials 3 --maxfev 80 --output smoke.json
 python projective.py --n 4 --masses 2 --output branches4.json
 python projective.py --n 5 --masses 2 --output branches5.json
+python partial.py --masses 2 --output partial5.json
+python delete_swap5.py ../data/uc29-a-partial5-1431/results/partial5.json --output deleted5.json
+python five_pairs6.py --masses 2 --output branches6.json
+python refine6.py ../data/uc29-a-five6-1435/results/five6.json --output refined6.json
+python phase6.py ../audit/input_n6_pilot.json --output phase6.json
 ```
 
 The manager's run registry documents IAS jobs, full commands, source

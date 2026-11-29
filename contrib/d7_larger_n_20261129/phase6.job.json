@@ -1,0 +1,21 @@
+{
+  "files": [
+    "contrib/d7_larger_n_20261129/inverse_search/refine6.py",
+    "contrib/d7_larger_n_20261129/inverse_search/phase6.py",
+    "contrib/d7_larger_n_20261129/audit/input_n6_pilot.json"
+  ],
+  "command": [
+    "python",
+    "contrib/d7_larger_n_20261129/inverse_search/phase6.py",
+    "contrib/d7_larger_n_20261129/audit/input_n6_pilot.json",
+    "--output",
+    "../results/phase6.json"
+  ],
+  "seed": null,
+  "resources": {
+    "cpus-per-task": 1,
+    "time": "00:05:00",
+    "mem": "2G",
+    "qos": "short"
+  }
+}
