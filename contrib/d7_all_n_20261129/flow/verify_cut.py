@@ -130,14 +130,14 @@ def fourier(transfer, matrix, interpolant):
     return [sum(x * y for x, y in zip(row, values)) for row in transform]
 
 
-def fields(gamma, beta, transfer, eta0):
+def fields(gamma, beta, transfer, eta0, *, initial_tau=D(0)):
     n = len(gamma)
     interpolant = interpolation(n, D)
 
     def coefficients(tau, eta):
         return fourier(transfer, onsite(gamma, beta, tau, eta), interpolant)
 
-    tau, eta = D(0), eta0
+    tau, eta = initial_tau, eta0
     step = D("1e-25")
     for iteration in range(15):
         current = coefficients(tau, eta)

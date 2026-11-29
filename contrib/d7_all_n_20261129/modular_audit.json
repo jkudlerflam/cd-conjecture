@@ -1,0 +1,64 @@
+{
+  "prime": 2521,
+  "multiplicative_generator": 17,
+  "mass": 2,
+  "walk": 1,
+  "method": "Exact rational transfer reduced modulo p; quadratic pencil linearization; Hankel determinant of pair traces.",
+  "cases": [
+    {
+      "n": 2,
+      "degree_of_quadratic_pencil": 4,
+      "unordered_products": 10,
+      "det_T_mod_p": 907,
+      "hankel_determinants_mod_p": {
+        "one_complex_LL_swap": 1604,
+        "two_swaps_and_no_fields": 1604,
+        "pure_imaginary_swaps_control": 0
+      }
+    },
+    {
+      "n": 3,
+      "degree_of_quadratic_pencil": 6,
+      "unordered_products": 21,
+      "det_T_mod_p": 1716,
+      "hankel_determinants_mod_p": {
+        "one_complex_LL_swap": 1029,
+        "two_swaps_and_no_fields": 1359,
+        "pure_imaginary_swaps_control": 0
+      }
+    },
+    {
+      "n": 4,
+      "degree_of_quadratic_pencil": 8,
+      "unordered_products": 36,
+      "det_T_mod_p": 1710,
+      "hankel_determinants_mod_p": {
+        "one_complex_LL_swap": 351,
+        "two_swaps_and_no_fields": 1023,
+        "pure_imaginary_swaps_control": 0
+      }
+    },
+    {
+      "n": 5,
+      "degree_of_quadratic_pencil": 10,
+      "unordered_products": 55,
+      "det_T_mod_p": 1120,
+      "hankel_determinants_mod_p": {
+        "one_complex_LL_swap": 1703,
+        "two_swaps_and_no_fields": 1946,
+        "pure_imaginary_swaps_control": 0
+      }
+    },
+    {
+      "n": 6,
+      "degree_of_quadratic_pencil": 12,
+      "unordered_products": 78,
+      "det_T_mod_p": 1220,
+      "hankel_determinants_mod_p": {
+        "one_complex_LL_swap": 2056,
+        "two_swaps_and_no_fields": 1450,
+        "pure_imaginary_swaps_control": 0
+      }
+    }
+  ]
+}

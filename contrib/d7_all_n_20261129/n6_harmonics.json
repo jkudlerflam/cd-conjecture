@@ -1,0 +1,30 @@
+[
+  {
+    "source": "input_n6_chiral.json",
+    "source_sha256": "0c0ad61817b1bdc48539bcc202190cb6da82d95511f71ff488d5cb01bb65cfda",
+    "mass": "2036580773717873/1000000000000000",
+    "dyadic_bits": 256,
+    "max_Fourier_coefficient_error_upper_decimal": 3.7973683475233476e-79,
+    "absolute_fifth_coefficient_lower_decimal": 5.318473315347579e-23,
+    "sum_of_other_amplitudes_over_fifth_upper_decimal": 0.7409539761002976,
+    "sum_of_other_derivatives_over_fifth_derivative_upper_decimal": 0.10197424212944685,
+    "outward_amplitude_bound_thousandths": 741,
+    "outward_derivative_bound_thousandths": 102,
+    "strict_fifth_harmonic_dominance": true,
+    "exactly_ten_simple_roots_by_C1_bound": true
+  },
+  {
+    "source": "input_n6_high_mass.json",
+    "source_sha256": "e0a84a70146644cab51380b04506161f08019984f5aba8f845cdf277981ca9ec",
+    "mass": "2566525448184204447801871395780975078134951/1000000000000000000000000000000000000000000",
+    "dyadic_bits": 256,
+    "max_Fourier_coefficient_error_upper_decimal": 1.3302344910006554e-86,
+    "absolute_fifth_coefficient_lower_decimal": 8.031659503950775e-38,
+    "sum_of_other_amplitudes_over_fifth_upper_decimal": 0.8393627329169917,
+    "sum_of_other_derivatives_over_fifth_derivative_upper_decimal": 0.014587288083803971,
+    "outward_amplitude_bound_thousandths": 840,
+    "outward_derivative_bound_thousandths": 15,
+    "strict_fifth_harmonic_dominance": true,
+    "exactly_ten_simple_roots_by_C1_bound": true
+  }
+]

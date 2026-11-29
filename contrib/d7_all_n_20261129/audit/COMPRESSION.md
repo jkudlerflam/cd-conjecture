@@ -79,10 +79,10 @@ At sufficiently high mass and each fixed $n$, a stronger conclusion
 is available. Use the factorial moments and unnormalized transfer of
 the [physical cut proof](FOURIER_CUT.md) and rescale each coordinate by
 $u^{-(1/2+\min(i,n-1-i))}$. Here the common transfer factor
-$(2a)^{-3}$ is removed from the original transfer first; using the
+$(2a)^{-3}$ is removed from the original transfer first. Using the
 seam-normalized transfer multiplies the entire matrix by a harmless
 common factor. Diagonals on the same strict side of the middle vanish
-in the limit; the lower cross block is $-zB$ with rows indexed by
+in the limit. The lower cross block is $-zB$ with rows indexed by
 $p=1,\ldots,m$, columns by $q=0,\ldots,m-1$, where
 $m=\lfloor n/2\rfloor$ and $B_{pq}=C_{pq}$. Its transposed upper
 block has factor $-\bar z$. After positive row and column scaling,

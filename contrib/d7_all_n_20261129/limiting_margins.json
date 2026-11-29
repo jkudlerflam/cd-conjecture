@@ -1,0 +1,26 @@
+{
+  "shape": "4(cos k - cos(pi/5))(cos k + 1/2) + sin k / 16",
+  "four_simple_roots": "Four disjoint sign brackets saturate the quartic degree; k=pi has positive determinant.",
+  "tangent_half_angle_intervals": [
+    [
+      "-482658479549/274877906944",
+      "-120664619887/68719476736"
+    ],
+    [
+      "-218818012463/687194767360",
+      "-109409006231/343597383680"
+    ],
+    [
+      "227888955721/687194767360",
+      "113944477861/343597383680"
+    ],
+    [
+      "7336457877/4294967296",
+      "469533304129/274877906944"
+    ]
+  ],
+  "distinct_root_chord_lower_bound": "3945439949883112711/3355443200000000000",
+  "ten_unordered_pair_product_chord_lower_bound": "320445517625355057/6710886400000000000",
+  "distinct_root_chord_lower_bound_decimal": 1.1758327334770897,
+  "ten_product_chord_lower_bound_decimal": 0.04775010311981366
+}

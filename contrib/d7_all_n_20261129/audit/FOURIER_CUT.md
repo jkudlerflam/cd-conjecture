@@ -23,7 +23,7 @@ are AI derivations and checks. [Researcher's construction](../flow/README.md)
 The physical letters are $L_0,L_1,R_0,R_1,W,A,B$. Take equal real A/B
 hopping, opposite-sign equal-magnitude ports and the same rightward
 conversion of the November 28 bond. The two active clocks start at
-$(n,0)$; conversions have indices $0,\ldots,n-1$. The common carrier
+$(n,0)$. Conversions have indices $0,\ldots,n-1$. The common carrier
 onsite correction is scalar at the formal order considered. The vacuum
 clock distribution is
 
@@ -108,7 +108,7 @@ C = (n−1)q + ∑_(i in Z)e_i + 2∑_(i in N)(n−1+e_i)
 ```
 
 Here $e_i\ge-1$ on the tridiagonal background, and $e_i\ge-(n-1)$
-always. The fitted fields stay bounded; a vanishing entry can only raise
+always. The fitted fields stay bounded. A vanishing entry can only raise
 this valuation. For $q=2$, equality at power $n$ requires $N$
 empty and $e_i=-1$ for every background factor. Row 0 has its forward
 link cut and row $n-1$ has no forward link. These must be the two
@@ -160,7 +160,7 @@ $-(F_\mu,F_s)/F_k$ are consequently independent. The real parameters
 $(\mu,s)$ move $(\theta_1,\theta_2)$ through an open neighborhood.
 Choose an arbitrarily small change avoiding accidental equalities of
 the pair sums of $\{\pm\theta_1,\pm\theta_2\}$. Each avoidable
-equality is a proper linear congruence in the two angles; the only
+equality is a proper linear congruence in the two angles. The only
 one with identical coefficient vectors is
 $\theta_1-\theta_1=\theta_2-\theta_2$.
 

@@ -1,0 +1,78 @@
+{
+  "scope": "Numerical cross-check of closed-form half-line Gram integrals.",
+  "method": "Simpson quadrature of the stable boundary resolvent on positive frequencies.",
+  "dimensionless_width_coefficient": 0.4998660763365774,
+  "Machin_pi_upper_rational": "5277328977275528/1679825970703125",
+  "cases": [
+    {
+      "w": 1.0,
+      "a": 2.0,
+      "G00_formula": 0.07436654315252067,
+      "trace_formula": 0.125,
+      "frequency_quadrature": [
+        {
+          "panels": 128,
+          "G00": 0.07436654346875744,
+          "full_trace": 0.12500000011857873,
+          "absolute_errors": [
+            3.1623677287928587e-10,
+            1.18578730168295e-10
+          ]
+        },
+        {
+          "panels": 256,
+          "G00": 0.07436654317228426,
+          "full_trace": 0.1250000000074126,
+          "absolute_errors": [
+            1.97635935395013e-11,
+            7.412598312939167e-12
+          ]
+        },
+        {
+          "panels": 512,
+          "G00": 0.0743665431537558,
+          "full_trace": 0.1250000000004632,
+          "absolute_errors": [
+            1.2351369926832945e-12,
+            4.632128014492309e-13
+          ]
+        }
+      ]
+    },
+    {
+      "w": 1.5,
+      "a": 3.0,
+      "G00_formula": 0.02203453130445057,
+      "trace_formula": 0.037037037037037035,
+      "frequency_quadrature": [
+        {
+          "panels": 128,
+          "G00": 0.022034531398150353,
+          "full_trace": 0.0370370370721713,
+          "absolute_errors": [
+            9.36997840428333e-11,
+            3.5134263554059686e-11
+          ]
+        },
+        {
+          "panels": 256,
+          "G00": 0.022034531310306447,
+          "full_trace": 0.03703703703923225,
+          "absolute_errors": [
+            5.855878282279292e-12,
+            2.1952162310157064e-12
+          ]
+        },
+        {
+          "panels": 512,
+          "G00": 0.022034531304816533,
+          "full_trace": 0.03703703703717484,
+          "absolute_errors": [
+            3.6596420338597113e-13,
+            1.3780643293159756e-13
+          ]
+        }
+      ]
+    }
+  ]
+}

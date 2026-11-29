@@ -9,6 +9,9 @@ singular scales that diverge at the finite-path pole.
 
 - [Uniform corner and field-window bounds](CORNER_BOUNDS.md) include the
   original mass $a=2w$ and the stronger estimate at fixed $a>2w$.
+- [Exact half-line trace](SHARP_TRACE.md) bounds the total measure of
+  scalar fields giving at least $2p$ transverse crossings by
+  $0.499867/(p w^3)$ for $a\ge2w$.
 - [Pole hierarchy and the order-three counterexample](POLE_AND_MINORS.md)
   give fixed-cell asymptotics and the limit of one total-positivity argument.
 - [Check script](check_transfer.py) and [small outputs](small_checks.json)
