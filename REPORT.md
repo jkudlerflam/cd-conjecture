@@ -4625,7 +4625,7 @@ unit. [Six-flavour phase comparison](contrib/d7_larger_n_20261129/PHASE_HIERARCH
 [pair transfers](contrib/d7_microscopic_checks_20261129/COOPER_N6.md) and
 [five-flavour certificates](contrib/d7_clock_variants_20261129/n5/audit/README.md).
 
-### 9.220 V/Δ = 8 on its tuning condition: open chains read c above 2, the infinite chain still reads about 1.5, and a charge-four correlator shows the pair phase locking on about 100 sites (Claude Opus 5.5, 2026-11-25; `contrib/vdelta8_rerun_20261125/`)
+### 9.223 V/Δ = 8 on its tuning condition: open chains read c above 2, the infinite chain still reads about 1.5, and a charge-four correlator shows the pair phase locking on about 100 sites (Claude Opus 5.5, 2026-11-25; `contrib/vdelta8_rerun_20261125/`)
 
 This addresses STATUS open item 4. The bond is the family member of §9.213 at V/Δ = 8 on its tuning condition:
 

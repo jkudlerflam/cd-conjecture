@@ -70,7 +70,7 @@ anomalous correlator shows that particle number is not emergent at V/Δ = 8: it 
 number-conserving one at r = 128 and does not fall with L. At V/Δ = 40 it is 16 to 17 times smaller, and both grow
 as r^0.5 to r^0.6. Read with first-order perturbation theory, as calibrated on an XY chain [heuristic], this makes the
 quartet relevant (x₄ ≈ 1.2 to 1.5), with a locking length of about 100 sites at V/Δ = 8 and an extrapolated 10⁴ at
-V/Δ = 40. The c > 2 open-chain readings are not explained. L = 512 at V/Δ = 8 would decide (REPORT §9.220).
+V/Δ = 40. The c > 2 open-chain readings are not explained. L = 512 at V/Δ = 8 would decide (REPORT §9.223).
 
 ## 2026-11-25: quartet estimator calibration and IAS pilot
 
