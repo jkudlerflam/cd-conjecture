@@ -11,7 +11,7 @@ interval arithmetic by the scripts here), **[numerical]**, **[heuristic]**.
 |---|---|---|
 | 9 | yes, 2n simple Fermi points (earlier modified express-rail bond, `contrib/markerless_all_n_20261118/`) | unchanged; still the smallest d with a proof |
 | 7, literal bond with its six or seven weak controls | no construction; structural reason below | **[proved]** mirror form of the transfer, **[numerical]** balanced signature and fast singular-value decay at every carrier mass tried, at most 4 Fermi points from a uniform chemical potential |
-| 7, new rule table on the same seven letters ("typed transit") | n−1 modes at every n **if the cell walls are inert** | **[proved]** + **[certified]** n = 3..9 for the inert-wall model; **[numerical]** the literal two-carrier sector reproduces it exactly; **[numerical]** walls built from the same neutral head letter are *not* inert: a same-junction hop through the charged wall dominates by 8 to 12 orders of magnitude |
+| 7, new rule table on the same seven letters ("typed transit") | n−1 modes at every n **if the cell walls are inert** | **[proved]** + **[certified]** n = 3..10 for the inert-wall model; **[numerical]** the literal two-carrier sector reproduces it exactly; **[numerical]** walls built from the same neutral head letter are *not* inert: a same-junction hop through the charged wall dominates by 8 to 12 orders of magnitude |
 | 8 | not established | one candidate route (a separate wall letter), **[heuristic]**, needs an exponential scale hierarchy; unverified |
 | 6 and below | not attempted beyond the obstructions that already stop d = 7 | open |
 
@@ -130,13 +130,14 @@ So Γ is a Gram matrix: symmetric, positive semidefinite.
 **Lemma 2 [proved].** f_a(s) = e^{−Δ s} w^{2a} s^{2a+1}/(2a+1)! · (1 + O(s)) as s → 0. Functions
 with different orders of vanishing are independent, so Γ is positive definite for every m.
 
-**Theorem [proved].** For each n ≥ 2: (a) T(D) = −(w_t/D)^{2(n−1)} [Γ + O(1/D)] (eliminate the
+**Theorem [proved; the 1/D expansion in (a) is only sketched here and was checked numerically in
+`explore/path_model.py`; (b) is certified independently at the listed D].** For each n ≥ 2: (a) T(D) = −(w_t/D)^{2(n−1)} [Γ + O(1/D)] (eliminate the
 tooth of the first walker: each tooth step costs 1/D and anything else done while on the tooth
 costs a further 1/D). (b) Hence there is D_*(n) with sym T(D) negative definite for D ≥ D_*(n),
 and by (5) the leading band has exactly 2(n−1) Fermi points for every weak background with
 ‖M‖ < 2λ_min. (c) They are simple, and all pair sums distinct, outside a proper analytic subset
 of the weak couplings, provided one witness exists at that n; witnesses are certified below for
-n = 3..9. An all-n proof of (c) is not given: splitting the n-fold coincidence k_a + k_{−a} = 0
+n = 3..10. An all-n proof of (c) is not given: splitting the n-fold coincidence k_a + k_{−a} = 0
 needs the antisymmetric part of T (finite D) together with an imaginary exchange, and I did not
 control that product for general n.
 
@@ -156,10 +157,11 @@ bit i). Energies in units of |T_00|.
 | 7 | 6 | 20 | 12 | 6.2e-4 | 1.0e-8 / 5.1e-8 | 3.9e-9 |
 | 8 | 7 | 30 | 14 | 6.5e-5 | 3.6e-10 / 2.1e-9 | 1.2e-10 |
 | 9 | 8 | 40 | 16 | 2.0e-4 | 1.2e-11 / 8.1e-11 | 3.7e-12 |
+| 10 | 9 | 60 | 18 | 7.4e-5 | 3.8e-13 / 3.3e-12 | 1.2e-13 |
 
 Growth law: m = n − 1. Costs: (i) the Gram matrix is as ill-conditioned as a Hilbert matrix,
 its eigenvalue spread grows by a factor of 25 to 40 per added mode at the best carrier mass (`explore/gram_cond.py`, [numerical]); (ii) all
-Fermi velocities sit at the *weakest* scale, within a factor of 5 to 14 of each other, because
+Fermi velocities sit at the *weakest* scale, within a factor of 5 to 14 of each other (n = 3..10), because
 at finite D the antisymmetric part of T mixes every zero mode into the deepest bits; (iii) the
 weak couplings must be below that scale; (iv) D_*(n) grows slowly (first value on the grid 2, 3, 5, 8, 12, 20, 30 at which the exact test
 passes: 2, 2, 5, 8, 12, 20, 20, 30 for n = 3..10), but the unit |T_00| carries (w_t/D)^{2(n−1)}.
@@ -190,11 +192,15 @@ table on strings, with the only truncation that a wall stays within d_max sites 
 | n | d_max | D_b | largest other entry / aligned entry T_00 |
 |---:|---:|---:|---:|
 | 2 | 0 | 50, 200, 800, 3200 | 4.9e8, 5.5e9, 7.9e10, 1.2e12 |
+| 3 | 0 | 50, 200, 800, 3200 | 1.7e11, 1.9e12, 2.7e13, 4.3e14 |
+| 2 | 1 | 50, 200, 800, 3200 | 48, 43, 42, 42, but now the bit-0 → bit-0 entry itself is the leak: it is 1e7 to 3e10 times its d_max = 0 value and falls as D_b^-2 instead of D_b^-4 |
 
+(Δ = 4, D = 6, all hoppings 1.) At n = 3 the aligned 2×2 block itself has the path-model ratios to
+within 0.8 %, a residual I did not trace (the neutral clock dresses the intermediate states).
 The dominant entries are "last bit of a cell ↔ first bit of the next" (the charged wall converts
 the datum on its left in place while the walker on its right converts in its own cell), a
-same-junction hop. With d_max = 1 the wall also walks into the cell on its left and more mirror
-entries appear at a tenth to a quarter of that hop (D_b = 200). Penalising a charged wall next to a head
+same-junction hop. With d_max = 1 the wall also walks into the cell on its left, so every entry,
+including the one the aligned process should own, is set by the same-junction leak. Penalising a charged wall next to a head
 (D_b) makes it worse: the aligned process needs two such penalised intermediate states, the
 leak one, and the wall sheds the penalty by stepping away.
 
@@ -245,20 +251,21 @@ bond that realises section 4, including the nine-state ones.
 | `bond7w.py` | literal rule table (strings), breadth-first enumeration, second-order reduction |
 | `check_literal.py` | section 3 check; needs `explore_path.py` |
 | `exact_band.py` | exact rational T on path (6), exact Gram matrix |
-| `certify.py`, `certificates/cert_n3.json … cert_n9.json`, `logs/` | section 4 certificates |
-| `check_walls.py`, `certificates/wall_leak_n2_dmax0.json` | section 5.3 |
+| `certify.py`, `certificates/cert_n3.json … cert_n10.json`, `logs/` | section 4 certificates |
+| `verify_cert.py`, `certificates/verify_*.json` | independent re-check of each certificate from its stored rational brackets (all of n = 3..10 pass; smallest determinant at a bracket end 1.6e-73 against an error bound 7e-168) |
+| `check_walls.py`, `certificates/wall_leak_n*_dmax*.json`, `logs/check_walls_*.log` | section 5.3 |
 | `explore/` | scratch scripts behind sections 1, 4, 5.2 (not certificates) |
 
 Reproduce (Python 3.9 with numpy, scipy, mpmath; one core each; from this folder):
 
     python3 literal_mirror.py            # 3 min
     python3 check_literal.py 3           # seconds; 2 and 4 also run
-    python3 certify.py 3 4 5 6           # 20 s;  7: 1 min, 8: 3 min, 9: 8 min
+    python3 certify.py 3 4 5 6           # 20 s;  7: 1 min, 8: 3 min, 9: 8 min, 10: 25 min
     python3 check_walls.py 2 0           # 2 min
 
 ## 9. What I did not do
 
 No proof that the literal bond cannot grow. No all-n proof of nonresonance. No brute-force
 check of the nine-letter wall variant or of the d = 8 and d = 7 routes. No interacting or
-sector-selection result at d = 7. The leak test is truncated in wall displacement and run at
-n = 2 only (n = 3 at d_max = 0 was inspected by hand and shows the same two dominant entries).
+sector-selection result at d = 7. The leak test is truncated in wall displacement (d_max = 0 at n = 2, 3; d_max = 1 at n = 2)
+and uses one parameter set.

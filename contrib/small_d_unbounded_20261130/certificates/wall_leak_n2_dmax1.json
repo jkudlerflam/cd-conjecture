@@ -1,0 +1,43 @@
+{
+ "n": 2,
+ "dmax": 1,
+ "extra": 1,
+ "rows": [
+  {
+   "Db": 50.0,
+   "states": 201180,
+   "hermiticity": 0.0,
+   "T00": -4.5996027275587486e-09,
+   "T00_times_Db4": -0.02874751704724218,
+   "largest_other_entry_over_T00": 47.50697696409928,
+   "ratio_deviation_from_path_model": 0.0
+  },
+  {
+   "Db": 200.0,
+   "states": 201180,
+   "hermiticity": 0.0,
+   "T00": -3.589254348128296e-10,
+   "T00_times_Db4": -0.5742806957005274,
+   "largest_other_entry_over_T00": 43.423720677583205,
+   "ratio_deviation_from_path_model": 0.0
+  },
+  {
+   "Db": 800.0,
+   "states": 201180,
+   "hermiticity": 0.0,
+   "T00": -2.380969377790732e-11,
+   "T00_times_Db4": -9.752450571430838,
+   "largest_other_entry_over_T00": 42.19882769206965,
+   "ratio_deviation_from_path_model": 0.0
+  },
+  {
+   "Db": 3200.0,
+   "states": 201180,
+   "hermiticity": 0.0,
+   "T00": -1.5108561647685217e-12,
+   "T00_times_Db4": -158.42475138283174,
+   "largest_other_entry_over_T00": 41.87721503318138,
+   "ratio_deviation_from_path_model": 0.0
+  }
+ ]
+}

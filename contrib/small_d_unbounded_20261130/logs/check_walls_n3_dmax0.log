@@ -1,0 +1,4 @@
+{'Db': 50.0, 'states': 14175, 'hermiticity': 0.0, 'T00': -6.192973238533099e-19, 'T00_times_Db4': -3.8706082740831874e-12, 'largest_other_entry_over_T00': 172065728070.2802, 'ratio_deviation_from_path_model': 0.006633805025091227}
+{'Db': 200.0, 'states': 14175, 'hermiticity': 0.0, 'T00': -4.051757385397565e-21, 'T00_times_Db4': -6.482811816636104e-12, 'largest_other_entry_over_T00': 1908484401776.8633, 'ratio_deviation_from_path_model': 0.007762560998150675}
+{'Db': 800.0, 'states': 14175, 'hermiticity': 0.0, 'T00': -1.824140759193056e-23, 'T00_times_Db4': -7.471680549654757e-12, 'largest_other_entry_over_T00': 27463904588309.93, 'ratio_deviation_from_path_model': 0.008063806214565657}
+{'Db': 3200.0, 'states': 14175, 'hermiticity': 0.0, 'T00': -7.389931240618005e-26, 'T00_times_Db4': -7.748904540562265e-12, 'largest_other_entry_over_T00': 427454240559869.1, 'ratio_deviation_from_path_model': 0.00814021060406582}
