@@ -28,6 +28,7 @@ available. The full microscopic coefficient hierarchy and interacting
 infrared matching remain material. A nonzero-port comparison selects
 the original cell pattern on compatible rings with K=0.
 [November 29 work and evidence](contrib/d7_campaign_20261129/README.md)
+A November 30 analysis explains the stall: both carriers start at one junction, so the transfer is a positive Gram matrix read in mirror order, bits dimerize across junctions, and each further mode needs its own tuning (proved form; no proof that growth is impossible). A seven-letter rule change gives 2(n−1) Fermi points for every n if cell walls were inert (proved; certified n = 3..10), but walls built from the head letter leak by 8 to 14 orders of magnitude, so d = 7 is not reached. [November 30 analysis](contrib/small_d_unbounded_20261130/README.md)
 
 The modified **d=9** family still has the smallest physical dimension
 in this project with an all-n proof of a *diverging* leading mode count.

@@ -2,6 +2,20 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-11-30 — Why the seven-state rail stalls, and what a growing d=7 band would need
+
+The original seven-state bond has no structural reason to grow its mode count. Both
+carriers of a pair start at the same junction, so the cell-to-cell transfer is a positive
+Gram matrix read in mirror order. Bits dimerize across junctions like a dimerized chain,
+and each further pair of Fermi points needs its own tuning. Numerically there is no net
+spectral flow and a uniform chemical potential gives at most four Fermi points (n = 4..16).
+A new rule table on the same seven letters makes one carrier cross its whole cell first,
+which moves its base by one cell. If the cell walls were inert this gives 2(n−1) Fermi
+points at every n (proved; certified n = 3..10 and re-verified). Walls made from the head
+letter leak once charged, by 8 to 14 orders of magnitude at n = 2, 3, so this is not a d = 7
+result. The modified d = 9 family remains the smallest d with an all-n leading-band proof.
+[Analysis](contrib/small_d_unbounded_20261130/README.md) · REPORT §9.225
+
 ## 2026-11-29 — Growing the seven-state family
 
 Five continuing teams investigated larger cells, arbitrary-size crossing

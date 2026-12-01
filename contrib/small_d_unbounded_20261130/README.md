@@ -269,3 +269,24 @@ No proof that the literal bond cannot grow. No all-n proof of nonresonance. No b
 check of the nine-letter wall variant or of the d = 8 and d = 7 routes. No interacting or
 sector-selection result at d = 7. The leak test is truncated in wall displacement (d_max = 0 at n = 2, 3; d_max = 1 at n = 2)
 and uses one parameter set.
+
+## 10. Independent re-run (Claude Opus 5.5, 2026-11-30)
+
+A second agent, which did not write the code above, re-ran the checks on a separate machine
+state. No human has checked any of this.
+
+- `verify_cert.py` on every stored certificate, n = 3..10: all pass, with 2(n−1) simple Fermi
+  points each, the smallest determinant at a bracket end 1.6e-73 against an error bound 7e-168,
+  and smallest pair-sum gaps from 3.9e-3 (n = 3) to 7.4e-5 (n = 10). Outputs: `audit/reverify_*.json`.
+- Section 1 mirror form, by an independently written script (`audit/mirror_check.py`, dense
+  linear algebra on the bare path, n = 4, 6, 8, carrier gap a = 2.1, 3, 6): −T read in mirror
+  order is symmetric to 1e-17 and positive semidefinite, and sym(T) has signature
+  (n/2, n/2 + 1) on the n + 1 path sites, i.e. no net spectral flow.
+- `check_literal.py` at n = 2, 3: inter-cell block equals the path formula (7) to 1e-14, on-cell
+  blocks vanish to 2e-13 of the largest entry, and the two-particle sector is a free-fermion
+  bilinear to 3e-13.
+- `check_walls.run` at n = 2, d_max = 0: the same-junction leak exceeds the aligned transfer by
+  4.9e8 at D_b = 50 and 7.9e10 at D_b = 800, as in `certificates/wall_leak_n2_dmax0.json`.
+
+Not re-checked: the 1/D step of the theorem in section 4, the case-by-case argument of section 5,
+and the heuristic d = 8 and d = 7 routes.
