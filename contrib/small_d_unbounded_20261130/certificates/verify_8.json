@@ -1,0 +1,10 @@
+[
+ {
+  "n": 8,
+  "verified": true,
+  "fermi_points": 14,
+  "min_abs_det_at_bracket_ends": 2.4774996775921328e-49,
+  "det_error_bound": 3.893345122082231e-166,
+  "min_pair_sum_gap": 6.523184046989697e-05
+ }
+]

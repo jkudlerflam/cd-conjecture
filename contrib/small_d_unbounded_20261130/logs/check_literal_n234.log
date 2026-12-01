@@ -1,0 +1,39 @@
+n 2 charged states 525 hermiticity defect 0.0
+g^0: energy -0.05547014633523044 payload dependence 2.7755575615628914e-17 off-diagonal 0.0
+linear term 0.0
+one-body g^2 matrix / max (cell c bits, then cell c+1 bits), max = 4.4175176135305245e-09
+[[ 4.49400e-15 -2.19434e-18 -1.00000e+00 -1.33208e-03]
+ [-2.74292e-18  2.99600e-15 -1.28567e-03 -1.71992e-06]
+ [-1.00000e+00 -1.28567e-03 -1.49800e-15 -1.82861e-19]
+ [-1.33208e-03 -1.71992e-06  7.31446e-19  0.00000e+00]]
+on-cell blocks max: 4.494002387328678e-15 1.4980007957762263e-15
+inter-cell block vs path model: max abs diff / max = 1.0298755470961449e-14  sign -1.0 -1.0
+two-particle sector: charged states 500  max deviation from free-fermion prediction / max = 2.9960015915524525e-15
+n 3 charged states 1764 hermiticity defect 0.0
+g^0: energy -0.055468434667864594 payload dependence 6.938893903907228e-18 off-diagonal 0.0
+linear term 0.0
+one-body g^2 matrix / max (cell c bits, then cell c+1 bits), max = 9.679752016121454e-11
+[[ 1.02546e-13 -5.84163e-17 -8.14960e-21 -1.00000e+00 -1.52296e-01 -1.98250e-04]
+ [-7.51067e-17  0.00000e+00 -5.05530e-20 -1.07947e-01 -2.08509e-02 -2.77456e-05]
+ [-5.70472e-20 -4.96656e-20  3.41819e-14 -1.36265e-04 -2.69272e-05 -3.59014e-08]
+ [-1.00000e+00 -1.07947e-01 -1.36265e-04 -1.70909e-13 -4.46468e-16 -5.21574e-19]
+ [-1.52296e-01 -2.08509e-02 -2.69272e-05  1.33523e-16 -3.41819e-14 -2.20039e-19]
+ [-1.98250e-04 -2.77456e-05 -3.59014e-08  0.00000e+00 -3.17834e-19  3.41819e-14]]
+on-cell blocks max: 1.0254567817547886e-13 1.7090946362579808e-13
+inter-cell block vs path model: max abs diff / max = 8.678996199747637e-15  sign -1.0 -1.0
+two-particle sector: charged states 2744  max deviation from free-fermion prediction / max = 2.392732490761173e-13
+n 4 charged states 4455 hermiticity defect 0.0
+g^0: energy -0.055468418071108236 payload dependence 3.469446951953614e-17 off-diagonal 0.0
+linear term 0.0
+one-body g^2 matrix / max (cell c bits, then cell c+1 bits), max = 1.3334987559792898e-12
+[[-9.92494e-12 -3.78606e-17 -4.14101e-18 -4.04395e-21 -1.00000e+00 -2.11230e-01 -2.69300e-02 -3.45705e-05]
+ [-5.67909e-17  0.00000e+00 -3.54943e-18 -4.04395e-21 -1.27956e-01 -3.64434e-02 -5.81072e-03 -7.62346e-06]
+ [-3.54943e-18 -2.95786e-18 -9.92494e-12 -2.31083e-21 -1.25853e-02 -4.32531e-03 -7.94460e-04 -1.05586e-06]
+ [-5.77707e-21 -5.77707e-21 -4.04395e-21 -2.48123e-12 -1.57694e-05 -5.52344e-06 -1.02841e-06 -1.36841e-09]
+ [-1.00000e+00 -1.27956e-01 -1.25853e-02 -1.57694e-05 -7.44370e-12 -1.47751e-14  2.70940e-16  2.42637e-20]
+ [-2.11230e-01 -3.64434e-02 -4.32531e-03 -5.52344e-06 -3.15000e-14  1.24062e-11  3.12350e-16  1.05143e-19]
+ [-2.69300e-02 -5.81072e-03 -7.94460e-04 -1.02841e-06  7.63700e-17  5.15759e-16 -7.44370e-12  1.33378e-19]
+ [-3.45705e-05 -7.62346e-06 -1.05586e-06 -1.36841e-09 -7.22134e-20  2.51880e-19  2.55805e-19  7.44370e-12]]
+on-cell blocks max: 9.924935993756555e-12 1.2406169992195695e-11
+inter-cell block vs path model: max abs diff / max = 4.740150399849937e-14  sign -1.0 -1.0
+two-particle sector: charged states 9720  max deviation from free-fermion prediction / max = 3.473727597814794e-11

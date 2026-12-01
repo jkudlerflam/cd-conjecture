@@ -1,0 +1,477 @@
+[
+ {
+  "n": 4,
+  "gap_over_level_spacing": 0.03,
+  "signature": [
+   2,
+   2
+  ],
+  "singular_values_over_largest": [
+   1.0,
+   0.004514062631939755,
+   7.484263242688555e-05,
+   5.776137398154096e-07
+  ],
+  "max_fermi_points_uniform_mu": 2
+ },
+ {
+  "n": 4,
+  "gap_over_level_spacing": 0.3,
+  "signature": [
+   2,
+   2
+  ],
+  "singular_values_over_largest": [
+   1.0,
+   0.09359628776772638,
+   0.003585246186609583,
+   3.3034780916184496e-05
+  ],
+  "max_fermi_points_uniform_mu": 2
+ },
+ {
+  "n": 4,
+  "gap_over_level_spacing": 1.0,
+  "signature": [
+   2,
+   2
+  ],
+  "singular_values_over_largest": [
+   1.0,
+   0.02194646816507198,
+   0.00040417354195325535,
+   2.876636843448561e-06
+  ],
+  "max_fermi_points_uniform_mu": 2
+ },
+ {
+  "n": 4,
+  "gap_over_level_spacing": 3.0,
+  "signature": [
+   2,
+   2
+  ],
+  "singular_values_over_largest": [
+   1.0,
+   0.0021265018407530044,
+   4.373916135716551e-06,
+   6.792458434435838e-09
+  ],
+  "max_fermi_points_uniform_mu": 2
+ },
+ {
+  "n": 4,
+  "gap_over_level_spacing": 10.0,
+  "signature": [
+   2,
+   2
+  ],
+  "singular_values_over_largest": [
+   1.0,
+   6.284857342858865e-05,
+   3.81888409646337e-09,
+   2.2006860282512135e-13
+  ],
+  "max_fermi_points_uniform_mu": 0
+ },
+ {
+  "n": 6,
+  "gap_over_level_spacing": 0.03,
+  "signature": [
+   3,
+   3
+  ],
+  "singular_values_over_largest": [
+   1.0,
+   0.0064003971429397195,
+   0.0002882838190816564,
+   1.05759150131474e-05,
+   1.8483822281398565e-07
+  ],
+  "max_fermi_points_uniform_mu": 4
+ },
+ {
+  "n": 6,
+  "gap_over_level_spacing": 0.3,
+  "signature": [
+   3,
+   3
+  ],
+  "singular_values_over_largest": [
+   1.0,
+   0.14807702458584684,
+   0.012617862749450556,
+   0.0005838664151721231,
+   1.1620691953176288e-05
+  ],
+  "max_fermi_points_uniform_mu": 2
+ },
+ {
+  "n": 6,
+  "gap_over_level_spacing": 1.0,
+  "signature": [
+   3,
+   3
+  ],
+  "singular_values_over_largest": [
+   1.0,
+   0.037493460154412024,
+   0.001406611775344099,
+   4.4095045540079964e-05,
+   7.904562397295623e-07
+  ],
+  "max_fermi_points_uniform_mu": 2
+ },
+ {
+  "n": 6,
+  "gap_over_level_spacing": 3.0,
+  "signature": [
+   3,
+   3
+  ],
+  "singular_values_over_largest": [
+   1.0,
+   0.005973053476679465,
+   3.5312628073443985e-05,
+   2.0531155459705402e-07,
+   1.0827995305128811e-09
+  ],
+  "max_fermi_points_uniform_mu": 2
+ },
+ {
+  "n": 6,
+  "gap_over_level_spacing": 10.0,
+  "signature": [
+   3,
+   3
+  ],
+  "singular_values_over_largest": [
+   1.0,
+   0.00030215322224393543,
+   8.853895598992819e-08,
+   2.5633187990315555e-11,
+   7.351444600227104e-15
+  ],
+  "max_fermi_points_uniform_mu": 0
+ },
+ {
+  "n": 8,
+  "gap_over_level_spacing": 0.03,
+  "signature": [
+   4,
+   4
+  ],
+  "singular_values_over_largest": [
+   1.0,
+   0.007588343890319765,
+   0.0005844164740337823,
+   3.7277908303381655e-05,
+   1.6327381356033939e-06
+  ],
+  "max_fermi_points_uniform_mu": 2
+ },
+ {
+  "n": 8,
+  "gap_over_level_spacing": 0.3,
+  "signature": [
+   4,
+   4
+  ],
+  "singular_values_over_largest": [
+   1.0,
+   0.1882903852810395,
+   0.02335223641609477,
+   0.0019231017299661554,
+   9.76739877524655e-05
+  ],
+  "max_fermi_points_uniform_mu": 2
+ },
+ {
+  "n": 8,
+  "gap_over_level_spacing": 1.0,
+  "signature": [
+   4,
+   4
+  ],
+  "singular_values_over_largest": [
+   1.0,
+   0.05296530032693282,
+   0.0029013797836708924,
+   0.00015087654748012502,
+   6.467938223717568e-06
+  ],
+  "max_fermi_points_uniform_mu": 2
+ },
+ {
+  "n": 8,
+  "gap_over_level_spacing": 3.0,
+  "signature": [
+   4,
+   4
+  ],
+  "singular_values_over_largest": [
+   1.0,
+   0.011828618991624684,
+   0.00014019516996812773,
+   1.6471708565689688e-06,
+   1.9137354364271444e-08
+  ],
+  "max_fermi_points_uniform_mu": 2
+ },
+ {
+  "n": 8,
+  "gap_over_level_spacing": 10.0,
+  "signature": [
+   4,
+   4
+  ],
+  "singular_values_over_largest": [
+   1.0,
+   0.0009291386942394967,
+   8.40681478660475e-07,
+   7.519235341867033e-10,
+   6.687629816033805e-13
+  ],
+  "max_fermi_points_uniform_mu": 0
+ },
+ {
+  "n": 10,
+  "gap_over_level_spacing": 0.03,
+  "signature": [
+   5,
+   5
+  ],
+  "singular_values_over_largest": [
+   1.0,
+   0.008396183771882382,
+   0.0009246892438668663,
+   8.039724453554052e-05,
+   5.492986689741038e-06
+  ],
+  "max_fermi_points_uniform_mu": 2
+ },
+ {
+  "n": 10,
+  "gap_over_level_spacing": 0.3,
+  "signature": [
+   5,
+   5
+  ],
+  "singular_values_over_largest": [
+   1.0,
+   0.21806104443419563,
+   0.033995166317003896,
+   0.0038497758712584557,
+   0.000308065412965298
+  ],
+  "max_fermi_points_uniform_mu": 2
+ },
+ {
+  "n": 10,
+  "gap_over_level_spacing": 1.0,
+  "signature": [
+   5,
+   5
+  ],
+  "singular_values_over_largest": [
+   1.0,
+   0.06750076746738755,
+   0.004766960381794207,
+   0.0003308757672146395,
+   2.115546491743879e-05
+  ],
+  "max_fermi_points_uniform_mu": 2
+ },
+ {
+  "n": 10,
+  "gap_over_level_spacing": 3.0,
+  "signature": [
+   5,
+   5
+  ],
+  "singular_values_over_largest": [
+   1.0,
+   0.019033284341054686,
+   0.0003670442752936081,
+   7.03042000768248e-06,
+   1.3397677077196203e-07
+  ],
+  "max_fermi_points_uniform_mu": 2
+ },
+ {
+  "n": 10,
+  "gap_over_level_spacing": 10.0,
+  "signature": [
+   5,
+   5
+  ],
+  "singular_values_over_largest": [
+   1.0,
+   0.0021229732989122177,
+   4.412004180777691e-06,
+   9.069222676170832e-09,
+   1.854160617428205e-11
+  ],
+  "max_fermi_points_uniform_mu": 0
+ },
+ {
+  "n": 12,
+  "gap_over_level_spacing": 0.03,
+  "signature": [
+   6,
+   6
+  ],
+  "singular_values_over_largest": [
+   1.0,
+   0.008986116146466433,
+   0.0012876300970593839,
+   0.00013745818738427522,
+   1.2341921402591755e-05
+  ],
+  "max_fermi_points_uniform_mu": 4
+ },
+ {
+  "n": 12,
+  "gap_over_level_spacing": 0.3,
+  "signature": [
+   6,
+   6
+  ],
+  "singular_values_over_largest": [
+   1.0,
+   0.24027070877766804,
+   0.04387087003244644,
+   0.006115060617908913,
+   0.0006468130391939741
+  ],
+  "max_fermi_points_uniform_mu": 2
+ },
+ {
+  "n": 12,
+  "gap_over_level_spacing": 1.0,
+  "signature": [
+   6,
+   6
+  ],
+  "singular_values_over_largest": [
+   1.0,
+   0.0808435236786322,
+   0.006875237192811197,
+   0.0005820193534071771,
+   4.734071138830326e-05
+  ],
+  "max_fermi_points_uniform_mu": 2
+ },
+ {
+  "n": 12,
+  "gap_over_level_spacing": 3.0,
+  "signature": [
+   6,
+   6
+  ],
+  "singular_values_over_largest": [
+   1.0,
+   0.02694266597507574,
+   0.000742481909267312,
+   2.0357285470369967e-05,
+   5.558710543146481e-07
+  ],
+  "max_fermi_points_uniform_mu": 2
+ },
+ {
+  "n": 12,
+  "gap_over_level_spacing": 10.0,
+  "signature": [
+   5,
+   6
+  ],
+  "singular_values_over_largest": [
+   1.0,
+   0.003967770320581497,
+   1.5504388656803056e-05,
+   5.996367981985216e-08,
+   2.3070116815726062e-10
+  ],
+  "max_fermi_points_uniform_mu": 0
+ },
+ {
+  "n": 16,
+  "gap_over_level_spacing": 0.03,
+  "signature": [
+   7,
+   8
+  ],
+  "singular_values_over_largest": [
+   1.0,
+   0.009816021238348339,
+   0.0020390626530743007,
+   0.00028336919455002665,
+   3.534345406310682e-05
+  ],
+  "max_fermi_points_uniform_mu": 2
+ },
+ {
+  "n": 16,
+  "gap_over_level_spacing": 0.3,
+  "signature": [
+   8,
+   8
+  ],
+  "singular_values_over_largest": [
+   1.0,
+   0.2695700895639572,
+   0.060686630954822525,
+   0.010987272436291749,
+   0.0016236361490062237
+  ],
+  "max_fermi_points_uniform_mu": 2
+ },
+ {
+  "n": 16,
+  "gap_over_level_spacing": 1.0,
+  "signature": [
+   8,
+   8
+  ],
+  "singular_values_over_largest": [
+   1.0,
+   0.10406241767278875,
+   0.01144614795669602,
+   0.001264699475880562,
+   0.00013801099929253318
+  ],
+  "max_fermi_points_uniform_mu": 2
+ },
+ {
+  "n": 16,
+  "gap_over_level_spacing": 3.0,
+  "signature": [
+   8,
+   8
+  ],
+  "singular_values_over_largest": [
+   1.0,
+   0.04322047129118295,
+   0.0019373310586968014,
+   8.667623280542752e-05,
+   3.865350659468982e-06
+  ],
+  "max_fermi_points_uniform_mu": 2
+ },
+ {
+  "n": 16,
+  "gap_over_level_spacing": 10.0,
+  "signature": [
+   6,
+   6
+  ],
+  "singular_values_over_largest": [
+   1.0,
+   0.009485246186808247,
+   8.975851919043026e-05,
+   8.419099554033828e-07,
+   7.858828936640956e-09
+  ],
+  "max_fermi_points_uniform_mu": 0
+ }
+]

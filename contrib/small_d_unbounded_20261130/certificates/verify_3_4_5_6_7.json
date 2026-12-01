@@ -1,0 +1,42 @@
+[
+ {
+  "n": 3,
+  "verified": true,
+  "fermi_points": 4,
+  "min_abs_det_at_bracket_ends": 3.8284023385929985e-10,
+  "det_error_bound": 5.548871422247432e-162,
+  "min_pair_sum_gap": 0.003924948002544313
+ },
+ {
+  "n": 4,
+  "verified": true,
+  "fermi_points": 6,
+  "min_abs_det_at_bracket_ends": 1.192971822560671e-15,
+  "det_error_bound": 7.852081708087601e-163,
+  "min_pair_sum_gap": 0.001685052114492755
+ },
+ {
+  "n": 5,
+  "verified": true,
+  "fermi_points": 8,
+  "min_abs_det_at_bracket_ends": 7.176681590310815e-23,
+  "det_error_bound": 1.2955454057052929e-163,
+  "min_pair_sum_gap": 0.0012734739545900273
+ },
+ {
+  "n": 6,
+  "verified": true,
+  "fermi_points": 10,
+  "min_abs_det_at_bracket_ends": 2.8392392998322276e-31,
+  "det_error_bound": 1.169804883595774e-164,
+  "min_pair_sum_gap": 0.00033570658112971484
+ },
+ {
+  "n": 7,
+  "verified": true,
+  "fermi_points": 12,
+  "min_abs_det_at_bracket_ends": 6.644711800575672e-38,
+  "det_error_bound": 2.5911261543983006e-165,
+  "min_pair_sum_gap": 0.000618194189230637
+ }
+]
