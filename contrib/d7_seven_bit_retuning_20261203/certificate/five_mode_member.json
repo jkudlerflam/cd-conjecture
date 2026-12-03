@@ -1,0 +1,82 @@
+{
+  "physical_inputs": {
+    "n": 7,
+    "mass": "1.88619",
+    "mu": "-0.3150136966",
+    "eta": "0.3703193093",
+    "kappaL": [
+      "0.02748936598",
+      "0"
+    ],
+    "kappaR": [
+      "-0.2000937834",
+      "3e-9"
+    ]
+  },
+  "working_precision_bits": 768,
+  "crossing_inertias_in_increasing_chart_momentum": [
+    {
+      "negative": 4,
+      "zero": 1,
+      "positive": 2
+    },
+    {
+      "negative": 4,
+      "zero": 1,
+      "positive": 2
+    },
+    {
+      "negative": 4,
+      "zero": 1,
+      "positive": 2
+    },
+    {
+      "negative": 4,
+      "zero": 1,
+      "positive": 2
+    },
+    {
+      "negative": 4,
+      "zero": 1,
+      "positive": 2
+    },
+    {
+      "negative": 4,
+      "zero": 1,
+      "positive": 2
+    },
+    {
+      "negative": 4,
+      "zero": 1,
+      "positive": 2
+    },
+    {
+      "negative": 4,
+      "zero": 1,
+      "positive": 2
+    },
+    {
+      "negative": 4,
+      "zero": 1,
+      "positive": 2
+    },
+    {
+      "negative": 4,
+      "zero": 1,
+      "positive": 2
+    }
+  ],
+  "finite_ring_sector_comparison": {
+    "cell_sites": 8,
+    "nu": "5/3",
+    "g": "0.000001",
+    "lambda": "0.000001",
+    "illegal_pair_penalty": "0",
+    "delta": "[0.00680475842818323 +/- 1.90e-18]",
+    "tau": "[6.75743241919865e-28 +/- 4.82e-43]",
+    "epsilon_upper": "[3.48080398472372e-28 +/- 2.86e-43]",
+    "sigma_lower": "0.0038620308446533865553",
+    "gamma_lower": "0.00042911453829482072837",
+    "margin_per_wrong_cell_lower": "0.0038592024175286403652"
+  }
+}

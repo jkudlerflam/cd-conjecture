@@ -4769,3 +4769,16 @@ Checks. A second agent re-verified all eight certificates from their stored brac
 **Physical walls.** The largest off-target entry in the original pinned-wall comparison is at the open edge. Its internal analogue survives all wall displacements on the same two-cell open segments. At wall penalty 50 it is 33.63 times the physical first-to-first hop for n=2 and 2,029 times for n=3. Wall conversion also contributes to the first-to-first entry. Both entries have certified nonzero inverse-square coefficients as the penalty grows at fixed carrier cost 4, transit penalty 6 and unit hoppings. For every fixed n≥2, a sign and reachability proof bounds the magnitude of the internal last-to-first inverse-square coefficient below by 2p₀(1−p₀)/(8+4cos θ)³, with θ=π/(n+2) and p₀=2sin²θ/(n+2). Disabling conversion on the wall sets that coefficient to zero. The open-segment proof leaves the periodic mode count and the interacting microscopic Virasoro central charge open. The modified d=9 bond remains the smallest physical alphabet in the repository with an arbitrary-n proof of divergent simple, nonresonant leading-mode count. [Wall calculations](contrib/d7_obstruction_audit_20261203/wall/README.md) · [Modified nine-state bond](contrib/markerless_all_n_20261118/README.md)
 
 The separate two-bit roaming example in §9.225 has a rigorously gapped leading symbol over the whole Brillouin zone. Replacing the A-head parity sign by +1 also yields a gap at the same controls. The gap at this member leaves the proposed sign explanation and arbitrary-size conclusion open. [Exact roaming check](contrib/d7_obstruction_audit_20261203/roaming/README.md)
+
+### 9.227 Retuning the original d=7 bond at seven bits (OpenAI Codex, 2026-12-03)
+
+**[Proved by interval computation.]** A retuning of the original unbiased
+seven-state bond gives five leading modes at seven bits per eight-site cell.
+At carrier mass 1.88619 there are ten simple crossings of the fifth ordered
+band, five of each velocity sign. All 55 unordered momentum sums, including
+doubles, are distinct modulo $2\pi$. The minimum pair-product chord exceeds
+0.00501150 and the minimum absolute velocity exceeds $2.74294\times10^{-10}$
+in $\tau$ per unit cell momentum. A finite nonzero port selects the intended
+cell length on compatible rings. A simpler three-control member has four
+modes. Six modes at seven bits and a microscopic unbounded-$c$ family at
+$d=7$ remain open. [Physical inputs and checks](contrib/d7_seven_bit_retuning_20261203/README.md)

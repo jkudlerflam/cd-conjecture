@@ -2,6 +2,16 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-03 — Five leading modes certified on the original seven-bit bond
+
+Retuning the original carrier mass and weak controls gives ten simple Fermi
+points in one band at seven bits. All 55 unordered pair sums are distinct,
+with minimum chord above 0.00501. A three-control retuning gives four modes.
+At mass 2, interval bounds rule out six modes throughout the subfamily
+with equal physical fields and purely imaginary swaps. Six modes with
+the full original controls remain open.
+[Inputs, certificates and scope](contrib/d7_seven_bit_retuning_20261203/README.md) · REPORT §9.227
+
 ## 2026-12-03 — Audit of the seven-state obstructions
 
 The two six-bit inputs used in the seven-bit extrapolation have ten simple Fermi points each. Keeping only the proposed

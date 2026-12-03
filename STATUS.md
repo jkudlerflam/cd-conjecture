@@ -13,12 +13,14 @@ Latorre and Sierra ([arXiv:2403.17242](https://arxiv.org/abs/2403.17242)) conjec
 Current priority (set 2026-11-17): large c at d = 2, and unbounded c at the smallest fixed d, while tracking term counts, coefficient hierarchy and strength of evidence.
 
 At **d=7** the original bond now has exact certificates for eight
-simple Fermi points at n=4 and n=5, and ten at n=6. Adding one
-diagonal two-site projector yields ten already at n=5. Both five-mode
+simple Fermi points at n=4 and n=5, and ten at n=6 and n=7. Adding one
+diagonal two-site projector yields ten already at n=5. These five-mode
 examples separate all 55 momentum pair sums. Their small slopes and
 sensitive coefficients remain a practical limitation. Directly reusing
 the two tested six-bit mass and control tuples at n=7 gives zero
-crossings. A separate
+crossings. A seven-bit retuning gives ten in the fifth band, with minimum
+pair-product chord above 0.00501. Six modes at seven bits remain open.
+A separate
 all-size proof gives two nonresonant leading modes for every n≥3.
 The two swap magnitudes can approach equality and can be exactly equal
 on n divisible by four. The proof also bounds the count in its specified
@@ -27,7 +29,7 @@ of 1.65, and alternatives with fewer terms or tied swap phases are
 available. The full microscopic coefficient hierarchy and interacting
 infrared matching remain material. A nonzero-port comparison selects
 the original cell pattern on compatible rings with K=0.
-[November 29 work and evidence](contrib/d7_campaign_20261129/README.md)
+[Seven-bit retuning](contrib/d7_seven_bit_retuning_20261203/README.md) · [November 29 work and evidence](contrib/d7_campaign_20261129/README.md)
 
 Both carriers of the original bond start at the same junction. Its transfer is a reflected submatrix of a positive Gram matrix. The signed endpoint crossing count stays small at zero background. On both six-bit witnesses, keeping only the proposed dimer hoppings gives zero crossings. The full bond gives ten. A different rule that sends one carrier across its cell gives 2(n−1) crossings counted with multiplicity for suitable backgrounds if the walls stay inert. Simple roots and separated pair sums are certified for n=3 through 10. With walls built from the head letter, a competing internal hop survives at order 1/D_b² on the open two-cell segment at every fixed n≥2, where D_b is the wall penalty. This result allows unrestricted wall motion. [December 3 audit](contrib/d7_obstruction_audit_20261203/README.md)
 

@@ -1,0 +1,41 @@
+{
+  "model": "literal d=7 seven-bit leading symbol",
+  "mass": "2",
+  "mu": "0",
+  "eta": "0",
+  "Re_kappaL": "0",
+  "Re_kappaR": "0",
+  "Im_kappaL_and_Im_kappaR": "all real amplitudes",
+  "excludes_at_least_12_unit_roots_counting_multiplicity": true,
+  "precision_bits": 224,
+  "normalization": 32,
+  "charts": {
+    "central": {
+      "excluded_leaves": 2534,
+      "max_depth": 25,
+      "leaves_by_witness_harmonic": {
+        "1": 46,
+        "2": 76,
+        "3": 100,
+        "4": 778,
+        "5": 1534
+      }
+    },
+    "left": {
+      "excluded_leaves": 41,
+      "max_depth": 7,
+      "leaves_by_witness_harmonic": {
+        "4": 16,
+        "5": 25
+      }
+    },
+    "right": {
+      "excluded_leaves": 92,
+      "max_depth": 9,
+      "leaves_by_witness_harmonic": {
+        "4": 16,
+        "5": 76
+      }
+    }
+  }
+}

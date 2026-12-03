@@ -108,9 +108,11 @@ These are explicit cell constructions. Gapped cells of length n carry logical pa
 
 Numerics on the logical vacancy model give c = 2.0, 2.9 ± 0.1 and 3.98 ± 0.05 at n = 1, 2, 3, and the projected d = 4464 chain gives c = 3.00 ± 0.02 at n = 2. Intermediate versions (a d = 12 mobile proposal, d = 20 and 22 all-n families, a d = 24 one-vacancy chain) are kept in `contrib/` and described in UPDATES.md.
 
-At physical **d=7**, the original bond has five leading modes at n=6.
+At physical **d=7**, the original bond has five leading modes at both n=6
+and n=7. The seven-bit retuning has ten crossings in one band and minimum
+pair-sum chord above 0.00501. Six modes at seven bits remain open.
 One additional diagonal nearest-neighbour projector yields five at n=5.
-Both examples have ten simple Fermi points and 55 distinct momentum
+These five-mode examples have ten simple Fermi points and 55 distinct momentum
 pair sums. A separate analytic construction gives exactly two
 nonresonant leading modes for every n≥3. Independent checks include the
 full two-cell Fock space through n=4. A three-mode finite member has a
@@ -122,7 +124,7 @@ reproduced the five-mode examples and found that the proposed independent-dimer
 approximation loses all ten crossings. A different seven-letter rule gives a
 growing count with inert cell walls. The proposed head-letter walls allow a
 competing hop. A diverging mode count for a physical d=7 family and its
-microscopic CFT are open. [Seven-state results](contrib/d7_campaign_20261129/README.md) · [Obstruction audit](contrib/d7_obstruction_audit_20261203/README.md)
+microscopic CFT are open. [Seven-bit retuning](contrib/d7_seven_bit_retuning_20261203/README.md) · [Seven-state results](contrib/d7_campaign_20261129/README.md) · [Obstruction audit](contrib/d7_obstruction_audit_20261203/README.md)
 
 ### Growing d with c/d → ∞ (conditional)
 

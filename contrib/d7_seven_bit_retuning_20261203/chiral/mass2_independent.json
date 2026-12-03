@@ -1,0 +1,38 @@
+{
+  "model": "literal seven-bit d=7, mass 2, zero fields and imaginary swaps",
+  "excludes_at_least_12_unit_roots_counting_multiplicity": true,
+  "method": "direct grid hopping, determinant interpolation, bivariate Bernstein bounds",
+  "precision_bits": 512,
+  "charts": {
+    "central": {
+      "excluded_leaves": 162,
+      "max_depth": 21,
+      "covered_fraction_of_chart": "1",
+      "leaves_by_witness_harmonic": {
+        "1": 20,
+        "2": 4,
+        "3": 10,
+        "4": 52,
+        "5": 76
+      }
+    },
+    "left": {
+      "excluded_leaves": 5,
+      "max_depth": 3,
+      "covered_fraction_of_chart": "1",
+      "leaves_by_witness_harmonic": {
+        "4": 2,
+        "5": 3
+      }
+    },
+    "right": {
+      "excluded_leaves": 23,
+      "max_depth": 7,
+      "covered_fraction_of_chart": "1",
+      "leaves_by_witness_harmonic": {
+        "4": 8,
+        "5": 15
+      }
+    }
+  }
+}

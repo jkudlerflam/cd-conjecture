@@ -1,0 +1,53 @@
+{
+  "model": "literal d=7 seven-bit leading symbol",
+  "mass": "2",
+  "eta": "0",
+  "Re_kappaL": "0",
+  "Re_kappaR": "0",
+  "mu_Im_kappaL_Im_kappaR": "three independent arbitrary real amplitudes",
+  "excludes_at_least_12_unit_roots_counting_multiplicity": true,
+  "precision_bits": 224,
+  "independent_physical_determinant_checks": 12,
+  "excluded_leaves": 133194,
+  "charts": {
+    "central": {
+      "excluded_leaves": 126906,
+      "max_depth": 41,
+      "covered_fraction_of_chart": "1",
+      "leaves_by_witness_harmonic": {
+        "1": 1118,
+        "2": 1620,
+        "3": 2940,
+        "4": 23638,
+        "5": 97590
+      }
+    },
+    "left": {
+      "excluded_leaves": 2042,
+      "max_depth": 15,
+      "covered_fraction_of_chart": "1",
+      "leaves_by_witness_harmonic": {
+        "4": 512,
+        "5": 1530
+      }
+    },
+    "right": {
+      "excluded_leaves": 3328,
+      "max_depth": 18,
+      "covered_fraction_of_chart": "1",
+      "leaves_by_witness_harmonic": {
+        "4": 768,
+        "5": 2560
+      }
+    },
+    "field": {
+      "excluded_leaves": 918,
+      "max_depth": 11,
+      "covered_fraction_of_chart": "1",
+      "leaves_by_witness_harmonic": {
+        "1": 6,
+        "5": 912
+      }
+    }
+  }
+}
