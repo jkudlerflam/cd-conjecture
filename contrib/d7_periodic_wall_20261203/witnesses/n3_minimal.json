@@ -1,0 +1,10 @@
+{
+ "name": "n3_minimal",
+ "n": 3,
+ "controls": {
+  "mu": "513973514301/10000000000000",
+  "kRre": "4273757637/250000000000",
+  "kRim": "-57032021279/2500000000000000"
+ },
+ "note": "leading order (Db^-2); controls in units of u = |T[n-1][0]|; found by witness.py (cancellation of c0, c1, then detuning)"
+}

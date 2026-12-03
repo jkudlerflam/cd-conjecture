@@ -1,0 +1,144 @@
+{
+ "n": 3,
+ "K": 3,
+ "witness": {
+  "name": "n3_minimal",
+  "n": 3,
+  "controls": {
+   "mu": "513973514301/10000000000000",
+   "kRre": "4273757637/250000000000",
+   "kRim": "-57032021279/2500000000000000"
+  },
+  "note": "leading order (Db^-2); controls in units of u = |T[n-1][0]|; found by witness.py (cancellation of c0, c1, then detuning)"
+ },
+ "rows": [
+  {
+   "Db": 3200.0,
+   "states": 223630,
+   "rel_dev_M": 0.005313642794470531,
+   "rel_dev_T1": 0.00271656814222501,
+   "T1_last_column_over_max": 2.3330757499103376e-09,
+   "T2_over_maxT1_boundary_cells": 2.952509387544248e-19,
+   "one_particle_g0_spread": 0.0,
+   "fermi_points_at_leading_witness": 0,
+   "sign_changes_at_leading_witness": 0,
+   "retuned_controls": [
+    0.05117882701767583,
+    0.01708036229985785,
+    1.69849373577195e-17
+   ],
+   "retuned_residual_over_top": 6.351902155109412e-13,
+   "retuned_fermi_points": 4,
+   "retuned_harmonics_abs": [
+    3.7491710718623784e-18,
+    1.5133226616375957e-18,
+    5.902438325260693e-06,
+    1.6006272597372152e-18
+   ],
+   "detuned_fermi_points": 4,
+   "detuned_pair_chord": 0.2513147238553887,
+   "detuned_controls": [
+    0.051182960518949,
+    0.01705906016782618,
+    -2.5525843881535177e-05
+   ],
+   "witness_shift_relative": 0.004065318976926433
+  },
+  {
+   "Db": 800.0,
+   "states": 223630,
+   "rel_dev_M": 0.020703742490712298,
+   "rel_dev_T1": 0.010881643320440544,
+   "T1_last_column_over_max": 3.6722008309039784e-08,
+   "T2_over_maxT1_boundary_cells": 7.236361204257678e-17,
+   "one_particle_g0_spread": 0.0,
+   "fermi_points_at_leading_witness": 0,
+   "sign_changes_at_leading_witness": 0,
+   "retuned_controls": [
+    0.05054553631770374,
+    0.016955717811341336,
+    -4.290056609320331e-18
+   ],
+   "retuned_residual_over_top": 1.6235422560607078e-13,
+   "retuned_fermi_points": 4,
+   "retuned_harmonics_abs": [
+    8.025206263262993e-19,
+    1.0627256292080748e-18,
+    5.805417807035843e-06,
+    7.150457434942706e-18
+   ],
+   "detuned_fermi_points": 4,
+   "detuned_pair_chord": 0.33196102235420544,
+   "detuned_controls": [
+    0.05054801002035958,
+    0.016929713066042844,
+    -2.0232803458821087e-05
+   ],
+   "witness_shift_relative": 0.01594058136163005
+  },
+  {
+   "Db": 200.0,
+   "states": 223630,
+   "rel_dev_M": 0.0747198416804283,
+   "rel_dev_T1": 0.04362863958013632,
+   "T1_last_column_over_max": 5.510531200331154e-07,
+   "T2_over_maxT1_boundary_cells": 1.564599645723131e-14,
+   "one_particle_g0_spread": 8.673617379884035e-19,
+   "fermi_points_at_leading_witness": 0,
+   "sign_changes_at_leading_witness": 0,
+   "retuned_controls": [
+    0.04820715843772545,
+    0.016506197277431304,
+    9.010191731740283e-18
+   ],
+   "retuned_residual_over_top": 9.782450051774531e-14,
+   "retuned_fermi_points": 4,
+   "retuned_harmonics_abs": [
+    5.336883178211304e-19,
+    2.959630665216058e-19,
+    5.4555690547514695e-06,
+    5.699461483944692e-16
+   ],
+   "detuned_fermi_points": 4,
+   "detuned_pair_chord": 0.36439434194713016,
+   "detuned_controls": [
+    0.04820969332203226,
+    0.016479229282474684,
+    -2.1915312574809656e-05
+   ],
+   "witness_shift_relative": 0.05989320616785202
+  },
+  {
+   "Db": 50.0,
+   "states": 223630,
+   "rel_dev_M": 0.20429186553380407,
+   "rel_dev_T1": 0.17000967414227477,
+   "T1_last_column_over_max": 6.963680789301932e-06,
+   "T2_over_maxT1_boundary_cells": 2.188160208086385e-12,
+   "one_particle_g0_spread": 1.1449174941446927e-16,
+   "fermi_points_at_leading_witness": 0,
+   "sign_changes_at_leading_witness": 0,
+   "retuned_controls": [
+    0.04120692550808274,
+    0.015256024386815037,
+    8.228345893376337e-18
+   ],
+   "retuned_residual_over_top": 6.736202491000122e-13,
+   "retuned_fermi_points": 4,
+   "retuned_harmonics_abs": [
+    3.0179437428599935e-18,
+    1.3150225894669595e-18,
+    4.480185604414514e-06,
+    3.829164212454964e-14
+   ],
+   "detuned_fermi_points": 4,
+   "detuned_pair_chord": 0.3333051785931589,
+   "detuned_controls": [
+    0.04120901624260488,
+    0.015230614823700219,
+    -2.2571708526529745e-05
+   ],
+   "witness_shift_relative": 0.19117355802214375
+  }
+ ]
+}

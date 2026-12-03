@@ -1,0 +1,8 @@
+{
+ "n": 3,
+ "K": 3,
+ "P_states": 636,
+ "one_body_max": 0.000301910354276035,
+ "two_particle_free_fermion_rel_dev": 2.8729115305379007e-15,
+ "seconds": 0.2
+}

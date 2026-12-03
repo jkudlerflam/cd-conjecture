@@ -1,0 +1,17 @@
+{
+ "n": 3,
+ "unit": "u = max|T_c|",
+ "sym_T_inertia_neg_pos": [
+  2,
+  1
+ ],
+ "inertia_certified": true,
+ "no_eigenvalue_within": 1e-30,
+ "product_singular_values_sq": 3.404248907398848e-07,
+ "product_singular_values": 0.0005834594165320196,
+ "left_null_vector_normalised": [
+  -0.9997047780110632,
+  0.024281499058206594,
+  -0.0008750001926008407
+ ]
+}

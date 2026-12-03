@@ -1,0 +1,23 @@
+{
+ "n": 2,
+ "K": 3,
+ "template": "hard",
+ "Db": 50.0,
+ "literal_states": 3360760,
+ "geometries": 36530,
+ "hermiticity_defect": 0.0,
+ "one_body_max": 1.6230025416004204e-07,
+ "one_body_max_rel_diff_literal_vs_geometry": 2.0875702299740155e-14,
+ "vacuum_g2_literal": -2.4395857802526483e-06,
+ "vacuum_g2_geometry": -2.4395857802526487e-06,
+ "g0_energy": -0.030532819649418487,
+ "g0_energy_geometry": -0.030532819649418494,
+ "g0_payload_spread": 4.4425921275070834e-13,
+ "g0_offdiagonal_max": 0.0,
+ "particle_number_mixing_g2": 0.0,
+ "two_particle_free_fermion_rel_dev": 2.743079207430795e-07,
+ "seconds": 1018.8
+}
+real 1019.88
+user 1016.52
+sys 549.47

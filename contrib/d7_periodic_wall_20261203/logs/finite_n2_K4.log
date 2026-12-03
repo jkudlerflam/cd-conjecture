@@ -1,0 +1,23 @@
+{'n': 2, 'K': 4, 'geometries': 2279445, 'nnz': 11986620, 'build_s': 81.7}
+{'Db': 3200.0, 'margin': 3.6568542494923797, 'vacuum': np.float64(-2.9432246397825735e-10), 'g0_one_particle_spread': 1.0842021724855044e-19, 'solver': 'PCG', 'pcg_worst_rel_residual': np.float64(9.044158075817926e-16), 'seconds': 157.6}
+{'Db': 800.0, 'margin': 3.6568542494923797, 'vacuum': np.float64(-5.465620044704333e-09), 'g0_one_particle_spread': 1.5178830414797062e-17, 'solver': 'PCG', 'pcg_worst_rel_residual': np.float64(1.020847497483522e-15), 'seconds': 164.7}
+{'Db': 200.0, 'margin': 3.6568542494923797, 'vacuum': np.float64(-1.2972363770136587e-07), 'g0_one_particle_spread': 3.2439329000766293e-15, 'solver': 'PCG', 'pcg_worst_rel_residual': np.float64(1.0069772093290055e-15), 'seconds': 160.8}
+{'Db': 50.0, 'margin': 3.6568542494923797, 'vacuum': np.float64(-3.6593812071521417e-06), 'g0_one_particle_spread': 4.442488044098525e-13, 'solver': 'PCG', 'pcg_worst_rel_residual': np.float64(1.025911028883437e-15), 'seconds': 167.4}
+      733.95 real       634.32 user        74.97 sys
+          2165506048  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+             1385162  page reclaims
+                   0  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                1665  voluntary context switches
+              650853  involuntary context switches
+       1851360749650  instructions retired
+       2302221994137  cycles elapsed
+          1649344512  peak memory footprint
