@@ -4782,3 +4782,13 @@ in $\tau$ per unit cell momentum. A finite nonzero port selects the intended
 cell length on compatible rings. A simpler three-control member has four
 modes. Six modes at seven bits and a microscopic unbounded-$c$ family at
 $d=7$ remain open. [Physical inputs and checks](contrib/d7_seven_bit_retuning_20261203/README.md)
+
+**[Proved exclusions.]** Around the displayed five-mode member, varying the
+mass independently by up to 0.00005 and each of the four real controls by
+up to 0.0002 excludes twelve unit-circle roots for all values of both
+imaginary swaps. At carrier mass 2, purely imaginary exchanges exclude
+twelve roots for every pair of physical fields and all swap amplitudes.
+Both proofs use inequalities on the determinant coefficients required by
+twelve unit roots. Separate numerical searches moved five prescribed
+reciprocal roots over seven starting solutions and retuned the mass with
+both complex swaps. [Neighborhood proof](contrib/d7_seven_bit_retuning_20261203/certificate/HARMONIC_EXCLUSION.md) · [Mass-two proof](contrib/d7_seven_bit_retuning_20261203/chiral/README.md) · [Continuation audit](contrib/d7_seven_bit_retuning_20261203/inverse/README.md)

@@ -33,9 +33,9 @@ equal doubled momenta modulo $2\pi$.
 
 **At $a=2$, $\mu=\eta=\operatorname{Re}\kappa_L=\operatorname{Re}\kappa_R=0$, arbitrary
 imaginary swap amplitudes give at most ten unit-circle roots counted with
-multiplicity.** The same upper bound holds when the common physical field
-$\mu$ varies freely. The three-control result allows momentum reflection
-to break. Its assumptions fix $\eta$ and both real swap components to zero.
+multiplicity.** The same upper bound holds when both physical data fields
+$\mu,\eta$ vary freely. Thus, at mass two any twelve-root member needs a
+nonzero real quadrature on at least one swap.
 
 Let $T'=32T$ and let $B_L,B_R$ have the physical left and right clock
 exchange weights above the diagonal and their negatives below it. With
@@ -116,6 +116,32 @@ one on each chart. Twelve independent physical-grid determinant evaluations
 check the signs and normalization of the complex coefficients.
 [Three-parameter checker](common_field.py) · [Coverage](mass2_common_field.json)
 
+## Varying both data fields
+
+Let $b=32\mu$ and $a_1=32(\mu+\eta)$ be the normalized physical $R_1$
+and $L_1$ fields. They range independently over the real line. Their
+contribution to the rotated determinant is the imaginary diagonal
+$-i[b(1-p_j)+a_1p_j]$, with $p_j=\sum_{k>j}w_k$.
+Reversing both fields conjugates every coefficient. Simultaneous reversal
+of both swaps also preserves the magnitudes by combining this conjugation
+with the parity of the total control degree. With
+$U=\max(1,|u|,|v|,|b|,|a_1|)$, the central chart can therefore take
+$u,b\ge0$. Each of the four outer charts fixes the dominant coordinate
+to $+1$ after normalization and takes one member of the other sign pair
+nonnegative. These five charts cover all four control amplitudes.
+
+The four-parameter calculation uses 224-bit Arb coefficient enclosures,
+rounds both ends outward to the lattice $2^{-256}\mathbb Z$, and evaluates
+all box inequalities with exact integers. It encloses each coordinate
+power using its rational extrema. After multiplication by a common dyadic
+denominator, an integer square-root upper bound for each of $|c_6|,|c_7|$
+gives a strict test for the complex coefficient inequalities.
+The **524,431 boxes** cover a fraction exactly one of each chart. Twelve
+direct physical-grid determinant evaluations, including unequal fields
+of opposite signs, check the polynomial against the microscopic
+convention. [Four-parameter checker](field_exclusion.py) ·
+[Coverage](mass2_fields.json)
+
 Reproduce from the repository root with Python and python-flint 0.9.
 
 ~~~sh
@@ -124,4 +150,5 @@ python ../certificate/certify.py input_four.json
 python imaginary_sector.py
 python check_exclusion.py
 python common_field.py
+python field_exclusion.py
 ~~~

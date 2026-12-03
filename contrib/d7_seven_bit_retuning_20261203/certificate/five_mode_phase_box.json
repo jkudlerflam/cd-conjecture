@@ -1,0 +1,23 @@
+{
+  "physical_center": {
+    "n": 7,
+    "mass": "1.88619",
+    "mu": "-0.3150136966",
+    "eta": "0.3703193093",
+    "kappaL": [
+      "0.02748936598",
+      "0"
+    ],
+    "kappaR": [
+      "-0.2000937834",
+      "3e-9"
+    ]
+  },
+  "absolute_mass_radius": "0.00005",
+  "absolute_radius_each_real_control": "0.0002",
+  "imaginary_controls": "all of R^2",
+  "working_precision_bits": 768,
+  "normalized_constant_lower_abs": "140121106125.86240936",
+  "quadratic_term_lower": "40752013242393.43887",
+  "discriminant_ratio_upper": "[3.78137200884865e-7 +/- 8.98e-23]"
+}

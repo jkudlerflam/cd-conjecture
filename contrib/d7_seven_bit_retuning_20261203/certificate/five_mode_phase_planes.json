@@ -1,0 +1,86 @@
+[
+  {
+    "source_of_real_controls": "five_modes.json",
+    "source_index": 0,
+    "carrier_mass": "1.88619",
+    "payload_bits": 7,
+    "imaginary_controls": "all of R^2",
+    "alpha": "[-3.85323973607 +/- 3.83e-12]",
+    "transverse_intercept_upper": "[8.46140409826e-6 +/- 3.30e-18]",
+    "transverse_slope_upper": "[0.000249767866763 +/- 3.70e-16]",
+    "excluded_by": "harmonic 5",
+    "discriminant_ratio": "[4.93301681136e-8 +/- 7.18e-21]"
+  },
+  {
+    "source_of_real_controls": "phase_lifts.json",
+    "source_index": 0,
+    "carrier_mass": "1.886189988138288972389680721051590928628424880999685170511",
+    "payload_bits": 7,
+    "imaginary_controls": "all of R^2",
+    "alpha": "[-3.85323994589 +/- 2.42e-12]",
+    "transverse_intercept_upper": "[8.46140626753e-6 +/- 4.05e-18]",
+    "transverse_slope_upper": "[0.000249767753168 +/- 1.15e-16]",
+    "excluded_by": "harmonic 5",
+    "discriminant_ratio": "[4.93301356707e-8 +/- 1.92e-20]"
+  },
+  {
+    "source_of_real_controls": "phase_lifts.json",
+    "source_index": 1,
+    "carrier_mass": "1.927783399958943055542767090747441285687119821550543664669",
+    "payload_bits": 7,
+    "imaginary_controls": "all of R^2",
+    "alpha": "[-0.750786928975 +/- 1.76e-13]",
+    "transverse_intercept_upper": "[1.96759315043e-6 +/- 4.47e-18]",
+    "transverse_slope_upper": "[2.52523429898e-6 +/- 3.61e-18]",
+    "excluded_by": "harmonic 5",
+    "discriminant_ratio": "[1.84766780501e-10 +/- 1.17e-23]"
+  },
+  {
+    "source_of_real_controls": "phase_lifts.json",
+    "source_index": 2,
+    "carrier_mass": "2.086570667949942852236790391944286838120502604086707482522",
+    "payload_bits": 7,
+    "imaginary_controls": "all of R^2",
+    "alpha": "[-3.44485435536 +/- 3.28e-12]",
+    "transverse_intercept_upper": "[3.11565283863e-7 +/- 4.38e-19]",
+    "transverse_slope_upper": "[5.57195266683e-5 +/- 6.15e-18]",
+    "excluded_by": "harmonic 5",
+    "discriminant_ratio": "[2.56645832244e-9 +/- 3.03e-21]"
+  },
+  {
+    "source_of_real_controls": "phase_lifts.json",
+    "source_index": 3,
+    "carrier_mass": "2.271511917449979398641622801979150847722002355492114656444",
+    "payload_bits": 7,
+    "imaginary_controls": "all of R^2",
+    "alpha": "[-0.721671175335 +/- 4.12e-13]",
+    "transverse_intercept_upper": "[1.39106900389e-8 +/- 3.27e-20]",
+    "transverse_slope_upper": "[7.13323301870e-6 +/- 3.47e-18]",
+    "excluded_by": "harmonic 5",
+    "discriminant_ratio": "[1.45559712619e-9 +/- 2.14e-21]"
+  },
+  {
+    "source_of_real_controls": "phase_lifts.json",
+    "source_index": 4,
+    "carrier_mass": "2.253178992413688218229262822625040738897600065245200266213",
+    "payload_bits": 7,
+    "imaginary_controls": "all of R^2",
+    "alpha": "[-3.08295684792 +/- 3.00e-12]",
+    "transverse_intercept_upper": "[3.39903066820e-8 +/- 1.14e-20]",
+    "transverse_slope_upper": "[6.05472150277e-5 +/- 4.21e-17]",
+    "excluded_by": "harmonic 5",
+    "discriminant_ratio": "[2.17367947428e-9 +/- 1.69e-21]"
+  },
+  {
+    "source_of_real_controls": "phase_lifts.json",
+    "source_index": 5,
+    "carrier_mass": "2.259637389703682400501559347368391684103826623632682732981",
+    "payload_bits": 7,
+    "imaginary_controls": "all of R^2",
+    "alpha": "[-0.732332507650 +/- 2.79e-13]",
+    "transverse_intercept_upper": "[1.67136096437e-8 +/- 1.49e-20]",
+    "transverse_slope_upper": "[6.58719695282e-6 +/- 1.94e-18]",
+    "excluded_by": "harmonic 5",
+    "discriminant_ratio": "[1.19634803075e-9 +/- 3.23e-21]"
+  }
+]

@@ -1,0 +1,197 @@
+{
+  "precision_bits": 512,
+  "anchors": 24,
+  "crossings": {
+    "0": 3,
+    "2": 2,
+    "8": 19
+  },
+  "offset_crossings": {
+    "0": 24,
+    "2": 14,
+    "8": 152
+  },
+  "offset_failures": [
+    {
+      "mass": "1.8909908894254409",
+      "pattern": 3,
+      "reason": "last offset fraction 0.82611084 (iteration limit)"
+    },
+    {
+      "mass": "1.8909908894254409",
+      "pattern": 7,
+      "reason": "last offset fraction 0.82679494 (iteration limit)"
+    }
+  ],
+  "minimum_of_largest_harmonic_violation_lower_bounds": "173157.7568807859006700000000000000000000000000000000000000",
+  "closures": [
+    {
+      "mass": "2.0916894306920656",
+      "scheme": "high",
+      "extra": "imag",
+      "crossings": 0,
+      "largest_harmonic_violation_lower_bound": "99741846756387112.71000000000000000000000000000000000000000"
+    },
+    {
+      "mass": "2.1447816939681751",
+      "scheme": "high",
+      "extra": "imag",
+      "crossings": 0,
+      "largest_harmonic_violation_lower_bound": "1309250858140602269.900000000000000000000000000000000000000"
+    },
+    {
+      "mass": "1.8909908894254409",
+      "scheme": "high",
+      "extra": "real",
+      "crossings": 2,
+      "largest_harmonic_violation_lower_bound": "277951.8556651656112400000000000000000000000000000000000000"
+    },
+    {
+      "mass": "1.9065205105336131",
+      "scheme": "high",
+      "extra": "real",
+      "crossings": 2,
+      "largest_harmonic_violation_lower_bound": "375431.8632263763627200000000000000000000000000000000000000"
+    },
+    {
+      "mass": "2.1793350766717261",
+      "scheme": "high",
+      "extra": "real",
+      "crossings": 0,
+      "largest_harmonic_violation_lower_bound": "12899062875721316093.00000000000000000000000000000000000000"
+    },
+    {
+      "mass": "1.9866439796024893",
+      "scheme": "low",
+      "extra": "imag",
+      "crossings": 8,
+      "largest_harmonic_violation_lower_bound": "419110.1219969813922600000000000000000000000000000000000000"
+    },
+    {
+      "mass": "1.9947904867489050",
+      "scheme": "low",
+      "extra": "imag",
+      "crossings": 8,
+      "largest_harmonic_violation_lower_bound": "173157.7568807859006700000000000000000000000000000000000000"
+    },
+    {
+      "mass": "2.0047237291963690",
+      "scheme": "low",
+      "extra": "imag",
+      "crossings": 8,
+      "largest_harmonic_violation_lower_bound": "747197.3557419903445000000000000000000000000000000000000000"
+    },
+    {
+      "mass": "2.0177128870461329",
+      "scheme": "low",
+      "extra": "imag",
+      "crossings": 8,
+      "largest_harmonic_violation_lower_bound": "293550.8155049226710700000000000000000000000000000000000000"
+    },
+    {
+      "mass": "2.0189379050588197",
+      "scheme": "low",
+      "extra": "imag",
+      "crossings": 8,
+      "largest_harmonic_violation_lower_bound": "1105697.021790091571300000000000000000000000000000000000000"
+    },
+    {
+      "mass": "2.0262519931126100",
+      "scheme": "low",
+      "extra": "imag",
+      "crossings": 8,
+      "largest_harmonic_violation_lower_bound": "1290445.985720704136400000000000000000000000000000000000000"
+    },
+    {
+      "mass": "2.0342222898406412",
+      "scheme": "low",
+      "extra": "imag",
+      "crossings": 8,
+      "largest_harmonic_violation_lower_bound": "35185601.87924810098300000000000000000000000000000000000000"
+    },
+    {
+      "mass": "2.0647686694813680",
+      "scheme": "low",
+      "extra": "imag",
+      "crossings": 8,
+      "largest_harmonic_violation_lower_bound": "33112178.04807632344000000000000000000000000000000000000000"
+    },
+    {
+      "mass": "2.0756660323793894",
+      "scheme": "low",
+      "extra": "imag",
+      "crossings": 8,
+      "largest_harmonic_violation_lower_bound": "557032362.7932304859000000000000000000000000000000000000000"
+    },
+    {
+      "mass": "2.1363908358732950",
+      "scheme": "low",
+      "extra": "imag",
+      "crossings": 8,
+      "largest_harmonic_violation_lower_bound": "99339539.15343536555000000000000000000000000000000000000000"
+    },
+    {
+      "mass": "2.1606093754011327",
+      "scheme": "low",
+      "extra": "imag",
+      "crossings": 8,
+      "largest_harmonic_violation_lower_bound": "104597102.4694301640000000000000000000000000000000000000000"
+    },
+    {
+      "mass": "2.1694107751472970",
+      "scheme": "low",
+      "extra": "imag",
+      "crossings": 8,
+      "largest_harmonic_violation_lower_bound": "429437.3035258138752400000000000000000000000000000000000000"
+    },
+    {
+      "mass": "2.1969462305389774",
+      "scheme": "low",
+      "extra": "imag",
+      "crossings": 8,
+      "largest_harmonic_violation_lower_bound": "28023131.62615994868400000000000000000000000000000000000000"
+    },
+    {
+      "mass": "2.1999994906000587",
+      "scheme": "low",
+      "extra": "imag",
+      "crossings": 8,
+      "largest_harmonic_violation_lower_bound": "124378733.2277307310600000000000000000000000000000000000000"
+    },
+    {
+      "mass": "2.2081561173924186",
+      "scheme": "low",
+      "extra": "imag",
+      "crossings": 8,
+      "largest_harmonic_violation_lower_bound": "233128344.6337558961000000000000000000000000000000000000000"
+    },
+    {
+      "mass": "2.2146301357973807",
+      "scheme": "low",
+      "extra": "imag",
+      "crossings": 8,
+      "largest_harmonic_violation_lower_bound": "218247136.0537519403800000000000000000000000000000000000000"
+    },
+    {
+      "mass": "2.2345395879181187",
+      "scheme": "low",
+      "extra": "imag",
+      "crossings": 8,
+      "largest_harmonic_violation_lower_bound": "83173834.54040852370000000000000000000000000000000000000000"
+    },
+    {
+      "mass": "2.2890561556467766",
+      "scheme": "low",
+      "extra": "imag",
+      "crossings": 8,
+      "largest_harmonic_violation_lower_bound": "930776306.3488235343000000000000000000000000000000000000000"
+    },
+    {
+      "mass": "2.5507604138944781",
+      "scheme": "low",
+      "extra": "imag",
+      "crossings": 8,
+      "largest_harmonic_violation_lower_bound": "11251166401.31526049000000000000000000000000000000000000000"
+    }
+  ]
+}

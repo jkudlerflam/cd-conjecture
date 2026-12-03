@@ -1,0 +1,40 @@
+{
+  "input": {
+    "n": 7,
+    "mass": "1.88619",
+    "mu": "-0.3150136966",
+    "eta": "0.3703193093",
+    "kappaL": [
+      "0.02748936598",
+      "0"
+    ],
+    "kappaR": [
+      "-0.2000937834",
+      "3e-9"
+    ]
+  },
+  "coefficient_bits": 256,
+  "root_bracket_bits": 60,
+  "integer_bounds_unit": "1e-15",
+  "derivative_monotonicity_cover": {
+    "tan": {
+      "range_exclusions": 10,
+      "monotone_exclusions": 286,
+      "simple_brackets": 5,
+      "max_subdivision_depth": 61
+    },
+    "cot": {
+      "range_exclusions": 9,
+      "monotone_exclusions": 287,
+      "simple_brackets": 5,
+      "max_subdivision_depth": 61
+    }
+  },
+  "roots": 10,
+  "positive_speeds": 5,
+  "negative_speeds": 5,
+  "pairs": 55,
+  "min_speed_lower": 274294,
+  "min_pair_chord_lower": 5011509717854,
+  "min_root_chord_lower": 295351753384453
+}

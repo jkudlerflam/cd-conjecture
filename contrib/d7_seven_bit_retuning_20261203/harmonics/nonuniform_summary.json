@@ -1,0 +1,38 @@
+[
+  {
+    "nodes": [
+      -0.97,
+      -0.89,
+      -0.78,
+      -0.65,
+      -0.5
+    ],
+    "floating_seeds": 7,
+    "refined": 7,
+    "minimum_abs_additional_cosine": 21379.262255649563
+  },
+  {
+    "nodes": [
+      -0.99,
+      -0.94,
+      -0.18,
+      0.66,
+      0.92
+    ],
+    "floating_seeds": 9,
+    "refined": 9,
+    "minimum_abs_additional_cosine": 21289.3483091057
+  },
+  {
+    "nodes": [
+      -0.3,
+      -0.1,
+      0.05,
+      0.18,
+      0.4
+    ],
+    "floating_seeds": 7,
+    "refined": 7,
+    "minimum_abs_additional_cosine": 21266.59318735734
+  }
+]

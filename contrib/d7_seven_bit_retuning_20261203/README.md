@@ -69,7 +69,51 @@ the physical velocity and band index.
 ```sh
 python certificate/certify.py witnesses/five_modes.json
 python certificate/check_member.py witnesses/five_modes.json
+python witnesses/rational_check.py witnesses/five_modes.json
 ```
+
+The third command uses only Python's standard library. It obtains $T$ from
+the rational path recurrence and bounds the clock probabilities through the
+cubic equation for $2\cos(2\pi/9)$. It proves monotonicity or excludes zero
+on subdivisions of the tangent and cotangent charts. This independently
+recovers the ten simple points, both velocity signs and all 55 separated
+pair sums. [Exact rational cross-check](witnesses/five_modes_rational_check.json)
+
+## Searching for six
+
+Six modes would require twelve simple Fermi points and 78 distinct pair sums.
+There is a region around the tabled input in which even the twelve points
+are impossible. The mass may vary by $\pm0.00005$. Each of
+$\mu,\eta,\operatorname{Re}\kappa_L,\operatorname{Re}\kappa_R$ may vary
+independently by $\pm0.0002$, and **both imaginary exchange components are
+unrestricted**. The count stays below twelve throughout. The exclusion also
+holds on the entire imaginary-swap plane at each of six other seven-bit
+five-mode inputs and at both inherited six-bit real backgrounds. The
+proof uses necessary inequalities on the Bloch determinant coefficients.
+[Derivation and interval proof](certificate/HARMONIC_EXCLUSION.md) ·
+[Box certificate](certificate/five_mode_phase_box.json)
+
+At carrier mass 2, if both exchanges are purely imaginary, arbitrary
+values of both physical fields and both swap amplitudes give at most
+ten unit roots, counting multiplicity. The computer-assisted proof
+covers all four unbounded controls, including their limits at infinity.
+A six-mode member at this mass would require a nonzero real part on
+at least one exchange. [Mass-two proof](chiral/README.md#varying-both-data-fields) ·
+[Four-parameter coverage](chiral/mass2_fields.json)
+
+We fitted five reciprocal pairs by varying the mass and the four real
+controls, then added a physical imaginary swap to split the opposite-momentum
+pair sums. A separate continuation varied all five prescribed root cosines
+336 times across seven starting solutions. The closest remaining candidate
+root had $|\cos k|>21{,}122$ in those numerical refits. A separate search
+with free mass and both complex swaps found 24 solutions of seven harmonic
+equations. Direct interval checks counted at most eight crossings at each
+resulting decimal input. The tests leave other components of the physical
+parameter space open. The five-mode result extends the
+certified finite example to an eight-site cell. Growth with cell size
+and a microscopic unbounded-$c$ theorem at $d=7$ remain open.
+[Search data and reproduction](harmonics/README.md) ·
+[Continuation audit](inverse/README.md)
 
 OpenAI Codex (GPT-6) produced the search and exposition with separate
 agents for continuation, the imaginary-swap sector and certification.

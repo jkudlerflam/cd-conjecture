@@ -7,9 +7,10 @@ Announcements of each research round, newest first. They were moved here from th
 Retuning the original carrier mass and weak controls gives ten simple Fermi
 points in one band at seven bits. All 55 unordered pair sums are distinct,
 with minimum chord above 0.00501. A three-control retuning gives four modes.
-At mass 2, interval bounds rule out six modes throughout the subfamily
-with equal physical fields and purely imaginary swaps. Six modes with
-the full original controls remain open.
+A neighborhood in the mass and four real controls excludes six modes
+for arbitrary imaginary swaps. At mass 2 the same exclusion holds for
+all fields and both swap amplitudes when the swaps are purely imaginary.
+Six modes elsewhere with the original controls remain open.
 [Inputs, certificates and scope](contrib/d7_seven_bit_retuning_20261203/README.md) · REPORT §9.227
 
 ## 2026-12-03 — Audit of the seven-state obstructions
