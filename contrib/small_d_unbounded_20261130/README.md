@@ -5,22 +5,28 @@ Scope: leading band (second order in the port, second order in the conversion) o
 paragraph says otherwise. Labels: **[proved]**, **[certified]** (proved with exact rational or
 interval arithmetic by the scripts here), **[numerical]**, **[heuristic]**.
 
+**December 3 audit.** The mirror identity holds. The full six-bit witnesses each have ten
+Fermi points and the proposed dimer hoppings alone give zero at the same controls.
+The inert-wall count below uses a bound on the active background after spectator
+elimination. A second implementation verified all eight finite certificates.
+With unrestricted wall motion, a competing internal hop has a nonzero inverse-square
+wall-penalty coefficient on the open two-cell segment at every fixed n ≥ 2.
+[Audit, proofs and scope](../d7_obstruction_audit_20261203/README.md)
+
 ## 0. Bottom line
 
-| d | Diverging number of nonresonant leading modes? | Status after this work |
+| d | Evidence for a growing leading-mode count | Status after this work |
 |---|---|---|
 | 9 | yes, 2n simple Fermi points (earlier modified express-rail bond, `contrib/markerless_all_n_20261118/`) | unchanged; still the smallest d with a proof |
-| 7, literal bond with its six or seven weak controls | no construction; structural reason below | **[proved]** mirror form of the transfer, **[numerical]** balanced signature and fast singular-value decay at every carrier mass tried, at most 4 Fermi points from a uniform chemical potential |
-| 7, new rule table on the same seven letters ("typed transit") | n−1 modes at every n **if the cell walls are inert** | **[proved]** + **[certified]** n = 3..10 for the inert-wall model; **[numerical]** the literal two-carrier sector reproduces it exactly; **[numerical]** walls built from the same neutral head letter are *not* inert: a same-junction hop through the charged wall dominates by 8 to 12 orders of magnitude |
+| 7, literal bond with its six or seven weak controls | growth open | **[proved]** mirror form of the transfer, **[numerical]** balanced signature and fast singular-value decay at every carrier mass tried, at most 4 Fermi points on the sampled uniform-field grid |
+| 7, new rule table on the same seven letters ("typed transit") | 2(n−1) crossings with multiplicity at every n **if the cell walls are inert** and the effective background is suitably small | **[certified]** simple, nonresonant witnesses at n = 3..10 in the inert-wall model. **[numerical]** neutral walls reproduce the two-walker path. A charged head-letter wall produces a competing same-junction hop in the wall tests of §5.3. |
 | 8 | not established | one candidate route (a separate wall letter), **[heuristic]**, needs an exponential scale hierarchy; unverified |
 | 6 and below | not attempted beyond the obstructions that already stop d = 7 | open |
 
 So the answer to "smallest d where the leading-band count provably diverges" is still **d = 9**.
-What is new is (i) the reason the seven-state rail cannot grow by tuning a handful of weak
-couplings, (ii) a criterion that says exactly what a growing band needs, (iii) a way to meet
-that criterion with no express letters, proved and certified up to the one thing seven letters
-do not provide, and (iv) a clean numerical demonstration of that failure, so nobody builds on
-the "wall made of a head" idea without the suppression it needs.
+The results give a diagnosis of the literal rail and a sufficient criterion for
+growth. Typed transit meets the criterion under the inert-wall hypothesis.
+Section 5.3 tests the proposed realization of those walls using the neutral head.
 
 ## 1. The literal seven-state bond is a mirror machine
 
@@ -48,10 +54,11 @@ Gram matrix read in mirror order. Three consequences:
 
       M_m M_(n−1−m) = t_strong(m)^2 (1 ± O(t_weak/t_strong)),                          (3)
 
-  one independent condition per pair, with a relative tolerance that is exponentially small
-  near the junction. Six or seven weak couplings with smooth profiles cannot meet a growing
-  number of these. This is what the campaign's certificates do by brute force (4 to 5 modes,
-  slopes down to 1e-16).
+  one condition per isolated dimer, with a relative tolerance that can be exponentially small
+  near the junction. The full transfer and onsite exchanges also couple these pairs. At both
+  certified six-bit inputs those additional entries are essential for the ten crossings.
+  Extending the count with the physical controls remains open.
+  [December 3 dimer comparison](../d7_obstruction_audit_20261203/README.md#original-bond)
 * **[numerical]** (`literal_mirror.py`, `certificates/literal_mirror.json`) For n = 4..16 and
   carrier gaps from 0.03 to 10 level spacings, the symmetric part of T has balanced signature
   (n/2, n/2) wherever double precision resolves all its eigenvalues, so there is no net spectral
@@ -134,8 +141,12 @@ with different orders of vanishing are independent, so Γ is positive definite f
 `explore/path_model.py`; (b) is certified independently at the listed D].** For each n ≥ 2: (a) T(D) = −(w_t/D)^{2(n−1)} [Γ + O(1/D)] (eliminate the
 tooth of the first walker: each tooth step costs 1/D and anything else done while on the tooth
 costs a further 1/D). (b) Hence there is D_*(n) with sym T(D) negative definite for D ≥ D_*(n),
-and by (5) the leading band has exactly 2(n−1) Fermi points for every weak background with
-‖M‖ < 2λ_min. (c) They are simple, and all pair sums distinct, outside a proper analytic subset
+and by (5) the active leading band has exactly 2(n−1) Fermi points counted with multiplicity
+for every effective active background with ‖M_eff‖ < 2λ_min. If the full symbol includes a spectator
+of energy μ ≠ 0 coupled by b, M_eff = M_aa − bb†/μ. The December 3 audit supplies the
+large-D proof and a counterexample to a bound on the bare padded matrix alone.
+[Proof and spectator example](../d7_obstruction_audit_20261203/inert/README.md)
+(c) They are simple, and all pair sums distinct, outside a proper analytic subset
 of the weak couplings, provided one witness exists at that n; witnesses are certified below for
 n = 3..10. An all-n proof of (c) is not given: splitting the n-fold coincidence k_a + k_{−a} = 0
 needs the antisymmetric part of T (finite D) together with an imaginary exchange, and I did not
@@ -175,6 +186,10 @@ configuration only if both use the first move alone. That is the literal bond, w
 based at one junction. The reason: a carrier that leaves the junction must leave the junction
 site typed R on the left and L on the right, and only the usual walk does both.
 
+Here “use” concerns moves that act. The reverse retyping rule is dormant on tilings
+with at least one datum in each cell and the hard L–R exclusion.
+[Audit of the rule hypotheses](../d7_obstruction_audit_20261203/README.md#typed-transit-and-the-cell-walls)
+
 **5.2 Letting carriers roam fails on fermion statistics [numerical at n = 2; argument for all n
 in the independent-walker approximation].** If cells are uniformly typed after the transit
 (`explore/d2_brute.py`), each carrier reaches bits on both sides of its base. The carrier that
@@ -182,6 +197,10 @@ did the transit has crossed its own cell; the Jordan–Wigner sign then makes it
 left-side and right-side conversions enter with opposite signs. Form (4) becomes
 −t (e^{ik} B_s^† B_a + h.c.) with symmetric and antisymmetric junction orbitals, and each strong
 orbital is gapped at ±2tG with no k dependence.
+
+The December 3 audit certifies a gap throughout the Brillouin zone in the literal two-bit
+pilot. Removing the A-head parity sign also gives a gap. Isolating the cause requires
+more than the presence of a gap at this parameter choice. [Exact calculation](../d7_obstruction_audit_20261203/roaming/README.md)
 
 **5.3 A wall made of a neutral head leaks when charged [numerical].** Forbidding both L–R and
 R–L adjacency makes a lone head static and a head with a head on its left mobile, so the pattern

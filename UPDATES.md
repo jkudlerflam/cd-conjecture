@@ -2,13 +2,27 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-03 — Audit of the seven-state obstructions
+
+The two six-bit inputs used in the seven-bit extrapolation have ten simple Fermi points each. Keeping only the proposed
+dimer hoppings gives zero at both inputs, even with all physical fields and swaps
+retained. The mirror identity holds, while the total crossing count with all controls
+remains open. For the typed-transit variant, an independent proof gives 2(n−1)
+crossings with multiplicity under inert walls and suitable backgrounds. All eight
+finite nonresonance certificates pass. A charged wall made from the head letter
+generates a competing internal hop on the open two-cell segment at every fixed
+n≥2, with unrestricted wall motion. Its inverse-square wall-penalty coefficient
+is nonzero. A microscopic unbounded-c result at d=7 remains open.
+[Audit and checks](contrib/d7_obstruction_audit_20261203/README.md) · REPORT §9.226
+
 ## 2026-11-30 — Why the seven-state rail stalls, and what a growing d=7 band would need
 
 The original seven-state bond has no structural reason to grow its mode count. Both
 carriers of a pair start at the same junction, so the cell-to-cell transfer is a positive
-Gram matrix read in mirror order. Bits dimerize across junctions like a dimerized chain,
-and each further pair of Fermi points needs its own tuning. Numerically there is no net
-spectral flow and a uniform chemical potential gives at most four Fermi points (n = 4..16).
+Gram matrix read in mirror order. A dimer approximation suggested separate tuning
+for each pair. The December 3 audit tests that approximation on the finite witnesses.
+The sampled even sizes and masses have zero net endpoint flow at zero background.
+The uniform-field grid found at most four Fermi points.
 A new rule table on the same seven letters makes one carrier cross its whole cell first,
 which moves its base by one cell. If the cell walls were inert this gives 2(n−1) Fermi
 points at every n (proved; certified n = 3..10 and re-verified). Walls made from the head

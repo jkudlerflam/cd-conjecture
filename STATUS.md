@@ -1,6 +1,6 @@
 # Where the c–d conjecture stands
 
-Last updated 2026-11-29. This page lists only the main results and what is open. [REPORT.md](REPORT.md) is the chronological record, [UPDATES.md](UPDATES.md) keeps the dated announcements of each research round, and [STATUS_DETAIL.md](STATUS_DETAIL.md) is an earlier long version. The standard is theoretical physics (standard RG, controlled perturbation theory, calibrated numerics), and nothing has had independent human review. Conditional infrared predictions are not counted as established microscopic counterexamples.
+Last updated 2026-12-03. This page lists only the main results and what is open. [REPORT.md](REPORT.md) is the chronological record, [UPDATES.md](UPDATES.md) keeps the dated announcements of each research round, and [STATUS_DETAIL.md](STATUS_DETAIL.md) is an earlier long version. The standard is theoretical physics (standard RG, controlled perturbation theory, calibrated numerics), and nothing has had independent human review. Conditional infrared predictions are not counted as established microscopic counterexamples.
 
 Latorre and Sierra ([arXiv:2403.17242](https://arxiv.org/abs/2403.17242)) conjecture c ≤ d − 1 for translation-invariant nearest-neighbour chains on (ℂ^d)^⊗L whose low-energy spectrum is a unitary CFT.
 
@@ -28,7 +28,8 @@ available. The full microscopic coefficient hierarchy and interacting
 infrared matching remain material. A nonzero-port comparison selects
 the original cell pattern on compatible rings with K=0.
 [November 29 work and evidence](contrib/d7_campaign_20261129/README.md)
-A November 30 analysis explains the stall: both carriers start at one junction, so the transfer is a positive Gram matrix read in mirror order, bits dimerize across junctions, and each further mode needs its own tuning (proved form; no proof that growth is impossible). A seven-letter rule change gives 2(n−1) Fermi points for every n if cell walls were inert (proved; certified n = 3..10), but walls built from the head letter leak by 8 to 14 orders of magnitude, so d = 7 is not reached. [November 30 analysis](contrib/small_d_unbounded_20261130/README.md)
+
+Both carriers of the original bond start at the same junction. Its transfer is a reflected submatrix of a positive Gram matrix. The signed endpoint crossing count stays small at zero background. On both six-bit witnesses, keeping only the proposed dimer hoppings gives zero crossings. The full bond gives ten. A different rule that sends one carrier across its cell gives 2(n−1) crossings counted with multiplicity for suitable backgrounds if the walls stay inert. Simple roots and separated pair sums are certified for n=3 through 10. With walls built from the head letter, a competing internal hop survives at order 1/D_b² on the open two-cell segment at every fixed n≥2, where D_b is the wall penalty. This result allows unrestricted wall motion. [December 3 audit](contrib/d7_obstruction_audit_20261203/README.md)
 
 The modified **d=9** family still has the smallest physical dimension
 in this project with an all-n proof of a *diverging* leading mode count.

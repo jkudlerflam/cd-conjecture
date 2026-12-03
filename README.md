@@ -117,9 +117,12 @@ full two-cell Fock space through n=4. A three-mode finite member has a
 ratio below 1.65 among its six weak real coefficients, with a separate
 hierarchy between those coefficients and the walks. For a sufficiently
 small nonzero port the original bond selects the intended cell length on
-compatible rings even with zero illegal-pair penalty. A diverging number
-of modes at d=7 and the microscopic CFT are open.
-[Seven-state results](contrib/d7_campaign_20261129/README.md)
+compatible rings even with zero illegal-pair penalty. The December 3 audit
+reproduced the five-mode examples and found that the proposed independent-dimer
+approximation loses all ten crossings. A different seven-letter rule gives a
+growing count with inert cell walls. The proposed head-letter walls allow a
+competing hop. A diverging mode count for a physical d=7 family and its
+microscopic CFT are open. [Seven-state results](contrib/d7_campaign_20261129/README.md) · [Obstruction audit](contrib/d7_obstruction_audit_20261203/README.md)
 
 ### Growing d with c/d → ∞ (conditional)
 
