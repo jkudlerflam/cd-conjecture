@@ -39,6 +39,13 @@ unit cell momentum. At each root the inertia is four negative eigenvalues,
 one zero and two positive. [Certificate](witnesses/five_modes_certificate.json) ·
 [Ordered-band check](certificate/five_mode_member.json)
 
+The five modes and all 55 distinct sums also survive independent simultaneous
+perturbations of $3\times10^{-14}$ in each weak real quadrature, including
+both imaginary swap components, and $10^{-20}$ in the mass. These sufficient
+widths give a minimum pair-sum chord above 0.00261150 throughout the box.
+[Stability certificate](certificate/five_mode_stability.json) ·
+[Proof](certificate/README.md#how-much-perturbation-preserves-five-modes)
+
 The microscopic sector comparison also applies. Choose $\nu=5/3$,
 $g=\lambda=10^{-6}$ in walk units, $K=0$ and
 $\Delta=a-2\cos(\pi/9)>0$. On rings of length divisible by eight, the

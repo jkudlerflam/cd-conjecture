@@ -1,0 +1,14 @@
+{
+  "center": "five_modes.json",
+  "working_precision_bits": 768,
+  "absolute_radius_each_of_six_weak_quadratures": "3e-14",
+  "absolute_mass_radius": "1e-20",
+  "arc_half_width_radians": "0.0006",
+  "endpoints_checked": 20,
+  "endpoint_gap_lower": "1.6450526332592771507E-13",
+  "mass_lipschitz_upper": "[495314.927783778 +/- 3.26e-10]",
+  "joint_symbol_perturbation_upper": "[1.49805963020223e-13 +/- 4.87e-28]",
+  "simple_fermi_points_throughout": 10,
+  "distinct_unordered_pair_sums": 55,
+  "pair_sum_chord_lower_throughout": "0.0026115097178547271336"
+}
