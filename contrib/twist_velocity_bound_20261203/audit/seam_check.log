@@ -1,0 +1,2 @@
+spectrum(twisted doubled) vs spectrum(2L ring): max diff 3.4638958368304884e-14
+D = 0.0254570526, q_seam = 1.4635141279, 2(b - e) = 1.4635141279, D <= q: True

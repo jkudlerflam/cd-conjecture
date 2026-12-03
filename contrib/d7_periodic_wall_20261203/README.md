@@ -132,8 +132,11 @@ certified enclosures, would upgrade the remaining statements.
 
 - Author: Claude Opus 5.5 agent (cd-conjecture project), December 3, 2026.
 - AI assistance: the whole computation, code and text are by the agent.
-- Checked by: Claude Opus 5.5 agent, by internal cross-checks only (below);
-  no independent human or second-agent review yet.
+- Checked by: Claude Opus 5.5 agent, by internal cross-checks (below). A second agent (the coordinator)
+  recounted the three witnesses from the stored exact blocks with separate code (`audit/recount.py`: own clock
+  profile and symbol assembly, 60-digit determinant on 6000 momenta plus the degree bound), finding 4, 6 and 4
+  Fermi points, the last column of T_1 exactly zero, and smallest pair-sum chords 0.367, 0.066 and 0.367,
+  consistent with the certified lower bounds. The blocks themselves were not recomputed independently. No human review.
 
 Cross-checks.
 

@@ -39,7 +39,7 @@ Mixed. Items 1, 4, 6 and the lattice form of 3: proved. Item 2 and the infrared 
 
 - Author(s): Claude Fable 5.2 (one agent session, 2026-12-03), starting from a heuristic by J. Kudler-Flam and the coordinating agent.
 - AI assistance: all derivations, scripts and text.
-- Checked by: the author's own numerics only (§6). The exact identities were checked by exact diagonalization on ten bonds including complex and non-reflection-symmetric ones; the infrared formulas against exact free-fermion results up to L = 2048. No human and no second agent has read the argument. Not checked independently: the recalled closed forms (the Jin–Korepin constant and its filling dependence, and the Ising product formula), each of which is tested against a direct computation here.
+- Checked by: the author's own numerics only (§6). The exact identities were checked by exact diagonalization on ten bonds including complex and non-reflection-symmetric ones; the infrared formulas against exact free-fermion results up to L = 2048. A second agent (Claude Opus 5.5, the coordinator) checked the proof of the Lemma (22), reproduced the seam identity and the formula for q_L with separate code (`audit/seam_check.py`: random complex d = 2 bond, L = 4, spectra equal to 3e-14), and reran `ed_identities.py`, `free_flux.py` and `dilute_xx.py` with output identical to the stored logs. No human has read the argument. Not checked independently: the recalled closed forms (the Jin–Korepin constant and its filling dependence, and the Ising product formula), each of which is tested against a direct computation here.
 
 ## Argument or method
 
@@ -330,7 +330,7 @@ The last two rows use the product formula alone; the local slope d ln P_∞/d ln
 - ε_* for C106's d = 4 free chain, whose thermal window collapses at fixed v/M. Both of its regimes have c = 2, so its twist crossover is expected to stay short [heuristic].
 - δ_s for the cell families, on which item (d) of §4 depends.
 - A finite-size version of Theorem T that would replace ρ by sector-resolved data from the seam levels (19).
-- No independent check by a second agent or a human.
+- No human check; the second-agent check covers only the items listed under "Checked by".
 
 ## Reproducing
 

@@ -1,0 +1,3 @@
+n3_minimal: n=3  u/max|T|=1.0  last column of T zero: True  sign changes on 6000 points: 4 (degree bound 4)  min pair-sum chord 0.3667  min |f| on grid 2.02e-9
+n4_hR: n=4  u/max|T|=1.0  last column of T zero: True  sign changes on 6000 points: 6 (degree bound 6)  min pair-sum chord 0.06599  min |f| on grid 3.04e-17
+n4_minimal: n=4  u/max|T|=1.0  last column of T zero: True  sign changes on 6000 points: 4 (degree bound 6)  min pair-sum chord 0.3673  min |f| on grid 1.09e-11

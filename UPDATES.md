@@ -2,6 +2,19 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-03 — The periodic head-wall chain keeps its modes only by super-exponential tuning
+
+On a periodic seven-letter typed-transit chain with walls made from the head letter, the leading
+band (the coefficient of 1/D_b², which wall conversion sets) reaches the maximal 2(n−1) simple
+Fermi points at n = 3 and 4, with exact certificates and distinct pair sums. The count cannot exceed
+2(n−1) at this order: hand-offs are impossible, so the transfer reaches only neighbouring cells and its
+last column vanishes. Every intercell hop goes through the same port pair at one junction, so the
+transfer is nearly rank one (singular values 1, 8e-4, 3e-7 at n = 4, reaching about 3e-17 at n = 7).
+Each further mode needs one more harmonic cancelled: the background window is about 1e-6 at n = 3 and
+1e-15 to 1e-12 at n = 4, with velocities 1e-5 and 1e-12 of the largest hop. The walls therefore remove
+what typed transit was meant to supply. The modified d = 9 chain remains the smallest d with a proof of a
+diverging leading-mode count. [Periodic head-wall chain](contrib/d7_periodic_wall_20261203/README.md) · REPORT §9.229
+
 ## 2026-12-03 — The Rényi-2 twist argument for the velocity-weighted bound, made exact, does not close it
 
 The heuristic was: two ring ground states side by side are a sharp replica twist of energy
