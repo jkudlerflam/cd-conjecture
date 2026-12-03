@@ -2,6 +2,23 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-03 — The Rényi-2 twist argument for the velocity-weighted bound, made exact, does not close it
+
+The heuristic was: two ring ground states side by side are a sharp replica twist of energy
+at most 4M, a twist of width ε costs about c v/ε, so A ≲ M ε. The lattice part is now exact.
+Moving the seam equals swapping an interval, so the purities are the momentum distribution
+of the seam state, and every momentum carries the same seam energy q_L/L. In the infrared
+one length, the Rényi-2 length, fixes the seam overlap, the seam levels (weight c_a/4 at
+2πv_a/L) and the cost c/(4τ) of a cooled seam, checked on XX to six digits. The precise
+inequality is c v̄_g ≤ 4e q ε_* ≤ 16e M ε_*, with v̄_g the geometric mean velocity and ε_* a
+time-like resolution length defined from the cooled seam (0.177 sites for XX). It does not
+give A ≤ C(d) M, because ε_* is not bounded in terms of d: for XX in a field it grows like
+0.13/sin k_F while A/M → 0, and for XX stacked with a nearly critical Ising chain the
+ground-state Rényi-2 length tends to zero at fixed A. The C125 countermodel passes every
+inequality that can be evaluated in it. What remains is a necessary condition: a chain
+with A > C M needs a fast sector whose twist crossover exceeds C/(16e) sites.
+[Derivation and checks](contrib/twist_velocity_bound_20261203/README.md) · REPORT §9.228
+
 ## 2026-12-03 — Five leading modes certified on the original seven-bit bond
 
 Retuning the original carrier mass and weak controls gives ten simple Fermi
