@@ -1,0 +1,97 @@
+
+XX, d=2, L=4 (ring momentum 0.000, ground degeneracy 1)
+  E1 |H_tw - H_2L| = 0.0e+00 ; E2 |q - 2(b-e)| = 1.1e-16, q = 0.707107, M = 0.500000, q/4M = 0.3536, ||rho2 - s(x)s||_1 = 0.9571, Hoelder True, Pinsker True, V gauge err 3.6e-15
+  E3 |<Om|T^r|Om> - Tr rho_r^2| = 2.2e-16, min_k w_k = 1.09e-01, T^L=swap err 0.0e+00 ; E4 |Re K - q delta| = 8.9e-16, max |Im K| = 0.0e+00, pair err 9.4e-16 ; E6 |m2 - <V^2>| = 1.0e-15, <V^2>/16M^2 = 0.2500
+  D = 0.215301, L D/M = 1.7224, p0 = 0.623811 <= S_L/L = 0.640625: True ; q/S_L = 0.275944 ; E5 True, E6 chain True, tail True, E7 True, Cauchy-Schwarz True, odd-momentum weight 2.9e-31
+  per even momentum: L m1(k)/q = [1.0, 1.0, 1.0, 1.0]
+
+XX, d=2, L=6 (ring momentum 3.142, ground degeneracy 1)
+  E1 |H_tw - H_2L| = 0.0e+00 ; E2 |q - 2(b-e)| = 4.3e-15, q = 0.666667, M = 0.500000, q/4M = 0.3333, ||rho2 - s(x)s||_1 = 0.8889, Hoelder True, Pinsker True, V gauge err 1.3e-15
+  E3 |<Om|T^r|Om> - Tr rho_r^2| = 1.3e-15, min_k w_k = 7.07e-02, T^L=swap err 0.0e+00 ; E4 |Re K - q delta| = 5.1e-15, max |Im K| = 8.5e-33, pair err 1.7e-15 ; E6 |m2 - <V^2>| = 2.2e-16, <V^2>/16M^2 = 0.2361
+  D = 0.136297, L D/M = 1.6356, p0 = 0.565947 <= S_L/L = 0.581533: True ; q/S_L = 0.191066 ; E5 True, E6 chain True, tail True, E7 True, Cauchy-Schwarz True, odd-momentum weight 7.6e-31
+  per even momentum: L m1(k)/q = [1.0, 1.0, 1.0, 1.0, 1.0, 1.0]
+
+XXZ Delta=0.5, d=2, L=4 (ring momentum 0.000, ground degeneracy 1)
+  E1 |H_tw - H_2L| = 1.1e-16 ; E2 |q - 2(b-e)| = 1.8e-15, q = 0.843070, M = 0.500000, q/4M = 0.4215, ||rho2 - s(x)s||_1 = 0.9898, Hoelder True, Pinsker True, V gauge err 2.6e-15
+  E3 |<Om|T^r|Om> - Tr rho_r^2| = 6.7e-16, min_k w_k = 1.05e-01, T^L=swap err 0.0e+00 ; E4 |Re K - q delta| = 2.0e-15, max |Im K| = 0.0e+00, pair err 1.1e-15 ; E6 |m2 - <V^2>| = 8.9e-16, <V^2>/16M^2 = 0.3427
+  D = 0.285287, L D/M = 2.2823, p0 = 0.635233 <= S_L/L = 0.644644: True ; q/S_L = 0.326952 ; E5 True, E6 chain True, tail True, E7 True, Cauchy-Schwarz True, odd-momentum weight 2.9e-31
+  per even momentum: L m1(k)/q = [1.0, 1.0, 1.0, 1.0]
+
+XXZ Delta=0.5, d=2, L=6 (ring momentum 3.142, ground degeneracy 1)
+  E1 |H_tw - H_2L| = 3.3e-16 ; E2 |q - 2(b-e)| = 8.9e-15, q = 0.789345, M = 0.500000, q/4M = 0.3947, ||rho2 - s(x)s||_1 = 0.9233, Hoelder True, Pinsker True, V gauge err 8.9e-16
+  E3 |<Om|T^r|Om> - Tr rho_r^2| = 2.1e-15, min_k w_k = 6.82e-02, T^L=swap err 0.0e+00 ; E4 |Re K - q delta| = 9.8e-15, max |Im K| = 4.8e-31, pair err 3.5e-15 ; E6 |m2 - <V^2>| = 1.6e-15, <V^2>/16M^2 = 0.3220
+  D = 0.178796, L D/M = 2.1455, p0 = 0.575354 <= S_L/L = 0.586448: True ; q/S_L = 0.224329 ; E5 True, E6 chain True, tail True, E7 True, Cauchy-Schwarz True, odd-momentum weight 7.7e-31
+  per even momentum: L m1(k)/q = [1.0, 1.0, 1.0, 1.0, 1.0, 1.0]
+
+XXZ Delta=-0.5, d=2, L=4 (ring momentum 0.000, ground degeneracy 1)
+  E1 |H_tw - H_2L| = 1.1e-16 ; E2 |q - 2(b-e)| = 1.4e-15, q = 0.593070, M = 0.500000, q/4M = 0.2965, ||rho2 - s(x)s||_1 = 0.9028, Hoelder True, Pinsker True, V gauge err 6.7e-16
+  E3 |<Om|T^r|Om> - Tr rho_r^2| = 8.9e-16, min_k w_k = 1.16e-01, T^L=swap err 0.0e+00 ; E4 |Re K - q delta| = 1.6e-15, max |Im K| = 0.0e+00, pair err 8.9e-16 ; E6 |m2 - <V^2>| = 2.2e-16, <V^2>/16M^2 = 0.1985
+  D = 0.133203, L D/M = 1.0656, p0 = 0.596864 <= S_L/L = 0.633765: True ; q/S_L = 0.233947 ; E5 True, E6 chain True, tail True, E7 True, Cauchy-Schwarz True, odd-momentum weight 2.8e-31
+  per even momentum: L m1(k)/q = [1.0, 1.0, 1.0, 1.0]
+
+XXZ Delta=-0.5, d=2, L=6 (ring momentum 3.142, ground degeneracy 1)
+  E1 |H_tw - H_2L| = 3.3e-16 ; E2 |q - 2(b-e)| = 1.9e-15, q = 0.568253, M = 0.500000, q/4M = 0.2841, ||rho2 - s(x)s||_1 = 0.8225, Hoelder True, Pinsker True, V gauge err 1.7e-15
+  E3 |<Om|T^r|Om> - Tr rho_r^2| = 6.1e-16, min_k w_k = 7.46e-02, T^L=swap err 0.0e+00 ; E4 |Re K - q delta| = 1.6e-15, max |Im K| = 3.6e-31, pair err 6.1e-16 ; E6 |m2 - <V^2>| = 7.8e-16, <V^2>/16M^2 = 0.1889
+  D = 0.086822, L D/M = 1.0419, p0 = 0.541161 <= S_L/L = 0.570560: True ; q/S_L = 0.165993 ; E5 True, E6 chain True, tail True, E7 True, Cauchy-Schwarz True, odd-momentum weight 7.5e-31
+  per even momentum: L m1(k)/q = [1.0, 1.0, 1.0, 1.0, 1.0, 1.0]
+
+Heisenberg, d=2, L=4 (ring momentum 0.000, ground degeneracy 1)
+  E1 |H_tw - H_2L| = 2.2e-16 ; E2 |q - 2(b-e)| = 0.0e+00, q = 1.000000, M = 0.500000, q/4M = 0.5000, ||rho2 - s(x)s||_1 = 1.0000, Hoelder True, Pinsker True, V gauge err 1.6e-15
+  E3 |<Om|T^r|Om> - Tr rho_r^2| = 2.2e-16, min_k w_k = 1.04e-01, T^L=swap err 0.0e+00 ; E4 |Re K - q delta| = 4.6e-16, max |Im K| = 0.0e+00, pair err 6.7e-16 ; E6 |m2 - <V^2>| = 2.2e-16, <V^2>/16M^2 = 0.4792
+  D = 0.348907, L D/M = 2.7913, p0 = 0.639058 <= S_L/L = 0.645833: True ; q/S_L = 0.387097 ; E5 True, E6 chain True, tail True, E7 True, Cauchy-Schwarz True, odd-momentum weight 2.9e-31
+  per even momentum: L m1(k)/q = [1.0, 1.0, 1.0, 1.0]
+
+Heisenberg, d=2, L=6 (ring momentum 3.142, ground degeneracy 1)
+  E1 |H_tw - H_2L| = 6.7e-16 ; E2 |q - 2(b-e)| = 7.9e-15, q = 0.934259, M = 0.500000, q/4M = 0.4671, ||rho2 - s(x)s||_1 = 0.9343, Hoelder True, Pinsker True, V gauge err 4.4e-16
+  E3 |<Om|T^r|Om> - Tr rho_r^2| = 1.8e-15, min_k w_k = 6.73e-02, T^L=swap err 0.0e+00 ; E4 |Re K - q delta| = 9.5e-15, max |Im K| = 1.4e-31, pair err 3.3e-15 ; E6 |m2 - <V^2>| = 4.4e-16, <V^2>/16M^2 = 0.4498
+  D = 0.218160, L D/M = 2.6179, p0 = 0.578273 <= S_L/L = 0.587781: True ; q/S_L = 0.264911 ; E5 True, E6 chain True, tail True, E7 True, Cauchy-Schwarz True, odd-momentum weight 7.6e-31
+  per even momentum: L m1(k)/q = [1.0, 1.0, 1.0, 1.0, 1.0, 1.0]
+
+XXZ Delta=0.5 + DM 0.3 (complex), d=2, L=4 (ring momentum 0.000, ground degeneracy 1)
+  E1 |H_tw - H_2L| = 1.1e-16 ; E2 |q - 2(b-e)| = 4.4e-16, q = 0.843070, M = 0.522015, q/4M = 0.4038, ||rho2 - s(x)s||_1 = 0.9898, Hoelder True, Pinsker True, V gauge err 3.1e-15
+  E3 |<Om|T^r|Om> - Tr rho_r^2| = 1.1e-16, min_k w_k = 1.05e-01, T^L=swap err 0.0e+00 ; E4 |Re K - q delta| = 6.8e-16, max |Im K| = 1.2e-16, pair err 5.6e-16 ; E6 |m2 - <V^2>| = 4.4e-16, <V^2>/16M^2 = 0.3252
+  D = 0.284762, L D/M = 2.1820, p0 = 0.635411 <= S_L/L = 0.644644: True ; q/S_L = 0.326952 ; E5 True, E6 chain True, tail True, E7 True, Cauchy-Schwarz True, odd-momentum weight 2.9e-31
+  per even momentum: L m1(k)/q = [1.0, 1.0, 1.0, 1.0]
+
+XXZ Delta=0.5 + DM 0.3 (complex), d=2, L=6 (ring momentum 3.142, ground degeneracy 1)
+  E1 |H_tw - H_2L| = 3.3e-16 ; E2 |q - 2(b-e)| = 4.4e-16, q = 0.789429, M = 0.522015, q/4M = 0.3781, ||rho2 - s(x)s||_1 = 0.9234, Hoelder True, Pinsker True, V gauge err 1.8e-15
+  E3 |<Om|T^r|Om> - Tr rho_r^2| = 6.3e-16, min_k w_k = 6.82e-02, T^L=swap err 0.0e+00 ; E4 |Re K - q delta| = 7.2e-16, max |Im K| = 2.0e-16, pair err 8.3e-16 ; E6 |m2 - <V^2>| = 6.7e-16, <V^2>/16M^2 = 0.3064
+  D = 0.117835, L D/M = 1.3544, p0 = 0.033837 <= S_L/L = 0.586457: True ; q/S_L = 0.224350 ; E5 True, E6 chain True, tail True, E7 True, Cauchy-Schwarz True, odd-momentum weight 7.7e-31
+  per even momentum: L m1(k)/q = [1.0, 1.0, 1.0, 1.0, 1.0, 1.0]
+
+random complex bond d=2, d=2, L=5 (ring momentum 0.000, ground degeneracy 1)
+  E1 |H_tw - H_2L| = 5.3e-15 ; E2 |q - 2(b-e)| = 8.9e-15, q = 0.750573, M = 2.160036, q/4M = 0.0869, ||rho2 - s(x)s||_1 = 0.3038, Hoelder True, Pinsker True, V gauge err 3.6e-15
+  E3 |<Om|T^r|Om> - Tr rho_r^2| = 4.4e-16, min_k w_k = 1.47e-02, T^L=swap err 0.0e+00 ; E4 |Re K - q delta| = 1.2e-14, max |Im K| = 8.8e-04, pair err 1.3e-14 ; E6 |m2 - <V^2>| = 7.1e-15, <V^2>/16M^2 = 0.1145
+  D = -0.009484, L D/M = -0.0220, p0 = 0.923841 <= S_L/L = 0.941115: True ; q/S_L = 0.159507 ; E5 True, E6 chain True, tail True, E7 True, Cauchy-Schwarz True, odd-momentum weight 4.5e-31
+  per even momentum: L m1(k)/q = [1.0, 0.9982655486, 1.0020086435, 0.9979913565, 1.0017344514]
+
+random real bond d=2, d=2, L=6 (ring momentum 0.000, ground degeneracy 1)
+  E1 |H_tw - H_2L| = 7.1e-15 ; E2 |q - 2(b-e)| = 2.9e-14, q = 0.097803, M = 1.695180, q/4M = 0.0144, ||rho2 - s(x)s||_1 = 0.1142, Hoelder True, Pinsker True, V gauge err 1.9e-15
+  E3 |<Om|T^r|Om> - Tr rho_r^2| = 1.2e-15, min_k w_k = 1.97e-03, T^L=swap err 0.0e+00 ; E4 |Re K - q delta| = 2.7e-14, max |Im K| = 0.0e+00, pair err 1.3e-14 ; E6 |m2 - <V^2>| = 2.6e-15, <V^2>/16M^2 = 0.0179
+  D = 0.000014, L D/M = 0.0000, p0 = 0.988033 <= S_L/L = 0.990049: True ; q/S_L = 0.016464 ; E5 True, E6 chain True, tail True, E7 True, Cauchy-Schwarz True, odd-momentum weight 9.1e-31
+  per even momentum: L m1(k)/q = [1.0, 1.0, 1.0, 1.0, 1.0, 1.0]
+
+SU(3) swap, d=3, L=3 (ring momentum 0.000, ground degeneracy 1)
+  E1 |H_tw - H_2L| = 0.0e+00 ; E2 |q - 2(b-e)| = 4.9e-15, q = 2.666667, M = 1.000000, q/4M = 0.6667, ||rho2 - s(x)s||_1 = 1.3333, Hoelder True, Pinsker True, V gauge err 2.0e-15
+  E3 |<Om|T^r|Om> - Tr rho_r^2| = 1.1e-15, min_k w_k = 2.22e-01, T^L=swap err 0.0e+00 ; E4 |Re K - q delta| = 7.1e-15, max |Im K| = 0.0e+00, pair err 4.7e-15 ; E6 |m2 - <V^2>| = 0.0e+00, <V^2>/16M^2 = 0.5833
+  D = 1.394449, L D/M = 4.1833, p0 = 0.539720 <= S_L/L = 0.555556: True ; q/S_L = 1.600000 ; E5 True, E6 chain True, tail True, E7 True, Cauchy-Schwarz True, odd-momentum weight 7.3e-32
+  per even momentum: L m1(k)/q = [1.0, 1.0, 1.0]
+
+random complex bond d=3, d=3, L=3 (ring momentum -2.094, ground degeneracy 1)
+  E1 |H_tw - H_2L| = 2.7e-15 ; E2 |q - 2(b-e)| = 2.0e-14, q = 4.880686, M = 4.234985, q/4M = 0.2881, ||rho2 - s(x)s||_1 = 0.9707, Hoelder True, Pinsker True, V gauge err 5.7e-15
+  E3 |<Om|T^r|Om> - Tr rho_r^2| = 1.8e-15, min_k w_k = 1.57e-01, T^L=swap err 0.0e+00 ; E4 |Re K - q delta| = 2.7e-14, max |Im K| = 3.9e-01, pair err 1.9e-14 ; E6 |m2 - <V^2>| = 4.3e-14, <V^2>/16M^2 = 0.1909
+  D = -0.817671, L D/M = -0.5792, p0 = 0.000328 <= S_L/L = 0.686371: True ; q/S_L = 2.370286 ; E5 True, E6 chain True, tail True, E7 True, Cauchy-Schwarz True, odd-momentum weight 2.9e-32
+  per even momentum: L m1(k)/q = [1.138038771, 1.0, 0.861961229]
+
+stack XXZ(0.5,J=1) (x) XX(J=0.4), d=4, d=4, L=3 (ring momentum 0.000, ground degeneracy 16)
+  E1 |H_tw - H_2L| = 1.1e-16 ; E2 |q - 2(b-e)| = 1.4e-15, q = 0.585017, M = 0.700000, q/4M = 0.2089, ||rho2 - s(x)s||_1 = 1.3435, Hoelder True, Pinsker True, V gauge err 4.0e-15
+  E3 |<Om|T^r|Om> - Tr rho_r^2| = 4.4e-16, min_k w_k = 2.26e-01, T^L=swap err 0.0e+00 ; E4 |Re K - q delta| = 8.9e-16, max |Im K| = 0.0e+00, pair err 1.7e-15 ; E6 |m2 - <V^2>| = 3.2e-15, <V^2>/16M^2 = 0.1088
+  D = -1.518034, L D/M = -6.5059, p0 = 0.000085 <= S_L/L = 0.547865: True ; q/S_L = 0.355937 ; E5 True, E6 chain True, tail True, E7 True, Cauchy-Schwarz True, odd-momentum weight 6.7e-32
+  per even momentum: L m1(k)/q = [1.0, 1.0, 1.0]
+
+stack XXZ(0.5,J=1) (x) XX(J=0.4), d=4, d=4, L=4 (ring momentum 0.000, ground degeneracy 1)
+  E1 |H_tw - H_2L| = 5.6e-17 ; E2 |q - 2(b-e)| = 8.2e-15, q = 1.125913, M = 0.700000, q/4M = 0.4021, ||rho2 - s(x)s||_1 = 1.1337, Hoelder True, Pinsker True, V gauge err 1.5e-14
+  E3 |<Om|T^r|Om> - Tr rho_r^2| = 2.4e-15, min_k w_k = 1.69e-01, T^L=swap err 0.0e+00 ; E4 |Re K - q delta| = 1.1e-14, max |Im K| = 0.0e+00, pair err 5.3e-15 ; E6 |m2 - <V^2>| = 4.4e-16, <V^2>/16M^2 = 0.2561
+  D = 0.371407, L D/M = 2.1223, q/S_L = 0.616787
+
+stack factorization at L=4:  q: 1.12591304 vs 1.12591304 ;  D: 0.37140745 vs 0.37140745 ;  S_L-type product check via w_0: skipped (purities multiply pointwise)
