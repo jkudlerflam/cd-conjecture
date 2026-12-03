@@ -13,7 +13,7 @@ finite nonresonance certificates pass. A charged wall made from the head letter
 generates a competing internal hop on the open two-cell segment at every fixed
 n≥2, with unrestricted wall motion. Its inverse-square wall-penalty coefficient
 is nonzero. A microscopic unbounded-c result at d=7 remains open.
-[Audit and checks](contrib/d7_obstruction_audit_20261203/README.md) · REPORT §9.226
+[Current assessment](contrib/d7_obstruction_audit_20261203/SUMMARY.md) · [Audit and checks](contrib/d7_obstruction_audit_20261203/README.md) · REPORT §9.226
 
 ## 2026-11-30 — Why the seven-state rail stalls, and what a growing d=7 band would need
 

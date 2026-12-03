@@ -2,7 +2,7 @@
 
 December 3, 2026. This audit concerns one-site translation-invariant, Hermitian nearest-neighbour Hamiltonians with seven physical states. The original cell has one head and `n` payload bits. A leading mode means a pair of opposite-chirality Fermi crossings of the quadratic effective Hamiltonian, at order λ²g² in the port and conversion. The microscopic claim concerns the Virasoro central charge of the thermodynamic interacting chain, with the couplings of each member fixed before taking the length limit.
 
-**The original bond has certified five-mode members. Growth of its mode count remains open.** The November 30 work correctly identifies the mirror structure of the original transfer. Its independent-dimer estimate fails on both six-bit witnesses. The newer rule table has growing mode count under an inert-wall assumption. For the proposed seven-letter realization we prove an unwanted hop at every cell size in the open two-cell test. [November 29 construction](../d7_campaign_20261129/README.md) · [November 30 challenge](../small_d_unbounded_20261130/README.md)
+**The original bond has certified five-mode members. Growth of its mode count remains open.** The November 30 work correctly identifies the mirror structure of the original transfer. Its independent-dimer estimate fails on both six-bit witnesses. The newer rule table has growing mode count under an inert-wall assumption. For the proposed seven-letter realization we prove an unwanted hop at every cell size in the open two-cell test. [Current assessment](SUMMARY.md) · [November 29 construction](../d7_campaign_20261129/README.md) · [November 30 challenge](../small_d_unbounded_20261130/README.md)
 
 ## Original bond
 
