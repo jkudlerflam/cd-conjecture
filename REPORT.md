@@ -4860,6 +4860,10 @@ coefficient, including its signs. A unit express-end potential and a
 wall chemical potential select the equal spacing at scalar order. They
 give unrestricted ground-sector selection on each sufficiently long
 compatible finite ring at a ring-dependent weak-coupling threshold.
-The real symbol shares total momentum zero among its
-opposite pairs. Uniform thermodynamic matching and a microscopic unbounded
+The real symbol shares total momentum zero among its opposite pairs.
+One physical imaginary data exchange yields an eleven-bit instance
+with eighteen simple Fermi points and all 171 unordered momentum sums
+distinct, including doubles. Their minimum chord exceeds 0.00011522426.
+This member satisfies the scalar selector inequality. Pair-sum separation
+for unboundedly many modes, thermodynamic matching and a microscopic unbounded
 Virasoro central charge remain open. [Construction, proof and checks](contrib/d8_wall_band_20261204/README.md)

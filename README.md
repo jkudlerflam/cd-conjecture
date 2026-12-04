@@ -104,10 +104,11 @@ low-energy spectrum and inherits the original infrared hypotheses. [Dimension mo
 At **eight physical states**, a new wall construction has an unbounded
 leading-mode count in its periodic wall sector. For $n$ interior bits,
 at least $(0.478072\ldots-o(1))n$ pairs of simple Fermi points can be
-realized. A finite ten-bit example has six pairs. A boundary energy
-selects the target wall spacing at scalar order. The real band retains
-opposite-pair momentum resonances. The nine-state family has stronger
-sector-selection and nonresonance results. [Eight-state proof](contrib/d8_wall_band_20261204/README.md)
+realized. A weak imaginary data exchange gives a certified eleven-bit
+member with nine modes and 171 distinct momentum-pair sums. A boundary
+energy selects the target spacing at scalar order. All-size pair-sum
+separation and thermodynamic matching remain open at eight states.
+[Eight-state proof and finite certificate](contrib/d8_wall_band_20261204/README.md)
 
 The examples below are explicit cell constructions. Gapped cells of length n carry logical particles whose band has 2n simple Fermi points, so the predicted infrared theory has c growing with n while d stays fixed. In each case the finite band data are certified. The step from the microscopic chain to the multicomponent Luttinger liquid rests on the same stated infrared inputs, namely matching to the logical model, selection of the right ground sector, and Gaussian RG stability.
 

@@ -11,13 +11,20 @@ $$
 =0.4780724542\ldots .
 $$
 
-One pair consists of two opposite momenta with nonzero velocity. The
+In the real family each pair consists of two opposite momenta with
+nonzero velocity. The
 count uses $n$ free interior bits in a cell of $n+3$ physical sites.
 The physical couplings may depend on $n$ and are independent of ring
 length. An exact integer calculation at $n=128$ implies the existence
 of controls with at least **62 pairs**. This last number uses the
 finite-parameter existence proof below. Explicit finite-rail examples
 are given separately.
+
+**[Certified finite nonresonant member.]** With a weak imaginary
+exchange of adjacent physical data bits, an eleven-bit cell gives
+**nine leading modes**. Its eighteen Fermi points have 171 distinct
+unordered momentum-pair sums, including doubles. The same member
+satisfies the scalar wall-spacing selector. [Certificate and controls](chirality/README.md)
 
 ## What saves one physical state
 
@@ -80,18 +87,23 @@ on ring length. At ten bits the selector variant also has a rational
 twelve-point witness. [Length-selection proof and checks](SELECTOR.md)
 
 Uniform selection at fixed nonzero couplings and interacting
-thermodynamic matching remain open. The real band used in the theorem is reciprocal,
-so all opposite-momentum pairs have total momentum zero. The modified
-nine-state construction retains the stronger all-$n$ nonresonance
-and length-selection results. An unbounded microscopic Virasoro
-central charge remains open at both dimensions.
+thermodynamic matching remain open. The real band used in the theorem
+is reciprocal, so all opposite-momentum pairs have total momentum zero.
+The exchange separates all pair sums in the certified finite cases.
+Extending that separation to arbitrarily many modes remains open at
+eight states. The modified nine-state construction retains the stronger
+all-$n$ nonresonance and length-selection results. An unbounded
+microscopic Virasoro central charge remains open at both dimensions.
 
 The displayed bond has fifteen reversible off-diagonal transitions
 in the stated basis. Several share a coefficient. Fixing the switch
 and express amplitude to one and $a=4$ leaves the carrier parameters
 $w,D$, field level $e$, and perturbation parameter $t$ in the
 given schedule. The wall gap and the weak logical scales can be very
-far apart. The saving here is in physical dimension.
+far apart. For the nonresonant nine-mode example, the leading hopping
+$|T_{00}|$ is about $5.1\times10^{-240}$ in units of $\lambda^2g^2$,
+and the two weak data controls each use $10^{-41}|T_{00}|$ in those
+units. The saving here is in physical dimension.
 [Microscopic controls and errors](DERIVATION.md)
 
 Two direct reductions of the nine-state rules also admit short
@@ -107,6 +119,7 @@ check uses NumPy and SciPy. The exact finite-rail certificate uses
 SymPy and python-flint. The inertia check uses only Python's standard
 library. The ten-bit rational certificate takes about 15 seconds on
 the development machine. The two-cell word check takes under a second.
+The five chiral interval certificates take about 22 seconds together.
 
 ~~~sh
 python3 check_words.py
@@ -114,6 +127,7 @@ python3 check_finite.py
 python3 check_selector.py
 python3 geometry/audit.py
 python3 shift/check_signature.py 4 16 70 128
+python3 chirality/certify_chiral.py
 ~~~
 
 OpenAI Codex (GPT-6) constructed the bond and checked the physical and

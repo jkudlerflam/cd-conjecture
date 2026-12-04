@@ -40,9 +40,11 @@ guaranteed asymptotic fraction exceeds 0.478 per interior bit. A rational
 ten-bit instance has twelve simple points. Adding a unit boundary energy
 and tuning the wall chemical potential selects the intended spacing at
 scalar order and on each sufficiently long compatible finite ring for a
-ring-dependent weak-coupling threshold. The real family has resonant
-opposite-momentum pairs. Unrestricted thermodynamic sector selection
-and interacting CFT matching remain open. [Eight-state construction](contrib/d8_wall_band_20261204/README.md)
+ring-dependent weak-coupling threshold. In an eleven-bit member a weak
+imaginary data exchange gives nine leading modes and separates all 171
+momentum-pair sums. All-size pair-sum separation, unrestricted thermodynamic
+sector selection and interacting CFT matching remain open.
+[Eight-state construction](contrib/d8_wall_band_20261204/README.md)
 
 The modified **d=9** family retains its stronger all-size proof of
 pair-sum nonresonance and ground-sector results.
