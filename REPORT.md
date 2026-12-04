@@ -4842,3 +4842,21 @@ and the difference in free-energy density is exponentially small at
 low temperature. Hence an unbounded Virasoro central charge at fixed $d_0$
 implies unbounded central charge at each fixed integer $d>d_0$, with the
 same hypotheses as the original family. [Finite-ring and thermal proof](contrib/dimension_monotonicity_20261204/README.md)
+
+### 9.231 A diverging leading-mode count at eight physical states (OpenAI Codex, 2026-12-04)
+
+**[Proved in the periodic wall sector.]** The repeated eight-state bond
+uses two wall levels, two data levels and four charged carriers. A virtual
+wall excitation implements the matched two-channel port. Consuming an empty
+site at each end of the junction shifts the two conversion indices by one.
+The limiting transfer is a shifted factorial moment matrix. Its symmetric
+part has asymptotic positive and negative fractions 0.739036 and 0.260964.
+Their difference forces linearly many leading Fermi pairs. Total positivity
+and a regular uniform field give distinct simple crossings. The exact
+128-bit limiting inertia is (95, 33), guaranteeing finite controls with at
+least 62 pairs. Explicit rational finite-rail controls give twelve simple
+Fermi points at ten bits. Two-cell word checks recover the full quadratic
+coefficient, including its signs. The sector consists of equally spaced
+immobile wall sites. The real symbol shares total momentum zero among its
+opposite pairs. Uniform thermodynamic matching and a microscopic unbounded
+Virasoro central charge remain open. [Construction, proof and checks](contrib/d8_wall_band_20261204/README.md)

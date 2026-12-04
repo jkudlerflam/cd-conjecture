@@ -1,6 +1,6 @@
 # Where the c–d conjecture stands
 
-Last updated 2026-12-03. This page lists only the main results and what is open. [REPORT.md](REPORT.md) is the chronological record, [UPDATES.md](UPDATES.md) keeps the dated announcements of each research round, and [STATUS_DETAIL.md](STATUS_DETAIL.md) is an earlier long version. The standard is theoretical physics (standard RG, controlled perturbation theory, calibrated numerics), and nothing has had independent human review. Conditional infrared predictions are not counted as established microscopic counterexamples.
+Last updated 2026-12-04. This page lists only the main results and what is open. [REPORT.md](REPORT.md) is the chronological record, [UPDATES.md](UPDATES.md) keeps the dated announcements of each research round, and [STATUS_DETAIL.md](STATUS_DETAIL.md) is an earlier long version. The standard is theoretical physics (standard RG, controlled perturbation theory, calibrated numerics), and nothing has had independent human review. Conditional infrared predictions are not counted as established microscopic counterexamples.
 
 Latorre and Sierra ([arXiv:2403.17242](https://arxiv.org/abs/2403.17242)) conjecture c ≤ d − 1 for translation-invariant nearest-neighbour chains on (ℂ^d)^⊗L whose low-energy spectrum is a unitary CFT.
 
@@ -33,8 +33,16 @@ the original cell pattern on compatible rings with K=0.
 
 Both carriers of the original bond start at the same junction. Its transfer is a reflected submatrix of a positive Gram matrix. The signed endpoint crossing count stays small at zero background. On both six-bit witnesses, keeping only the proposed dimer hoppings gives zero crossings. The full bond gives ten. A different rule that sends one carrier across its cell gives 2(n−1) crossings counted with multiplicity for suitable backgrounds if the walls stay inert. Simple roots and separated pair sums are certified for n=3 through 10. With walls built from the head letter, a competing internal hop survives at order 1/D_b² on the open two-cell segment at every fixed n≥2, where D_b is the wall penalty. This result allows unrestricted wall motion. [December 3 audit](contrib/d7_obstruction_audit_20261203/README.md) On the periodic head-wall chain the leading band still reaches the maximal 2(n−1) simple Fermi points at n=3 and 4 (certified; n=4 needs a field on R1), but every intercell hop passes through one junction, the transfer is nearly rank one, and the window of weak backgrounds that keeps all modes shrinks from about 1e-6 at n=3 to 1e-15–1e-12 at n=4. [Periodic head-wall chain](contrib/d7_periodic_wall_20261203/README.md)
 
-The modified **d=9** family still has the smallest physical dimension
-in this project with an all-n proof of a *diverging* leading mode count.
+At **d=8**, a two-state wall mediates a pair of carriers in six bulk
+states. In the periodic wall sector the leading band has a proved
+linearly growing number of distinct, transverse Fermi pairs. The
+guaranteed asymptotic fraction exceeds 0.478 per interior bit. A rational
+ten-bit instance has twelve simple points. The real family has resonant
+opposite-momentum pairs. Unrestricted thermodynamic sector selection
+and interacting CFT matching remain open. [Eight-state construction](contrib/d8_wall_band_20261204/README.md)
+
+The modified **d=9** family retains its stronger all-size proof of
+pair-sum nonresonance and ground-sector results.
 Local bounds and complete three-cell fourth-order matching strengthen its
 finite-coupling evidence. The original d=10 response is checked through
 N=14 (20,058,300 gap states), and a signed defect bound simplifies the

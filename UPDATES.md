@@ -2,6 +2,16 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-04 — Eight physical states support a diverging leading-mode count
+
+A two-state wall and six bulk levels give a one-site translation-invariant
+nearest-neighbour bond. In the periodic wall sector the leading band has
+at least \((0.478072\ldots-o(1))n\) distinct simple Fermi pairs at \(n\)
+interior bits. The exact finite-rail count at ten bits is twelve Fermi
+points. Opposite-pair resonances, unrestricted sector selection and
+interacting infrared matching limit the central-charge conclusion.
+[Proof and certificates](contrib/d8_wall_band_20261204/README.md) · REPORT §9.231
+
 ## 2026-12-04 — An unbounded family at one local dimension extends to every larger dimension
 
 Every critical nearest-neighbour bond at physical dimension $d_0$ has

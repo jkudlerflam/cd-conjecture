@@ -73,7 +73,7 @@ These are spelled out in [CONTRIBUTING.md](CONTRIBUTING.md). In brief, tag every
 
 ## Where things stand
 
-Last updated 2026-11-29. No counterexample to c ≤ d − 1 is established, and no general proof exists. There are explicit chains that predict a violation, at d = 2 from numerics and at d ≥ 9 conditionally on standard infrared inputs, and there is a proposed replacement bound that is proved in several classes.
+Last updated 2026-12-04. No counterexample to c ≤ d − 1 is established, and no general proof exists. There are explicit chains that predict a violation, at d = 2 from numerics and at d ≥ 9 conditionally on standard infrared inputs, and there is a proposed replacement bound that is proved in several classes.
 
 The working standard is theoretical physics (standard RG, controlled perturbation theory, calibrated numerics), not mathematical rigor. Nothing here has had independent human review, and a conditional infrared prediction is not counted as an established counterexample. [STATUS.md](STATUS.md) has more detail and the list of where help is most useful, [REPORT.md](REPORT.md) is the chronological record, and [UPDATES.md](UPDATES.md) keeps the dated announcements of each research round that used to sit in this section.
 
@@ -100,6 +100,13 @@ locking question remain unresolved (REPORT §9.219).
 Any family realized at $d_0$ extends to every integer $d>d_0$ by giving the
 added on-site states a finite energy cost. The extension preserves the entire
 low-energy spectrum and inherits the original infrared hypotheses. [Dimension monotonicity proof](contrib/dimension_monotonicity_20261204/README.md)
+
+At **eight physical states**, a new wall construction has an unbounded
+leading-mode count in its periodic wall sector. For \(n\) interior bits,
+at least \((0.478072\ldots-o(1))n\) pairs of simple Fermi points can be
+realized. A finite ten-bit example has six pairs. The real band retains
+opposite-pair momentum resonances. The nine-state family has stronger
+sector-selection and nonresonance results. [Eight-state proof](contrib/d8_wall_band_20261204/README.md)
 
 The examples below are explicit cell constructions. Gapped cells of length n carry logical particles whose band has 2n simple Fermi points, so the predicted infrared theory has c growing with n while d stays fixed. In each case the finite band data are certified. The step from the microscopic chain to the multicomponent Luttinger liquid rests on the same stated infrared inputs, namely matching to the logical model, selection of the right ground sector, and Gaussian RG stability.
 

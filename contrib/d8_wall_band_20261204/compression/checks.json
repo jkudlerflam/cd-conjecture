@@ -1,0 +1,108 @@
+{
+  "shared_zero": {
+    "payload_examples": 900,
+    "open_triples": [
+      {
+        "first_bit": 0,
+        "path": [
+          [
+            "W",
+            "W",
+            "Z"
+          ],
+          [
+            "W",
+            "Z",
+            "W"
+          ],
+          [
+            "Z",
+            "W",
+            "W"
+          ]
+        ],
+        "minimum_steps_on_open_triple": 2,
+        "number_of_shortest_paths": 1
+      },
+      {
+        "first_bit": 1,
+        "path": [
+          [
+            "W",
+            "W",
+            "R1"
+          ],
+          [
+            "XB",
+            "A",
+            "R1"
+          ],
+          [
+            "XB",
+            "B",
+            "Z"
+          ],
+          [
+            "XB",
+            "Z",
+            "B"
+          ],
+          [
+            "Z",
+            "XB",
+            "B"
+          ]
+        ],
+        "minimum_steps_on_open_triple": 4,
+        "number_of_shortest_paths": 1
+      }
+    ],
+    "permanent_wall_contexts": 64
+  },
+  "rational_path_checks": [
+    {
+      "bits": 2,
+      "two_source_minor": "1/328"
+    },
+    {
+      "bits": 3,
+      "two_source_minor": "8/15243"
+    },
+    {
+      "bits": 4,
+      "two_source_minor": "6/136531"
+    },
+    {
+      "bits": 5,
+      "two_source_minor": "12/1865705"
+    },
+    {
+      "bits": 6,
+      "two_source_minor": "36/28622501"
+    },
+    {
+      "bits": 7,
+      "two_source_minor": "36/513339313"
+    },
+    {
+      "bits": 8,
+      "two_source_minor": "9/755697719"
+    },
+    {
+      "bits": 9,
+      "two_source_minor": "216/80018090711"
+    },
+    {
+      "bits": 10,
+      "two_source_minor": "27/159280483703"
+    },
+    {
+      "bits": 11,
+      "two_source_minor": "108/5654079322597"
+    },
+    {
+      "bits": 12,
+      "two_source_minor": "54/10830317194085"
+    }
+  ]
+}
