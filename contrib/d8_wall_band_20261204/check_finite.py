@@ -5,20 +5,34 @@ import sympy as sy
 from flint import fmpq, fmpq_mat
 
 
-def transfer(n, D, mass=4, walk=fmpq(1, 2)):
-    m = n + 2
+def carrier(m, D, mass, walk, termination=0):
     N = 2*m
     h = fmpq_mat(N, N)
     for j in range(N):
         h[j, j] = mass + (D if j >= m else 0)
+    h[m, m] += termination
     for start, hop in ((0, walk), (m, 1)):
         for j in range(start, start + m - 1):
             h[j, j+1] = h[j+1, j] = -hop
     h[0, m] = h[m, 0] = -1
-    pair = fmpq_mat(N*N, N*N)
-    for i, j, k in product(range(N), repeat=3):
-        pair[i*N+j, k*N+j] += h[i, k]
-        pair[i*N+j, i*N+k] += h[j, k]
+    return h
+
+
+def pair_hamiltonian(left, right):
+    rows, cols = left.nrows(), right.nrows()
+    pair = fmpq_mat(rows*cols, rows*cols)
+    for i, j in product(range(rows), range(cols)):
+        for k in range(rows):
+            pair[i*cols+j, k*cols+j] += left[i, k]
+        for k in range(cols):
+            pair[i*cols+j, i*cols+k] += right[j, k]
+    return pair
+
+
+def transfer(n, D, mass=4, walk=fmpq(1, 2), termination=0):
+    h = carrier(n + 2, D, mass, walk, termination)
+    N = h.nrows()
+    pair = pair_hamiltonian(h, h)
     source = fmpq_mat(N*N, 1)
     source[(N-1)*N, 0] = 1
     x = pair.solve(source)

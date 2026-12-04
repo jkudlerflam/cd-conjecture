@@ -31,12 +31,16 @@ def rules(w):
     return result
 
 
-def full_bond(w, D, g, lam, U, field=0, a=4):
+def full_bond(w, D, g, lam, U, field=0, a=4, termination=0, wall_mu=0):
     """The same Hermitian 64-by-64 bond is repeated at every physical site."""
     pairs = list(product(LETTERS, repeat=2))
+    wall_energy = 2*lam + wall_mu*lam**2
     energies = {"0": 0, "1": field, "A": a, "B": a,
-                "XA": a + D, "XB": a + D, "P": 2*lam, "Q": U + 2*lam}
+                "XA": a + D, "XB": a + D, "P": wall_energy, "Q": U + wall_energy}
     bond = np.diag([0.5 * (energies[x] + energies[y]) for x, y in pairs])
+    for head in ("XA", "XB"):
+        j = pairs.index(("P", head))
+        bond[j, j] += termination
     weights = {"base": 1, "conversion": g, "wall": np.sqrt(lam * U)}
     for src, dst, amplitude, family in rules(w):
         i, j = pairs.index(dst), pairs.index(src)

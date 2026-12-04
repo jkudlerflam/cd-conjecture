@@ -102,9 +102,10 @@ added on-site states a finite energy cost. The extension preserves the entire
 low-energy spectrum and inherits the original infrared hypotheses. [Dimension monotonicity proof](contrib/dimension_monotonicity_20261204/README.md)
 
 At **eight physical states**, a new wall construction has an unbounded
-leading-mode count in its periodic wall sector. For \(n\) interior bits,
-at least \((0.478072\ldots-o(1))n\) pairs of simple Fermi points can be
-realized. A finite ten-bit example has six pairs. The real band retains
+leading-mode count in its periodic wall sector. For $n$ interior bits,
+at least $(0.478072\ldots-o(1))n$ pairs of simple Fermi points can be
+realized. A finite ten-bit example has six pairs. A boundary energy
+selects the target wall spacing at scalar order. The real band retains
 opposite-pair momentum resonances. The nine-state family has stronger
 sector-selection and nonresonance results. [Eight-state proof](contrib/d8_wall_band_20261204/README.md)
 

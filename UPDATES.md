@@ -6,9 +6,10 @@ Announcements of each research round, newest first. They were moved here from th
 
 A two-state wall and six bulk levels give a one-site translation-invariant
 nearest-neighbour bond. In the periodic wall sector the leading band has
-at least \((0.478072\ldots-o(1))n\) distinct simple Fermi pairs at \(n\)
+at least $(0.478072\ldots-o(1))n$ distinct simple Fermi pairs at $n$
 interior bits. The exact finite-rail count at ten bits is twelve Fermi
-points. Opposite-pair resonances, unrestricted sector selection and
+points. A boundary potential selects the target spacing at scalar order.
+Uniform selection as ring length grows, opposite-pair resonances and
 interacting infrared matching limit the central-charge conclusion.
 [Proof and certificates](contrib/d8_wall_band_20261204/README.md) · REPORT §9.231
 

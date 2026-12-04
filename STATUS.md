@@ -37,7 +37,10 @@ At **d=8**, a two-state wall mediates a pair of carriers in six bulk
 states. In the periodic wall sector the leading band has a proved
 linearly growing number of distinct, transverse Fermi pairs. The
 guaranteed asymptotic fraction exceeds 0.478 per interior bit. A rational
-ten-bit instance has twelve simple points. The real family has resonant
+ten-bit instance has twelve simple points. Adding a unit boundary energy
+and tuning the wall chemical potential selects the intended spacing at
+scalar order and on each sufficiently long compatible finite ring for a
+ring-dependent weak-coupling threshold. The real family has resonant
 opposite-momentum pairs. Unrestricted thermodynamic sector selection
 and interacting CFT matching remain open. [Eight-state construction](contrib/d8_wall_band_20261204/README.md)
 

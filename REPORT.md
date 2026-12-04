@@ -4856,7 +4856,10 @@ and a regular uniform field give distinct simple crossings. The exact
 128-bit limiting inertia is (95, 33), guaranteeing finite controls with at
 least 62 pairs. Explicit rational finite-rail controls give twelve simple
 Fermi points at ten bits. Two-cell word checks recover the full quadratic
-coefficient, including its signs. The sector consists of equally spaced
-immobile wall sites. The real symbol shares total momentum zero among its
+coefficient, including its signs. A unit express-end potential and a
+wall chemical potential select the equal spacing at scalar order. They
+give unrestricted ground-sector selection on each sufficiently long
+compatible finite ring at a ring-dependent weak-coupling threshold.
+The real symbol shares total momentum zero among its
 opposite pairs. Uniform thermodynamic matching and a microscopic unbounded
 Virasoro central charge remain open. [Construction, proof and checks](contrib/d8_wall_band_20261204/README.md)
