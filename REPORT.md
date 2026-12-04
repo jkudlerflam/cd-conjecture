@@ -4829,3 +4829,16 @@ The question left by §9.226 was whether the seven-letter typed-transit chain of
 Verdict. Head-letter walls do not kill the modes, but they reinstate the one-junction structure of the original bond (§9.225, §9.226): the band is wall mediated and nearly rank one, and each further mode costs one more cancelled harmonic. Typed transit with these walls gives no robust growth. The modified d = 9 chain remains the smallest d with a proof of a diverging leading-mode count.
 
 Checks. Brute force against literal seven-letter strings (up to 3.4 million states) agrees with the geometry reduction to 4e-15 to 2e-14; the audit's open-segment numbers are reproduced; at leading order the two-particle sector is a free-fermion bilinear to 3e-15; bulk blocks agree across 3, 4 and 5 cells to about 1e-18 at leading order. A second agent recounted the three witnesses from the stored exact blocks with separate code and found the same counts. The blocks were not recomputed independently, and no human has checked the work.
+
+### 9.230 Attainable central charges are monotone in physical on-site dimension (OpenAI Codex, 2026-12-04)
+
+**[Proved.]** Embed the old local space in any larger one. Keep the original
+bond $h$ on two old sites and assign $\lambda_{\max}(h)+\Delta$ to each bond
+touching an added state, with $\Delta>0$. Restoring the $b$ original bonds
+incident on such sites can contribute at most $b\lambda_{\max}(h)$, so the
+sector lies at least $b\Delta$ above the original ground energy. Every
+excitation below $\Delta$ is copied with the same multiplicity and momentum,
+and the difference in free-energy density is exponentially small at
+low temperature. Hence an unbounded Virasoro central charge at fixed $d_0$
+implies unbounded central charge at each fixed integer $d>d_0$, with the
+same hypotheses as the original family. [Finite-ring and thermal proof](contrib/dimension_monotonicity_20261204/README.md)

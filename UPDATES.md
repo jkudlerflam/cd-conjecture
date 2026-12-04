@@ -2,6 +2,15 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-04 — An unbounded family at one local dimension extends to every larger dimension
+
+Every critical nearest-neighbour bond at physical dimension $d_0$ has
+a one-site translation-invariant extension to every integer $d>d_0$
+with the same low-energy spectrum. A sector with $m$ added-state sites
+costs at least $m\Delta$ above the original ground energy on every ring.
+An unbounded family therefore carries over member by member with all its
+original central charges. [Proof](contrib/dimension_monotonicity_20261204/README.md) · REPORT §9.230
+
 ## 2026-12-03 — The periodic head-wall chain keeps its modes only by super-exponential tuning
 
 On a periodic seven-letter typed-transit chain with walls made from the head letter, the leading

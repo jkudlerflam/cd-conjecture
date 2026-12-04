@@ -97,7 +97,11 @@ locking question remain unresolved (REPORT §9.219).
 
 ### Unbounded c at a fixed small d (conditional)
 
-These are explicit cell constructions. Gapped cells of length n carry logical particles whose band has 2n simple Fermi points, so the predicted infrared theory has c growing with n while d stays fixed. In each case the finite band data are certified. The step from the microscopic chain to the multicomponent Luttinger liquid rests on the same stated infrared inputs, namely matching to the logical model, selection of the right ground sector, and Gaussian RG stability.
+Any family realized at $d_0$ extends to every integer $d>d_0$ by giving the
+added on-site states a finite energy cost. The extension preserves the entire
+low-energy spectrum and inherits the original infrared hypotheses. [Dimension monotonicity proof](contrib/dimension_monotonicity_20261204/README.md)
+
+The examples below are explicit cell constructions. Gapped cells of length n carry logical particles whose band has 2n simple Fermi points, so the predicted infrared theory has c growing with n while d stays fixed. In each case the finite band data are certified. The step from the microscopic chain to the multicomponent Luttinger liquid rests on the same stated infrared inputs, namely matching to the logical model, selection of the right ground sector, and Gaussian RG stability.
 
 | d | Predicted c | Certified | Where |
 |---|---|---|---|
