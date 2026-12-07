@@ -1,0 +1,30 @@
+{
+  "accounting": {
+    "JobIDRaw": "17873132",
+    "JobName": "cd-d7a07-branches-2132",
+    "State": "COMPLETED",
+    "ExitCode": "0:0",
+    "Elapsed": "00:00:23",
+    "AllocCPUS": "1",
+    "ReqMem": "2G",
+    "Timelimit": "00:05:00",
+    "NodeList": "typhon-node1",
+    "Partition": "typhon",
+    "Account": "physics",
+    "QOS": "short",
+    "Submit": "2026-12-07T16:31:23",
+    "Start": "2026-12-07T16:31:23",
+    "End": "2026-12-07T16:31:46"
+  },
+  "snapshot_sha256": "b0ad4f9ab91b19a0203a1d93e05d63ca62d4593fd68793715c4df60bca959c4c",
+  "source_sha256": {
+    "contrib/d7_eight_bit_20261207/branches/coefficients.c": "d5c9c1dc5fbc9e22ecccaa1c158b31b33224bff45ac42a6ea7e785827d77e076",
+    "contrib/d7_eight_bit_20261207/branches/pilot.job.json": "cc23083ad2a411b8b05ac687da2427d9f077f154ff8e50f6a50ab1548def99b5",
+    "contrib/d7_eight_bit_20261207/branches/search.py": "9c3b9de660ca0f926369933026b2300d6688244e24b1798eaccb83bc9e2e4446",
+    "contrib/d7_larger_n_20261129/inverse_search/inverse.py": "0d365ea8ce3e22d80d8a9a2d61534bddb8ffe2c82c5a3cfbf7f0a9d1cd3a5ef9",
+    "contrib/d7_seven_bit_retuning_20261203/harmonics/five_node_solutions.json": "951907bfa8a7b77d3b9daa14b74927bdeeb26beb48969ba3a1893fa071875620"
+  },
+  "result_sha256": {
+    "reciprocal8.json": "87a07f17e74a63d01ef381082bc127a9f5c62d4b098658482af37bffc0a25b44"
+  }
+}

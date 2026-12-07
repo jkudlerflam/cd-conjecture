@@ -1,0 +1,30 @@
+# Eight-bit physical source convention
+
+For the original d=7 chain take a nine-site cell and common carrier
+mass a>sqrt((5+sqrt(5))/2). The normalized eight-bit symbol is
+M+zT+z⁻¹Tᵀ. The physical energy unit is τ=λ²g²w₀², given unit
+walk strength. Scale cell-momentum group velocities by 9τ for
+microscopic site coordinates. With s=sqrt(5), the unbiased clock is
+
+    40w = (3−s, 5−s, 3+s, 5+s, 8, 5+s, 3+s, 5−s, 3−s).
+    p_i = sum_{j>i} w_j,  ell_i=p_{i+1},  r_i=1−p_i.
+    M_ii = μ + η p_i,     M_(i,i+1) = κL ell_i + κR r_i.
+
+Each input JSON gives a, μ, η, κL and κR as exact decimal strings
+(the latter two each use real and imaginary parts). The two physical
+fields are τ(μ+η) and τμ on L1 and R1. K=0 and the WR1 projector
+is absent. The direct seven-bit source mass 1.88619 falls below the
+eight-bit carrier threshold. At a=1.90892, retaining its four weak
+controls gives two physical zeros.
+
+## Eight-bit five-pair witness
+
+The [literal source](flows/near_pole_five.json) fixes a=1.90211303268,
+μ=.014171091705684534, η=−.02456164315898429,
+κL=−.006380033676613778 and κR=.012573238079465454+3e−10 i.
+A direct 2304-bit physical-grid certificate gives ten simple crossings,
+five of each sign. Six are in ordered band 5 and four in band 6
+(one-based indices). Across all 55 unordered pair sums the minimum
+unit-circle chord exceeds .00334357723635. The minimum physical
+cell slope exceeds 6.3422265421e−10 in τ units. The positive carrier
+gap is only about 8.97e−11. [Exhaustive certificate](witnesses/near_pole_grid.json)

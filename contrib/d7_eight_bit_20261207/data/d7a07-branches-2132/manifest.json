@@ -1,0 +1,57 @@
+{
+  "run": "d7a07-branches-2132",
+  "host": "ias-cluster",
+  "remote_dir": "~/cd-conjecture/runs/d7a07-branches-2132",
+  "git_head": "751c7107c28de92a96b80ef5750aeca0c7cad4f6",
+  "git_status_selected": [
+    "?? contrib/d7_eight_bit_20261207/branches/coefficients.c",
+    "?? contrib/d7_eight_bit_20261207/branches/pilot.job.json",
+    "?? contrib/d7_eight_bit_20261207/branches/search.py"
+  ],
+  "recipe": "contrib/d7_eight_bit_20261207/branches/pilot.job.json",
+  "files": [
+    "contrib/d7_eight_bit_20261207/branches/coefficients.c",
+    "contrib/d7_eight_bit_20261207/branches/pilot.job.json",
+    "contrib/d7_eight_bit_20261207/branches/search.py",
+    "contrib/d7_larger_n_20261129/inverse_search/inverse.py",
+    "contrib/d7_seven_bit_retuning_20261203/harmonics/five_node_solutions.json"
+  ],
+  "command": [
+    "python",
+    "contrib/d7_eight_bit_20261207/branches/search.py",
+    "--gaps",
+    "0.009",
+    "0.014",
+    "0.021",
+    "0.032",
+    "0.047",
+    "0.07",
+    "0.1",
+    "0.15",
+    "0.22",
+    "0.32",
+    "0.46",
+    "--degree",
+    "9",
+    "--starts",
+    "20",
+    "--fixed-starts",
+    "9",
+    "--seed",
+    "712081",
+    "--output",
+    "../results/reciprocal8.json"
+  ],
+  "cwd": "src",
+  "seed": 712081,
+  "resources": {
+    "account": "physics",
+    "partition": "typhon",
+    "nodes": 1,
+    "ntasks": 1,
+    "cpus-per-task": 1,
+    "mem": "2G",
+    "time": "00:05:00",
+    "qos": "short"
+  }
+}

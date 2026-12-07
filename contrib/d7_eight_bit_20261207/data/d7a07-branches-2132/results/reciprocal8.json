@@ -1,0 +1,132 @@
+{
+  "n": 8,
+  "seed": 712081,
+  "interpolation_degree": 9,
+  "random_starts_per_panel": 20,
+  "fixed_starts_per_panel": 9,
+  "cosine_nodes": "zeros of T5",
+  "calibration_abs_det_mismatch": 5.095750210681871e-18,
+  "threshold": 1.902113032590307,
+  "panels": [
+    {
+      "gaps": [
+        0.009,
+        0.014
+      ],
+      "fixed": 0,
+      "free_starts": 38,
+      "free_hits": 0
+    },
+    {
+      "gaps": [
+        0.014,
+        0.021
+      ],
+      "fixed": 0,
+      "free_starts": 38,
+      "free_hits": 0
+    },
+    {
+      "gaps": [
+        0.021,
+        0.032
+      ],
+      "fixed": 0,
+      "free_starts": 38,
+      "free_hits": 0
+    },
+    {
+      "gaps": [
+        0.032,
+        0.047
+      ],
+      "fixed": 0,
+      "free_starts": 38,
+      "free_hits": 0
+    },
+    {
+      "gaps": [
+        0.047,
+        0.07
+      ],
+      "fixed": 0,
+      "free_starts": 38,
+      "free_hits": 0
+    },
+    {
+      "gaps": [
+        0.07,
+        0.1
+      ],
+      "fixed": 0,
+      "free_starts": 38,
+      "free_hits": 0
+    },
+    {
+      "gaps": [
+        0.1,
+        0.15
+      ],
+      "fixed": 1,
+      "free_starts": 39,
+      "free_hits": 0
+    },
+    {
+      "gaps": [
+        0.15,
+        0.22
+      ],
+      "fixed": 3,
+      "free_starts": 42,
+      "free_hits": 0
+    },
+    {
+      "gaps": [
+        0.22,
+        0.32
+      ],
+      "fixed": 5,
+      "free_starts": 45,
+      "free_hits": 1
+    },
+    {
+      "gaps": [
+        0.32,
+        0.46
+      ],
+      "fixed": 7,
+      "free_starts": 49,
+      "free_hits": 0
+    }
+  ],
+  "seeds": [
+    {
+      "mass": 2.2059617516512064,
+      "controls": [
+        -0.00014437644565771395,
+        0.00027145803006467544,
+        6.232797101975935e-05,
+        -0.000108680639089998
+      ],
+      "normalized": [
+        -0.015751336700372452,
+        0.029615820032760833,
+        0.006799923996680215,
+        -0.011856957215699087
+      ],
+      "gap_panel": [
+        0.22,
+        0.32
+      ],
+      "smallest_retained_harmonic": 2.216342570618199e-24,
+      "residual_harmonics": [
+        -5.118180040171859e-24,
+        1.6931353163194785e-24,
+        7.597298497130102e-25,
+        -6.705317865179277e-27,
+        6.692268113693408e-28
+      ]
+    }
+  ],
+  "elapsed_seconds": 20.805128840962425
+}

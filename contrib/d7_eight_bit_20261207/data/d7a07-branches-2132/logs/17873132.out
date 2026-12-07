@@ -1,0 +1,10 @@
+gaps 0.009 0.014: 0 fixed, 0 free, elapsed 2.65s
+gaps 0.014 0.021: 0 fixed, 0 free, elapsed 4.85s
+gaps 0.021 0.032: 0 fixed, 0 free, elapsed 7.04s
+gaps 0.032 0.047: 0 fixed, 0 free, elapsed 8.99s
+gaps 0.047 0.07: 0 fixed, 0 free, elapsed 10.93s
+gaps 0.07 0.1: 0 fixed, 0 free, elapsed 12.80s
+gaps 0.1 0.15: 1 fixed, 0 free, elapsed 14.57s
+gaps 0.15 0.22: 3 fixed, 0 free, elapsed 16.45s
+gaps 0.22 0.32: 5 fixed, 1 free, elapsed 18.55s
+gaps 0.32 0.46: 7 fixed, 0 free, elapsed 20.81s
