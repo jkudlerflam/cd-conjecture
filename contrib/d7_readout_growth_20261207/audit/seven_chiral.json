@@ -1,0 +1,172 @@
+{
+  "physical_controls": {
+    "n": 7,
+    "mass": "1.99847671380051295",
+    "mu": "-0.00512285005349547",
+    "eta": "0.00448159226786964",
+    "kappaL": [
+      "0.00008619545907681",
+      "3e-16"
+    ],
+    "kappaR": [
+      "-0.00055031134070395",
+      "0"
+    ],
+    "zeta": "0.01178927506608766"
+  },
+  "scope": "Orthonormal full-Fock leading band. Cell energy in lambda^2 g^2 w0^2 units.",
+  "working_bits": 768,
+  "root_bracket_bits": 144,
+  "python_flint_version": "0.9.0",
+  "source_sha256": {
+    "d7_readout_growth_20261207/audit/certify_point.py": "9b4cc361cd872f34a4c2246c95434c1ec7ff21dc35effa40077d1d4ac7da4693",
+    "d7_readout_growth_20261207/audit/physical_wr1.py": "39cf12a8484cd01f3e7b175e825169979505cf62e310d2893521e29bf8fb7603",
+    "d7_readout_growth_20261207/audit/harmonic_box.py": "46a962ec8c40dd07da6be3f5032b094025c799c884998dc203de478cadfa11ba",
+    "d7_seven_bit_retuning_20261203/certificate/certify.py": "17f6ed5ef1d760d5d62a2d4afc3b37282d180ce6acb3de64692f09ae306e4fee",
+    "d7_seven_bit_retuning_20261203/certificate/harmonic_test.py": "4e5b76a18ce2e8a4cd9ca1fc025d60f100be13ccab3377c0875964ea15d484ab",
+    "d7_readout_growth_20261207/continuation/seven_chiral.json": "e73cb414883b76023010e491ddf88f0fa71f10335ebf11e9d3653c662446b326"
+  },
+  "clock_words_verified": 1024,
+  "det_T": "[1.3993470522178613920e-35 +/- 4.80e-55]",
+  "cayley_axis": 0,
+  "degree": 14,
+  "descartes_coverage": {
+    "discarded_zero_variations": 0,
+    "isolated_one_variation": 12,
+    "subdivisions": 10
+  },
+  "fermi_points": 12,
+  "left_movers": 6,
+  "right_movers": 6,
+  "reciprocal": false,
+  "minimum_abs_cell_slope_above": "2.441430880793434657E-16",
+  "minimum_root_chord_above": "0.38660017924985883913",
+  "unordered_products": 78,
+  "pair_comparisons": 3003,
+  "unresolved_pair_comparisons": 0,
+  "minimum_pair_chord_lower_bound": "0.0008041305971634301263",
+  "harmonic_amplitude_remainder_over_2abs_Fn_upper": "46196.480864183451990087",
+  "harmonic_derivative_remainder_over_2nabs_Fn_upper": "29475.05050921473569404",
+  "points_in_cayley_order": [
+    {
+      "cayley_coordinate": "[-7.342832880406423302375239 +/- 9.49e-26]",
+      "cell_momentum": "[-2.870883624531251537736391 +/- 3.42e-25]",
+      "cell_velocity": "[1.123182337983533863815139e-15 +/- 2.30e-40]",
+      "band_inertia": {
+        "positive": 2,
+        "negative": 4,
+        "zero": 1
+      }
+    },
+    {
+      "cayley_coordinate": "[-2.511461148305758226387883 +/- 3.62e-25]",
+      "cell_momentum": "[-2.383729146632887833403146 +/- 2.05e-26]",
+      "cell_velocity": "[-9.513170161143026933041882e-16 +/- 1.88e-41]",
+      "band_inertia": {
+        "positive": 2,
+        "negative": 4,
+        "zero": 1
+      }
+    },
+    {
+      "cayley_coordinate": "[-1.233566877116930993082241 +/- 4.61e-25]",
+      "cell_momentum": "[-1.779181452369060685370227 +/- 3.72e-25]",
+      "cell_velocity": "[5.417954930509693512296265e-16 +/- 4.47e-41]",
+      "band_inertia": {
+        "positive": 2,
+        "negative": 4,
+        "zero": 1
+      }
+    },
+    {
+      "cayley_coordinate": "[-0.8209746935521972224272008 +/- 2.78e-26]",
+      "cell_momentum": "[-1.374800365115658191680275 +/- 1.17e-25]",
+      "cell_velocity": "[-4.145571308614366277817662e-16 +/- 1.52e-41]",
+      "band_inertia": {
+        "positive": 2,
+        "negative": 4,
+        "zero": 1
+      }
+    },
+    {
+      "cayley_coordinate": "[-0.3818299180806963260976982 +/- 1.50e-26]",
+      "cell_momentum": "[-0.7294901144233783015520297 +/- 8.98e-27]",
+      "cell_velocity": "[3.050340798386349839824354e-16 +/- 3.41e-41]",
+      "band_inertia": {
+        "positive": 2,
+        "negative": 4,
+        "zero": 1
+      }
+    },
+    {
+      "cayley_coordinate": "[-0.1440513238334275052151695 +/- 1.31e-26]",
+      "cell_momentum": "[-0.2861343116061217532394686 +/- 7.72e-27]",
+      "cell_velocity": "[-2.441430880793434657211357e-16 +/- 2.64e-41]",
+      "band_inertia": {
+        "positive": 2,
+        "negative": 4,
+        "zero": 1
+      }
+    },
+    {
+      "cayley_coordinate": "[0.1195717269013949982955796 +/- 1.50e-26]",
+      "cell_momentum": "[0.2380134222812567201499032 +/- 4.73e-27]",
+      "cell_velocity": "[2.891420421334530173845372e-16 +/- 2.36e-41]",
+      "band_inertia": {
+        "positive": 2,
+        "negative": 4,
+        "zero": 1
+      }
+    },
+    {
+      "cayley_coordinate": "[0.4525306998965130771597933 +/- 7.08e-27]",
+      "cell_momentum": "[0.8499129279679043046817858 +/- 3.41e-27]",
+      "cell_velocity": "[-2.891414882395584329802953e-16 +/- 3.72e-41]",
+      "band_inertia": {
+        "positive": 2,
+        "negative": 4,
+        "zero": 1
+      }
+    },
+    {
+      "cayley_coordinate": "[0.7131258252725204947922713 +/- 4.44e-26]",
+      "cell_momentum": "[1.238962059890261188459445 +/- 4.30e-25]",
+      "cell_velocity": "[3.654382334265597210743901e-16 +/- 3.09e-42]",
+      "band_inertia": {
+        "positive": 2,
+        "negative": 4,
+        "zero": 1
+      }
+    },
+    {
+      "cayley_coordinate": "[1.374027234533185297699054 +/- 1.63e-25]",
+      "cell_momentum": "[1.883326720667388745877593 +/- 3.53e-25]",
+      "cell_velocity": "[-6.414017271541419605535822e-16 +/- 2.50e-41]",
+      "band_inertia": {
+        "positive": 2,
+        "negative": 4,
+        "zero": 1
+      }
+    },
+    {
+      "cayley_coordinate": "[2.311711081165895345082178 +/- 3.36e-25]",
+      "cell_momentum": "[2.325045804500210762855055 +/- 4.03e-25]",
+      "cell_velocity": "[8.379915140124267797707051e-16 +/- 3.87e-41]",
+      "band_inertia": {
+        "positive": 2,
+        "negative": 4,
+        "zero": 1
+      }
+    },
+    {
+      "cayley_coordinate": "[7.874422185813289194830875 +/- 6.85e-26]",
+      "cell_momentum": "[2.888958079379785387728098 +/- 3.04e-25]",
+      "cell_velocity": "[-1.211098196078828044784370e-15 +/- 2.93e-40]",
+      "band_inertia": {
+        "positive": 2,
+        "negative": 4,
+        "zero": 1
+      }
+    }
+  ]
+}

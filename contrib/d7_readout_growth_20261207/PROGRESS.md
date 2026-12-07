@@ -40,3 +40,12 @@ arguments directly through their collaboration channels.
   all six real parameters to 18 decimal places. The two certification
   paths independently verified all 78 pair products and physical
   slopes. No additional physical transition is required.
+- 21:37. The six-bit chiral input and both certificates were pushed
+  in `f783f172`, with zero upstream difference. A subsequent Weyl
+  guard calculation covers joint perturbations of the seven weak
+  coordinates and mass.
+- 21:38–21:40. A bounded physical six-node retuning at seven bits
+  and an independent size interpolation each reached literal
+  seven-bit endpoints. The 17-decimal chiral retuning was interval
+  certified with 12 unit roots, 78 distinct pair products, and two
+  off-circle roots. The sampled member gives six pairs at seven bits.

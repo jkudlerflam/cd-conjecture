@@ -1,0 +1,218 @@
+{
+  "scope": "Sufficient simultaneous box of independent variations in the normalized leading symbol.",
+  "source_sha256": {
+    "d7_readout_growth_20261207/audit/stability.py": "c05bbfe65055340b73899b6b8721260bd16c91be3764d53786864c9b4ff0ff51",
+    "d7_readout_growth_20261207/audit/certify_point.py": "9b4cc361cd872f34a4c2246c95434c1ec7ff21dc35effa40077d1d4ac7da4693",
+    "d7_readout_growth_20261207/audit/harmonic_box.py": "46a962ec8c40dd07da6be3f5032b094025c799c884998dc203de478cadfa11ba",
+    "d7_readout_growth_20261207/audit/physical_wr1.py": "39cf12a8484cd01f3e7b175e825169979505cf62e310d2893521e29bf8fb7603",
+    "d7_seven_bit_retuning_20261203/certificate/certify.py": "17f6ed5ef1d760d5d62a2d4afc3b37282d180ce6acb3de64692f09ae306e4fee",
+    "d7_readout_growth_20261207/audit/rational_six_chiral.json": "107d5faf9b72d3cc58ae9d0114d6e01d91c901bf4f3ea696244168d923c86378",
+    "d7_readout_growth_20261207/points/six_chiral.json": "1b91cb278fff208ec4eaa657166b05e2f2cf7e309747d3e7b0bb8c05c2cbd992"
+  },
+  "exact_weak_halfwidth_each": "2.22E-22",
+  "exact_mass_halfwidth": "6.5E-22",
+  "weak_coordinates": [
+    "mu",
+    "eta",
+    "zeta",
+    "Re kappaL",
+    "Re kappaR",
+    "Im kappaL",
+    "Im kappaR"
+  ],
+  "root_count_in_box": 12,
+  "simple_roots": true,
+  "unordered_pair_products": 78,
+  "sufficient_root_chord_lower_in_box": "0.24233433992005101388",
+  "sufficient_pair_chord_lower_in_box": "0.0011808712677711673329",
+  "guard_rotation_cayley_t": "1/2048",
+  "unit_circle_guard_chord_radius_upper": "0.00097656238358469898974278",
+  "minimum_guard_gap_lower": "1.9230735432033549195E-21",
+  "weak_norm_lipschitz_upper": "4.3132620818012347759532",
+  "mass_norm_lipschitz_upper": "1.4611234035895814908363",
+  "mass_secant_step": "0.0001",
+  "joint_norm_budget_upper": "1.9072743944931020893053E-21",
+  "remaining_guard_gap_lower": "1.5799148710252830463E-23",
+  "guards": [
+    {
+      "root": 0,
+      "cayley_midpoint": "-71443022470000512594593241/618970019642690137449562112",
+      "chart": "cot",
+      "left_right": [
+        {
+          "determinant_sign": -1,
+          "smallest_abs_eigenvalue_lower": "2.686408331528058531E-21"
+        },
+        {
+          "determinant_sign": 1,
+          "smallest_abs_eigenvalue_lower": "2.6902204225165526247E-21"
+        }
+      ]
+    },
+    {
+      "root": 1,
+      "cayley_midpoint": "-271456188912857971582242335/618970019642690137449562112",
+      "chart": "cot",
+      "left_right": [
+        {
+          "determinant_sign": 1,
+          "smallest_abs_eigenvalue_lower": "2.9968914473195736908E-21"
+        },
+        {
+          "determinant_sign": -1,
+          "smallest_abs_eigenvalue_lower": "2.9951063478577806933E-21"
+        }
+      ]
+    },
+    {
+      "root": 2,
+      "cayley_midpoint": "-482757259057738603850141767/618970019642690137449562112",
+      "chart": "cot",
+      "left_right": [
+        {
+          "determinant_sign": -1,
+          "smallest_abs_eigenvalue_lower": "2.9405762567545504822E-21"
+        },
+        {
+          "determinant_sign": 1,
+          "smallest_abs_eigenvalue_lower": "2.9409537345786119707E-21"
+        }
+      ]
+    },
+    {
+      "root": 3,
+      "cayley_midpoint": "-516727704104145672915298769/618970019642690137449562112",
+      "chart": "tan",
+      "left_right": [
+        {
+          "determinant_sign": 1,
+          "smallest_abs_eigenvalue_lower": "4.3543921481103601959E-21"
+        },
+        {
+          "determinant_sign": -1,
+          "smallest_abs_eigenvalue_lower": "4.3704249143891534555E-21"
+        }
+      ]
+    },
+    {
+      "root": 4,
+      "cayley_midpoint": "-236612304217885324382369445/618970019642690137449562112",
+      "chart": "tan",
+      "left_right": [
+        {
+          "determinant_sign": -1,
+          "smallest_abs_eigenvalue_lower": "7.818078348704627027E-21"
+        },
+        {
+          "determinant_sign": 1,
+          "smallest_abs_eigenvalue_lower": "7.817341400095582398E-21"
+        }
+      ]
+    },
+    {
+      "root": 5,
+      "cayley_midpoint": "-70285217499780991922419511/618970019642690137449562112",
+      "chart": "tan",
+      "left_right": [
+        {
+          "determinant_sign": 1,
+          "smallest_abs_eigenvalue_lower": "7.763862449875438575E-21"
+        },
+        {
+          "determinant_sign": -1,
+          "smallest_abs_eigenvalue_lower": "7.758552496791903549E-21"
+        }
+      ]
+    },
+    {
+      "root": 6,
+      "cayley_midpoint": "51778693793191064740489311/618970019642690137449562112",
+      "chart": "tan",
+      "left_right": [
+        {
+          "determinant_sign": -1,
+          "smallest_abs_eigenvalue_lower": "9.217216100260763276E-21"
+        },
+        {
+          "determinant_sign": 1,
+          "smallest_abs_eigenvalue_lower": "9.240885239528077797E-21"
+        }
+      ]
+    },
+    {
+      "root": 7,
+      "cayley_midpoint": "297905689146083194515298877/618970019642690137449562112",
+      "chart": "tan",
+      "left_right": [
+        {
+          "determinant_sign": 1,
+          "smallest_abs_eigenvalue_lower": "5.0981562150101079029E-21"
+        },
+        {
+          "determinant_sign": -1,
+          "smallest_abs_eigenvalue_lower": "5.067810205742942036E-21"
+        }
+      ]
+    },
+    {
+      "root": 8,
+      "cayley_midpoint": "424773674583688997036017445/618970019642690137449562112",
+      "chart": "tan",
+      "left_right": [
+        {
+          "determinant_sign": -1,
+          "smallest_abs_eigenvalue_lower": "4.0660474497869847877E-21"
+        },
+        {
+          "determinant_sign": 1,
+          "smallest_abs_eigenvalue_lower": "4.0789422009626848064E-21"
+        }
+      ]
+    },
+    {
+      "root": 9,
+      "cayley_midpoint": "407960850714154015013824273/618970019642690137449562112",
+      "chart": "cot",
+      "left_right": [
+        {
+          "determinant_sign": 1,
+          "smallest_abs_eigenvalue_lower": "2.1398230638446418311E-21"
+        },
+        {
+          "determinant_sign": -1,
+          "smallest_abs_eigenvalue_lower": "2.1242071760123376012E-21"
+        }
+      ]
+    },
+    {
+      "root": 10,
+      "cayley_midpoint": "306894422962830304573196923/618970019642690137449562112",
+      "chart": "cot",
+      "left_right": [
+        {
+          "determinant_sign": -1,
+          "smallest_abs_eigenvalue_lower": "1.9230735432033549195E-21"
+        },
+        {
+          "determinant_sign": 1,
+          "smallest_abs_eigenvalue_lower": "1.934088755842801361E-21"
+        }
+      ]
+    },
+    {
+      "root": 11,
+      "cayley_midpoint": "66626607692921087794462641/618970019642690137449562112",
+      "chart": "cot",
+      "left_right": [
+        {
+          "determinant_sign": 1,
+          "smallest_abs_eigenvalue_lower": "2.8215838446407096018E-21"
+        },
+        {
+          "determinant_sign": -1,
+          "smallest_abs_eigenvalue_lower": "2.8162288605357265154E-21"
+        }
+      ]
+    }
+  ]
+}

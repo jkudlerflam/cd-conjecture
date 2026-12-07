@@ -1,0 +1,22 @@
+{
+  "source_sha256": {
+    "d7_readout_growth_20261207/continuation/seven_chiral.json": "e73cb414883b76023010e491ddf88f0fa71f10335ebf11e9d3653c662446b326",
+    "d7_readout_growth_20261207/audit/seven_residual.py": "ee6f87cd3efa8a62b9b059fd024f1b5258b645e59c10165709f7d0ca48108957",
+    "d7_readout_growth_20261207/audit/certify_point.py": "9b4cc361cd872f34a4c2246c95434c1ec7ff21dc35effa40077d1d4ac7da4693",
+    "d7_readout_growth_20261207/audit/harmonic_box.py": "46a962ec8c40dd07da6be3f5032b094025c799c884998dc203de478cadfa11ba",
+    "d7_readout_growth_20261207/audit/physical_wr1.py": "39cf12a8484cd01f3e7b175e825169979505cf62e310d2893521e29bf8fb7603",
+    "d7_seven_bit_retuning_20261203/certificate/certify.py": "17f6ed5ef1d760d5d62a2d4afc3b37282d180ce6acb3de64692f09ae306e4fee",
+    "d7_seven_bit_retuning_20261203/certificate/harmonic_test.py": "4e5b76a18ce2e8a4cd9ca1fc025d60f100be13ccab3377c0875964ea15d484ab"
+  },
+  "n": 7,
+  "total_Bloch_degree": 14,
+  "unit_roots": 12,
+  "inner_Bloch_modulus_lower": "0.000031809847916945408608",
+  "inner_Bloch_modulus_upper": "0.000031809847916945408610411",
+  "outer_Bloch_modulus_lower": "31436.805438711025285",
+  "outer_Bloch_modulus_upper": "31436.805438711025287083",
+  "abs_F6": "[4.399100106631981670611e-31 +/- 1.72e-53]",
+  "abs_F7_over_abs_F6_upper": "0.000031809847884758023823686",
+  "amplitude_remainder_over_2abs_F6_upper": "0.4695348389486952627639",
+  "derivative_remainder_over_12abs_F6_upper": "0.0939001300984925364382"
+}

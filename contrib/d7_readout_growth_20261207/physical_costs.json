@@ -1,0 +1,24 @@
+[
+  {
+    "source": "points/six_chiral.json",
+    "weak_real_quadrature_spread": 2689811189664414.5,
+    "weak_matrix_unit_spread": 45.44818977680492,
+    "with_zeta_exactly_zero": {
+      "roots": 0,
+      "pair_chord": "0",
+      "root_chord": "0",
+      "min_cell_speed": "0"
+    }
+  },
+  {
+    "source": "continuation/seven_chiral.json",
+    "weak_real_quadrature_spread": 39297583553625.53,
+    "weak_matrix_unit_spread": 136.77373718239693,
+    "with_zeta_exactly_zero": {
+      "roots": 0,
+      "pair_chord": "0",
+      "root_chord": "0",
+      "min_cell_speed": "0"
+    }
+  }
+]

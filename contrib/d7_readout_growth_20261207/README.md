@@ -14,6 +14,18 @@ an exact rational row-transfer computation with two half-angle charts.
 [Interval certificate](audit/six_chiral.json) ·
 [Rational certificate](audit/rational_six_chiral.json)
 
+**Seven payload bits also give six pairs.** On the same physical
+supports, the 17-decimal seven-bit member has six right and six left
+movers, with all 78 products distinct. Its slowest cell slope
+exceeds 2.4414308807e−16 τ and the minimum pair-product chord
+exceeds .00080413059716. All roots lie in the fifth-lowest band.
+Here the sixth harmonic's amplitude exceeds the sum of all other
+amplitudes by more than a factor of two. The two remaining
+degree-fourteen roots have moduli about .00003180985 and 31436.81.
+The six-pair lower bound holds at both sizes. [Physical seven-bit
+input](continuation/seven_chiral.json) · [Independent certificate](audit/seven_chiral.json) ·
+[Off-circle root bounds](audit/residual_seven_chiral.json)
+
 The reciprocal construction gives twelve roots in the second-lowest ordered band.
 At the first reciprocal input the lowest absolute physical cell
 slope exceeds 3.7872850e−18 τ and the root chord exceeds .51763809.

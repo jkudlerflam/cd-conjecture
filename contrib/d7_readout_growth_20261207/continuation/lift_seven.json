@@ -1,0 +1,362 @@
+{
+  "input": "seven_reciprocal.json",
+  "candidates": [
+    {
+      "side": "kappaL",
+      "value": "1e-13",
+      "roots": 2,
+      "pair_chord": "0.039833430586417093638",
+      "slowest_cell_speed": "8.261984997416113762E-15"
+    },
+    {
+      "side": "kappaL",
+      "value": "3e-13",
+      "roots": 2,
+      "pair_chord": "0.013313675963691684507",
+      "slowest_cell_speed": "2.4763965975044070818E-14"
+    },
+    {
+      "side": "kappaL",
+      "value": "7e-13",
+      "roots": 2,
+      "pair_chord": "0.0057073987005497315924",
+      "slowest_cell_speed": "5.777734843594003945E-14"
+    },
+    {
+      "side": "kappaL",
+      "value": "1e-14",
+      "roots": 2,
+      "pair_chord": "0.32734965495103866744",
+      "slowest_cell_speed": "9.030473472117895318E-16"
+    },
+    {
+      "side": "kappaL",
+      "value": "3e-14",
+      "roots": 2,
+      "pair_chord": "0.12902280565033238493",
+      "slowest_cell_speed": "2.503430148352609662E-15"
+    },
+    {
+      "side": "kappaL",
+      "value": "7e-14",
+      "roots": 2,
+      "pair_chord": "0.056727587164740153826",
+      "slowest_cell_speed": "5.7893896373576922806E-15"
+    },
+    {
+      "side": "kappaL",
+      "value": "1e-15",
+      "roots": 8,
+      "pair_chord": "0.00031113678165051886568",
+      "slowest_cell_speed": "1.2663815216651413761E-16"
+    },
+    {
+      "side": "kappaL",
+      "value": "3e-15",
+      "roots": 2,
+      "pair_chord": "0.63247567807427129655",
+      "slowest_cell_speed": "4.2894233874648196208E-16"
+    },
+    {
+      "side": "kappaL",
+      "value": "7e-15",
+      "roots": 2,
+      "pair_chord": "0.41552527481412540152",
+      "slowest_cell_speed": "6.8284885329389229452E-16"
+    },
+    {
+      "side": "kappaL",
+      "value": "1e-16",
+      "roots": 12,
+      "pair_chord": "0.00009640710972451638759",
+      "slowest_cell_speed": "2.6145240144035094282E-16"
+    },
+    {
+      "side": "kappaL",
+      "value": "3e-16",
+      "roots": 12,
+      "pair_chord": "0.00070011746868944865738",
+      "slowest_cell_speed": "2.4384454223014955903E-16"
+    },
+    {
+      "side": "kappaL",
+      "value": "7e-16",
+      "roots": 12,
+      "pair_chord": "0.00062183459052084054608",
+      "slowest_cell_speed": "1.2756239067452564973E-16"
+    },
+    {
+      "side": "kappaL",
+      "value": "1e-17",
+      "roots": 12,
+      "pair_chord": "9.764975316987903192E-7",
+      "slowest_cell_speed": "2.6846566834600424691E-16"
+    },
+    {
+      "side": "kappaL",
+      "value": "3e-17",
+      "roots": 12,
+      "pair_chord": "0.000009591437201652466727",
+      "slowest_cell_speed": "2.6694800302364465738E-16"
+    },
+    {
+      "side": "kappaL",
+      "value": "7e-17",
+      "roots": 12,
+      "pair_chord": "0.00005085221604336188494",
+      "slowest_cell_speed": "2.6384398809997049848E-16"
+    },
+    {
+      "side": "kappaL",
+      "value": "1e-18",
+      "roots": 12,
+      "pair_chord": "6.6565451825912002079E-9",
+      "slowest_cell_speed": "2.6914146218050000508E-16"
+    },
+    {
+      "side": "kappaL",
+      "value": "3e-18",
+      "roots": 12,
+      "pair_chord": "5.0293296232645147444E-8",
+      "slowest_cell_speed": "2.689916632417872659E-16"
+    },
+    {
+      "side": "kappaL",
+      "value": "7e-18",
+      "roots": 12,
+      "pair_chord": "4.4233352966825797065E-7",
+      "slowest_cell_speed": "2.686914194703553843E-16"
+    },
+    {
+      "side": "kappaR",
+      "value": "1e-13",
+      "roots": 2,
+      "pair_chord": "0.18837020149922188735",
+      "slowest_cell_speed": "1.6712808499847443104E-15"
+    },
+    {
+      "side": "kappaR",
+      "value": "3e-13",
+      "roots": 2,
+      "pair_chord": "0.06657599559045876191",
+      "slowest_cell_speed": "4.9044112154816608872E-15"
+    },
+    {
+      "side": "kappaR",
+      "value": "7e-13",
+      "roots": 2,
+      "pair_chord": "0.02872934787230062232",
+      "slowest_cell_speed": "1.1417148767329801766E-14"
+    },
+    {
+      "side": "kappaR",
+      "value": "1e-14",
+      "roots": 4,
+      "pair_chord": "0.07937750479801473656",
+      "slowest_cell_speed": "3.76068375588295873E-16"
+    },
+    {
+      "side": "kappaR",
+      "value": "3e-14",
+      "roots": 2,
+      "pair_chord": "0.45786059307313977012",
+      "slowest_cell_speed": "6.0864779438489161504E-16"
+    },
+    {
+      "side": "kappaR",
+      "value": "7e-14",
+      "roots": 2,
+      "pair_chord": "0.25480700406882752924",
+      "slowest_cell_speed": "1.1988944363445061159E-15"
+    },
+    {
+      "side": "kappaR",
+      "value": "1e-15",
+      "roots": 12,
+      "pair_chord": "0.00033169262804169614037",
+      "slowest_cell_speed": "2.5324570039353249634E-16"
+    },
+    {
+      "side": "kappaR",
+      "value": "3e-15",
+      "roots": 12,
+      "pair_chord": "0.00012298206863167038591",
+      "slowest_cell_speed": "2.0218551799612062441E-16"
+    },
+    {
+      "side": "kappaR",
+      "value": "7e-15",
+      "roots": 4,
+      "pair_chord": "0.07486629900589723222",
+      "slowest_cell_speed": "3.4710224500276235477E-16"
+    },
+    {
+      "side": "kappaR",
+      "value": "1e-16",
+      "roots": 12,
+      "pair_chord": "0.0000024657011307100461506",
+      "slowest_cell_speed": "2.6772728912428503549E-16"
+    },
+    {
+      "side": "kappaR",
+      "value": "3e-16",
+      "roots": 12,
+      "pair_chord": "0.000032175554698267074586",
+      "slowest_cell_speed": "2.6468347198090647194E-16"
+    },
+    {
+      "side": "kappaR",
+      "value": "7e-16",
+      "roots": 12,
+      "pair_chord": "0.000013431295864314440136",
+      "slowest_cell_speed": "2.5830851840614604852E-16"
+    },
+    {
+      "side": "kappaR",
+      "value": "1e-17",
+      "roots": 12,
+      "pair_chord": "4.8747753904702248323E-9",
+      "slowest_cell_speed": "2.6906833497728455629E-16"
+    },
+    {
+      "side": "kappaR",
+      "value": "3e-17",
+      "roots": 12,
+      "pair_chord": "1.9813980143214909256E-7",
+      "slowest_cell_speed": "2.6877181252934960017E-16"
+    },
+    {
+      "side": "kappaR",
+      "value": "7e-17",
+      "roots": 12,
+      "pair_chord": "7.9912246454370834169E-7",
+      "slowest_cell_speed": "2.6817622655244186159E-16"
+    },
+    {
+      "side": "kappaR",
+      "value": "1e-18",
+      "roots": 12,
+      "pair_chord": "1.0852659977344977739E-9",
+      "slowest_cell_speed": "2.6920149604672364931E-16"
+    },
+    {
+      "side": "kappaR",
+      "value": "3e-18",
+      "roots": 12,
+      "pair_chord": "9.767398290348538036E-9",
+      "slowest_cell_speed": "2.6917191934884364918E-16"
+    },
+    {
+      "side": "kappaR",
+      "value": "7e-18",
+      "roots": 12,
+      "pair_chord": "4.5210279873394056933E-8",
+      "slowest_cell_speed": "2.6911274084643300013E-16"
+    }
+  ],
+  "full_precision_best": {
+    "n": 7,
+    "mass": "1.998476713800512946505320852786384082830148470582122015452",
+    "mu": "-0.005122850053495465081170046099321622894107617291915737655847",
+    "eta": "0.004481592267869636555899940512376448199186630325872164631891",
+    "kappaL": [
+      "8.619545907681209707734354852219252839744155077896412032827e-5",
+      "3e-16"
+    ],
+    "kappaR": [
+      "-0.0005503113407039459210081848711653249087853593810217890399407",
+      "0"
+    ],
+    "zeta": "0.01178927506608766293134866319428300598497362630930662461770"
+  },
+  "rounding": [
+    {
+      "places": 14,
+      "roots": 0,
+      "pair_chord": null,
+      "slowest_cell_speed": null
+    },
+    {
+      "places": 15,
+      "roots": 0,
+      "pair_chord": null,
+      "slowest_cell_speed": null
+    },
+    {
+      "places": 16,
+      "roots": 8,
+      "pair_chord": "0.017882516453253800911",
+      "slowest_cell_speed": "1.0870110414172749695E-16"
+    },
+    {
+      "places": 17,
+      "roots": 12,
+      "pair_chord": "0.0008041305971634301263",
+      "slowest_cell_speed": "2.441430880793434657E-16"
+    },
+    {
+      "places": 18,
+      "roots": 12,
+      "pair_chord": "0.00048767160851159543059",
+      "slowest_cell_speed": "2.4417067353660785733E-16"
+    },
+    {
+      "places": 19,
+      "roots": 12,
+      "pair_chord": "0.00069665600169477751533",
+      "slowest_cell_speed": "2.4384392774270260248E-16"
+    },
+    {
+      "places": 20,
+      "roots": 12,
+      "pair_chord": "0.00070210938189021244875",
+      "slowest_cell_speed": "2.4384496574210687399E-16"
+    },
+    {
+      "places": 21,
+      "roots": 12,
+      "pair_chord": "0.00070096622795784665754",
+      "slowest_cell_speed": "2.4384471559127881634E-16"
+    },
+    {
+      "places": 22,
+      "roots": 12,
+      "pair_chord": "0.00069991674568351584027",
+      "slowest_cell_speed": "2.4384450132737246176E-16"
+    }
+  ],
+  "chosen": {
+    "n": 7,
+    "mass": "1.99847671380051295",
+    "mu": "-0.00512285005349547",
+    "eta": "0.00448159226786964",
+    "kappaL": [
+      "0.00008619545907681",
+      "3e-16"
+    ],
+    "kappaR": [
+      "-0.00055031134070395",
+      "0"
+    ],
+    "zeta": "0.01178927506608766"
+  },
+  "metrics": {
+    "roots": 12,
+    "pair_chord": "0.0008041305971634301263",
+    "slowest_cell_speed": "2.441430880793434657E-16",
+    "remaining_two_moduli": [
+      "[3.1809847916945408610e-5 +/- 4.10e-25]",
+      "[31436.805438711025287 +/- 8.14e-17]"
+    ]
+  },
+  "rounded_reciprocal": {
+    "roots": 12,
+    "pair_chord": "0",
+    "slowest_cell_speed": "2.690504506900423262E-16",
+    "remaining_two_moduli": [
+      "[3.1809847916945408610e-5 +/- 4.10e-25]",
+      "[31436.805438711025287 +/- 8.11e-17]"
+    ],
+    "seventh_cosine": "[15718.40273526043660201 +/- 3.25e-18]"
+  }
+}
