@@ -1,0 +1,175 @@
+{
+  "charge": {
+    "undirected_offdiagonal_bond_edges": 16,
+    "rank_of_additive_charge_constraints": 5,
+    "charges_in_letter_order": [
+      0,
+      2,
+      -1,
+      1,
+      -1,
+      1,
+      0,
+      1
+    ],
+    "four_site_virtual_history": [
+      [
+        "P",
+        "0",
+        "1",
+        "0"
+      ],
+      [
+        "Q",
+        "A",
+        "1",
+        "0"
+      ],
+      [
+        "Q",
+        "B",
+        "0",
+        "0"
+      ],
+      [
+        "Q",
+        "0",
+        "B",
+        "0"
+      ],
+      [
+        "P",
+        "B",
+        "B",
+        "0"
+      ]
+    ],
+    "physical_charge": [
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "data_ones": [
+      1,
+      1,
+      0,
+      0,
+      0
+    ]
+  },
+  "endpoint": [
+    {
+      "n": 1,
+      "pinned_words": 2,
+      "nonzero_pin_leakage_entries": 2,
+      "exchange_only_return_at_tau2_over_lambda": [
+        0,
+        -2
+      ]
+    },
+    {
+      "n": 2,
+      "pinned_words": 4,
+      "nonzero_pin_leakage_entries": 4,
+      "exchange_only_return_at_tau2_over_lambda": [
+        0,
+        -1,
+        -1,
+        -2
+      ]
+    },
+    {
+      "n": 3,
+      "pinned_words": 8,
+      "nonzero_pin_leakage_entries": 8,
+      "exchange_only_return_at_tau2_over_lambda": [
+        0,
+        -1,
+        0,
+        -1,
+        -1,
+        -2,
+        -1,
+        -2
+      ]
+    },
+    {
+      "n": 4,
+      "pinned_words": 16,
+      "nonzero_pin_leakage_entries": 16,
+      "exchange_only_return_at_tau2_over_lambda": [
+        0,
+        -1,
+        0,
+        -1,
+        0,
+        -1,
+        0,
+        -1,
+        -1,
+        -2,
+        -1,
+        -2,
+        -1,
+        -2,
+        -1,
+        -2
+      ]
+    }
+  ],
+  "periodic_jordan_wigner": {
+    "cells": 3,
+    "orbitals_per_cell": 2,
+    "legal_moves": 384,
+    "periodic_untwisted_sign_disagreements": 64
+  },
+  "pair_tree": {
+    "n": 2,
+    "D": 64,
+    "w": "1/2",
+    "termination": 1,
+    "prime": 1009,
+    "diagonal_g0_g2_g4_mod_prime": {
+      "0000": [
+        28,
+        81,
+        399
+      ],
+      "1000": [
+        28,
+        81,
+        266
+      ],
+      "0010": [
+        28,
+        81,
+        689
+      ],
+      "1010": [
+        28,
+        81,
+        398
+      ]
+    },
+    "mixed_diagonal_g0_g2_g4_mod_prime": [
+      0,
+      0,
+      851
+    ]
+  },
+  "nonresonance_logic": {
+    "angles_times_101_over_2pi": [
+      -1,
+      1,
+      5,
+      13,
+      29,
+      39
+    ],
+    "distinct_pair_sums": 21,
+    "anomalous_pair_sum": 0,
+    "neutral_equal_triple_sum": 43
+  }
+}
