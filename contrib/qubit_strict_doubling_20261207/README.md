@@ -44,11 +44,23 @@ should tend to that cost, with critical and momentum-quantization corrections po
 
 On even rings the chirality operator preserves spin parity and changes momentum by $\pi$. We measure the gap $\Delta_\pi$ to the lowest state at that momentum and parity, the normalized matrix element $\lvert\langle k+\pi|M_\kappa|k\rangle\rvert$, and the full weight $\langle M_\kappa^2\rangle$. For two translation-related ordered vacua with $m_\kappa\ne0$, their momentum combinations should have an order matrix element tending to $\lvert m_\kappa\rvert$. A small opposite-parity gap tests a different channel. The microscopic ring calculation uses a uniform rotation about $Z$ to make the plane exchange diagonal plus DM. This rotation leaves $M_\kappa$, parity and the physical momentum unchanged.
 
-The eight- to eighteen-site data give $d_L=-0.00438,-0.00714,-0.00758,-0.00733,-0.00381$ at $L=9,11,13,15,17$. A negative finite-size excess is possible when the odd ring samples a lower momentum shell. At $L=12,16$ the ground state is unique and the same-parity $\pi$ gaps are $0.03118,0.02557$. At $L=18$ the two ground momenta have indices $2,16$ in units $2\pi/L$. Their separation is different from $\pi$ and the $\pi$ partner is $0.04931$ above them. These rings do not establish a positive wall energy or an ordered doublet. [Ring data](rings_08_18.json)
+The odd-ring excess changes sign. At $L=9,11,13,15,17$ it is $-0.00438,-0.00714,-0.00758,-0.00733,-0.00381$, followed by $+0.00164$ at $L=19$ and $-0.00096$ at $L=21$. There is no resolved positive domain-wall energy over these sizes. At $L=12,16$ the ground state is unique and the same-parity $\pi$ gaps are $0.03118,0.02557$. On the three largest even rings the two ground states both have even spin parity and momenta $k=\pm 4\pi/L$. Their separation is $8\pi/L$. A staggered chirality probe connects each ground state to a different momentum block. [Eight- to eighteen-site spectra](rings_08_18.json) · [Nineteen- to twenty-two-site spectra](rings_19_22.json)
+
+| $L$ | Gap to the lowest state at $k+\pi$ | $\lvert\langle k+\pi\vert M_\kappa\vert k\rangle\rvert$ | $\langle M_\kappa^2\rangle$ |
+| ---: | ---: | ---: | ---: |
+| 18 | 0.04931 | 0.02125 | 0.02806 |
+| 20 | 0.03874 | 0.02393 | 0.02141 |
+| 22 | 0.02802 | 0.02603 | 0.01710 |
+
+The $\pi$ gap decreases and the order matrix element rises across these three sizes, while the total squared order falls. A translation-related vacuum doublet and a nonzero limiting order parameter remain unresolved. The finite-ring doublets alone supply no evidence for a second thermodynamic vacuum.
 
 OpenAI Codex (GPT-6) carried out the analytic and numerical studies. For $L=8$–11, direct diagonalization in the original Pauli frame reproduces the ground energies. At $L=8,10$ it also reproduces the chirality matrix elements and full weights. The $L=12,16$ weights reproduce the earlier field scan. The command below took seven seconds for the first eleven sizes on two local workers, using NumPy and SciPy. The analysis script verifies the saved values against the independent small-matrix and critical-Ising controls. [Solver](odd_rings.py) · [Independent checks](check_rings.py) · [Larger-ring Typhon recipe](odd_rings.job.json)
+
+The $L=19$–22 extension took 14 min 37 s on four Typhon CPUs (Slurm 17873131, exit 0). At $L=22$ the translation and parity blocks together span all $4{,}194{,}304$ states. The largest eigenvector residual across these four rings was $4.35\times10^{-10}$ or smaller. The downloaded cluster snapshot agreed byte-for-byte with the committed solver, its dependency and the recipe.
 
 ~~~sh
 python3 -B -m contrib.qubit_strict_doubling_20261207.odd_rings /tmp/qubit-rings.json 8 9 10 11 12 13 14 15 16 17 18 --workers 2
 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 python3 -B -m contrib.qubit_strict_doubling_20261207.check_rings
 ~~~
+
+For the scoped test in which the **total** staggered bond charge is conserved, we classified the allowed qubit bonds and compared charge sectors at 153 parameter points. [Staggered bond charge](LOCAL_MARKERS.md#conserving-the-total-staggered-bond-charge) · [Overview of the Néel example, the nine-state entropy count and the collaborators’ qubit vacuum analysis](../translation_breaking_and_c_20261207/README.md)
