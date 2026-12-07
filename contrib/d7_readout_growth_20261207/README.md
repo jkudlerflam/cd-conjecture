@@ -2,8 +2,19 @@
 
 December 7, 2026. **[Proved finite leading-band result, independently
 interval-checked.]** At six bits per seven-site cell, the unbiased
-clock with one extra WR1 projector has twelve simple Fermi points,
-six of each velocity sign, all in the second-lowest ordered band.
+clock with one extra WR1 projector has twelve simple Fermi points.
+One imaginary coefficient on the existing RR exchange separates all
+78 unordered pair products, including repeated indices. The physical
+cell velocities have six signs in each direction. The minimum absolute
+slope exceeds 2.7210122642e−18 τ, the minimum root chord exceeds
+.24428746468 and the minimum pair-product chord exceeds .0050871208021.
+Independent implementations used a square-grid ball resolvent and
+an exact rational row-transfer computation with two half-angle charts.
+[Exact 18-decimal inputs](points/six_chiral.json) ·
+[Interval certificate](audit/six_chiral.json) ·
+[Rational certificate](audit/rational_six_chiral.json)
+
+The reciprocal construction gives twelve roots in the second-lowest ordered band.
 At the first reciprocal input the lowest absolute physical cell
 slope exceeds 3.7872850e−18 τ and the root chord exceeds .51763809.
 The constant and first five determinant harmonics together have

@@ -31,3 +31,12 @@ arguments directly through their collaboration channels.
   simple Fermi roots at the first reciprocal input. The projective
   researcher also closed the same mass by independent one-dimensional
   high-precision branch tracking.
+- 21:34–21:35. The reciprocal input, certificate, physical projection
+  and IAS evidence were pushed in `fb3f81a9`. Upstream difference
+  was zero. The strongest slow-mode branch among the ten converged
+  proposals came from IAS bracket 5.
+- 21:36. Retuning the six real node locations and adding one imaginary
+  RR coefficient gave a twelve-crossing chiral input after rounding
+  all six real parameters to 18 decimal places. The two certification
+  paths independently verified all 78 pair products and physical
+  slopes. No additional physical transition is required.
