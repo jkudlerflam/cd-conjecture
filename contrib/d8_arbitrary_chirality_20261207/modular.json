@@ -1,0 +1,82 @@
+{
+  "prime": 998244353,
+  "imaginary": 911660635,
+  "mass": 4,
+  "D": 4096,
+  "termination": 1,
+  "walk": "1/2",
+  "u": 1,
+  "chi": 1,
+  "rational_grid_matches_n_V": [
+    [
+      1,
+      0
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      3,
+      0
+    ],
+    [
+      3,
+      1
+    ],
+    [
+      4,
+      0
+    ],
+    [
+      4,
+      1
+    ]
+  ],
+  "certificates": [
+    {
+      "n": 32,
+      "band_degree": 64,
+      "det_transfer": 753612663,
+      "pair_degree": 2080,
+      "pair_gcd_degree": 0,
+      "band_sha256": "ec32fb0227fd38625b7cdd262499d4cd7a397e802bebd636f61c4676af66d7f0",
+      "pair_sha256": "45379b48c055f5ea35d6de96844235a98b3fef636159675011d4db0d9a5f1ecd"
+    },
+    {
+      "n": 70,
+      "band_degree": 140,
+      "det_transfer": 97167481,
+      "pair_degree": 9870,
+      "pair_gcd_degree": 0,
+      "band_sha256": "80b8a609a3cb3da6c5514ab1712e1a3d58216c4f1060d49b97cd55ca464ec9fd",
+      "pair_sha256": "3fb0fe7f23a5986e1312442e94a46439cd14e42a9ee39c45448ab50365a7b7e0"
+    },
+    {
+      "n": 100,
+      "band_degree": 200,
+      "det_transfer": 605833122,
+      "pair_degree": 20100,
+      "pair_gcd_degree": 0,
+      "band_sha256": "b08d6f8d57b3ce328ae1f914cad4b1ec278cb6f32a42ac9d69e5c33192095b50",
+      "pair_sha256": "60bebc635ed6ddc94789b8f2e41b18a3c4c8f224e28549f2f80ca901e96f951d"
+    },
+    {
+      "n": 128,
+      "band_degree": 256,
+      "det_transfer": 118901489,
+      "pair_degree": 32896,
+      "pair_gcd_degree": 0,
+      "band_sha256": "e3d491420167ad00586273163e3f912cf2f1c2abacf9f392ac29ae28ddd7e981",
+      "pair_sha256": "0cdd34f2433ca2a86aff537dea6a2f88b1a5e7b9ae28f8638c410c4632f9b0be"
+    }
+  ]
+}
