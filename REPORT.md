@@ -4867,3 +4867,17 @@ distinct, including doubles. Their minimum chord exceeds 0.00011522426.
 This member satisfies the scalar selector inequality. Pair-sum separation
 for unboundedly many modes, thermodynamic matching and a microscopic unbounded
 Virasoro central charge remain open. [Construction, proof and checks](contrib/d8_wall_band_20261204/README.md)
+
+### 9.232 Finite-ring vacuum multiplicity at the phase-1.53 qubit bond (2026-12-07)
+
+[Numerical] At both the collaborator's field and the nearby field used for
+the nominal density 3/16, each periodic qubit ring of length 6 through 16
+has a single lowest eigenstate. Diagonalization includes every lattice
+momentum and both down-spin parities. The smallest separation from a second
+state over all 22 spectra is 0.000047802 in units of the microscopic pairing
+amplitude. The same calculation reproduces the published ground-state
+multiplicities 1, 2, 1 at lengths 8, 10, 12 for the distinct four-term point.
+The proposed connected two-boson liquid has one vacuum. Finite-ring data and
+the entropy slope leave open additional thermodynamic sectors related by
+spontaneous translation symmetry breaking.
+[Results and reproduction](contrib/qubit_vacua_20261207/README.md)

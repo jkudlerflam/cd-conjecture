@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-07 — Finite-ring vacuum check for the qubit candidate
+
+At hopping phase 1.53, the microscopic qubit chain has one numerical ground
+state on every ring of length 6 through 16 at both studied fields, after
+comparing every momentum and both parities. A single two-component Luttinger
+liquid predicts one bulk vacuum. Thermodynamic uniqueness remains open.
+[Ring spectra and comparison with the collaborators’ notes](contrib/qubit_vacua_20261207/README.md)
+
 ## 2026-12-04 — Eight physical states support a diverging leading-mode count
 
 A two-state wall and six bulk levels give a one-site translation-invariant
