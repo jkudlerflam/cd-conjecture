@@ -6,3 +6,5 @@ Informal write-ups of the two main constructions, for sharing with people who wa
 - [unbounded_c/notes_unbounded_c.pdf](unbounded_c/notes_unbounded_c.pdf): ten states per site with predicted c = n + 1. A soliton lattice of period n + 1 carries n flat bands, and charge moves between cells only through virtual fractionally charged kinks, giving an n-band metal with 2n Fermi points. Worked out for n = 9 to 20, with the infrared step conditional. The technical record is [contrib/markerless_d9_d10](../markerless_d9_d10/README.md).
 
 Written 2026-11-18. Every number traces to REPORT.md, STATUS.md or `contrib/markerless_d9_d10/`, cited in comments in the LaTeX source. Both notes were checked against those sources by an independent AI reviewer; no human has reviewed them.
+
+The December 7 companion explains how to count translated vacua and gapless modes in both constructions. It also gives a qubit liquid with two vacua and compares it with the strictly nearest-neighbour candidate tested on rings and open chains. [Translation symmetry breaking and central charge](../translation_breaking_and_c_20261207/README.md)

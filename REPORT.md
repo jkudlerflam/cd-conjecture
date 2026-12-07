@@ -4911,3 +4911,7 @@ raising the field from 0.10 to 0.25 changes the central chirality from
 tolerance. The data leave long-range order, an exact count of two vacua,
 and the infrared value of \(c\) unresolved.
 [Unpinned measurements and convergence](contrib/qubit_chiral_unpinned_20261207/README.md) · [Boundary-field study](contrib/qubit_chiral_unpinned_20261207/boundary/README.md)
+
+### 9.234 Translation symmetry breaking and entropy in a frozen cell (2026-12-07)
+
+[Proved entropy identity, conditional infrared prediction] On a compatible ring tiled by the selected cells of the frozen nine-state chain, conserved boundary projectors distinguish $n+1$ translated sectors. When an interval and its complement both resolve the origin, the interval entropy is the mean sector entropy plus the Shannon entropy of the origin probabilities. At $n=9$, equal weights add $\log 10$. The leading 18 Fermi points give a predicted $c=9$ per vacuum if the nine channels survive interactions. The collaborator guide also covers the gapped Néel example, the phase-1.53 qubit vacuum check, and the evidence for the nearest-neighbour and range-two qubit liquids. [Derivation and numerical comparisons](contrib/translation_breaking_and_c_20261207/README.md)

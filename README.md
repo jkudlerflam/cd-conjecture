@@ -20,6 +20,8 @@ Read [STATUS.md](STATUS.md) first. It lists the main results and what is open, o
 
 [lit.md](lit.md) is the literature map. Every claim in this repository carries a tag saying how it was established, so check the tag before relying on it.
 
+For the relation between vacuum multiplicity and central charge, start with the Néel chain and follow the counting through the frozen nine-state construction and the qubit data. [Translation symmetry breaking and central charge](contrib/translation_breaking_and_c_20261207/README.md)
+
 ### 2. Getting a copy and staying in sync
 
 ```bash
