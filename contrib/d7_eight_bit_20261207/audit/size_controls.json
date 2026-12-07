@@ -1,0 +1,72 @@
+[
+  {
+    "seven_bit_source": "witnesses/five_modes.json",
+    "input": {
+      "n": 8,
+      "mass": "1.90892",
+      "mu": "-0.3150136966",
+      "eta": "0.3703193093",
+      "kappaL": [
+        "0.02748936598",
+        "0"
+      ],
+      "kappaR": [
+        "-0.2000937834",
+        "3e-9"
+      ]
+    },
+    "real_simple_roots": 2,
+    "right_movers": 1,
+    "minimum_abs_cell_speed_lower": "0.001190684574881139297",
+    "minimum_pair_chord_lower": "0.9918400565143164065",
+    "two_chart_cover": {
+      "tan": {
+        "range_exclusions": 2,
+        "monotone_exclusions": 0,
+        "simple_brackets": 0,
+        "max_subdivision_depth": 1
+      },
+      "cot": {
+        "range_exclusions": 2,
+        "monotone_exclusions": 128,
+        "simple_brackets": 2,
+        "max_subdivision_depth": 66
+      }
+    }
+  },
+  {
+    "seven_bit_source": "chiral/input_four.json",
+    "input": {
+      "n": 8,
+      "mass": "2.005",
+      "mu": "0.000000001",
+      "eta": "0",
+      "kappaL": [
+        "0",
+        "-0.0010049"
+      ],
+      "kappaR": [
+        "0",
+        "0.0055047"
+      ]
+    },
+    "real_simple_roots": 4,
+    "right_movers": 2,
+    "minimum_abs_cell_speed_lower": "0.00007018769787347430952",
+    "minimum_pair_chord_lower": "0.00005070533348006363379",
+    "two_chart_cover": {
+      "tan": {
+        "range_exclusions": 7,
+        "monotone_exclusions": 129,
+        "simple_brackets": 2,
+        "max_subdivision_depth": 66
+      },
+      "cot": {
+        "range_exclusions": 7,
+        "monotone_exclusions": 129,
+        "simple_brackets": 2,
+        "max_subdivision_depth": 66
+      }
+    }
+  }
+]

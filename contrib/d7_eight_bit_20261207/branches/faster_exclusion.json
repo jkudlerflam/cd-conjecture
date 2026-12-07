@@ -1,0 +1,61 @@
+{
+  "input": {
+    "n": 8,
+    "mass": "2.0569686407",
+    "mu": "-0.005852336793752",
+    "eta": "0.001714196379536",
+    "kappaL": [
+      "-0.003221134539169",
+      "-2.5064e-13"
+    ],
+    "kappaR": [
+      "0.02593479252314",
+      "2.3941e-12"
+    ]
+  },
+  "bits": 1024,
+  "point_ratios_lower": {
+    "3": "8620.178591835838916",
+    "4": "0.035209227646590727814",
+    "5": "1.6401063679711301271",
+    "6": "59.48981009399621343",
+    "7": "0.12463306967342947633",
+    "8": "22.674914645866163565"
+  },
+  "phase_unit": ".01",
+  "charts": {
+    "central": {
+      "complete": true,
+      "examined_boxes": 3,
+      "exclusions": {
+        "3": 2
+      },
+      "excluded_area": "1",
+      "unresolved_boxes": [],
+      "unresolved_count": 0
+    },
+    "LL": {
+      "complete": true,
+      "examined_boxes": 17,
+      "exclusions": {
+        "3": 8,
+        "4": 1
+      },
+      "excluded_area": "1",
+      "unresolved_boxes": [],
+      "unresolved_count": 0
+    },
+    "RR": {
+      "complete": true,
+      "examined_boxes": 51,
+      "exclusions": {
+        "3": 15,
+        "8": 5,
+        "4": 6
+      },
+      "excluded_area": "1",
+      "unresolved_boxes": [],
+      "unresolved_count": 0
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "tested_shapes": [
+    {
+      "shape": "T5",
+      "fitted_mass": "2.056968640728004021289530014985640649830400985356189",
+      "signed_responses_computed": 6,
+      "phase_choices_evaluated": 36
+    },
+    {
+      "shape": "unequal",
+      "fitted_mass": "2.056968297643323774762580162343856708059332385239678",
+      "signed_responses_computed": 6,
+      "phase_choices_evaluated": 36
+    }
+  ],
+  "chord_floor": 0.001,
+  "qualifying": 37,
+  "fastest": {
+    "mass": "2.0569686407",
+    "shape": "T5",
+    "real_digits": 13,
+    "point": {
+      "n": 8,
+      "mass": "2.0569686407",
+      "mu": "-0.005852336793752",
+      "eta": "0.001714196379536",
+      "kappaL": [
+        "-0.003221134539169",
+        "-2.5064e-13"
+      ],
+      "kappaR": [
+        "0.02593479252314",
+        "2.3941e-12"
+      ]
+    },
+    "chord": "0.0010885306224226447704",
+    "speed": "1.8736189399847081993E-14",
+    "target_linear_shift": 0.055
+  }
+}

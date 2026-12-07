@@ -1,0 +1,182 @@
+[
+  {
+    "target": "t4-center",
+    "mass": "2.141742762279901663284477776042633177347250183311928",
+    "reciprocal_point_count": 10,
+    "left_and_right": [
+      5,
+      5
+    ],
+    "min_abs_cell_speed": "5.96708818140295791E-17",
+    "quotient_constant_to_sum_nonconstant_magnitudes": "72552.37632620289482528732830",
+    "min_extra_cosine_modulus": 70846.36675561676,
+    "chiral": {
+      "point": {
+        "n": 8,
+        "mass": "2.141742762279901663284477776042633177347250183311928",
+        "mu": "-0.004326769081924821242478310339028856558876242674188479",
+        "eta": "0.006615606326348803535295710467428760701842863100790807",
+        "kappaL": [
+          "0.007537665865752235691783797418620898291009289041888772",
+          "0"
+        ],
+        "kappaR": [
+          "-0.002064111097811178746658188233221931332004385298431813",
+          "3E-16"
+        ]
+      },
+      "check": {
+        "side": "kappaR",
+        "phase": "3E-16",
+        "count": 10,
+        "speed": "2.8362881451010159756E-17",
+        "chord": "0.00016768533239383799065"
+      },
+      "tested": 30
+    }
+  },
+  {
+    "target": "t4-center",
+    "mass": "2.056968647815200057381436555090023134059257499320340",
+    "reciprocal_point_count": 10,
+    "left_and_right": [
+      5,
+      5
+    ],
+    "min_abs_cell_speed": "8.633211999692988802E-15",
+    "quotient_constant_to_sum_nonconstant_magnitudes": "51721.13520170565773705384514",
+    "min_extra_cosine_modulus": 50506.7280131758,
+    "chiral": {
+      "point": {
+        "n": 8,
+        "mass": "2.056968647815200057381436555090023134059257499320340",
+        "mu": "-0.005852337164592949745275469635560471918659343530309349",
+        "eta": "0.001714196978991442185622630584450913321468970406145083",
+        "kappaL": [
+          "-0.003221134419897792566481284559672297770741295876024340",
+          "0"
+        ],
+        "kappaR": [
+          "0.02593479226582279342476195404657124569178168343687631",
+          "3E-14"
+        ]
+      },
+      "check": {
+        "side": "kappaR",
+        "phase": "3E-14",
+        "count": 10,
+        "speed": "7.30352957216932174E-15",
+        "chord": "0.000011183884891745218535"
+      },
+      "tested": 30
+    }
+  },
+  {
+    "target": "t4-f5",
+    "mass": "2.735531472646095147008038826823890116121887402626711",
+    "reciprocal_point_count": 8,
+    "left_and_right": [
+      4,
+      4
+    ],
+    "min_abs_cell_speed": "3.2132963884326053378E-26",
+    "quotient_constant_to_sum_nonconstant_magnitudes": "320336230296323.2931888659547",
+    "min_extra_cosine_modulus": 17896898.203421354
+  },
+  {
+    "target": "t4-f5",
+    "mass": "2.709894667858758417400319453589668836133703621795848",
+    "reciprocal_point_count": 8,
+    "left_and_right": [
+      4,
+      4
+    ],
+    "min_abs_cell_speed": "2.5031499045407758091E-23",
+    "quotient_constant_to_sum_nonconstant_magnitudes": "16185741546786.18859596513874",
+    "min_extra_cosine_modulus": 3761770.15690086
+  },
+  {
+    "target": "t4-f5",
+    "mass": "2.668626582404510655725805270347181573116335457017841",
+    "reciprocal_point_count": 8,
+    "left_and_right": [
+      4,
+      4
+    ],
+    "min_abs_cell_speed": "1.1419034873207037727E-21",
+    "quotient_constant_to_sum_nonconstant_magnitudes": "133558237580.3728101113718862",
+    "min_extra_cosine_modulus": 365172.42094959115
+  },
+  {
+    "target": "t4-f5",
+    "mass": "2.572341521813030706164243219726571731577078412545526",
+    "reciprocal_point_count": 8,
+    "left_and_right": [
+      4,
+      4
+    ],
+    "min_abs_cell_speed": "3.4944393450643693596E-20",
+    "quotient_constant_to_sum_nonconstant_magnitudes": "39230574815.99452083005986003",
+    "min_extra_cosine_modulus": 197780.16271078703
+  },
+  {
+    "target": "t4-f5",
+    "mass": "2.483000785442098355714202590989197519557784989458614",
+    "reciprocal_point_count": 8,
+    "left_and_right": [
+      4,
+      4
+    ],
+    "min_abs_cell_speed": "2.503280242310618598E-23",
+    "quotient_constant_to_sum_nonconstant_magnitudes": "4125714901499.708594456211762",
+    "min_extra_cosine_modulus": 2030964.2055100023
+  },
+  {
+    "target": "t4-f5",
+    "mass": "2.252823963542170443078746627497473973722264290822513",
+    "reciprocal_point_count": 8,
+    "left_and_right": [
+      4,
+      4
+    ],
+    "min_abs_cell_speed": "5.1135581147841412851E-16",
+    "quotient_constant_to_sum_nonconstant_magnitudes": "100460399035.2734739132697219",
+    "min_extra_cosine_modulus": 274607.05639190256
+  },
+  {
+    "target": "t4-f5",
+    "mass": "2.002582297130861755051668276319892727373131409826856",
+    "reciprocal_point_count": 8,
+    "left_and_right": [
+      4,
+      4
+    ],
+    "min_abs_cell_speed": "7.050754075433199658E-11",
+    "quotient_constant_to_sum_nonconstant_magnitudes": "4341563890.819146516437890844",
+    "min_extra_cosine_modulus": 64577.63001617794
+  },
+  {
+    "target": "t4-f5",
+    "mass": "1.938941592098959650641862947020351632704219112412823",
+    "reciprocal_point_count": 8,
+    "left_and_right": [
+      4,
+      4
+    ],
+    "min_abs_cell_speed": "1.3125784741752433209E-9",
+    "quotient_constant_to_sum_nonconstant_magnitudes": "10113432156.75601761996253271",
+    "min_extra_cosine_modulus": 99732.35870009167
+  },
+  {
+    "target": "t4-f5",
+    "mass": "1.923502591796808399446448441245605664412611110693602",
+    "reciprocal_point_count": 8,
+    "left_and_right": [
+      4,
+      4
+    ],
+    "min_abs_cell_speed": "6.6177835553597804477E-12",
+    "quotient_constant_to_sum_nonconstant_magnitudes": "61845378061.55017910462000944",
+    "min_extra_cosine_modulus": 248251.06414349467
+  }
+]

@@ -1,0 +1,159 @@
+{
+  "physical_inputs": {
+    "n": 8,
+    "mass": "2.0569686407",
+    "mu": "-0.005852336793752",
+    "eta": "0.001714196379536",
+    "kappaL": [
+      "-0.003221134539169",
+      "-2.5064e-13"
+    ],
+    "kappaR": [
+      "0.02593479252314",
+      "2.3941e-12"
+    ]
+  },
+  "working_precision_bits": 1024,
+  "root_precision_bits": 360,
+  "python_flint_version": "0.9.0",
+  "chart_axis_cayley_parameter": 0,
+  "determinant_degree": 16,
+  "det_at_chart_zero": "[3.32943417021184e-28 +/- 3.77e-43]",
+  "det_at_projective_infinity": "[-2.72030026376060e-28 +/- 4.09e-43]",
+  "descartes_cover": {
+    "discarded_zero_variations": 0,
+    "isolated_one_variation": 10,
+    "subdivisions": 8
+  },
+  "real_fermi_points": 10,
+  "right_movers": 5,
+  "left_movers": 5,
+  "minimum_abs_cell_velocity_lower_bound": "1.8736189399847081993E-14",
+  "unordered_pair_sums_including_doubles": 55,
+  "pair_sum_comparisons": 1485,
+  "unresolved_pair_comparisons": 0,
+  "all_pair_sums_distinct": true,
+  "minimum_pair_sum_chord_lower_bound": "0.0010885306224226447704",
+  "points_in_increasing_chart_momentum": [
+    {
+      "q": "[-7.521143108374940573460774 +/- 2.25e-25]",
+      "k_cell": "[-2.877226172617981724607420 +/- 1.88e-25]",
+      "dE_dk_cell": "[-2.3780041671683195482e-14 +/- 4.05e-34]",
+      "negative_zero_positive": [
+        5,
+        1,
+        2
+      ]
+    },
+    {
+      "q": "[-1.797704914193759920608243 +/- 3.43e-25]",
+      "k_cell": "[-2.126312001441580415248101 +/- 4.86e-25]",
+      "dE_dk_cell": "[2.1592262081007703432e-14 +/- 2.42e-34]",
+      "negative_zero_positive": [
+        5,
+        1,
+        2
+      ]
+    },
+    {
+      "q": "[-1.022275024656303425616950 +/- 3.25e-25]",
+      "k_cell": "[-1.592825104878450607550847 +/- 5.62e-26]",
+      "dE_dk_cell": "[-1.9003414430763435256e-14 +/- 2.37e-34]",
+      "negative_zero_positive": [
+        5,
+        1,
+        2
+      ]
+    },
+    {
+      "q": "[-0.5302971418553396383237799 +/- 3.68e-26]",
+      "k_cell": "[-0.9751810598945290571803701 +/- 1.07e-26]",
+      "dE_dk_cell": "[2.2018952069451219620e-14 +/- 2.34e-34]",
+      "negative_zero_positive": [
+        5,
+        1,
+        2
+      ]
+    },
+    {
+      "q": "[-0.1524059312787077082448446 +/- 2.94e-26]",
+      "k_cell": "[-0.3024842042133247924394270 +/- 3.47e-26]",
+      "dE_dk_cell": "[-2.3397812763456165440e-14 +/- 4.08e-34]",
+      "negative_zero_positive": [
+        5,
+        1,
+        2
+      ]
+    },
+    {
+      "q": "[0.1888790498431541912513694 +/- 2.85e-26]",
+      "k_cell": "[0.3733596614107228043996681 +/- 9.05e-27]",
+      "dE_dk_cell": "[1.8736189399847081996e-14 +/- 5.05e-36]",
+      "negative_zero_positive": [
+        5,
+        1,
+        2
+      ]
+    },
+    {
+      "q": "[0.4611514907064245259339731 +/- 4.00e-26]",
+      "k_cell": "[0.8641774272496311481369805 +/- 4.13e-26]",
+      "dE_dk_cell": "[-1.9476595859077467586e-14 +/- 1.43e-34]",
+      "negative_zero_positive": [
+        5,
+        1,
+        2
+      ]
+    },
+    {
+      "q": "[1.019275576775665459990855 +/- 3.16e-25]",
+      "k_cell": "[1.589887323142833708661135 +/- 2.37e-25]",
+      "dE_dk_cell": "[2.3953441975434683101e-14 +/- 6.42e-35]",
+      "negative_zero_positive": [
+        5,
+        1,
+        2
+      ]
+    },
+    {
+      "q": "[2.051409490151246861716028 +/- 3.08e-25]",
+      "k_cell": "[2.234446200849218380391455 +/- 7.42e-26]",
+      "dE_dk_cell": "[-2.0949389224835492929e-14 +/- 1.75e-34]",
+      "negative_zero_positive": [
+        5,
+        1,
+        2
+      ]
+    },
+    {
+      "q": "[6.016000088024427856598447 +/- 1.35e-25]",
+      "k_cell": "[2.812157930138825484492171 +/- 4.23e-25]",
+      "dE_dk_cell": "[2.0144076323146978496e-14 +/- 1.01e-34]",
+      "negative_zero_positive": [
+        5,
+        1,
+        2
+      ]
+    }
+  ],
+  "fixed_microscopic_example": {
+    "physical_states": 7,
+    "cell_sites": 9,
+    "nu": "12/7",
+    "delta": "[0.15485560810969285577 +/- 2.88e-21]",
+    "g": "1e-6",
+    "lambda": "1e-6",
+    "tau": "[3.6474508437578863847e-28 +/- 4.41e-48]",
+    "illegal_pair_penalty": "0",
+    "literal_complex_transition_supports": 11,
+    "real_hermitian_offdiagonal_generators": 13,
+    "onsite_projectors_zero_data_reference": 5,
+    "weak_complex_magnitude_ratio": "[8.05144653468301019 +/- 1.20e-18]",
+    "weak_real_quadrature_ratio": "[103474275946.137887 +/- 9.27e-9]",
+    "all_real_generator_coefficient_ratio": "[2.04457153096535200e+40 +/- 2.29e+22]",
+    "isolated_length_sigma_lower": "0.0018580889846467251779",
+    "isolated_length_gamma_lower": "0.00023226112308084064724",
+    "margin_per_wrong_cell_lower": "0.0018552605575219789878",
+    "eligible_ring_lengths": "positive multiples of 9"
+  }
+}

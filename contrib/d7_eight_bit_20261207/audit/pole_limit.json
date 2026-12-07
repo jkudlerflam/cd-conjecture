@@ -1,0 +1,30 @@
+{
+  "n": 8,
+  "precision_bits": 384,
+  "resolvent_dimension": 81,
+  "nullspace_pivot_rows": [
+    0,
+    3,
+    7
+  ],
+  "projected_T_determinant": "[4.934719932627129e-24 +/- 1.54e-40]",
+  "left_right_skew_eta_mu_traces": [
+    "[-54653809.66199948 +/- 1.02e-9]",
+    "[-41045985.21802707 +/- 4.47e-9]",
+    "[42625781.31565212 +/- 7.09e-10]",
+    "[74831720.33364666 +/- 3.60e-10]"
+  ],
+  "direct_tensor_interpolation": {
+    "r_nodes": 11,
+    "four_control_nodes": 35
+  },
+  "necessary_condition_conflict": {
+    "required_abs_sigma_strict_interval": [
+      "5.30",
+      "5.34"
+    ],
+    "required_abs_phi_upper": "[0.01251429260427037 +/- 2.08e-18]",
+    "lower_abs_Re_c3": "[452925.8612906602 +/- 4.37e-11]",
+    "all_unit_necessary_bound": 120
+  }
+}

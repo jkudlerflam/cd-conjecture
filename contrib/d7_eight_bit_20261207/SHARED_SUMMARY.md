@@ -17,3 +17,22 @@ of imaginary swap couplings. An elementary inequality for twelve
 selected unit roots gives a computable degree-sixteen obstruction.
 Six pairs elsewhere and a thermodynamic CFT theorem remain open.
 [Quartic derivation and covers](algebra/README.md) · [Claim ledger](CLAIMS.md)
+
+The mixed-band branch also attains five pairs at gap 1.74097e−8
+with minimum pair chord .008327618 and minimum normalized velocity
+3.33787e−11. Of the ordinary-gap members examined, mass 2.0569686407
+has the fastest minimum normalized velocity, 1.87362e−14, all in
+band 6. Its entire imaginary-swap plane also excludes a sixth pair.
+A 51-mass continuation located nine zeros of the fifth harmonic on
+branches with four prescribed pairs. Each has four pairs after the
+full physical reconstruction. [Exact peer inputs](INTERFACE.md) · [Continuation results](branches/README.md)
+
+At the carrier threshold the determinant splits into a forced pair
+and the determinant on the common nullspace of three singular
+directions. At seven bits the limiting Laurent degree is five for
+all bounded physical controls. At eight bits, bounded fields and
+imaginary swaps with vanishing real swap parts also exclude six
+pairs sufficiently close to the pole. A separate exact analysis at
+31 masses exhausts every pure-skew configuration closing both endpoint
+gaps and finds exactly two double zeros in each.
+[Limiting proof](flows/README.md) · [Endpoint proof](endpoint/README.md)

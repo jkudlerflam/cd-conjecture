@@ -41,14 +41,14 @@ def physical(mass):
     return t,[sum(w[i+2:]) for i in range(n-1)],[sum(w[:i+1]) for i in range(n-1)]
 
 
-def pfaffian_forms(t,l,r):
+def pfaffian_forms(t,l,r,scalar=D):
     """Return the homogeneous p_j of Pf(K+u L+v R) in the physical generators."""
     @lru_cache(None)
     def recur(indices):
         if not indices:
-            return {(0,0):D(1)}
+            return {(0,0):scalar(1)}
         i=indices[0]
-        out=defaultdict(D)
+        out=defaultdict(scalar)
         for pos,j in enumerate(indices[1:],start=1):
             sign=1 if pos%2 else -1
             terms=[(0,0,t[i][j]-t[j][i])]
@@ -59,7 +59,7 @@ def pfaffian_forms(t,l,r):
                     out[(a+x,b+y)]+=sign*val*c
         return out
     terms=recur(tuple(range(8)))
-    return [[terms.get((d-j,j),D(0)) for j in range(d+1)] for d in range(5)]
+    return [[terms.get((d-j,j),scalar(0)) for j in range(d+1)] for d in range(5)]
 
 
 def product(*polys):
@@ -104,7 +104,8 @@ def directions(parts):
                 continue
             x=rad.sqrt()
             u,v=(x*y,x) if chart else (x,x*y)
-            if any(max(abs(u-a),abs(v-b))<D('1e-45') for a,b in sols):
+            if any(max(abs(u-sign*a),abs(v-sign*b))<D('1e-45')
+                   for a,b in sols for sign in (-1,1)):
                 continue
             sols.append((u,v))
     return sols

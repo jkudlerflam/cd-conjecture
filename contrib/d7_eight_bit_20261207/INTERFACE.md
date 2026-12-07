@@ -44,3 +44,17 @@ ordinary-gap background, all imaginary LL/RR choices give fewer than
 twelve roots. The necessary inequality and full-plane proof are
 available for comparison with added physical controls.
 [Long input](branches/ordinary_five.json) · [Six-pair obstruction](algebra/README.md)
+
+## Wider pole gap and faster ordinary-gap inputs
+
+| Exact parameters | Carrier gap | Ordered bands, using one-based indices | Minimum normalized slope above | Minimum among 55 pair chords above |
+|---|---:|---|---:|---:|
+| [Raised-gap mixed-band input](flows/raised_gap_five.json) | 1.7409692e−8 | 6 crossings in band 5, 4 in band 6 | 3.3378713210e−11 | .00832761809645 |
+| [Faster ordinary-gap input](branches/faster_short.json) | .1548556081 | 10 in band 6 | 1.87361893998e−14 | .00108853062242 |
+
+The raised-gap input uses a=1.90211305, κL=−.00638118265 and
+κR=.01257799106+1e−11 i. The faster ordinary input uses
+a=2.0569686407 and both imaginary swaps. All literal digits are in
+the linked files. Both inputs passed two separate physical audits.
+The full imaginary-swap plane at the faster ordinary background also
+excludes twelve roots. [Audit table](audit/README.md) · [Faster-background plane](branches/faster_exclusion.json)

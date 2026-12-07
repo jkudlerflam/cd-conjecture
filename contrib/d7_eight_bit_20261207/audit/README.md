@@ -2,24 +2,28 @@
 
 December 7, 2026. **[Proved for the finite leading symbol, independently
 checked.]** The original seven-state bond has ten simple unit-circle
-crossings at each of two eight-bit physical inputs. Five velocities have
+crossings at each eight-bit physical input in the table. Five velocities have
 each sign. All 55 pair sums, including doubled momenta, are distinct in
-both cases. Here velocity means the eigenvalue derivative in the
+each case. Here velocity means the eigenvalue derivative in the
 orthonormal one-particle code, in units of τ per unit cell momentum.
 
 | Exact source | Number of crossings in each ordered band | Min. absolute velocity, lower bound | Min. pair chord, lower bound | Rational cross-check | Full-grid cross-check |
 |---|---|---:|---:|---|---|
 | [Near pole](../flows/near_pole_five.json) | 6 in band 5, 4 in band 6 | 6.34222654212 × 10⁻¹⁰ | 0.00334357723635 | [Two charts](pole_rational.json) | [81-site pair grid](pole_grid.json) |
 | [Ordinary gap](../branches/ordinary_five.json) | 10 in band 4 | 3.80109889149 × 10⁻¹⁶ | 0.00022816863436 | [Two charts](ordinary_rational.json) | [81-site pair grid](ordinary_grid.json) |
+| [Short ordinary-gap input](../branches/ordinary_short.json) | 10 in band 4 | 5.33242196904 × 10⁻¹⁶ | 0.00506041408561 | [Two charts](short_rational.json) | [81-site pair grid](short_grid.json) |
+| [Raised near-pole gap](../flows/raised_gap_five.json) | 6 in band 5, 4 in band 6 | 3.33787132107 × 10⁻¹¹ | 0.00832761809645 | [Two charts](raised_rational.json) | [81-site pair grid](raised_grid.json) |
+| [Ordinary gap, faster crossing](../branches/trace_faster.json) | 10 in band 6 | 7.30352957216 × 10⁻¹⁵ | 0.0000111838848917 | [Two charts](faster_rational.json) | [81-site pair grid](faster_grid.json) |
+| [Short two-phase ordinary-gap input](../branches/faster_short.json) | 10 in band 6 | 1.87361893998 × 10⁻¹⁴ | 0.00108853062242 | [Two charts](faster_short_rational.json) | [81-site pair grid](faster_short_grid.json) |
 | [Seven-bit calibration](../../d7_seven_bit_retuning_20261203/witnesses/five_modes.json) | 10 in band 5 | 2.74294491821 × 10⁻¹⁰ | 0.00501150971785 | [Two charts](calibration_n7.json) | [Published comparison](../../d7_seven_bit_retuning_20261203/certificate/five_mode_member.json) |
 
 The physical chain uses L0, L1, R0, R1, W, A and B on each site, with
 eleven directed transitions and their adjoints applied on every
 nearest-neighbour bond. Each cell contains eight bits and one head.
-For the two complex-swap inputs the bond has twelve nonzero
-off-diagonal real Hermitian generators and five nonzero on-site
-projectors in the zero-data reference. This count treats each
-real/imaginary swap quadrature as a separate generator. The fixed
+The one-phase inputs have twelve nonzero off-diagonal real Hermitian
+generators, the two-phase input has thirteen, and each has five nonzero
+on-site projectors in the zero-data reference. This count treats
+each real/imaginary swap quadrature as a separate generator. The fixed
 microscopic selector examples below use no extra diagonal projector.
 [Bond and counting convention](../../d7_larger_n_20261129/LITERAL_MEMBERS.md)
 
@@ -61,6 +65,13 @@ spreads are 2.22116 and 2.31640, weak real-quadrature spreads are
 Multiply the tabulated slopes by 9τ for microscopic site coordinates.
 Higher-order corrections, the interacting infrared limit, and growth
 to six pairs remain open. [Finite-ring selector](../../d7_campaign_20261129/NONZERO_PORT.md)
+
+Keeping the seven-bit five-pair weak controls and approximating its
+positive carrier gap at the new length with a=1.90892 gives only
+two simple eight-bit points. The seven-bit mass 1.88619 itself
+lies below the eight-bit pole. Reusing the seven-bit imaginary-swap
+four-mode input at its original mass 2.005 gives four simple
+eight-bit points. [Separate size controls](size_controls.json)
 
 ## Exact root audit
 
@@ -117,11 +128,79 @@ in descending powers with coefficients Aⱼ requires
 |A₃|≤12|A₂|+79|A₁|+376|A₀|. [Inequalities and phase coverage](../algebra/quartic_ceiling.py)
 
 A separate rational interpolation of physical determinants on the
-circle gives respective j=3 ratios above 18,493.1044682 and
-2,921.4209604 at the two tabulated inputs. Its Fourier error bound is
-the uniform determinant error on the circle. These quantitative
+circle gives respective j=3 ratios above 18,493.1044682 at the
+near-pole input and 2,921.4209604 at the unshortened ordinary-gap
+input. Its Fourier error bound is the uniform determinant error on
+the circle. These quantitative
 checks apply at the specified points. [Fourier checker](harmonic_check.py) ·
 [Near-pole ratios](pole_harmonic.json) · [Ordinary-gap ratios](ordinary_harmonic.json)
+
+The shortened ordinary-gap input has j=3 ratio above 2,921.3592003.
+For the separate simultaneous skew-endpoint calculation put
+A(w)=S+wT−w⁻¹Tᵀ with z=iw and S real skew. Since A(1/w)=−A(w)ᵀ and
+n=8, det A is a real polynomial D of degree at most eight in
+y=(w+w⁻¹)/2=sin k. At simultaneous Pfaffian zeros the factorization
+D=(y²−1)Q holds exactly. If the constant coefficient of Q dominates
+the sum of the others in absolute value, there are exactly two
+double determinant zeros, at k=±π/2. This uses y²−1=−cos²k.
+The endpoint nullities are even. Vanishing to exactly second order
+therefore gives two eigenvalue branches that vanish linearly at each endpoint.
+[Short input Fourier audit](short_harmonic.json) · [Endpoint computation](../endpoint/pfaffian.py)
+
+## Independent audit of the bounded-control carrier pole
+
+**[Proved for the fixed eight-bit pole limit, independently checked.]**
+For purely imaginary swaps and bounded physical weak coefficients,
+the projected five-dimensional limiting symbol cannot have ten unit
+roots counting multiplicities. On each fixed compact set of those four
+real controls, the finite original symbol consequently has fewer than
+twelve unit roots at all sufficiently small positive carrier gaps.
+The size of that neighbourhood and the case of unbounded controls
+remain open. [Researcher's heat-kernel construction](../flows/pole_exclusion.py) ·
+[Separate physical-grid computation](pole_resolvent.py) · [Interval output](pole_limit.json)
+
+Write δ=a−2cos(π/10) and s=2δ. At the pole let H₀ be the positive
+semidefinite 81-dimensional pair grid, P the projector on its product
+clock ground state, and S=(H₀+P)⁻¹−P. Then
+
+    R = P/s + S − s S² + s² S³ + O(s³).
+
+Substitute this series into −2UᵀRV, including the R dependence of
+the corner response x in both restricted operands. The constant term
+is recovered from the ten triples of powers at least −1 that sum to
+zero. One column of the coefficient of s⁻³, and one row and column of
+the coefficient of s⁻², span the singular directions. The auditor
+uses nullspace pivots (0,3,7), different from the heat-kernel
+implementation. All generators undergo the same congruence.
+
+In the heat representation these directions are A, B_L, B_R. If
+fᵣ=Bᵣ/Aᵣ, then
+fᵣ=C+(9−r)cot((r+1)π/10)/sin(π/10) for a constant C, by the path
+continuant formula. At rows 2,4,6 the ratios obey f₂≠f₆ and
+f₂+f₆>2f₄, giving rank three. On this basis the singular symbol
+has determinant (z+z⁻¹)/(32δ⁵). Indeed, the three coefficients of
+the transferred symmetric rank-two form are
+a=1/(4δ³), b=1/(4δ²), c=1/(2δ), and the determinant is
+c(ac−b²)(z+z⁻¹). Every lower minor grows at most as δ⁻⁴. Thus
+δ⁵ det h tends, up to a positive constant, to (z+z⁻¹) times the
+projected five-band determinant. The convergence holds uniformly in
+bounded controls at this fixed cell length.
+
+For the pure-imaginary controls let F be the projected fields and
+S' the projected real skew exchange. The rotated polynomial is
+det(T_c+r(S'−iF)−r²T_cᵀ)/det T_c. The independently reconstructed
+T_c has nonzero determinant. Let σ=10⁵ Im κL, φ=10⁵η,
+ℓ=tr(T_c⁻¹ S') and m=tr(T_c⁻¹ F). Exact polynomial interpolation
+in r and these four variables recovers the first three coefficients.
+Ten unit roots require coefficient magnitudes at most 10, 45 and 120.
+The first two imply |ℓ|,|m|≤10, 5.30<|σ|<5.34 and |φ|<0.012515.
+Throughout these bounds the third coefficient has real part with
+absolute value greater than 452,925. If twelve unit roots occurred
+along a positive-gap sequence with bounded controls, a convergent
+subsequence would preserve at least twelve unit roots, counted with
+multiplicity, in the limiting polynomial. The factor z+z⁻¹
+accounts for two and the projected degree-ten polynomial cannot
+account for the remaining ten. [Coefficient intervals](pole_limit.json)
 
 ## Reproduction and provenance
 
@@ -138,6 +217,17 @@ python3 rational_check.py ../flows/near_pole_five.json --bits 880 --root-bits 65
 python3 rational_check.py ../branches/ordinary_five.json --bits 384 --root-bits 65 --cross-check-transfer
 python3 grid_check.py ../flows/near_pole_five.json --g 1e-11 --port 1e-11
 python3 grid_check.py ../branches/ordinary_five.json --bits 1024 --root-bits 360
+python3 rational_check.py ../branches/ordinary_short.json --bits 384 --root-bits 65 --cross-check-transfer
+python3 grid_check.py ../branches/ordinary_short.json --bits 1024 --root-bits 360
+python3 rational_check.py ../flows/raised_gap_five.json --bits 720 --root-bits 65 --cross-check-transfer
+python3 grid_check.py ../flows/raised_gap_five.json --g 1e-9 --port 1e-9
+python3 rational_check.py ../branches/trace_faster.json --bits 384 --root-bits 65 --cross-check-transfer
+python3 grid_check.py ../branches/trace_faster.json --bits 1024 --root-bits 360
+python3 rational_check.py ../branches/faster_short.json --bits 384 --root-bits 65 --cross-check-transfer
+python3 grid_check.py ../branches/faster_short.json --bits 1024 --root-bits 360
 python3 harmonic_check.py ../flows/near_pole_five.json --bits 880
 python3 harmonic_check.py ../branches/ordinary_five.json --bits 384
+python3 harmonic_check.py ../branches/ordinary_short.json --bits 384
+python3 pole_resolvent.py
+python3 size_controls.py
 ```

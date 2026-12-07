@@ -88,6 +88,8 @@ class FourNodes:
         self.lead = self.tab[-1, self.zero_col]
         self.dtab = np.zeros((self.n, 4, len(cols)))
         unit = np.eye(4, dtype=int)
+        self.normal = np.array([self.tab[-2, cols[tuple(e)]] for e in unit])
+        self.kernel = linalg.null_space(self.normal[None, :])
         for j, p in enumerate(self.powers):
             for a in np.flatnonzero(p):
                 self.dtab[:, a, cols[tuple(p-unit[a])]] += p[a]*self.tab[:self.n, j]
@@ -97,9 +99,3 @@ class FourNodes:
         powers = np.ones((4, self.n+1))
         powers[:, 1:] = np.cumprod(np.broadcast_to(x[:, None], (4, self.n)), axis=1)
         return np.prod(powers[self.starts, self.powers], axis=1)
-
-
-def physical_values(n, controls):
-    mu, eta, lr, rr, li, ri = controls
-    return dict(n=n, mu=str(mu), eta=str(eta), kappaL=[str(lr), str(li)],
-                kappaR=[str(rr), str(ri)])
