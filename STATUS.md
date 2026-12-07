@@ -1,25 +1,28 @@
 # Where the c–d conjecture stands
 
-Last updated 2026-12-04. This page lists only the main results and what is open. [REPORT.md](REPORT.md) is the chronological record, [UPDATES.md](UPDATES.md) keeps the dated announcements of each research round, and [STATUS_DETAIL.md](STATUS_DETAIL.md) is an earlier long version. The standard is theoretical physics (standard RG, controlled perturbation theory, calibrated numerics), and nothing has had independent human review. Conditional infrared predictions are not counted as established microscopic counterexamples.
+Last updated 2026-12-07. This page lists only the main results and what is open. [REPORT.md](REPORT.md) is the chronological record, [UPDATES.md](UPDATES.md) keeps the dated announcements of each research round, and [STATUS_DETAIL.md](STATUS_DETAIL.md) is an earlier long version. The standard is theoretical physics (standard RG, controlled perturbation theory, calibrated numerics), and nothing has had independent human review. Conditional infrared predictions are not counted as established microscopic counterexamples.
 
 Latorre and Sierra ([arXiv:2403.17242](https://arxiv.org/abs/2403.17242)) conjecture c ≤ d − 1 for translation-invariant nearest-neighbour chains on (ℂ^d)^⊗L whose low-energy spectrum is a unitary CFT.
 
 ## In short
 
 1. At d = 2 there is a candidate counterexample, a family of explicit nearest-neighbour qubit chains that reads c ≈ 2 on open and infinite chains, with a mechanism and an effective model that give the same answer. At the phase-1.53 bond the one relevant operator that could lock a mode, the charge-four quartet, is detuned, and its coupling, measured there through the anomalous pair correlator, gives a locking length of at least 6900 sites against the 273 it would need. A second test, from pair exponents, agrees. So c = 2 holds there in the infrared at physics level, under stated assumptions (REPORT §9.224). On the symmetric line itself the quartet is resonant and probably locks beyond about 10⁴ sites.
-2. At fixed d ≥ 9 there are explicit cell constructions with predicted c growing without bound. Their finite band data are certified, and the step to the microscopic CFT is conditional on stated infrared inputs.
+2. At d = 7 a new three-marker bond has exactly $n$ simple leading Fermi pairs for every $n$, with a finite-ring spacing argument. At d = 8 pair-sum nonresonance holds for a diverging count of modes and the intended wall spacing is selected at fixed couplings. The interacting microscopic central charge remains open in both families.
 3. A replacement bound, Σ_a c_a v_a ≤ π M log₂ d, holds in every solvable family and is proved in several classes, including the whole U(1) class at d = 2.
 
 Current priority (set 2026-11-17): large c at d = 2, and unbounded c at the smallest fixed d, while tracking term counts, coefficient hierarchy and strength of evidence.
 
-At **d=7** the original bond now has exact certificates for eight
-simple Fermi points at n=4 and n=5, and ten at n=6 and n=7. Adding one
-diagonal two-site projector yields ten already at n=5. These five-mode
-examples separate all 55 momentum pair sums. Their small slopes and
-sensitive coefficients remain a practical limitation. Directly reusing
-the two tested six-bit mass and control tuples at n=7 gives zero
-crossings. A seven-bit retuning gives ten in the fifth band, with minimum
-pair-product chord above 0.00501. Six modes at seven bits remain open.
+At **d=7** the original bond has certificates for eight simple Fermi
+points at n=4 and n=5, and ten at n=6, 7 and 8, with all 55 unordered
+pair sums distinct in the five-mode examples. Adding one diagonal
+two-site projector gives ten crossings at n=5 and twelve at both n=6 and
+n=7. These six-mode examples separate all 78 sums. Small slopes and
+coefficient hierarchies remain important. In a simpler real five-mode
+member a matched one-loop flow drives a pair transfer to strong coupling.
+[Original bond at eight bits](contrib/d7_eight_bit_20261207/INTERFACE.md) ·
+[Six-mode certificates](contrib/d7_readout_growth_20261207/README.md) ·
+[One-loop stability test](contrib/d7_cooper_flow_20261207/README.md)
+
 A separate
 all-size proof gives two nonresonant leading modes for every n≥3.
 The two swap magnitudes can approach equality and can be exactly equal
@@ -31,23 +34,38 @@ infrared matching remain material. A nonzero-port comparison selects
 the original cell pattern on compatible rings with K=0.
 [Seven-bit retuning](contrib/d7_seven_bit_retuning_20261203/README.md) · [November 29 work and evidence](contrib/d7_campaign_20261129/README.md)
 
+A different seven-state Hamiltonian sends two carriers out of a three-site
+marker run and reads the same bit index on the two arms. The limiting
+transfer is a positive definite Gram matrix. For every $n$ a physical
+bond with finite carrier parameters gives exactly $n$ simple leading
+Fermi pairs in its selected finite-ring limiting code. The construction
+uses 15 reversible transition supports and large coefficient ratios.
+Opposite-pair sums coincide on the real schedule. Fixed-coupling
+thermodynamic wall selection and stability of the interacting modes remain
+open. [Literal bond and arbitrary-$n$ proof](contrib/d7_wall_compression_20261207/TRIMER.md) ·
+[Competing spacings](contrib/d7_wall_compression_20261207/wall_device/SELECTOR_AUDIT.md)
+
 Both carriers of the original bond start at the same junction. Its transfer is a reflected submatrix of a positive Gram matrix. The signed endpoint crossing count stays small at zero background. On both six-bit witnesses, keeping only the proposed dimer hoppings gives zero crossings. The full bond gives ten. A different rule that sends one carrier across its cell gives 2(n−1) crossings counted with multiplicity for suitable backgrounds if the walls stay inert. Simple roots and separated pair sums are certified for n=3 through 10. With walls built from the head letter, a competing internal hop survives at order 1/D_b² on the open two-cell segment at every fixed n≥2, where D_b is the wall penalty. This result allows unrestricted wall motion. [December 3 audit](contrib/d7_obstruction_audit_20261203/README.md) On the periodic head-wall chain the leading band still reaches the maximal 2(n−1) simple Fermi points at n=3 and 4 (certified; n=4 needs a field on R1), but every intercell hop passes through one junction, the transfer is nearly rank one, and the window of weak backgrounds that keeps all modes shrinks from about 1e-6 at n=3 to 1e-15–1e-12 at n=4. [Periodic head-wall chain](contrib/d7_periodic_wall_20261203/README.md)
 
-At **d=8**, a two-state wall mediates a pair of carriers in six bulk
-states. In the periodic wall sector the leading band has a proved
-linearly growing number of distinct, transverse Fermi pairs. The
-guaranteed asymptotic fraction exceeds 0.478 per interior bit. A rational
-ten-bit instance has twelve simple points. Adding a unit boundary energy
-and tuning the wall chemical potential selects the intended spacing at
-scalar order and on each sufficiently long compatible finite ring for a
-ring-dependent weak-coupling threshold. In an eleven-bit member a weak
-imaginary data exchange gives nine leading modes and separates all 171
-momentum-pair sums. All-size pair-sum separation, unrestricted thermodynamic
-sector selection and interacting CFT matching remain open.
-[Eight-state construction](contrib/d8_wall_band_20261204/README.md)
+At **d=8**, a two-state wall and six bulk states realize $F_n$ simple
+leading Fermi pairs with $\liminf F_n/n\ge0.47807245\ldots$ and all
+unordered momentum sums separated, using one exchange-to-field ratio
+$\chi/u=\pi/3$ across the family. At fixed $n$ the microscopic couplings
+can be chosen independently of ring length. On sufficiently long compatible
+rings every ground state has the intended wall spacing, up to translation,
+and a competing wall sector costs a positive size-independent energy.
+A 32-bit member has exactly 15 leading modes. An equal-walk 40-bit
+member has at least 16. The local Hamiltonian matches the band at
+order $t^{12}$ with an $O_n(t^{14})$ interaction error per cell, uniformly
+in ring length. A nonzero connected interaction is certified at that
+order for two bits. The infrared central charge at fixed nonzero
+couplings remains open. [Local matching](contrib/d8_microscopic_matching_20261207/NORMAL_FORM.md) ·
+[All-size band theorem](contrib/d8_arbitrary_chirality_20261207/analytic.md) ·
+[Ground-sector comparison](contrib/d8_uniform_walls_20261207/README.md) ·
+[Explicit examples and matching](contrib/small_d_campaign_20261207/README.md)
 
-The modified **d=9** family retains its stronger all-size proof of
-pair-sum nonresonance and ground-sector results.
+The modified **d=9** family also has an all-size proof of
+pair-sum nonresonance and ground-sector selection.
 Local bounds and complete three-cell fourth-order matching strengthen its
 finite-coupling evidence. The original d=10 response is checked through
 N=14 (20,058,300 gap states), and a signed defect bound simplifies the
@@ -103,7 +121,7 @@ Open here: generic bonds with no symmetry, and attractive liquids whose U(1)-bre
 
 ## Conditional constructions with c > d − 1
 
-These are explicit chains of gapped cells whose logical particles have 2n simple Fermi points, so the predicted infrared theory has c growing with the cell length n at fixed d. Their finite ingredients are certified. The step to the microscopic CFT rests on stated infrared inputs, namely matching to the logical model, selection of the intended ground sector, and Gaussian RG stability. Not established: a lattice-to-CFT theorem for any of them.
+These chains use gapped auxiliary states to produce logical bands with many Fermi points. The number established at each cell size and the infrared assumptions depend on the construction. At d = 8, the leading count grows at least linearly and the exact wall-position comparison holds at fixed couplings. A fixed-coupling lattice-to-CFT theorem remains open. [Eight-state results](contrib/small_d_campaign_20261207/README.md)
 
 1. d = 9 and 10, the [markerless chains](contrib/markerless_d9_d10/README.md). Nine material states with frozen cells give predicted c = n, and one uncoloured vacancy gives c = n + 1 at d = 10. Every head moves by one rule, so the legal sector and the cell pattern are exact invariants, which removes finite-K leakage. The band data are certified with C84's pipeline at n = 9, 10, 11, 12, 14, 16 and 20 (predicted c up to 21 at d = 10), not for all n. An AI referee confirmed the frozen chain and re-checked the corrected mobile bond.
    - A modified d = 9 bond, with a biased clock and an L1 readout, has [2n simple, pair-sum-separated roots for every n](contrib/markerless_all_n_20261118/README.md), plus [local interaction bounds independent of volume and exact ground-sector selection](contrib/markerless_uniform_matching_20261118/README.md) on compatible rings at nonzero port coupling.

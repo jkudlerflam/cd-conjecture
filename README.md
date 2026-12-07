@@ -75,7 +75,7 @@ These are spelled out in [CONTRIBUTING.md](CONTRIBUTING.md). In brief, tag every
 
 ## Where things stand
 
-Last updated 2026-12-04. No counterexample to c ≤ d − 1 is established, and no general proof exists. There are explicit chains that predict a violation, at d = 2 from numerics and at d ≥ 9 conditionally on standard infrared inputs, and there is a proposed replacement bound that is proved in several classes.
+Last updated 2026-12-07. The conjecture $c\le d-1$ remains open. At $d=2$ there is a numerical candidate with $c\simeq2$. At $d=7$ an explicit nearest-neighbour construction gives arbitrarily many simple leading Fermi pairs. At $d=8$ a separate construction also separates all pair sums and selects the required wall spacing at fixed couplings. The microscopic infrared identification remains conditional. A proposed replacement bound is proved in several classes.
 
 The working standard is theoretical physics (standard RG, controlled perturbation theory, calibrated numerics), not mathematical rigor. Nothing here has had independent human review, and a conditional infrared prediction is not counted as an established counterexample. [STATUS.md](STATUS.md) has more detail and the list of where help is most useful, [REPORT.md](REPORT.md) is the chronological record, and [UPDATES.md](UPDATES.md) keeps the dated announcements of each research round that used to sit in this section.
 
@@ -103,14 +103,19 @@ Any family realized at $d_0$ extends to every integer $d>d_0$ by giving the
 added on-site states a finite energy cost. The extension preserves the entire
 low-energy spectrum and inherits the original infrared hypotheses. [Dimension monotonicity proof](contrib/dimension_monotonicity_20261204/README.md)
 
-At **eight physical states**, a new wall construction has an unbounded
-leading-mode count in its periodic wall sector. For $n$ interior bits,
-at least $(0.478072\ldots-o(1))n$ pairs of simple Fermi points can be
-realized. A weak imaginary data exchange gives a certified eleven-bit
-member with nine modes and 171 distinct momentum-pair sums. A boundary
-energy selects the target spacing at scalar order. All-size pair-sum
-separation and thermodynamic matching remain open at eight states.
-[Eight-state proof and finite certificate](contrib/d8_wall_band_20261204/README.md)
+**Eight physical states** now suffice for an unbounded number of
+nonresonant leading modes in the selected ground sector of a uniform
+nearest-neighbour chain. For $n$ interior bits, the number $F_n$ of
+right-movers (and of left-movers) obeys $\liminf F_n/n\ge0.47807245\ldots$.
+All unordered momentum-pair sums are distinct. At each fixed $n$, one
+can fix the microscopic couplings before taking the ring large, and the
+ground space selects the required periodic wall spacing. An explicit
+40-bit example with equal ordinary and express walks has at least 16
+leading modes. Controlling the interacting infrared theory at fixed
+couplings remains the step to an unbounded microscopic Virasoro $c$.
+[All-size band proof](contrib/d8_arbitrary_chirality_20261207/analytic.md) ·
+[Ground-sector theorem](contrib/d8_uniform_walls_20261207/README.md) ·
+[December 7 results and finite examples](contrib/small_d_campaign_20261207/README.md)
 
 The examples below are explicit cell constructions. Gapped cells of length n carry logical particles whose band has 2n simple Fermi points, so the predicted infrared theory has c growing with n while d stays fixed. In each case the finite band data are certified. The step from the microscopic chain to the multicomponent Luttinger liquid rests on the same stated infrared inputs, namely matching to the logical model, selection of the right ground sector, and Gaussian RG stability.
 
@@ -123,12 +128,16 @@ The examples below are explicit cell constructions. Gapped cells of length n car
 
 Numerics on the logical vacancy model give c = 2.0, 2.9 ± 0.1 and 3.98 ± 0.05 at n = 1, 2, 3, and the projected d = 4464 chain gives c = 3.00 ± 0.02 at n = 2. Intermediate versions (a d = 12 mobile proposal, d = 20 and 22 all-n families, a d = 24 one-vacancy chain) are kept in `contrib/` and described in UPDATES.md.
 
-At physical **d=7**, the original bond has five leading modes at both n=6
-and n=7. The seven-bit retuning has ten crossings in one band and minimum
-pair-sum chord above 0.00501. Six modes at seven bits remain open.
-One additional diagonal nearest-neighbour projector yields five at n=5.
-These five-mode examples have ten simple Fermi points and 55 distinct momentum
-pair sums. A separate analytic construction gives exactly two
+At physical **d=7**, the original bond has five nonresonant leading modes
+at six, seven and eight bits. One additional diagonal nearest-neighbour
+projector gives **six** at both six and seven bits, with 12 simple
+crossings and 78 distinct momentum-pair sums in each case. The simpler
+real five-mode member has a pair-transfer instability at one loop.
+[One-projector certificates](contrib/d7_readout_growth_20261207/README.md) ·
+[Eight-bit original bond](contrib/d7_eight_bit_20261207/INTERFACE.md) ·
+[Interaction calculation](contrib/d7_cooper_flow_20261207/README.md)
+
+A separate analytic construction gives exactly two
 nonresonant leading modes for every n≥3. Independent checks include the
 full two-cell Fock space through n=4. A three-mode finite member has a
 ratio below 1.65 among its six weak real coefficients, with a separate
@@ -136,10 +145,16 @@ hierarchy between those coefficients and the walks. For a sufficiently
 small nonzero port the original bond selects the intended cell length on
 compatible rings even with zero illegal-pair penalty. The December 3 audit
 reproduced the five-mode examples and found that the proposed independent-dimer
-approximation loses all ten crossings. A different seven-letter rule gives a
-growing count with inert cell walls. The proposed head-letter walls allow a
-competing hop. A diverging mode count for a physical d=7 family and its
-microscopic CFT are open. [Seven-bit retuning](contrib/d7_seven_bit_retuning_20261203/README.md) · [Seven-state results](contrib/d7_campaign_20261129/README.md) · [Obstruction audit](contrib/d7_obstruction_audit_20261203/README.md)
+approximation loses all ten crossings. [Seven-bit retuning](contrib/d7_seven_bit_retuning_20261203/README.md) · [Seven-state results](contrib/d7_campaign_20261129/README.md) · [Obstruction audit](contrib/d7_obstruction_audit_20261203/README.md)
+
+A different **seven-state** bond uses a run of three copies of one
+marker to send carriers to opposite ends of a cell. For every $n$ its
+leading band has exactly $n$ simple Fermi pairs. The finite-ring
+perturbation theory selects the desired spacing in the limiting code.
+Its couplings have a large hierarchy, and opposite-pair sums coincide in
+the real model. Broken-reciprocity pair separation, wall control uniform
+in ring length, and the microscopic infrared theory remain open.
+[Three-marker Hamiltonian and proof](contrib/d7_wall_compression_20261207/TRIMER.md)
 
 ### Growing d with c/d → ∞ (conditional)
 

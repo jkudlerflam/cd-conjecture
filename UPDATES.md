@@ -2,6 +2,19 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-07 — Arbitrarily many leading modes with seven physical states
+
+A three-marker seven-state bond has exactly $n$ simple Fermi pairs for
+every $n$ in its selected finite-ring limiting code. The real band has
+coincident opposite-pair sums and its perturbative threshold can depend
+on ring length. A separate eight-state family now has all-size
+nonresonance, fixed-coupling ground-sector selection, and uniform local
+matching through the first band order. An explicit equal-walk 40-bit
+member has at least 16 nonresonant modes. On the older seven-state
+construction, one added projector reaches six nonresonant modes at both
+six and seven bits. The fixed-coupling microscopic CFT remains open.
+[Findings, Hamiltonians and certificates](contrib/small_d_campaign_20261207/README.md)
+
 ## 2026-12-07 — Can a strictly nearest-neighbour qubit liquid double its period?
 
 A uniform qubit interpolation starts at an unbroken critical Ising point and reaches the four-term staggered-chirality candidate. The thermodynamic count of two vacua and $c=1$ per vacuum remains open. In an exactly soluble Ising–DM path the Néel order disappears when the gapless Fermi sea forms. A separate proof classifies every strictly conserved two-site observable that could mark the enlarged cell. The two-valley and dilute-hole calculations test mechanisms with fluctuating cell order. [Research guide and periodic-ring checks](contrib/qubit_strict_doubling_20261207/README.md)
