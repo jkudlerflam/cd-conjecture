@@ -1,0 +1,10 @@
+{
+  "n": 11,
+  "D": 16384,
+  "transfer_entries_checked": 121,
+  "complex_disks": 22,
+  "real_roots": 18,
+  "pair_sums": 171,
+  "minimum_chord_lower": "0.000006542243725971274589784",
+  "minimum_abs_slope_over_abs_T00_lower": "2.371086236628431552153E-41"
+}

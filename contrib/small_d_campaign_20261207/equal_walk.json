@@ -1,0 +1,85 @@
+{
+  "mass": 4,
+  "both_walks": 1,
+  "termination": 1,
+  "field_rule": "u=chi=D^(-3(n+2))",
+  "arb_bits": 2048,
+  "reduction_prime": 998244353,
+  "imaginary_unit_mod_prime": 911660635,
+  "exact_two_carrier_grid_checks": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "certificates": [
+    {
+      "n": 28,
+      "D": 1024,
+      "field_denominator_exponent": 90,
+      "negative_indices_at_zero_and_pi": [
+        19,
+        9
+      ],
+      "minimum_right_movers": 10,
+      "minimum_left_movers": 10,
+      "band_degree": 56,
+      "product_degree": 1596,
+      "product_gcd_degree": 0,
+      "band_sha256": "46abe97c7a7bc6146383c818d8790a99f9de5985334c30a65d996bf2d248373e",
+      "product_sha256": "6948c7cfdb91849bffe340a95bd909903e8f87c7488624943a833a0e1d926c68",
+      "scalar_wall_inequality_passed": true
+    },
+    {
+      "n": 32,
+      "D": 4096,
+      "field_denominator_exponent": 102,
+      "negative_indices_at_zero_and_pi": [
+        23,
+        9
+      ],
+      "minimum_right_movers": 14,
+      "minimum_left_movers": 14,
+      "band_degree": 64,
+      "product_degree": 2080,
+      "product_gcd_degree": 0,
+      "band_sha256": "ebf685f9e3d0c3c280c7d2334365babb8d596fed5ff51e7634114746af6c210b",
+      "product_sha256": "e0a4ba57a6a26a135aaa08ee792d80f07feafbff2db6a32f12ebe3c05a648227",
+      "scalar_wall_inequality_passed": true
+    },
+    {
+      "n": 36,
+      "D": 4096,
+      "field_denominator_exponent": 114,
+      "negative_indices_at_zero_and_pi": [
+        25,
+        11
+      ],
+      "minimum_right_movers": 14,
+      "minimum_left_movers": 14,
+      "band_degree": 72,
+      "product_degree": 2628,
+      "product_gcd_degree": 0,
+      "band_sha256": "dc7d65c4a5a817fc404554230f0f7563a58b8963f75b3c64d0a8f7f929a8ba82",
+      "product_sha256": "4c58dec0fa042378625506455e050e5c7601a416b3f5ec30ba454468d0b664b1",
+      "scalar_wall_inequality_passed": true
+    },
+    {
+      "n": 40,
+      "D": 4096,
+      "field_denominator_exponent": 126,
+      "negative_indices_at_zero_and_pi": [
+        28,
+        12
+      ],
+      "minimum_right_movers": 16,
+      "minimum_left_movers": 16,
+      "band_degree": 80,
+      "product_degree": 3240,
+      "product_gcd_degree": 0,
+      "band_sha256": "5faa93e0080250568cca04eaa76ddf631c3409cbeff42fdf529038848d824edf",
+      "product_sha256": "f87a8e4991dc569f97dd157c3986afbbb555dd408351b7831814e1d253a9a297",
+      "scalar_wall_inequality_passed": true
+    }
+  ]
+}
