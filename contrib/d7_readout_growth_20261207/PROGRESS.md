@@ -1,0 +1,33 @@
+# December 7 six-pair WR1 search
+
+Manager chat `01a22488-87d2-7fc2-a5c7-c798d075bacb`. At startup
+the shared checkout was clean at `0ae45296` and the lock-protected
+pull found it synchronized. Times are UTC.
+
+| Actual fresh launch ID | Model and effort | Isolated history | Assignment |
+|---|---|---|---|
+| `/root/wr1project` | gpt-6.2-astra, max | fork_turns=none | Six-bit trace kernel, Macaulay pencil, variable-mass tracking |
+| `/root/wr1seed` | gpt-6.2-astra, max | fork_turns=none | Independent seven-bit node continuation and physical cross-check |
+| `/root/wr1audit` | gpt-6.2-astra, max | fork_turns=none | Dedicated full-Fock, interval root, velocity and harmonic audit |
+
+All three launches returned the recorded IDs without an availability error.
+The manager handled the six-node fit, Git and IAS. The participants
+exchanged input coordinates and challenged the branch and interval
+arguments directly through their collaboration channels.
+
+- 21:27–21:30. Reconstructed the literal seven-state profile and
+  designed complementary six- and seven-bit routes. A 3-mass
+  projective pilot gave four broad tentative pairings. High-precision
+  tracking rejected those pairings as sufficient evidence.
+- 21:30. IAS allocation 17873119 completed at 0:0 in 10 s, one CPU,
+  2 GB and a five-minute limit. The manager fetched and checked the
+  34-mass result, source archive SHA-256, manifest and accounting.
+- 21:31–21:32. Independent 448-bit six-node Newton fits from the
+  finer scan converged on ten candidate branches. The auditor
+  received the first exact decimal controls for a separate check.
+  The two existing original six-bit five-pair anchors admit local
+  exclusions with unrestricted WR1 and both imaginary exchanges.
+- 21:33. The dedicated auditor independently certified twelve
+  simple Fermi roots at the first reciprocal input. The projective
+  researcher also closed the same mass by independent one-dimensional
+  high-precision branch tracking.

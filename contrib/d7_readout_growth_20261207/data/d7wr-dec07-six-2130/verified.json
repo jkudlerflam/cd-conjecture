@@ -1,0 +1,31 @@
+{
+  "allocation": {
+    "JobIDRaw": "17873119",
+    "JobName": "cd-d7wr-dec07-six-2130",
+    "State": "COMPLETED",
+    "ExitCode": "0:0",
+    "Elapsed": "00:00:10",
+    "AllocCPUS": "1",
+    "ReqMem": "2G",
+    "Timelimit": "00:05:00",
+    "NodeList": "typhon-node16",
+    "Partition": "typhon",
+    "Account": "physics",
+    "QOS": "short",
+    "Submit": "2026-12-07T16:29:45",
+    "Start": "2026-12-07T16:29:45",
+    "End": "2026-12-07T16:29:55"
+  },
+  "snapshot_sha256": "1d00f209c79f82f7a790f59cf6bbe6547dcc63126f75877ec6147e70dc566c6f",
+  "source_sha256": {
+    "contrib/d7_larger_n_20261129/inverse_search/inverse.py": "0d365ea8ce3e22d80d8a9a2d61534bddb8ffe2c82c5a3cfbf7f0a9d1cd3a5ef9",
+    "contrib/d7_larger_n_20261129/inverse_search/partial.py": "7abbe91d78025cb2831e351948c0aa612c21e706844179f002839514983b7433",
+    "contrib/d7_readout_growth_20261207/projective/mass_scan.job.json": "cf150aa300c8d2355bc55cf5866f4afbc10a2115cb7e32a5be2f9e1cccbd6943",
+    "contrib/d7_readout_growth_20261207/projective/trace6.py": "6f4447c6ca0ebdef34bc32573ade086d656764e653f6d1448c8d46ac097121cc"
+  },
+  "raw_output_sha256": "ae12b083bece7b1b989311a1b38380737d48a257e4cb6e4df9e1d8d58e4830a0",
+  "masses": 34,
+  "real_candidates": 779,
+  "rough_brackets": 15,
+  "max_row_normalized_error": 1.0948059371212812e-09
+}

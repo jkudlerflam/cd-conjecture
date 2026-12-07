@@ -1,0 +1,41 @@
+{
+  "scope": "Six-bit WR1 leading symbol; exact fixed mass, four real intervals, three unrestricted controls.",
+  "precision_bits": 512,
+  "sources_sha256": {
+    "d7_readout_growth_20261207/audit/harmonic_box.py": "46a962ec8c40dd07da6be3f5032b094025c799c884998dc203de478cadfa11ba",
+    "d7_readout_growth_20261207/audit/physical_wr1.py": "39cf12a8484cd01f3e7b175e825169979505cf62e310d2893521e29bf8fb7603",
+    "d7_seven_bit_retuning_20261203/certificate/certify.py": "17f6ed5ef1d760d5d62a2d4afc3b37282d180ce6acb3de64692f09ae306e4fee"
+  },
+  "boxes": [
+    {
+      "source": "d7_larger_n_20261129/audit/input_n6_chiral.json",
+      "source_sha256": "0c0ad61817b1bdc48539bcc202190cb6da82d95511f71ff488d5cb01bb65cfda",
+      "n": 6,
+      "mass": "2.036580773717873",
+      "real_center_mu_eta_kL_kR": [
+        "0.0757138454526473",
+        "-0.01417061978855009",
+        "0.058813128188646854",
+        "0.004143871117145559"
+      ],
+      "independent_real_halfwidth": ".0001",
+      "free_controls": [
+        "zeta",
+        "Im kappaL",
+        "Im kappaR"
+      ],
+      "necessary_Re_A1_interval": "[-12,12]",
+      "necessary_Im_A1_interval": "[-12,12]",
+      "necessary_Im_A2_interval": "[-66,66]",
+      "nonzero_WR1_trace": "[7315003.553841227527025422519186782121557179186881646382588120496916101938569735368136894435964516538191554647437461899781758947607223135632677 +/- 4.67e-136]",
+      "nonzero_right_phase_trace": "[-36135212.384195822644327116457069172058444336731741060348457705311235523394539772451678607899304235622453823465782115246431100679495117829223036 +/- 8.16e-136]",
+      "necessary_zeta_ball": "[0.24 +/- 4.68e-3]",
+      "Im_A2_elimination_denominator_ball": "[-8.3e+12 +/- 7.67e+10]",
+      "necessary_Im_kL_ball": "[+/- 1.04e-7]",
+      "necessary_Im_kR_ball": "[+/- 5.12e-7]",
+      "Re_A2_on_necessary_domain": "[+/- 3.01e+9]",
+      "abs_Re_A2_lower_bound": "893535961",
+      "all_twelve_unit_roots_excluded": true
+    }
+  ]
+}

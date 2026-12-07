@@ -1,0 +1,41 @@
+{
+  "scope": "Six-bit WR1 leading symbol; exact fixed mass, four real intervals, three unrestricted controls.",
+  "precision_bits": 512,
+  "sources_sha256": {
+    "d7_readout_growth_20261207/audit/harmonic_box.py": "46a962ec8c40dd07da6be3f5032b094025c799c884998dc203de478cadfa11ba",
+    "d7_readout_growth_20261207/audit/physical_wr1.py": "39cf12a8484cd01f3e7b175e825169979505cf62e310d2893521e29bf8fb7603",
+    "d7_seven_bit_retuning_20261203/certificate/certify.py": "17f6ed5ef1d760d5d62a2d4afc3b37282d180ce6acb3de64692f09ae306e4fee"
+  },
+  "boxes": [
+    {
+      "source": "d7_larger_n_20261129/audit/input_n6_high_mass.json",
+      "source_sha256": "e0a84a70146644cab51380b04506161f08019984f5aba8f845cdf277981ca9ec",
+      "n": 6,
+      "mass": "2.566525448184204447801871395780975078134951",
+      "real_center_mu_eta_kL_kR": [
+        "0.000014200532465909532517829335075857564378",
+        "0.000387874207676050901586714351258934821378",
+        "0.000046975472204237383631432158865551458446",
+        "0.000126989691302297349221177289288239328665"
+      ],
+      "independent_real_halfwidth": ".000001",
+      "free_controls": [
+        "zeta",
+        "Im kappaL",
+        "Im kappaR"
+      ],
+      "necessary_Re_A1_interval": "[-12,12]",
+      "necessary_Im_A1_interval": "[-12,12]",
+      "necessary_Im_A2_interval": "[-66,66]",
+      "nonzero_WR1_trace": "[753474193.423775263736384743783106874682164990469662882398036970805898352942470827903833779087483160587329264799912510591426860237653851893849563 +/- 6.68e-136]",
+      "nonzero_right_phase_trace": "[-7422716923.10675618236867334750378394676296345157289070736586790477234632647577931608943678751248605679492705359855145921046453816199185673483988 +/- 4.26e-135]",
+      "necessary_zeta_ball": "[0.0008 +/- 6.37e-5]",
+      "Im_A2_elimination_denominator_ball": "[7e+14 +/- 4.09e+13]",
+      "necessary_Im_kL_ball": "[+/- 3.40e-10]",
+      "necessary_Im_kR_ball": "[+/- 2.17e-9]",
+      "Re_A2_on_necessary_domain": "[+/- 8.96e+9]",
+      "abs_Re_A2_lower_bound": "6628080112",
+      "all_twelve_unit_roots_excluded": true
+    }
+  ]
+}

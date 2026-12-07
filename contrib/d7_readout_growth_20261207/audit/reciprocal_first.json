@@ -1,0 +1,172 @@
+{
+  "physical_controls": {
+    "n": 6,
+    "mass": "1.9736806392329643515447601834377580562344773602327107497",
+    "mu": "-0.010869254066464215552317785131225144951218604699472468046",
+    "eta": "-0.011494011210144186521833155541183404879395655361624285458",
+    "kappaL": [
+      "-0.0053265709385422851353526932111637180016549105547359787602",
+      "0"
+    ],
+    "kappaR": [
+      "0.037935138891027857618219032782468630588398198782453954824",
+      "0"
+    ],
+    "zeta": "0.24208300475250366289290397549976153855621456759494108609"
+  },
+  "scope": "Orthonormal full-Fock leading band. Cell energy in lambda^2 g^2 w0^2 units.",
+  "working_bits": 768,
+  "root_bracket_bits": 144,
+  "python_flint_version": "0.9.0",
+  "source_sha256": {
+    "d7_readout_growth_20261207/audit/certify_point.py": "9b4cc361cd872f34a4c2246c95434c1ec7ff21dc35effa40077d1d4ac7da4693",
+    "d7_readout_growth_20261207/audit/physical_wr1.py": "39cf12a8484cd01f3e7b175e825169979505cf62e310d2893521e29bf8fb7603",
+    "d7_readout_growth_20261207/audit/harmonic_box.py": "46a962ec8c40dd07da6be3f5032b094025c799c884998dc203de478cadfa11ba",
+    "d7_seven_bit_retuning_20261203/certificate/certify.py": "17f6ed5ef1d760d5d62a2d4afc3b37282d180ce6acb3de64692f09ae306e4fee",
+    "d7_seven_bit_retuning_20261203/certificate/harmonic_test.py": "4e5b76a18ce2e8a4cd9ca1fc025d60f100be13ccab3377c0875964ea15d484ab",
+    "d7_readout_growth_20261207/points/reciprocal_first.json": "9a3535266346df610a030b35a00d4173a53e6809149ec3dc7b8b7d3028c7593c"
+  },
+  "clock_words_verified": 448,
+  "det_T": "[-1.2955541488158960196e-26 +/- 2.41e-47]",
+  "cayley_axis": 0,
+  "degree": 12,
+  "descartes_coverage": {
+    "discarded_zero_variations": 0,
+    "isolated_one_variation": 12,
+    "subdivisions": 10
+  },
+  "fermi_points": 12,
+  "left_movers": 6,
+  "right_movers": 6,
+  "reciprocal": true,
+  "minimum_abs_cell_slope_above": "3.7872850453647703907E-18",
+  "minimum_root_chord_above": "0.51763809020504152467",
+  "unordered_products": 78,
+  "pair_comparisons": 3003,
+  "unresolved_pair_comparisons": 15,
+  "minimum_pair_chord_lower_bound": "0",
+  "harmonic_amplitude_remainder_over_2abs_Fn_upper": "1.9863985389296578350677E-39",
+  "harmonic_derivative_remainder_over_2nabs_Fn_upper": "1.4204660087081950189662E-40",
+  "points_in_cayley_order": [
+    {
+      "cayley_coordinate": "[-7.595754112725150440526419 +/- 1.41e-25]",
+      "cell_momentum": "[-2.879793265790643801924090 +/- 2.33e-25]",
+      "cell_velocity": "[-3.787285045364770390936392e-18 +/- 2.46e-43]",
+      "band_inertia": {
+        "positive": 4,
+        "negative": 1,
+        "zero": 1
+      }
+    },
+    {
+      "cayley_coordinate": "[-2.414213562373095048801689 +/- 2.76e-25]",
+      "cell_momentum": "[-2.356194490192344928846983 +/- 4.63e-25]",
+      "cell_velocity": "[4.140750622042361979940600e-18 +/- 3.90e-43]",
+      "band_inertia": {
+        "positive": 4,
+        "negative": 1,
+        "zero": 1
+      }
+    },
+    {
+      "cayley_coordinate": "[-1.303225372841205755868149 +/- 9.01e-27]",
+      "cell_momentum": "[-1.832595714594046055769875 +/- 3.07e-25]",
+      "cell_velocity": "[-5.002687315256815517707254e-18 +/- 2.72e-43]",
+      "band_inertia": {
+        "positive": 4,
+        "negative": 1,
+        "zero": 1
+      }
+    },
+    {
+      "cayley_coordinate": "[-0.7673269879789603429230417 +/- 8.00e-27]",
+      "cell_momentum": "[-1.308996938995747182692768 +/- 7.64e-26]",
+      "cell_velocity": "[6.767358600196130909065312e-18 +/- 3.08e-43]",
+      "band_inertia": {
+        "positive": 4,
+        "negative": 1,
+        "zero": 1
+      }
+    },
+    {
+      "cayley_coordinate": "[-0.4142135623730950488016887 +/- 2.43e-26]",
+      "cell_momentum": "[-0.7853981633974483096156608 +/- 4.59e-26]",
+      "cell_velocity": "[-1.009366178676313127607753e-17 +/- 1.79e-42]",
+      "band_inertia": {
+        "positive": 4,
+        "negative": 1,
+        "zero": 1
+      }
+    },
+    {
+      "cayley_coordinate": "[-0.1316524975873958534715265 +/- 4.26e-26]",
+      "cell_momentum": "[-0.2617993877991494365385536 +/- 1.53e-26]",
+      "cell_velocity": "[1.439961560672673060220098e-17 +/- 2.08e-42]",
+      "band_inertia": {
+        "positive": 4,
+        "negative": 1,
+        "zero": 1
+      }
+    },
+    {
+      "cayley_coordinate": "[0.1316524975873958534715265 +/- 4.26e-26]",
+      "cell_momentum": "[0.2617993877991494365385536 +/- 1.53e-26]",
+      "cell_velocity": "[-1.439961560672673060220098e-17 +/- 2.08e-42]",
+      "band_inertia": {
+        "positive": 4,
+        "negative": 1,
+        "zero": 1
+      }
+    },
+    {
+      "cayley_coordinate": "[0.4142135623730950488016887 +/- 2.43e-26]",
+      "cell_momentum": "[0.7853981633974483096156608 +/- 4.59e-26]",
+      "cell_velocity": "[1.009366178676313127607753e-17 +/- 1.79e-42]",
+      "band_inertia": {
+        "positive": 4,
+        "negative": 1,
+        "zero": 1
+      }
+    },
+    {
+      "cayley_coordinate": "[0.7673269879789603429230417 +/- 8.00e-27]",
+      "cell_momentum": "[1.308996938995747182692768 +/- 7.64e-26]",
+      "cell_velocity": "[-6.767358600196130909065312e-18 +/- 3.08e-43]",
+      "band_inertia": {
+        "positive": 4,
+        "negative": 1,
+        "zero": 1
+      }
+    },
+    {
+      "cayley_coordinate": "[1.303225372841205755868149 +/- 9.01e-27]",
+      "cell_momentum": "[1.832595714594046055769875 +/- 3.07e-25]",
+      "cell_velocity": "[5.002687315256815517707254e-18 +/- 2.72e-43]",
+      "band_inertia": {
+        "positive": 4,
+        "negative": 1,
+        "zero": 1
+      }
+    },
+    {
+      "cayley_coordinate": "[2.414213562373095048801689 +/- 2.76e-25]",
+      "cell_momentum": "[2.356194490192344928846983 +/- 4.63e-25]",
+      "cell_velocity": "[-4.140750622042361979940600e-18 +/- 3.90e-43]",
+      "band_inertia": {
+        "positive": 4,
+        "negative": 1,
+        "zero": 1
+      }
+    },
+    {
+      "cayley_coordinate": "[7.595754112725150440526419 +/- 1.41e-25]",
+      "cell_momentum": "[2.879793265790643801924090 +/- 2.33e-25]",
+      "cell_velocity": "[3.787285045364770390936392e-18 +/- 2.46e-43]",
+      "band_inertia": {
+        "positive": 4,
+        "negative": 1,
+        "zero": 1
+      }
+    }
+  ]
+}
