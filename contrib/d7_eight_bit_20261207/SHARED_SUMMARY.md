@@ -1,6 +1,6 @@
 # Results for the coordinator
 
-Two components of the original seven-state control space yield five
+Two mass regimes of the original seven-state control space yield five
 Fermi pairs at eight bits. Near the carrier pole, six crossings in
 band 5 and four in band 6 give minimum normalized velocity
 6.3422e−10, approximately 2.31 times the December 3 seven-bit

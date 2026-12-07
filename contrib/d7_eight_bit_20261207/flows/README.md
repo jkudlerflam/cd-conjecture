@@ -143,8 +143,8 @@ where $F$ contains the physical fields and $S$ the two real skew
 swap generators. Use any full-rank real basis of $\ker C^t$ for all
 four matrices. Changing this basis multiplies the determinant of the
 symbol by the same constant as $\det T_c$, with $T_c$ the compressed
-regular hopping. In the rotated coordinate $z=iw$, the monic polynomial
-in inverse powers of $w$ starts
+regular hopping. In the rotated coordinate $z=iw$, divide the monic
+degree-ten Bloch polynomial by $w^{10}$. Its leading coefficients obey
 
 $$
  \det(I+w^{-1}X+w^{-2}Y)=1+c_1w^{-1}+c_2w^{-2}+c_3w^{-3}+\cdots,
@@ -194,7 +194,8 @@ nullspace basis. [Author's Arb checker](pole_exclusion.py) ·
 From this folder, run the following with Python, NumPy, SciPy and
 python-flint 0.9. The first script computes the limiting obstruction
 directly with Arb. The second uses the finite gap and physical
-control profiles to reproduce the continuation diagnostics. Fresh
+control profiles to reproduce the continuation diagnostics in about two
+seconds on the research Mac. The interval proof takes under one second. Fresh
 worker `/root/eight_flows07` derived the reduction and found the
 inputs. Fresh auditor `/root/eight_audit07` independently recomputed
 the determinant, physical slopes and the pole obstruction.

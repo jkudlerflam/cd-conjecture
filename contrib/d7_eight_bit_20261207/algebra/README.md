@@ -55,7 +55,23 @@ fraction in each chart is one. The independent rational Fourier checks
 validate the point evaluations; the full chart proof uses Arb.
 [Checker](quartic_ceiling.py) · [Near-pole coverage](near_pole_planes.json) · [Ordinary-gap coverage](ordinary_planes.json)
 
+The same test excludes the full imaginary plane at the [faster
+ordinary-gap input](../branches/faster_short.json). Its j=3 ratio
+exceeds 8620 and the three compact charts close after examining 71
+boxes. A separate interval calculation also allows the mass, both
+physical L1/R1 fields and both real swap quadratures to vary
+independently within ±1e−15 of the **long** ordinary-gap input while
+covering every imaginary coupling. The transfer entries are bounded
+by evaluating both mass endpoints. Indeed R′=−2R² and all entries of
+R are positive, so every entry of −T decreases with mass. For the
+resulting matrix intervals, seventeen roots of unity at each of four
+radii recover all determinant coefficients by Cauchy interpolation.
+Dividing them by det T at the centre gives a single common scale.
+The three charts close in 5, 25 and 63 inspected boxes; the radius
+is a conservative verified half-width. [Third full-plane certificate](../branches/faster_exclusion.json) · [Positive-width coverage](ordinary_tube.json)
+
 ```sh
 python quartic_ceiling.py ../flows/near_pole_five.json --phase-scale 0.01 --bits 2304 --output /tmp/pole-planes.json
 python quartic_ceiling.py ../branches/ordinary_five.json --phase-scale 0.0001 --bits 1024 --output /tmp/ordinary-planes.json
+python quartic_ceiling.py ../branches/ordinary_five.json --phase-scale .0001 --bits 512 --mass-radius 1e-15 --control-radius 1e-15 --direct-radii 1e-6 .0001 .01 1 --output /tmp/ordinary-tube.json
 ```

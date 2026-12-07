@@ -37,7 +37,7 @@ def projected_matrices(n=8):
     pivot = [2,4,6]
     free = [i for i in range(n) if i not in pivot]
     minor = Mat([axes[i] for i in pivot]).transpose()
-    assert minor.det() != 0
+    assert not minor.det().contains(0)
     top = minor.solve(-Mat([axes[i] for i in free]).transpose())
     q = Mat(n,len(free),[top[pivot.index(i),j] if i in pivot else
                          int(i==free[j]) for i in range(n) for j in range(len(free))])

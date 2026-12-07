@@ -19,13 +19,25 @@ eight-bit member has five Fermi pairs distributed over two ordered
 bands. At a=1.90211303268 the smallest absolute normalized physical
 slope exceeds 6.3422265421e−10 and all 55 momentum-pair products have
 chord separation above .00334357723635. The tiny positive carrier
-gap is a separate microscopic hierarchy. The two researchers derived
-the near-pole reduction and the auditor rebuilt the physical grid and
-checked every root. The manager reproduced the first exact certificate.
+gap is a separate microscopic hierarchy. The dedicated auditor rebuilt
+the physical grid and checked every root. The manager reproduced the
+first full-grid certificate.
 [Exact input and conventions](INTERFACE.md) · [Full-grid certificate](witnesses/near_pole_grid.json)
 
-An ordinary-gap member at a=2.205962 gives ten simple crossings in
-ordered band 4, with a minimum pair chord above .00506041408. Both
-branches have independent rational and physical-grid audits. At two
-real control backgrounds every possible imaginary LL and RR swap
-choice yields at most ten unit roots. [Claim ledger](CLAIMS.md) · [Ordinary-gap member](branches/README.md) · [Six-pair obstruction](algebra/README.md) · [IAS data](RUNS.md)
+At a=1.90211305 the mixed-band branch retains five pairs with a
+194-fold wider carrier gap and minimum pair chord above .008327618.
+Two ordinary-gap inputs give ten crossings in a single band. At
+a=2.205962 they lie in band 4. At a=2.0569686407 they lie in band 6
+with minimum normalized slope above 1.8736189e−14. Independent
+rational and physical-grid audits verify the reported inputs.
+[Physical source interface](INTERFACE.md) · [Independent audit](audit/README.md)
+
+At three real backgrounds, varying both imaginary swaps over the full
+plane gives at most ten unit roots. For the long ordinary background
+this holds on an explicit five-dimensional box of real controls and
+mass. At seven bits all bounded physical controls exclude six pairs
+sufficiently close to the carrier threshold. The eight-bit limiting
+obstruction covers bounded fields and imaginary swaps when the real
+swap components tend to zero. Six pairs on the original bond, an
+arbitrary-bit mechanism, and microscopic infrared matching remain
+open. [Summary](SHARED_SUMMARY.md) · [Claim ledger](CLAIMS.md) · [Exclusions](algebra/README.md) · [IAS runs](RUNS.md)

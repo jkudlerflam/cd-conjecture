@@ -1,6 +1,5 @@
 """Necessary inequalities for >=12 unit roots of a self-inversive degree-16 band."""
 import argparse
-from functools import lru_cache
 import json
 from math import comb
 from pathlib import Path
@@ -11,7 +10,7 @@ from flint import acb, acb_mat, arb, arb_mat, ctx, fmpq
 BASE=Path(__file__).resolve().parents[1]
 PRIOR=BASE.parent/'d7_seven_bit_retuning_20261203'
 sys.path.insert(0,str(PRIOR/'certificate'))
-from certify import lower_decimal, physical_matrices
+from certify import hopping, literal, lower_decimal, physical_matrices
 from harmonic_test import laurent
 from certify import chart, determinant_polynomial
 sys.path.insert(0,str(PRIOR/'chiral'))
@@ -46,7 +45,34 @@ def binomial_power(k):
     return c
 
 
-def phase_expansion(data,scale):
+def sampled_coefficients(transfer,reference_det,radii):
+    """Cauchy interpolation for a degree-sixteen determinant, with interval inputs."""
+    assert not transfer.det().contains(0)
+    size=2*transfer.nrows()+1
+    roots=[acb(0,2*arb.pi()*i/size).exp() for i in range(size)]
+    plans=[]
+    for item in radii:
+        radius=literal(item)
+        nodes=[radius*w for w in roots]
+        base=[transfer+s*s*transfer.transpose() for s in nodes]
+        weights=[[roots[-(i*j)%size]/(size*radius**j*reference_det)
+                  for i in range(size)] for j in range(9)]
+        plans.append((nodes,base,weights))
+    def observed(onsite):
+        co=None
+        for nodes,base,weights in plans:
+            values=[(b+s*onsite).det() for s,b in zip(nodes,base)]
+            sample=[sum(x*y for x,y in zip(row,values)) for row in weights]
+            if co is None:
+                co=sample
+            else:
+                co=[acb(x.real.intersection(y.real),x.imag.intersection(y.imag))
+                    for x,y in zip(co,sample)]
+        return co
+    return observed
+
+
+def phase_expansion(data,scale,mass_radius='0',control_radius='0',radii=()):
     """Recover top Laurent coefficients on the full physical two-phase plane."""
     n=data['n']
     assert n==8
@@ -54,20 +80,43 @@ def phase_expansion(data,scale):
         return physical_matrices({**data,'kappaL':[data['kappaL'][0],l],
                                   'kappaR':[data['kappaR'][0],r]})
     m,t=onsite('0','0')
-    inverse=t.inv()
-    base=inverse*m
-    left=inverse*(onsite(scale,'0')[0]-m)
-    right=inverse*(onsite('0',scale)[0]-m)
-    y=inverse*t.transpose()
-    def observed(x):
-        # Coefficients of det(I+s X+s^2 Y), using its companion linearization.
-        c=acb_mat(2*n,2*n)
+    reference_det=t.det()
+    left=onsite(scale,'0')[0]-m
+    right=onsite('0',scale)[0]-m
+    if literal(mass_radius)>0:
+        a,r=literal(data['mass']),literal(mass_radius)
+        assert a-r>2*(arb.pi()/(n+2)).cos()
+        # R(a)=(2aI-Adj)^(-1) is positive and R'=-2R² entrywise.
+        # Thus -T_ij, a sum of products of three positive entries, is decreasing.
+        tlo,thi=hopping(n,a-r),hopping(n,a+r)
+        t=acb_mat(n,n,[x.union(y) for x,y in zip(tlo.entries(),thi.entries())])
+    if literal(control_radius)>0:
+        # The two physical fields are R1 and L1. The diagonal weights
+        # 1-p_i,p_i sum to 1; the two positive swap weights sum to ≤1.
+        error=arb(0,literal(control_radius))
         for i in range(n):
-            c[n+i,i]=1
-            for j in range(n):
-                c[i,j],c[i,j+n]=-x[i,j],-y[i,j]
-        ch=c.charpoly()
-        return [ch[2*n-j] for j in range(n+1)]
+            m[i,i]+=error
+            if i+1<n:
+                m[i,i+1]+=error
+                m[i+1,i]+=error
+    if radii:
+        base=m
+        observed=sampled_coefficients(t,reference_det,radii)
+    else:
+        inverse=t.inv()
+        base=inverse*m
+        left=inverse*left
+        right=inverse*right
+        y=inverse*t.transpose()
+        def observed(x):
+            # Coefficients of det(I+s X+s² Y), using its companion linearization.
+            c=acb_mat(2*n,2*n)
+            for i in range(n):
+                c[n+i,i]=1
+                for j in range(n):
+                    c[i,j],c[i,j+n]=-x[i,j],-y[i,j]
+            ch=c.charpoly()
+            return [ch[2*n-j] for j in range(n+1)]
     grid={(i,j):observed(base+i*left+j*right) for i in range(9) for j in range(9-i)}
     result=[]
     for degree in range(9):
@@ -167,15 +216,27 @@ if __name__=='__main__':
     p.add_argument('--phase-scale',default='0.01')
     p.add_argument('--limit',type=int,default=2500)
     p.add_argument('--bits',type=int,default=1536)
+    p.add_argument('--mass-radius',default='0')
+    p.add_argument('--control-radius',default='0')
+    p.add_argument('--direct-radii',nargs='+',default=[])
     p.add_argument('--point-only',action='store_true')
     p.add_argument('--output',type=Path,required=True)
     args=p.parse_args()
     ctx.prec=args.bits
+    if any(not literal(x)>=0 for x in (args.mass_radius,args.control_radius)):
+        p.error('mass and control radii must be nonnegative')
+    if any(not literal(x)>0 for x in args.direct_radii):
+        p.error('Cauchy radii must be positive')
     data=json.loads(args.input.read_text())
     j=dict(input=data,bits=args.bits,point_ratios_lower=point(data))
     if not args.point_only:
-        polys=phase_expansion(data,args.phase_scale)
+        polys=phase_expansion(data,args.phase_scale,args.mass_radius,args.control_radius,args.direct_radii)
         j['phase_unit']=args.phase_scale
+        if args.mass_radius!='0' or args.control_radius!='0':
+            j['mass_radius']=args.mass_radius
+            j['independent_L1_R1_ReLL_ReRR_radii']=args.control_radius
+        if args.direct_radii:
+            j['cauchy_radii']=args.direct_radii
         j['charts']={s:cover(bernstein(polys,s),args.limit) for s in ('central','LL','RR')}
     args.output.write_text(json.dumps(j,indent=2)+'\n')
     print(j.get('charts',j['point_ratios_lower']))
