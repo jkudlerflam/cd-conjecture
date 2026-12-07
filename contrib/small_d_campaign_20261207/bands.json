@@ -1,0 +1,86 @@
+{
+  "working_bits": 2048,
+  "cases": [
+    {
+      "n": 11,
+      "D": 64,
+      "walk": "1",
+      "mass": 4,
+      "termination": 1,
+      "weak_field_over_abs_T00": "1/100000000000000000",
+      "imaginary_exchange_over_abs_T00": "1/100000000000000000",
+      "exact_word_projection_size": 2048,
+      "abs_T00_ball": "[1.63924018558762e-52 +/- 1.44e-68]",
+      "root_bits": 512,
+      "chart_axis": 0,
+      "polynomial_degree": 22,
+      "cover": {
+        "discarded_zero_variations": 0,
+        "isolated_one_variation": 10,
+        "subdivisions": 8
+      },
+      "simple_fermi_points": 10,
+      "positive_velocities": 5,
+      "unordered_pair_sums": 55,
+      "pair_comparisons": 1485,
+      "minimum_pair_chord_lower": "0.0014098315389391053707",
+      "smallest_abs_slope_over_abs_T00_lower": "1.6252216887588711688E-17",
+      "smallest_abs_slope_in_lambda2g2_lower": "2.664128702702116931E-69",
+      "scalar_spacing_inequality": true
+    },
+    {
+      "n": 11,
+      "D": 4096,
+      "walk": "1",
+      "mass": 4,
+      "termination": 1,
+      "weak_field_over_abs_T00": "1/100000000000000000000000",
+      "imaginary_exchange_over_abs_T00": "1/100000000000000000000000",
+      "exact_word_projection_size": 2048,
+      "abs_T00_ball": "[1.85282734484581e-98 +/- 2.59e-113]",
+      "root_bits": 512,
+      "chart_axis": 0,
+      "polynomial_degree": 22,
+      "cover": {
+        "discarded_zero_variations": 4,
+        "isolated_one_variation": 14,
+        "subdivisions": 16
+      },
+      "simple_fermi_points": 14,
+      "positive_velocities": 7,
+      "unordered_pair_sums": 105,
+      "pair_comparisons": 5460,
+      "minimum_pair_chord_lower": "0.00023263204203895481965",
+      "smallest_abs_slope_over_abs_T00_lower": "2.8809321691987455505E-26",
+      "smallest_abs_slope_in_lambda2g2_lower": "5.3378699017373841293E-124",
+      "scalar_spacing_inequality": true
+    },
+    {
+      "n": 11,
+      "D": 16384,
+      "walk": "1/2",
+      "mass": 4,
+      "termination": 1,
+      "weak_field_over_abs_T00": "1/1000000000000000000000000000000000000000000",
+      "imaginary_exchange_over_abs_T00": "1/1000000000000000000000000000000000000000000",
+      "exact_word_projection_size": 2048,
+      "abs_T00_ball": "[8.57462320900179e-115 +/- 2.68e-130]",
+      "root_bits": 512,
+      "chart_axis": 0,
+      "polynomial_degree": 22,
+      "cover": {
+        "discarded_zero_variations": 6,
+        "isolated_one_variation": 18,
+        "subdivisions": 22
+      },
+      "simple_fermi_points": 18,
+      "positive_velocities": 9,
+      "unordered_pair_sums": 171,
+      "pair_comparisons": 14535,
+      "minimum_pair_chord_lower": "0.0000065422437259712745895",
+      "smallest_abs_slope_over_abs_T00_lower": "2.3710862297334639047E-41",
+      "smallest_abs_slope_in_lambda2g2_lower": "2.0331171016017103396E-155",
+      "scalar_spacing_inequality": true
+    }
+  ]
+}
