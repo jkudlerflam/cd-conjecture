@@ -6,10 +6,13 @@ Announcements of each research round, newest first. They were moved here from th
 
 A uniform nearest-neighbour qubit interpolation links an exact critical Ising
 point to the four-term staggered-chirality candidate at field 1.755. Periodic
-rings show a gapped Néel doublet along the way. At the candidate endpoint,
-unpinned open chains support bulk chiral correlations. Their entropy and the
-infinite-chain estimate leave the asymptotic central charge and vacuum count
-open. [Ising interpolation](contrib/qubit_chiral_unpinned_20261207/ISING_PATH.md) · [Open-chain data](contrib/qubit_chiral_unpinned_20261207/README.md)
+rings support a gapped Néel doublet along the way. At the candidate endpoint,
+unpinned chains show positive staggered chirality correlations out to 40
+sites. The effective open-chain entropy slopes at bond dimension 128 are
+3.06 and 2.60, whereas the infinite-chain estimate is near 1.1. Pinning the
+ends gives a central response that changes sign with the pin strength on
+these sizes. The infrared central charge and vacuum count remain open.
+[Ising interpolation](contrib/qubit_chiral_unpinned_20261207/ISING_PATH.md) · [Unpinned results](contrib/qubit_chiral_unpinned_20261207/README.md) · [Boundary fields](contrib/qubit_chiral_unpinned_20261207/boundary/README.md)
 
 ## 2026-12-07 — Finite-ring vacuum check for the qubit candidate
 

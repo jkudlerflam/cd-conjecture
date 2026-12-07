@@ -1,0 +1,10 @@
+{
+  "files": [
+    "contrib/qubit_chiral_unpinned_20261207/boundary/pin.py",
+    "contrib/d2_xy_yx_chirality_imps_20261118/scripts/ims.py"
+  ],
+  "command": ["python", "contrib/qubit_chiral_unpinned_20261207/boundary/pin.py",
+              "../results", "--eta", "0.25", "--sectors", "32:0,48:0,64:0,64:1"],
+  "seed": "127000 + 2 * L + parity (0 even, 1 odd), matched between the two end fields",
+  "resources": {"cpus-per-task": 4, "mem": "6G", "time": "00:12:00"}
+}

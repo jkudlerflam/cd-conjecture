@@ -9,7 +9,9 @@ $$
 
 Every physical site sees the full uniform field, including both ends. We use zero chirality field throughout initialization, optimization and measurement. The real-frame open Hamiltonian follows by rotating site $j$ about $Z$ by $j\pi/2$. Its bond has $J_x=[\delta+(-1)^j]/2$, $J_y=[\delta-(-1)^j]/2$, and $J_z=1$. This change of basis reverses the sign of each physical chirality and leaves the product of two chiralities invariant. [Gauge derivation](../qubit_chirality_field_diagram_20261118/THEORY.md)
 
-**[Numerical]** With no chiral pin, both spin parities show positive staggered-chirality correlations through 32 sites on the 64-site open chain. The result supports chiral correlations in the unperturbed model. Its dependence on size and bond dimension leaves the thermodynamic order parameter and the infrared central charge unresolved.
+**[Numerical]** With no chiral pin, both spin parities show positive staggered-chirality correlations through 40 sites on the 80-site open chain. At bond dimension 128, the finite-size entropy slopes are 3.06 and 2.60 on successive lengths. These results support chiral correlations in the unperturbed model and leave the thermodynamic order parameter and infrared central charge unresolved. [Higher bond dimensions and longer chain](#higher-bond-dimension-check)
+
+The same Hamiltonian is the endpoint of a uniform deformation from the critical Ising chain. A separate calculation measures how far chirality selected at the two ends extends into the chain. [Ising interpolation](ISING_PATH.md) · [Boundary-field response](boundary/README.md)
 
 ## Measurement
 
@@ -45,3 +47,31 @@ At $\chi=64$ the largest absolute last-sweep energy change among the six states 
 OpenAI Codex (GPT-6 family) wrote the driver and cross-checked the new contraction against dense diagonalization of the physical Hamiltonian in both parities. There was no independent human review. The generated file stores all cut entropies, all measured correlators and their four constituent contractions, per-sweep convergence diagnostics, seeds and small-chain validation results. [Driver](check.py) · [Typhon recipe](chiral.job.json) · [Measurements](chiral.json)
 
 From the repository root run `python3 tools/typhon/typhon.py submit FRESH_RUN_NAME contrib/qubit_chiral_unpinned_20261207/chiral.job.json`, then use the driver's `status`, `logs` and `fetch` commands. The seed for each random state is $120700+10L+p$ with $p=0,1$. Run `chir-locked-obc-20261207a` (Slurm 17871282) completed in 3 min 59 s on three CPUs of typhon-node6 with exit code 0:0. Its standard-error log was empty. The output used Python 3.13.5, NumPy 2.1.3 and threadpoolctl 3.5.0.
+
+## Higher-bond-dimension check
+
+**[Numerical]** A fresh calculation used the same Hamiltonian, zero pin, random seeds and centered two-point operator at $L=48,64,80$ in both physical spin parities. Each state passed through $\chi=32,64,96,128$. After each mixer-free sweep we measured the energy of the actual variational state, the central-quarter entropy, and every $C_L(r)$. At $\chi=128$ the stopping rule required at least four sweeps, a last-sweep change below $2\times10^{-9}$ in total energy, below $2\times10^{-5}$ in the averaged entropy, and below $2\times10^{-5}$ in the largest change among the measured correlators. The final column gives the variance of the full physical Hamiltonian divided by $L$.
+
+| $L$ | Parity | Energy at $\chi=128$ | $C_L(L/2)$ | Averaged entropy | Sweeps | Stopping rule met | $\mathrm{Var}(H)/L$ |
+|---:|:---|---:|---:|---:|---:|:---|---:|
+| 48 | even | −49.4463185790 | 0.020530 | 1.565210 | 4 | yes | $9.72\times10^{-8}$ |
+| 48 | odd  | −49.4463535475 | 0.019842 | 1.551725 | 4 | yes | $9.29\times10^{-8}$ |
+| 64 | even | −65.6961003894 | 0.016438 | 1.698870 | 7 | yes | $5.10\times10^{-7}$ |
+| 64 | odd  | −65.6960834044 | 0.016625 | 1.710395 | 6 | yes | $5.22\times10^{-7}$ |
+| 80 | even | −81.9456271323 | 0.016215 | 1.802672 | 6 | no | $1.10\times10^{-6}$ |
+| 80 | odd  | −81.9456325168 | 0.016112 | 1.795932 | 7 | yes | $1.08\times10^{-6}$ |
+
+All three lower-energy branches satisfied the stopping rule. The $L=80$ even state reached the time budget with last-sweep changes of $2.57\times10^{-9}$ in energy, $7.60\times10^{-7}$ in mean entropy and at most $9.92\times10^{-8}$ in the correlator. The maximum local eigenproblem residual in the final sweep was about $10^{-9}$ across all six states. Finite bond dimension remains a separate source of error.
+
+At $L=80$ in the lower odd sector, $C_{80}(40)$ increased from 0.00647 to 0.01409, 0.01581 and 0.01611 on the four bond dimensions. At $\chi=128$, the longest-distance correlations agree to 2% between $L=64$ and 80. The mean of $C_L(r)$ over the same fixed separations $r=16,18,20,22,24$ is 0.01519, 0.01748 and 0.02124 on the three lower branches. The small changes between $\chi=96$ and 128 strengthen the finite-distance signal. The size dependence and boundaries limit extrapolation to a bulk plateau.
+
+| $\chi$ | Entropy slope $48\to64$ | Entropy slope $64\to80$ |
+|---:|---:|---:|
+| 32 | 1.104 | 0.373 |
+| 64 | 2.445 | 1.811 |
+| 96 | 2.921 | 2.393 |
+| 128 | 3.057 | 2.602 |
+
+The open-chain entropy slopes exceed one at the largest bond dimensions. Holding parity fixed at $\chi=128$ gives slopes 2.777 and 2.783 (even), and 3.297 and 2.293 (odd). Changing the selected parity with length therefore cannot account for the discrepancy with the infinite-chain entropy slope near one. The measurements concern different lengths and scaling procedures. They leave an asymptotic one-boson interpretation open. The energy secants from the lower branches, $[E(L_2)-E(L_1)]/(L_2-L_1)$, are $-1.01560918$ and $-1.01559576$ at $\chi=128$, near the infinite-chain energy per site $-1.01560833$ at $\chi=200$. These open-chain secants retain finite-size and end corrections.
+
+The repeated $L=8$ dense check passed in both parities. The six workers used one numerical thread each on typhon-node6. Run `chir-obc128-20261207a` (Slurm 17871385) completed in 21 min 14 s with exit code 0:0 and empty standard error. Reproduce using the same project driver with `extend.job.json`. Running `python3 contrib/qubit_chiral_unpinned_20261207/analyze_extension.py` prints the tabulated quantities directly from the recorded output. [Extension driver](extend.py) · [Typhon recipe](extend.job.json) · [All six measurement records and dense check](extension/) · [Analysis](analyze_extension.py)

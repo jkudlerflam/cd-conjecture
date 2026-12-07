@@ -4900,8 +4900,14 @@ cannot increase its Virasoro central charge to one.
 [Numerical] At the other endpoint, the existing infinite-chain data give
 \(6\,dS/d\log\xi=1.085\) to 1.093 in a single chirality branch, with
 \(|m_\kappa|=0.15281\) at bond dimension 200. Single-site translation flips
-the staggered chirality. Separate finite-chain calculations without a pin
-detect positive staggered correlations over 32 sites. Finite-size and
-bond-dimension dependence still leave long-range order, an exact count of
-two vacua, and the infrared value of \(c\) unresolved.
-[Unpinned measurements and convergence](contrib/qubit_chiral_unpinned_20261207/README.md)
+the staggered chirality. With no pinning field and bond dimension 128,
+the staggered chirality correlations at separation \(L/2\) are 0.01984,
+0.01644 and 0.01611 for \(L=48,64,80\), using the lowest variational
+energy across the two parities. The open-chain central-quarter entropy
+slopes for those successive sizes are 3.06 and 2.60. With positive chirality
+fields applied only at the ends of a 64-site chain at bond dimension 96,
+raising the field from 0.10 to 0.25 changes the central chirality from
++0.0291 to −0.0107. Both end-field trials exceeded the final-sweep entropy
+tolerance. The data leave long-range order, an exact count of two vacua,
+and the infrared value of \(c\) unresolved.
+[Unpinned measurements and convergence](contrib/qubit_chiral_unpinned_20261207/README.md) · [Boundary-field study](contrib/qubit_chiral_unpinned_20261207/boundary/README.md)
