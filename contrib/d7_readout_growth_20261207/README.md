@@ -1,4 +1,4 @@
-# Six reciprocal nodes on seven physical states with one WR1 projector
+# Six leading modes on seven physical states with one WR1 projector
 
 December 7, 2026. **[Proved finite leading-band result, independently
 interval-checked.]** At six bits per seven-site cell, the unbiased
@@ -26,7 +26,7 @@ The six-pair lower bound holds at both sizes. [Physical seven-bit
 input](continuation/seven_chiral.json) · [Independent certificate](audit/seven_chiral.json) ·
 [Off-circle root bounds](audit/residual_seven_chiral.json)
 
-The reciprocal construction gives twelve roots in the second-lowest ordered band.
+The six-bit reciprocal construction gives twelve roots in the second-lowest ordered band.
 At the first reciprocal input the lowest absolute physical cell
 slope exceeds 3.7872850e−18 τ and the root chord exceeds .51763809.
 The constant and first five determinant harmonics together have
@@ -90,9 +90,75 @@ controlling the induced interactions and establishing an unbounded
 microscopic unitary compact Virasoro central charge remain open.
 [Run and snapshot](data/d7wr-dec07-six-2130/verified.json)
 
+## Precision, cost and the seventh pair
+
+| Bits | Physical sites per cell | Active imaginary swap, in τ units | Spread of physical weak moduli | Spread of nonzero weak real quadratures | Certified minimum pair chord |
+|---:|---:|---|---:|---:|---:|
+| 6 | 7 | RR, 9e−17 | 45.4482 | 2.690e15 | >.0050871208021 |
+| 7 | 8 | LL, 3e−16 | 136.7738 | 3.930e13 | >.00080413059716 |
+
+Each chiral input uses five real weak controls and one imaginary
+quadrature, besides the carrier mass and the strong parameters.
+The literal weak coefficients used in the spread are μ+η, μ, κ_L,
+κ_R and ζ, after cancelling τ. Both retain the original eleven
+off-diagonal Hermitian supports (22 directed units), five nonzero
+onsite projectors in the basis with zero diagonal reference at L0
+and R0, and the one WR1 bond projector. Setting only ζ=0 at either
+quoted chiral tuple leaves zero Fermi points. Separately retuned
+original six- and seven-bit members have five certified pairs.
+[Physical costs and deletion checks](physical_costs.json) ·
+[Original six-bit result](../d7_larger_n_20261129/INTERFACE.md) ·
+[Original seven-bit result](../d7_seven_bit_retuning_20261203/README.md)
+
+At six bits, a sufficient simultaneous absolute halfwidth of
+2.22e−22 on each of the seven weak coordinates and 6.5e−22 on the
+mass retains twelve roots and pair chord >.00118087126. At seven
+bits, the corresponding halfwidths are 2.3e−21 and 1.16e−20,
+with pair chord >.00031584934. Rounding the six real numbers of the
+seven-bit schedule to a common 16 decimal places gives eight Fermi
+points. The 17-place schedule gives twelve.
+[Six-bit stability box](audit/stability.json) ·
+[Seven-bit stability box](audit/stability_seven.json) ·
+[Rounding checks](continuation/README.md)
+
+The seven-bit reciprocal determinant factors at an exact six-node
+solution as a constant times T₆(x)(x−x₇), x=cos k.
+Its remaining cosine is x₇=−Tr(T⁻¹M)/2. The Jacobian of the six
+T₆ node equations with respect to (a,μ,η,Re κ_L,Re κ_R,ζ) is
+nonsingular throughout a box of halfwidth 1e−22 around the
+high-precision seven-bit centre. Interval Newton proves a unique
+six-node solution there. A nested box puts its x₇ above
+15718.40273525. Holding those six cosines fixes all six real
+parameters locally. A further independent control would supply a
+direction to vary x₇ while holding the six fixed, subject to a
+nonzero response. Other choices of the six cosines and other
+physical branches remain possible. [Rank proof](RANK.md)
+
+For the two chiral inputs choose g=1/10, λ=1/1024, K=0 and the
+midpoint head potential ν for the selected cell length. The original
+compatible-ring sector proof allows τ|ζ| in the local background
+budget. Its per-wrong-cell energy margin exceeds .00433544 for
+six bits and .00168705 for seven, in unit-walk energies. These
+choices are fixed with physical chain length. At these selection
+witnesses the full microscopic real-quadrature spreads are about
+1.48e27 and 9.21e26. Control of the interacting spectrum within
+the selected sector at finite (g,λ) remains open. The cell velocities
+quoted above convert to derivatives with respect to microscopic
+wave number by a factor n+1 at unit site spacing.
+[Finite physical inputs and inequalities](physical_costs.json) ·
+[WR1 compatible-ring proof](../d7_campaign_20261129/NONZERO_PORT.md)
+
+The dominant determinant index rises from five to six on this one
+extra support. It stays at six in the seven-bit chiral example. In
+a separate large-mass regime we extend the four-root cap to
+diagonal fields which may grow sublinearly in 1/u in the normalized
+units. This gives a restriction on a family of schedules at each
+fixed n. [Hypotheses and proof](HIGH_MASS.md)
+
 ## Reproduction and provenance
 
 Use Python 3 with NumPy, SciPy and python-flint 0.9.0. The Typhon
 recipe enumerates all search inputs and uses one CPU, 2 GB and a
 five-minute limit. Search, independent root audit and source record
 belong to the GPT-6.2 Astra Max team listed in [PROGRESS.md](PROGRESS.md).
+[Run, replay and allocation](RUNS.md) · [Independent checks](audit/README.md)

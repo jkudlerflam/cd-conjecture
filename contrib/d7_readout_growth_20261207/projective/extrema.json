@@ -1,0 +1,491 @@
+{
+  "original": {
+    "input": {
+      "n": 6,
+      "mass": "1.9736806392329643515447601834377580562344773602327107497",
+      "mu": "-0.010869254066464215552317785131225144951218604699472468046",
+      "eta": "-0.011494011210144186521833155541183404879395655361624285458",
+      "kappaL": [
+        "-0.0053265709385422851353526932111637180016549105547359787602",
+        "0"
+      ],
+      "kappaR": [
+        "0.037935138891027857618219032782468630588398198782453954824",
+        "0"
+      ],
+      "zeta": "0.24208300475250366289290397549976153855621456759494108609"
+    },
+    "dyadic_elementary_bits": 240,
+    "determinant_endpoint_signs": [
+      -1,
+      1,
+      -1,
+      1,
+      -1,
+      1,
+      -1
+    ],
+    "min_abs_endpoint_det_lower": "259110e-31",
+    "positive_mass_gap": true,
+    "detT_abs_lower": "1295554e-32",
+    "max_determinant_enclosure_radius_upper": "2122734e-82",
+    "harmonic_abs_ratio_to_F6_upper": [
+      "2318256e-45",
+      "802279e-45",
+      "2497604e-47",
+      "1630633e-50",
+      "851051e-55",
+      "401448e-55"
+    ],
+    "sixth_harmonic_remainder_ratio_upper": "1986399e-45",
+    "sixth_harmonic_dominates": true,
+    "alternating": true,
+    "certified_simple_reciprocal_fermi_points": 12,
+    "count_argument": "seven alternating extrema and degree six"
+  },
+  "15": {
+    "input": {
+      "n": 6,
+      "mass": "1.973680639232964",
+      "mu": "-0.010869254066464",
+      "eta": "-0.011494011210144",
+      "kappaL": [
+        "-0.005326570938542",
+        "0"
+      ],
+      "kappaR": [
+        "0.037935138891028",
+        "0"
+      ],
+      "zeta": "0.242083004752504"
+    },
+    "dyadic_elementary_bits": 240,
+    "determinant_endpoint_signs": [
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1
+    ],
+    "min_abs_endpoint_det_lower": "1666056e-30",
+    "positive_mass_gap": true,
+    "detT_abs_lower": "129555e-31",
+    "max_determinant_enclosure_radius_upper": "274292e-81",
+    "harmonic_abs_ratio_to_F6_upper": [
+      "3638507e-4",
+      "1178461e-4",
+      "8350982e-7",
+      "5493912e-8",
+      "9017859e-11",
+      "4172656e-15"
+    ],
+    "sixth_harmonic_remainder_ratio_upper": "3006616e-4",
+    "sixth_harmonic_dominates": false,
+    "alternating": false,
+    "certified_simple_reciprocal_fermi_points": 0,
+    "count_argument": "constant Laurent coefficient dominates"
+  },
+  "16": {
+    "input": {
+      "n": 6,
+      "mass": "1.9736806392329644",
+      "mu": "-0.0108692540664642",
+      "eta": "-0.0114940112101442",
+      "kappaL": [
+        "-0.0053265709385423",
+        "0"
+      ],
+      "kappaR": [
+        "0.0379351388910279",
+        "0"
+      ],
+      "zeta": "0.2420830047525037"
+    },
+    "dyadic_elementary_bits": 240,
+    "determinant_endpoint_signs": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "min_abs_endpoint_det_lower": "1261491e-31",
+    "positive_mass_gap": true,
+    "detT_abs_lower": "1295554e-32",
+    "max_determinant_enclosure_radius_upper": "2742920e-82",
+    "harmonic_abs_ratio_to_F6_upper": [
+      "273500e-4",
+      "791503e-5",
+      "1058408e-7",
+      "275653e-8",
+      "631872e-11",
+      "613372e-16"
+    ],
+    "sixth_harmonic_remainder_ratio_upper": "216987e-4",
+    "sixth_harmonic_dominates": false,
+    "alternating": false,
+    "certified_simple_reciprocal_fermi_points": 0,
+    "count_argument": "constant Laurent coefficient dominates"
+  },
+  "17": {
+    "input": {
+      "n": 6,
+      "mass": "1.97368063923296435",
+      "mu": "-0.01086925406646422",
+      "eta": "-0.01149401121014419",
+      "kappaL": [
+        "-0.00532657093854229",
+        "0"
+      ],
+      "kappaR": [
+        "0.03793513889102786",
+        "0"
+      ],
+      "zeta": "0.24208300475250366"
+    },
+    "dyadic_elementary_bits": 240,
+    "determinant_endpoint_signs": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "min_abs_endpoint_det_lower": "459570e-31",
+    "positive_mass_gap": true,
+    "detT_abs_lower": "129555e-31",
+    "max_determinant_enclosure_radius_upper": "2337414e-82",
+    "harmonic_abs_ratio_to_F6_upper": [
+      "1410859e-5",
+      "4197667e-6",
+      "8368555e-8",
+      "705675e-9",
+      "1597061e-12",
+      "2046846e-17"
+    ],
+    "sixth_harmonic_remainder_ratio_upper": "1133636e-5",
+    "sixth_harmonic_dominates": false,
+    "alternating": false,
+    "certified_simple_reciprocal_fermi_points": 0,
+    "count_argument": "constant Laurent coefficient dominates"
+  },
+  "18": {
+    "input": {
+      "n": 6,
+      "mass": "1.973680639232964352",
+      "mu": "-0.010869254066464216",
+      "eta": "-0.011494011210144187",
+      "kappaL": [
+        "-0.005326570938542285",
+        "0"
+      ],
+      "kappaR": [
+        "0.037935138891027858",
+        "0"
+      ],
+      "zeta": "0.242083004752503663"
+    },
+    "dyadic_elementary_bits": 240,
+    "determinant_endpoint_signs": [
+      -1,
+      1,
+      -1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "min_abs_endpoint_det_lower": "701183e-32",
+    "positive_mass_gap": true,
+    "detT_abs_lower": "1295554e-32",
+    "max_determinant_enclosure_radius_upper": "2742920e-82",
+    "harmonic_abs_ratio_to_F6_upper": [
+      "1938975e-6",
+      "576520e-6",
+      "2591255e-8",
+      "920036e-10",
+      "961010e-13",
+      "2579136e-17"
+    ],
+    "sixth_harmonic_remainder_ratio_upper": "1572012e-6",
+    "sixth_harmonic_dominates": false,
+    "alternating": false,
+    "certified_simple_reciprocal_fermi_points": 6,
+    "count_argument": {
+      "range_exclusions": 23,
+      "monotone_exclusions": 70,
+      "simple_brackets": 3,
+      "max_subdivision_depth": 25
+    }
+  },
+  "19": {
+    "input": {
+      "n": 6,
+      "mass": "1.9736806392329643515",
+      "mu": "-0.0108692540664642156",
+      "eta": "-0.0114940112101441865",
+      "kappaL": [
+        "-0.0053265709385422851",
+        "0"
+      ],
+      "kappaR": [
+        "0.0379351388910278576",
+        "0"
+      ],
+      "zeta": "0.2420830047525036629"
+    },
+    "dyadic_elementary_bits": 240,
+    "determinant_endpoint_signs": [
+      -1,
+      1,
+      -1,
+      1,
+      -1,
+      1,
+      -1
+    ],
+    "min_abs_endpoint_det_lower": "2463676e-32",
+    "positive_mass_gap": true,
+    "detT_abs_lower": "1295554e-32",
+    "max_determinant_enclosure_radius_upper": "274292e-81",
+    "harmonic_abs_ratio_to_F6_upper": [
+      "642223e-7",
+      "1847310e-8",
+      "1413725e-9",
+      "1000663e-11",
+      "1442923e-14",
+      "1421444e-18"
+    ],
+    "sixth_harmonic_remainder_ratio_upper": "520080e-7",
+    "sixth_harmonic_dominates": true,
+    "alternating": true,
+    "certified_simple_reciprocal_fermi_points": 12,
+    "count_argument": "seven alternating extrema and degree six"
+  },
+  "20": {
+    "input": {
+      "n": 6,
+      "mass": "1.97368063923296435154",
+      "mu": "-0.01086925406646421555",
+      "eta": "-0.01149401121014418652",
+      "kappaL": [
+        "-0.00532657093854228514",
+        "0"
+      ],
+      "kappaR": [
+        "0.03793513889102785762",
+        "0"
+      ],
+      "zeta": "0.24208300475250366289"
+    },
+    "dyadic_elementary_bits": 240,
+    "determinant_endpoint_signs": [
+      -1,
+      1,
+      -1,
+      1,
+      -1,
+      1,
+      -1
+    ],
+    "min_abs_endpoint_det_lower": "258124e-31",
+    "positive_mass_gap": true,
+    "detT_abs_lower": "129555e-31",
+    "max_determinant_enclosure_radius_upper": "274292e-81",
+    "harmonic_abs_ratio_to_F6_upper": [
+      "503672e-8",
+      "1583200e-9",
+      "1672066e-10",
+      "1277565e-12",
+      "2138629e-15",
+      "1792327e-19"
+    ],
+    "sixth_harmonic_remainder_ratio_upper": "4270046e-9",
+    "sixth_harmonic_dominates": true,
+    "alternating": true,
+    "certified_simple_reciprocal_fermi_points": 12,
+    "count_argument": "seven alternating extrema and degree six"
+  },
+  "21": {
+    "input": {
+      "n": 6,
+      "mass": "1.973680639232964351545",
+      "mu": "-0.010869254066464215552",
+      "eta": "-0.011494011210144186522",
+      "kappaL": [
+        "-0.005326570938542285135",
+        "0"
+      ],
+      "kappaR": [
+        "0.037935138891027857618",
+        "0"
+      ],
+      "zeta": "0.242083004752503662893"
+    },
+    "dyadic_elementary_bits": 240,
+    "determinant_endpoint_signs": [
+      -1,
+      1,
+      -1,
+      1,
+      -1,
+      1,
+      -1
+    ],
+    "min_abs_endpoint_det_lower": "258975e-31",
+    "positive_mass_gap": true,
+    "detT_abs_lower": "1295554e-32",
+    "max_determinant_enclosure_radius_upper": "233742e-81",
+    "harmonic_abs_ratio_to_F6_upper": [
+      "698015e-9",
+      "198039e-9",
+      "297467e-12",
+      "675248e-13",
+      "150569e-15",
+      "325017e-20"
+    ],
+    "sixth_harmonic_remainder_ratio_upper": "547411e-9",
+    "sixth_harmonic_dominates": true,
+    "alternating": true,
+    "certified_simple_reciprocal_fermi_points": 12,
+    "count_argument": "seven alternating extrema and degree six"
+  },
+  "22": {
+    "input": {
+      "n": 6,
+      "mass": "1.9736806392329643515448",
+      "mu": "-0.0108692540664642155523",
+      "eta": "-0.0114940112101441865218",
+      "kappaL": [
+        "-0.0053265709385422851354",
+        "0"
+      ],
+      "kappaR": [
+        "0.0379351388910278576182",
+        "0"
+      ],
+      "zeta": "0.2420830047525036628929"
+    },
+    "dyadic_elementary_bits": 240,
+    "determinant_endpoint_signs": [
+      -1,
+      1,
+      -1,
+      1,
+      -1,
+      1,
+      -1
+    ],
+    "min_abs_endpoint_det_lower": "2590893e-32",
+    "positive_mass_gap": true,
+    "detT_abs_lower": "1295554e-32",
+    "max_determinant_enclosure_radius_upper": "250439e-81",
+    "harmonic_abs_ratio_to_F6_upper": [
+      "1117711e-10",
+      "326973e-10",
+      "225576e-11",
+      "1493087e-14",
+      "216082e-16",
+      "260213e-20"
+    ],
+    "sixth_harmonic_remainder_ratio_upper": "908535e-10",
+    "sixth_harmonic_dominates": true,
+    "alternating": true,
+    "certified_simple_reciprocal_fermi_points": 12,
+    "count_argument": "seven alternating extrema and degree six"
+  },
+  "23": {
+    "input": {
+      "n": 6,
+      "mass": "1.97368063923296435154476",
+      "mu": "-0.01086925406646421555232",
+      "eta": "-0.01149401121014418652183",
+      "kappaL": [
+        "-0.00532657093854228513535",
+        "0"
+      ],
+      "kappaR": [
+        "0.03793513889102785761822",
+        "0"
+      ],
+      "zeta": "0.24208300475250366289290"
+    },
+    "dyadic_elementary_bits": 240,
+    "determinant_endpoint_signs": [
+      -1,
+      1,
+      -1,
+      1,
+      -1,
+      1,
+      -1
+    ],
+    "min_abs_endpoint_det_lower": "2591096e-32",
+    "positive_mass_gap": true,
+    "detT_abs_lower": "1295554e-32",
+    "max_determinant_enclosure_radius_upper": "2742920e-82",
+    "harmonic_abs_ratio_to_F6_upper": [
+      "589199e-11",
+      "1614861e-12",
+      "914414e-13",
+      "723799e-15",
+      "820899e-18",
+      "1256531e-22"
+    ],
+    "sixth_harmonic_remainder_ratio_upper": "465303e-11",
+    "sixth_harmonic_dominates": true,
+    "alternating": true,
+    "certified_simple_reciprocal_fermi_points": 12,
+    "count_argument": "seven alternating extrema and degree six"
+  },
+  "24": {
+    "input": {
+      "n": 6,
+      "mass": "1.973680639232964351544760",
+      "mu": "-0.010869254066464215552318",
+      "eta": "-0.011494011210144186521833",
+      "kappaL": [
+        "-0.005326570938542285135353",
+        "0"
+      ],
+      "kappaR": [
+        "0.037935138891027857618219",
+        "0"
+      ],
+      "zeta": "0.242083004752503662892904"
+    },
+    "dyadic_elementary_bits": 240,
+    "determinant_endpoint_signs": [
+      -1,
+      1,
+      -1,
+      1,
+      -1,
+      1,
+      -1
+    ],
+    "min_abs_endpoint_det_lower": "2591108e-32",
+    "positive_mass_gap": true,
+    "detT_abs_lower": "1295554e-32",
+    "max_determinant_enclosure_radius_upper": "2742920e-82",
+    "harmonic_abs_ratio_to_F6_upper": [
+      "1011762e-13",
+      "2855812e-14",
+      "485261e-14",
+      "715412e-16",
+      "1263575e-19",
+      "864865e-23"
+    ],
+    "sixth_harmonic_remainder_ratio_upper": "8407048e-14",
+    "sixth_harmonic_dominates": true,
+    "alternating": true,
+    "certified_simple_reciprocal_fermi_points": 12,
+    "count_argument": "seven alternating extrema and degree six"
+  }
+}

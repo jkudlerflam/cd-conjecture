@@ -1,0 +1,22 @@
+{
+ "decimal_digits": 90,
+ "scan_file": "pilot.json",
+ "branches": [
+  {
+   "index": 2,
+   "error": "five-equation Newton iteration limit"
+  },
+  {
+   "index": 0,
+   "error": "five-equation Newton iteration limit"
+  },
+  {
+   "index": 1,
+   "error": "branch correction 0.632151768298854433645538425377863006188386804401387183385030762472641727197684923154169827 too large at mass 1.960"
+  },
+  {
+   "index": 3,
+   "error": "five-equation Newton iteration limit"
+  }
+ ]
+}

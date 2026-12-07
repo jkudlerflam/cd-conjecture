@@ -1,4 +1,4 @@
-"""Sufficient joint mass/weak-control box for the six-bit chiral member."""
+"""Sufficient joint mass/weak-control boxes for six-pair WR1 members."""
 import argparse
 from decimal import Decimal
 from fractions import Fraction as F
@@ -36,23 +36,53 @@ def secant_bound(n, center):
     return norm, step
 
 
-def stability(path, proof, guard_denominator=2048):
+def root_centers(certificate):
+    if "Fermi_points" in certificate:
+        assert certificate["Fermi_points"] == 12
+        return [(r["chart"], sum(map(F, r["bracket"]))/2) for r in certificate["roots"]]
+    assert certificate["fermi_points"] == 12 and certificate["cayley_axis"] == 0
+    return [("tan", F(str(arb(r["cayley_coordinate"]).mid().fmpq())))
+            for r in certificate["points_in_cayley_order"]]
+
+
+def spectral_upper(matrix):
+    n = matrix.nrows()
+    return max(sum(abs(m[i,j]) for j in range(n)).upper()
+               for m in (matrix, matrix.transpose()) for i in range(n))
+
+
+def trace_exclusion(m, t, err_t, err_m):
+    # A1=tr(T^-1 M) has |A1|<=14 if all fourteen roots are on the circle.
+    inv = t.inv()
+    inverse_norm = spectral_upper(inv)
+    neumann = inverse_norm*err_t
+    assert neumann < 1
+    delta = m.nrows()*inverse_norm*(err_m+neumann*spectral_upper(m))/(1-neumann)
+    trace_abs = abs((inv*m).trace().real)
+    assert trace_abs-delta > 14
+    return {"center_abs_Re_A1_lower": lower_decimal(trace_abs),
+            "max_A1_displacement_upper": upper_decimal(delta),
+            "minimum_abs_Re_A1_in_box": lower_decimal(trace_abs-delta),
+            "all_fourteen_unit_roots_excluded": True}
+
+
+def stability(path, proof, guard_denominator=None):
     ctx.prec = 768
     point = json.loads(path.read_text())
-    rational = json.loads(proof.read_text())
-    assert rational["physical_controls"] == point and rational["Fermi_points"] == 12
+    certificate = json.loads(proof.read_text())
+    assert certificate["physical_controls"] == point
     m, t = matrices(point)
     n = point["n"]
     guards, centers, gaps = [], [], []
+    if guard_denominator is None:
+        guard_denominator = {6: 2048, 7: 16384}[n]
     u = arb(1)/guard_denominator
     rotation = acb(1-u*u, 2*u)/(1+u*u)
     chord_radius = 2*u/(1+u*u).sqrt()
-    for i, root in enumerate(rational["roots"]):
-        lo, hi = map(F, root["bracket"])
-        q = scalar((lo+hi)/2)
-        abscissa = (1-q*q) if root["chart"] == "tan" else (q*q-1)
+    for i, (chart_name, midpoint) in enumerate(root_centers(certificate)):
+        q = scalar(midpoint)
+        abscissa = (1-q*q) if chart_name == "tan" else (q*q-1)
         center = acb(abscissa, 2*q)/(1+q*q)
-        assert scalar(hi-lo) < chord_radius
         centers.append(center)
         signs, record = [], []
         for z in (center*rotation.conjugate(), center*rotation):
@@ -66,8 +96,8 @@ def stability(path, proof, guard_denominator=2048):
             record.append({"determinant_sign": sign(det),
                            "smallest_abs_eigenvalue_lower": lower_decimal(gap)})
         assert signs[0]*signs[1] == -1
-        guards.append({"root": i, "cayley_midpoint": str((lo+hi)/2),
-                       "chart": root["chart"], "left_right": record})
+        guards.append({"root": i, "cayley_midpoint": str(midpoint),
+                       "chart": chart_name, "left_right": record})
     floor = min(gaps)
     weak_generators = clock_generators(n)
     fields = [weak_generators[i] for i in (0,1,4)]
@@ -84,6 +114,9 @@ def stability(path, proof, guard_denominator=2048):
     products = [x*y for x,y in combinations_with_replacement(centers, 2)]
     pair_gap = min(abs(x-y).lower() for x,y in combinations(products, 2)) - 4*chord_radius
     assert root_gap > 0 and pair_gap > 0
+    trace_proof = ({"degree_fourteen_trace_test": trace_exclusion(
+        m, t, mass_lipschitz*scalar(mass), weak_lipschitz*scalar(weak))}
+        if n == 7 else {})
     files = [Path(__file__).resolve(), HERE/"certify_point.py", HERE/"harmonic_box.py",
              HERE/"physical_wr1.py", PRIOR/"certify.py", proof, path]
     return {"scope": "Sufficient simultaneous box of independent variations in the normalized leading symbol.",
@@ -99,16 +132,16 @@ def stability(path, proof, guard_denominator=2048):
             "weak_norm_lipschitz_upper": upper_decimal(weak_lipschitz),
             "mass_norm_lipschitz_upper": upper_decimal(mass_lipschitz),
             "mass_secant_step": "0.0001", "joint_norm_budget_upper": upper_decimal(used),
-            "remaining_guard_gap_lower": lower_decimal(floor-used), "guards": guards}
+            "remaining_guard_gap_lower": lower_decimal(floor-used), **trace_proof, "guards": guards}
 
 
 if __name__ == "__main__":
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("input", type=Path)
-    p.add_argument("rational_certificate", type=Path)
+    p.add_argument("point_certificate", type=Path)
     p.add_argument("-o", "--output", type=Path)
     args = p.parse_args()
-    encoded = json.dumps(stability(args.input.resolve(), args.rational_certificate.resolve()), indent=2)+"\n"
+    encoded = json.dumps(stability(args.input.resolve(), args.point_certificate.resolve()), indent=2)+"\n"
     if args.output:
         args.output.write_text(encoded)
     else:

@@ -1,0 +1,159 @@
+{
+  "fixed_real_controls": {
+    "n": 7,
+    "mass": "1.88619",
+    "mu": "-0.3150136966",
+    "eta": "0.3703193093",
+    "Re_kappaL": "0.02748936598",
+    "Re_kappaR": "-0.2000937834"
+  },
+  "unrestricted_real_controls": [
+    "WR1",
+    "imaginary_LL",
+    "imaginary_RR"
+  ],
+  "arb_bits": 384,
+  "coefficient_dyadic_bits": 256,
+  "independent_direct_determinant_comparisons": 9,
+  "charts": {
+    "central": {
+      "excluded_leaves": 8596,
+      "max_depth": 28,
+      "covered_fraction": "1",
+      "leaves_by_harmonic": {
+        "5": 6472,
+        "4": 1586,
+        "2": 481,
+        "1": 51,
+        "0": 6
+      },
+      "smallest_leaf_ratio_display": 1.2112833916786485,
+      "sample_hard_leaf": {
+        "harmonic": 5,
+        "bounds": [
+          [
+            "-9/32",
+            "-1/4"
+          ],
+          [
+            "1/16",
+            "3/32"
+          ],
+          [
+            "-1/8",
+            "-3/32"
+          ]
+        ]
+      }
+    },
+    "positive_WR1": {
+      "excluded_leaves": 488,
+      "max_depth": 13,
+      "covered_fraction": "1",
+      "leaves_by_harmonic": {
+        "5": 488
+      },
+      "smallest_leaf_ratio_display": 92.92652056381996,
+      "sample_hard_leaf": {
+        "harmonic": 5,
+        "bounds": [
+          [
+            "9/16",
+            "5/8"
+          ],
+          [
+            "0",
+            "1/16"
+          ],
+          [
+            "-1/4",
+            "-1/8"
+          ]
+        ]
+      }
+    },
+    "negative_WR1": {
+      "excluded_leaves": 842,
+      "max_depth": 15,
+      "covered_fraction": "1",
+      "leaves_by_harmonic": {
+        "5": 829,
+        "2": 5,
+        "1": 8
+      },
+      "smallest_leaf_ratio_display": 21.177555540953914,
+      "sample_hard_leaf": {
+        "harmonic": 5,
+        "bounds": [
+          [
+            "7/16",
+            "1/2"
+          ],
+          [
+            "1/4",
+            "5/16"
+          ],
+          [
+            "-3/8",
+            "-1/4"
+          ]
+        ]
+      }
+    },
+    "imaginary_LL": {
+      "excluded_leaves": 171,
+      "max_depth": 11,
+      "covered_fraction": "1",
+      "leaves_by_harmonic": {
+        "5": 148,
+        "4": 23
+      },
+      "smallest_leaf_ratio_display": 431.1418770782552,
+      "sample_hard_leaf": {
+        "harmonic": 5,
+        "bounds": [
+          [
+            "0",
+            "1/8"
+          ],
+          [
+            "1/8",
+            "1/4"
+          ],
+          [
+            "-5/8",
+            "-1/2"
+          ]
+        ]
+      }
+    },
+    "imaginary_RR": {
+      "excluded_leaves": 563,
+      "max_depth": 13,
+      "covered_fraction": "1",
+      "leaves_by_harmonic": {
+        "5": 519,
+        "4": 44
+      },
+      "smallest_leaf_ratio_display": 34.21559404829765,
+      "sample_hard_leaf": {
+        "harmonic": 5,
+        "bounds": [
+          [
+            "7/16",
+            "1/2"
+          ],
+          [
+            "-3/8",
+            "-1/4"
+          ],
+          [
+            "1/2",
+            "5/8"
+          ]
+        ]
+      }
+    }
+  },
+  "elapsed_seconds": 1.437
+}

@@ -1,4 +1,4 @@
-# Six-bit WR1 inputs for the coordinator
+# Six leading pairs at six and seven bits
 
 **Seven-bit follow-up.** The bounded six-node fit gave six pairs
 again at a=1.99847671380051295. The chiral input uses only
@@ -44,3 +44,25 @@ The literal projection uses w_i on all occupations. For n=6 it has
 448 clock/word states projected onto 64 payload words. For n=7 the
 corresponding counts are 1,024 and 128. The mass is a physical
 parameter fixed with ring length. [Model and method](README.md)
+
+At seven bits the 12 roots and all 78 distinct pair products persist
+when the seven weak real quadratures move independently by at most
+2.3e−21 and the mass by at most 1.16e−20. The product chord stays
+above .00031584934. The real reciprocal problem fixing the six T₆
+nodes has a unique solution in a box of halfwidth 1e−22 in its six
+physical coordinates. The remaining cosine is 15718.40273525972015134
+within 3.1e−18. Both implementations enclose all 36 Jacobian entries.
+Varying this seventh cosine while holding the prescribed six fixed
+locally requires an independent response. Other node choices or
+branches remain open. [Seven-bit stability](audit/stability_seven.json) ·
+[Local rank proof](RANK.md)
+
+For the previous original six- and seven-bit five-pair witnesses, see
+the comparisons in the [model and coefficient costs](README.md).
+The finite WR1 selector examples keep g=1/10 and λ=1/1024 at all
+compatible ring sizes. The full real-quadrature spreads are 1.48e27
+and 9.21e26. In each new example setting ζ to zero at the same
+parameters removes all Fermi points. For a separate large-carrier-mass
+limit with nonvanishing normalized swaps we proved a four-root cap
+under u max|D_i|→0 at each fixed n. [Selector and deletion](physical_costs.json) ·
+[Large-mass scope](HIGH_MASS.md)

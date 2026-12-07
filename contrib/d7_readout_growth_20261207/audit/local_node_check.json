@@ -1,0 +1,44 @@
+{
+  "scope": "Six fixed reciprocal T6 nodes; n=7 and five real WR1 controls plus carrier mass.",
+  "precision_bits": 768,
+  "coordinate_order": [
+    "mass",
+    "mu",
+    "eta",
+    "Re kappaL",
+    "Re kappaR",
+    "zeta"
+  ],
+  "derivative_method": "tensor sine resolvent and its diagonal derivative; column determinant insertions",
+  "all_36_center_jacobian_entries_overlap": true,
+  "all_six_node_determinants_overlap": true,
+  "source_sha256": {
+    "d7_readout_growth_20261207/continuation/seven_reciprocal.json": "3e45df8883d74036200d5b0828439c68c03b0f5e8100e1b481b7589b9ef2ac6b",
+    "d7_readout_growth_20261207/audit/local_node_check.py": "a228fa9d2804f09e924a5e9b9bdd7dfbec50e170ebb34de77074af6786920787",
+    "d7_readout_growth_20261207/local_nodes.py": "3d8ece2e8133e0a2a1a68945c391c9c3604bd255fa7d396a694e16690f48fce8",
+    "d7_readout_growth_20261207/audit/physical_wr1.py": "39cf12a8484cd01f3e7b175e825169979505cf62e310d2893521e29bf8fb7603",
+    "d7_readout_growth_20261207/audit/harmonic_box.py": "46a962ec8c40dd07da6be3f5032b094025c799c884998dc203de478cadfa11ba",
+    "d7_readout_growth_20261207/audit/certify_point.py": "9b4cc361cd872f34a4c2246c95434c1ec7ff21dc35effa40077d1d4ac7da4693",
+    "d7_seven_bit_retuning_20261203/certificate/certify.py": "17f6ed5ef1d760d5d62a2d4afc3b37282d180ce6acb3de64692f09ae306e4fee"
+  },
+  "boxes": [
+    {
+      "radius": "1e-22",
+      "all_36_interval_derivative_enclosures_overlap": true,
+      "independent_whole_box_contraction_upper": "0.00052595454991433143757117",
+      "intersection_contraction_upper": "0.00052595455056803075447046",
+      "center_correction_upper": "8.4214601187505110469265E-44",
+      "seventh_cosine_at_the_unique_solution": "[15718.40 +/- 4.16e-3]",
+      "seventh_cosine_lower": "15718.401314712759169"
+    },
+    {
+      "radius": "1e-37",
+      "all_36_interval_derivative_enclosures_overlap": true,
+      "independent_whole_box_contraction_upper": "5.2595455261880656041531E-19",
+      "intersection_contraction_upper": "5.2595455314892108872383E-19",
+      "center_correction_upper": "8.4214601187505110469265E-44",
+      "seventh_cosine_at_the_unique_solution": "[15718.40273525972015134 +/- 3.68e-18]",
+      "seventh_cosine_lower": "15718.402735259720149"
+    }
+  ]
+}

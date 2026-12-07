@@ -1,7 +1,7 @@
 {
   "scope": "Sufficient simultaneous box of independent variations in the normalized leading symbol.",
   "source_sha256": {
-    "d7_readout_growth_20261207/audit/stability.py": "c05bbfe65055340b73899b6b8721260bd16c91be3764d53786864c9b4ff0ff51",
+    "d7_readout_growth_20261207/audit/stability.py": "c9949e6b16a6884dfb3e4ab6d25f83019b3483db5bb282dc1f189229d54c65e7",
     "d7_readout_growth_20261207/audit/certify_point.py": "9b4cc361cd872f34a4c2246c95434c1ec7ff21dc35effa40077d1d4ac7da4693",
     "d7_readout_growth_20261207/audit/harmonic_box.py": "46a962ec8c40dd07da6be3f5032b094025c799c884998dc203de478cadfa11ba",
     "d7_readout_growth_20261207/audit/physical_wr1.py": "39cf12a8484cd01f3e7b175e825169979505cf62e310d2893521e29bf8fb7603",

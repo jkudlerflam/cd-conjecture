@@ -1,0 +1,43 @@
+{
+  "precision_bits": 512,
+  "scope": "Five full sample leaves; the continuation verifier owns entire charts.",
+  "sources_sha256": {
+    "d7_readout_growth_20261207/continuation/exclude_seven.json": "c4a4b90b66cfa01fa87d58389cebbf4c275ff645f47c46b6ea5f8594070bebaf",
+    "d7_readout_growth_20261207/audit/seven_leaf_check.py": "6ac67868a0a3c46fe9cc50724a2914a6aa02e6df0c3e7e39d2f9fa828787e607",
+    "d7_readout_growth_20261207/audit/physical_wr1.py": "39cf12a8484cd01f3e7b175e825169979505cf62e310d2893521e29bf8fb7603",
+    "d7_readout_growth_20261207/audit/harmonic_box.py": "46a962ec8c40dd07da6be3f5032b094025c799c884998dc203de478cadfa11ba",
+    "d7_seven_bit_retuning_20261203/certificate/certify.py": "17f6ed5ef1d760d5d62a2d4afc3b37282d180ce6acb3de64692f09ae306e4fee"
+  },
+  "charts": {
+    "central": {
+      "full_sample_leaf_verified": true,
+      "direct_trace_cover_leaves": 41,
+      "maximum_additional_depth": 6,
+      "inequality_violation_ratio_lower": "2551.7565546700162195"
+    },
+    "positive_WR1": {
+      "full_sample_leaf_verified": true,
+      "direct_trace_cover_leaves": 34,
+      "maximum_additional_depth": 6,
+      "inequality_violation_ratio_lower": "7410.6210600353928364"
+    },
+    "negative_WR1": {
+      "full_sample_leaf_verified": true,
+      "direct_trace_cover_leaves": 23,
+      "maximum_additional_depth": 6,
+      "inequality_violation_ratio_lower": "3187.6008363570122109"
+    },
+    "imaginary_LL": {
+      "full_sample_leaf_verified": true,
+      "direct_trace_cover_leaves": 541,
+      "maximum_additional_depth": 12,
+      "inequality_violation_ratio_lower": "815.5453347716757714"
+    },
+    "imaginary_RR": {
+      "full_sample_leaf_verified": true,
+      "direct_trace_cover_leaves": 9,
+      "maximum_additional_depth": 4,
+      "inequality_violation_ratio_lower": "6684.9532390838963117"
+    }
+  }
+}

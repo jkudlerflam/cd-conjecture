@@ -1,0 +1,20 @@
+{
+  "source": "seven_reciprocal.json",
+  "bits": 768,
+  "physical_coordinate_order": [
+    "a",
+    "mu",
+    "eta",
+    "Re kL",
+    "Re kR",
+    "zeta"
+  ],
+  "independent_halfwidth": "1e-22",
+  "nodes": "cos((2j+1)pi/12), 0<=j<6",
+  "preconditioned_residual_upper": "8.4214601187505110469265E-44",
+  "contraction_infinity_norm_upper": "0.75846899770157436491814",
+  "unique_real_solution_in_box": true,
+  "full_rank_jacobian_throughout_box": true,
+  "seventh_cosine_at_solution": "[15718.40 +/- 3.48e-3]",
+  "seventh_cosine_lower": "15718.401994688547429"
+}

@@ -1,0 +1,529 @@
+{
+  "source": "reciprocal_first.json",
+  "arb_bits": 384,
+  "cosine_root_bits": 96,
+  "baseline": {
+    "cosine_roots": 6,
+    "simple_fermi_points": 12,
+    "left_movers": 6,
+    "right_movers": 6,
+    "empty_Bernstein_cells": 0,
+    "minimum_abs_cell_slope_lower_bound": "3.7872850453647703907E-18"
+  },
+  "readout_deletion": {
+    "cosine_roots": 0,
+    "simple_fermi_points": 0,
+    "left_movers": 0,
+    "right_movers": 0,
+    "empty_Bernstein_cells": 1,
+    "minimum_abs_cell_slope_lower_bound": null
+  },
+  "readout_necessary": {
+    "trace_WR1": "[3612777.865949022140819 +/- 3.92e-16]",
+    "trace_at_zero_WR1": "[-874592.1212922771680569 +/- 2.79e-17]",
+    "center": "[0.24208300475250366289290397549976153856 +/- 3.79e-39]",
+    "necessary_absolute_halfwidth": "[3.321543821750519214792e-6 +/- 4.93e-28]",
+    "arbitrary_imaginary_swaps": true
+  },
+  "continuous_sufficient_guard": {
+    "mass_fixed": "1.9736806392329643515447601834377580562344773602327107497",
+    "signs_at_0_through_pi": [
+      -1,
+      1,
+      -1,
+      1,
+      -1,
+      1,
+      -1
+    ],
+    "WR1_only_sufficient_absolute_halfwidth": "2.6346581232494876404E-18",
+    "seven_weak_real_coordinates_sufficient_common_absolute_halfwidth": "1.0556442993716879313E-19",
+    "displacement_norm_per_unit_coordinate_sup": "[4.31326208180123478 +/- 4.05e-18]",
+    "covers_all_twelve_simple_unit_roots": true
+  },
+  "rounding_controls": [
+    "mass",
+    "mu",
+    "eta",
+    "Re(kappaL)",
+    "Re(kappaR)",
+    "zeta"
+  ],
+  "rounded": [
+    {
+      "places": 10,
+      "source": [
+        "1.9736806392",
+        "-0.0108692541",
+        "-0.0114940112",
+        "-0.0053265709",
+        "0.0379351389",
+        "0.2420830048"
+      ],
+      "cosine_roots": 0,
+      "simple_fermi_points": 0,
+      "left_movers": 0,
+      "right_movers": 0,
+      "empty_Bernstein_cells": 1,
+      "minimum_abs_cell_slope_lower_bound": null
+    },
+    {
+      "places": 11,
+      "source": [
+        "1.97368063923",
+        "-0.01086925407",
+        "-0.01149401121",
+        "-0.00532657094",
+        "0.03793513889",
+        "0.24208300475"
+      ],
+      "cosine_roots": 0,
+      "simple_fermi_points": 0,
+      "left_movers": 0,
+      "right_movers": 0,
+      "empty_Bernstein_cells": 1,
+      "minimum_abs_cell_slope_lower_bound": null
+    },
+    {
+      "places": 12,
+      "source": [
+        "1.973680639233",
+        "-0.010869254066",
+        "-0.011494011210",
+        "-0.005326570939",
+        "0.037935138891",
+        "0.242083004753"
+      ],
+      "cosine_roots": 0,
+      "simple_fermi_points": 0,
+      "left_movers": 0,
+      "right_movers": 0,
+      "empty_Bernstein_cells": 1,
+      "minimum_abs_cell_slope_lower_bound": null
+    },
+    {
+      "places": 13,
+      "source": [
+        "1.9736806392330",
+        "-0.0108692540665",
+        "-0.0114940112101",
+        "-0.0053265709385",
+        "0.0379351388910",
+        "0.2420830047525"
+      ],
+      "cosine_roots": 0,
+      "simple_fermi_points": 0,
+      "left_movers": 0,
+      "right_movers": 0,
+      "empty_Bernstein_cells": 1,
+      "minimum_abs_cell_slope_lower_bound": null
+    },
+    {
+      "places": 14,
+      "source": [
+        "1.97368063923296",
+        "-0.01086925406646",
+        "-0.01149401121014",
+        "-0.00532657093854",
+        "0.03793513889103",
+        "0.24208300475250"
+      ],
+      "cosine_roots": 0,
+      "simple_fermi_points": 0,
+      "left_movers": 0,
+      "right_movers": 0,
+      "empty_Bernstein_cells": 1,
+      "minimum_abs_cell_slope_lower_bound": null
+    },
+    {
+      "places": 15,
+      "source": [
+        "1.973680639232964",
+        "-0.010869254066464",
+        "-0.011494011210144",
+        "-0.005326570938542",
+        "0.037935138891028",
+        "0.242083004752504"
+      ],
+      "cosine_roots": 0,
+      "simple_fermi_points": 0,
+      "left_movers": 0,
+      "right_movers": 0,
+      "empty_Bernstein_cells": 1,
+      "minimum_abs_cell_slope_lower_bound": null
+    },
+    {
+      "places": 16,
+      "source": [
+        "1.9736806392329644",
+        "-0.0108692540664642",
+        "-0.0114940112101442",
+        "-0.0053265709385423",
+        "0.0379351388910279",
+        "0.2420830047525037"
+      ],
+      "cosine_roots": 0,
+      "simple_fermi_points": 0,
+      "left_movers": 0,
+      "right_movers": 0,
+      "empty_Bernstein_cells": 2,
+      "minimum_abs_cell_slope_lower_bound": null
+    },
+    {
+      "places": 17,
+      "source": [
+        "1.97368063923296435",
+        "-0.01086925406646422",
+        "-0.01149401121014419",
+        "-0.00532657093854229",
+        "0.03793513889102786",
+        "0.24208300475250366"
+      ],
+      "cosine_roots": 0,
+      "simple_fermi_points": 0,
+      "left_movers": 0,
+      "right_movers": 0,
+      "empty_Bernstein_cells": 2,
+      "minimum_abs_cell_slope_lower_bound": null
+    },
+    {
+      "places": 18,
+      "source": [
+        "1.973680639232964352",
+        "-0.010869254066464216",
+        "-0.011494011210144187",
+        "-0.005326570938542285",
+        "0.037935138891027858",
+        "0.242083004752503663"
+      ],
+      "cosine_roots": 3,
+      "simple_fermi_points": 6,
+      "left_movers": 3,
+      "right_movers": 3,
+      "empty_Bernstein_cells": 2,
+      "minimum_abs_cell_slope_lower_bound": "5.5829327071651676968E-18"
+    },
+    {
+      "places": 19,
+      "source": [
+        "1.9736806392329643515",
+        "-0.0108692540664642156",
+        "-0.0114940112101441865",
+        "-0.0053265709385422851",
+        "0.0379351388910278576",
+        "0.2420830047525036629"
+      ],
+      "cosine_roots": 6,
+      "simple_fermi_points": 12,
+      "left_movers": 6,
+      "right_movers": 6,
+      "empty_Bernstein_cells": 0,
+      "minimum_abs_cell_slope_lower_bound": "3.7781871049974101816E-18"
+    },
+    {
+      "places": 20,
+      "source": [
+        "1.97368063923296435154",
+        "-0.01086925406646421555",
+        "-0.01149401121014418652",
+        "-0.00532657093854228514",
+        "0.03793513889102785762",
+        "0.24208300475250366289"
+      ],
+      "cosine_roots": 6,
+      "simple_fermi_points": 12,
+      "left_movers": 6,
+      "right_movers": 6,
+      "empty_Bernstein_cells": 0,
+      "minimum_abs_cell_slope_lower_bound": "3.7876169547425292542E-18"
+    },
+    {
+      "places": 21,
+      "source": [
+        "1.973680639232964351545",
+        "-0.010869254066464215552",
+        "-0.011494011210144186522",
+        "-0.005326570938542285135",
+        "0.037935138891027857618",
+        "0.242083004752503662893"
+      ],
+      "cosine_roots": 6,
+      "simple_fermi_points": 12,
+      "left_movers": 6,
+      "right_movers": 6,
+      "empty_Bernstein_cells": 0,
+      "minimum_abs_cell_slope_lower_bound": "3.7873453829343886451E-18"
+    },
+    {
+      "places": 22,
+      "source": [
+        "1.9736806392329643515448",
+        "-0.0108692540664642155523",
+        "-0.0114940112101441865218",
+        "-0.0053265709385422851354",
+        "0.0379351388910278576182",
+        "0.2420830047525036628929"
+      ],
+      "cosine_roots": 6,
+      "simple_fermi_points": 12,
+      "left_movers": 6,
+      "right_movers": 6,
+      "empty_Bernstein_cells": 0,
+      "minimum_abs_cell_slope_lower_bound": "3.7872934674103969081E-18"
+    },
+    {
+      "places": 23,
+      "source": [
+        "1.97368063923296435154476",
+        "-0.01086925406646421555232",
+        "-0.01149401121014418652183",
+        "-0.00532657093854228513535",
+        "0.03793513889102785761822",
+        "0.24208300475250366289290"
+      ],
+      "cosine_roots": 6,
+      "simple_fermi_points": 12,
+      "left_movers": 6,
+      "right_movers": 6,
+      "empty_Bernstein_cells": 0,
+      "minimum_abs_cell_slope_lower_bound": "3.7872846054415403338E-18"
+    }
+  ],
+  "readout_only": [
+    {
+      "delta": "-1E-22",
+      "cosine_roots": 6,
+      "simple_fermi_points": 12,
+      "left_movers": 6,
+      "right_movers": 6,
+      "empty_Bernstein_cells": 0,
+      "minimum_abs_cell_slope_lower_bound": "3.7872825421897147756E-18"
+    },
+    {
+      "delta": "1E-22",
+      "cosine_roots": 6,
+      "simple_fermi_points": 12,
+      "left_movers": 6,
+      "right_movers": 6,
+      "empty_Bernstein_cells": 0,
+      "minimum_abs_cell_slope_lower_bound": "3.7872875464660211183E-18"
+    },
+    {
+      "delta": "-1E-21",
+      "cosine_roots": 6,
+      "simple_fermi_points": 12,
+      "left_movers": 6,
+      "right_movers": 6,
+      "empty_Bernstein_cells": 0,
+      "minimum_abs_cell_slope_lower_bound": "3.7872599202925328221E-18"
+    },
+    {
+      "delta": "1E-21",
+      "cosine_roots": 6,
+      "simple_fermi_points": 12,
+      "left_movers": 6,
+      "right_movers": 6,
+      "empty_Bernstein_cells": 0,
+      "minimum_abs_cell_slope_lower_bound": "3.7873099630565163637E-18"
+    },
+    {
+      "delta": "-1E-20",
+      "cosine_roots": 6,
+      "simple_fermi_points": 12,
+      "left_movers": 6,
+      "right_movers": 6,
+      "empty_Bernstein_cells": 0,
+      "minimum_abs_cell_slope_lower_bound": "3.7870244620459666095E-18"
+    },
+    {
+      "delta": "1E-20",
+      "cosine_roots": 6,
+      "simple_fermi_points": 12,
+      "left_movers": 6,
+      "right_movers": 6,
+      "empty_Bernstein_cells": 0,
+      "minimum_abs_cell_slope_lower_bound": "3.7875248906059202411E-18"
+    },
+    {
+      "delta": "-1E-19",
+      "cosine_roots": 6,
+      "simple_fermi_points": 12,
+      "left_movers": 6,
+      "right_movers": 6,
+      "empty_Bernstein_cells": 0,
+      "minimum_abs_cell_slope_lower_bound": "3.7837453959096622996E-18"
+    },
+    {
+      "delta": "1E-19",
+      "cosine_roots": 6,
+      "simple_fermi_points": 12,
+      "left_movers": 6,
+      "right_movers": 6,
+      "empty_Bernstein_cells": 0,
+      "minimum_abs_cell_slope_lower_bound": "3.7887506020319452397E-18"
+    },
+    {
+      "delta": "-1E-18",
+      "cosine_roots": 6,
+      "simple_fermi_points": 12,
+      "left_movers": 6,
+      "right_movers": 6,
+      "empty_Bernstein_cells": 0,
+      "minimum_abs_cell_slope_lower_bound": "3.6566069397080055865E-18"
+    },
+    {
+      "delta": "1E-18",
+      "cosine_roots": 6,
+      "simple_fermi_points": 12,
+      "left_movers": 6,
+      "right_movers": 6,
+      "empty_Bernstein_cells": 0,
+      "minimum_abs_cell_slope_lower_bound": "3.7076219859189660619E-18"
+    },
+    {
+      "delta": "-1E-17",
+      "cosine_roots": 1,
+      "simple_fermi_points": 2,
+      "left_movers": 1,
+      "right_movers": 1,
+      "empty_Bernstein_cells": 3,
+      "minimum_abs_cell_slope_lower_bound": "1.1608417735653783119E-17"
+    },
+    {
+      "delta": "1E-17",
+      "cosine_roots": 2,
+      "simple_fermi_points": 4,
+      "left_movers": 2,
+      "right_movers": 2,
+      "empty_Bernstein_cells": 4,
+      "minimum_abs_cell_slope_lower_bound": "7.427118824188448151E-18"
+    },
+    {
+      "delta": "-1E-16",
+      "cosine_roots": 0,
+      "simple_fermi_points": 0,
+      "left_movers": 0,
+      "right_movers": 0,
+      "empty_Bernstein_cells": 2,
+      "minimum_abs_cell_slope_lower_bound": null
+    },
+    {
+      "delta": "1E-16",
+      "cosine_roots": 0,
+      "simple_fermi_points": 0,
+      "left_movers": 0,
+      "right_movers": 0,
+      "empty_Bernstein_cells": 2,
+      "minimum_abs_cell_slope_lower_bound": null
+    },
+    {
+      "delta": "-1E-15",
+      "cosine_roots": 0,
+      "simple_fermi_points": 0,
+      "left_movers": 0,
+      "right_movers": 0,
+      "empty_Bernstein_cells": 1,
+      "minimum_abs_cell_slope_lower_bound": null
+    },
+    {
+      "delta": "1E-15",
+      "cosine_roots": 0,
+      "simple_fermi_points": 0,
+      "left_movers": 0,
+      "right_movers": 0,
+      "empty_Bernstein_cells": 1,
+      "minimum_abs_cell_slope_lower_bound": null
+    },
+    {
+      "delta": "-1E-14",
+      "cosine_roots": 0,
+      "simple_fermi_points": 0,
+      "left_movers": 0,
+      "right_movers": 0,
+      "empty_Bernstein_cells": 1,
+      "minimum_abs_cell_slope_lower_bound": null
+    },
+    {
+      "delta": "1E-14",
+      "cosine_roots": 0,
+      "simple_fermi_points": 0,
+      "left_movers": 0,
+      "right_movers": 0,
+      "empty_Bernstein_cells": 1,
+      "minimum_abs_cell_slope_lower_bound": null
+    },
+    {
+      "delta": "-1E-13",
+      "cosine_roots": 0,
+      "simple_fermi_points": 0,
+      "left_movers": 0,
+      "right_movers": 0,
+      "empty_Bernstein_cells": 1,
+      "minimum_abs_cell_slope_lower_bound": null
+    },
+    {
+      "delta": "1E-13",
+      "cosine_roots": 0,
+      "simple_fermi_points": 0,
+      "left_movers": 0,
+      "right_movers": 0,
+      "empty_Bernstein_cells": 1,
+      "minimum_abs_cell_slope_lower_bound": null
+    },
+    {
+      "delta": "-1E-12",
+      "cosine_roots": 0,
+      "simple_fermi_points": 0,
+      "left_movers": 0,
+      "right_movers": 0,
+      "empty_Bernstein_cells": 1,
+      "minimum_abs_cell_slope_lower_bound": null
+    },
+    {
+      "delta": "1E-12",
+      "cosine_roots": 0,
+      "simple_fermi_points": 0,
+      "left_movers": 0,
+      "right_movers": 0,
+      "empty_Bernstein_cells": 1,
+      "minimum_abs_cell_slope_lower_bound": null
+    },
+    {
+      "delta": "-1E-11",
+      "cosine_roots": 0,
+      "simple_fermi_points": 0,
+      "left_movers": 0,
+      "right_movers": 0,
+      "empty_Bernstein_cells": 1,
+      "minimum_abs_cell_slope_lower_bound": null
+    },
+    {
+      "delta": "1E-11",
+      "cosine_roots": 0,
+      "simple_fermi_points": 0,
+      "left_movers": 0,
+      "right_movers": 0,
+      "empty_Bernstein_cells": 1,
+      "minimum_abs_cell_slope_lower_bound": null
+    },
+    {
+      "delta": "-1E-10",
+      "cosine_roots": 0,
+      "simple_fermi_points": 0,
+      "left_movers": 0,
+      "right_movers": 0,
+      "empty_Bernstein_cells": 1,
+      "minimum_abs_cell_slope_lower_bound": null
+    },
+    {
+      "delta": "1E-10",
+      "cosine_roots": 0,
+      "simple_fermi_points": 0,
+      "left_movers": 0,
+      "right_movers": 0,
+      "empty_Bernstein_cells": 1,
+      "minimum_abs_cell_slope_lower_bound": null
+    }
+  ],
+  "elapsed_seconds": 0.774
+}
