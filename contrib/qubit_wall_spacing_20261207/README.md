@@ -4,6 +4,16 @@
 
 ![Cell words and their movable wall positions alongside the crossing of the two energy densities](wall_spacing.png)
 
+Two further qubit examples answer different versions of the question.
+
+| Change in primitive period | Virasoro $c$ per vacuum | What changes | Longest term |
+| --- | --- | --- | --- |
+| 3 → 4 | 1 → 2 | The falling wall gains a third possible position. | 10 consecutive qubits |
+| 3 → 6 | 1/2 → 1 | One critical Ising chain becomes two independent Ising chains. | 14 consecutive qubits |
+| 1 → 7 | 1 → 2 | A translation-invariant hard-rod liquid gives way to a cell with two independently mobile occupations. | 16 consecutive qubits |
+
+The Ising example doubles the residual period and its single-vacuum entropy slope. The seven-site example starts with unbroken one-site translation. All three examples have finite microscopic range and explicitly engineered cell-dependent interactions. [Ising period doubling and entropy plot](DOUBLING.md) · [Ordering from an unbroken liquid](FROM_UNBROKEN.md)
+
 ## The microscopic Hamiltonian
 
 Write the two physical states as 0 and 1. Let $D_j=|01\rangle\langle01|_{j,j+1}$ mark a rising domain wall. Between a marker at $j$ and the next marker at $j+p$, the physical word on $[j,j+p)$ must be
@@ -82,6 +92,12 @@ The lower bound cuts one bond of minimum eigenvalue $-2J$ and uses the open-run 
 | Uniform losing spacing, lower bound $[84\Delta e+s_{\rm loser}-2J]/J$ | 1.71545 | 2.45121 |
 
 For the second row, $3n_3+4n_4=L$ forces at least twelve physical sites of the losing type, and two open runs give both surface terms. In the third row each inactive cell costs at least $\lambda-2e_*$ above its share of the winning density. Entirely inactive sectors have nonnegative energy at both fields. The bounds leave a positive cost to changing the marker pattern, alongside gapless excitations *inside* it.
+
+## Arbitrarily many modes if the microscopic range can grow
+
+**[Proved sector selection, read continuum identification]** For any integer $p\ge3$, retain only spacing $p$ in the exchange Hamiltonian and set $\lambda=0$. The model now has just the common energy scale $J$. There are $p-1$ possible wall positions in a cell, and the fundamental $SU(p-1)_1$ chain in a single vacuum has Virasoro $c=p-2$. This extends the geometric mechanism to an unbounded sequence at physical $d=2$. The exchange uses $\binom{p-1}{2}$ word vectors in the displayed basis and spans $2p+2$ consecutive qubits. Both its support and its number of word vectors grow with $p$. [Continuum identification](https://arxiv.org/pdf/1802.05482#page=15)
+
+To prove selection, take $p\mid L$ with $L\ge2p+2$, set $q=p-1$ and write $m=L/p$. In any mixed pattern with some active cells, the total length of the inactive cells is a positive multiple of $p$. Thus there are at most $m-1$ active cells, split into at least one open run. The maximally mixed product state gives $\epsilon_q\le-s_q<0$, so the open-run bound puts its energy at least $(m-1)\epsilon_q+s_q$. The uniform periodic energy is at most $(m-1)\epsilon_q$ by the trial-state bound above. Entirely inactive strings cost zero. This proves a positive lower bound on the cost of changing the pattern even as $L$ grows at fixed $p$. When $q\mid m$, each of the $p$ origins has one singlet ground state. For example, the sector enumeration at $p=5,L=20$ gives five ground states with energy $-8J$, and the nearest competing pattern is $4J$ higher. These models illustrate the role of the microscopic interaction range in the nearest-neighbour conjecture.
 
 ## The strictly nearest-neighbour constraint
 

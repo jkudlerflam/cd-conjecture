@@ -6,6 +6,10 @@ Announcements of each research round, newest first. They were moved here from th
 
 A uniform finite-range qubit Hamiltonian selects a three-site cell with two positions for an internal wall, or a four-site cell with three positions. Exchanging those positions gives the fundamental $SU(2)$ and $SU(3)$ chains, with $c=1$ and $c=2$ in each pure vacuum. The longest microscopic term spans ten sites. A comparison with every other wall pattern establishes the change of ground sector. The strictly nearest-neighbour qubit question remains open. [Hamiltonian, proof and figure](contrib/qubit_wall_spacing_20261207/README.md) · REPORT §9.235
 
+In a second construction the cell doubles from three qubits to six and carries two independent critical Ising chains. The interval entropy gives $c=1/2$ and $c=1$ in the respective pure vacua. A third example starts from an unbroken $c=1$ liquid and selects a seven-site cell with $c=2$ in each of seven vacua. Their longest terms occupy 14 and 16 consecutive qubits. [Ising doubling and entropy figure](contrib/qubit_wall_spacing_20261207/DOUBLING.md) · [Ordering from an unbroken liquid](contrib/qubit_wall_spacing_20261207/FROM_UNBROKEN.md)
+
+Retaining just one exchange spacing gives a family at $d=2$ with primitive period $p$ and $c=p-2$. The interaction spans $2p+2$ consecutive qubits and grows with the period. [Proof for every period](contrib/qubit_wall_spacing_20261207/README.md#arbitrarily-many-modes-if-the-microscopic-range-can-grow)
+
 ## 2026-12-07 — Translation symmetry breaking and central charge
 
 The collaborator guide derives the entropy of a superposition of translated frozen cells. With nine data sites per cell, ten distinguishable cell origins add $\log 10$ to the mean sector entropy for equal weights. A stable nine-mode liquid would give $c=9$ within each translated sector. The guide also collects the finite-ring vacuum checks for the qubit candidate at hopping phase 1.53 and the search for a period-two qubit liquid with $c=1$. [Guide and reproduction commands](contrib/translation_breaking_and_c_20261207/README.md)

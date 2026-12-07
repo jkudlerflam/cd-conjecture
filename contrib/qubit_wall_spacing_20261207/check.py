@@ -27,7 +27,7 @@ def unrotate(word, start):
 
 
 def physical_matrix(length):
-    """Assemble the literal rank-one Pauli-basis blocks at every position."""
+    """Assemble the rank-one word projectors in the physical computational basis."""
     windows = {}
     for spacing in (3, 4):
         words = [cell(spacing, u) for u in range(1, spacing)]
@@ -157,10 +157,10 @@ def exchange_minimum(spacing, cells, periodic):
     return float(levels[0]), int(np.count_nonzero(levels < levels[0] + TOL))
 
 
-def sector_minimum(gaps):
+def sector_minimum(gaps, active_spacings):
     if len(set(gaps)) == 1:
         p = gaps[0]
-        if p in (3, 4):
+        if p in active_spacings:
             return exchange_minimum(p, len(gaps), True)
         return 0, (p - 1) ** len(gaps)
 
@@ -172,7 +172,7 @@ def sector_minimum(gaps):
         if end < len(line) and line[end] == line[first]:
             continue
         p, cells = line[first], end - first
-        if p in (3, 4):
+        if p in active_spacings:
             e, m = exchange_minimum(p, cells, False)
         else:
             e, m = 0, (p - 1) ** cells
@@ -181,7 +181,7 @@ def sector_minimum(gaps):
     return energy, multiplicity
 
 
-def all_sectors(length):
+def all_sectors(length, active_spacings=(3, 4)):
     """Count every wall pattern, including both words without a wall."""
     records = [((), 0, 2)]
     dimension = 2
@@ -194,7 +194,7 @@ def all_sectors(length):
         translations, remainder = divmod(length * len(orbit), len(gaps))
         assert remainder == 0
         dimension += translations * prod(p - 1 for p in gaps)
-        e, m = sector_minimum(gaps)
+        e, m = sector_minimum(gaps, active_spacings)
         records.append((gaps, e, translations * m))
     assert dimension == 2**length
     return records
@@ -242,6 +242,15 @@ def main():
             print(f"  lambda/J={field:+d} E0/J={e:.9f}, "
                   f"ground multiplicities={dict(multiplicities)}, "
                   f"next wall-orbit gap={sector_gap:.9f}{physical_gap}")
+
+    # Four wall positions in the one-spacing family. The four-cell singlet
+    # is fully antisymmetric and gains -2J on each of its four bonds.
+    records = all_sectors(20, active_spacings=(5,))
+    energy, multiplicities, sector_gap = ground_info(records, 0)
+    assert abs(energy + 8) < TOL and multiplicities == {"p=5": 5}
+    assert abs(sector_gap - 4) < TOL
+    print(f"L=20 single spacing 5: {len(records)} wall orbits, E0/J={energy:.9f}, "
+          f"five translated singlets, next wall-orbit gap={sector_gap:.9f}")
 
 
 if __name__ == "__main__":
