@@ -1,0 +1,12 @@
+{
+  "files": [
+    "contrib/qubit_strict_doubling_20261207/odd_rings.py",
+    "contrib/d2_central_charge_20261110/spectrum.py"
+  ],
+  "command": [
+    "python", "-B", "-m", "contrib.qubit_strict_doubling_20261207.odd_rings",
+    "../results/rings_19_22.json", "19", "20", "21", "22", "--workers", "4"
+  ],
+  "seed": "1207000 + 100*L + 30*parity + momentum for each sparse block",
+  "resources": {"cpus-per-task": 4, "mem": "8G", "time": "00:35:00"}
+}
