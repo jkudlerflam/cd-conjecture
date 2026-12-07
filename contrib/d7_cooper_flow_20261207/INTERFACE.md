@@ -1,5 +1,7 @@
 # Reciprocal five-pocket seed
 
+**Certified one-loop outcome.** At the all-real seed with four weak coefficients of spread 18.2713, pair transfer 2↔4 is marginally relevant in the leading continuum theory. For s=10¹¹g² log(E_lin/E), the pole satisfies 0.6201768517494201 < s★ < 0.620176857601763. An independently audited invariant region proves every other transfer divided by P₂₄ tends to zero. The first large operator acts on θ₂−θ₄ and leaves the total charge phase out. A value for the microscopic central charge remains open. IAS Slurm 17873215 completed in 15 s, exit 0:0. [Proof](flow/ESCAPE.md) · [Summary and limitations](README.md) · [Fetched run](RUNS.md).
+
 [The initial table](initial_vertices.json) gives all momenta, signed chirality, cell speeds, antisymmetrized forward and pair matrices, and their velocity-normalized forms. Pocket labels 1 through 5 follow increasing positive momentum. The right movers are at (−k₁,+k₂,−k₃,+k₄,−k₅). Their left partners carry the opposite momenta. In units of τ per cell wave number the speeds in that order are (2.043228, 2.014468, 1.906987, 1.868819, 1.808770) × 10⁻¹⁶. The original-site velocities carry an additional factor seven.
 
 Use τ=λ²g²[(2−√2)/16]² in unit-walk energy. The matrix below gives the coefficient of ρ_Ri ρ_Lj in units of 10⁻⁵g²τ per cell. It includes exchange. In a ring of M cells the momentum-space two-body matrix element has the additional factor 1/M.

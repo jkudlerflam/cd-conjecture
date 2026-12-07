@@ -182,14 +182,56 @@ before the mathematical pole. \(E_0\) is the ultraviolet cutoff of
 the linearized patches. Matching this scale to a microscopic gap
 requires additional control.
 
-The observed limiting direction has \(P_{24}>0\). Put
-\(r=\rho_{24}=0.9985932643\), \(a=[2(1+r)]^{-1/2}=0.5001759348\),
+### Certified limiting direction of the one-loop equations
+
+The separate interval solver in units \(s/10=10^{11}g^2\ell\) reproduces
+byte for byte on rerun. At \(s/10=79/128\), put \(P=P_{24}>0\) and
+\((A,B,C)=(-F_{22},-F_{44},F_{24})/P\). The interval enclosure puts
+these three ratios strictly inside \([0.45,0.55]\), all other pair
+ratios below 0.033982 in absolute value, and all other forward or
+diagonal ratios below 0.009781. The independent 45-entry numerical
+tensor also lies in every corresponding certified interval.
+[Cone entry and rational wall checks](cone_audit.json) ·
+[Verified trajectory](../flow/escape.json)
+
+I independently verified forward invariance with bounds \(M=0.05\)
+on the other pair ratios and \(H=0.025\) on the other density ratios.
+Write \(r=P'/P^2=A+B+2C-\sum_{j\ne2,4}(P_{2j}/P)(P_{j4}/P)\) and
+\(d\tau=P\,ds\). Throughout this cone,
+\(717/400\le r\le883/400\). At the lower and upper \(A,B\) walls,
+their derivatives in \(\tau\) are respectively at least \(413/8000\)
+and at most \(-267/8000\). The corresponding bounds for \(C\) are
+\(693/8000\) and \(-767/8000\). The other density walls have strictly
+inward derivatives since their source is at most \(4M^2<rH\).
+
+Let \(m(\tau)\) be the maximum absolute spectator pair ratio. An edge
+sharing a single dominant endpoint has one triangle source involving
+\(P_{24}/P=1\) and two bounded by \(M m\). Its upper Dini derivative
+at a maximizing edge is at most \((0.55+3H+1+2M-r)m\le-27m/400\).
+An edge with two spectator endpoints receives three triangle terms
+bounded by \(Mm\), giving \((4H+3M-r)m\le-617m/400\).
+Hence \(m\to0\) and \(m\le m_0(P/P_0)^{-27/883}\). The positive lower
+and upper bounds on \(r\) force a finite pole in \(s\) and
+\(\tau\to\infty\). All spectator densities then decay in ratio as their
+forcing tends to zero and their damping is at least \(717/400\).
+
+The ratio equations imply \((A-B)'=-r(A-B)+o(1)\) and
+\((C-\rho_{24}A)'=-r(C-\rho_{24}A)+o(1)\) in \(\tau\).
+Both differences tend to zero. Thus
+\(A'=1-2(1+\rho_{24})A^2+o(1)\). Trapping \(A\) on each side of the
+unique positive equilibrium proves convergence to the isolated
+two-channel direction. This is an analytic asymptotic statement about
+the interval-initialized one-loop equations.
+[Independent rational bounds](cone_audit.py)
+
+Put
+\(\rho=\rho_{24}=0.9985932643\), \(a=[2(1+\rho)]^{-1/2}=0.5001759348\),
 and \(\delta=s_\star-s\). The isolated 2,4 equations have the
 singular solution
 
 \[
  P_{24}=a/\delta,\quad F_{22}=F_{44}=-a^2/\delta,\quad
- F_{24}=ra^2/\delta .
+ F_{24}=\rho a^2/\delta .
 \]
 
 The tensor flow's last sampled \(F/P_{24}\) agrees with this direction
@@ -234,6 +276,7 @@ No IAS job was submitted by the auditor. From the repository root run
 ```sh
 dir=contrib/d7_cooper_flow_20261207
 python3 "$dir/auditor/current_audit.py" --compare "$dir/vertices/forward.json" --output /tmp/d7-current-audit.json
+python3 "$dir/auditor/cone_audit.py" --output /tmp/d7-cone-audit.json
 ```
 
 The optional comparison runs after the independent integration. The

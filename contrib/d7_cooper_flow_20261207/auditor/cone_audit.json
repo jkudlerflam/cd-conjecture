@@ -1,0 +1,53 @@
+{
+  "file_sha256": "77d8575632a1e17b40a7ad67cb0ea89d48ce6168637c5c34eafa7ea00aaa1c8a",
+  "scale": "s=10^11 g^2 log(Lambda/E)",
+  "verified_entry_time": "79/128",
+  "walls": {
+    "r_lower": "717/400",
+    "r_upper": "883/400",
+    "a_or_b_lower_wall_derivative_lower": "413/8000",
+    "a_or_b_upper_wall_derivative_upper": "-267/8000",
+    "c_lower_wall_derivative_lower": "693/8000",
+    "c_upper_wall_derivative_upper": "-767/8000",
+    "single_dominant_pair_dini_over_M_upper": "-27/400",
+    "spectator_pair_dini_over_M_upper": "-617/400",
+    "spectator_diagonal_wall_dini_upper": "-557/16000",
+    "other_forward_wall_dini_upper": "-677/16000",
+    "uniform_spectator_pair_suppression_power": "27/883"
+  },
+  "independent_45_tensor_at_entry": {
+    "P24": 167.21124088545753,
+    "a": 0.49455337113640335,
+    "b": 0.4937191483954284,
+    "c": 0.5055371064229389,
+    "other_P_ratio_absolute_upper": 0.03398179724617037,
+    "other_F_ratio_absolute_upper": 0.009780330829751941
+  },
+  "rigorous_entry_from_25_coordinate_enclosure": {
+    "entered": true,
+    "P24": [
+      "16721124003883/100000000000",
+      "16721124183061/100000000000"
+    ],
+    "a": [
+      "2472766829/5000000000",
+      "3090958603/6250000000"
+    ],
+    "b": [
+      "24685957153/50000000000",
+      "49371915373/100000000000"
+    ],
+    "c": [
+      "50553710103/100000000000",
+      "50553711181/100000000000"
+    ],
+    "rho24": [
+      "99859326429/100000000000",
+      "9985932643/10000000000"
+    ],
+    "other_P_ratio_absolute_upper": "43077046089874068760024070551/1267650600228229401496703205376",
+    "other_F_ratio_absolute_upper": "12398042309561110892916610737/1267650600228229401496703205376"
+  },
+  "rigorous_pole_lower_from_verified_existence": "10404841/16777216",
+  "rigorous_pole_upper_from_cubic": "39691318886512793/64000000000000000"
+}

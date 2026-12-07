@@ -1,0 +1,99 @@
+{
+  "sources_sha256": {
+    "contrib/d7_larger_n_20261129/audit/certificate_n6_pilot.json": "c3387e77011c061556f824051170312689400a96bbf93ee7446dbce33f2721a1",
+    "contrib/d7_microscopic_checks_20261129/data/cooper/n6_reciprocal.json": "fc4279ca6585a7f7789ddc7d6d47f5710b11909c9d394f7d3ab727c852aacd9e"
+  },
+  "units": "tau=lambda^2*g^2*v0^4. Entries below use cell momentum and payload particle number.",
+  "filling_at_zero_order": 0.4214392849832078,
+  "positive_occupied_intervals": [
+    [
+      0.35785217157816085,
+      0.8968857083591398
+    ],
+    [
+      1.620467516781678,
+      2.1464597284226357
+    ],
+    [
+      2.882627840374349,
+      3.141592653589793
+    ]
+  ],
+  "k_positive": [
+    0.35785217157816085,
+    0.8968857083591398,
+    1.620467516781678,
+    2.1464597284226357,
+    2.882627840374349
+  ],
+  "signed_slopes_tau": [
+    -2.0432279504045971e-16,
+    2.0144675883717408e-16,
+    -1.9069867993211013e-16,
+    1.8688191879306218e-16,
+    -1.8087697216320905e-16
+  ],
+  "vacuum_one_body_per_g2_tau": [
+    -0.004469579090348721,
+    -0.00444945574788742,
+    -0.004408567740614666,
+    -0.004380483769416355,
+    -0.0043576790196154964
+  ],
+  "filled_sea_Hartree_Fock_per_g2_tau": [
+    4.073669508732556e-05,
+    4.0856196351132236e-05,
+    4.1114851944413846e-05,
+    4.130561658741074e-05,
+    4.146888283847023e-05
+  ],
+  "total_self_energy_per_g2_tau": [
+    -0.004428842395261395,
+    -0.004408599551536288,
+    -0.004367452888670253,
+    -0.004339178152828945,
+    -0.004316210136777026
+  ],
+  "fixed_filling_thermodynamic_chemical_potential_shift_per_g2_tau": -0.004370151329672436,
+  "fixed_filling_positive_k_derivative_by_g2": [
+    -287246783097.9764,
+    190860464004.4317,
+    14150286741.07225,
+    -165736616166.64224,
+    298220344194.71326
+  ],
+  "fixed_bare_controls_fixed_zero_energy_positive_k_derivative_by_g2": [
+    -21675713639216.82,
+    21884688425787.395,
+    -22902376095236.17,
+    23218822777787.277,
+    -23862684592499.816
+  ],
+  "fixed_zero_energy_payload_density_derivative_by_g2": 36142268604042.03,
+  "fixed_filling_residual_relative_to_max_root_shift": 6.595317685208136e-14,
+  "folded_one_body_max_discrepancy": 1.3010643858196155e-17,
+  "quadrature_checks": [
+    {
+      "order": 16,
+      "direct_wedge_discrepancy": 1.6284214450315646e-19,
+      "trace_density": 0.8428785699664154,
+      "minimum_sampled_band_separation_tau": 0.045084905303455526,
+      "change_from_previous_order": null
+    },
+    {
+      "order": 32,
+      "direct_wedge_discrepancy": 5.44467181714058e-20,
+      "trace_density": 0.8428785699664152,
+      "minimum_sampled_band_separation_tau": 0.04508471166681666,
+      "change_from_previous_order": 1.8295911660692887e-19
+    },
+    {
+      "order": 64,
+      "direct_wedge_discrepancy": 2.033433057978689e-19,
+      "trace_density": 0.8428785699664155,
+      "minimum_sampled_band_separation_tau": 0.045084661576959,
+      "change_from_previous_order": 2.303929616531697e-19
+    }
+  ],
+  "numpy": "2.1.3"
+}

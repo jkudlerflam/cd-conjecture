@@ -737,7 +737,7 @@
     "max_f_ratio_discrepancy_at_last_point": 7.66053886991358e-15
   },
   "peer_comparison_after_independent_flow": {
-    "reference_sha256": "e6ce25ff9e0569dcd8c02b1a1514041db5488772c1820dd450f9f28c08474047",
+    "reference_sha256": "9b9ab47475e01432390d76851ed04d87387918b838b9a2e4ea3d9fa9ef6e2c46",
     "max_absolute_deviation_from_enclosure_centres": {
       "gamma_RL_per_g2t0": 7.218075963322246e-17,
       "gamma_RR_per_g2t0": 6.513344551206668e-17,

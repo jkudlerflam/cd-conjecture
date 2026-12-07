@@ -1,0 +1,44 @@
+{
+  "slurm": "17873215",
+  "node": "typhon-node8",
+  "state": "COMPLETED",
+  "elapsed": "00:00:15",
+  "snapshot_sha256": "2cf5db5f27cee4f493b09cc61e662e8b9423a678c1141827060272ad78c83cf2",
+  "matched_snapshot_sources": {
+    "contrib/d7_cooper_flow_20261207/auditor/cone_audit.py": "e1fb447da391b0bc6aff371b58483d0d6ed276a097c831404b16ad9e1280487c",
+    "contrib/d7_cooper_flow_20261207/auditor/current_audit.py": "0a1ec3d80344b2fff13880c58e6d3c6215f5b0e24b677fed832071dda9d4f3c5",
+    "contrib/d7_cooper_flow_20261207/filling.py": "0112b53a121b1de6c663a2fd4391aa1dde03121bdf9f2b05e0ed07ea7ebfb659",
+    "contrib/d7_cooper_flow_20261207/flow/certify_escape.py": "1d3651e73114be77a24c5d52842ee8ac419e2c590ce63c757c4115928fad9344",
+    "contrib/d7_cooper_flow_20261207/flow/one_loop.py": "c7f6524c7934a108290f7b9be0e6b44710917d5883e30427a0293822657338d7",
+    "contrib/d7_cooper_flow_20261207/linear_cutoff.py": "ac28ff2708a68f7a7b290e4b4a49fa6efb95782611b2986c6164ffd8b2d619e1",
+    "contrib/d7_cooper_flow_20261207/reciprocal.job.json": "f073532300e407601c7c49f6c94ef5c299c9ebcf48e07c7a6b19ad86ecff8526",
+    "contrib/d7_cooper_flow_20261207/reproduce.py": "68fc64cd846ec4e135425a4e48347f7f74374337c6acb40854cd221a12a0bce0",
+    "contrib/d7_cooper_flow_20261207/vertices/forward.py": "bd97eb2cb05dc5efa7fe01913a6384a76b751416e187bef8e1b9d496e5d5c404",
+    "contrib/d7_larger_n_20261129/audit/certificate_n6_pilot.json": "c3387e77011c061556f824051170312689400a96bbf93ee7446dbce33f2721a1",
+    "contrib/d7_larger_n_20261129/audit/input_n6_pilot.json": "53bd65b5fb8bcb1c090a84f52b138eb0c972aa3957681788f6af8e766c8410d5",
+    "contrib/d7_microscopic_checks_20261129/auditor/cooper_audit.py": "96cfed6d20b0bfd3b22af81b06c3a8e1c2331c0ef2a9f75e025db3b558c109b0",
+    "contrib/d7_microscopic_checks_20261129/data/cooper/n6_reciprocal.json": "fc4279ca6585a7f7789ddc7d6d47f5710b11909c9d394f7d3ab727c852aacd9e",
+    "contrib/d7_microscopic_checks_20261129/data/cooper_bounds/cooper_n6_interval.json": "ac4b1396bed409a2224e8038e28455ae742c256b09b43d7045433cecf09419f9",
+    "contrib/d7_microscopic_checks_20261129/finite/cooper_n6.py": "3fba50cbcd55e40d9cc4da432a03fdf415a5ec0edcd54c07017a907d6dbda238",
+    "contrib/d7_microscopic_checks_20261129/finite/quartet_collision.py": "2ce4a33a3bd365d081c8930e1699b3f3f57eacece014758b6dc0345901ec3cd9",
+    "contrib/d7_microscopic_checks_20261129/finite/quartet_vertex.py": "fb9327ba5462b9db7419865d9548363647c469225f05042daf337d2f36efcfd4",
+    "contrib/d7_microscopic_checks_20261129/finite/rational_conversion.py": "cf3e620feed1d005e4d5134a658a6c06c66c4d1b14f582926219e7997e4af963"
+  },
+  "equal_local_and_IAS_results": [
+    "forward",
+    "escape",
+    "flow",
+    "linear_cutoff"
+  ],
+  "independent_pole_s_cross_platform_difference": 7.993605777301127e-16,
+  "cell_slope_cross_platform_error": 0.0,
+  "total_self_energy_cross_platform_error": 4.336808689942018e-18,
+  "independent_tensor_to_rational_centres": {
+    "gamma_RL_per_g2t0": 7.180128887285253e-17,
+    "gamma_RR_per_g2t0": 6.554002132674874e-17,
+    "gamma_RLpair_per_g2t0": 7.144892316679474e-17,
+    "cell_slopes": 0.0,
+    "initial_Delta_minus_two_per_1e12g2": 1.0758061108617767e-13
+  },
+  "all_checks_pass": true
+}
