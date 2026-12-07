@@ -1,0 +1,17 @@
+# Reciprocal five-pocket seed
+
+[The initial table](initial_vertices.json) gives all momenta, signed chirality, cell speeds, antisymmetrized forward and pair matrices, and their velocity-normalized forms. Pocket labels 1 through 5 follow increasing positive momentum. The right movers are at (−k₁,+k₂,−k₃,+k₄,−k₅). Their left partners carry the opposite momenta. In units of τ per cell wave number the speeds in that order are (2.043228, 2.014468, 1.906987, 1.868819, 1.808770) × 10⁻¹⁶. The original-site velocities carry an additional factor seven.
+
+Use τ=λ²g²[(2−√2)/16]² in unit-walk energy. The matrix below gives the coefficient of ρ_Ri ρ_Lj in units of 10⁻⁵g²τ per cell. It includes exchange. In a ring of M cells the momentum-space two-body matrix element has the additional factor 1/M.
+
+| i ∖ j | 1 | 2 | 3 | 4 | 5 |
+|---:|---:|---:|---:|---:|---:|
+| 1 | 2.428824 | 1.402365 | 13.672073 | 11.895344 | 19.399560 |
+| 2 | 1.402365 | 11.986437 | 2.465753 | 19.406788 | 13.670794 |
+| 3 | 13.672073 | 2.465753 | 19.391242 | 1.324676 | 11.748889 |
+| 4 | 11.895344 | 19.406788 | 1.324676 | 13.670896 | 2.527109 |
+| 5 | 19.399560 | 13.670794 | 11.748889 | 2.527109 | 1.278797 |
+
+For the full unscaled vertices f,p in the JSON, set Fᵢⱼ=g² fᵢⱼ/[π(uᵢ+uⱼ)] and Pᵢⱼ=g² pᵢⱼ/[2π√(uᵢuⱼ)] for i≠j, with Pᵢᵢ=0. Here uᵢ is the tabulated speed in units of τ. Both creations in a pair have order R†L†. The positive-momentum ordering in the prior work requires one factor sign(v(+k)) per pair. The diagonal belongs to F. The JSON supplies F/h and P/h for h=10¹¹g².
+
+At the forward Gaussian background the coefficient of h in Δ₁₅−2 is −2.90445310. Six of the ten signs are negative. Full coupled one-loop integrations using the reduced 25 real coordinates and a separately compiled 45-component current tensor identify pair 2↔4 as the fastest growing transfer. Both give ln(E_lin/E) ≈ 6.20177 × 10⁻¹²/g² at the formal pole. The numerical pole refers to the matched five-pocket leading theory. The weak-coupling description loses perturbative control before reaching it. [Physical quartic and seed](../d7_microscopic_checks_20261129/COOPER_N6.md).
