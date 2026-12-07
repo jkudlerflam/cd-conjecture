@@ -1,0 +1,56 @@
+{
+  "mass": "1.88619",
+  "precision_bits": 256,
+  "independent_grid_determinant_checks": 3,
+  "field_coordinates": [
+    "uL",
+    "uR"
+  ],
+  "cases": {
+    "delete_LL_free_swap": {
+      "deleted_swap": "LL",
+      "remaining_swap": "entire complex plane",
+      "field_centers": [
+        "553056127/10000000000",
+        "-1575068483/5000000000"
+      ],
+      "field_halfwidth": "1/200",
+      "field_box_fraction": "1",
+      "field_box_depths": {
+        "6": 7,
+        "7": 114
+      },
+      "largest_phase_chart_depth": 36,
+      "complex_charts": 484,
+      "joint_leaves_by_witness_q": {
+        "1": 50828,
+        "4": 239456
+      },
+      "excludes_ten_unit_roots_counting_multiplicity": true
+    },
+    "delete_RR_free_swap": {
+      "deleted_swap": "RR",
+      "remaining_swap": "entire complex plane",
+      "field_centers": [
+        "553056127/10000000000",
+        "-1575068483/5000000000"
+      ],
+      "field_halfwidth": "1/200",
+      "field_box_fraction": "1",
+      "field_box_depths": {
+        "2": 2,
+        "3": 4
+      },
+      "largest_phase_chart_depth": 21,
+      "complex_charts": 24,
+      "joint_leaves_by_witness_q": {
+        "0": 1958,
+        "1": 466,
+        "2": 2149,
+        "3": 41,
+        "4": 9946
+      },
+      "excludes_ten_unit_roots_counting_multiplicity": true
+    }
+  }
+}

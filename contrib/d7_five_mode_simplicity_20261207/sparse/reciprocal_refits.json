@@ -1,0 +1,483 @@
+{
+  "mass": "1.88619",
+  "random_seed": 761209,
+  "random_starts_per_map": 256,
+  "reciprocal_target": "zeros of T3(cos k)",
+  "families": {
+    "delete_uL": {
+      "physical_coordinate_map": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "floating_candidates": 7,
+      "root_counts": {
+        "6": 7
+      },
+      "refined": [
+        {
+          "unknowns": [
+            "0.386344695351520549410119875445640881",
+            "0.0694876078089857777537972836956090524",
+            "0.226686121838236130476337738421039837"
+          ],
+          "residual_quartic_real_cosines": [
+            -5696901.3612923715,
+            -4149.560974306842,
+            152.3197344044163,
+            114316.67269335437
+          ],
+          "residual_cosines_in_open_interval": [],
+          "numerical_fermi_points": 6,
+          "rounded_input_certified_points": 6,
+          "rounded_input_certified_min_speed": "0.00064996785715376852869"
+        },
+        {
+          "unknowns": [
+            "0.467292230532365171650452717247867100",
+            "0.00754101487889836750756376892746551661",
+            "0.416988783293738042420005619413303015"
+          ],
+          "residual_quartic_real_cosines": [
+            -7116520.589659916,
+            -3594.2721037134784,
+            132.95162407100227,
+            113044.7201318045
+          ],
+          "residual_cosines_in_open_interval": [],
+          "numerical_fermi_points": 6,
+          "rounded_input_certified_points": 6,
+          "rounded_input_certified_min_speed": "0.00039936156570088499407"
+        },
+        {
+          "unknowns": [
+            "-0.00233770165576834800652366297697444479",
+            "0.335345340715600185006527123004968762",
+            "0.213521255019408991494370890612620157"
+          ],
+          "residual_quartic_real_cosines": [
+            -24167010.62492522,
+            -12776.45029876209,
+            257.2193420848234,
+            468754.64905084606
+          ],
+          "residual_cosines_in_open_interval": [],
+          "numerical_fermi_points": 6,
+          "rounded_input_certified_points": 6,
+          "rounded_input_certified_min_speed": "0.0030391811377072957187"
+        },
+        {
+          "unknowns": [
+            "0.877789844585757740584884184130069528",
+            "0.975140551448747865308194786071523283",
+            "-0.518982615365691993391329232663042110"
+          ],
+          "residual_quartic_real_cosines": [
+            -23344805.048801046,
+            -1172085.5983340577,
+            -11747.878517697423,
+            -1859.4185207981998
+          ],
+          "residual_cosines_in_open_interval": [],
+          "numerical_fermi_points": 6,
+          "rounded_input_certified_points": 6,
+          "rounded_input_certified_min_speed": "0.00026747617397583616827"
+        },
+        {
+          "unknowns": [
+            "-0.0554682514624322366286650049698362527",
+            "0.0171669163859050968483915982991928294",
+            "0.677398746535005877160198122578906836"
+          ],
+          "residual_quartic_real_cosines": [
+            -21921985.094797574,
+            -10050.64778245797,
+            238.02228182887222,
+            372993.9594490903
+          ],
+          "residual_cosines_in_open_interval": [],
+          "numerical_fermi_points": 6,
+          "rounded_input_certified_points": 6,
+          "rounded_input_certified_min_speed": "0.001674754703019823784"
+        },
+        {
+          "unknowns": [
+            "0.448816656097347493483327744851685111",
+            "0.0215652423692493704011157256858806904",
+            "0.307861466509425548258126223755402082"
+          ],
+          "residual_quartic_real_cosines": [
+            -4831666.434698484,
+            -3537.4203652559654,
+            135.10407458579,
+            97170.71764917496
+          ],
+          "residual_cosines_in_open_interval": [],
+          "numerical_fermi_points": 6,
+          "rounded_input_certified_points": 6,
+          "rounded_input_certified_min_speed": "0.00078122002923919353632"
+        },
+        {
+          "unknowns": [
+            "0.479191856606204209247165890314333910",
+            "0.00237971526226731402041732562696718181",
+            "0.460805507672314700520308536166358400"
+          ],
+          "residual_quartic_real_cosines": [
+            -8003206.021150475,
+            -3526.1842561753197,
+            124.68984469507934,
+            118844.06210058113
+          ],
+          "residual_cosines_in_open_interval": [],
+          "numerical_fermi_points": 6,
+          "rounded_input_certified_points": 6,
+          "rounded_input_certified_min_speed": "0.00035226201425287264124"
+        }
+      ]
+    },
+    "delete_uR": {
+      "physical_coordinate_map": [
+        1,
+        0,
+        2,
+        3
+      ],
+      "floating_candidates": 3,
+      "root_counts": {
+        "6": 3
+      },
+      "refined": [
+        {
+          "unknowns": [
+            "-0.00803807882691117979495780957162938397",
+            "0.0290783743649726886124920110510472654",
+            "0.557136835308686991583484451548101281"
+          ],
+          "residual_quartic_real_cosines": [
+            -18430209.963483516,
+            -9397.570999330916,
+            226.78465702725245,
+            330789.7311794131
+          ],
+          "residual_cosines_in_open_interval": [],
+          "numerical_fermi_points": 6,
+          "rounded_input_certified_points": 6,
+          "rounded_input_certified_min_speed": "0.0020493390353263414179"
+        },
+        {
+          "unknowns": [
+            "-0.00316230775597001337744746839496518381",
+            "0.343218512170351817834936004397029743",
+            "0.207965868962745448522583063093220866"
+          ],
+          "residual_quartic_real_cosines": [
+            -24446411.756953023,
+            -12785.40845109107,
+            257.22925792593014,
+            470568.3561281013
+          ],
+          "residual_cosines_in_open_interval": [],
+          "numerical_fermi_points": 6,
+          "rounded_input_certified_points": 6,
+          "rounded_input_certified_min_speed": "0.0030474513587872813635"
+        },
+        {
+          "unknowns": [
+            "1.53265036944896124721339867647776377",
+            "1.70556453867117937565336928084637748",
+            "-0.0556560921445958913263656332364640417"
+          ],
+          "residual_quartic_real_cosines": [
+            -57332728.89051029,
+            -10867.960610066184,
+            247.89461479428144,
+            633402.8982610793
+          ],
+          "residual_cosines_in_open_interval": [],
+          "numerical_fermi_points": 6,
+          "rounded_input_certified_points": 6,
+          "rounded_input_certified_min_speed": "0.00018089963360886113179"
+        }
+      ]
+    },
+    "delete_LL": {
+      "physical_coordinate_map": [
+        1,
+        2,
+        0,
+        3
+      ],
+      "floating_candidates": 0,
+      "root_counts": {},
+      "refined": []
+    },
+    "delete_RR": {
+      "physical_coordinate_map": [
+        1,
+        2,
+        3,
+        0
+      ],
+      "floating_candidates": 4,
+      "root_counts": {
+        "6": 4
+      },
+      "refined": [
+        {
+          "unknowns": [
+            "0.944401917364566165082468600077655366",
+            "0.128219215203598773018042937358625472",
+            "1.18150896441366138056178180344103033"
+          ],
+          "residual_quartic_real_cosines": [
+            -41609593.77039304,
+            -7396.608655397077,
+            180.65307824643233,
+            455615.10418024793
+          ],
+          "residual_cosines_in_open_interval": [],
+          "numerical_fermi_points": 6,
+          "rounded_input_certified_points": 6,
+          "rounded_input_certified_min_speed": "0.00010089192784446935566"
+        },
+        {
+          "unknowns": [
+            "-0.346424372635695571367505400856424352",
+            "0.385216437723905057506307169261697653",
+            "1.13452889429925610624647485150679697"
+          ],
+          "residual_quartic_real_cosines": [
+            -61614097.90641228,
+            -3985.2626646006274,
+            -1023.1243491269701,
+            720154.1790248338
+          ],
+          "residual_cosines_in_open_interval": [],
+          "numerical_fermi_points": 6,
+          "rounded_input_certified_points": 6,
+          "rounded_input_certified_min_speed": "0.00033213128774497422269"
+        },
+        {
+          "unknowns": [
+            "0.667847803603565611144150193955216777",
+            "-0.00469099599535102434311731601713650251",
+            "0.648104963403142462048368977816554838"
+          ],
+          "residual_quartic_real_cosines": [
+            -20796778.134798564,
+            -5204.892879145763,
+            145.18366173619194,
+            245999.46972810302
+          ],
+          "residual_cosines_in_open_interval": [],
+          "numerical_fermi_points": 6,
+          "rounded_input_certified_points": 6,
+          "rounded_input_certified_min_speed": "0.00041227676384398001864"
+        },
+        {
+          "unknowns": [
+            "-0.0427976034364378232520543036121535625",
+            "0.0689508714913593848807650704004226651",
+            "0.303880775580034906649033440575693170"
+          ],
+          "residual_quartic_real_cosines": [
+            -15941446.706522642,
+            -2221.279486777826,
+            -35.900302020124,
+            195112.91268450834
+          ],
+          "residual_cosines_in_open_interval": [],
+          "numerical_fermi_points": 6,
+          "rounded_input_certified_points": 6,
+          "rounded_input_certified_min_speed": "0.00015379769237906413483"
+        }
+      ]
+    },
+    "tie_fields": {
+      "physical_coordinate_map": [
+        1,
+        1,
+        2,
+        3
+      ],
+      "floating_candidates": 4,
+      "root_counts": {
+        "6": 4
+      },
+      "refined": [
+        {
+          "unknowns": [
+            "-0.00671117864922736446862706884526938732",
+            "0.0273234892228220065335672309240021180",
+            "0.572051946221393686933293372918680688"
+          ],
+          "residual_quartic_real_cosines": [
+            -18839690.184731524,
+            -9461.551856818593,
+            228.10238723792432,
+            335334.2889731639
+          ],
+          "residual_cosines_in_open_interval": [],
+          "numerical_fermi_points": 6,
+          "rounded_input_certified_points": 6,
+          "rounded_input_certified_min_speed": "0.0020001735464870478351"
+        },
+        {
+          "unknowns": [
+            "0.152276167245466073409892881405776657",
+            "0.101621960329985061724049833364143202",
+            "0.167169589699284170314464934122285522"
+          ],
+          "residual_quartic_real_cosines": [
+            -5465132.956331152,
+            -3220.8313393707353,
+            108.01818934630444,
+            106930.10195254993
+          ],
+          "residual_cosines_in_open_interval": [],
+          "numerical_fermi_points": 6,
+          "rounded_input_certified_points": 6,
+          "rounded_input_certified_min_speed": "0.00049606984927307940303"
+        },
+        {
+          "unknowns": [
+            "-0.00133496939605297395633405248864240130",
+            "0.338672423287055331850805048853602900",
+            "0.211143067586793592072222575410041884"
+          ],
+          "residual_quartic_real_cosines": [
+            -24283956.397273112,
+            -12779.984630352474,
+            257.21944369590886,
+            469505.95562056
+          ],
+          "residual_cosines_in_open_interval": [],
+          "numerical_fermi_points": 6,
+          "rounded_input_certified_points": 6,
+          "rounded_input_certified_min_speed": "0.0030427597050429864729"
+        },
+        {
+          "unknowns": [
+            "0.182413285101499441882793734334624390",
+            "0.345994039344557836318875190698622283",
+            "0.0402391934548623349723417404088829567"
+          ],
+          "residual_quartic_real_cosines": [
+            -13457103.514829272,
+            -1832.4898499054916,
+            136.2614576852022,
+            136393.8348274746
+          ],
+          "residual_cosines_in_open_interval": [],
+          "numerical_fermi_points": 6,
+          "rounded_input_certified_points": 6,
+          "rounded_input_certified_min_speed": "0.00009520705642240166462"
+        }
+      ]
+    },
+    "opposite_fields": {
+      "physical_coordinate_map": [
+        1,
+        -1,
+        2,
+        3
+      ],
+      "floating_candidates": 6,
+      "root_counts": {
+        "6": 6
+      },
+      "refined": [
+        {
+          "unknowns": [
+            "-0.0293870305738129713896450080741296101",
+            "-0.0206064478223712795347105139782246750",
+            "0.0302966731038770706744560225582361055"
+          ],
+          "residual_quartic_real_cosines": [],
+          "residual_cosines_in_open_interval": [],
+          "numerical_fermi_points": 6,
+          "rounded_input_certified_points": 6,
+          "rounded_input_certified_min_speed": "0.00009663572870977077398"
+        },
+        {
+          "unknowns": [
+            "-0.395986850951368914291782783555522620",
+            "1.14275084201970749850818793106498901",
+            "-0.0357706003630242255948135904307495080"
+          ],
+          "residual_quartic_real_cosines": [
+            -61794294.44354897,
+            686206.3894888036
+          ],
+          "residual_cosines_in_open_interval": [],
+          "numerical_fermi_points": 6,
+          "rounded_input_certified_points": 6,
+          "rounded_input_certified_min_speed": "0.00048173948903342318922"
+        },
+        {
+          "unknowns": [
+            "-0.0719933574270490289859728067712141822",
+            "-0.0503353865571109917092360559535418440",
+            "0.0757016612780955720177168993752461490"
+          ],
+          "residual_quartic_real_cosines": [],
+          "residual_cosines_in_open_interval": [],
+          "numerical_fermi_points": 6,
+          "rounded_input_certified_points": 6,
+          "rounded_input_certified_min_speed": "0.00024030258896345912942"
+        },
+        {
+          "unknowns": [
+            "-0.143909085639807288366292606177227727",
+            "0.191015547393417264595700979734718204",
+            "0.224423651201566449084049282072943747"
+          ],
+          "residual_quartic_real_cosines": [
+            -17942192.808026943,
+            -10115.042712048647,
+            220.224873044788,
+            360125.40156535263
+          ],
+          "residual_cosines_in_open_interval": [],
+          "numerical_fermi_points": 6,
+          "rounded_input_certified_points": 6,
+          "rounded_input_certified_min_speed": "0.0026870054965773370982"
+        },
+        {
+          "unknowns": [
+            "-0.0103679125569664203702282165507984355",
+            "0.0320784459389911267740639803305042316",
+            "0.533835620737081978421699131086240156"
+          ],
+          "residual_quartic_real_cosines": [
+            -17810907.72136014,
+            -9310.711075881907,
+            224.81217384250778,
+            324260.20744120097
+          ],
+          "residual_cosines_in_open_interval": [],
+          "numerical_fermi_points": 6,
+          "rounded_input_certified_points": 6,
+          "rounded_input_certified_min_speed": "0.0021256195625052260245"
+        },
+        {
+          "unknowns": [
+            "-0.0582080663321762912292040113902190234",
+            "0.502300261356845102536395665853241672",
+            "-0.0579758177023370460718605370340599061"
+          ],
+          "residual_quartic_real_cosines": [
+            -25023238.94769383,
+            270003.27176929236
+          ],
+          "residual_cosines_in_open_interval": [],
+          "numerical_fermi_points": 6,
+          "rounded_input_certified_points": 6,
+          "rounded_input_certified_min_speed": "0.0007918675219277706553"
+        }
+      ]
+    }
+  }
+}

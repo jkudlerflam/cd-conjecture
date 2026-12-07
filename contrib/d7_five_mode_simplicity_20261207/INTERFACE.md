@@ -1,34 +1,13 @@
-# Original seven-state, seven-bit simplification
+# Original seven-bit five-mode inputs for transfer tests
 
-**Usable seven-bit input, December 7, 2026.** Keep the carrier mass
-$a=1.88619$, original signed walks, opposite ports, and $K=0$. The
-literal fields $(u_L,u_R)$ and the real LL and RR swaps, in units of
-$\tau=\lambda^2 g^2 [(2/9)\sin^2(\pi/9)]^2$, are
+**December 7.** The three rows use the original seven-state bond, mass exactly 1.88619, eight-site cells, the unbiased W clock, equal signed unit walks, opposite ports and $K=0$. Literal weak coefficients below are multiples of $\tau=\lambda^2g^2[(2/9)\sin^2(\pi/9)]^2$. Take $\mu=u_R$, $\eta=u_L-u_R$. The last two columns are imaginary coefficients in units of $10^{-9}\tau$.
 
-```
-uL = 0.055305622   uR = -0.3150138
-kL = 0.02748937    kR = -0.20009385 + 3e-9 i
-```
+| Original physical input | $u_L$ | $u_R$ | $\mathrm{Re}\,\kappa_L$ | $\mathrm{Re}\,\kappa_R$ | LL imag. | RR imag. |
+|---|---:|---:|---:|---:|---:|---:|
+| [33 decimal places, 3.33× lower spread](tied_input.json) | .0553056 | −.315013611 | .027489361 | −.20009373 | 10 | −50 |
+| [Same quadrature count, 2.67× lower spread](single_phase_input.json) | .055305655 | −.31501413 | .0274893824 | −.20009406 | 0 | 8 |
+| [Smallest spread, approximately 5× lower](strongest_input.json) | .055305634247 | −.3150139351261 | .02748937565521 | −.2000939374705 | 15 | −80 |
 
-In the input convention $\mu=u_R$ and $\eta=u_L-u_R$. Compared
-with the December 3 point the four literal real coefficients use
-32 fractional decimal places in total instead of 41. There are ten
-simple crossings, every cell-momentum speed exceeds
-$2.80275\,10^{-10}\tau$, and all 55 unordered momentum-pair
-products have minimum chord above 0.00610755. The corresponding
-earlier bounds were $2.74294\,10^{-10}\tau$ and 0.00501150.
-The original real weak spread is still $1.050046\,10^8$ at this
-shorter point. [Self-contained input](short_input.json) ·
-[Arb count, physical slopes and all pairs](short_certificate.json) ·
-[independent rational path and Cayley check](short_rational.json)
+All three have ten simple fifth-band crossings and 55 distinct unordered sums at seven bits. The tied input has minimum speed $>8.73401\,10^{-11}\tau$ and minimum pair-product chord $>.00993591$. The short single-RR alternative at the original $3\,10^{-9}$ phase uses only 32 real decimal places and is faster, with minimum speed $>2.80275\,10^{-10}\tau$. Applying an input at eight or more bits requires recomputing the physical grid, clock, unit roots, slopes and pair sums. [Short input](short_input.json) · [Full comparison](README.md) · [Independent point checks](audit/README.md)
 
-The [coordinated rounding search](quantized/round_fields.py) uses
-linear programs on the signed extrema of the fifth band. It proposes
-exact terminating decimals, which are checked separately against the
-physical clock and grid resolvent. Directly applying this tuple to a
-different bit number requires a fresh physical transfer and root count.
-
-The group is also testing larger original swap phases and global
-ten-root coefficient bounds for individual weak-support deletions.
-The [prior twelve-root exclusion](../d7_seven_bit_retuning_20261203/certificate/HARMONIC_EXCLUSION.md)
-has a different crossing threshold.
+For other cells, the even ten-unit-root factor gives a useful necessary Vieta bound with a self-inversive residual of degree $2n-10$ if the transfer is nonsingular. At $n=7$ the residual quartic gives explicit bounds over the entire phase plane and a quantified obstruction to deleting a swap. The method needs new coefficients for each cell size. [Quartic proof](sparse/README.md#ten-unit-root-condition) · [Coordinated phase search](phases/README.md)

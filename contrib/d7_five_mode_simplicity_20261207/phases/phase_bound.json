@@ -1,0 +1,61 @@
+{
+  "published_background_with_two_free_imaginary_swaps": {
+    "n": 7,
+    "mass": "1.88619",
+    "mu": "-0.3150136966",
+    "eta": "0.3703193093",
+    "kappaL": [
+      "0.02748936598",
+      "0"
+    ],
+    "kappaR": [
+      "-0.2000937834",
+      "0"
+    ]
+  },
+  "bits": 320,
+  "retained_abs_Im_kappaL_at_most": "1/200000000",
+  "retained_abs_Im_kappaR_at_most": "3/100000000",
+  "local_Descartes_screen_below": "1/100000",
+  "maximum_angular_subdivision_depth": 4,
+  "projective_charts": {
+    "left": {
+      "maximum_depth": 13,
+      "leaves_by_test": {
+        "Vieta F0": 126,
+        "Vieta F3": 13,
+        "Vieta F4": 120
+      },
+      "volume_fraction": "1"
+    },
+    "right": {
+      "maximum_depth": 17,
+      "leaves_by_test": {
+        "Vieta F0": 256,
+        "Vieta F3": 97,
+        "Vieta F4": 429
+      },
+      "volume_fraction": "1"
+    },
+    "center": {
+      "maximum_depth": 74,
+      "leaves_by_test": {
+        "Descartes at most 2": 744,
+        "Descartes at most 3": 1,
+        "Descartes at most 4": 1155,
+        "Descartes at most 5": 29,
+        "Descartes at most 6": 4088,
+        "Descartes at most 7": 163,
+        "Descartes at most 8": 6719,
+        "Descartes at most 9": 751,
+        "Vieta F0": 985,
+        "Vieta F1": 85,
+        "Vieta F2": 82,
+        "Vieta F3": 254,
+        "Vieta F4": 868,
+        "retained_window": 67
+      },
+      "volume_fraction": "1"
+    }
+  }
+}

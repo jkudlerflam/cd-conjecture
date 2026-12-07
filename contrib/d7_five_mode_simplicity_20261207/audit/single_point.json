@@ -1,0 +1,171 @@
+{
+  "input": {
+    "n": 7,
+    "mass": "1.88619",
+    "mu": "-0.31501413",
+    "eta": "0.370319785",
+    "kappaL": [
+      "0.0274893824",
+      "0"
+    ],
+    "kappaR": [
+      "-0.20009406",
+      "8e-9"
+    ]
+  },
+  "working_precision_bits": 384,
+  "equal_exact_grid_recurrence_and_companion_T_entries": 49,
+  "root_count": 10,
+  "positive_slope_count": 5,
+  "negative_slope_count": 5,
+  "products_including_doubles": 55,
+  "product_comparisons": 1485,
+  "min_root_chord_lower": "[0.12275442546692 +/- 1.61e-15]",
+  "pair_product_chord_lower": "[0.0044689873290620 +/- 2.20e-17]",
+  "minimum_absolute_Hellmann_Feynman_speed_lower": "[6.2830558081228e-11 +/- 2.02e-25]",
+  "signed_orthonormal_cell_velocities": [
+    "[4.24755113090e-10 +/- 6.95e-22]",
+    "[-4.31663827228e-10 +/- 6.09e-22]",
+    "[1.85679283090e-10 +/- 7.52e-22]",
+    "[-1.32693915623e-10 +/- 4.60e-22]",
+    "[2.66452721632e-10 +/- 1.29e-22]",
+    "[-1.6113891817e-10 +/- 4.24e-21]",
+    "[1.9052940651e-10 +/- 2.02e-21]",
+    "[-1.5353481816e-10 +/- 5.82e-21]",
+    "[6.2830558082e-11 +/- 7.73e-22]",
+    "[-9.9151943500e-11 +/- 4.81e-22]"
+  ],
+  "inertia_negative_zero_positive": [
+    [
+      4,
+      1,
+      2
+    ],
+    [
+      4,
+      1,
+      2
+    ],
+    [
+      4,
+      1,
+      2
+    ],
+    [
+      4,
+      1,
+      2
+    ],
+    [
+      4,
+      1,
+      2
+    ],
+    [
+      4,
+      1,
+      2
+    ],
+    [
+      4,
+      1,
+      2
+    ],
+    [
+      4,
+      1,
+      2
+    ],
+    [
+      4,
+      1,
+      2
+    ],
+    [
+      4,
+      1,
+      2
+    ]
+  ],
+  "bloch_disk": {
+    "bloch_disk_radius": "[0.0010000000 +/- 3e-15]",
+    "inside_roots_counted_with_multiplicity": 2,
+    "transfer_inverse_perturbation_upper": "0",
+    "nominal_quadratic_dominance_ratio": "[43.0452305541 +/- 8.10e-12]",
+    "full_box_fraction_of_quadratic_spent": "[0.0232313774866 +/- 3.79e-15]"
+  },
+  "selector_witnesses": [
+    {
+      "nu": "5/3",
+      "g": "1/1000000",
+      "lambda_port": "1/1000000",
+      "K": 0,
+      "delta": "[0.00680475842818323 +/- 1.90e-18]",
+      "tau": "[6.75743241919865e-28 +/- 4.82e-43]",
+      "epsilon": "[3.48080878250074e-28 +/- 1.42e-43]",
+      "sigma_lower": "[0.00386203084465339 +/- 3.45e-18]",
+      "gamma_lower": "[0.000429114538294821 +/- 2.72e-19]",
+      "wrong_cell_margin_lower": "[0.00385920241752864 +/- 3.66e-19]",
+      "weak_quadrature_spread": "[39376766.250000 +/- 1e-11]",
+      "weak_complex_magnitude_spread": "[11.459483716884 +/- 8.69e-14]",
+      "bases": {
+        "on_site_projector_and_directed_transition_basis": {
+          "nonzero_diagonal": 5,
+          "directed_offdiagonal": 22,
+          "hermitian_transition_supports": 11,
+          "offdiagonal_real_generators": 12,
+          "real_terms": 17,
+          "matrix_units": 27,
+          "full_real_spread": "[3.0956125812304e+35 +/- 1.33e+21]",
+          "full_complex_magnitude_spread": "[9.0088967040028e+28 +/- 1.75e+14]"
+        },
+        "symmetric_split_bond_matrix_units": {
+          "nonzero_diagonal": 45,
+          "directed_offdiagonal": 22,
+          "hermitian_transition_supports": 11,
+          "offdiagonal_real_generators": 12,
+          "real_terms": 57,
+          "matrix_units": 67,
+          "full_real_spread": "[3.0956125812304e+35 +/- 1.33e+21]",
+          "full_complex_magnitude_spread": "[9.0088967040028e+28 +/- 1.75e+14]"
+        }
+      }
+    },
+    {
+      "nu": "5/3",
+      "g": "1/200",
+      "lambda_port": "1/1000",
+      "K": 0,
+      "delta": "[0.00680475842818323 +/- 1.90e-18]",
+      "tau": "[1.68935810479966e-14 +/- 3.71e-29]",
+      "epsilon": "[8.70202195625185e-15 +/- 3.54e-30]",
+      "sigma_lower": "[0.00386203084465339 +/- 3.45e-18]",
+      "gamma_lower": "[0.000429114538294821 +/- 2.72e-19]",
+      "wrong_cell_margin_lower": "[0.00103360371982888 +/- 1.74e-18]",
+      "weak_quadrature_spread": "[39376766.250000 +/- 1e-11]",
+      "weak_complex_magnitude_spread": "[11.459483716884 +/- 8.69e-14]",
+      "bases": {
+        "on_site_projector_and_directed_transition_basis": {
+          "nonzero_diagonal": 5,
+          "directed_offdiagonal": 22,
+          "hermitian_transition_supports": 11,
+          "offdiagonal_real_generators": 12,
+          "real_terms": 17,
+          "matrix_units": 27,
+          "full_real_spread": "[1.2382450324922e+22 +/- 3.48e+8]",
+          "full_complex_magnitude_spread": "[3.6035586816011e+15 +/- 27.0]"
+        },
+        "symmetric_split_bond_matrix_units": {
+          "nonzero_diagonal": 45,
+          "directed_offdiagonal": 22,
+          "hermitian_transition_supports": 11,
+          "offdiagonal_real_generators": 12,
+          "real_terms": 57,
+          "matrix_units": 67,
+          "full_real_spread": "[1.2382450324922e+22 +/- 3.48e+8]",
+          "full_complex_magnitude_spread": "[3.6035586816011e+15 +/- 27.0]"
+        }
+      }
+    }
+  ]
+}

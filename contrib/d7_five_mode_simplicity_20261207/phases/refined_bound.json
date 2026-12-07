@@ -1,0 +1,95 @@
+{
+  "coarse_certificate": "phase_bound.json",
+  "bits": 320,
+  "phase_ceiling_hypothesis": "at least ten unit roots counted with multiplicity",
+  "necessary_abs_Im_kappaL_strict_upper": "4.96e-9",
+  "necessary_abs_Im_kappaR_strict_upper": "2.75e-8",
+  "necessary_abs_Im_kappaL_strict_upper_if_R_real": ".894e-9",
+  "necessary_abs_Im_kappaR_strict_upper_if_L_real": "4.19e-9",
+  "spread_hypothesis": "ten simple roots and all 55 unordered sums distinct; the reciprocal origin violates the second condition",
+  "weak_quadrature_spread_infimum_rational_bounds": [
+    "7875342415/124",
+    "78753424150/1239"
+  ],
+  "imaginary_harmonic_derivatives_over_real_F5_at_origin": {
+    "1": [
+      "[1070665204.97 +/- 1.73e-3]",
+      "[204754625.049 +/- 3.7e-7]"
+    ],
+    "2": [
+      "[-93838182.4233 +/- 2.24e-5]",
+      "[-44993969.0553 +/- 4.86e-5]"
+    ],
+    "3": [
+      "[111376331.716 +/- 3.14e-4]",
+      "[10278535.0874 +/- 4.57e-5]"
+    ]
+  },
+  "angular_subdivision_depth": 8,
+  "subrectangles_and_axes": {
+    "both_left_strip": {
+      "maximum_depth": 22,
+      "leaves_by_test": {
+        "Descartes at most 2": 1,
+        "Descartes at most 4": 2,
+        "Descartes at most 6": 5,
+        "Descartes at most 8": 120,
+        "Descartes at most 9": 3
+      },
+      "volume_fraction": "1"
+    },
+    "both_right_positive": {
+      "maximum_depth": 0,
+      "leaves_by_test": {
+        "Descartes at most 2": 1
+      },
+      "volume_fraction": "1"
+    },
+    "both_right_negative": {
+      "maximum_depth": 13,
+      "leaves_by_test": {
+        "Descartes at most 4": 3,
+        "Descartes at most 6": 5,
+        "Descartes at most 8": 19
+      },
+      "volume_fraction": "1"
+    },
+    "right_axis": {
+      "maximum_depth": 12,
+      "leaves_by_test": {
+        "Descartes at most 2": 1,
+        "Descartes at most 8": 12
+      },
+      "volume_fraction": "1"
+    },
+    "left_axis": {
+      "maximum_depth": 10,
+      "leaves_by_test": {
+        "Descartes at most 2": 2,
+        "Descartes at most 4": 1,
+        "Descartes at most 8": 8
+      },
+      "volume_fraction": "1"
+    }
+  },
+  "witnesses_at_fixed_real_controls": [
+    {
+      "Im_kappaL": "4.956e-9",
+      "Im_kappaR": "-2.74415e-8",
+      "minimum_abs_cell_velocity_lower": "5.0204016131168591888E-12",
+      "minimum_pair_chord_lower": "0.00098782122350513841"
+    },
+    {
+      "Im_kappaL": "0",
+      "Im_kappaR": "4.189e-9",
+      "minimum_abs_cell_velocity_lower": "9.771065282773914582E-12",
+      "minimum_pair_chord_lower": "0.0021486422163145038433"
+    },
+    {
+      "Im_kappaL": "0.893e-9",
+      "Im_kappaR": "0",
+      "minimum_abs_cell_velocity_lower": "2.4561305783354411246E-11",
+      "minimum_pair_chord_lower": "0.0012361260312811774514"
+    }
+  ]
+}

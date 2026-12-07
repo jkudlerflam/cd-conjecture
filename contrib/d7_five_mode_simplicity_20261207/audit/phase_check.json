@@ -1,0 +1,38 @@
+{
+  "fixed_unphased_background": {
+    "n": 7,
+    "mass": "1.88619",
+    "mu": "-0.3150136966",
+    "eta": "0.3703193093",
+    "kappaL": [
+      "0.02748936598",
+      "0"
+    ],
+    "kappaR": [
+      "-0.2000937834",
+      "0"
+    ]
+  },
+  "precision_bits": 320,
+  "coefficient_method": "subset determinant over Laurent and both phase powers",
+  "Vieta_and_Bernstein_cover_implementation": "phases/phase_bound.py",
+  "coarse_chart_leaves": {
+    "left": 259,
+    "right": 782,
+    "center": 15991
+  },
+  "refined_chart_leaves": {
+    "left_strip": 131,
+    "right_positive": 1,
+    "right_negative": 27,
+    "right_axis": 13,
+    "left_axis": 11
+  },
+  "ten_unit_root_necessary_strict_bounds": {
+    "both_ImL": "31/6250000000",
+    "both_ImR": "11/400000000",
+    "R_only": "419/100000000000",
+    "L_only": "447/500000000000"
+  },
+  "pair_nonresonance_requires_at_least_one_nonzero_phase": true
+}

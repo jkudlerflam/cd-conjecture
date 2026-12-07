@@ -1,0 +1,59 @@
+{
+  "input": {
+    "n": 7,
+    "mass": "1.88619",
+    "mu": "-0.3150138",
+    "eta": "0.370319422",
+    "kappaL": [
+      "0.02748937",
+      "0"
+    ],
+    "kappaR": [
+      "-0.20009385",
+      "3e-9"
+    ]
+  },
+  "working_precision_bits": 384,
+  "weak_coordinate_system": "mu_eta",
+  "mass_halfwidth": "1/200000000000",
+  "six_independent_weak_halfwidths": "1/10000000000000",
+  "tangent_half_arcwidths": [
+    "1/2000",
+    "7/20000",
+    "7/20000",
+    "7/10000",
+    "11/10000",
+    "19/20000",
+    "7/10000",
+    "1/2500",
+    "3/10000",
+    "11/20000"
+  ],
+  "arc_center_cayley_rationals": [
+    "-832797717/50000000",
+    "-165623547/100000000",
+    "-1384461/1250000",
+    "-23412279/50000000",
+    "-16841931/100000000",
+    "14073313/100000000",
+    "57075191/100000000",
+    "86682167/100000000",
+    "55045797/25000000",
+    "28740439/3125000"
+  ],
+  "root_count_over_full_box": 10,
+  "unordered_products_including_doubles": 55,
+  "distinct_pair_product_comparisons": 1485,
+  "signed_endpoints": 20,
+  "minimum_root_chord_lower": "[0.33285985483506 +/- 4.96e-15]",
+  "minimum_pair_product_chord_lower": "[0.00074704872279092 +/- 2.81e-18]",
+  "largest_Schur_guard_fraction_spent": "[0.89868983665488 +/- 9.90e-16]",
+  "largest_guard_mass_Rayleigh_derivative_upper": "[0.050720867794858 +/- 4.34e-16]",
+  "complex_plane_count": {
+    "bloch_disk_radius": "[0.0010000000 +/- 3e-15]",
+    "inside_roots_counted_with_multiplicity": 2,
+    "transfer_inverse_perturbation_upper": "[2.22477128032e-5 +/- 6.91e-18]",
+    "nominal_quadratic_dominance_ratio": "[43.0557262794 +/- 3.35e-11]",
+    "full_box_fraction_of_quadratic_spent": "[0.0240351726988 +/- 1.13e-14]"
+  }
+}

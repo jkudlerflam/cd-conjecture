@@ -1,0 +1,192 @@
+{
+  "mass": "1.88619",
+  "precision_bits": 256,
+  "radius": "0.001",
+  "coordinates": [
+    "uL",
+    "uR",
+    "Re_kappaL",
+    "Re_kappaR",
+    "Im_kappaL",
+    "Im_kappaR"
+  ],
+  "independent_grid_determinant_checks": 3,
+  "cases": {
+    "delete_uL": {
+      "real_centers": [
+        "0",
+        "-0.3150136966",
+        "0.02748936598",
+        "-0.2000937834"
+      ],
+      "real_widths": [
+        "0",
+        "0.001",
+        "0.001",
+        "0.001"
+      ],
+      "unrestricted_indices": [
+        4,
+        5
+      ],
+      "charts": {
+        "central": {
+          "covered_fraction": "1",
+          "leaves_by_witness_q": {
+            "0": 1000,
+            "1": 21,
+            "3": 525,
+            "4": 6206
+          },
+          "leaves": 7752,
+          "maximum_depth": 19
+        },
+        "axis4_sign1": {
+          "covered_fraction": "1",
+          "leaves_by_witness_q": {
+            "0": 18,
+            "3": 100,
+            "4": 797
+          },
+          "leaves": 915,
+          "maximum_depth": 13
+        },
+        "axis5_sign1": {
+          "covered_fraction": "1",
+          "leaves_by_witness_q": {
+            "0": 8,
+            "3": 247,
+            "4": 971
+          },
+          "leaves": 1226,
+          "maximum_depth": 16
+        }
+      },
+      "excludes_ten": true
+    },
+    "delete_uR": {
+      "real_centers": [
+        "0.0553056127",
+        "0",
+        "0.02748936598",
+        "-0.2000937834"
+      ],
+      "real_widths": [
+        "0.001",
+        "0",
+        "0.001",
+        "0.001"
+      ],
+      "unrestricted_indices": [
+        4,
+        5
+      ],
+      "charts": {
+        "central": {
+          "covered_fraction": "1",
+          "leaves_by_witness_q": {
+            "0": 567,
+            "1": 412,
+            "2": 25,
+            "3": 342,
+            "4": 4838
+          },
+          "leaves": 6184,
+          "maximum_depth": 18
+        },
+        "axis4_sign1": {
+          "covered_fraction": "1",
+          "leaves_by_witness_q": {
+            "3": 30,
+            "4": 522
+          },
+          "leaves": 552,
+          "maximum_depth": 13
+        },
+        "axis5_sign1": {
+          "covered_fraction": "1",
+          "leaves_by_witness_q": {
+            "3": 466,
+            "4": 1220
+          },
+          "leaves": 1686,
+          "maximum_depth": 16
+        }
+      },
+      "excludes_ten": true
+    },
+    "delete_LL": {
+      "real_centers": [
+        "0.0553056127",
+        "-0.3150136966",
+        "0",
+        "-0.2000937834"
+      ],
+      "real_widths": [
+        "0.001",
+        "0.001",
+        "0",
+        "0.001"
+      ],
+      "unrestricted_indices": [
+        5
+      ],
+      "charts": {
+        "central": {
+          "covered_fraction": "1",
+          "leaves_by_witness_q": {
+            "1": 1,
+            "4": 14
+          },
+          "leaves": 15,
+          "maximum_depth": 5
+        },
+        "axis5_sign1": {
+          "covered_fraction": "1",
+          "leaves_by_witness_q": {
+            "4": 1
+          },
+          "leaves": 1,
+          "maximum_depth": 0
+        }
+      },
+      "excludes_ten": true
+    },
+    "delete_RR": {
+      "real_centers": [
+        "0.0553056127",
+        "-0.3150136966",
+        "0.02748936598",
+        "0"
+      ],
+      "real_widths": [
+        "0.001",
+        "0.001",
+        "0.001",
+        "0"
+      ],
+      "unrestricted_indices": [
+        4
+      ],
+      "charts": {
+        "central": {
+          "covered_fraction": "1",
+          "leaves_by_witness_q": {
+            "4": 16
+          },
+          "leaves": 16,
+          "maximum_depth": 6
+        },
+        "axis4_sign1": {
+          "covered_fraction": "1",
+          "leaves_by_witness_q": {
+            "4": 1
+          },
+          "leaves": 1,
+          "maximum_depth": 0
+        }
+      },
+      "excludes_ten": true
+    }
+  }
+}

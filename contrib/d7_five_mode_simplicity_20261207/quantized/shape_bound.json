@@ -1,0 +1,64 @@
+{
+  "mass": "1.88619",
+  "literal_real_coordinates": [
+    "0.0553056127",
+    "-0.3150136966",
+    "0.02748936598",
+    "-0.2000937834"
+  ],
+  "independent_real_halfwidth": "0.0002",
+  "ten_roots_require_abs_imaginary_at_most": [
+    "13/10000000",
+    "7/1000000"
+  ],
+  "axes": [
+    {
+      "abs_phase_at_most": "1/4000000",
+      "leaves": 2,
+      "maximum_depth": 1
+    },
+    {
+      "abs_phase_at_most": "13/10000000",
+      "leaves": 4,
+      "maximum_depth": 3
+    }
+  ],
+  "weak_real_spread_lower": {
+    "both_imaginary_nonzero": "121082191/500",
+    "any_55_distinct_pairs": "121082191/500"
+  },
+  "precision_bits": 320,
+  "independent_physical_grid_checks": 3,
+  "charts": {
+    "left": {
+      "maximum_depth": 11,
+      "leaves_by_test": {
+        "Vieta F2": 12,
+        "Vieta F3": 2,
+        "Vieta F4": 23
+      },
+      "volume_fraction": "1"
+    },
+    "right": {
+      "maximum_depth": 13,
+      "leaves_by_test": {
+        "Vieta F2": 46,
+        "Vieta F3": 16,
+        "Vieta F4": 131
+      },
+      "volume_fraction": "1"
+    },
+    "center": {
+      "maximum_depth": 50,
+      "leaves_by_test": {
+        "Vieta F0": 48,
+        "Vieta F1": 53,
+        "Vieta F2": 162,
+        "Vieta F3": 60,
+        "Vieta F4": 371,
+        "retained_window": 12
+      },
+      "volume_fraction": "1"
+    }
+  }
+}

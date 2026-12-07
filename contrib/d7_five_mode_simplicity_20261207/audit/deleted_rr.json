@@ -1,0 +1,33 @@
+{
+  "mass": "1.88619",
+  "kappaR": [
+    "0",
+    "0"
+  ],
+  "other_real_coordinates": [
+    "uL",
+    "uR",
+    "Re kappaL"
+  ],
+  "centers": [
+    "553056127/10000000000",
+    "-1575068483/5000000000",
+    "1374468299/50000000000"
+  ],
+  "independent_real_halfwidth": "1/1000",
+  "Im_kappaL": "all real",
+  "covered_projective_s_interval": [
+    "0",
+    "1"
+  ],
+  "precision_bits": 384,
+  "leaves_by_depth": {
+    "3": 3,
+    "4": 6,
+    "5": 5,
+    "6": 5,
+    "7": 2
+  },
+  "necessary_ceiling_over_actual_A3_upper": "[0.011400531562686 +/- 5.00e-16]",
+  "maximum_unit_roots_counted_with_multiplicity": 8
+}

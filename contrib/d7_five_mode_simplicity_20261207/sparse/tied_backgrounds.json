@@ -1,0 +1,226 @@
+{
+  "mass": "1.88619",
+  "precision_bits": 256,
+  "independent_grid_determinant_checks": 3,
+  "coordinates": [
+    "uL",
+    "uR",
+    "Re kappaL",
+    "Re kappaR"
+  ],
+  "imaginary_exchanges": "entire real plane",
+  "cases": {
+    "equal_fields": {
+      "center": [
+        "-0.12985404195",
+        "-0.12985404195",
+        "0.02748936598",
+        "-0.2000937834"
+      ],
+      "independent_real_halfwidth": "0.001",
+      "charts": {
+        "central": {
+          "covered_fraction": "1",
+          "leaves_by_witness_q": {
+            "0": 83,
+            "1": 236,
+            "2": 7,
+            "3": 1936,
+            "4": 2648
+          },
+          "leaves": 4910,
+          "maximum_depth": 18
+        },
+        "dominant_imag_L": {
+          "covered_fraction": "1",
+          "leaves_by_witness_q": {
+            "3": 43,
+            "4": 620
+          },
+          "leaves": 663,
+          "maximum_depth": 13
+        },
+        "dominant_imag_R": {
+          "covered_fraction": "1",
+          "leaves_by_witness_q": {
+            "0": 2,
+            "2": 1,
+            "3": 204,
+            "4": 687
+          },
+          "leaves": 894,
+          "maximum_depth": 16
+        }
+      },
+      "excludes_ten_unit_roots_counting_multiplicity": true
+    },
+    "opposite_fields": {
+      "center": [
+        "0.18515965465",
+        "-0.18515965465",
+        "0.02748936598",
+        "-0.2000937834"
+      ],
+      "independent_real_halfwidth": "0.001",
+      "charts": {
+        "central": {
+          "covered_fraction": "1",
+          "leaves_by_witness_q": {
+            "0": 27,
+            "1": 100,
+            "3": 523,
+            "4": 4751
+          },
+          "leaves": 5401,
+          "maximum_depth": 16
+        },
+        "dominant_imag_L": {
+          "covered_fraction": "1",
+          "leaves_by_witness_q": {
+            "3": 46,
+            "4": 677
+          },
+          "leaves": 723,
+          "maximum_depth": 13
+        },
+        "dominant_imag_R": {
+          "covered_fraction": "1",
+          "leaves_by_witness_q": {
+            "3": 248,
+            "4": 868
+          },
+          "leaves": 1116,
+          "maximum_depth": 16
+        }
+      },
+      "excludes_ten_unit_roots_counting_multiplicity": true
+    },
+    "equal_real_swaps": {
+      "center": [
+        "0.0553056127",
+        "-0.3150136966",
+        "-0.08630220871",
+        "-0.08630220871"
+      ],
+      "independent_real_halfwidth": "0.001",
+      "charts": {
+        "central": {
+          "covered_fraction": "1",
+          "leaves_by_witness_q": {
+            "0": 62,
+            "1": 147,
+            "2": 55,
+            "3": 953,
+            "4": 4410
+          },
+          "leaves": 5627,
+          "maximum_depth": 17
+        },
+        "dominant_imag_L": {
+          "covered_fraction": "1",
+          "leaves_by_witness_q": {
+            "0": 84,
+            "2": 3,
+            "3": 152,
+            "4": 713
+          },
+          "leaves": 952,
+          "maximum_depth": 13
+        },
+        "dominant_imag_R": {
+          "covered_fraction": "1",
+          "leaves_by_witness_q": {
+            "3": 198,
+            "4": 658
+          },
+          "leaves": 856,
+          "maximum_depth": 16
+        }
+      },
+      "excludes_ten_unit_roots_counting_multiplicity": true
+    },
+    "opposite_real_swaps": {
+      "center": [
+        "0.0553056127",
+        "-0.3150136966",
+        "0.11379157469",
+        "-0.11379157469"
+      ],
+      "independent_real_halfwidth": "0.001",
+      "charts": {
+        "central": {
+          "covered_fraction": "1",
+          "leaves_by_witness_q": {
+            "0": 1011,
+            "1": 166,
+            "2": 96,
+            "3": 152,
+            "4": 5049
+          },
+          "leaves": 6474,
+          "maximum_depth": 17
+        },
+        "dominant_imag_L": {
+          "covered_fraction": "1",
+          "leaves_by_witness_q": {
+            "3": 153,
+            "4": 914
+          },
+          "leaves": 1067,
+          "maximum_depth": 13
+        },
+        "dominant_imag_R": {
+          "covered_fraction": "1",
+          "leaves_by_witness_q": {
+            "3": 222,
+            "4": 724
+          },
+          "leaves": 946,
+          "maximum_depth": 16
+        }
+      },
+      "excludes_ten_unit_roots_counting_multiplicity": true
+    },
+    "imaginary_only_center": {
+      "center": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "independent_real_halfwidth": "0.000001",
+      "charts": {
+        "central": {
+          "covered_fraction": "1",
+          "leaves_by_witness_q": {
+            "1": 4402,
+            "2": 2252,
+            "3": 12461,
+            "4": 22691
+          },
+          "leaves": 41806,
+          "maximum_depth": 37
+        },
+        "dominant_imag_L": {
+          "covered_fraction": "1",
+          "leaves_by_witness_q": {
+            "3": 320,
+            "4": 780
+          },
+          "leaves": 1100,
+          "maximum_depth": 13
+        },
+        "dominant_imag_R": {
+          "covered_fraction": "1",
+          "leaves_by_witness_q": {
+            "3": 432,
+            "4": 1168
+          },
+          "leaves": 1600,
+          "maximum_depth": 16
+        }
+      },
+      "excludes_ten_unit_roots_counting_multiplicity": true
+    }
+  }
+}

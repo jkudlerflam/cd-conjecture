@@ -1,0 +1,37 @@
+{
+  "corner_validation": {
+    "real_corners": 16,
+    "phase_choices_per_corner": 2,
+    "independent_angular_samples": 15,
+    "Fourier_coefficients_checked": 256,
+    "absolute_residual_upper": "[1.5191341654988e-81 +/- 3.79e-95]"
+  },
+  "proof_data": {
+    "coefficient_method": "Laurent subset determinant expanded directly in 4 centered real displacements and 2 phases",
+    "phase_cover_implementation": "quantized/shape_bound.py and phases/phase_bound.py",
+    "mass": "1.88619",
+    "literal_real_halfwidth": "1/5000",
+    "projective_leaf_totals": {
+      "left": 37,
+      "right": 193,
+      "center": 706
+    },
+    "any_ten_necessary_two_phase_bounds": [
+      "13/10000000",
+      "7/1000000"
+    ],
+    "one_phase_axes": [
+      {
+        "abs_phase_at_most": "1/4000000",
+        "leaves": 2,
+        "maximum_depth": 1
+      },
+      {
+        "abs_phase_at_most": "13/10000000",
+        "leaves": 4,
+        "maximum_depth": 3
+      }
+    ],
+    "nonresonant_55_product_weak_real_spread_lower": "121082191/500"
+  }
+}
