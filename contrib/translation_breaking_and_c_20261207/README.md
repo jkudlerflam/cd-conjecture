@@ -2,6 +2,8 @@
 
 A one-site translation-invariant Hamiltonian can have several pure ground states related by translation. The central charge relevant to the $c$–$d$ conjecture is the Virasoro $c$ of the gapless degrees of freedom in a chosen vacuum. In the frozen nine-state chain at $n=9$, ten different cell origins each have the same predicted $c=9$. For physical qubits, a published model realizes two vacua with $c=1$ per vacuum using hopping over two sites. The strictly nearest-neighbour example investigated here remains open.
 
+There is also an exact finite-range qubit construction in which enlarging the cell increases the central charge *inside one vacuum*. A falling domain wall has an extra possible position in the larger cell, changing the low-energy theory from $SU(2)_1$ to $SU(3)_1$. [Qubit cell Hamiltonian and sector selection](../qubit_wall_spacing_20261207/README.md)
+
 ## The smallest doubled cell
 
 **[Proved]** On an even ring take Pauli spins, physical $d=2$, and a single uniform bond $H=J\sum_j Z_jZ_{j+1}$ with $J>0$. Each bond reaches $-J$ when its spins are opposite. Choosing the first spin fixes the rest, giving the two Néel patterns $A={\uparrow\downarrow\uparrow\downarrow}\cdots$ and $B={\downarrow\uparrow\downarrow\uparrow}\cdots$. One-site translation $T$ exchanges them and $T^2$ fixes each. A pair of domain walls costs $4J$, so the selected vacua have primitive period two and a gap. Two physical states suffice, and $J$ sets the energy unit.

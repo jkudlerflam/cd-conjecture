@@ -2,6 +2,10 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-07 — Enlarging a qubit cell increases its central charge
+
+A uniform finite-range qubit Hamiltonian selects a three-site cell with two positions for an internal wall, or a four-site cell with three positions. Exchanging those positions gives the fundamental $SU(2)$ and $SU(3)$ chains, with $c=1$ and $c=2$ in each pure vacuum. The longest microscopic term spans ten sites. A comparison with every other wall pattern establishes the change of ground sector. The strictly nearest-neighbour qubit question remains open. [Hamiltonian, proof and figure](contrib/qubit_wall_spacing_20261207/README.md) · REPORT §9.235
+
 ## 2026-12-07 — Translation symmetry breaking and central charge
 
 The collaborator guide derives the entropy of a superposition of translated frozen cells. With nine data sites per cell, ten distinguishable cell origins add $\log 10$ to the mean sector entropy for equal weights. A stable nine-mode liquid would give $c=9$ within each translated sector. The guide also collects the finite-ring vacuum checks for the qubit candidate at hopping phase 1.53 and the search for a period-two qubit liquid with $c=1$. [Guide and reproduction commands](contrib/translation_breaking_and_c_20261207/README.md)
