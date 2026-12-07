@@ -28,3 +28,19 @@ five of each sign. Six are in ordered band 5 and four in band 6
 unit-circle chord exceeds .00334357723635. The minimum physical
 cell slope exceeds 6.3422265421e−10 in τ units. The positive carrier
 gap is only about 8.97e−11. [Exhaustive certificate](witnesses/near_pole_grid.json)
+
+## Ordinary-gap alternative
+
+The [short literal eight-bit input](branches/ordinary_short.json) has
+a=2.205962, L1=0.0001270807490226 and R1=−0.0001443748135869
+in τ units. The swaps are κL=0.00006232752226248 and
+κR=−0.0001086787711819+5e−16 i. Ten crossings are in ordered band
+4. The gap exceeds .3038489, minimum pair chord exceeds .00506041408,
+and minimum normalized slope exceeds 5.33242196e−16.
+[Independent rational certificate](audit/short_rational.json) · [Full physical grid](audit/short_grid.json)
+
+At the exact real background of the first input and the exact long
+ordinary-gap background, all imaginary LL/RR choices give fewer than
+twelve roots. The necessary inequality and full-plane proof are
+available for comparison with added physical controls.
+[Long input](branches/ordinary_five.json) · [Six-pair obstruction](algebra/README.md)

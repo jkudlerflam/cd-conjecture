@@ -1,0 +1,96 @@
+{
+  "mass_trials": [
+    {
+      "mass": "2.21",
+      "refitted": false
+    },
+    {
+      "mass": "2.206",
+      "refitted": true,
+      "reciprocal_points": 8
+    },
+    {
+      "mass": "2.206",
+      "refitted": true,
+      "reciprocal_points": 8
+    },
+    {
+      "mass": "2.20596",
+      "refitted": true,
+      "reciprocal_points": 10
+    },
+    {
+      "mass": "2.205962",
+      "refitted": true,
+      "reciprocal_points": 10,
+      "minimum_digits_retaining_ten": 13,
+      "maximum_chord": 0.00506041408561808
+    },
+    {
+      "mass": "2.2059618",
+      "refitted": true,
+      "reciprocal_points": 10,
+      "minimum_digits_retaining_ten": 13,
+      "maximum_chord": 0.0011273322376171644
+    },
+    {
+      "mass": "2.20596175",
+      "refitted": true,
+      "reciprocal_points": 10,
+      "minimum_digits_retaining_ten": 13,
+      "maximum_chord": 0.002103071780710872
+    },
+    {
+      "mass": "2.205961751",
+      "refitted": true,
+      "reciprocal_points": 10,
+      "minimum_digits_retaining_ten": 13,
+      "maximum_chord": 0.0023183081621362678
+    },
+    {
+      "mass": "2.2059617511",
+      "refitted": true,
+      "reciprocal_points": 10,
+      "minimum_digits_retaining_ten": 13,
+      "maximum_chord": 0.0005680924266694014
+    },
+    {
+      "mass": "2.20596175114",
+      "refitted": true,
+      "reciprocal_points": 10,
+      "minimum_digits_retaining_ten": 13,
+      "maximum_chord": 0.0026194190347627756
+    }
+  ],
+  "phase_trials": [
+    "2e-16",
+    "5e-16",
+    "8e-16",
+    "1e-15"
+  ],
+  "selection_chord_floor": ".0003",
+  "best": {
+    "point": {
+      "n": 8,
+      "mass": "2.205962",
+      "mu": "-0.0001443748135869",
+      "eta": "0.0002714555626095",
+      "kappaL": [
+        "0.00006232752226248",
+        "0"
+      ],
+      "kappaR": [
+        "-0.0001086787711819",
+        "5e-16"
+      ]
+    },
+    "check": {
+      "digits": 13,
+      "phase": "5e-16",
+      "points": 10,
+      "chord": "0.0050604140856180804968",
+      "speed": "5.332421969044658401E-16"
+    },
+    "total_significant_digits": 60
+  }
+}

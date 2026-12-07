@@ -1,0 +1,210 @@
+{
+  "input": {
+    "n": 8,
+    "mass": "2.205962",
+    "mu": "-0.0001443748135869",
+    "eta": "0.0002714555626095",
+    "kappaL": [
+      "0.00006232752226248",
+      "0"
+    ],
+    "kappaR": [
+      "-0.0001086787711819",
+      "5e-16"
+    ]
+  },
+  "coefficient_bits": 384,
+  "root_bits": 65,
+  "row_and_companion_hopping_checked_equal": true,
+  "physical_symbol_rounding_norm_upper": "2.664854498646256433E-115",
+  "two_chart_cover": {
+    "tan": {
+      "range_exclusions": 7,
+      "monotone_exclusions": 312,
+      "simple_brackets": 5,
+      "max_subdivision_depth": 66
+    },
+    "cot": {
+      "range_exclusions": 12,
+      "monotone_exclusions": 311,
+      "simple_brackets": 5,
+      "max_subdivision_depth": 66
+    }
+  },
+  "real_simple_roots": 10,
+  "right_movers": 5,
+  "left_movers": 5,
+  "at_pi_negative_positive": [
+    3,
+    5
+  ],
+  "minimum_abs_cell_speed_lower": "5.332421969044658400E-16",
+  "minimum_root_chord_lower": "0.3812704725851152279",
+  "unordered_pairs_with_repetition": 55,
+  "distinct_pair_comparisons": 1485,
+  "positive_pair_separation_certified": true,
+  "exact_opposite_pair_collision": false,
+  "minimum_pair_chord_lower": "0.005060414085618080374",
+  "roots_in_increasing_cell_momentum": [
+    {
+      "chart": "cot",
+      "q": [
+        "-0.1497863398729582325",
+        "-0.1497863398729582324"
+      ],
+      "dE_dk_cell": [
+        "-7.749000042767337752E-16",
+        "-7.749000042767337749E-16"
+      ],
+      "negative_zero_positive": [
+        3,
+        1,
+        4
+      ]
+    },
+    {
+      "chart": "cot",
+      "q": [
+        "-0.5587157983391154384",
+        "-0.5587157983391154383"
+      ],
+      "dE_dk_cell": [
+        "5.332421969044658400E-16",
+        "5.332421969044658404E-16"
+      ],
+      "negative_zero_positive": [
+        3,
+        1,
+        4
+      ]
+    },
+    {
+      "chart": "cot",
+      "q": [
+        "-0.8445462982267932036",
+        "-0.8445462982267932034"
+      ],
+      "dE_dk_cell": [
+        "-5.648915474010160751E-16",
+        "-5.648915474010160746E-16"
+      ],
+      "negative_zero_positive": [
+        3,
+        1,
+        4
+      ]
+    },
+    {
+      "chart": "tan",
+      "q": [
+        "-0.4781386729672494280",
+        "-0.4781386729672494279"
+      ],
+      "dE_dk_cell": [
+        "7.532852303721595610E-16",
+        "7.532852303721595615E-16"
+      ],
+      "negative_zero_positive": [
+        3,
+        1,
+        4
+      ]
+    },
+    {
+      "chart": "tan",
+      "q": [
+        "-0.1667378524347343642",
+        "-0.1667378524347343641"
+      ],
+      "dE_dk_cell": [
+        "-6.399564951933542489E-16",
+        "-6.399564951933542486E-16"
+      ],
+      "negative_zero_positive": [
+        3,
+        1,
+        4
+      ]
+    },
+    {
+      "chart": "tan",
+      "q": [
+        "0.1422945892181460222",
+        "0.1422945892181460223"
+      ],
+      "dE_dk_cell": [
+        "7.350610611539043842E-16",
+        "7.350610611539043845E-16"
+      ],
+      "negative_zero_positive": [
+        3,
+        1,
+        4
+      ]
+    },
+    {
+      "chart": "tan",
+      "q": [
+        "0.5563585596755608579",
+        "0.5563585596755608581"
+      ],
+      "dE_dk_cell": [
+        "-7.038891761149223129E-16",
+        "-7.038891761149223124E-16"
+      ],
+      "negative_zero_positive": [
+        3,
+        1,
+        4
+      ]
+    },
+    {
+      "chart": "tan",
+      "q": [
+        "0.9889361309934751386",
+        "0.9889361309934751388"
+      ],
+      "dE_dk_cell": [
+        "6.974806687446718278E-16",
+        "6.974806687446718284E-16"
+      ],
+      "negative_zero_positive": [
+        3,
+        1,
+        4
+      ]
+    },
+    {
+      "chart": "cot",
+      "q": [
+        "0.4557211257487300276",
+        "0.4557211257487300277"
+      ],
+      "dE_dk_cell": [
+        "-6.500915557354106672E-16",
+        "-6.500915557354106667E-16"
+      ],
+      "negative_zero_positive": [
+        3,
+        1,
+        4
+      ]
+    },
+    {
+      "chart": "cot",
+      "q": [
+        "0.1807113518093777192",
+        "0.1807113518093777193"
+      ],
+      "dE_dk_cell": [
+        "6.308081137511758210E-16",
+        "6.308081137511758213E-16"
+      ],
+      "negative_zero_positive": [
+        3,
+        1,
+        4
+      ]
+    }
+  ]
+}

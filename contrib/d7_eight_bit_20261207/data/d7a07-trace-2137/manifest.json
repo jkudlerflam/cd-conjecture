@@ -1,0 +1,51 @@
+{
+  "run": "d7a07-trace-2137",
+  "host": "ias-cluster",
+  "remote_dir": "~/cd-conjecture/runs/d7a07-trace-2137",
+  "git_head": "dd74d17e72f48f83915a9a3d6e6d4c0d90e11703",
+  "git_status_selected": [
+    "?? contrib/d7_eight_bit_20261207/branches/trace.job.json",
+    "?? contrib/d7_eight_bit_20261207/branches/trace.py"
+  ],
+  "recipe": "contrib/d7_eight_bit_20261207/branches/trace.job.json",
+  "files": [
+    "contrib/d7_eight_bit_20261207/branches/coefficients.c",
+    "contrib/d7_eight_bit_20261207/branches/search.py",
+    "contrib/d7_eight_bit_20261207/branches/trace.job.json",
+    "contrib/d7_eight_bit_20261207/branches/trace.py",
+    "contrib/d7_larger_n_20261129/inverse_search/inverse.py",
+    "contrib/d7_seven_bit_retuning_20261203/harmonics/five_node_solutions.json"
+  ],
+  "command": [
+    "python",
+    "contrib/d7_eight_bit_20261207/branches/trace.py",
+    "--first",
+    "1.02",
+    "--last",
+    ".0038",
+    "--steps",
+    "51",
+    "--starts",
+    "24",
+    "--extra-starts",
+    "240",
+    "--restart-interval",
+    "5",
+    "--seed",
+    "812072",
+    "--output",
+    "../results/trace8.json"
+  ],
+  "cwd": "src",
+  "seed": 812072,
+  "resources": {
+    "account": "physics",
+    "partition": "typhon",
+    "nodes": 1,
+    "ntasks": 1,
+    "cpus-per-task": 1,
+    "mem": "2G",
+    "time": "00:05:00",
+    "qos": "short"
+  }
+}

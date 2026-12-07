@@ -1,0 +1,27 @@
+{
+  "accounting": {
+    "JobIDRaw": "17873155",
+    "JobName": "cd-d7a07-skew-2132",
+    "State": "COMPLETED",
+    "ExitCode": "0:0",
+    "Elapsed": "00:00:03",
+    "AllocCPUS": "1",
+    "ReqMem": "2G",
+    "Timelimit": "00:05:00",
+    "NodeList": "typhon-node14",
+    "Partition": "typhon",
+    "Account": "physics",
+    "QOS": "short",
+    "Submit": "2026-12-07T16:32:13",
+    "Start": "2026-12-07T16:32:13",
+    "End": "2026-12-07T16:32:16"
+  },
+  "snapshot_sha256": "9040897eb5adc36cc7a99c27e0553acee4279f62142a010449611602eaa4325c",
+  "source_sha256": {
+    "contrib/d7_eight_bit_20261207/endpoint/pfaffian.py": "446e2acdebeedfbf45596f48620222fea0879f6806067e55ec1dfe3306a6b1de",
+    "contrib/d7_eight_bit_20261207/jobs/endpoints.json": "9c42ff6dec034a7428d386359324a0472ab01e9512970d496e594622b975efc3"
+  },
+  "result_sha256": {
+    "endpoints.json": "49cc4a8af4db3177ccce3b2daed90173677a1bfdfaf0b05e657fd1dcf16076d4"
+  }
+}

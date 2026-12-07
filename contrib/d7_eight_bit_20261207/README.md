@@ -23,3 +23,9 @@ gap is a separate microscopic hierarchy. The two researchers derived
 the near-pole reduction and the auditor rebuilt the physical grid and
 checked every root. The manager reproduced the first exact certificate.
 [Exact input and conventions](INTERFACE.md) · [Full-grid certificate](witnesses/near_pole_grid.json)
+
+An ordinary-gap member at a=2.205962 gives ten simple crossings in
+ordered band 4, with a minimum pair chord above .00506041408. Both
+branches have independent rational and physical-grid audits. At two
+real control backgrounds every possible imaginary LL and RR swap
+choice yields at most ten unit roots. [Claim ledger](CLAIMS.md) · [Ordinary-gap member](branches/README.md) · [Six-pair obstruction](algebra/README.md) · [IAS data](RUNS.md)

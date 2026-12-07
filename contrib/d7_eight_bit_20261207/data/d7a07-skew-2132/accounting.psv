@@ -1,0 +1,2 @@
+JobIDRaw|JobName|State|ExitCode|Elapsed|AllocCPUS|ReqMem|Timelimit|NodeList|Partition|Account|QOS|Submit|Start|End
+17873155|cd-d7a07-skew-2132|COMPLETED|0:0|00:00:03|1|2G|00:05:00|typhon-node14|typhon|physics|short|2026-12-07T16:32:13|2026-12-07T16:32:13|2026-12-07T16:32:16
