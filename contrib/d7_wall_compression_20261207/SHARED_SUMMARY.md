@@ -1,0 +1,7 @@
+# Seven-state wall result for the campaign
+
+The trimer $WWW$ supports a signed two-channel port on exactly seven physical states. The two arms read the same payload index. The rescaled large-mass hopping tends to a positive definite moment Gram, and a small ordinary hopping separates its eigenvalues. Thus, for every $n\ge1$, the selected leading quadratic symbol has exactly $n$ simple reciprocal Fermi pairs. The finite physical bond, signs, scale schedule and endpoint filter are explicit. [Derivation](TRIMER.md) · [Parameters and finite certificates](trimer_checks.json)
+
+A wall chemical potential selects three markers followed by $n$ data at the scalar orders on sufficiently long compatible finite rings. An independent audit reconstructed the source, checked full two-cell occupation matrices for $n=1,2$ and enumerated 5,376 marker masks. The perturbative matching threshold may depend on ring length. Opposite-pair momentum sums coincide for $n\ge2$ in the real schedule. Uniform thermodynamic selection, a chiral nonresonance theorem and microscopic interacting central charge remain open. [Selector](wall_device/SELECTOR_AUDIT.md) · [Audit data](audit/trimer_checks.json)
+
+The shared express symbol loses a species label at a signed port. A two-marker prototype returns to split markers in four physical operations, and a separate exact escort code has an early conversion in ten. None of these examples bounds the dimension of other architectures. [Additional devices](INTERFACE.md)

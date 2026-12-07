@@ -1,0 +1,152 @@
+{
+  "letter_key": {
+    "X": "X_A",
+    "Y": "X_B"
+  },
+  "dimer": {
+    "B": {
+      "channels": {
+        "XWWB": {
+          "arrows": 3,
+          "shortest_paths": 1,
+          "sample": [
+            "0WW0",
+            "XBW0",
+            "XWB0",
+            "XWWB"
+          ]
+        },
+        "YWWA": {
+          "arrows": 3,
+          "shortest_paths": 1,
+          "sample": [
+            "0WW0",
+            "0WBA",
+            "0BWA",
+            "YWWA"
+          ]
+        }
+      },
+      "split": {
+        "0W0W": {
+          "arrows": 4,
+          "shortest_paths": 1,
+          "sample": [
+            "00WW",
+            "0XBW",
+            "X0BW",
+            "XB0W",
+            "0W0W"
+          ]
+        }
+      },
+      "run_lengths": {
+        "000W00": {
+          "arrows": 4,
+          "shortest_paths": 1,
+          "sample": [
+            "00WW00",
+            "00WBA0",
+            "00B0A0",
+            "000BA0",
+            "000W00"
+          ]
+        },
+        "00WWW0": {
+          "arrows": 4,
+          "shortest_paths": 1,
+          "sample": [
+            "00WW00",
+            "00WBA0",
+            "00WB0A",
+            "00WWBA",
+            "00WWW0"
+          ]
+        }
+      }
+    },
+    "Y": {
+      "channels": {
+        "XWWB": {
+          "arrows": 3,
+          "shortest_paths": 1,
+          "sample": [
+            "0WW0",
+            "XYW0",
+            "XWY0",
+            "XWWB"
+          ]
+        },
+        "YWWA": {
+          "arrows": 3,
+          "shortest_paths": 1,
+          "sample": [
+            "0WW0",
+            "0WYA",
+            "0YWA",
+            "YWWA"
+          ]
+        }
+      },
+      "split": {
+        "0W0W": {
+          "arrows": 4,
+          "shortest_paths": 1,
+          "sample": [
+            "00WW",
+            "0XYW",
+            "X0YW",
+            "XY0W",
+            "0W0W"
+          ]
+        }
+      },
+      "run_lengths": {
+        "00W000": {
+          "arrows": 4,
+          "shortest_paths": 1,
+          "sample": [
+            "00WW00",
+            "0XYW00",
+            "0X0Y00",
+            "0XY000",
+            "00W000"
+          ]
+        },
+        "0WWW00": {
+          "arrows": 4,
+          "shortest_paths": 1,
+          "sample": [
+            "00WW00",
+            "0XYW00",
+            "X0YW00",
+            "XYWW00",
+            "0WWW00"
+          ]
+        }
+      }
+    }
+  },
+  "sufficient_D_for_selector_only": [
+    {
+      "n": 1,
+      "D": 128,
+      "bounds_pass": true
+    },
+    {
+      "n": 2,
+      "D": 4096,
+      "bounds_pass": true
+    },
+    {
+      "n": 3,
+      "D": 65536,
+      "bounds_pass": true
+    },
+    {
+      "n": 8,
+      "D": 274877906944,
+      "bounds_pass": true
+    }
+  ]
+}

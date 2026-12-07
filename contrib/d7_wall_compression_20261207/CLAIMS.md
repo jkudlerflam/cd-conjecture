@@ -1,0 +1,10 @@
+# Claims and audit
+
+| Result | Exact scope | Evidence |
+| --- | --- | --- |
+| Signed pair source and mask return | At order $\lambda h/(2U)$ the last three sites of each run of length at least three emit $X_A W B-X_B W A$. With at least three surviving markers, a leading return reconstructs the original mask. | [Schur reductions](TRIMER.md) and [independent exhaustive mask check](audit/trimer_checks.json) |
+| Scalar selection | Among mixed layouts and exceptional low-marker sectors, the leading scalar weights select the translates of the period-$(n+3)$ layout on sufficiently long compatible finite rings. The single wall chemical potential suffices. | [One-control comparison](wall_device/SELECTOR_AUDIT.md), [independent two-control comparison](audit/TRIMER_SELECTOR.md) and [endpoint bounds](shared_rail/TRIMER_SELECTOR_CHECK.md) |
+| Leading quadratic band | For every fixed integer $n\ge1$ there are finite $D,w,e$ with exactly $2n$ simple momenta in the leading quadratic symbol. The physical bond is repeated on every nearest-neighbour link. | [Equal-index Gram limit and small-hopping proof](TRIMER.md), [exact examples](trimer_checks.json) and [full occupation-space checks](audit/trimer_checks.json) |
+| Restricted failures | The specified shared express symbol permits an unwanted first-order conversion in the return. The specified two-marker bridges split or translate the wall. The companion code has an early-conversion path. A separate exact obstruction assumes freely attachable six-state bulk exteriors. | [Signed return audit](audit/README.md), [restricted wall theorem](wall_device/RECTANGULAR_WALL.md) and [companion check](shared_rail/README.md) |
+
+**Open.** The proved real band has reciprocal momenta, with repeated opposite-pair sums when $n\ge2$. A chiral seven-state all-size nonresonance result, ring-uniform microscopic control, interaction stability and an unbounded unitary compact Virasoro central charge for this Hamiltonian remain open. These results give no lower bound on the minimum possible physical dimension.

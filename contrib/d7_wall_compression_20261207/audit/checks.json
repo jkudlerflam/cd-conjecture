@@ -1,0 +1,308 @@
+{
+  "d8_minus_CdaggerC_source": {
+    "0P0": -2,
+    "XPB": -1,
+    "YPA": 1
+  },
+  "d7_minus_CdaggerC_source": {
+    "0P0": -2,
+    "XPB": -1,
+    "XPA": 1
+  },
+  "parameters": {
+    "a": 4,
+    "D": 1,
+    "w": "1/2",
+    "shared_Q_word_test_U": 100,
+    "elementary_bridge_halfport_conversion_moduli": 1
+  },
+  "merged_halfport_return": {
+    "initial": "0P00",
+    "final": "0P01",
+    "moves": 5,
+    "weight_with_onsite_detunings": "-113/91990080",
+    "shortest_paths": [
+      [
+        "0P00",
+        "XQ00",
+        "XPB0",
+        "0QB0",
+        "0QA1",
+        "0P01"
+      ],
+      [
+        "0P00",
+        "XQ00",
+        "XPB0",
+        "XPA1",
+        "0QA1",
+        "0P01"
+      ]
+    ]
+  },
+  "code_interval_denominator": 1000000000000000000,
+  "code_responses": [
+    {
+      "n": 1,
+      "shared_X_sign_on_1": 1,
+      "literal_two_cell_dimension": 81,
+      "left_flip": [
+        316035268,
+        316035269
+      ],
+      "right_flip": [
+        -12910116598703116,
+        -12910116598703115
+      ],
+      "periodic_flip": [
+        -12910116282667848,
+        -12910116282667847
+      ],
+      "changed_left_word_scalar_cost": [
+        -1,
+        1
+      ]
+    },
+    {
+      "n": 1,
+      "shared_X_sign_on_1": -1,
+      "literal_two_cell_dimension": 81,
+      "left_flip": [
+        -316035269,
+        -316035268
+      ],
+      "right_flip": [
+        -12910116598703116,
+        -12910116598703115
+      ],
+      "periodic_flip": [
+        -12910116914738384,
+        -12910116914738383
+      ],
+      "changed_left_word_scalar_cost": [
+        -1,
+        1
+      ]
+    },
+    {
+      "n": 1,
+      "shared_X_sign_on_1": null,
+      "literal_two_cell_dimension": 81,
+      "left_flip": [
+        -1,
+        1
+      ],
+      "right_flip": [
+        -14664705607164543,
+        -14664705607164542
+      ],
+      "periodic_flip": [
+        -14664705607164543,
+        -14664705607164542
+      ],
+      "changed_left_word_scalar_cost": [
+        12467420123820656,
+        12467420123820657
+      ]
+    },
+    {
+      "n": 2,
+      "shared_X_sign_on_1": 1,
+      "literal_two_cell_dimension": 144,
+      "left_flip": [
+        4315703,
+        4315704
+      ],
+      "right_flip": [
+        -12909866245160569,
+        -12909866245160568
+      ],
+      "periodic_flip": [
+        -12909866240844865,
+        -12909866240844864
+      ],
+      "changed_left_word_scalar_cost": [
+        -1,
+        1
+      ]
+    },
+    {
+      "n": 2,
+      "shared_X_sign_on_1": -1,
+      "literal_two_cell_dimension": 144,
+      "left_flip": [
+        -4315704,
+        -4315703
+      ],
+      "right_flip": [
+        -12909866245160569,
+        -12909866245160568
+      ],
+      "periodic_flip": [
+        -12909866249476273,
+        -12909866249476272
+      ],
+      "changed_left_word_scalar_cost": [
+        -1,
+        1
+      ]
+    },
+    {
+      "n": 2,
+      "shared_X_sign_on_1": null,
+      "literal_two_cell_dimension": 144,
+      "left_flip": [
+        -1,
+        1
+      ],
+      "right_flip": [
+        -14672415258604360,
+        -14672415258604359
+      ],
+      "periodic_flip": [
+        -14672415258604360,
+        -14672415258604359
+      ],
+      "changed_left_word_scalar_cost": [
+        707029396994157,
+        707029396994158
+      ]
+    }
+  ],
+  "dimer_returns": {
+    "B": [
+      {
+        "initial": "0WW00",
+        "final": "0W0W0",
+        "moves": 4,
+        "weight_with_onsite_detunings": "-1/2048",
+        "shortest_paths": [
+          [
+            "0WW00",
+            "0WBA0",
+            "0WB0A",
+            "0W0BA",
+            "0W0W0"
+          ]
+        ]
+      },
+      {
+        "initial": "00WW",
+        "final": "0W0W",
+        "moves": 4,
+        "weight_with_onsite_detunings": "-1/1458",
+        "shortest_paths": [
+          [
+            "00WW",
+            "0XBW",
+            "X0BW",
+            "XB0W",
+            "0W0W"
+          ]
+        ]
+      },
+      {
+        "initial": "0WW00",
+        "final": "00WW0",
+        "moves": 6,
+        "weight_with_onsite_detunings": "-3/131072",
+        "shortest_paths": [
+          [
+            "0WW00",
+            "0WBA0",
+            "0B0A0",
+            "00BA0",
+            "00B0A",
+            "00WBA",
+            "00WW0"
+          ],
+          [
+            "0WW00",
+            "0WBA0",
+            "0B0A0",
+            "0B00A",
+            "00B0A",
+            "00WBA",
+            "00WW0"
+          ],
+          [
+            "0WW00",
+            "0WBA0",
+            "0WB0A",
+            "0B00A",
+            "00B0A",
+            "00WBA",
+            "00WW0"
+          ]
+        ]
+      }
+    ],
+    "Y": [
+      {
+        "initial": "0WW00",
+        "final": "0W0W0",
+        "moves": 4,
+        "weight_with_onsite_detunings": "-1/1458",
+        "shortest_paths": [
+          [
+            "0WW00",
+            "0WYA0",
+            "0WY0A",
+            "0W0YA",
+            "0W0W0"
+          ]
+        ]
+      },
+      {
+        "initial": "00WW",
+        "final": "0W0W",
+        "moves": 4,
+        "weight_with_onsite_detunings": "-1/1000",
+        "shortest_paths": [
+          [
+            "00WW",
+            "0XYW",
+            "X0YW",
+            "XY0W",
+            "0W0W"
+          ]
+        ]
+      },
+      {
+        "initial": "0WW00",
+        "final": "00WW0",
+        "moves": 6,
+        "weight_with_onsite_detunings": "-3/100000",
+        "shortest_paths": [
+          [
+            "0WW00",
+            "XYW00",
+            "X0Y00",
+            "0XY00",
+            "0X0Y0",
+            "0XYW0",
+            "00WW0"
+          ],
+          [
+            "0WW00",
+            "XYW00",
+            "X0Y00",
+            "X00Y0",
+            "0X0Y0",
+            "0XYW0",
+            "00WW0"
+          ],
+          [
+            "0WW00",
+            "XYW00",
+            "X0Y00",
+            "X00Y0",
+            "X0YW0",
+            "0XYW0",
+            "00WW0"
+          ]
+        ]
+      }
+    ]
+  }
+}

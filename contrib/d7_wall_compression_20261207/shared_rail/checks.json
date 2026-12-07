@@ -1,0 +1,164 @@
+{
+  "alphabet": "01ABZPQ",
+  "charge": {
+    "0": 0,
+    "1": 2,
+    "A": -1,
+    "B": 1,
+    "Z": 0,
+    "P": 0,
+    "Q": 1
+  },
+  "two_tag_grammar": [
+    {
+      "bulk_sites": 2,
+      "legal_bulk_words": 3,
+      "outgoing_moves_with_wall_states": 8
+    },
+    {
+      "bulk_sites": 3,
+      "legal_bulk_words": 24,
+      "outgoing_moves_with_wall_states": 176
+    },
+    {
+      "bulk_sites": 4,
+      "legal_bulk_words": 132,
+      "outgoing_moves_with_wall_states": 1368
+    },
+    {
+      "bulk_sites": 5,
+      "legal_bulk_words": 624,
+      "outgoing_moves_with_wall_states": 8032
+    },
+    {
+      "bulk_sites": 6,
+      "legal_bulk_words": 2736,
+      "outgoing_moves_with_wall_states": 41632
+    }
+  ],
+  "local_return": {
+    "open_six_site_path": [
+      "1ZZP00",
+      "1ZAQ00",
+      "1ZAPB0",
+      "Z1APB0",
+      "Z1AP0B",
+      "Z0BP0B",
+      "Z0BP1A",
+      "0ZBP1A",
+      "0ZBPA1",
+      "0ZZQA1",
+      "0ZZP01"
+    ],
+    "minimum_steps": 10,
+    "shortest_paths": 246,
+    "amplitude_monomial": "wall^4 * conversion^2 * escort^2 * ordinary^2",
+    "product_sign": 1
+  },
+  "three_tag_neutral": {
+    "left_pin": 5,
+    "right_pin": 7,
+    "binding": 3,
+    "cases": [
+      {
+        "bits": 3,
+        "atlas_size": 20,
+        "diagonal_second_order": [
+          "-8/15",
+          "-10/21"
+        ],
+        "minimum_orientation_hops": 3
+      },
+      {
+        "bits": 4,
+        "atlas_size": 35,
+        "diagonal_second_order": [
+          "-8/15",
+          "-10/21"
+        ],
+        "minimum_orientation_hops": 4
+      },
+      {
+        "bits": 5,
+        "atlas_size": 56,
+        "diagonal_second_order": [
+          "-8/15",
+          "-10/21"
+        ],
+        "minimum_orientation_hops": 5
+      },
+      {
+        "bits": 6,
+        "atlas_size": 84,
+        "diagonal_second_order": [
+          "-8/15",
+          "-10/21"
+        ],
+        "minimum_orientation_hops": 6
+      },
+      {
+        "bits": 7,
+        "atlas_size": 120,
+        "diagonal_second_order": [
+          "-8/15",
+          "-10/21"
+        ],
+        "minimum_orientation_hops": 7
+      },
+      {
+        "bits": 8,
+        "atlas_size": 165,
+        "diagonal_second_order": [
+          "-8/15",
+          "-10/21"
+        ],
+        "minimum_orientation_hops": 8
+      },
+      {
+        "bits": 9,
+        "atlas_size": 220,
+        "diagonal_second_order": [
+          "-8/15",
+          "-10/21"
+        ],
+        "minimum_orientation_hops": 9
+      },
+      {
+        "bits": 10,
+        "atlas_size": 286,
+        "diagonal_second_order": [
+          "-8/15",
+          "-10/21"
+        ],
+        "minimum_orientation_hops": 10
+      },
+      {
+        "bits": 11,
+        "atlas_size": 364,
+        "diagonal_second_order": [
+          "-8/15",
+          "-10/21"
+        ],
+        "minimum_orientation_hops": 11
+      },
+      {
+        "bits": 12,
+        "atlas_size": 455,
+        "diagonal_second_order": [
+          "-8/15",
+          "-10/21"
+        ],
+        "minimum_orientation_hops": 12
+      },
+      {
+        "bits": 13,
+        "atlas_size": 560,
+        "diagonal_second_order": [
+          "-8/15",
+          "-10/21"
+        ],
+        "minimum_orientation_hops": 13
+      }
+    ]
+  }
+}

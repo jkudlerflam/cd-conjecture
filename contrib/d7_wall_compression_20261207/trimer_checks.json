@@ -1,0 +1,42 @@
+{
+  "physical_states": [
+    "0",
+    "1",
+    "A",
+    "B",
+    "XA",
+    "XB",
+    "W"
+  ],
+  "reversible_transitions": 15,
+  "termination": 1,
+  "finite_members": [
+    {
+      "n": 1,
+      "mass": 4,
+      "ordinary_hop": "1/4",
+      "express_gap": 65536,
+      "field": "1/1844674407370955161600000000",
+      "tree_size": 3,
+      "exact_simple_Fermi_points": 2
+    },
+    {
+      "n": 2,
+      "mass": 4,
+      "ordinary_hop": "1/4",
+      "express_gap": 65536,
+      "field": "1/792281625142643375935439503360000000000000000",
+      "tree_size": 5,
+      "exact_simple_Fermi_points": 4
+    },
+    {
+      "n": 3,
+      "mass": 4,
+      "ordinary_hop": "1/4",
+      "express_gap": 65536,
+      "field": "1/340282366920938463463374607431768211456000000000000000000000000",
+      "tree_size": 7,
+      "exact_simple_Fermi_points": 6
+    }
+  ]
+}
