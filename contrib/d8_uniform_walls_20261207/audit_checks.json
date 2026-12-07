@@ -1,0 +1,163 @@
+{
+  "flanks": {
+    "cross_norm": 1.414213562373,
+    "source_gram_diagonal": [
+      2,
+      0,
+      0,
+      0
+    ]
+  },
+  "geometry": {
+    "min_length": 3,
+    "max_length": 12,
+    "wall_position_patterns": 8184
+  },
+  "quadratic_wall_rotation": {
+    "walls": "1010",
+    "dimension": 144,
+    "interwall_Q_exchange_nonzero_entries": 48,
+    "commutes_with_Q_count": true,
+    "bilaterally_zero_on_all_P": true
+  },
+  "literal_four_site_real_rings": {
+    "a": 4,
+    "D": 1,
+    "w": 0.5,
+    "lambda": 0.03125,
+    "U": 32,
+    "g": 0.25,
+    "u": -0.25,
+    "chi": 0,
+    "nu": 0,
+    "c": 0.5,
+    "bulk_cut_charge_transfers": [
+      [
+        -3,
+        3
+      ],
+      [
+        -2,
+        2
+      ],
+      [
+        -1,
+        1
+      ],
+      [
+        1,
+        -1
+      ],
+      [
+        2,
+        -2
+      ],
+      [
+        3,
+        -3
+      ]
+    ],
+    "sectors": {
+      "0000": {
+        "bottom": -6.1035156e-05,
+        "bound": -6.103515625e-05,
+        "charge_blocks": 13
+      },
+      "1000": {
+        "bottom": 0.007564670178,
+        "bound": -0.01568603515625,
+        "charge_blocks": 11
+      },
+      "1010": {
+        "bottom": 0.016721509979,
+        "bound": -0.03131103515625,
+        "charge_blocks": 9
+      },
+      "1100": {
+        "bottom": 0.070211743036,
+        "bound": 0.03118896484375,
+        "charge_blocks": 9
+      },
+      "1110": {
+        "bottom": 0.133466261997,
+        "bound": 0.07806396484375,
+        "charge_blocks": 7
+      },
+      "1111": {
+        "bottom": 0.25,
+        "bound": 0.18743896484375,
+        "charge_blocks": 5
+      }
+    }
+  },
+  "literal_four_site_chiral_rings": {
+    "a": 4,
+    "D": 1,
+    "w": 0.5,
+    "lambda": 0.03125,
+    "U": 32,
+    "g": 0.25,
+    "u": 0.25,
+    "chi": 0.25,
+    "nu": 0,
+    "c": 0.5,
+    "bulk_cut_charge_transfers": [
+      [
+        -3,
+        3
+      ],
+      [
+        -2,
+        2
+      ],
+      [
+        -1,
+        1
+      ],
+      [
+        1,
+        -1
+      ],
+      [
+        2,
+        -2
+      ],
+      [
+        3,
+        -3
+      ]
+    ],
+    "sectors": {
+      "0000": {
+        "bottom": -1.5258789e-05,
+        "bound": -6.103515625e-05,
+        "charge_blocks": 13
+      },
+      "1000": {
+        "bottom": 0.00758117336,
+        "bound": -0.01568603515625,
+        "charge_blocks": 11
+      },
+      "1010": {
+        "bottom": 0.016721509979,
+        "bound": -0.03131103515625,
+        "charge_blocks": 9
+      },
+      "1100": {
+        "bottom": 0.070211743036,
+        "bound": 0.03118896484375,
+        "charge_blocks": 9
+      },
+      "1110": {
+        "bottom": 0.133466261997,
+        "bound": 0.07806396484375,
+        "charge_blocks": 7
+      },
+      "1111": {
+        "bottom": 0.25,
+        "bound": 0.18743896484375,
+        "charge_blocks": 5
+      }
+    }
+  }
+}

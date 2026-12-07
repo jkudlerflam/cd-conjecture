@@ -96,7 +96,7 @@ $$
 
 On the endpoint-pinned space $4c(g)$ improves to $2c(g)$. Taking the square bracket positive at a fixed nonzero $g$ gives a uniform energy gap between wall-position sectors in $H^{[2]}$. At $g=t$ any fixed finite $M,D,e$ satisfying the scalar inequalities permits this choice. Long wrong intervals keep a cost proportional to their excess length.
 
-For $s=1,2$ on sufficiently long rings the two physical flanks of a wall are distinct. A joint pair source has norm at most $s\sqrt 2$; in the one-wall case the two heads move in the same interval and retain the same per-head row bound. Hence
+For $s=1,2$ on sufficiently long rings the two physical flanks of a wall are distinct. A joint pair source has norm at most $s\sqrt 2$. In the one-wall case the two heads move in the same interval and retain the same per-head row bound. Hence
 
 $$
 E^{[2]}_{s}\ge-\lambda^2\left[s|\nu|+\frac{2s^2}{5-2|g|}+e_+g^2L\right].
