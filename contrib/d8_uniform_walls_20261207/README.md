@@ -47,15 +47,26 @@ $$
 
 with $v,\eta$ specified in the seam proof. The left side tends to zero. Cutting every target seam gives $E_*\le-\kappa\lambda^2 L/2$ under this test. Completing the microscopic $Q$ square bounds each $s\le2$ competitor below by $2\lambda A-(16-\nu)_+s\lambda^2-[(-u)_++|\chi|]\tau L$. These two inequalities give the stated few-wall margin. The independent audit also gives a uniform target trial using products of finite open patches. [Few-wall proof and review](AUDIT.md)
 
+A second proof uses local rotations to remove the first two carrier couplings to the data, followed by a local rotation for the endpoint penalty. A variational replacement in one cell then bounds the change in the exact ground energy from deleting terms at a cut. This gives its own explicit sufficient constants. [Local repair proof](MICRO.md)
+
+## An explicit sufficient coupling for a chiral member
+
+For the original terminated eleven-bit controls $M=13$, $w=1/2$, $D=4^{15}$ and the original chemical potential, $t=2^{-400}$ satisfies the seam test for all $|u|,|\chi|\le1$. All compatible lengths $L\ge14\cdot 2^{781}$ suffice. These conservative thresholds are exact rational inequalities. They include the published $u=\chi=10^{-41}|T_{00}|$ example, since the two-head gap and the two orthogonal projections in the transfer formula give $|T_{00}|\le2/4^3$. Thus a physical member with nine separated **leading** Fermi pairs has a selected microscopic ground sector at fixed couplings. For other chiral members the same conclusion applies at rail parameters satisfying the scalar inequality. [Eleven-bit leading-band certificate](../d8_wall_band_20261204/chirality/README.md) · [Exact parameter test](check_budget.py)
+
 ## Reproduction and provenance
 
 The coordinator developed the single-seam identity and the length-weighted comparison. Three fresh GPT-6.2 Astra workers used Max reasoning, including a dedicated independent auditor. The boundary and microscopic researchers and the auditor reviewed the local estimates. The computations test the mechanism on small systems. The proof supplies the ring-size-uniform bound. No Typhon jobs were submitted. [Launch and review record](PROVENANCE.md)
 
-From this directory, the following checks require NumPy and run in seconds on the development machine.
+From this directory, the word, audit and seam checks use NumPy, with SciPy also required for the seam check. The budget checks use the Python standard library. All run locally in seconds.
 
 ~~~sh
 python3 boundary_check.py
 python3 audit_check.py
+python3 check_seam.py
+python3 check_budget.py
+python3 micro_check.py
 ~~~
 
-The boundary check uses unequal one-head trees and literal physical-word matrices. The audit checks the microscopic four-site bond with both real and chiral data controls, across all charge blocks of the six listed wall patterns. [Boundary output](boundary_checks.json) · [Audit output](audit_checks.json)
+The boundary check uses unequal one-head trees and literal physical-word matrices. The audit checks the microscopic four-site bond with both real and chiral data controls, across all charge blocks of the six listed wall patterns. It also checks both Taylor coefficients of the wall rotation exactly on a shared bulk site. [Boundary output](boundary_checks.json) · [Audit output](audit_checks.json)
+
+The six-site seam check compares the physical charge-zero energy with the same rotated Hamiltonian with one pair term turned off. It uses the physical $U=t^{-30}$ at $t=1/4,1/8,1/16$. Scaling the $Q$ coordinates before a Schur solve keeps the small energy difference measurable. In the adjacent-wall pattern with bulk lengths $(0,1,2)$, the cost in units of $\lambda^2$ is $0.204926061$ at $t=1/16$, compared with the scalar prediction $0.204921674$. After removing that scalar and dividing by $g^2$, the first correction is approximately $0.00112$, compared with the word coefficient $0.00113$. These short rings test a local response at diagnostic rail parameters. [Physical seam output](seam_checks.json)

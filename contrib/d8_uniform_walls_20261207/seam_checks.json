@@ -1,0 +1,95 @@
+{
+  "method": "physical charge-zero seam edit, rescaled Schur pencil",
+  "a": 4,
+  "D": 1,
+  "w": 0.5,
+  "u": -0.25,
+  "chi": 0.25,
+  "nu": 0,
+  "tests": [
+    {
+      "intervals": [
+        1,
+        1,
+        1
+      ],
+      "wall_index": 0,
+      "t": 0.25,
+      "dimension": 171,
+      "scalar_prediction": 0.204347826,
+      "measured": 0.204285188,
+      "g_squared_prediction": 0.0,
+      "measured_excess_over_g_squared": -0.001002203
+    },
+    {
+      "intervals": [
+        1,
+        1,
+        1
+      ],
+      "wall_index": 0,
+      "t": 0.125,
+      "dimension": 171,
+      "scalar_prediction": 0.204347826,
+      "measured": 0.204345869,
+      "g_squared_prediction": 0.0,
+      "measured_excess_over_g_squared": -0.000125273
+    },
+    {
+      "intervals": [
+        1,
+        1,
+        1
+      ],
+      "wall_index": 0,
+      "t": 0.0625,
+      "dimension": 171,
+      "scalar_prediction": 0.204347826,
+      "measured": 0.204347765,
+      "g_squared_prediction": 0.0,
+      "measured_excess_over_g_squared": -1.562e-05
+    },
+    {
+      "intervals": [
+        0,
+        1,
+        2
+      ],
+      "wall_index": 2,
+      "t": 0.25,
+      "dimension": 171,
+      "scalar_prediction": 0.204921674,
+      "measured": 0.204950284,
+      "g_squared_prediction": 0.001133624,
+      "measured_excess_over_g_squared": 0.000457765
+    },
+    {
+      "intervals": [
+        0,
+        1,
+        2
+      ],
+      "wall_index": 2,
+      "t": 0.125,
+      "dimension": 171,
+      "scalar_prediction": 0.204921674,
+      "measured": 0.20493807,
+      "g_squared_prediction": 0.001133624,
+      "measured_excess_over_g_squared": 0.001049331
+    },
+    {
+      "intervals": [
+        0,
+        1,
+        2
+      ],
+      "wall_index": 2,
+      "t": 0.0625,
+      "dimension": 171,
+      "scalar_prediction": 0.204921674,
+      "measured": 0.204926061,
+      "g_squared_prediction": 0.001133624,
+      "measured_excess_over_g_squared": 0.00112322
+    }
+  ]
+}

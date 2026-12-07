@@ -58,7 +58,7 @@ $$
 
 Here the supports include the entire physical circuit footprint, including any tensor identities inside it. To verify (1), split the unchanged physical terms other than $UN$ and the wall flips into one on-site term and one two-site term per physical site, each of norm at most $J$. Wall chemical potentials and the $2\lambda$ scalar commute with the circuit. Conjugating a root of at most two sites involves at most $2+4+6=12$ unitary gates and extends its interval by at most three sites at either end. Its $k$th derivative in real $x$ has norm at most $24^k$ times its original norm, by the product rule and the isometry of unitary conjugation. A mass root after second order has remainder at most $U(24\alpha)^3/6=2304\lambda\alpha$. One flank flip after first order has remainder at most $U\alpha(24\alpha)^2/2=288\lambda\alpha$. A bounded root changes by at most $24J\alpha$. A bounded root can change only if its original support meets a wall gate. In particular its leftmost site is at distance at most two from a wall. Roots contributing to a given cell thus lie among its first or last four sites or within four sites outside it. The wall and flank roots satisfy the same count. Even allowing 40 possible root positions and five root terms per position gives (1). This bound also holds for roots anchored in a cell. This counting removes any dependence on the number of data sites deep inside a long interval.
 
-After subtracting $2\lambda N_0+\nu\lambda^2s$ for $s$ walls, the rotated physical operator belongs to the following set of finite matrices:
+For $s$ walls subtract the constant $2\lambda N_0+\nu\lambda^2s$. The resulting rotated operator is a member of the family
 
 $$
  H=H_0+\sum_i(\lambda b_i+f_i)+\lambda\sum_j z_jV_j
@@ -134,6 +134,16 @@ $$
 $$
 
 For an empty leg $V_j=F=0$ exactly. This proof is a local application of the variational ground-energy derivative. [Hellmann–Feynman and concavity, Appendix A.6–7](https://arxiv.org/pdf/physics/0411204#page=73)
+
+The same identity locates the first nonscalar correction more precisely. Extend the order-$g^2$ return operator $J^{(2)}$ of [BOUNDARY.md](BOUNDARY.md) by zero outside the local all-$P$, no-head space and outside its active $00$ flanks. For a ground density matrix $\rho_z$ of (2) at each seam strength $z$, one has
+
+$$
+ E(1)-E(0)=-2\lambda^2F+
+  2\lambda^2g^2\int_0^1 z\,{\rm Tr}(\rho_z J^{(2)})\,dz
+  +O(\lambda^3+\lambda^2g^4+\lambda r_0).
+$$
+
+Indeed the commutator step in (6) first gives $\langle V_j\rangle=-2\lambda z\langle T_j\rangle$ up to $4\sigma^2+32v\sigma+8r_0$. The even series gives $T_j=2FP\Pi_{00}-g^2 J^{(2)}+O(g^4)$ with a uniform norm bound. Equation (4) permits replacing $\langle P\Pi_{00}\rangle$ by one at cost $O(\lambda)$ on this schedule. The normalized ground projector is a measurable choice of $\rho_z$. Thus the displayed $t^{12}$ correction is nonpositive, with the expectation evaluated in the actual payload state along the interpolation. No limit or uniqueness of that payload state is required.
 
 ## Canonical open runs and the cost of deleting their boundary terms
 
