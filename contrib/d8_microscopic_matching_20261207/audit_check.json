@@ -2,6 +2,16 @@
   "charge": {
     "undirected_offdiagonal_bond_edges": 16,
     "rank_of_additive_charge_constraints": 5,
+    "letter_order": [
+      "0",
+      "1",
+      "A",
+      "B",
+      "XA",
+      "XB",
+      "P",
+      "Q"
+    ],
     "charges_in_letter_order": [
       0,
       2,

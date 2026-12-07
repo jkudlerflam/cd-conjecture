@@ -41,6 +41,7 @@ def check_physical_charge():
     assert total == [2] * len(history)
     return {"undirected_offdiagonal_bond_edges": len(rows),
             "rank_of_additive_charge_constraints": rank,
+            "letter_order": list(LETTERS),
             "charges_in_letter_order": list(charge.values()),
             "four_site_virtual_history": [list(word) for word in history],
             "physical_charge": total, "data_ones": [word.count("1") for word in history]}
@@ -84,8 +85,10 @@ def check_cyclic_jordan_wigner():
     correct = uncorrected_failures = 0
     for bits in product((0, 1), repeat=size):
         for x, i, j in product(range(cells), range(n), range(n)):
-            a = n*x+i
-            b = n*((x+1) % cells)+j
+            left_start = n*x
+            right_start = n*((x+1) % cells)
+            a = left_start+i
+            b = right_start+j
             if bits[a] == bits[b]:
                 continue
             # Annihilate the occupied orbital first, then create the empty orbital.
@@ -93,7 +96,7 @@ def check_cyclic_jordan_wigner():
             empty_src = list(bits)
             empty_src[src] = 0
             canonical = (-1)**(sum(bits[:src]) + sum(empty_src[:dst]))
-            local_word = tuple(bits[n*x:n*(x+1)]) + tuple(bits[n*((x+1)%cells):n*((x+1)%cells+1)])
+            local_word = bits[left_start:left_start+n] + bits[right_start:right_start+n]
             spin_sign = (-1)**sum(local_word[i+1:n+j])
             wrap = x == cells-1
             twist = (-1)**(sum(bits)-1) if wrap else 1
