@@ -1,0 +1,47 @@
+# Unpinned open chains at the staggered-chirality point
+
+We test the four-term physical qubit Hamiltonian at $\delta=1/8,\ h=1.755$. With open ends and Pauli operators the Hamiltonian is
+
+$$
+H=\sum_{j=0}^{L-2}\left[\frac{9}{16}X_jY_{j+1}
+ +\frac{7}{16}Y_jX_{j+1}+Z_jZ_{j+1}\right]-1.755\sum_{j=0}^{L-1}Z_j.
+$$
+
+Every physical site sees the full uniform field, including both ends. We use zero chirality field throughout initialization, optimization and measurement. The real-frame open Hamiltonian follows by rotating site $j$ about $Z$ by $j\pi/2$. Its bond has $J_x=[\delta+(-1)^j]/2$, $J_y=[\delta-(-1)^j]/2$, and $J_z=1$. This change of basis reverses the sign of each physical chirality and leaves the product of two chiralities invariant. [Gauge derivation](../qubit_chirality_field_diagram_20261118/THEORY.md)
+
+**[Numerical]** With no chiral pin, both spin parities show positive staggered-chirality correlations through 32 sites on the 64-site open chain. The result supports chiral correlations in the unperturbed model. Its dependence on size and bond dimension leaves the thermodynamic order parameter and the infrared central charge unresolved.
+
+## Measurement
+
+For $\kappa_i=X_iY_{i+2}-Y_iX_{i+2}$, define $q_i=(-1)^i(\kappa_i-\kappa_{i+1})/2$. A staggered chiral expectation $\langle\kappa_i\rangle=(-1)^i m$ gives $\langle q_i\rangle=m$. We measure the full two-point function $C_L(r)=\langle q_i q_{i+r}\rangle$ for even $4\le r\le L/2$, with the combined operator support centered on the chain. The chosen real state has zero one-point chirality because the operator is imaginary in the real frame. A superposition of two ordered vacua can have a nonzero long-distance two-point function. The sign and magnitude of the finite-chain correlator can also depend on the distance to an open end.
+
+We use the project's finite two-site parity-conserving DMRG and staggered-chirality contraction. For each length we start separately in both eigenvalues of $P=\prod_j Z_j$, using a random real state within the parity block. Each state is optimized first at $\chi=32$, then at 64. A real symmetry-preserving density-matrix mixer is used in the first two sweeps. The fixed-$\chi$ stopping rule requires at least three sweeps without the mixer, total-energy drift below $2\times10^{-9}$ and drift below $2\times10^{-5}$ in entropy averaged over the 13 central cuts. Each stage is capped at seven sweeps without the mixer. All reported cut entropies use natural logarithms. [Solver](../../codex/work_C190/z2dmrg.py) · [Chirality contraction](../vdelta8_rerun_20261125/scripts/meas/kappa.py)
+
+## Independent normalization check
+
+At $L=8$, dense diagonalization in each parity block of the **original physical Pauli Hamiltonian** checks the variational energies and the four-term operator product for $C_8(4)$. The exact energies are $-8.81462435785044$ (even) and $-8.83428753119032$ (odd), and the corresponding correlators are $+0.1148621316$ and $-0.0003116572$. The largest absolute differences are $5.4\times10^{-15}$ in energy and $9.5\times10^{-12}$ in the correlator.
+
+## Finite-chain results
+
+The table gives total variational energies and selected centered correlators at $\chi=64$. The same spin-parity branch has lower energy at both bond dimensions for each length. The last column compares the stopping rule above at fixed $\chi=64$. The small parity splittings do not count chiral vacua. The chirality operator preserves spin parity.
+
+| $L$ | Parity | Energy | $C_L(8)$ | $C_L(16)$ | $C_L(L/2)$ | Stopping rule met |
+|---:|:---|---:|---:|---:|---:|:---|
+| 32 | even | −33.196011906 | 0.02933 | 0.00734 | 0.00734 | yes |
+| 32 | odd  | −33.195945135 | 0.03126 | 0.00770 | 0.00770 | yes |
+| 48 | even | −49.446295035 | 0.02128 | 0.01646 | 0.02022 | yes |
+| 48 | odd  | −49.446330770 | 0.02134 | 0.01636 | 0.01950 | no |
+| 64 | even | −65.696008259 | 0.02773 | 0.01524 | 0.01519 | no |
+| 64 | odd  | −65.695990340 | 0.02813 | 0.01533 | 0.01532 | no |
+
+At $L=64$ on the lower even branch, $C_{64}(r)$ ranges from 0.01372 to 0.01977 over even $16\le r\le32$, with substantial oscillations. The two bond dimensions give $C_{64}(32)=0.00999,\ 0.01519$. The staggered one-point function vanishes to numerical precision on every measured real state. For comparison, the published infinite-chain variational value at $\chi=200$ gives $|m|^2=0.02335$. The finite-chain correlators remain sensitive to boundaries and truncation. [Infinite-chain ladder](../d2_xy_yx_chirality_imps_20261118/tables/target_ladders.txt)
+
+**Entropy.** In the lower-energy parity at each size, the central-quarter average entropy is 1.39965, 1.53968 and 1.65748 at $\chi=64$. Fitting successive sizes to the open-chain one-cut formula gives slopes of 2.06 and 2.45. At $\chi=32$ the same slopes are 0.76 and 1.10. Here each slope is $\Delta\bar S/\Delta\bar X$, with $X(l)=\tfrac16\log[(2L/\pi)\sin(\pi l/L)]$ and both means over $3L/8\le l\le 5L/8$. These slopes vary by more than one unit on increasing $\chi$. The open chains therefore leave the proposed $c=1$ infrared value undecided.
+
+At $\chi=64$ the largest absolute last-sweep energy change among the six states was $1.81\times10^{-7}$, and the largest last-sweep discarded weight was $7.27\times10^{-7}$. The final energy separation is $6.68\times10^{-5},\ 3.57\times10^{-5},\ 1.79\times10^{-5}$ at the three lengths. Sweep drift does not bound the full variational error. The calculation used one random start per parity and length.
+
+## Reproduction and provenance
+
+OpenAI Codex (GPT-6 family) wrote the driver and cross-checked the new contraction against dense diagonalization of the physical Hamiltonian in both parities. There was no independent human review. The generated file stores all cut entropies, all measured correlators and their four constituent contractions, per-sweep convergence diagnostics, seeds and small-chain validation results. [Driver](check.py) · [Typhon recipe](chiral.job.json) · [Measurements](chiral.json)
+
+From the repository root run `python3 tools/typhon/typhon.py submit FRESH_RUN_NAME contrib/qubit_chiral_unpinned_20261207/chiral.job.json`, then use the driver's `status`, `logs` and `fetch` commands. The seed for each random state is $120700+10L+p$ with $p=0,1$. Run `chir-locked-obc-20261207a` (Slurm 17871282) completed in 3 min 59 s on three CPUs of typhon-node6 with exit code 0:0. Its standard-error log was empty. The output used Python 3.13.5, NumPy 2.1.3 and threadpoolctl 3.5.0.

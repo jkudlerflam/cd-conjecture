@@ -1,0 +1,12 @@
+{
+  "files": [
+    "contrib/qubit_chiral_unpinned_20261207/check.py",
+    "codex/work_C190/z2dmrg.py",
+    "contrib/vdelta8_rerun_20261125/scripts/meas/kappa.py"
+  ],
+  "command": [
+    "python", "contrib/qubit_chiral_unpinned_20261207/check.py", "../results/chiral.json"
+  ],
+  "seed": "For each chain and dense-validation DMRG, 120700 + 10 * L + parity, with parity 0 even or 1 odd.",
+  "resources": {"cpus-per-task": 3, "mem": "3G", "time": "00:15:00"}
+}

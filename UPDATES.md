@@ -2,6 +2,15 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-07 — Ising deformation and unpinned staggered-chirality correlations
+
+A uniform nearest-neighbour qubit interpolation links an exact critical Ising
+point to the four-term staggered-chirality candidate at field 1.755. Periodic
+rings show a gapped Néel doublet along the way. At the candidate endpoint,
+unpinned open chains support bulk chiral correlations. Their entropy and the
+infinite-chain estimate leave the asymptotic central charge and vacuum count
+open. [Ising interpolation](contrib/qubit_chiral_unpinned_20261207/ISING_PATH.md) · [Open-chain data](contrib/qubit_chiral_unpinned_20261207/README.md)
+
 ## 2026-12-07 — Finite-ring vacuum check for the qubit candidate
 
 At hopping phase 1.53, the microscopic qubit chain has one numerical ground

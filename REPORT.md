@@ -4881,3 +4881,27 @@ The proposed connected two-boson liquid has one vacuum. Finite-ring data and
 the entropy slope leave open additional thermodynamic sectors related by
 spontaneous translation symmetry breaking.
 [Results and reproduction](contrib/qubit_vacua_20261207/README.md)
+
+### 9.233 An Ising deformation and the period-two chiral liquid candidate (2026-12-07)
+
+[Exact endpoints of the interpolation, numerical phase identification]
+Keep the nearest-neighbour Pauli exchange \(ZZ\) fixed, reduce the uniform
+transverse field from 1 to 0, and turn on the cross-bonds and longitudinal
+field of the four-term qubit Hamiltonian at \(\delta=1/8,\ h=1.755\).
+Translation is exact for all couplings. The starting point is the critical
+antiferromagnetic Ising chain. Its ordered-side thermal perturbation gives
+a gapped Néel pair. At the midpoint on 8-, 12-, and 16-site rings, the
+splitting between momenta 0 and \(\pi\) falls from 0.00778 to 0.000161,
+while the excitation above these states remains above 1.14 relative to the
+ground energy. A direct unitary relativistic flow from a pure Ising CFT
+cannot increase its Virasoro central charge to one.
+[Hamiltonian, perturbation and complete ring sectors](contrib/qubit_chiral_unpinned_20261207/ISING_PATH.md)
+
+[Numerical] At the other endpoint, the existing infinite-chain data give
+\(6\,dS/d\log\xi=1.085\) to 1.093 in a single chirality branch, with
+\(|m_\kappa|=0.15281\) at bond dimension 200. Single-site translation flips
+the staggered chirality. Separate finite-chain calculations without a pin
+detect positive staggered correlations over 32 sites. Finite-size and
+bond-dimension dependence still leave long-range order, an exact count of
+two vacua, and the infrared value of \(c\) unresolved.
+[Unpinned measurements and convergence](contrib/qubit_chiral_unpinned_20261207/README.md)
