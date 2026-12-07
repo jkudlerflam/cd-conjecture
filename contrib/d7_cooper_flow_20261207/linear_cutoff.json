@@ -1,0 +1,72 @@
+{
+  "decimal_digits": 80,
+  "patch_half_width_cell_k": 1e-05,
+  "sampled_patch_fractions": [
+    -1,
+    -0.5,
+    0.5,
+    1
+  ],
+  "rows": [
+    {
+      "positive_k": 0.35785217157816085,
+      "slope_tau": -2.0432279504045971e-16,
+      "delta_energy_tau": [
+        2.0432398102347883e-21,
+        1.0216169402668948e-21,
+        -1.0216110099236065e-21,
+        -2.0432160888616394e-21
+      ],
+      "maximum_sampled_relative_linear_error": 5.805295956077449e-06
+    },
+    {
+      "positive_k": 0.8968857083591398,
+      "slope_tau": 2.0144675883717408e-16,
+      "delta_energy_tau": [
+        -2.014456860322655e-21,
+        -1.007231112279127e-21,
+        1.0072364758815572e-21,
+        2.0144783147323725e-21
+      ],
+      "maximum_sampled_relative_linear_error": 5.325500964991329e-06
+    },
+    {
+      "positive_k": 1.620467516781678,
+      "slope_tau": -1.9069867993211013e-16,
+      "delta_energy_tau": [
+        1.9070000338219072e-21,
+        9.534967083846718e-22,
+        -9.534900907385915e-22,
+        -1.90697356323759e-21
+      ],
+      "maximum_sampled_relative_linear_error": 6.940836462973994e-06
+    },
+    {
+      "positive_k": 2.1464597284226357,
+      "slope_tau": 1.8688191879306218e-16,
+      "delta_energy_tau": [
+        -1.868807540536971e-21,
+        -9.344066822140698e-22,
+        9.344125055222082e-22,
+        1.8688308337695212e-21
+      ],
+      "maximum_sampled_relative_linear_error": 6.232488261001915e-06
+    },
+    {
+      "positive_k": 2.882627840374349,
+      "slope_tau": -1.8087697216320905e-16,
+      "delta_energy_tau": [
+        1.808782737635028e-21,
+        9.043881149103316e-22,
+        -9.04381606534656e-22,
+        -1.8087567041323303e-21
+      ],
+      "maximum_sampled_relative_linear_error": 7.196880622558443e-06
+    }
+  ],
+  "smallest_absolute_outer_energy_tau": 1.8087567041323303e-21,
+  "repeat_decimal_digits": 55,
+  "repeat_binary_outputs_equal": true,
+  "source_sha256": "c3387e77011c061556f824051170312689400a96bbf93ee7446dbce33f2721a1",
+  "energy_unit": "tau. Only the isolated leading one-body band is sampled."
+}
