@@ -4,6 +4,8 @@ from collections import defaultdict
 from itertools import combinations, permutations, product
 from math import comb, prod
 
+from rational_slope import factorial_minor_ratios
+
 
 def sign(order):
     inversions = sum(a > b for a, b in combinations(order, 2))
@@ -48,6 +50,7 @@ def tail_coefficient(length, power):
 
 def check(n):
     matrix = [[comb(2*i+2*j+4, 2*j+1) for j in range(n)] for i in range(n)]
+    pivots, adjacent = factorial_minor_ratios(n)
     coeff = full_coefficients(matrix)
     assert all(value == 0 for (r, q, _), value in coeff.items() if q < r*(r-1))
     for r in range(n+1):
@@ -55,6 +58,8 @@ def check(n):
         rows = tuple(range(r))
         pivot_minor = minor(matrix, rows, rows)
         assert pivot_minor > 0
+        if r:
+            assert pivots[r-1] * minor(matrix, rows[:-1], rows[:-1]) == pivot_minor
         for b in range(n+1):
             assert coeff[r, q, b] == pivot_minor * tail_coefficient(n-r, b)
         imbalance = 0
@@ -62,6 +67,7 @@ def check(n):
             shifted = (*rows[:-1], r)
             imbalance = minor(matrix, rows, shifted) - minor(matrix, shifted, rows)
             assert imbalance > 0
+            assert adjacent[r] * pivot_minor == imbalance
         for b in range(1, n+1, 2):
             assert coeff[r, q+1, b] == imbalance * tail_coefficient(n-r-1, b-1)
     print(f"n={n} all {n+1} leading coefficients and first odd corrections agree")

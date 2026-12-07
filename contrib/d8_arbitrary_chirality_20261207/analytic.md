@@ -280,3 +280,40 @@ On a sufficiently long compatible finite ring the allowed $t$ can
 depend on ring length. Uniform thermodynamic selection and matching
 the higher-order interactions to a compact unitary CFT with a specified
 Virasoro central charge remain open.
+
+## A constructive rational slope close to one
+
+**[Proved.]** For every $n$ and every positive integer $Q$ one can choose
+$1<\chi/u<1+1/Q$ by testing at most $L_n+1$ explicit rational numbers, where
+
+$$
+L_n=1+\binom{n+1}{2}+4n(4n-2)\binom n2 .
+$$
+
+For the leading coefficient of $\alpha_i$, put $A_i=p_i(0)R_{n-i}(i\beta)$.
+Exclude $\beta=0$ and the zeros of the path determinants $F_l(i\beta)$.
+This accounts for at most $1+\sum_{l=1}^n l$ slopes and makes every $A_i$
+finite and nonzero. The powers of $s$ already separate terms of different
+orders. The table lists the comparisons within each order.
+
+| Quantities compared | Groups | Maximum group size |
+|---|---:|---:|
+| $A_iA_j$ for $i\le j$ at fixed $i+j$ | $2n-1$ | $n$ |
+| $A_i/A_j$ for $i\ne j$ at fixed $i-j$ | $2n-2$ | $n$ |
+| $(h_{j+1}-h_j)/(i\beta)$ | $1$ | $n$ |
+
+Large-large products use the reciprocals of the first row. Each equality
+between two entries of a group has a nonzero numerator by the independence
+proof above. Clearing denominators uses at most four path factors of degree
+at most $n$ in each term, also for a difference of four $R_l$ in the last
+row. The degree is at most $4n$. Bounding the number of equations in each
+group by $\binom n2$ now gives $L_n$.
+
+Try $\beta_j=1+1/(Q+j)$ for $1\le j\le L_n+1$ and take the first passing
+the displayed tests. They use rational arithmetic, because $F_l(i\beta)$
+is an integer polynomial in $\beta^2$. At least one candidate passes.
+Its denominator is at most $Q+L_n+1$. For example, $Q=99$ yields the first
+candidate $101/100$ at $n=2,8,18,32$. These tests concern the two weak
+coefficients in the extensive Hamiltonian. The existing carrier and
+wall energy hierarchies still enter the leading-band construction.
+[Exact slope search](rational_slope.py)

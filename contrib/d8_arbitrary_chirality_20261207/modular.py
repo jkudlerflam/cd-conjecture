@@ -8,6 +8,7 @@ import argparse
 import hashlib
 import json
 import sys
+from math import isqrt
 from pathlib import Path
 
 from flint import nmod_mat, nmod_poly
@@ -173,16 +174,25 @@ def check_grid():
     return cases
 
 
-def certify(n):
+def certify(n, D=4096, field_exponent=None):
     prime = PRIME
+    assert all(prime % d for d in range(2, isqrt(prime)+1))
     assert I_MOD**2 % prime == prime-1
     walk = pow(2, -1, prime)
-    transfer = physical_transfer(n, 4096, walk, 1, prime)
-    determinant = band_polynomial(transfer, 1, 1, prime)
+    transfer = physical_transfer(n, D, walk, 1, prime)
+    field = 1
+    parameters = {}
+    if field_exponent is not None:
+        # For these physical rails the positive return filters give T00 < 0.
+        scale = -int(transfer[0, 0]) % prime
+        field = scale * pow(10, -field_exponent, prime) % prime
+        parameters = dict(D=str(D), field_exponent=field_exponent,
+                          abs_T00_mod_p=scale, equal_u_chi_mod_p=field)
+    determinant = band_polynomial(transfer, field, field, prime)
     pairs = symmetric_square(determinant)
     gcd = pairs.gcd(pairs.derivative())
     assert gcd.is_one()
-    return dict(n=n, band_degree=determinant.degree(), det_transfer=int(transfer.det()),
+    return dict(n=n, **parameters, band_degree=determinant.degree(), det_transfer=int(transfer.det()),
                 pair_degree=pairs.degree(), pair_gcd_degree=gcd.degree(),
                 band_sha256=fingerprint(determinant), pair_sha256=fingerprint(pairs))
 
@@ -198,6 +208,9 @@ if __name__ == "__main__":
     if args.check_grid:
         document["rational_grid_matches_n_V"] = check_grid()
     document["certificates"] = [certify(n) for n in args.sizes]
+    document["interval_witnesses"] = dict(
+        field_rule="u=chi=10^(-field_exponent) |T00|",
+        certificates=[certify(n, 4**(n+4), e) for n,e in ((18, 72), (32, 120))])
     data = json.dumps(document, indent=2) + "\n"
     if args.output:
         args.output.write_text(data)

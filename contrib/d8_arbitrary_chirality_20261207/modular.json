@@ -78,5 +78,36 @@
       "band_sha256": "e3d491420167ad00586273163e3f912cf2f1c2abacf9f392ac29ae28ddd7e981",
       "pair_sha256": "0cdd34f2433ca2a86aff537dea6a2f88b1a5e7b9ae28f8638c410c4632f9b0be"
     }
-  ]
+  ],
+  "interval_witnesses": {
+    "field_rule": "u=chi=10^(-field_exponent) |T00|",
+    "certificates": [
+      {
+        "n": 18,
+        "D": "17592186044416",
+        "field_exponent": 72,
+        "abs_T00_mod_p": 314272781,
+        "equal_u_chi_mod_p": 259248800,
+        "band_degree": 36,
+        "det_transfer": 399754241,
+        "pair_degree": 666,
+        "pair_gcd_degree": 0,
+        "band_sha256": "8ec8c3f87248945825de774be3a14b20a1feccbec7974cb01ffee728a56ae140",
+        "pair_sha256": "4807e5f490cc6232fea921774ca3c924648dfd587f6724d0f22b0afafd67272b"
+      },
+      {
+        "n": 32,
+        "D": "4722366482869645213696",
+        "field_exponent": 120,
+        "abs_T00_mod_p": 325675316,
+        "equal_u_chi_mod_p": 594751732,
+        "band_degree": 64,
+        "det_transfer": 561803097,
+        "pair_degree": 2080,
+        "pair_gcd_degree": 0,
+        "band_sha256": "4c1577d98e908940806ecea629f2dac9f431237d7ef3fd5ab226d928820a5e95",
+        "pair_sha256": "37783ca0351d8fb5ada286d1d95255b82c9fa974a0d5cab89afe57a619004f64"
+      }
+    ]
+  }
 }

@@ -2,7 +2,8 @@
 
 **[Proved, finite leading symbol.]** Use the eight-state bond with
 $a=4$, unit express termination $V=1$, and the physical imaginary
-data exchange. At the rational specialization $w=1/2$, $D=4096$, $u=\chi=1$, all unordered products of roots of the cleared determinant
+data exchange. At the rational specialization $w=1/2$, $D=4096$,
+$u=\chi=1$, all unordered products of roots of the cleared determinant
 are distinct, including squares, in each row below. The last column
 counts guaranteed physical crossings per half of the momentum circle
 at **congruence-compatible small-field controls**. It uses the separate
@@ -15,6 +16,19 @@ inertia argument below. [Physical bond and perturbation order](../d8_wall_band_2
 | 70 | 140 | 9,870 | 0 | 34 |
 | 100 | 200 | 20,100 | 0 | 48 |
 | 128 | 256 | 32,896 | 0 | 62 |
+
+The same modular test passes at two exact control tuples from the
+independent interval calculation. Set $D=4^{n+4}$, $w=1/2$, $V=1$ and
+$u=\chi=10^{-e}|T_{00}|$. On these gapped, connected rails both return
+filters in the Gram formula are strictly positive for positive time,
+so $|T_{00}|=-T_{00}$ can be reduced directly. The physical root
+counts in the last column come from complete projective isolation at
+these very controls. [Interval certificates](audit_intervals.json)
+
+| $n$ | $e$ | $\lvert T_{00}\rvert$ mod $p$ | $u=\chi$ mod $p$ | All algebraic products | Gcd degree | Simple physical crossings |
+|---:|---:|---:|---:|---:|---:|---:|
+| 18 | 72 | 314272781 | 259248800 | 666 | 0 | 20 |
+| 32 | 120 | 325675316 | 594751732 | 2,080 | 0 | 30 |
 
 ## Computing the actual finite transfer
 
@@ -90,8 +104,8 @@ operations only divide by integers through $M<p$.
 
 In every row $\gcd(Q,Q')=1$ modulo $p$, so the characteristic-zero
 discriminant is nonzero. This gives simple nonzero roots of $F$ and
-distinct products even for roots off the momentum circle. This step
-alone gives no lower bound on the number of real momenta at $u=\chi=1$.
+distinct products even for roots off the momentum circle. Counting real
+momenta at $u=\chi=1$ would require a separate unit-circle root count.
 [Determinants and polynomial fingerprints](modular.json)
 
 ## Joining the crossing region on a single physical field line
@@ -130,9 +144,11 @@ bound. [Integer inertia theorem and finite-rail transfer](../d8_wall_band_202612
 
 ## Reproduction and provenance
 
+For another positive integer carrier penalty $D$ on the same $w=1/2$, $V=1$ bond, call `certify(n, D, e)` in `modular.py` to test $u=\chi=10^{-e}|T_{00}|$. For independent physical $u,\chi$, use `physical_transfer`, `band_polynomial` and `symmetric_square` in order, reducing the rational inputs modulo the supplied `PRIME`. A full-degree product polynomial with unit derivative gcd certifies characteristic-zero separation. A repeated factor in one residue field can arise on reduction and leaves the characteristic-zero question open.
+
 From this directory run `python3 -B modular.py --check-grid` with
-python-flint 0.9.0 and SymPy. The four certificate rows and the checks
-took 0.70 seconds in one local run. The checks reduce the full rational
+python-flint 0.9.0 and SymPy. All six certificate rows and the checks
+took 0.66 seconds in one local run. The checks reduce the full rational
 two-carrier grid at $n=1,2,3,4$ with both $V=0,1$, compare every
 transfer entry, compare the power-sum calculation against the explicit
 symmetric square of the companion at $V=1$, and detect the reciprocal

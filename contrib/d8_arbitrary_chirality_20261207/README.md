@@ -8,7 +8,7 @@ $$
 =0.4780724542\ldots .
 $$
 
-The uniform field $u$ and the imaginary exchange $\chi$ are the two data terms already used in the nine-mode example. A single fixed ratio $\chi/u=\pi/3$ works for every $n$. For each fixed $n$ there are also rational ratios arbitrarily close to one. The carrier parameters and the small-field interval can depend on $n$. The theorem gives a positive pair-sum separation for each member. [Proof](analytic.md) · [Nine-mode benchmark](../d8_wall_band_20261204/chirality/README.md) · [Transcendence of $\pi$](https://mathshistory.st-andrews.ac.uk/Biographies/Lindemann/)
+The uniform field $u$ and the imaginary exchange $\chi$ are the two data terms already used in the nine-mode example. A single fixed ratio $\chi/u=\pi/3$ works for every $n$. A rational ratio arbitrarily close to one can also be found for each $n$ by testing $O(n^4)$ candidates. The exact test accepts $101/100$ at $n=2,8,18,32$. The carrier parameters and the small-field interval can depend on $n$. The theorem gives a positive pair-sum separation for each member. [Proof and rational construction](analytic.md) · [Exact search](rational_slope.py) · [Nine-mode benchmark](../d8_wall_band_20261204/chirality/README.md) · [Transcendence of $\pi$](https://mathshistory.st-andrews.ac.uk/Biographies/Lindemann/)
 
 ## Physical hypotheses and order
 
@@ -24,7 +24,19 @@ Fix these same rails and the same slope. The large-field calculation gives one n
 
 ## Exact finite evidence
 
+At $a=4$, $w=1/2$, $V=1$, $D=4^{n+4}$, choose $u=\chi=10^{-e}|T_{00}|$. A complete interval calculation gives the following larger members. The chord compares $e^{i(k_a+k_b)}$ for two distinct unordered pairs, including doubles. [Interval audit and controls](audit.md) · [All crossing intervals and velocity bounds](audit_intervals.json)
+
+| Payload bits $n$ | $e$ | Right + left movers | Distinct physical sums | Minimum chord exceeds |
+|---:|---:|---:|---:|---:|
+| 18 | 72 | 10 + 10 | 210 | $3.06370\times10^{-9}$ |
+| 25 | 90 | 12 + 12 | 300 | $1.79312\times10^{-4}$ |
+| 32 | 120 | 15 + 15 | 465 | $7.73524\times10^{-6}$ |
+
+At $n=32$, 30 of the 64 Cayley roots are real and the other 34 are off the physical momentum circle. The minimum absolute cell velocity exceeds $2.75908\times10^{-119}\,\tau|T_{00}|$, with $|T_{00}|\simeq4.67084\times10^{-1479}$. At these exact $n=18,32$ controls an independent modular test also separates every product involving off-circle roots. [Same-control algebraic checks](modular.md)
+
 The finite-field check on the unit-termination rail certifies all algebraic root products at $w=1/2$, $D=4096$, $u=\chi=1$. At $n=128$ its degree-256 phase polynomial has 32,896 distinct unordered products. A rational congruence construction on the same equal-control line reaches the small-field crossing region. At $n=32,70,100,128$ it guarantees at least 16, 34, 48 and 62 right-movers respectively, and equally many left-movers, with separated sums. These mode counts are existence results at the lifted parameters. [Finite certificates and congruence argument](modular.md) · [Machine-readable results](modular.json)
+
+Exact equality of the weak coefficients along an unbounded sequence remains open. On $\chi=u$ the two-site path determinant in the hierarchical proof vanishes, $F_2(i)=0$. The modular congruences establish separation with equal coefficients at the four finite sizes above.
 
 ## Sector selection and interactions
 
@@ -32,12 +44,24 @@ For $V=1$, $D$ can meet the scalar wall-spacing inequality at the same time. The
 
 ## Checks and reproduction
 
-Three fresh Codex researchers were launched with the explicit settings `gpt-6.2-astra` and `max`, in addition to the GPT-6.2 Astra Max lead. The analytic researcher and the lead independently derived the hierarchical splitting. The finite-witness researcher checked the physical transfer orientation and the sign of the odd correction. The dedicated auditor reviewed the argument from the scaled rail through the endpoint count and checked the imaginary exchange on the original orbital ordering. These are independent AI checks. Human review is pending.
+The lead used GPT-6.2 Astra with max reasoning and launched each of the following fresh workers with `model=gpt-6.2-astra` and `reasoning_effort=max` on December 7. Work began from synchronized `main` at `0ae45296`.
 
-Run the following from this directory. The integer expansion uses standard Python and takes about 0.1 seconds. It compares a direct Leibniz expansion through six bits with the claimed leading and odd coefficients, including an asymmetric real correction to the rail. The modular run uses python-flint 0.9.0 and SymPy and takes under a second locally. The previous contribution's standard-library inertia check takes about ten seconds.
+| Launched worker | Calculation and cross-check |
+|---|---|
+| `/root/analytic` | Derived the hierarchical splitting independently of the lead, wrote the proof, and replayed the modular certificates and integer expansions. |
+| `/root/witness` | Derived the finite-rail residue formula, compared it with the rational two-carrier solve, and checked the proof's physical bit order and first odd coefficient. Recomputed the modular witnesses at the auditor's exact 18- and 32-bit controls. |
+| `/root/auditor` | Independently solved the full two-carrier system by block elimination and isolated all physical crossings. Challenged the complementary-minor signs, the endpoint kernel, finite-rail limits, the scalar-selector parameter choice and the rational-slope bound. |
+
+The lead checked the expansions by a direct integer determinant, implemented the constructive rational search, replayed the finite inertia counts, and matched both complete certificate files byte for byte. All checks ran locally. Human review and thermodynamic matching remain open. The first two published checkpoints record the modular test and the all-size proof. [Finite checkpoint](https://github.com/jkudlerflam/cd-conjecture/commit/b39442a1ded591482db5bff5e1a917908e7722ec) · [Theorem checkpoint](https://github.com/jkudlerflam/cd-conjecture/commit/75929ce99cc1c6bcbbb2b4c093f88834603359b2)
+
+Run the following from this directory. The exact expansion and rational search use standard Python and take about 0.1 seconds together. The expansion includes an asymmetric real correction to the rail at sizes one through six. The modular and interval checks use python-flint 0.9.0 and SymPy and take about 0.7 and 32 seconds respectively on the development machine. The finite inertia check takes about nine seconds. The round used no Typhon jobs.
 
 ~~~sh
-python3 check_expansion.py
-python3 -B modular.py --check-grid
+python3 -B check_expansion.py
+python3 -B rational_slope.py --q 99 2 8 18 32
+python3 -B modular.py --check-grid --output /tmp/d8-modular-replay.json
+cmp /tmp/d8-modular-replay.json modular.json
+python3 -B audit_intervals.py --check-grid --output /tmp/d8-interval-replay.json
+cmp /tmp/d8-interval-replay.json audit_intervals.json
 python3 ../d8_wall_band_20261204/shift/check_signature.py 32 70 100 128
 ~~~
