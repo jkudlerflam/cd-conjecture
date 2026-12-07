@@ -24,8 +24,18 @@ The physical on-site dimensions include walls and express states.
 | F | Test pair-sum nonresonance on an unbounded sequence of eight-state bands. | `01a25266-db0d-7102-a9da-a10861ae093c` |
 | G | Seek a ring-length-independent comparison that selects the eight-state wall spacing at fixed couplings. | `01a25266-c360-7d11-b1fd-f1629dddf175` |
 
-The coordinator is also checking whether the eight-state finite band and its
-scalar wall comparison survive with smaller carrier energy penalties.
+The eight-state scalar wall comparison admits an express penalty $D=8M$ for
+every target interval of $M$ bulk sites. This includes equal ordinary
+and express walks. At eleven bits the sufficient inequality already
+holds at $D=41$ for walk $1/2$. The band has its own dependence on the
+penalty. [Proof and direct junction checks](SCALAR_COST.md)
+
+The original seven-state bond now has a five-mode member at eight bits.
+A different bond on the same seven letters, with a single added diagonal
+projector, gives six reciprocal modes at six bits.
+[Original bond](../d7_eight_bit_20261207/INTERFACE.md) ·
+[One-projector result](../d7_readout_growth_20261207/README.md)
+
 The microscopic interacting Virasoro central charge is open for both
 families. Reproducible results and the completed GitHub checkpoints will be
 recorded here as they arrive.

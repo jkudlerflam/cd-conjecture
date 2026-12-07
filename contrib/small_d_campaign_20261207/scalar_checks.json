@@ -1,0 +1,74 @@
+{
+  "scalar_thresholds": [
+    {
+      "target_bulk_sites": 4,
+      "walk": "1/2",
+      "first_sufficient_integer": 13
+    },
+    {
+      "target_bulk_sites": 4,
+      "walk": "1",
+      "first_sufficient_integer": 15
+    },
+    {
+      "target_bulk_sites": 8,
+      "walk": "1/2",
+      "first_sufficient_integer": 26
+    },
+    {
+      "target_bulk_sites": 8,
+      "walk": "1",
+      "first_sufficient_integer": 29
+    },
+    {
+      "target_bulk_sites": 13,
+      "walk": "1/2",
+      "first_sufficient_integer": 41
+    },
+    {
+      "target_bulk_sites": 13,
+      "walk": "1",
+      "first_sufficient_integer": 44
+    },
+    {
+      "target_bulk_sites": 18,
+      "walk": "1/2",
+      "first_sufficient_integer": 55
+    },
+    {
+      "target_bulk_sites": 18,
+      "walk": "1",
+      "first_sufficient_integer": 59
+    },
+    {
+      "target_bulk_sites": 40,
+      "walk": "1/2",
+      "first_sufficient_integer": 111
+    },
+    {
+      "target_bulk_sites": 40,
+      "walk": "1",
+      "first_sufficient_integer": 117
+    }
+  ],
+  "exact_finite_comparisons": [
+    {
+      "target_bulk_sites": 3,
+      "penalty": 16,
+      "walk": "1",
+      "tested_junctions": 25
+    },
+    {
+      "target_bulk_sites": 4,
+      "penalty": 13,
+      "walk": "1/2",
+      "tested_junctions": 36
+    },
+    {
+      "target_bulk_sites": 5,
+      "penalty": 32,
+      "walk": "1",
+      "tested_junctions": 49
+    }
+  ]
+}
