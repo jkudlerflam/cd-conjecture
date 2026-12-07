@@ -1,0 +1,31 @@
+# Seven- and eight-state Hamiltonians, December 7
+
+Five continuing project chats are working on the seven-state bond. Two new
+chats are testing independent hypotheses of the eight-state construction.
+All seven managers were dispatched with GPT-6.2 Astra and Max reasoning.
+Each team has an independent auditor. The starting GitHub revision was
+`0ae45296`.
+
+At dispatch the seven-state record was five nonresonant leading modes at
+seven payload bits. The December 4 eight-state proof gives a diverging
+number of simple Fermi pairs in its prescribed periodic wall sector.
+Nine modes at eleven bits have 171 distinct momentum-pair sums.
+The physical on-site dimensions include walls and express states.
+[Seven-bit certificate](../d7_seven_bit_retuning_20261203/README.md) ·
+[Eight-state theorem and its remaining hypotheses](../d8_wall_band_20261204/README.md)
+
+| Team | December 7 assignment | Chat ID |
+|---|---|---|
+| A | Retune the original seven-state bond at seven and eight bits, targeting a sixth pair. | `01a22488-5fd9-74f3-8795-02ff66ebf9a1` |
+| B | Test whether an invariant seven-state wall and carrier rule can retain the growing eight-state transfer. | `01a22488-7cec-7f02-8f79-0452124a9efc` |
+| C | Extend the single diagonal WR1 readout to six or seven bits. | `01a22488-87d2-7fc2-a5c7-c798d075bacb` |
+| D | Calculate forward scattering and weak-coupling flow of the reciprocal five-mode example. | `01a22488-9e2a-7c71-8de5-5277844d3678` |
+| E | Simplify the seven-bit five-mode point and measure the required coefficient precision. | `01a22488-aa25-78d2-b776-ed6975d3a937` |
+| F | Test pair-sum nonresonance on an unbounded sequence of eight-state bands. | `01a25266-db0d-7102-a9da-a10861ae093c` |
+| G | Seek a ring-length-independent comparison that selects the eight-state wall spacing at fixed couplings. | `01a25266-c360-7d11-b1fd-f1629dddf175` |
+
+The coordinator is also checking whether the eight-state finite band and its
+scalar wall comparison survive with smaller carrier energy penalties.
+The microscopic interacting Virasoro central charge is open for both
+families. Reproducible results and the completed GitHub checkpoints will be
+recorded here as they arrive.
