@@ -1,0 +1,132 @@
+{
+  "method": "literal physical-word matrices, double precision",
+  "a": 4,
+  "D": 1,
+  "w": 0.5,
+  "test_g": "1/3",
+  "junctions": [
+    {
+      "lengths": [
+        1,
+        1
+      ],
+      "active_words": 1,
+      "pinned_words": 1,
+      "two_head_dimension": 16,
+      "F": 0.102173913,
+      "g2_same_side_scalar": -0.0,
+      "g2_norm": 0.0,
+      "g2_max_pinned_hop": 0.0,
+      "finite_g_change_norm": 0.0
+    },
+    {
+      "lengths": [
+        1,
+        3
+      ],
+      "active_words": 4,
+      "pinned_words": 2,
+      "two_head_dimension": 192,
+      "F": 0.1024617451,
+      "g2_same_side_scalar": -0.001136994354,
+      "g2_norm": 0.001136994354,
+      "g2_max_pinned_hop": 0.0,
+      "finite_g_change_norm": 0.0001265040457
+    },
+    {
+      "lengths": [
+        2,
+        1
+      ],
+      "active_words": 2,
+      "pinned_words": 1,
+      "two_head_dimension": 64,
+      "F": 0.1135769347,
+      "g2_same_side_scalar": -3.193959429e-07,
+      "g2_norm": 3.193959429e-07,
+      "g2_max_pinned_hop": 0.0,
+      "finite_g_change_norm": 3.555895764e-08
+    },
+    {
+      "lengths": [
+        2,
+        3
+      ],
+      "active_words": 8,
+      "pinned_words": 2,
+      "two_head_dimension": 768,
+      "F": 0.1139654489,
+      "g2_same_side_scalar": -0.001533275716,
+      "g2_norm": 0.00153502244,
+      "g2_max_pinned_hop": 0.0,
+      "finite_g_change_norm": 0.0001708280322
+    },
+    {
+      "lengths": [
+        3,
+        4
+      ],
+      "active_words": 32,
+      "pinned_words": 8,
+      "two_head_dimension": 6144,
+      "F": 0.1141227992,
+      "g2_same_side_scalar": -0.001552359444,
+      "g2_norm": 0.001552392434,
+      "g2_max_pinned_hop": 1.908613385e-10,
+      "finite_g_change_norm": 0.0001727637428
+    },
+    {
+      "lengths": [
+        4,
+        3
+      ],
+      "active_words": 32,
+      "pinned_words": 8,
+      "two_head_dimension": 6144,
+      "F": 0.1141250162,
+      "g2_same_side_scalar": -0.00155291513,
+      "g2_norm": 0.001552915722,
+      "g2_max_pinned_hop": 3.318378648e-12,
+      "finite_g_change_norm": 0.0001728226951
+    }
+  ],
+  "rings": [
+    {
+      "lengths": [
+        3
+      ],
+      "two_head_dimension": 96,
+      "max_cross_wall_entry": 0.0,
+      "joint_g0_response_norm": 0.2281657677
+    },
+    {
+      "lengths": [
+        1,
+        2
+      ],
+      "two_head_dimension": 96,
+      "max_cross_wall_entry": 0.0006803617822,
+      "joint_g0_response_norm": 0.4307148197
+    },
+    {
+      "lengths": [
+        1,
+        1,
+        1
+      ],
+      "two_head_dimension": 96,
+      "max_cross_wall_entry": 0.0,
+      "joint_g0_response_norm": 0.6130434783
+    },
+    {
+      "lengths": [
+        0,
+        1,
+        2
+      ],
+      "two_head_dimension": 96,
+      "max_cross_wall_entry": 0.0,
+      "joint_g0_response_norm": 0.2049216739
+    }
+  ]
+}
