@@ -1,6 +1,16 @@
 # A translation-order test for the seven-state trimer
 
-December 7, 2026. **[Proved.]** The leading trimer code has $p=n+3$
+December 7, 2026. **[Proved and checked.]** In the **unrestricted
+microscopic ground state** at fixed couplings, a positive density of
+three consecutive markers immediately followed by data is unavoidable.
+A sector at a different, finitely separated physical momentum lies
+within $O_n(t^{28}/L)$ of the absolute ground energy on all sufficiently
+long compatible rings. A translation-broken crystal and a homogeneous
+gapless liquid can both produce this low-energy signal.
+[Charge selection and unconditional momentum bound](FILLING.md) ·
+[Packet ground-energy comparison](../d7_fixed_coupling_20261207/ENERGY.md)
+
+**[Proved.]** The leading trimer code has $p=n+3$
 distinguishable translated patterns. A single-site density detects all $p$
 origins for every $n\ge1$. At fixed microscopic couplings, in the target
 material-charge sector, a twist produces low-energy states at

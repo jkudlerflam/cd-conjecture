@@ -1,0 +1,31 @@
+{
+  "occupancy_types": [
+    "d",
+    "W",
+    "s",
+    "X"
+  ],
+  "local_contexts": 256,
+  "cyclic_words": {
+    "4": 256,
+    "5": 1024,
+    "6": 4096
+  },
+  "scale_checks": [
+    {
+      "t": "1/2",
+      "positive_reduced_penalty": true,
+      "exact_coefficients_match": true
+    },
+    {
+      "t": "1/4",
+      "positive_reduced_penalty": true,
+      "exact_coefficients_match": true
+    },
+    {
+      "t": "1/16",
+      "positive_reduced_penalty": true,
+      "exact_coefficients_match": true
+    }
+  ]
+}
