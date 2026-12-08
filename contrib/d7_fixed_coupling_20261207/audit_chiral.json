@@ -1,0 +1,36 @@
+{
+  "prime": 998244353,
+  "walk": "1/2",
+  "mass": 4,
+  "termination": 1,
+  "cases": [
+    {
+      "n": 2,
+      "D": 24,
+      "e_and_chi": "1e-15",
+      "chiral_and_real_endpoint_negative_indices": [
+        2,
+        0
+      ],
+      "certified_simple_crossings": 4,
+      "unordered_products": 10,
+      "real_product_gcd_degree": 1,
+      "chiral_product_gcd_degree": 0,
+      "chiral_product_sha256": "a495b62fb90756ca9d24faf1d2c428e7bb3a6e1ec5a2ffa4b8262f79a8288d0f"
+    },
+    {
+      "n": 8,
+      "D": 72,
+      "e_and_chi": "1e-66",
+      "chiral_and_real_endpoint_negative_indices": [
+        8,
+        0
+      ],
+      "certified_simple_crossings": 16,
+      "unordered_products": 136,
+      "real_product_gcd_degree": 7,
+      "chiral_product_gcd_degree": 0,
+      "chiral_product_sha256": "9cbad52da75ef03ea76eb99bd0915361fcb95e4ea9ad3cb665dc84fcb0b36c36"
+    }
+  ]
+}
