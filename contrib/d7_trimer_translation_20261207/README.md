@@ -10,6 +10,12 @@ gapless liquid can both produce this low-energy signal.
 [Charge selection and unconditional momentum bound](FILLING.md) ·
 [Packet ground-energy comparison](../d7_fixed_coupling_20261207/ENERGY.md)
 
+One tied imaginary exchange gives an arbitrary number of separated
+leading modes. A concrete 32-bit member has 32 right-movers and 32
+left-movers, and every one of its 2,080 unordered sums is distinct.
+[All-size theorem](../d7_fixed_coupling_20261207/CHIRAL.md) ·
+[32-channel proof and physical coefficient rule](SIMPLE_BAND.md)
+
 **[Proved.]** The leading trimer code has $p=n+3$
 distinguishable translated patterns. A single-site density detects all $p$
 origins for every $n\ge1$. At fixed microscopic couplings, in the target

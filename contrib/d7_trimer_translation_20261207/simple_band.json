@@ -1,0 +1,108 @@
+{
+  "ordinary_walk": "1/2",
+  "express_walk": 1,
+  "mass": 4,
+  "termination": 1,
+  "data_rule": "e = chi = D^(-4(n+1)), D = (n+1)^2",
+  "rational_grid_checks": [
+    2,
+    3,
+    4
+  ],
+  "exact_right_arm_comparisons": 9,
+  "arb_bits": 2048,
+  "prime": 998244353,
+  "cases": [
+    {
+      "n": 8,
+      "period": 11,
+      "D": 81,
+      "field_denominator_power": 36,
+      "right_movers": 8,
+      "left_movers": 8,
+      "distinct_pair_sums": 136,
+      "band_sha256": "59cf6918c0746db30d8cde76ab49af55eeedd34b11e942e0053145ab56fb597e",
+      "pair_sha256": "bae418dcdc70e4d01984240a5f3467d1939cffacca8e501e909afb86b5fd2038",
+      "scalar_defect_check_passed": true,
+      "junction_mod_prime": 868949882
+    },
+    {
+      "n": 10,
+      "period": 13,
+      "D": 121,
+      "field_denominator_power": 44,
+      "right_movers": 10,
+      "left_movers": 10,
+      "distinct_pair_sums": 210,
+      "band_sha256": "4dee22dc5cba6b92ba3788bce5329b11ce0aecde0be77da2654ce5d0de662a9a",
+      "pair_sha256": "3e0526c24a78fd5868fdcf1873df4f29d396dc2c69723a01dca02013791c0d26",
+      "scalar_defect_check_passed": true,
+      "junction_mod_prime": 721001234
+    },
+    {
+      "n": 12,
+      "period": 15,
+      "D": 169,
+      "field_denominator_power": 52,
+      "right_movers": 12,
+      "left_movers": 12,
+      "distinct_pair_sums": 300,
+      "band_sha256": "5c2d7a2073f889da386b5e0c31ca1a17ba07007bf6a209babaa67f5532c5dfc1",
+      "pair_sha256": "f9cfaedc259ce43bb44a5a5eaee720bb5e02700d8230df2dfbca3a3cc10549cb",
+      "scalar_defect_check_passed": true,
+      "junction_mod_prime": 905978135
+    },
+    {
+      "n": 16,
+      "period": 19,
+      "D": 289,
+      "field_denominator_power": 68,
+      "right_movers": 16,
+      "left_movers": 16,
+      "distinct_pair_sums": 528,
+      "band_sha256": "5ed8d5fb2dc39384f23b4ae4e3fd457bac7d46f50fcaf11834f92c5ad6b5ce25",
+      "pair_sha256": "5afc868687c313767002ea53f61922f2adbcfc90af0cdd70e4c05880bdf6d640",
+      "scalar_defect_check_passed": true,
+      "junction_mod_prime": 623473134
+    },
+    {
+      "n": 20,
+      "period": 23,
+      "D": 441,
+      "field_denominator_power": 84,
+      "right_movers": 20,
+      "left_movers": 20,
+      "distinct_pair_sums": 820,
+      "band_sha256": "b219a8ceeb94bf16675f455361943da203eb43dd87cffd384ad4788910fb5b63",
+      "pair_sha256": "c61424afd743462f6abb8b652207b39ac3e0cbfdba580139ded7385241266cc8",
+      "scalar_defect_check_passed": true,
+      "junction_mod_prime": 537760087
+    },
+    {
+      "n": 24,
+      "period": 27,
+      "D": 625,
+      "field_denominator_power": 100,
+      "right_movers": 24,
+      "left_movers": 24,
+      "distinct_pair_sums": 1176,
+      "band_sha256": "6943f1beaf00f58d337c740f83af765154d0b15074c5fd5e9bb76797daf77c30",
+      "pair_sha256": "8b12928820d05db69006ff1e6edf2f6e35b28586bd9a882378260cb6054bd6f2",
+      "scalar_defect_check_passed": true,
+      "junction_mod_prime": 770595301
+    },
+    {
+      "n": 32,
+      "period": 35,
+      "D": 1089,
+      "field_denominator_power": 132,
+      "right_movers": 32,
+      "left_movers": 32,
+      "distinct_pair_sums": 2080,
+      "band_sha256": "99f96bfa658baf6ae80fd5e795f4f57633acea1bfa690c25ee46d912d3fddf1c",
+      "pair_sha256": "28c7f2a91c19c917a68b9d0e65c553a750c6f6beaf8af411b5052bf0bb3832e2",
+      "scalar_defect_check_passed": true,
+      "junction_mod_prime": 168472536
+    }
+  ]
+}
