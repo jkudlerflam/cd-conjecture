@@ -2,6 +2,20 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-07 — Seven-state criticality and translation-related vacua
+
+One physical imaginary exchange separates every pair sum in the seven-state
+trimer's $n$-channel leading band for every $n$. A simple tied-coefficient
+rule gives 32 channels and 2,080 separated sums at $D=1089$. At fixed
+couplings a momentum separated from the absolute ground momentum lies
+within $O_n(t^{28}/L)$ of the ground energy. The $n+3$ predicted
+translation-related vacua still require a thermodynamic order test.
+The cross-family review proves ground-sector selection for the original
+frozen nine-state members and shows why a perfect period in the occupied
+sequence can give zero physical Bragg weight in a free vacancy sea.
+[Seven-state result](contrib/d7_trimer_translation_20261207/README.md) ·
+[Mechanism comparison and exact examples](contrib/unbounded_c_translation_review_20261207/README.md)
+
 ## 2026-12-07 — Arbitrarily many leading modes with seven physical states
 
 A three-marker seven-state bond has exactly $n$ simple Fermi pairs for

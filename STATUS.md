@@ -7,7 +7,7 @@ Latorre and Sierra ([arXiv:2403.17242](https://arxiv.org/abs/2403.17242)) conjec
 ## In short
 
 1. At d = 2 there is a candidate counterexample, a family of explicit nearest-neighbour qubit chains that reads c ≈ 2 on open and infinite chains, with a mechanism and an effective model that give the same answer. At the phase-1.53 bond the one relevant operator that could lock a mode, the charge-four quartet, is detuned, and its coupling, measured there through the anomalous pair correlator, gives a locking length of at least 6900 sites against the 273 it would need. A second test, from pair exponents, agrees. So c = 2 holds there in the infrared at physics level, under stated assumptions (REPORT §9.224). On the symmetric line itself the quartet is resonant and probably locks beyond about 10⁴ sites.
-2. At d = 7 a new three-marker bond has exactly $n$ simple leading Fermi pairs for every $n$, with a finite-ring spacing argument. At d = 8 pair-sum nonresonance holds for a diverging count of modes and the intended wall spacing is selected at fixed couplings. The interacting microscopic central charge remains open in both families.
+2. At $d=7$ a three-marker bond has exactly $n$ nonresonant leading Fermi pairs for every $n$. At fixed couplings a different momentum sector approaches the unrestricted ground energy. Its physical translation order and interacting central charge remain open. At $d=8$ the intended wall spacing is proved at fixed couplings for a separate family with a diverging count of nonresonant leading modes.
 3. A replacement bound, Σ_a c_a v_a ≤ π M log₂ d, holds in every solvable family and is proved in several classes, including the whole U(1) class at d = 2.
 
 Current priority (set 2026-11-17): large c at d = 2, and unbounded c at the smallest fixed d, while tracking term counts, coefficient hierarchy and strength of evidence.
@@ -40,10 +40,17 @@ transfer is a positive definite Gram matrix. For every $n$ a physical
 bond with finite carrier parameters gives exactly $n$ simple leading
 Fermi pairs in its selected finite-ring limiting code. The construction
 uses 15 reversible transition supports and large coefficient ratios.
-Opposite-pair sums coincide on the real schedule. Fixed-coupling
-thermodynamic wall selection and stability of the interacting modes remain
-open. [Literal bond and arbitrary-$n$ proof](contrib/d7_wall_compression_20261207/TRIMER.md) ·
-[Competing spacings](contrib/d7_wall_compression_20261207/wall_device/SELECTOR_AUDIT.md)
+One extra imaginary exchange splits all pair-sum resonances at every
+$n$ on the fixed ratio $\chi/e=\pi/3$. A 32-bit member with equal
+weak coefficients certifies 64 simple crossings and 2,080 distinct
+sums. At the same fixed microscopic couplings, a packet-energy and
+word comparison forces a positive density of three consecutive markers
+ending before data in every absolute ground sector. A distinct momentum
+has energy within $O_n(t^{28}/L)$ of the ground energy. Whether these
+markers develop a thermodynamic Bragg peak at $2\pi/(n+3)$ and which
+interacting modes survive remain open. [Chiral proof](contrib/d7_fixed_coupling_20261207/CHIRAL.md) ·
+[Finite bond](contrib/d7_trimer_translation_20261207/SIMPLE_BAND.md) ·
+[Unrestricted ground-energy proof](contrib/d7_trimer_translation_20261207/FILLING.md)
 
 Both carriers of the original bond start at the same junction. Its transfer is a reflected submatrix of a positive Gram matrix. The signed endpoint crossing count stays small at zero background. On both six-bit witnesses, keeping only the proposed dimer hoppings gives zero crossings. The full bond gives ten. A different rule that sends one carrier across its cell gives 2(n−1) crossings counted with multiplicity for suitable backgrounds if the walls stay inert. Simple roots and separated pair sums are certified for n=3 through 10. With walls built from the head letter, a competing internal hop survives at order 1/D_b² on the open two-cell segment at every fixed n≥2, where D_b is the wall penalty. This result allows unrestricted wall motion. [December 3 audit](contrib/d7_obstruction_audit_20261203/README.md) On the periodic head-wall chain the leading band still reaches the maximal 2(n−1) simple Fermi points at n=3 and 4 (certified; n=4 needs a field on R1), but every intercell hop passes through one junction, the transfer is nearly rank one, and the window of weak backgrounds that keeps all modes shrinks from about 1e-6 at n=3 to 1e-15–1e-12 at n=4. [Periodic head-wall chain](contrib/d7_periodic_wall_20261203/README.md)
 
@@ -66,6 +73,12 @@ couplings remains open. [Local matching](contrib/d8_microscopic_matching_2026120
 
 The modified **d=9** family also has an all-size proof of
 pair-sum nonresonance and ground-sector selection.
+At each of the original frozen bond's seven published finite members,
+the $n+1$ translated boundary patterns are selected at nonzero coupling
+uniformly in compatible ring length. A mobile vacancy changes this
+question because its hopping preserves order in the sequence of occupied
+sites. [Original frozen selector](contrib/unbounded_c_translation_review_20261207/FROZEN_NINE.md) ·
+[Physical translation across the families](contrib/unbounded_c_translation_review_20261207/README.md)
 Local bounds and complete three-cell fourth-order matching strengthen its
 finite-coupling evidence. The original d=10 response is checked through
 N=14 (20,058,300 gap states), and a signed defect bound simplifies the

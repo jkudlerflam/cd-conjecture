@@ -1,5 +1,15 @@
 # Seven- and eight-state Hamiltonians, December 7
 
+**Later on December 7.** The proposed single imaginary exchange now
+separates every unordered pair sum for all $n$ in the seven-state
+trimer leading band. An explicit 32-bit member has 32 right-movers
+and 32 left-movers. The full microscopic Hamiltonian has low states at
+distinct momenta at fixed couplings. Spontaneous translation breaking
+and the interacting central charge remain open for this trimer.
+[Follow-up proof](../d7_fixed_coupling_20261207/CHIRAL.md) ·
+[Finite member](../d7_trimer_translation_20261207/SIMPLE_BAND.md) ·
+[Microscopic filling and translation](../d7_trimer_translation_20261207/FILLING.md)
+
 **Seven physical states suffice for arbitrarily many simple Fermi pairs
 in a leading band.** A new nearest-neighbour bond sends two virtual
 carriers out of three consecutive copies of a single marker. They read
@@ -126,8 +136,9 @@ are in the teams' run sheets. [Eight-bit jobs](../d7_eight_bit_20261207/RUNS.md)
 [Six-mode search](../d7_readout_growth_20261207/RUNS.md) ·
 [Five-pocket flow](../d7_cooper_flow_20261207/RUNS.md)
 
-The most direct next tests are to split the opposite-pair resonances
-with one physical imaginary exchange in the seven-state trimer, and to
-control the renormalized Fermi momenta and residual interactions on all
-length scales in the eight-state model at fixed couplings.
-[Seven-state follow-up on GitHub](https://github.com/jkudlerflam/cd-conjecture/issues/7)
+The single-exchange test proposed in this round is complete. For the
+seven-state trimer the outstanding physical tests are fixed-coupling
+wall order and stability of the interacting modes. For the eight-state
+model the key open input is control of the renormalized Fermi momenta
+and residual interactions on all length scales. [Resolved seven-state band question](https://github.com/jkudlerflam/cd-conjecture/issues/7) ·
+[Physical translation across the models](../unbounded_c_translation_review_20261207/README.md)

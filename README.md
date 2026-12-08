@@ -75,7 +75,7 @@ These are spelled out in [CONTRIBUTING.md](CONTRIBUTING.md). In brief, tag every
 
 ## Where things stand
 
-Last updated 2026-12-07. The conjecture $c\le d-1$ remains open. At $d=2$ there is a numerical candidate with $c\simeq2$. At $d=7$ an explicit nearest-neighbour construction gives arbitrarily many simple leading Fermi pairs. At $d=8$ a separate construction also separates all pair sums and selects the required wall spacing at fixed couplings. The microscopic infrared identification remains conditional. A proposed replacement bound is proved in several classes.
+Last updated 2026-12-07. The conjecture $c\le d-1$ remains open. At $d=2$ there is a numerical candidate with $c\simeq2$. At $d=7$ an explicit nearest-neighbour construction gives arbitrarily many leading Fermi pairs with all pair sums distinct. At fixed couplings the full chain has a low-energy state at a different momentum. At $d=8$ a separate construction also selects the required wall spacing at fixed couplings. The microscopic infrared identification remains conditional. A proposed replacement bound is proved in several classes.
 
 The working standard is theoretical physics (standard RG, controlled perturbation theory, calibrated numerics), not mathematical rigor. Nothing here has had independent human review, and a conditional infrared prediction is not counted as an established counterexample. [STATUS.md](STATUS.md) has more detail and the list of where help is most useful, [REPORT.md](REPORT.md) is the chronological record, and [UPDATES.md](UPDATES.md) keeps the dated announcements of each research round that used to sit in this section.
 
@@ -121,7 +121,7 @@ The examples below are explicit cell constructions. Gapped cells of length n car
 
 | d | Predicted c | Certified | Where |
 |---|---|---|---|
-| 9 (frozen cells) | n | Band data at n = 9, 10, 11, 12, 14, 16, 20. A modified d = 9 bond has an all-n band proof, local interaction bounds independent of chain length, and exact ground-sector selection on compatible rings. | [markerless_d9_d10](contrib/markerless_d9_d10/README.md), [all-n](contrib/markerless_all_n_20261118/README.md), [uniform bounds](contrib/markerless_uniform_matching_20261118/README.md) |
+| 9 (frozen cells) | n | Band data and fixed-coupling selection of the $n+1$ translated origins at $n=9,10,11,12,14,16,20$. A modified bond has an all-size band proof, volume-independent local bounds and exact ground-sector selection on compatible rings. | [Original frozen-bond proof](contrib/unbounded_c_translation_review_20261207/FROZEN_NINE.md), [all-size modified bond](contrib/markerless_all_n_20261118/README.md), [uniform bounds](contrib/markerless_uniform_matching_20261118/README.md) |
 | 10 (one mobile vacancy) | n + 1 | Same n as d = 9, plus finite mobile sector comparisons. The mobile selector and its J/t budget are open. | [markerless_d9_d10](contrib/markerless_d9_d10/README.md), [mobile control](contrib/markerless_mobile_control_20261118/README.md) |
 | 11 (frozen) and 13 (mobile) | 11 and 14 | Members n = 11 and n = 13. d = 13 was red-teamed. | [small_d_note](contrib/small_d_note/note.pdf) |
 | 4464 | n + 1 | Every n. Massive matching, ensemble transfer and c from a Gaussian limit are proved and refereed. The open core is a constructive RG. | [expert note](contrib/expert_note/note.pdf), [referee](contrib/referee_C44_C45/README.md) |
@@ -148,13 +148,23 @@ reproduced the five-mode examples and found that the proposed independent-dimer
 approximation loses all ten crossings. [Seven-bit retuning](contrib/d7_seven_bit_retuning_20261203/README.md) · [Seven-state results](contrib/d7_campaign_20261129/README.md) · [Obstruction audit](contrib/d7_obstruction_audit_20261203/README.md)
 
 A different **seven-state** bond uses a run of three copies of one
-marker to send carriers to opposite ends of a cell. For every $n$ its
-leading band has exactly $n$ simple Fermi pairs. The finite-ring
-perturbation theory selects the desired spacing in the limiting code.
-Its couplings have a large hierarchy, and opposite-pair sums coincide in
-the real model. Broken-reciprocity pair separation, wall control uniform
-in ring length, and the microscopic infrared theory remain open.
-[Three-marker Hamiltonian and proof](contrib/d7_wall_compression_20261207/TRIMER.md)
+marker to send carriers to opposite ends of a cell. For every $n$, one
+additional imaginary data exchange gives exactly $n$ simple Fermi pairs
+with all unordered pair sums distinct in the leading band. Equal field
+and exchange give 32 channels at $D=1089$. At fixed couplings a
+different momentum lies within $O_n(t^{28}/L)$ of the unrestricted
+ground energy on sufficiently long compatible rings. The predicted
+$n+3$ translated vacua and the interacting value of $c$ remain open.
+[All-size chiral proof](contrib/d7_fixed_coupling_20261207/CHIRAL.md) ·
+[32-channel example](contrib/d7_trimer_translation_20261207/SIMPLE_BAND.md) ·
+[Fixed-coupling energy and filling](contrib/d7_trimer_translation_20261207/FILLING.md)
+
+Frozen cells can break physical translation and provide many orbitals
+inside each vacuum. In the mobile constructions the same periodicity
+can live in the ordered sequence of occupied sites while the physical
+markers fluctuate. An exactly solvable fixed-$d=8$ nearest-neighbour
+comparison has arbitrarily long spontaneous periods and $c=1$ in every
+vacuum. [Comparison of the mechanisms](contrib/unbounded_c_translation_review_20261207/README.md)
 
 ### Growing d with c/d → ∞ (conditional)
 
