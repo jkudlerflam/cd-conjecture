@@ -1,0 +1,146 @@
+{
+  "directed_six_site_invariant_checks": 76832,
+  "target_necklaces": [
+    {
+      "n": 1,
+      "L": 8,
+      "coarse_words_in_necklace": 320,
+      "singleton_free_words": 4
+    },
+    {
+      "n": 2,
+      "L": 10,
+      "coarse_words_in_necklace": 1400,
+      "singleton_free_words": 5
+    },
+    {
+      "n": 3,
+      "L": 12,
+      "coarse_words_in_necklace": 4086,
+      "singleton_free_words": 6
+    }
+  ],
+  "odd_n_staggered": [
+    {
+      "n": 1,
+      "J": 2,
+      "headless_gap_sequences": 3,
+      "absolute_headless_sum": 2,
+      "two_head_sum": 0
+    },
+    {
+      "n": 1,
+      "J": 4,
+      "headless_gap_sequences": 35,
+      "absolute_headless_sum": 4,
+      "two_head_sum": 0
+    },
+    {
+      "n": 3,
+      "J": 2,
+      "headless_gap_sequences": 21,
+      "absolute_headless_sum": 2,
+      "two_head_sum": 0
+    },
+    {
+      "n": 3,
+      "J": 4,
+      "headless_gap_sequences": 1365,
+      "absolute_headless_sum": 4,
+      "two_head_sum": 0
+    },
+    {
+      "n": 5,
+      "J": 2,
+      "headless_gap_sequences": 55,
+      "absolute_headless_sum": 2,
+      "two_head_sum": 0
+    },
+    {
+      "n": 5,
+      "J": 4,
+      "headless_gap_sequences": 8855,
+      "absolute_headless_sum": 4,
+      "two_head_sum": 0
+    }
+  ],
+  "literal_paths": [
+    {
+      "n": 1,
+      "J": 2,
+      "one_site_winding_flips": 10,
+      "two_site_dimer_winding_flips": 8
+    },
+    {
+      "n": 1,
+      "J": 3,
+      "one_site_winding_flips": 14,
+      "two_site_dimer_winding_flips": 12
+    },
+    {
+      "n": 2,
+      "J": 2,
+      "one_site_winding_flips": 12,
+      "two_site_dimer_winding_flips": 16
+    },
+    {
+      "n": 2,
+      "J": 3,
+      "one_site_winding_flips": 17,
+      "two_site_dimer_winding_flips": 24
+    },
+    {
+      "n": 3,
+      "J": 2,
+      "one_site_winding_flips": 14,
+      "two_site_dimer_winding_flips": 24
+    },
+    {
+      "n": 3,
+      "J": 3,
+      "one_site_winding_flips": 20,
+      "two_site_dimer_winding_flips": 36
+    },
+    {
+      "n": 4,
+      "J": 2,
+      "one_site_winding_flips": 16,
+      "two_site_dimer_winding_flips": 32
+    },
+    {
+      "n": 4,
+      "J": 3,
+      "one_site_winding_flips": 23,
+      "two_site_dimer_winding_flips": 48
+    }
+  ],
+  "microscopic_Schur_coefficients": [
+    {
+      "n": 2,
+      "a": 4,
+      "D": 1,
+      "w": "1/2",
+      "one_orientation_states": 8,
+      "coefficient_in_lambda_squared_over_U_squared": "-8/79",
+      "upper_bound": "-1/10"
+    },
+    {
+      "n": 3,
+      "a": 4,
+      "D": 1,
+      "w": "1/2",
+      "one_orientation_states": 18,
+      "coefficient_in_lambda_squared_over_U_squared": "-179060/1758317",
+      "upper_bound": "-1/10"
+    },
+    {
+      "n": 4,
+      "a": 4,
+      "D": 1,
+      "w": "1/2",
+      "one_orientation_states": 32,
+      "coefficient_in_lambda_squared_over_U_squared": "-46699884384/458563232471",
+      "upper_bound": "-1/10"
+    }
+  ]
+}
