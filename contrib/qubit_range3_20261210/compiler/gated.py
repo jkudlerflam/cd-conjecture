@@ -16,7 +16,7 @@ class Gate:
         # pattern: list of 0, 1, or (f, t)
         self.p = pattern; self.r = len(pattern); self.m = m; self.l = l
         self.A = sorted(set(A))
-        self.ctx = [(k, v) for k, v in enumerate(pattern) if not isinstance(v, tuple)]
+        self.ctx = [(k, v) for k, v in enumerate(pattern) if v in (0, 1)]   # None = wildcard (unchecked)
         self.fpos = [[None]*m for _ in range(2)]
         for k, v in enumerate(pattern):
             if isinstance(v, tuple): self.fpos[v[0]][v[1]] = k
@@ -40,7 +40,7 @@ class Gate:
         """all configs with gate 0 active, fields (a,b) in A^2, free bits of window delta outside window 0.
         returns bits dict, index arrays (ab index, o index)."""
         r = self.r; lo = min(0, delta); hi = max(r, delta+r)
-        free = [p for p in range(lo, hi) if not (0 <= p < r) and (delta <= p < delta+r)]
+        free = [p for p in range(lo, hi) if (not (0 <= p < r) or self.p[p] is None) and (delta <= p < delta+r)]
         nab = len(self.A)**2; no = 2**len(free)
         AB = np.array([(a, b) for a in self.A for b in self.A])
         iab = np.repeat(np.arange(nab), no); io = np.tile(np.arange(no), nab)
@@ -48,7 +48,7 @@ class Gate:
         for k, v in enumerate(self.p):
             if isinstance(v, tuple):
                 f, t = v; bits[k] = (AB[iab, f] >> (self.m-1-t)) & 1
-            else: bits[k] = np.full(nab*no, v)
+            elif v is not None: bits[k] = np.full(nab*no, v)
         for j, p in enumerate(free): bits[p] = (io >> j) & 1
         return bits, iab, io, nab, no
 
@@ -89,3 +89,15 @@ def nofactor(m, bad):
 
 if __name__ == '__main__':
     pass
+
+def general_gate(l, D, u, start, end, A, wild_other_fields=True):
+    """word of length l, data positions D (sorted list, |D|=m), fixed bits u on the other positions (in order).
+    Window = word positions [start, end) relative to word 0 (start may be negative).  Positions of fields of
+    words other than 0 and 1 are wildcards."""
+    m = len(D); fixed = [q for q in range(l) if q not in D]; pat = []
+    for p in range(start, end):
+        q = p % l; f = p // l
+        if q in D:
+            pat.append((f, D.index(q)) if f in (0, 1) else None)
+        else: pat.append(u[fixed.index(q)])
+    return Gate(pat, m, l, A)

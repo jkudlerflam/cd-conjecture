@@ -1,1 +1,40 @@
 code l=5 d=2 h=random L=10 K=0.02: herm 0.0e+00, legal dim 20 (=l d^N 20), legal-illegal coupling 0.0e+00, |legal spec - l x parent| 7.1e-15, illegal min - (E0par+K) = 9.8561
+code l=5 d=2 h=random L=10 K=1.0: herm 0.0e+00, legal dim 20 (=l d^N 20), legal-illegal coupling 0.0e+00, |legal spec - l x parent| 7.1e-15, illegal min - (E0par+K) = 14.7561
+code l=5 d=2 h=random L=11 K=0.02: herm 0.0e+00, legal dim 0 (should be 0); global min - (K+E0open(floor(L/l))) = 0.0200
+code l=5 d=2 h=random L=11 K=1.0: herm 0.0e+00, legal dim 0 (should be 0); global min - (K+E0open(floor(L/l))) = 1.0000
+code l=5 d=2 h=random L=13 K=0.02: herm 0.0e+00, legal dim 0 (should be 0); global min - (K+E0open(floor(L/l))) = 0.0600
+code l=5 d=2 h=random L=13 K=1.0: herm 0.0e+00, legal dim 0 (should be 0); global min - (K+E0open(floor(L/l))) = 3.0000
+code l=5 d=2 h=random L=14 K=0.02: herm 0.0e+00, legal dim 0 (should be 0); global min - (K+E0open(floor(L/l))) = 0.0800
+code l=5 d=2 h=random L=14 K=1.0: herm 0.0e+00, legal dim 0 (should be 0); global min - (K+E0open(floor(L/l))) = 4.0000
+code l=5 d=2 h=random L=15 K=0.02: herm 0.0e+00, legal dim 40 (=l d^N 40), legal-illegal coupling 0.0e+00, |legal spec - l x parent| 2.0e-14, illegal min - (E0par+K) = 7.4708
+code l=5 d=2 h=random L=15 K=1.0: herm 0.0e+00, legal dim 40 (=l d^N 40), legal-illegal coupling 0.0e+00, |legal spec - l x parent| 2.0e-14, illegal min - (E0par+K) = 12.3708
+code l=5 d=2 h=swap L=10 K=0.02: herm 0.0e+00, legal dim 20 (=l d^N 20), legal-illegal coupling 0.0e+00, |legal spec - l x parent| 0.0e+00, illegal min - (E0par+K) = 4.1000
+code l=5 d=2 h=swap L=10 K=1.0: herm 0.0e+00, legal dim 20 (=l d^N 20), legal-illegal coupling 0.0e+00, |legal spec - l x parent| 0.0e+00, illegal min - (E0par+K) = 9.0000
+code l=5 d=2 h=swap L=11 K=0.02: herm 0.0e+00, legal dim 0 (should be 0); global min - (K+E0open(floor(L/l))) = 0.0200
+code l=5 d=2 h=swap L=11 K=1.0: herm 0.0e+00, legal dim 0 (should be 0); global min - (K+E0open(floor(L/l))) = 3.0000
+code l=5 d=2 h=swap L=13 K=0.02: herm 0.0e+00, legal dim 0 (should be 0); global min - (K+E0open(floor(L/l))) = 0.0600
+code l=5 d=2 h=swap L=13 K=1.0: herm 0.0e+00, legal dim 0 (should be 0); global min - (K+E0open(floor(L/l))) = 3.0000
+code l=5 d=2 h=swap L=14 K=0.02: herm 0.0e+00, legal dim 0 (should be 0); global min - (K+E0open(floor(L/l))) = 0.0800
+code l=5 d=2 h=swap L=14 K=1.0: herm 0.0e+00, legal dim 0 (should be 0); global min - (K+E0open(floor(L/l))) = 4.0000
+code l=5 d=2 h=swap L=15 K=0.02: herm 0.0e+00, legal dim 40 (=l d^N 40), legal-illegal coupling 0.0e+00, |legal spec - l x parent| 0.0e+00, illegal min - (E0par+K) = 1.1000
+code l=5 d=2 h=swap L=15 K=1.0: herm 0.0e+00, legal dim 40 (=l d^N 40), legal-illegal coupling 0.0e+00, |legal spec - l x parent| 0.0e+00, illegal min - (E0par+K) = 6.0000
+code l=6 d=3 h=random L=12 K=0.02: herm 0.0e+00, legal dim 54 (=l d^N 54), legal-illegal coupling 0.0e+00, |legal spec - l x parent| 1.6e-14, illegal min - (E0par+K) = 18.1568
+code l=6 d=3 h=random L=12 K=1.0: herm 0.0e+00, legal dim 54 (=l d^N 54), legal-illegal coupling 0.0e+00, |legal spec - l x parent| 1.6e-14, illegal min - (E0par+K) = 24.0368
+code l=6 d=3 h=random L=13 K=0.02: herm 0.0e+00, legal dim 0 (should be 0); global min - (K+E0open(floor(L/l))) = 0.0200
+code l=6 d=3 h=random L=13 K=1.0: herm 0.0e+00, legal dim 0 (should be 0); global min - (K+E0open(floor(L/l))) = 1.0000
+code l=6 d=3 h=random L=15 K=0.02: herm 0.0e+00, legal dim 0 (should be 0); global min - (K+E0open(floor(L/l))) = 0.0600
+code l=6 d=3 h=random L=15 K=1.0: herm 0.0e+00, legal dim 0 (should be 0); global min - (K+E0open(floor(L/l))) = 3.0000
+code l=6 d=3 h=random L=17 K=0.02: herm 0.0e+00, legal dim 0 (should be 0); global min - (K+E0open(floor(L/l))) = 0.1000
+code l=6 d=3 h=random L=17 K=1.0: herm 0.0e+00, legal dim 0 (should be 0); global min - (K+E0open(floor(L/l))) = 5.0000
+code l=6 d=3 h=random L=18 K=0.02: herm 0.0e+00, legal dim 162 (=l d^N 162), legal-illegal coupling 0.0e+00, |legal spec - l x parent| 4.6e-14, illegal min - (E0par+K) = 14.1406
+code l=6 d=3 h=random L=18 K=1.0: herm 0.0e+00, legal dim 162 (=l d^N 162), legal-illegal coupling 0.0e+00, |legal spec - l x parent| 4.6e-14, illegal min - (E0par+K) = 20.0206
+code l=6 d=3 h=swap L=12 K=0.02: herm 0.0e+00, legal dim 54 (=l d^N 54), legal-illegal coupling 0.0e+00, |legal spec - l x parent| 0.0e+00, illegal min - (E0par+K) = 4.1200
+code l=6 d=3 h=swap L=12 K=1.0: herm 0.0e+00, legal dim 54 (=l d^N 54), legal-illegal coupling 0.0e+00, |legal spec - l x parent| 0.0e+00, illegal min - (E0par+K) = 10.0000
+code l=6 d=3 h=swap L=13 K=0.02: herm 0.0e+00, legal dim 0 (should be 0); global min - (K+E0open(floor(L/l))) = 0.0200
+code l=6 d=3 h=swap L=13 K=1.0: herm 0.0e+00, legal dim 0 (should be 0); global min - (K+E0open(floor(L/l))) = 3.0000
+code l=6 d=3 h=swap L=15 K=0.02: herm 0.0e+00, legal dim 0 (should be 0); global min - (K+E0open(floor(L/l))) = 0.0600
+code l=6 d=3 h=swap L=15 K=1.0: herm 0.0e+00, legal dim 0 (should be 0); global min - (K+E0open(floor(L/l))) = 3.0000
+code l=6 d=3 h=swap L=17 K=0.02: herm 0.0e+00, legal dim 0 (should be 0); global min - (K+E0open(floor(L/l))) = 0.1000
+code l=6 d=3 h=swap L=17 K=1.0: herm 0.0e+00, legal dim 0 (should be 0); global min - (K+E0open(floor(L/l))) = 5.0000
+code l=6 d=3 h=swap L=18 K=0.02: herm 0.0e+00, legal dim 162 (=l d^N 162), legal-illegal coupling 0.0e+00, |legal spec - l x parent| 8.0e-15, illegal min - (E0par+K) = 4.1200
+code l=6 d=3 h=swap L=18 K=1.0: herm 0.0e+00, legal dim 162 (=l d^N 162), legal-illegal coupling 0.0e+00, |legal spec - l x parent| 8.0e-15, illegal min - (E0par+K) = 10.0000
