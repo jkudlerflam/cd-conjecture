@@ -1,0 +1,1 @@
+code l=5 d=2 h=random L=10 K=0.02: herm 0.0e+00, legal dim 20 (=l d^N 20), legal-illegal coupling 0.0e+00, |legal spec - l x parent| 7.1e-15, illegal min - (E0par+K) = 9.8561

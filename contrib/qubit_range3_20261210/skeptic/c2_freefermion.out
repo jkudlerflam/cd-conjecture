@@ -1,0 +1,12 @@
+range r=2 sites (Majorana displacement 1): max crossings 4 -> c_max found 1.0; bound 4R=4; histogram {0: 2331, 2: 33, 4: 636}
+range r=3 sites (Majorana displacement 2): max crossings 8 -> c_max found 2.0; bound 4R=8; histogram {0: 1683, 1: 2, 2: 53, 4: 1007, 6: 8, 8: 247}
+range r=4 sites (Majorana displacement 3): max crossings 12 -> c_max found 3.0; bound 4R=12; histogram {0: 643, 1: 1, 2: 22, 4: 540, 6: 14, 8: 234, 10: 4, 12: 42}
+TJ t1=1.0 t2=0.0: crossings 4 -> c=1.0; entropy slopes (16-32,32-64,64-128) [1. 1. 1.]
+TJ t1=1.0 t2=0.5: crossings 4 -> c=1.0; entropy slopes (16-32,32-64,64-128) [1. 1. 1.]
+TJ t1=1.0 t2=0.99: crossings 4 -> c=1.0; entropy slopes (16-32,32-64,64-128) [1.001 1.    1.   ]
+TJ t1=1.0 t2=1.5: crossings 8 -> c=2.0; entropy slopes (16-32,32-64,64-128) [2.006 2.002 1.999]
+TJ t1=1.0 t2=3.0: crossings 8 -> c=2.0; entropy slopes (16-32,32-64,64-128) [2.006 2.001 2.   ]
+TJ t1=0.0 t2=1.0: crossings 8 -> c=2.0; entropy slopes (16-32,32-64,64-128) [2.002 2.    1.999]
+random range-3 chain with 8 crossings: entropy slopes [2.006 2.002 1.999]
+random range-3 chain with 8 crossings: entropy slopes [2.053 2.014 2.001]
+random range-3 chain with 8 crossings: entropy slopes [2.099 2.096 2.011]
