@@ -153,3 +153,60 @@ def hierarchy(L, J, order, energy=0., tol=1e-9):
             S = S[2:]
     info['order4_on_P4'] = maxabs(S[0]); info['order5_on_P4'] = maxabs(S[1])
     return words, S, info
+
+
+def schur_block(Hs, keep, tol=1e-12):
+    """As schur(), but the leading removed block Hs[0][rem,rem] may be non-diagonal
+    (must be positive definite); Hs[0] must vanish on rows/cols in keep."""
+    dim = Hs[0].shape[0]
+    rem = np.setdiff1d(np.arange(dim), keep)
+    L0 = Hs[0].toarray() if sparse.issparse(Hs[0]) else np.asarray(Hs[0])
+    assert np.abs(L0[keep]).max(initial=0) < 1e-9
+    D = L0[np.ix_(rem, rem)]
+    ev = np.linalg.eigvalsh(D)
+    assert ev.min() > 1e-9, ev.min()
+    Dinv = np.linalg.inv(D)
+    dn = lambda M: M.toarray() if sparse.issparse(M) else np.asarray(M)
+    A = [dn(h)[np.ix_(keep, keep)] for h in Hs]
+    B = [dn(h)[np.ix_(rem, keep)] for h in Hs]
+    C = [dn(h)[np.ix_(rem, rem)] for h in Hs]
+    X = [None]; S = [A[0]]
+    for n in range(1, len(Hs)):
+        rhs = B[n].copy()
+        for k in range(1, n):
+            rhs = rhs - C[k] @ X[n-k]
+        X.append(Dinv @ rhs)
+        s = A[n].copy()
+        for k in range(1, n):
+            s = s - B[k].conj().T @ X[n-k]
+        S.append(s)
+    return S, float(ev.min())
+
+
+def staged(L, J, order, energy=0., tol=1e-9, stop2=False):
+    """Stage-by-stage series: returns dict with P, S (on P, from order 2), P2, K (on P2, from
+    order 2), P4, F (on P4, from order 4), allowing non-diagonal PD leading blocks at
+    orders 2 and 4 (kernel = occupation states whose leading row vanishes)."""
+    H = microscopic(L, J, order, energy)
+    d0 = np.asarray(H[0].diagonal()).real
+    keep = np.flatnonzero(np.abs(d0) < tol)
+    out = {'P': np.arange(1 << L)[keep]}
+    S = schur(H, keep)
+    out['order1_on_P'] = maxabs(S[1])
+    S = [s.toarray() if sparse.issparse(s) else s for s in S[2:]]
+    out['S'] = S
+    lead = S[0]
+    keep2 = np.flatnonzero(np.abs(lead).max(axis=1) < tol)
+    out['P2'] = out['P'][keep2]
+    K, m2 = schur_block(S, keep2)
+    out['K'] = K; out['min_gap2'] = m2
+    out['order3_on_P2'] = maxabs(K[1])
+    if stop2:
+        return out
+    K2 = K[2:]
+    lead = K2[0]
+    keep4 = np.flatnonzero(np.abs(lead).max(axis=1) < tol)
+    out['P4'] = out['P2'][keep4]
+    F, m4 = schur_block(K2, keep4)
+    out['F'] = F; out['min_gap4'] = m4
+    return out
