@@ -1,0 +1,22 @@
+===== mass law (as published) =====
+locking at phase 1.53 (xi = 273, g = 0.0219) would read R4(r = 16) = 0.302
+sym40_n316   connected: xi = 6196 to 15986
+sym40_n316   raw      : xi = 9050 to 29314
+p153_n316    connected: xi = 6856 to 19649
+p153_n316    raw      : xi = 9530 to 31396
+R4(p153)/R4(sym40), P0 d=2, connected: 0.82, 0.83, 0.82, 0.78
+R4(p153)/R4(sym40), P0 d=3, connected: 0.90, 0.88, 0.83, 0.79
+R4(p153)/R4(sym40), P1 d=2, connected: 0.83, 0.82, 0.81, 0.74
+R4(p153)/R4(sym40), P1 d=3, connected: 0.88, 0.85, 0.83, 0.72
+
+===== exact Baxter decay rate =====
+locking at phase 1.53 (xi = 273, g = 0.0219) would read R4(r = 16) = 0.302
+sym40_n316   connected: xi = 6035 to 15568
+sym40_n316   raw      : xi = 8814 to 28543
+p153_n316    connected: xi = 6678 to 19133
+p153_n316    raw      : xi = 9281 to 30569
+R4(p153)/R4(sym40), P0 d=2, connected: 0.82, 0.83, 0.82, 0.78
+R4(p153)/R4(sym40), P0 d=3, connected: 0.90, 0.88, 0.83, 0.79
+R4(p153)/R4(sym40), P1 d=2, connected: 0.83, 0.82, 0.81, 0.74
+R4(p153)/R4(sym40), P1 d=3, connected: 0.88, 0.85, 0.83, 0.72
+

@@ -2,6 +2,15 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-10 — Exact check of the quartet-locking calibration
+
+The one-mode analogue that converts the measured quartet coupling into a locking length at the phase-1.53 qubit bond is
+the integrable XYZ chain. Baxter's exact solution reproduces its DMRG soliton mass at g = 0.2 to four digits
+(0.07978 against 0.0798) and shows that the assumed power-law mass law overstates locking lengths by 2.4 to 2.7% over
+the calibration range. The phase-1.53 bound becomes 6678 to 19133 sites against the 273 needed, so the conclusion of
+REPORT §9.224 is unchanged. The operator identification and the transfer of the first-order amplitude from analogue
+to qubit chain remain untested. [Exact evaluation and rerun](contrib/xyz_exact_calibration_20261210/README.md) · REPORT §9.239
+
 ## 2026-12-07 — Seven-state criticality and translation-related vacua
 
 One physical imaginary exchange separates every pair sum in the seven-state
