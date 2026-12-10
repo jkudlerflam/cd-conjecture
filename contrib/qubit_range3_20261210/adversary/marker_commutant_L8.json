@@ -1,0 +1,479 @@
+{
+ "L": 8,
+ "n_families": 93,
+ "n_with_offdiag": 18,
+ "with_offdiag": {
+  "00": {
+   "dim": 7,
+   "offdiag_rank": 2
+  },
+  "01": {
+   "dim": 7,
+   "offdiag_rank": 2
+  },
+  "00,01,10": {
+   "dim": 7,
+   "offdiag_rank": 2
+  },
+  "00,01,11": {
+   "dim": 7,
+   "offdiag_rank": 2
+  },
+  "000": {
+   "dim": 7,
+   "offdiag_rank": 2
+  },
+  "001": {
+   "dim": 7,
+   "offdiag_rank": 2
+  },
+  "000,001": {
+   "dim": 7,
+   "offdiag_rank": 2
+  },
+  "001,100": {
+   "dim": 7,
+   "offdiag_rank": 2
+  },
+  "001,101": {
+   "dim": 7,
+   "offdiag_rank": 2
+  },
+  "000,001,100": {
+   "dim": 7,
+   "offdiag_rank": 2
+  },
+  "000,001,011,111": {
+   "dim": 7,
+   "offdiag_rank": 2
+  },
+  "001,010,011,101": {
+   "dim": 7,
+   "offdiag_rank": 2
+  },
+  "000,001,010,100,101": {
+   "dim": 7,
+   "offdiag_rank": 2
+  },
+  "000,001,010,011,100,101": {
+   "dim": 7,
+   "offdiag_rank": 2
+  },
+  "000,001,010,011,110,111": {
+   "dim": 7,
+   "offdiag_rank": 2
+  },
+  "000,001,010,100,101,111": {
+   "dim": 7,
+   "offdiag_rank": 2
+  },
+  "000,001,010,011,100,101,110": {
+   "dim": 7,
+   "offdiag_rank": 2
+  },
+  "000,001,010,011,100,101,111": {
+   "dim": 7,
+   "offdiag_rank": 2
+  }
+ },
+ "charges": {
+  "residues m=2": {
+   "dim": 9,
+   "offdiag_rank": 4
+  },
+  "residues m=4": {
+   "dim": 5,
+   "offdiag_rank": 0
+  },
+  "m=2 + N01": {
+   "dim": 5,
+   "offdiag_rank": 0
+  },
+  "m=2 + N11": {
+   "dim": 5,
+   "offdiag_rank": 0
+  },
+  "m=2 + N1_1": {
+   "dim": 5,
+   "offdiag_rank": 0
+  },
+  "N1 + N01": {
+   "dim": 7,
+   "offdiag_rank": 2
+  }
+ },
+ "all": {
+  "00": {
+   "dim": 7,
+   "offdiag_rank": 2
+  },
+  "01": {
+   "dim": 7,
+   "offdiag_rank": 2
+  },
+  "00,01": {
+   "dim": 5,
+   "offdiag_rank": 0
+  },
+  "00,11": {
+   "dim": 5,
+   "offdiag_rank": 0
+  },
+  "01,10": {
+   "dim": 5,
+   "offdiag_rank": 0
+  },
+  "00,01,10": {
+   "dim": 7,
+   "offdiag_rank": 2
+  },
+  "00,01,11": {
+   "dim": 7,
+   "offdiag_rank": 2
+  },
+  "000": {
+   "dim": 7,
+   "offdiag_rank": 2
+  },
+  "001": {
+   "dim": 7,
+   "offdiag_rank": 2
+  },
+  "010": {
+   "dim": 5,
+   "offdiag_rank": 0
+  },
+  "000,001": {
+   "dim": 7,
+   "offdiag_rank": 2
+  },
+  "000,010": {
+   "dim": 5,
+   "offdiag_rank": 0
+  },
+  "000,011": {
+   "dim": 5,
+   "offdiag_rank": 0
+  },
+  "000,101": {
+   "dim": 5,
+   "offdiag_rank": 0
+  },
+  "000,111": {
+   "dim": 5,
+   "offdiag_rank": 0
+  },
+  "001,010": {
+   "dim": 5,
+   "offdiag_rank": 0
+  },
+  "001,011": {
+   "dim": 5,
+   "offdiag_rank": 0
+  },
+  "001,100": {
+   "dim": 7,
+   "offdiag_rank": 2
+  },
+  "001,101": {
+   "dim": 7,
+   "offdiag_rank": 2
+  },
+  "001,110": {
+   "dim": 5,
+   "offdiag_rank": 0
+  },
+  "010,101": {
+   "dim": 5,
+   "offdiag_rank": 0
+  },
+  "000,001,010": {
+   "dim": 5,
+   "offdiag_rank": 0
+  },
+  "000,001,011": {
+   "dim": 5,
+   "offdiag_rank": 0
+  },
+  "000,001,100": {
+   "dim": 7,
+   "offdiag_rank": 2
+  },
+  "000,001,101": {
+   "dim": 5,
+   "offdiag_rank": 0
+  },
+  "000,001,110": {
+   "dim": 5,
+   "offdiag_rank": 0
+  },
+  "000,001,111": {
+   "dim": 5,
+   "offdiag_rank": 0
+  },
+  "000,010,011": {
+   "dim": 5,
+   "offdiag_rank": 0
+  },
+  "000,010,101": {
+   "dim": 5,
+   "offdiag_rank": 0
+  },
+  "000,010,111": {
+   "dim": 5,
+   "offdiag_rank": 0
+  },
+  "000,011,101": {
+   "dim": 5,
+   "offdiag_rank": 0
+  },
+  "000,011,110": {
+   "dim": 5,
+   "offdiag_rank": 0
+  },
+  "001,010,011": {
+   "dim": 5,
+   "offdiag_rank": 0
+  },
+  "001,010,100": {
+   "dim": 5,
+   "offdiag_rank": 0
+  },
+  "001,010,101": {
+   "dim": 5,
+   "offdiag_rank": 0
+  },
+  "001,010,110": {
+   "dim": 5,
+   "offdiag_rank": 0
+  },
+  "001,011,100": {
+   "dim": 5,
+   "offdiag_rank": 0
+  },
+  "001,100,101": {
+   "dim": 5,
+   "offdiag_rank": 0
+  },
+  "000,001,010,011": {
+   "dim": 5,
+   "offdiag_rank": 0
+  },
+  "000,001,010,100": {
+   "dim": 5,
+   "offdiag_rank": 0
+  },
+  "000,001,010,101": {
+   "dim": 5,
+   "offdiag_rank": 0
+  },
+  "000,001,010,110": {
+   "dim": 5,
+   "offdiag_rank": 0
+  },
+  "000,001,010,111": {
+   "dim": 5,
+   "offdiag_rank": 0
+  },
+  "000,001,011,100": {
+   "dim": 5,
+   "offdiag_rank": 0
+  },
+  "000,001,011,101": {
+   "dim": 5,
+   "offdiag_rank": 0
+  },
+  "000,001,011,110": {
+   "dim": 5,
+   "offdiag_rank": 0
+  },
+  "000,001,011,111": {
+   "dim": 7,
+   "offdiag_rank": 2
+  },
+  "000,001,100,101": {
+   "dim": 5,
+   "offdiag_rank": 0
+  },
+  "000,001,100,111": {
+   "dim": 5,
+   "offdiag_rank": 0
+  },
+  "000,001,101,110": {
+   "dim": 5,
+   "offdiag_rank": 0
+  },
+  "000,001,101,111": {
+   "dim": 5,
+   "offdiag_rank": 0
+  },
+  "000,001,110,111": {
+   "dim": 5,
+   "offdiag_rank": 0
+  },
+  "000,010,011,101": {
+   "dim": 5,
+   "offdiag_rank": 0
+  },
+  "000,010,011,110": {
+   "dim": 5,
+   "offdiag_rank": 0
+  },
+  "000,010,101,111": {
+   "dim": 5,
+   "offdiag_rank": 0
+  },
+  "000,011,101,110": {
+   "dim": 5,
+   "offdiag_rank": 0
+  },
+  "001,010,011,100": {
+   "dim": 5,
+   "offdiag_rank": 0
+  },
+  "001,010,011,101": {
+   "dim": 7,
+   "offdiag_rank": 2
+  },
+  "001,010,011,110": {
+   "dim": 5,
+   "offdiag_rank": 0
+  },
+  "001,010,100,101": {
+   "dim": 5,
+   "offdiag_rank": 0
+  },
+  "001,010,101,110": {
+   "dim": 5,
+   "offdiag_rank": 0
+  },
+  "001,011,100,110": {
+   "dim": 5,
+   "offdiag_rank": 0
+  },
+  "000,001,010,011,100": {
+   "dim": 5,
+   "offdiag_rank": 0
+  },
+  "000,001,010,011,101": {
+   "dim": 5,
+   "offdiag_rank": 0
+  },
+  "000,001,010,011,110": {
+   "dim": 5,
+   "offdiag_rank": 0
+  },
+  "000,001,010,011,111": {
+   "dim": 5,
+   "offdiag_rank": 0
+  },
+  "000,001,010,100,101": {
+   "dim": 7,
+   "offdiag_rank": 2
+  },
+  "000,001,010,100,111": {
+   "dim": 5,
+   "offdiag_rank": 0
+  },
+  "000,001,010,101,110": {
+   "dim": 5,
+   "offdiag_rank": 0
+  },
+  "000,001,010,101,111": {
+   "dim": 5,
+   "offdiag_rank": 0
+  },
+  "000,001,010,110,111": {
+   "dim": 5,
+   "offdiag_rank": 0
+  },
+  "000,001,011,100,101": {
+   "dim": 5,
+   "offdiag_rank": 0
+  },
+  "000,001,011,100,110": {
+   "dim": 5,
+   "offdiag_rank": 0
+  },
+  "000,001,011,100,111": {
+   "dim": 5,
+   "offdiag_rank": 0
+  },
+  "000,001,011,101,110": {
+   "dim": 5,
+   "offdiag_rank": 0
+  },
+  "000,001,100,101,111": {
+   "dim": 5,
+   "offdiag_rank": 0
+  },
+  "000,010,011,101,110": {
+   "dim": 5,
+   "offdiag_rank": 0
+  },
+  "001,010,011,100,101": {
+   "dim": 5,
+   "offdiag_rank": 0
+  },
+  "001,010,011,100,110": {
+   "dim": 5,
+   "offdiag_rank": 0
+  },
+  "000,001,010,011,100,101": {
+   "dim": 7,
+   "offdiag_rank": 2
+  },
+  "000,001,010,011,100,110": {
+   "dim": 5,
+   "offdiag_rank": 0
+  },
+  "000,001,010,011,100,111": {
+   "dim": 5,
+   "offdiag_rank": 0
+  },
+  "000,001,010,011,101,110": {
+   "dim": 5,
+   "offdiag_rank": 0
+  },
+  "000,001,010,011,101,111": {
+   "dim": 5,
+   "offdiag_rank": 0
+  },
+  "000,001,010,011,110,111": {
+   "dim": 7,
+   "offdiag_rank": 2
+  },
+  "000,001,010,100,101,111": {
+   "dim": 7,
+   "offdiag_rank": 2
+  },
+  "000,001,010,101,110,111": {
+   "dim": 5,
+   "offdiag_rank": 0
+  },
+  "000,001,011,100,101,110": {
+   "dim": 5,
+   "offdiag_rank": 0
+  },
+  "000,001,011,100,110,111": {
+   "dim": 5,
+   "offdiag_rank": 0
+  },
+  "001,010,011,100,101,110": {
+   "dim": 5,
+   "offdiag_rank": 0
+  },
+  "000,001,010,011,100,101,110": {
+   "dim": 7,
+   "offdiag_rank": 2
+  },
+  "000,001,010,011,100,101,111": {
+   "dim": 7,
+   "offdiag_rank": 2
+  },
+  "000,001,010,011,100,110,111": {
+   "dim": 5,
+   "offdiag_rank": 0
+  }
+ }
+}

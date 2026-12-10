@@ -78,7 +78,7 @@ What the labels are, face by face [proved for the move content, numerical for th
 * **Domain lengths with values in {1,2}** (quad, {001,0011}, {0,001,0011}, {01,001}) are the only bounded internal
   labels. In every case a single wall hop, a span-1 or span-3 first-order move, exchanges neighbouring labels:
   quad: domain lengths (1,2) -> (2,1) by one flip, e.g. 0 1 00 1 -> 0 11 0 1; {0,001,0011}: 1 00 11 <-> 11 00 1 (span 3); {001,0011}:
-  001|0011 <-> 0011|001 (two sites, span 3, also U(1)-allowed). **Label order is never frozen on a classical
+  001|0011 <-> 0011|001 (two sites, span 3, also U(1)-allowed). **For generic first-order perturbations (not U(1)-restricted ones, under which the ANNNI face freezes) label order is never frozen on a classical
   range-3 face: exchange appears at first order with physical range 3 and is a nearest-neighbour word swap in the
   effective model.** But there are only two label values, and with a generic V the label numbers are not even
   conserved (1 <-> 11 is one flip), except on the rigid tiling {001,0011} under U(1), where a and b are fixed by L and
@@ -96,8 +96,7 @@ What the labels are, face by face [proved for the move content, numerical for th
 
 ## 3. Conclusions for the team
 
-* **[proved]** The classical range-3 starting points form a finite list (38 faces + zero bond); 11 exponential
-  classes up to spin flip (table above). Each is an alternating domain gas with Z0, Z1 in
+* **[proved]** The classical range-3 starting points form a finite list (38 faces + zero bond); 14 exponential classes up to spin flip (11 if faces differing only by an isolated uniform ground state are identified; corrected after the adversarial review; table above). Each is an alternating domain gas with Z0, Z1 in
   {{}, {1}, {2}, {1,2}, {>=2}, {>=1}}. No face carries a growing number of internal label species: finite labels
   take at most two values per colour (at most four domain types in total).
 * **[numerical]** Where labels exist, their exchange is first order (range 3), so the NN failure mode (frozen label

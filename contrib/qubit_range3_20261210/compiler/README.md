@@ -27,7 +27,7 @@ in $L$. What is the smallest range with the same guarantees, for a generic bond?
   conditions (`designs.py`, `designs.json`), for rings with $\ell\mid L$ and $L\ge2r-1$, and any $K>0$. Literal qubit
   Hamiltonians pass the exact test (below).
 * Lower bounds: **[proved]** reduction (Theorem 2) **+ [numerical]** Jacobian rank, which equals the maximum
-  $d^4-2d^2+2$ at a random bond for every $d$ computed (`lower_bound_2_3_4_5_6.json`, `lower_bound_7_8.json`; singular-value gap from about 0.05 to $10^{-14}$; at $d=8$ the
+  $d^4-2d^2+2$ at a random bond for every $d$ computed (`lower_bound_2_3_4_5_6.json`, `lower_bound_7_8.json`; retained singular values about 0.01 to 0.6 against discarded ones of $10^{-11}$ to $10^{-15}$, a gap of 9 to 13 orders of magnitude, computed at points with simple ring spectra (the adversarial check in [../adversary/ATTACK.md](../adversary/ATTACK.md) found that a degenerate point inflates the rank); at $d=8$ the
   $N=4$ ring has a closest level pair at $2\times10^{-8}$, still simple). The bound holds for Lebesgue-almost
   every bond and assumes **only** that each parent ring spectrum (up to one scale and a shift per size) is contained in
   some qubit ring spectrum. It needs no gap, no block structure and no locality of the embedding.
@@ -82,7 +82,11 @@ The ring spectrum of a range-$r$ one-site-invariant qubit chain depends on at mo
 $R_d=d^4-2d^2+2$ parameters (computed Jacobian rank). A countable union of semialgebraic images of lower dimension
 cannot contain the spectra of a positive-measure set of bonds. Hence $3\cdot4^{r-1}+|\mathcal N|+2\ge R_d$, i.e.
 $r\ge4$ for $d=3$, 5 for $d=4,5$, 6 for $d=6,7$, 7 for $d=8$ (and $d=9$ if its rank is the expected one).
-Asymptotically $r\gtrsim2\log_2d$, twice the blocking bound $1+\log_2d$.
+Asymptotically $r\gtrsim2\log_2d$, twice the blocking bound $1+\log_2d$. (The lower bound concerns one-site-invariant qubit chains; the blocking bound comes from a construction that is only invariant under translation by a block.)
+
+**Scope of the lower bound (adversarial review).** The statement is: Lebesgue-almost every bond admits no range-$r$ one-site-invariant qubit chain whose ring spectra contain the parent ring spectra, up to scale and shift, for the ring sizes used in the rank computation. A single $N\in\{4,5\}$ ($N=6$ also at $d=3$) already gives the full rank for $d=3,4$, and a separate chain, scale and shift per size still gives the bound. For $d=5$ to $8$ only $N=4$ is computed, so a compiler valid only for $N\ge5$ is not yet covered there.
+
+**Frozen cells.** Codeword positions are frozen, so by the project's frozen-cell convention these chains are akin to blocking: the legal sector is $\ell$-fold degenerate by spontaneous breaking of one-site translation. The same holds for the range-16 compiler.
 
 ## Exact checks
 

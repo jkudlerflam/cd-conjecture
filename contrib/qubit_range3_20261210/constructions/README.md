@@ -5,8 +5,9 @@ have had no independent review. Tags follow AGENTS.md. Range 3 here means that e
 consecutive physical qubits, so the endpoint separation is 2. Every qubit is a physical state; there are no markers
 or vacancies beyond the two qubit states.
 
-**Bottom line.** No range-3 qubit family with growing c was found. Each of the three suggested routes fails at a
-step that can be stated precisely, and two of those steps are exact computations. The best explicit range-3
+**Bottom line.** No range-3 qubit family with growing c was found. Each of the three routes, in its exactly-conserved
+form, fails at a precisely stated step (two are exact computations); the energetically frozen versions are open
+(heuristics only). The residue-charge statement for m>=3 assumes m | L. The best explicit range-3
 Hamiltonians met here have c=1 (a hard-rod free-fermion gas). They do not improve on the c=2 already in the repository.
 
 ## Route (a): a frozen period-m background with m channels
