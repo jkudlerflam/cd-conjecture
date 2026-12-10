@@ -1,0 +1,142 @@
+[
+ {
+  "d": 2,
+  "r": 7,
+  "l": 3,
+  "n_active": 4,
+  "CONS": true,
+  "EXCL": true,
+  "FIELD": true,
+  "SPACING": true,
+  "CLOSURE": true,
+  "viol": [],
+  "LEGAL_concat": true,
+  "words_used": [
+   "001",
+   "011"
+  ]
+ },
+ {
+  "d": 3,
+  "r": 9,
+  "l": 4,
+  "n_active": 9,
+  "CONS": true,
+  "EXCL": true,
+  "FIELD": true,
+  "SPACING": true,
+  "CLOSURE": true,
+  "viol": [],
+  "LEGAL_concat": true,
+  "words_used": [
+   "0001",
+   "0011",
+   "0111"
+  ]
+ },
+ {
+  "d": 4,
+  "r": 11,
+  "l": 5,
+  "n_active": 16,
+  "CONS": true,
+  "EXCL": true,
+  "FIELD": true,
+  "SPACING": true,
+  "CLOSURE": true,
+  "viol": [],
+  "LEGAL_concat": true,
+  "words_used": [
+   "00001",
+   "00011",
+   "00111",
+   "01111"
+  ]
+ },
+ {
+  "d": 5,
+  "r": 12,
+  "l": 5,
+  "n_active": 25,
+  "CONS": true,
+  "EXCL": true,
+  "FIELD": true,
+  "SPACING": true,
+  "CLOSURE": true,
+  "viol": [],
+  "LEGAL_concat": true,
+  "words_used": [
+   "00001",
+   "01001",
+   "01101",
+   "10001",
+   "11001"
+  ]
+ },
+ {
+  "d": 6,
+  "r": 12,
+  "l": 5,
+  "n_active": 36,
+  "CONS": true,
+  "EXCL": true,
+  "FIELD": true,
+  "SPACING": true,
+  "CLOSURE": true,
+  "viol": [],
+  "LEGAL_concat": true,
+  "words_used": [
+   "00001",
+   "00101",
+   "10001",
+   "10101",
+   "11001",
+   "11101"
+  ]
+ },
+ {
+  "d": 7,
+  "r": 13,
+  "l": 6,
+  "n_active": 49,
+  "CONS": true,
+  "EXCL": true,
+  "FIELD": true,
+  "SPACING": true,
+  "CLOSURE": true,
+  "viol": [],
+  "LEGAL_concat": true,
+  "words_used": [
+   "000001",
+   "010001",
+   "011001",
+   "100001",
+   "101001",
+   "110001",
+   "111001"
+  ]
+ },
+ {
+  "d": 8,
+  "r": 14,
+  "l": 6,
+  "n_active": 64,
+  "CONS": true,
+  "EXCL": true,
+  "FIELD": true,
+  "SPACING": true,
+  "CLOSURE": true,
+  "viol": [],
+  "LEGAL_concat": true,
+  "words_used": [
+   "010000",
+   "010100",
+   "010110",
+   "010111",
+   "011000",
+   "011010",
+   "011100",
+   "011110"
+  ]
+ }
+]

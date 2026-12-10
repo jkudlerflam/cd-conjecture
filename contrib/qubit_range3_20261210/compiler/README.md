@@ -27,7 +27,8 @@ in $L$. What is the smallest range with the same guarantees, for a generic bond?
   conditions (`designs.py`, `designs.json`), for rings with $\ell\mid L$ and $L\ge2r-1$, and any $K>0$. Literal qubit
   Hamiltonians pass the exact test (below).
 * Lower bounds: **[proved]** reduction (Theorem 2) **+ [numerical]** Jacobian rank, which equals the maximum
-  $d^4-2d^2+2$ at a random bond for every $d$ computed (`lower_bound_*.json`). The bound holds for Lebesgue-almost
+  $d^4-2d^2+2$ at a random bond for every $d$ computed (`lower_bound_2_3_4_5_6.json`, `lower_bound_7_8.json`; singular-value gap from about 0.05 to $10^{-14}$; at $d=8$ the
+  $N=4$ ring has a closest level pair at $2\times10^{-8}$, still simple). The bound holds for Lebesgue-almost
   every bond and assumes **only** that each parent ring spectrum (up to one scale and a shift per size) is contained in
   some qubit ring spectrum. It needs no gap, no block structure and no locality of the embedding.
 * Within the searched families the achieved ranges are optimal: **[proved by exhaustive search]** no design in them has
