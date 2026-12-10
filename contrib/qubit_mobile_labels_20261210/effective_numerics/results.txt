@@ -1,0 +1,165 @@
+== T1. J=0 ferro threshold: charge magnon and single-minority cost ==
+ m=4 L=16: magnon 2.0000 (L^2*=512)  minority 3.0633 (L*=49.0)
+ m=4 L=24: magnon 1.0000 (L^2*=576)  minority 2.1016 (L*=50.4)
+ m=4 L=32: magnon 0.5858 (L^2*=600)  minority 1.5823 (L*=50.6)
+ m=4 L=40: magnon 0.3820 (L^2*=611)  minority 1.2551 (L*=50.2)
+ m=4 L=48: magnon 0.2679 (L^2*=617)  minority 1.0327 (L*=49.6)
+ m=3 L=18: magnon/t 1.0000 (L^2*=324)  minority/t 2.5162 (L*=45.3)
+ m=3 L=24: magnon/t 0.5858 (L^2*=337)  minority/t 1.8701 (L*=44.9)
+ m=3 L=30: magnon/t 0.3820 (L^2*=344)  minority/t 1.4612 (L*=43.8)
+ m=3 L=36: magnon/t 0.2679 (L^2*=347)  minority/t 1.1830 (L*=42.6)
+ m=3 L=42: magnon/t 0.1981 (L^2*=349)  minority/t 0.9856 (L*=41.4)
+ m=3 L=48: magnon/t 0.1522 (L^2*=351)  minority/t 0.8402 (L*=40.3)
+
+== T2. Impurity: E(J=0)*L and exchange gain E(0)-E(J), m=4 nu=1/8, kap=1 ==
+ L=24 dr=1 E0*L=50.4 gain J=0.05:0.0301 J=0.1:0.0625 J=0.25:0.1728 J=0.5:0.3987 J=1.0:0.9876
+ L=24 dr=2 E0*L=76.3 gain J=0.05:0.0126 J=0.1:0.0270 J=0.25:0.0804 J=0.5:0.2028 J=1.0:0.5649
+ L=32 dr=1 E0*L=50.6 gain J=0.05:0.0168 J=0.1:0.0356 J=0.25:0.1038 J=0.5:0.2573 J=1.0:0.7055
+ L=32 dr=2 E0*L=67.9 gain J=0.05:0.0063 J=0.1:0.0137 J=0.25:0.0424 J=0.5:0.1125 J=1.0:0.3391
+ L=40 dr=1 E0*L=50.2 gain J=0.05:0.0151 J=0.1:0.0328 J=0.25:0.1005 J=0.5:0.2602 J=1.0:0.7281
+ L=40 dr=2 E0*L=63.1 gain J=0.05:0.0069 J=0.1:0.0151 J=0.25:0.0483 J=0.5:0.1318 J=1.0:0.4028
+ L=48 dr=1 E0*L=49.6 gain J=0.05:0.0141 J=0.1:0.0313 J=0.25:0.1007 J=0.5:0.2722 J=1.0:0.7851
+ L=48 dr=2 E0*L=59.7 gain J=0.05:0.0070 J=0.1:0.0157 J=0.25:0.0515 J=0.5:0.1447 J=1.0:0.4577
+ L=56 dr=1 E0*L=48.9 gain J=0.05:0.0099 J=0.1:0.0215 J=0.25:0.0677 J=0.5:0.1866 J=1.0:0.5913
+ L=56 dr=2 E0*L=57.3 gain J=0.05:0.0046 J=0.1:0.0098 J=0.25:0.0296 J=0.5:0.0780 J=1.0:0.2481
+
+== T3. Threshold J_c(L) (units of t) ==
+  jc_m4_nu8_kap1.json L=16:1.532(0, 0, 1, 1) L=24:1.743(0, 0, 1, 2) L=32:1.800(0, 0, 1, 3) L=40:1.577(0, 0, 1, 4) L=48:1.273(0, 0, 1, 5) L=56:1.256(0, 0, 1, 6)
+  jc_m4_nu8_kap0.json L=16:1.000(0, 0, 1, 1) L=24:1.169(0, 0, 1, 2) L=32:1.222(0, 0, 1, 3) L=40:1.119(0, 0, 1, 4) L=48:0.953(0, 0, 1, 5)
+  jc_m3_nu6_kap1.json L=18:2.677(0, 1, 2) L=24:2.659(0, 2, 2) L=30:2.435(0, 1, 4) L=36:1.860(0, 1, 5) L=42:1.543(0, 1, 6) L=48:1.933(0, 1, 7)
+
+== T4. Ground composition and lowest other-composition gaps, m=4 nu=1/8 kap=1 ==
+  J=-4.0 L=16 GS (0, 0, 1, 1) k=1 E0=-4.5191 | next comp (0, 1, 0, 1) +3.772 (L*=60.3) | in-comp k=1: 0.000 (L*=0) k=pi: 16.519 (L*=264.3)
+  J=-4.0 L=24 GS (0, 1, 1, 1) k=0 E0=-5.0174 | next comp (0, 0, 1, 2) +3.054 (L*=73.3) | in-comp k=1: 10.571 (L*=254) k=pi: 0.527 (L*=12.7)
+  J=-4.0 L=32 GS (1, 1, 1, 1) k=2 E0=-6.2080 | next comp (0, 0, 2, 2) +0.896 (L*=28.7) | in-comp k=1: 6.293 (L*=201) k=pi: 7.078 (L*=226.5)
+  J=-4.0 L=40 GS (0, 1, 3, 1) k=0 E0=-6.1781 | next comp (1, 1, 1, 2) +0.595 (L*=23.8) | in-comp k=1: 2.393 (L*=96) k=pi: 0.717 (L*=28.7)
+  J=-4.0 L=48 GS (0, 2, 2, 2) k=0 E0=-8.4431 | next comp (1, 1, 1, 3) +0.343 (L*=16.5) | in-comp k=1: 2.769 (L*=133) k=pi: 0.282 (L*=13.5)
+  J=-4.0 L=56 GS (1, 2, 2, 2) k=3 E0=-9.5537 | next comp None +nan (L*=nan) | in-comp k=1: 2.560 (L*=143) k=pi: 3.446 (L*=193.0)
+  J=2.0 L=16 GS (0, 0, 1, 1) k=0 E0=-0.9367 | next comp (0, 0, 0, 2) +0.937 (L*=15.0) | in-comp k=1: 8.418 (L*=135) k=pi: 0.937 (L*=15.0)
+  J=2.0 L=24 GS (0, 0, 1, 2) k=0 E0=-0.4283 | next comp (0, 0, 0, 3) +0.428 (L*=10.3) | in-comp k=1: 2.699 (L*=65) k=pi: 0.922 (L*=22.1)
+  J=2.0 L=32 GS (0, 0, 2, 2) k=0 E0=-0.3577 | next comp (0, 0, 1, 3) +0.068 (L*=2.2) | in-comp k=1: 1.746 (L*=56) k=pi: 0.817 (L*=26.1)
+  J=2.0 L=40 GS (0, 0, 1, 4) k=0 E0=-0.5392 | next comp (0, 0, 2, 3) +0.196 (L*=7.8) | in-comp k=1: 0.333 (L*=13) k=pi: 0.579 (L*=23.2)
+  J=2.0 L=48 GS (0, 0, 1, 5) k=0 E0=-0.9674 | next comp (0, 1, 4, 1) +0.035 (L*=1.7) | in-comp k=1: 0.121 (L*=6) k=pi: 0.589 (L*=28.3)
+  J=2.0 L=56 GS (0, 2, 3, 2) k=0 E0=-0.2630 | next comp (1, 1, 2, 3) +0.157 (L*=8.8) | in-comp k=1: 0.516 (L*=29) k=pi: 0.438 (L*=24.6)
+  J=3.0 L=16 GS (0, 0, 1, 1) k=0 E0=-2.9367 | next comp (0, 0, 0, 2) +2.937 (L*=47.0) | in-comp k=1: 12.418 (L*=199) k=pi: 0.937 (L*=15.0)
+  J=3.0 L=24 GS (0, 0, 1, 2) k=0 E0=-2.2065 | next comp (0, 1, 1, 1) +0.132 (L*=3.2) | in-comp k=1: 4.121 (L*=99) k=pi: 0.819 (L*=19.6)
+  J=3.0 L=32 GS (0, 0, 2, 2) k=0 E0=-2.7037 | next comp (0, 1, 2, 1) +0.038 (L*=1.2) | in-comp k=1: 3.336 (L*=107) k=pi: 0.581 (L*=18.6)
+  J=3.0 L=40 GS (0, 1, 2, 2) k=0 E0=-2.9845 | next comp (0, 1, 3, 1) +0.021 (L*=0.9) | in-comp k=1: 2.112 (L*=84) k=pi: 0.349 (L*=14.0)
+  J=3.0 L=48 GS (0, 1, 3, 2) k=0 E0=-4.3118 | next comp (1, 1, 2, 2) +0.185 (L*=8.9) | in-comp k=1: 1.807 (L*=87) k=pi: 0.498 (L*=23.9)
+  J=3.0 L=56 GS (0, 2, 3, 2) k=0 E0=-4.8236 | next comp (1, 1, 2, 3) +0.080 (L*=4.5) | in-comp k=1: 1.389 (L*=78) k=pi: 0.321 (L*=18.0)
+  J=4.0 L=16 GS (0, 0, 1, 1) k=0 E0=-4.9367 | next comp (0, 1, 0, 1) +3.603 (L*=57.7) | in-comp k=1: 16.418 (L*=263) k=pi: 0.937 (L*=15.0)
+  J=4.0 L=24 GS (0, 1, 1, 1) k=0 E0=-5.0174 | next comp (0, 0, 1, 2) +0.935 (L*=22.4) | in-comp k=1: 10.571 (L*=254) k=pi: 0.527 (L*=12.7)
+  J=4.0 L=32 GS (1, 1, 1, 1) k=0 E0=-6.3902 | next comp (0, 1, 2, 1) +0.538 (L*=17.2) | in-comp k=1: 6.452 (L*=206) k=pi: 0.685 (L*=21.9)
+  J=4.0 L=40 GS (1, 1, 1, 2) k=0 E0=-7.0641 | next comp (0, 1, 2, 2) +0.272 (L*=10.9) | in-comp k=1: 2.987 (L*=119) k=pi: 0.410 (L*=16.4)
+  J=4.0 L=48 GS (1, 1, 2, 2) k=0 E0=-9.0905 | next comp (0, 1, 3, 2) +0.482 (L*=23.1) | in-comp k=1: 2.640 (L*=127) k=pi: 0.543 (L*=26.0)
+  J=4.0 L=56 GS (1, 2, 2, 2) k=0 E0=-10.3308 | next comp (1, 1, 2, 3) +0.219 (L*=12.2) | in-comp k=1: 2.213 (L*=124) k=pi: 0.401 (L*=22.5)
+  J=6.0 L=16 GS (0, 0, 1, 1) k=0 E0=-8.9367 | next comp (0, 1, 0, 1) +3.603 (L*=57.7) | in-comp k=1: 24.418 (L*=391) k=pi: 0.937 (L*=15.0)
+  J=6.0 L=24 GS (0, 1, 1, 1) k=0 E0=-10.9527 | next comp (0, 0, 1, 2) +3.001 (L*=72.0) | in-comp k=1: 16.506 (L*=396) k=pi: 0.529 (L*=12.7)
+  J=6.0 L=32 GS (1, 1, 1, 1) k=0 E0=-14.2322 | next comp (0, 1, 2, 1) +1.839 (L*=58.9) | in-comp k=1: 10.425 (L*=334) k=pi: 0.670 (L*=21.4)
+  J=6.0 L=40 GS (1, 1, 1, 2) k=0 E0=-15.7844 | next comp (0, 1, 2, 2) +1.012 (L*=40.5) | in-comp k=1: 4.798 (L*=192) k=pi: 0.449 (L*=18.0)
+  J=6.0 L=48 GS (1, 1, 2, 2) k=0 E0=-19.4503 | next comp (1, 2, 1, 2) +0.727 (L*=34.9) | in-comp k=1: 4.251 (L*=204) k=pi: 0.455 (L*=21.8)
+  J=6.0 L=56 GS (1, 2, 2, 2) k=0 E0=-22.3431 | next comp (1, 1, 2, 3) +0.907 (L*=50.8) | in-comp k=1: 3.582 (L*=201) k=pi: 0.350 (L*=19.6)
+  J=10.0 L=56 GS (1, 2, 2, 2) k=0 E0=-47.0614 | next comp (1, 1, 2, 3) +2.343 (L*=131.2) | in-comp k=1: 5.586 (L*=313) k=pi: 0.310 (L*=17.3)
+ (L=56 used only compositions within sum|N_a-N/m|<=4 of balanced)
+
+== T5. J <-> -J: equal spectra when every present species has N-N_a even; otherwise label twist energy ==
+  J=4.0 L=24 (0, 1, 1, 1) N-N_a odd: [0, 0, 0] E(+J)=-5.0174 E(-J)=-5.0174 diff=0.0000
+  J=4.0 L=32 (1, 1, 1, 1) N-N_a odd: [1, 1, 1, 1] E(+J)=-6.3902 E(-J)=-6.2080 diff=0.1822
+  J=4.0 L=40 (1, 1, 1, 2) N-N_a odd: [0, 0, 0, 1] E(+J)=-7.0641 E(-J)=-5.5826 diff=1.4815
+  J=4.0 L=40 (0, 1, 3, 1) N-N_a odd: [0, 0, 0] E(+J)=-6.1781 E(-J)=-6.1781 diff=0.0000
+  J=4.0 L=48 (1, 1, 2, 2) N-N_a odd: [1, 1, 0, 0] E(+J)=-9.0905 E(-J)=-7.6157 diff=1.4747
+  J=4.0 L=48 (0, 2, 2, 2) N-N_a odd: [0, 0, 0] E(+J)=-8.4431 E(-J)=-8.4431 diff=0.0000
+  J=4.0 L=56 (1, 2, 2, 2) N-N_a odd: [0, 1, 1, 1] E(+J)=-10.3308 E(-J)=-9.5537 diff=0.7771
+  J=6.0 L=24 (0, 1, 1, 1) N-N_a odd: [0, 0, 0] E(+J)=-10.9527 E(-J)=-10.9527 diff=0.0000
+  J=6.0 L=32 (1, 1, 1, 1) N-N_a odd: [1, 1, 1, 1] E(+J)=-14.2322 E(-J)=-14.0546 diff=0.1776
+  J=6.0 L=40 (1, 1, 1, 2) N-N_a odd: [0, 0, 0, 1] E(+J)=-15.7844 E(-J)=-13.8793 diff=1.9050
+  J=6.0 L=40 (0, 1, 3, 1) N-N_a odd: [0, 0, 0] E(+J)=-12.9149 E(-J)=-12.9149 diff=-0.0000
+  J=6.0 L=48 (1, 1, 2, 2) N-N_a odd: [1, 1, 0, 0] E(+J)=-19.4503 E(-J)=-17.0753 diff=2.3750
+  J=6.0 L=48 (0, 2, 2, 2) N-N_a odd: [0, 0, 0] E(+J)=-18.1325 E(-J)=-18.1325 diff=-0.0000
+  J=6.0 L=56 (1, 2, 2, 2) N-N_a odd: [0, 1, 1, 1] E(+J)=-22.3431 E(-J)=-21.1739 diff=1.1691
+
+== T6. label-diagonal potentials scaled by kap (J=6, m=4) ==
+ kap 0
+  J=6.0 L=32 GS (1, 1, 1, 1) k=0 E0=-18.2985 | next comp (0, 1, 2, 1) +3.039 (L*=97.2) | in-comp k=1: 10.993 (L*=352) k=pi: 0.711 (L*=22.8)
+  J=6.0 L=40 GS (1, 1, 1, 2) k=0 E0=-20.4471 | next comp (0, 1, 2, 2) +1.908 (L*=76.3) | in-comp k=1: 5.513 (L*=221) k=pi: 0.379 (L*=15.2)
+  J=6.0 L=48 GS (1, 1, 2, 2) k=0 E0=-24.8774 | next comp (1, 2, 1, 2) +0.000 (L*=0.0) | in-comp k=1: 4.646 (L*=223) k=pi: 0.515 (L*=24.7)
+  J=6.0 L=56 GS (1, 2, 2, 2) k=0 E0=-28.9738 | next comp (1, 1, 2, 3) +1.644 (L*=92.0) | in-comp k=1: 3.726 (L*=209) k=pi: 0.488 (L*=27.3)
+ kap 2
+  J=6.0 L=32 GS (0, 1, 2, 1) k=0 E0=-10.7528 | next comp (1, 1, 1, 1) +0.081 (L*=2.6) | in-comp k=1: 7.526 (L*=241) k=pi: 0.120 (L*=3.9)
+  J=6.0 L=40 GS (0, 1, 2, 2) k=0 E0=-12.3732 | next comp (1, 1, 1, 2) +0.278 (L*=11.1) | in-comp k=1: 4.507 (L*=180) k=pi: 0.068 (L*=2.7)
+  J=6.0 L=48 GS (1, 1, 2, 2) k=0 E0=-15.2695 | next comp (0, 1, 3, 2) +0.154 (L*=7.4) | in-comp k=1: 3.554 (L*=171) k=pi: 0.268 (L*=12.9)
+  J=6.0 L=56 GS (0, 2, 3, 2) k=0 E0=-17.5309 | next comp (1, 2, 2, 2) +0.147 (L*=8.2) | in-comp k=1: 3.306 (L*=185) k=pi: 0.045 (L*=2.5)
+
+== T7. m=3 nu=1/6 (J in units of t) ==
+  J=-128.0 L=18 GS (0, 0, 3) k=0 E0=0.0000 | next comp (0, 1, 2) +74.250 (L*=1336.5) | in-comp k=1: 42.667 (L*=768) k=pi: 59.496 (L*=1070.9)
+  J=-128.0 L=24 GS (0, 2, 2) k=0 E0=-36.6817 | next comp (0, 0, 4) +36.682 (L*=880.4) | in-comp k=1: 126.038 (L*=3025) k=pi: 2.559 (L*=61.4)
+  J=-128.0 L=30 GS (0, 1, 4) k=8 E0=-17.4558 | next comp (0, 0, 5) +17.456 (L*=523.7) | in-comp k=1: 5.484 (L*=165) k=pi: 7.085 (L*=212.6)
+  J=-128.0 L=36 GS (0, 1, 5) k=3 E0=-47.6458 | next comp (1, 1, 4) +9.248 (L*=332.9) | in-comp k=1: 7.018 (L*=253) k=pi: 6.945 (L*=250.0)
+  J=-128.0 L=42 GS (0, 1, 6) k=10 E0=-69.5351 | next comp (1, 1, 5) +16.843 (L*=707.4) | in-comp k=1: 9.507 (L*=399) k=pi: 5.690 (L*=239.0)
+  J=-128.0 L=48 GS (1, 1, 6) k=0 E0=-70.0289 | next comp (0, 2, 6) +22.602 (L*=1084.9) | in-comp k=1: 2.455 (L*=118) k=pi: 18.580 (L*=891.8)
+  J=42.666666666666664 L=18 GS (0, 0, 3) k=0 E0=0.0000 | next comp (0, 1, 2) +87.891 (L*=1582.0) | in-comp k=1: 42.667 (L*=768) k=pi: 59.496 (L*=1070.9)
+  J=42.666666666666664 L=24 GS (0, 0, 4) k=0 E0=0.0000 | next comp (0, 1, 3) +69.530 (L*=1668.7) | in-comp k=1: 24.994 (L*=600) k=pi: 46.037 (L*=1104.9)
+  J=42.666666666666664 L=30 GS (0, 0, 5) k=0 E0=0.0000 | next comp (0, 1, 4) +47.495 (L*=1424.8) | in-comp k=1: 16.297 (L*=489) k=pi: 37.639 (L*=1129.2)
+  J=42.666666666666664 L=36 GS (0, 0, 6) k=0 E0=0.0000 | next comp (0, 1, 5) +31.576 (L*=1136.7) | in-comp k=1: 11.432 (L*=412) k=pi: 31.866 (L*=1147.2)
+  J=42.666666666666664 L=42 GS (0, 0, 7) k=0 E0=-0.0000 | next comp (0, 1, 6) +21.492 (L*=902.7) | in-comp k=1: 8.451 (L*=355) k=pi: 27.642 (L*=1161.0)
+  J=42.666666666666664 L=48 GS (0, 0, 8) k=0 E0=-0.0000 | next comp (0, 1, 7) +25.609 (L*=1229.2) | in-comp k=1: 6.496 (L*=312) k=pi: 24.414 (L*=1171.9)
+  J=85.33333333333333 L=18 GS (0, 0, 3) k=0 E0=0.0000 | next comp (0, 1, 2) +43.943 (L*=791.0) | in-comp k=1: 42.667 (L*=768) k=pi: 59.496 (L*=1070.9)
+  J=85.33333333333333 L=24 GS (0, 0, 4) k=0 E0=0.0000 | next comp (0, 1, 3) +44.156 (L*=1059.7) | in-comp k=1: 24.994 (L*=600) k=pi: 46.037 (L*=1104.9)
+  J=85.33333333333333 L=30 GS (0, 0, 5) k=0 E0=0.0000 | next comp (0, 1, 4) +17.001 (L*=510.0) | in-comp k=1: 16.297 (L*=489) k=pi: 37.639 (L*=1129.2)
+  J=85.33333333333333 L=36 GS (0, 1, 5) k=0 E0=-5.9935 | next comp (0, 0, 6) +5.993 (L*=215.8) | in-comp k=1: 2.744 (L*=99) k=pi: 19.266 (L*=693.6)
+  J=85.33333333333333 L=42 GS (0, 1, 6) k=0 E0=-21.5060 | next comp (0, 0, 7) +21.506 (L*=903.3) | in-comp k=1: 1.840 (L*=77) k=pi: 19.233 (L*=807.8)
+  J=85.33333333333333 L=48 GS (0, 1, 7) k=0 E0=-2.3678 | next comp (1, 1, 6) +2.129 (L*=102.2) | in-comp k=1: 2.509 (L*=120) k=pi: 22.096 (L*=1060.6)
+  J=128.0 L=18 GS (0, 1, 2) k=0 E0=-23.4340 | next comp (0, 0, 3) +23.434 (L*=421.8) | in-comp k=1: 144.489 (L*=2601) k=pi: 7.799 (L*=140.4)
+  J=128.0 L=24 GS (0, 2, 2) k=0 E0=-36.6817 | next comp (0, 1, 3) +34.729 (L*=833.5) | in-comp k=1: 126.038 (L*=3025) k=pi: 2.559 (L*=61.4)
+  J=128.0 L=30 GS (0, 1, 4) k=0 E0=-24.4801 | next comp (0, 2, 3) +1.626 (L*=48.8) | in-comp k=1: 7.227 (L*=217) k=pi: 13.046 (L*=391.4)
+  J=128.0 L=36 GS (0, 1, 5) k=0 E0=-53.3705 | next comp (1, 1, 4) +14.936 (L*=537.7) | in-comp k=1: 2.851 (L*=103) k=pi: 19.251 (L*=693.0)
+  J=128.0 L=42 GS (0, 1, 6) k=0 E0=-74.9916 | next comp (1, 1, 5) +22.300 (L*=936.6) | in-comp k=1: 1.816 (L*=76) k=pi: 16.345 (L*=686.5)
+  J=128.0 L=48 GS (1, 1, 6) k=0 E0=-70.0580 | next comp (1, 2, 5) +20.668 (L*=992.1) | in-comp k=1: 2.498 (L*=120) k=pi: 18.595 (L*=892.5)
+  J=213.33333333333331 L=18 GS (0, 1, 2) k=0 E0=-182.2540 | next comp (0, 0, 3) +182.254 (L*=3280.6) | in-comp k=1: 305.949 (L*=5507) k=pi: 2.419 (L*=43.5)
+  J=213.33333333333331 L=24 GS (0, 2, 2) k=0 E0=-269.4207 | next comp (0, 1, 3) +135.671 (L*=3256.1) | in-comp k=1: 358.777 (L*=8611) k=pi: 0.325 (L*=7.8)
+  J=213.33333333333331 L=30 GS (0, 2, 3) k=0 E0=-280.5400 | next comp (1, 1, 3) +85.878 (L*=2576.3) | in-comp k=1: 266.559 (L*=7997) k=pi: 0.155 (L*=4.6)
+  J=213.33333333333331 L=36 GS (0, 3, 3) k=0 E0=-355.9239 | next comp (0, 2, 4) +88.539 (L*=3187.4) | in-comp k=1: 290.961 (L*=10475) k=pi: 0.021 (L*=0.8)
+  J=213.33333333333331 L=42 GS (0, 3, 4) k=0 E0=-386.9382 | next comp (1, 2, 4) +99.398 (L*=4174.7) | in-comp k=1: 227.717 (L*=9564) k=pi: 0.020 (L*=0.8)
+  J=213.33333333333331 L=48 GS (0, 4, 4) k=0 E0=-457.1173 | next comp (0, 3, 5) +65.751 (L*=3156.1) | in-comp k=1: 249.861 (L*=11993) k=pi: 0.003 (L*=0.2)
+
+== T8. tau T1 comparison: splitting of the m translated vacua and residue purity ==
+  tau_m4_nu8_phi_pi4.json
+   L=16 N=2 gamma=0.0: vacuum spread 0.00e+00  purity 1.000  lowest other-K level +2.0000 (L^2*=512/t)
+   L=16 N=2 gamma=0.02: vacuum spread 6.46e-04  purity 1.000  lowest other-K level +2.0003 (L^2*=512/t)
+   L=16 N=2 gamma=0.1: vacuum spread 1.61e-02  purity 0.997  lowest other-K level +2.0072 (L^2*=514/t)
+   L=16 N=2 gamma=0.3: vacuum spread 1.40e-01  purity 0.979  lowest other-K level +2.0591 (L^2*=527/t)
+   L=24 N=3 gamma=0.0: vacuum spread 0.00e+00  purity 1.000  lowest other-K level +1.0000 (L^2*=576/t)
+   L=24 N=3 gamma=0.02: vacuum spread 7.08e-06  purity 1.000  lowest other-K level +1.0002 (L^2*=576/t)
+   L=24 N=3 gamma=0.1: vacuum spread 8.78e-04  purity 0.997  lowest other-K level +1.0050 (L^2*=579/t)
+   L=24 N=3 gamma=0.3: vacuum spread 2.20e-02  purity 0.974  lowest other-K level +1.0462 (L^2*=603/t)
+   L=32 N=4 gamma=0.0: vacuum spread 1.50e-15  purity 1.000  lowest other-K level +0.5858 (L^2*=600/t)
+   L=32 N=4 gamma=0.02: vacuum spread 1.98e-07  purity 1.000  lowest other-K level +0.5859 (L^2*=600/t)
+   L=32 N=4 gamma=0.1: vacuum spread 1.22e-04  purity 0.996  lowest other-K level +0.5894 (L^2*=604/t)
+   L=32 N=4 gamma=0.3: vacuum spread 8.62e-03  purity 0.965  lowest other-K level +0.6204 (L^2*=635/t)
+   L=40 N=5 gamma=0.0: vacuum spread 9.06e-15  purity 1.000  lowest other-K level +0.3820 (L^2*=611/t)
+   L=40 N=5 gamma=0.02: vacuum spread 3.18e-09  purity 1.000  lowest other-K level +0.3820 (L^2*=611/t)
+   L=40 N=5 gamma=0.1: vacuum spread 9.66e-06  purity 0.995  lowest other-K level +0.3838 (L^2*=614/t)
+   L=40 N=5 gamma=0.3: vacuum spread 1.89e-03  purity 0.958  lowest other-K level +0.4002 (L^2*=640/t)
+   L=48 N=6 gamma=0.0: vacuum spread 1.29e-14  purity 1.000  lowest other-K level +0.2679 (L^2*=617/t)
+   L=48 N=6 gamma=0.02: vacuum spread 1.12e-10  purity 1.000  lowest other-K level +0.2679 (L^2*=617/t)
+   L=48 N=6 gamma=0.1: vacuum spread 1.68e-06  purity 0.994  lowest other-K level +0.2680 (L^2*=617/t)
+   L=48 N=6 gamma=0.3: vacuum spread 8.94e-04  purity 0.951  lowest other-K level +0.2735 (L^2*=630/t)
+  tau_m3_nu6_phi0.json
+   L=18 N=3 gamma=0.1: vacuum spread 7.11e-03  purity 0.999  lowest other-K level +42.8308 (L^2*=325/t)
+   L=18 N=3 gamma=0.3: vacuum spread 1.84e-01  purity 0.990  lowest other-K level +44.1412 (L^2*=335/t)
+   L=24 N=4 gamma=0.1: vacuum spread 3.35e-04  purity 0.998  lowest other-K level +25.1011 (L^2*=339/t)
+   L=24 N=4 gamma=0.3: vacuum spread 2.39e-02  purity 0.985  lowest other-K level +25.9683 (L^2*=351/t)
+   L=30 N=5 gamma=0.1: vacuum spread 2.04e-05  purity 0.997  lowest other-K level +16.3402 (L^2*=345/t)
+   L=30 N=5 gamma=0.3: vacuum spread 3.88e-03  purity 0.981  lowest other-K level +16.7853 (L^2*=354/t)
+   L=36 N=6 gamma=0.1: vacuum spread 1.47e-06  purity 0.997  lowest other-K level +11.4152 (L^2*=347/t)
+   L=36 N=6 gamma=0.3: vacuum spread 7.30e-04  purity 0.978  lowest other-K level +11.5269 (L^2*=350/t)
+   L=42 N=7 gamma=0.1: vacuum spread 1.20e-07  purity 0.996  lowest other-K level +8.3810 (L^2*=347/t)
+   L=42 N=7 gamma=0.3: vacuum spread 1.51e-04  purity 0.975  lowest other-K level +8.2369 (L^2*=341/t)
+
+== T9. entanglement (NOT a valid c estimate here; see NUMERICS.md) ==
+  data/ent_J6_m4L32.json: L=32 N=4 J=6.0 lam=1.0 comp=[1, 1, 1, 1] c_fit=5.47 S(L/2)=3.11
+  data/ent_J6_m4L40.json: L=40 N=5 J=6.0 lam=1.0 comp=[1, 1, 1, 2] c_fit=5.71 S(L/2)=3.37
+  data/ent_J6_m4L48.json: L=48 N=6 J=6.0 lam=1.0 comp=[1, 1, 2, 2] c_fit=6.13 S(L/2)=3.76
+  data/ent_calib_m4L32_lam0.json: L=32 N=4 J=0.0 lam=0.0 comp=[0, 0, 0, 4] c_fit=1.27 S(L/2)=1.04
+  data/ent_calib_m4L48_lam0.json: L=48 N=6 J=0.0 lam=0.0 comp=[0, 0, 0, 6] c_fit=1.44 S(L/2)=1.18
+  data/ent_ferro_m4L48.json: L=48 N=6 J=0.0 lam=1.0 comp=[0, 0, 0, 6] c_fit=1.88 S(L/2)=1.32
