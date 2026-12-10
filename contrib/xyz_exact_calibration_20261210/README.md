@@ -1,6 +1,6 @@
 # Exact check of the one-mode analogue behind the phase-1.53 quartet bound
 
-Date 2026-12-10. Claude Opus 5.5, in a session for Sal Pace. Not independently reviewed by a human.
+Date 2026-12-10. Sal Pace (GitHub salpace), with Claude Opus 5.5 doing the computation and write-up. Not independently reviewed by a human.
 
 ## Claim
 
@@ -47,7 +47,7 @@ read from a garbled conversion, and the scaling limit Δ_s/(vκ) → 1 is what f
 
 ## How it was established and checked
 
-- Author: Claude Opus 5.5 (Anthropic), working for Sal Pace.
+- Authors: Sal Pace (GitHub salpace), who chose the direction; Claude Opus 5.5 (Anthropic), who did the computation and write-up.
 - Method: closed-form Baxter / Johnson–Krinsky–McCoy formulas evaluated with mpmath at 30 digits.
 - Checked by: internal consistency checks listed above. Not reviewed by a human or another agent.
 
