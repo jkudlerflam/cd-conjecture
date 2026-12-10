@@ -1,0 +1,144 @@
+[
+ {
+  "case": "random complex d=2",
+  "d": 2,
+  "l": 5,
+  "N": 3,
+  "L": 15,
+  "K": 0.05,
+  "code": [
+   "00011",
+   "00101"
+  ],
+  "legal_dim": 40,
+  "predicted_legal_dim": 40,
+  "hermiticity_error": 0.0,
+  "legal_illegal_coupling": 0.0,
+  "legal_vs_parent_max_diff": 8.881784197001252e-15,
+  "parent_E0": -9.7537502459059,
+  "lowest_illegal_minus_E0_minus_K": 6.558762553330605,
+  "seconds": 0.4
+ },
+ {
+  "case": "random complex d=2",
+  "d": 2,
+  "l": 5,
+  "N": 3,
+  "L": 15,
+  "K": 0.5,
+  "code": [
+   "00011",
+   "00101"
+  ],
+  "legal_dim": 40,
+  "predicted_legal_dim": 40,
+  "hermiticity_error": 0.0,
+  "legal_illegal_coupling": 0.0,
+  "legal_vs_parent_max_diff": 1.0658141036401503e-14,
+  "parent_E0": -14.634861823174251,
+  "lowest_illegal_minus_E0_minus_K": 11.207788879037375,
+  "seconds": 0.8
+ },
+ {
+  "case": "random complex d=2",
+  "d": 2,
+  "l": 5,
+  "N": 3,
+  "L": 15,
+  "K": 2.0,
+  "code": [
+   "00011",
+   "00101"
+  ],
+  "legal_dim": 40,
+  "predicted_legal_dim": 40,
+  "hermiticity_error": 0.0,
+  "legal_illegal_coupling": 0.0,
+  "legal_vs_parent_max_diff": 7.105427357601002e-15,
+  "parent_E0": -9.471484580636098,
+  "lowest_illegal_minus_E0_minus_K": 15.085102383911948,
+  "seconds": 0.3
+ },
+ {
+  "case": "random d=2 scaled by 1e-3",
+  "d": 2,
+  "l": 5,
+  "N": 3,
+  "L": 15,
+  "K": 0.5,
+  "code": [
+   "00011",
+   "00101"
+  ],
+  "legal_dim": 40,
+  "predicted_legal_dim": 40,
+  "hermiticity_error": 0.0,
+  "legal_illegal_coupling": 0.0,
+  "legal_vs_parent_max_diff": 2.0122792321330962e-16,
+  "parent_E0": -0.019141078628997187,
+  "lowest_illegal_minus_E0_minus_K": 2.512301518657157,
+  "seconds": 0.3
+ },
+ {
+  "case": "random complex d=2",
+  "d": 2,
+  "l": 5,
+  "N": 4,
+  "L": 20,
+  "K": 0.5,
+  "code": [
+   "00011",
+   "00101"
+  ],
+  "legal_dim": 80,
+  "predicted_legal_dim": 80,
+  "hermiticity_error": 0.0,
+  "legal_illegal_coupling": 0.0,
+  "legal_vs_parent_max_diff": 1.9539925233402755e-14,
+  "parent_E0": -14.475765281123364,
+  "lowest_illegal_minus_E0_minus_K": 9.565978045749024,
+  "seconds": 5.4
+ },
+ {
+  "case": "SU(3) Sutherland (swap) d=3",
+  "d": 3,
+  "l": 6,
+  "N": 3,
+  "L": 18,
+  "K": 1.0,
+  "code": [
+   "000011",
+   "001011",
+   "010011"
+  ],
+  "legal_dim": 162,
+  "predicted_legal_dim": 162,
+  "hermiticity_error": 0.0,
+  "legal_illegal_coupling": 0.0,
+  "legal_vs_parent_max_diff": 5.329070518200751e-15,
+  "parent_E0": -6.000000000000001,
+  "lowest_illegal_minus_E0_minus_K": 9.999999999999996,
+  "seconds": 1.3
+ },
+ {
+  "case": "random complex d=3",
+  "d": 3,
+  "l": 6,
+  "N": 3,
+  "L": 18,
+  "K": 0.5,
+  "code": [
+   "000011",
+   "001011",
+   "010011"
+  ],
+  "legal_dim": 162,
+  "predicted_legal_dim": 162,
+  "hermiticity_error": 0.0,
+  "legal_illegal_coupling": 0.0,
+  "legal_vs_parent_max_diff": 5.3290705182007514e-14,
+  "parent_E0": -26.223066394659774,
+  "lowest_illegal_minus_E0_minus_K": 19.560318890480513,
+  "seconds": 2.0
+ }
+]

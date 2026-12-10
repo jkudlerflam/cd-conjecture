@@ -2,6 +2,17 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-10 — Unbounded c on physical qubits reduces to d = 8 at range 16
+
+Any one-site translation-invariant nearest-neighbour chain on $\mathbb C^d$ can be rewritten exactly as a chain of
+physical qubits with one-qubit translation symmetry, by spelling each site as a codeword from a cross-bifix-free binary
+code of length $\ell$. The qubit Hamiltonian has two kinds of terms on at most $2\ell$ consecutive qubits and one free
+penalty $K>0$. On compatible rings its spectrum below $E_0+K$ is exactly $\ell$ copies of the parent's, so the central
+charge per pure vacuum is the parent's. Eight codewords fit in $\ell=8$, so the $d=7$, $d=8$ and modified $d=9$
+unbounded-$c$ families become qubit families of fixed range 16 (18 for $d=9$), with exactly the parents' open infrared
+steps. The $SU(N)$ chain gives an unconditional qubit example with $c=N-1$ at range about $2\log_\varphi N$. The strictly
+nearest-neighbour qubit question is unchanged. [Theorem, checks and nearest-neighbour outlook](contrib/qubit_fixed_range_compiler_20261210/README.md) · REPORT §9.240
+
 ## 2026-12-10 — Exact check of the quartet-locking calibration
 
 The one-mode analogue that converts the measured quartet coupling into a locking length at the phase-1.53 qubit bond is
