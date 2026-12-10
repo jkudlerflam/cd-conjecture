@@ -1,0 +1,11 @@
+TFIM ring N=6: ED -7.7274066103  formula -2csc(pi/2N) -7.7274066103
+TFIM ring N=7: ED -8.9879184149  formula -2csc(pi/2N) -8.9879184149
+TFIM ring N=8: ED -10.2516617910  formula -2csc(pi/2N) -10.2516617910
+TFIM ring N=9: ED -11.5175409663  formula -2csc(pi/2N) -11.5175409663
+TFIM ring N=10: ED -12.7849064430  formula -2csc(pi/2N) -12.7849064430
+qubit next-nearest TFIM ring L=12: ED -15.4548132206  predicted -15.4548132206
+qubit next-nearest TFIM ring L=13: ED -16.5924596211  predicted -16.5924596211
+C3 Ising parent on next-nearest pairs, even L: e=-1.27323954 (-4/pi=-1.27323954), Casimir c_eff (v_phys=4) = 1.000006
+C3 Ising parent on next-nearest pairs, odd L: e=-1.27323954 (-4/pi=-1.27323954), Casimir c_eff (v_phys=4) = 0.250000
+JW check open L=12 t2=0.5: ED -15.88238485  free-fermion -15.88238485
+JW check open L=12 t2=1.5: ED -23.58021477  free-fermion -23.58021477

@@ -56,7 +56,8 @@ Each condition involves two windows at offset $|\delta|<r$, so it is a finite ch
 
 ### Theorem 1
 
-Assume CONS, EXCL, FIELD, SPACING and LEGAL, and set $K'=K>0$. On a ring of $L=\ell N$ qubits:
+Assume CONS, EXCL, FIELD, SPACING and LEGAL, and set $K'=K>0$. On a ring of $L=\ell N\ge2r-1$ qubits (so that two
+overlapping windows never wrap onto each other and the two-window checks apply verbatim):
 
 1. **[proved]** the legal subspace is the orthogonal sum of $\ell$ subspaces $V_{i_0}$, each invariant, and
    $H_L|_{V_{i_0}}$ is unitarily equivalent to $H^{\rm par}_N$ (block isometry $|a_1\dots a_N\rangle\mapsto$ the word

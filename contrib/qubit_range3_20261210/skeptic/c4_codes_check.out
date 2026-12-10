@@ -1,0 +1,8 @@
+l=2: max cross-bifix-free code size 1 e.g. ['10']; Lemma4 size 0 = F_(l-2) -
+l=3: max cross-bifix-free code size 1 e.g. ['001']; Lemma4 size 0 = F_(l-2) -
+l=4: max cross-bifix-free code size 1 e.g. ['0111']; Lemma4 size 1 = F_(l-2) 1
+l=5: max cross-bifix-free code size 2 e.g. ['11100', '11010']; Lemma4 size 2 = F_(l-2) 2
+l=6: max cross-bifix-free code size 3 e.g. ['111000', '110100', '101100']; Lemma4 size 3 = F_(l-2) 3
+l=7: max cross-bifix-free code size 5 e.g. ['1101000', '1101010', '1110010', '1100010', '1100000']; Lemma4 size 5 = F_(l-2) 5
+l=8: max cross-bifix-free code size 8 e.g. ['11101000', '11110000', '11011000', '11100100', '11010100', '11100010', '11001010', '11010010']; Lemma4 size 8 = F_(l-2) 8
+l=9: max cross-bifix-free code size 14 e.g. ['000101111', '000011111', '000110111', '000111011', '000100111', '000110011', '001010011', '001011011', '001010111', '000111101', '000110101', '001010101', '001011101', '001001101']; Lemma4 size 13 = F_(l-2) 13

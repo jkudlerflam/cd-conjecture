@@ -1,0 +1,10 @@
+C1 L=6 ring: max |spec diff| = 2.31e-14
+C1 L=6 open: max |spec diff| = 1.95e-14
+C1 L=8 ring: max |spec diff| = 1.21e-13
+C1 L=8 open: max |spec diff| = 6.04e-14
+C1 open L=10 operator identity: 3.552713678800501e-15
+C3 L=8: spectrum = two parent rings of 4: max diff 7.82e-14
+C3 L=9: spectrum = ONE parent ring of 9: max diff 1.49e-13
+C3 L=10: spectrum = two parent rings of 5: max diff 1.56e-13
+C3 L=11: spectrum = ONE parent ring of 11: max diff 2.77e-13
+C3 L=12: spectrum = two parent rings of 6: max diff 4.09e-13
