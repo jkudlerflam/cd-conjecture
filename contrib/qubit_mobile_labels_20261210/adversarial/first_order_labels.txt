@@ -1,0 +1,10 @@
+3 9 0.1 spread by N (PVP eigenvalues): {1: 0.71, 3: 0.0132}  next_eig: 0.00046
+3 9 0.05 spread by N (PVP eigenvalues): {1: 0.922, 3: 0.000882}  next_eig: 2.6e-05
+3 12 0.1 spread by N (PVP eigenvalues): {2: 0.825, 3: 0.0631, 4: 0.0743, 1: 1.69}  next_eig: 0.00013
+3 12 0.05 spread by N (PVP eigenvalues): {1: 0.89, 3: 0.00489, 4: 0.0168}  next_eig: 2.5e-06
+3 15 0.1 spread by N (PVP eigenvalues): {2: 0.521, 4: 0.00718}  next_eig: 7.1e-05
+3 15 0.05 spread by N (PVP eigenvalues): {1: 0.858, 4: 0.00264}  next_eig: 1.3e-06
+4 8 0.1 spread by N (PVP eigenvalues): {}  next_eig: 0.00026
+4 8 0.05 spread by N (PVP eigenvalues): {}  next_eig: 1.6e-05
+4 12 0.1 spread by N (PVP eigenvalues): {3: 0.00507}  next_eig: 6.8e-06
+4 12 0.05 spread by N (PVP eigenvalues): {3: 0.000304}  next_eig: 1.1e-07

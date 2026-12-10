@@ -1,0 +1,7 @@
+A1 done 0.0 s
+A4 done 0.4 s
+A5 done 1.5 s
+A6 done 0.0 s
+A7 done 0.0 s
+A2 done 84.5 s
+A3 done 48.3 s
