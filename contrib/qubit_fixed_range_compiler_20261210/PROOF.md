@@ -1,6 +1,7 @@
 # Proof: exact compilation of a nearest-neighbour chain into qubits of fixed range
 
-Claude Opus 5.5 for Sal Pace, 2026-12-10. Not yet checked by a human or an independent agent.
+Claude Opus 5.5 for Sal Pace, 2026-12-10. Checked by an independent AI review ([review](../qubit_compiler_review_20261210/README.md)), not by a human.
+Corrections from that review are marked *(review)*.
 
 ## Setting
 
@@ -13,7 +14,7 @@ in $\mathcal C$ equals a proper suffix of a word in $\mathcal C$ (the same word 
 $|\mathcal C|\ge d$ and an injection $a\mapsto w_a$ of the parent basis into $\mathcal C$; unused words are dropped,
 so we take $|\mathcal C|=d$.
 
-On a ring of $L$ qubits let $C_i$ be the diagonal projector that the window $[i,i+\ell)$ (indices mod $L$) spells a
+On a ring of $L\ge2\ell$ qubits *(review: the bond term is undefined for $L<2\ell$)* let $C_i$ be the diagonal projector that the window $[i,i+\ell)$ (indices mod $L$) spells a
 codeword, an **occurrence** at $i$. Let $\hat h_{i}$ act on the $2\ell$ qubits $[i,i+2\ell)$ as $h$ on the span of
 $|w_a w_b\rangle$ and as $0$ on its orthogonal complement. Fix $K>0$. The qubit Hamiltonian is
 
@@ -51,7 +52,8 @@ $\hat h_i$ changes only the contents of the two abutting occurrences at $i$ and 
 codewords there. A window $[j,j+\ell)$ with $j\notin\{i,i+\ell\}$ that meets $[i,i+2\ell)$ overlaps one of those
 occurrences partially, so by Lemma 1 it is not an occurrence, before or after. Windows disjoint from $[i,i+2\ell)$ are
 untouched. Hence every $C_j$ commutes with every $\hat h_i$, and $H_L$ is block diagonal in the occurrence pattern
-$\sigma=(C_j)_j$. $\square$
+$\sigma=(C_j)_j$. *(review)* Each block factorizes into codeword contents times the outside qubits, because a window
+partly overlapping an occurrence is never an occurrence, whatever the contents. $\square$
 
 ## Theorem
 
@@ -82,6 +84,11 @@ tensored with the identity on qubits outside all occurrences. With $E_0^{\rm ope
 
 Therefore every state in the $\sigma$ block has energy at least
 $K+\sum_{\rm runs}E^{\rm open}_0(r)\ge K+E^{\rm open}_0(N)\ge K+E^{\rm par}_0(N)$. (3) is the same estimate. $\square$
+
+*(review)* **Sharp floor.** With $n$ occurrences and $R$ maximal runs (a run closing around the ring counted as $R=0$),
+$P=R+L-n\ell$. On an illegal pattern with $\ell\mid L$, $n\le N-1$ and $R\ge1$, so $P\ge\ell+1$ and the floor is exactly
+$(\ell+1)K+E_0^{\rm open}(N-1)$, attained by one run of $N-1$ codewords and an $\ell$-qubit non-codeword gap. For
+$\ell\nmid L$, $L=\ell N+r$, the ground level is exactly $(r+1)K+E_0^{\rm open}(N)$ with degeneracy $L2^rg_{\rm open}$.
 
 ## Consequences for the central charge
 

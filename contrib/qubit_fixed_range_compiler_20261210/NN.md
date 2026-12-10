@@ -9,7 +9,9 @@ note records why that case is different and what a construction there would have
 ## 1. A family must accumulate on a singular bond
 
 After removing constants and telescoping terms, and fixing the energy scale, the nearest-neighbour qubit bonds form a
-compact set of real dimension 14 (a Hermitian $4\times4$ matrix has 16 real parameters). So an unbounded-$c$ family
+compact set of real dimension 11 (a Hermitian $4\times4$ matrix has 16 real parameters; remove the constant, the 3
+traceless telescoping terms $A\otimes1-1\otimes A$, and the scale). *(Corrected 2026-12-10 from 14; see the
+[review](../qubit_compiler_review_20261210/README.md), finding 8. Up to on-site $U(2)$ basis changes it is 8.)* So an unbounded-$c$ family
 $h_n$ has a limit point $h_*$ [proved, compactness; already in
 [COMPACTNESS.md](../smaller_d_unbounded_20261116/COMPACTNESS.md)]. If the velocity-weighted bound
 $\sum_a c_av_a\le\pi M\log_2 d$ holds (proved in several classes, including the whole U(1) qubit class, REPORT §9.207),
@@ -42,7 +44,7 @@ only produce this at high order of perturbation theory around a degenerate manif
 codewords. Three requirements follow.
 
 1. **Internal degeneracy.** The $d$ internal states of a composite must be degenerate to better than the parent's
-   bandwidth. With 14 parameters, a generic splitting can be tuned away in at most 14 directions, so a growing set of
+   bandwidth. With 11 parameters (corrected from 14), a generic splitting can be tuned away in at most 11 directions, so a growing set of
    degenerate internal states would have to be protected by a symmetry or by an exact structure such as the rank-one
    parents.
 2. **Exchange without a frozen label.** The rank-one parents of period $m$ give exactly the sublattice structure one
