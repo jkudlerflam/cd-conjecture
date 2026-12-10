@@ -176,6 +176,15 @@ following residue-basis scenario, which never needs one-body residue change.
    **repulsive** contact potentials (DERIVATION §2, scattering lengths 3–5 sites), so they are far from this
    resonance. Reaching it needs attraction at contact (negative D5/D6/G8 coefficients) of order the hop, which a
    detuning could in principle supply.
+   *On the actual m=4 relative graph* ([`steelman_resonance.py`](steelman_resonance.py), [numerical]): take gap
+   chains g≡1 (5,9,13,…) and g≡3 (7,11,…) mod 4 at Q=0, with the effective_numerics label-exchange links 5↔11 and
+   7↔9 of amplitude J and contact potentials v=V(5), w=V(7), in units of the relative hop 2t. With the literal
+   v=5/3, w=0, the transmission at k=1e-4 is T=9e-9 (J=0.2) and 5e-10 (J=0.05): frozen labels, as the team says. Tuning
+   only v gives a scale-invariant partial transparency T(0)=0.74 (J=0.2) and 0.086 (J=0.05), from a half-bound state
+   with unequal weights. Tuning **both** v and w gives T(0)=1 to 3e-5 (J=0.2: v=−0.563, w=−0.557) and to 1e-15
+   (J=0.05: v=w=−0.8975), with T(k=0.01)≥0.998. These are attractive contacts just short of the half-line binding
+   threshold (−1). Slightly beyond them a weakly bound mixed pair forms, which is a pairing instability to watch.
+   So two tunings per residue-difference class buy full low-energy transparency for an arbitrarily weak exchange link.
 3. **Why it does not (yet) survive scrutiny.**
    (a) Tunings: one or two conditions per residue-difference class, so ~⌊m/2⌋ to m−1 conditions, with only 8 effective
    bond parameters. That is the same counting wall as the valley route [heuristic].
