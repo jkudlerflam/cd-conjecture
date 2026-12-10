@@ -1,0 +1,63 @@
+J= -128.0
+  L=18 E0=0.0000 comp=(0, 0, 3) k=0 | next same comp: 42.6667 (k=1) | other comp: 74.2501 (0, 1, 2) k=1
+  L=24 E0=-36.6817 comp=(0, 2, 2) k=0 | next same comp: 2.5586 (k=4) | other comp: 36.6817 (0, 0, 4) k=0
+  L=30 E0=-17.4558 comp=(0, 1, 4) k=8 | next same comp: 0.0000 (k=2) | other comp: 17.4558 (0, 0, 5) k=0
+  L=36 E0=-47.6458 comp=(0, 1, 5) k=3 | next same comp: 0.0000 (k=9) | other comp: 9.2476 (1, 1, 4) k=0
+  L=42 E0=-69.5351 comp=(0, 1, 6) k=10 | next same comp: 0.0000 (k=4) | other comp: 16.8429 (1, 1, 5) k=0
+  L=48 E0=-70.0289 comp=(1, 1, 6) k=0 | next same comp: 2.4548 (k=15) | other comp: 22.6020 (0, 2, 6) k=0
+J= -42.666666666666664
+  L=18 E0=0.0000 comp=(0, 0, 3) k=0 | next same comp: 42.6667 (k=1) | other comp: 104.6921 (0, 1, 2) k=1
+  L=24 E0=0.0000 comp=(0, 0, 4) k=0 | next same comp: 24.9936 (k=7) | other comp: 78.8415 (0, 1, 3) k=2
+  L=30 E0=0.0000 comp=(0, 0, 5) k=0 | next same comp: 16.2972 (k=9) | other comp: 53.8505 (0, 1, 4) k=8
+  L=36 E0=0.0000 comp=(0, 0, 6) k=0 | next same comp: 11.4325 (k=11) | other comp: 37.4101 (0, 1, 5) k=9
+  L=42 E0=-0.0000 comp=(0, 0, 7) k=0 | next same comp: 8.4507 (k=1) | other comp: 26.8186 (0, 1, 6) k=3
+  L=48 E0=-0.0000 comp=(0, 0, 8) k=0 | next same comp: 6.4956 (k=1) | other comp: 30.2679 (0, 1, 7) k=12
+J= 0.0
+  L=18 E0=0.0000 comp=(0, 0, 3) k=0 | next same comp: 42.6667 (k=1) | other comp: 107.3599 (0, 1, 2) k=0
+  L=24 E0=0.0000 comp=(0, 0, 4) k=0 | next same comp: 24.9936 (k=7) | other comp: 79.7926 (0, 1, 3) k=0
+  L=30 E0=0.0000 comp=(0, 0, 5) k=0 | next same comp: 16.2972 (k=9) | other comp: 62.3425 (0, 1, 4) k=0
+  L=36 E0=0.0000 comp=(0, 0, 6) k=0 | next same comp: 11.4325 (k=11) | other comp: 50.4761 (0, 1, 5) k=0
+  L=42 E0=-0.0000 comp=(0, 0, 7) k=0 | next same comp: 8.4507 (k=1) | other comp: 42.0531 (0, 1, 6) k=0
+  L=48 E0=0.0000 comp=(0, 0, 8) k=0 | next same comp: 6.4956 (k=1) | other comp: 35.8476 (0, 1, 7) k=0
+J= 42.666666666666664
+  L=18 E0=0.0000 comp=(0, 0, 3) k=0 | next same comp: 42.6667 (k=1) | other comp: 87.8912 (0, 1, 2) k=0
+  L=24 E0=0.0000 comp=(0, 0, 4) k=0 | next same comp: 24.9936 (k=7) | other comp: 69.5296 (0, 1, 3) k=0
+  L=30 E0=0.0000 comp=(0, 0, 5) k=0 | next same comp: 16.2972 (k=9) | other comp: 47.4946 (0, 1, 4) k=0
+  L=36 E0=0.0000 comp=(0, 0, 6) k=0 | next same comp: 11.4325 (k=11) | other comp: 31.5758 (0, 1, 5) k=0
+  L=42 E0=-0.0000 comp=(0, 0, 7) k=0 | next same comp: 8.4507 (k=1) | other comp: 21.4918 (0, 1, 6) k=0
+  L=48 E0=-0.0000 comp=(0, 0, 8) k=0 | next same comp: 6.4956 (k=1) | other comp: 25.6090 (0, 1, 7) k=0
+J= 64.0
+  L=18 E0=0.0000 comp=(0, 0, 3) k=0 | next same comp: 42.6667 (k=1) | other comp: 69.5747 (0, 1, 2) k=0
+  L=24 E0=0.0000 comp=(0, 0, 4) k=0 | next same comp: 24.9936 (k=7) | other comp: 59.3649 (0, 1, 3) k=0
+  L=30 E0=0.0000 comp=(0, 0, 5) k=0 | next same comp: 16.2972 (k=9) | other comp: 33.9467 (0, 1, 4) k=0
+  L=36 E0=0.0000 comp=(0, 0, 6) k=0 | next same comp: 11.4325 (k=11) | other comp: 14.4705 (0, 1, 5) k=0
+  L=42 E0=-0.0000 comp=(0, 0, 7) k=0 | next same comp: 8.4507 (k=1) | other comp: 1.8760 (0, 1, 6) k=0
+  L=48 E0=-0.0000 comp=(0, 0, 8) k=0 | next same comp: 6.4956 (k=1) | other comp: 13.7592 (0, 1, 7) k=0
+J= 85.33333333333333
+  L=18 E0=0.0000 comp=(0, 0, 3) k=0 | next same comp: 42.6667 (k=1) | other comp: 43.9430 (0, 1, 2) k=0
+  L=24 E0=0.0000 comp=(0, 0, 4) k=0 | next same comp: 24.9936 (k=7) | other comp: 44.1562 (0, 1, 3) k=0
+  L=30 E0=0.0000 comp=(0, 0, 5) k=0 | next same comp: 16.2972 (k=9) | other comp: 17.0010 (0, 1, 4) k=0
+  L=36 E0=-5.9935 comp=(0, 1, 5) k=0 | next same comp: 2.7441 (k=11) | other comp: 5.9935 (0, 0, 6) k=0
+  L=42 E0=-21.5060 comp=(0, 1, 6) k=0 | next same comp: 1.8401 (k=13) | other comp: 21.5060 (0, 0, 7) k=0
+  L=48 E0=-2.3678 comp=(0, 1, 7) k=0 | next same comp: 2.5085 (k=1) | other comp: 2.1291 (1, 1, 6) k=0
+J= 106.66666666666666
+  L=18 E0=0.0000 comp=(0, 0, 3) k=0 | next same comp: 42.6667 (k=1) | other comp: 12.2442 (0, 1, 2) k=0
+  L=24 E0=0.0000 comp=(0, 0, 4) k=0 | next same comp: 24.9936 (k=7) | other comp: 16.0740 (0, 2, 2) k=0
+  L=30 E0=-2.6715 comp=(0, 1, 4) k=0 | next same comp: 6.6668 (k=1) | other comp: 2.6715 (0, 0, 5) k=0
+  L=36 E0=-28.8236 comp=(0, 1, 5) k=0 | next same comp: 2.8227 (k=1) | other comp: 22.8156 (1, 1, 4) k=0
+  L=42 E0=-47.3741 comp=(0, 1, 6) k=0 | next same comp: 1.8486 (k=1) | other comp: 29.5062 (1, 1, 5) k=0
+  L=48 E0=-33.1399 comp=(1, 1, 6) k=0 | next same comp: 1.9311 (k=15) | other comp: 11.5377 (0, 1, 7) k=0
+J= 128.0
+  L=18 E0=-23.4340 comp=(0, 1, 2) k=0 | next same comp: 7.7985 (k=3) | other comp: 23.4340 (0, 0, 3) k=0
+  L=24 E0=-36.6817 comp=(0, 2, 2) k=0 | next same comp: 2.5586 (k=4) | other comp: 34.7286 (0, 1, 3) k=0
+  L=30 E0=-24.4801 comp=(0, 1, 4) k=0 | next same comp: 7.2275 (k=9) | other comp: 1.6263 (0, 2, 3) k=0
+  L=36 E0=-53.3705 comp=(0, 1, 5) k=0 | next same comp: 2.8508 (k=11) | other comp: 14.9356 (1, 1, 4) k=0
+  L=42 E0=-74.9916 comp=(0, 1, 6) k=0 | next same comp: 1.8160 (k=1) | other comp: 22.2995 (1, 1, 5) k=0
+  L=48 E0=-70.0580 comp=(1, 1, 6) k=0 | next same comp: 2.4979 (k=1) | other comp: 20.6679 (1, 2, 5) k=0
+J= 213.33333333333331
+  L=18 E0=-182.2540 comp=(0, 1, 2) k=0 | next same comp: 2.4190 (k=3) | other comp: 182.2540 (0, 0, 3) k=0
+  L=24 E0=-269.4207 comp=(0, 2, 2) k=0 | next same comp: 0.3246 (k=4) | other comp: 135.6710 (0, 1, 3) k=0
+  L=30 E0=-280.5400 comp=(0, 2, 3) k=0 | next same comp: 0.1547 (k=5) | other comp: 85.8783 (1, 1, 3) k=0
+  L=36 E0=-355.9239 comp=(0, 3, 3) k=0 | next same comp: 0.0214 (k=6) | other comp: 88.5386 (0, 2, 4) k=0
+  L=42 E0=-386.9382 comp=(0, 3, 4) k=0 | next same comp: 0.0198 (k=7) | other comp: 99.3979 (1, 2, 4) k=0
+  L=48 E0=-457.1173 comp=(0, 4, 4) k=0 | next same comp: 0.0034 (k=8) | other comp: 65.7514 (0, 3, 5) k=0

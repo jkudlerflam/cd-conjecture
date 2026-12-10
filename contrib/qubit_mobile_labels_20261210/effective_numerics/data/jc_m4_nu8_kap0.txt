@@ -1,0 +1,5 @@
+{'L': 16, 'N': 2, 'Jc': 1.0000019073486328, 'unit': 't', 'comp_at_Jc': (0, 0, 1, 1), 'k_at_Jc': 0, 'mixed_gap_J0': np.float64(2.0), 'mixed_comp_J0': (0, 0, 1, 1)}
+{'L': 24, 'N': 3, 'Jc': 1.1694316864013672, 'unit': 't', 'comp_at_Jc': (0, 0, 1, 2), 'k_at_Jc': 0, 'mixed_gap_J0': np.float64(1.5918524039269704), 'mixed_comp_J0': (0, 0, 1, 2)}
+{'L': 32, 'N': 4, 'Jc': 1.2219257354736328, 'unit': 't', 'comp_at_Jc': (0, 0, 1, 3), 'k_at_Jc': 0, 'mixed_gap_J0': np.float64(1.2851192666759583), 'mixed_comp_J0': (0, 0, 1, 3)}
+{'L': 40, 'N': 5, 'Jc': 1.118856430053711, 'unit': 't', 'comp_at_Jc': (0, 0, 1, 4), 'k_at_Jc': 0, 'mixed_gap_J0': np.float64(1.062758863192787), 'mixed_comp_J0': (0, 0, 1, 4)}
+{'L': 48, 'N': 6, 'Jc': 0.9526176452636719, 'unit': 't', 'comp_at_Jc': (0, 0, 1, 5), 'k_at_Jc': 0, 'mixed_gap_J0': np.float64(0.899066928509177), 'mixed_comp_J0': (0, 0, 1, 5)}
