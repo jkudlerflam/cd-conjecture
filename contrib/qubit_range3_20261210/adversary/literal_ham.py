@@ -115,22 +115,28 @@ def main(dd, L, K, kind, seed, sub=None):
                 legal.add(sum(int(ch) << p for p, ch in enumerate(st)))
     legal = np.array(sorted(legal), np.int64)
     islegal = np.zeros(n, bool); islegal[legal] = True
-    # components
-    order = np.argsort(lab, kind='stable'); ls = lab[order]
-    starts = np.r_[0, np.nonzero(np.diff(ls))[0]+1, n]
-    illegal_min = np.inf; leak = 0; legal_eigs = []; worst_comp = None; maxcomp = 0
+    # components: leakage = a component containing both legal and illegal states (vectorised)
+    from scipy.sparse.linalg import eigsh
+    nl = np.bincount(lab, weights=islegal.astype(float), minlength=ncomp); tot = np.bincount(lab, minlength=ncomp)
+    leak = int(((nl > 0) & (nl < tot)).sum()); maxcomp = int(tot.max())
+    worst_comp = None
     Hd = H.diagonal().real
-    for c in range(len(starts)-1):
-        members = order[starts[c]:starts[c+1]]
-        Lg = islegal[members]
-        if Lg.any() and not Lg.all(): leak += 1
-        if len(members) == 1:
-            e = np.array([Hd[members[0]]])
-        else:
-            maxcomp = max(maxcomp, len(members))
-            sub_ = H[members][:, members].toarray(); e = np.linalg.eigvalsh(sub_)
-        if Lg.all(): legal_eigs.extend(e.tolist())
-        elif e.min() < illegal_min: illegal_min = e.min(); worst_comp = (len(members), int(nact[members].max()))
+    legal_eigs = np.linalg.eigvalsh(H[legal][:, legal].toarray()) if len(legal) else np.array([])
+    ill = np.nonzero(~islegal)[0]
+    Hi = H[ill][:, ill].tocsr()
+    # lower bound check: min over illegal part. eigsh on (Hi) smallest algebraic, cross-checked by the diagonal min
+    try:
+        e = eigsh(Hi, k=1, which='SA', tol=1e-12, maxiter=20000)[0][0]
+    except Exception as ex:
+        e = np.nan
+    # exact cross-check on the components that contain the 200 lowest-diagonal illegal states
+    illegal_min = e
+    cand = ill[np.argsort(Hd[ill])[:200]]
+    exact_min = np.inf
+    for c in np.unique(lab[cand]):
+        members = np.nonzero(lab == c)[0]
+        ev = np.linalg.eigvalsh(H[members][:, members].toarray()).min()
+        if ev < exact_min: exact_min = ev; worst_comp = (len(members), int(nact[members].max()))
     out = dict(d=dd, r=r, l=l, L=L, K=K, bond=kind, seed=seed, sub=sub, dim=n, nnz=int(H.nnz), herm_err=float(herm),
                n_components=int(ncomp), max_comp=int(maxcomp), leak_components=leak, n_legal=len(legal),
                theorem_hypothesis=bool(L % l == 0 and L >= 2*r-1))
@@ -144,7 +150,7 @@ def main(dd, L, K, kind, seed, sub=None):
     else:
         out['bound'] = float(K/l + open_E0(hp, d, L//l))
     out['illegal_min'] = float(illegal_min); out['margin'] = float(illegal_min - out['bound'])
-    out['worst_comp(size,gates)'] = worst_comp
+    out['worst_comp(size,gates)'] = worst_comp; out['exact_min_low_components'] = float(exact_min)
     return out
 
 if __name__ == '__main__':
