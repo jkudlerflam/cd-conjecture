@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-10 — Independent review of the qubit compiler
+
+An independent AI review (proof referee, own numerics, adversarial pass) finds the qubit compilation theorem of
+REPORT §9.240 correct on rings with $\ell\mid L$, $L\ge2\ell$, and sharpens its floor to the exact value
+$(\ell+1)K+E_0^{\rm open}(N-1)$. It corrects the framing: the "if and only if at $d\le8$" sentence holds in one direction
+only, incompatible rings are macroscopically degenerate rather than conformal, and the compiled chain freezes codeword
+positions, so by the project's frozen-cell convention it is akin to blocking. [Review](contrib/qubit_compiler_review_20261210/README.md) · REPORT §9.241
+
 ## 2026-12-10 — Unbounded c on physical qubits reduces to d = 8 at range 16
 
 Any one-site translation-invariant nearest-neighbour chain on $\mathbb C^d$ can be rewritten exactly as a chain of

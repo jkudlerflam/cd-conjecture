@@ -2,7 +2,7 @@
 Vertices: self-bifix-free (unbordered) words of length l.  Edge u~v iff no proper prefix of u equals a proper
 suffix of v and vice versa.  Maximum clique by Bron-Kerbosch/Tomita-style branch and bound with greedy colouring,
 using int bitsets; symmetry: complement and reversal both preserve the property, so fix nothing, just search.
-Usage: python3 -I /tmp/rv/code_search.py /tmp/rv/codes_out.json"""
+Usage: python3 -I contrib/qubit_compiler_review_20261210/code_search.py codes_out.json"""
 import sys, json, time, itertools
 
 def bordered(u, v):

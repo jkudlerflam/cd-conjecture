@@ -92,7 +92,7 @@ At both points the pseudospin Luttinger parameter exceeds one (K_s ≈ 1.4 to 1.
 
 Away from this corner no c > 1 has been found, in about 103,000 sampled qubit chains or in targeted searches, and c ≤ 1 is derived at generic points of the symmetric classes, with one time-reversal sheet still open.
 
-If the interaction range may be fixed but larger than nearest neighbour, physical qubits are no harder than $d=8$: an exact codeword compilation turns every fixed-$d\le8$ nearest-neighbour family into a one-site translation-invariant qubit family of range 16 with the same spectrum and $c$ per vacuum, so the $d=7$ and $d=8$ unbounded-$c$ families carry over with their open steps. The nearest-neighbour qubit case is unchanged. [Compilation theorem](contrib/qubit_fixed_range_compiler_20261210/README.md)
+If the interaction range may be fixed but larger than nearest neighbour, physical qubits are no harder than $d=8$: an exact codeword compilation turns every fixed-$d\le8$ nearest-neighbour family into a one-site translation-invariant qubit family of range 16 with the same spectrum and $c$ per vacuum, so the $d=7$ and $d=8$ candidate families carry over with their open steps. Codeword positions are frozen, so by the project's frozen-cell convention this is akin to blocking ([review](contrib/qubit_compiler_review_20261210/README.md)). The nearest-neighbour qubit case is unchanged. [Compilation theorem](contrib/qubit_fixed_range_compiler_20261210/README.md)
 
 The [November 25 quartet audit](contrib/quartet_typhon_20261125/README.md)
 finds a substantial filtering bias in the historical x4≈2.05±0.2 estimate;
