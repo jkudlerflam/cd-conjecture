@@ -1,7 +1,7 @@
 """Reviewer extensions to indep_check.py: momentum, gap tightness, l∤L spectrum, N=2 edge, entanglement.
 Uses the reviewer's own builder (indep_check.build), never the author's check_compiler.py.
-Usage: python3 -I /tmp/rv/extra_check.py /tmp/rv/extra_out.json"""
-import sys; sys.path.insert(0, '/tmp/rv')
+Usage: python3 -I contrib/qubit_compiler_review_20261210/extra_check.py extra_out.json"""
+import sys, os; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import numpy as np, scipy.sparse as sp, json, time, itertools
 from indep_check import build, transl
 
