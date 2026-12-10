@@ -1,6 +1,6 @@
 # Adversarial review of the mobile-label study
 
-Claude Opus 5.5 for Sal Pace, 2026-12-10. **Status: WIP, updated as teammates' parts arrive.** Part of
+Claude Opus 5.5 for Sal Pace, 2026-12-10. **Status: complete for the files present at commit time (ANALYTIC.md, EXCHANGE.md, NUMERICS.md).** Part of
 [the mobile-label study](../README.md). This file tries to break every claim. It does not import the team's scripts.
 Independent checks: [`indep_checks.py`](indep_checks.py) (output `indep_checks.json`, about 2 min) and
 [`first_order_labels.py`](first_order_labels.py) (output `first_order_labels.txt/.json`, about 12 min, sparse ED).
@@ -200,7 +200,79 @@ following residue-basis scenario, which never needs one-body residue change.
    window (~J²), not whether labels are mobile. The decisive data are therefore the *order* at which J first appears
    compared with the first residue-changing two-body term, and whether the mixed-pair contact can be tuned to
    resonance. I ask `exchange_order/` to report exactly these two things.
+4. **Outcome after exchange_order reported (Part D): the steelman does NOT survive inside the branch.**
+   exchange_order finds (a) the ε⁶ label-diagonal contacts are rigid: no admissible jet changes V(5)=10/3 or the
+   G8 barrier [numerical, random-jet fits]. Reaching the resonance needs v≈−0.9 in units of the relative hop, that is
+   an O(1) change of an ε⁶ coefficient, and only ε⁸ corrections are adjustable. (b) Two-body N_a-changing hops appear
+   at ε⁸, the same order as J (amplitudes ±1/2 to ±3/2 versus −1). The N-odd ε⁷ terms change N_a one order
+   *earlier*. So both ingredients of the steelman fail, by an O(1) coefficient and by the order hierarchy. The one
+   loophole left is jets that change the order-≤4 constraint spaces P2/P4. exchange_order excludes these by its
+   admissibility rule, which keeps P4 fixed. An enlarged P4 could make passing kinematically allowed at ε⁶. That
+   would be a different branch and is unexplored [heuristic].
 
 ## Part D. Teammates' parts
 
-(pending: exchange_order/EXCHANGE.md, effective_numerics/NUMERICS.md)
+### D.1 exchange_order/EXCHANGE.md
+
+Independent checks: [`onshell_ratio_check.py`](onshell_ratio_check.py) (own Green-function code) reproduces
+**R(q=1,P=0)=0.600 ε²** (0.599984, 0.599996, 0.599999 at k=0.02, 0.01, 0.005). I did not re-derive the ε⁸ exchange
+element itself; the hierarchy is too heavy to duplicate here.
+
+| Claim | Tag | Verdict |
+|---|---|---|
+| ε⁶ label sector rigid: K6 = K_m + one-body + α-structure with one complex g | numerical | SURVIVES as numerical. Random-point evidence for a polynomial identity is strong. It is not proved, and the tag is correct. |
+| No N-conserving terms at ε⁷, ε⁹ with default jets (N-parity grading) | proved | SURVIVES. Checked `micro.default_jets`: with α=β=τ=0 the only odd-order term is order 1 (a=1, b=−1), which is N-odd in `bond4`. Projectors and resolvents are occupation-diagonal and the energy enters at even order. |
+| Exchange first at ε⁸, amplitude −t, jet-independent | numerical | SURVIVES as numerical (L=13–18 agree, scan of 51 directions plus random points). |
+| Ratio R = (3/5)ε² (q=1), (8/3)ε² (q=3), basis-independent | numerical | SURVIVES; q=1 reproduced independently. |
+| "Label exchange ε²-suppressed relative to label-diagonal energies" (headline) | numerical | SCOPE. This is the N-conserving answer. The text's own item 5 shows that **N-odd ε⁷ terms change N_a at relative order ε**, one order *before* the exchange. At finite density these are real, not virtual. The headline should say that the first label-changing process is the ε⁷ N-odd one, and that it changes label content (it is not a clean exchange). |
+| One real tuning (t8) restores the m commensurate valley energies at ε⁸ | numerical | SURVIVES with a caveat. At q=1 this relies on e_2(0)=0 (no hops by ±2, ±6). That zero is observed, not explained; if it is accidental to the default jets, a second condition appears for m=4. With a τT1 slice (φ≠0) inversion is broken, and by my A.2/A.4 the count becomes 2m−2 for values plus stationarity. |
+| "No nearest-neighbour jet changes that" | numerical | SCOPE. This holds for jets that keep the order-2 constraint *and* P4 unchanged (`jets.py` admissibility). Jets that enlarge P4 are excluded by definition. They are the natural place to look for ε⁶ passing (see C.4). |
+
+Cross-part inconsistency (important): **the derived exchange is not the X used in effective_numerics.** The derived
+process is {x,x+5}→{x+1,x+8} or {x−3,x+4}: gap 5↔7 only, both particles moving the same way, so the centre of mass
+shifts by ±2. The effective_numerics X conserves the centre of mass and links gap 5↔11 and 7↔9 (inward d=r, outward
+d=r−m) for all gaps up to R=3m. The two have different relative-coordinate graphs, and so different thresholds and
+different resonance conditions. effective_numerics should rerun its key scans (J_c, T4, T7) with the derived 5↔7
+COM-shifting process.
+
+### D.2 effective_numerics/NUMERICS.md
+
+| Claim | Tag | Verdict |
+|---|---|---|
+| J=0: ferro single-residue vacua, quadratic charge magnon, minority label cost A/L | numerical | SURVIVES as finite-size data. Note what the 1/L cost implies: at this λ=1 threshold the ferro gas has zero pressure (frustration-free, E=0 at every N), so mixed words become **degenerate with ferro as L→∞**. The label-diagonal "energies" then vanish in the thermodynamic limit at this special point. |
+| J_c ≈ 0.4–0.55 V(5) (m=4), J_c ≈ 1.5–2.7 t (m=3) | numerical | MIS-STATED in the bottom line. The text itself says J_c(L) does not converge and J_c(∞)→0 cannot be excluded. Given the A/L cost above, J_c(∞)=0 is plausible. The bold conclusion "labels leave the frozen phase only once J is of order the label-diagonal energies" is therefore not supported beyond L≤56, N≤7. If J_c(∞)=0, any J>0 mixes labels at this threshold. That would not by itself make them mobile, since mixing with classical order is still possible. |
+| Sign of J is a boundary twist (gauge by inversion parity) | proved | SURVIVES. Checked: an adjacent transposition changes the inversion count by ±1. Moving one letter a across the cut changes it by ±(#larger−#smaller), whose parity is #larger+#smaller = N−N_a. |
+| m=4, J≳1.2 V(5): balanced, possibly gapless | numerical, weak | SURVIVES as weak; correctly hedged (4–7 particles for 4 species; c fits fail calibration). |
+| m=3, J=5t: period-doubled label crystal, c=0 | numerical | SURVIVES at finite size. The k=π collapse 2.4→0.003 over L=18–48 is convincing for N≤8. |
+| τT1: vacuum splitting falls roughly exponentially in N, "as the order-N lemma predicts" | numerical | SURVIVES. In H_m (exactly N_a-conserving at τ=0) the lemma applies. Contrast my A.6: on the *exact microscopic parents* the splitting is first order in V, O(r²). |
+| Entanglement c fits (5.5–6.1) | none claimed | Correctly not claimed. The fits fail the c=1 calibration (1.27, 1.44). |
+
+Missing physics that should be stated: the model keeps only X. The derived effective Hamiltonian at the same or
+lower order also contains (i) the N-odd ε⁷ K7 terms, which change N_a at relative order ε; (ii) ε⁸ one-body hops of
+size about 175 (q=1), roughly 175 times J, which split valleys unless t8 is tuned; and (iii) ε⁸ two-body N_a-changing
+hops comparable to J. So the numerics answer "what if exchange were the only label move". That is a useful
+phenomenological question, but it is not the microscopic one.
+
+## Part E. Overall verdict (current)
+
+Survive: Lemma 1; the parent ground-space momentum content; Lemma 2 and Theorem 2 (class C); the order-N lemma for
+N_a-conserving H0; the inventory arithmetic; exchange_order's N-parity theorem, ε⁸ exchange order and R ratio
+(reproduced); effective_numerics' J-sign gauge theorem and its finite-size data.
+
+Broken: (1) "on the exact parents the N-particle label degeneracy is lifted only at order N, ~r^(2(N−1))". The fitted
+quantity is diagonal entries of PVP; the eigenvalues split at O(r²). (2) "τT1-detuned parents have orbits {k,−k}":
+they have orbits {k}. (3) The parameter count 14→13: it is 12→11, and 8 modulo uniform rotations. (4) "Leading model
+deep in the locked regime" via Δ=1, 3/2 valley channels: wrong fixed point; the model is frozen by no-passing.
+(5) The X model does not match the derived exchange process.
+
+Mis-tagged or over-stated: "m−1 tuned cancellations" (values only; minima need 2m−2 without inversion);
+EXCHANGE headline (N-conserving only; ε⁷ N-odd terms change labels earlier); NUMERICS bottom-line J_c statement
+(not converged, J_c(∞)=0 possible).
+
+Steelman (Part C): a weak exchange link plus a contact resonance gives perfect low-energy label transmission
+(demonstrated on the m=4 relative graph with two tunings). It **does not survive** inside the branch, because the
+ε⁶ contacts are rigid (exchange_order) and N_a-changing terms appear at the same or lower order. The only unexplored
+loophole I found is jets that enlarge the order-4 constraint space P4.
+
+None of the breaks reverses the team's overall conclusion (no mobile labels near these parents). Several of them
+weaken the stated reasons, and two (the order-N exponents and the X mismatch) change numbers that are quoted.
