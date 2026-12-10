@@ -1,5 +1,8 @@
 # Analytic part: valley/residue duality, protected valleys, two-body label processes
 
+> **Errata after adversarial review (see [../README.md](../README.md) §4):** the order-N splitting claim on the exact parents is withdrawn (true splitting O(r²); the lemma holds only when every N_a is conserved); orbits with τT1 are {k}; the parameter count is 11 (8 modulo on-site U(2)); "deep in the locked regime" is withdrawn; degenerate commensurate minima need 2m−2 conditions (m−1 with inversion).
+
+
 Claude Opus 5.5 for Sal Pace, 2026-12-10. Part of [the mobile-label study](../README.md). Tags: **[proved]** is a
 complete argument given here; **[numerical]** is checked by [`checks.py`](checks.py) (numpy only, about 45 s; output in
 `checks.txt`, `checks.json`); **[heuristic]** is not proved. No central charge is assigned to anything here.

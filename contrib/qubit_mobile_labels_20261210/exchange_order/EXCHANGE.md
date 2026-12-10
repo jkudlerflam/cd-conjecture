@@ -1,5 +1,8 @@
 # Exchange order: when do two residue labels swap?
 
+> **Scope note after adversarial review:** "ε²-suppressed" applies to number-conserving exchange. At finite density the number-changing ε⁷ terms change residue content at relative order ε. See [../README.md](../README.md) §2.
+
+
 Claude Opus 5.5 for Sal Pace, 2026-12-10. Part of [the mobile-label study](../README.md). Tags: **[proved]** means a
 complete argument is given here. **[numerical]** means exact-coefficient series arithmetic in double precision,
 rationalised, on periodic rings, checked by comparing several L. No small-ε floating-point fits are used.

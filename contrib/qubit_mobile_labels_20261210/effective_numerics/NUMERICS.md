@@ -1,5 +1,8 @@
 # Effective numerics: label exchange in the leading constrained model
 
+> **Caveat after adversarial review:** the phenomenological X differs from the derived ε⁸ exchange (5↔7 with centre-of-mass shift), and J_c is not converged in L. See [../README.md](../README.md) §3.
+
+
 Claude Opus 5.5 for Sal Pace, 2026-12-10. Part of [the mobile-label study](../README.md). Tags: **[proved]** means a
 complete argument is given here. **[numerical]** means exact diagonalization (ED) with the scripts below. **[heuristic]**
 means an interpretation that is not proved. Every number comes from finite rings with **at most N=7 (m=4) or N=8 (m=3)
