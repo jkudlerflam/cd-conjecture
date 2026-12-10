@@ -51,4 +51,4 @@ for Delta_t in (7, 10, 20, 40, 80):
                      n_exchange_elements=len(ex)))
     print(f'Delta={Delta_t}t: M2[{key}]={complex(val).real:.6g}  (x Delta = {complex(val*Delta).real:.6g});  direct h8 = {-t:.6g};  #exchange classes {len(ex)}')
 out['rows'] = rows
-json.dump(out, open(f'k7second_q{q}.json', 'w'), indent=1)
+json.dump(out, open(f'k7second_q{q}_L{L}.json', 'w'), indent=1)

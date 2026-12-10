@@ -1,0 +1,110 @@
+[
+ {
+  "q": 1,
+  "L": 12,
+  "alpha": "0",
+  "beta": "0",
+  "err6_vs_sibling": 0.0,
+  "err7_vs_sibling": 8.881784197001252e-16,
+  "err6_vs_leading": 1.2878587085651816e-14
+ },
+ {
+  "q": 1,
+  "L": 12,
+  "alpha": "(0.3+0.4j)",
+  "beta": "(0.7-0.2j)",
+  "err6_vs_sibling": 0.0,
+  "err7_vs_sibling": 5.329070518200751e-15,
+  "err6_vs_leading": 1.9539925233402755e-14
+ },
+ {
+  "q": 1,
+  "L": 13,
+  "alpha": "0",
+  "beta": "0",
+  "err6_vs_sibling": 0.0,
+  "err7_vs_sibling": 8.881784197001252e-16,
+  "err6_vs_leading": 1.9984014443252818e-14
+ },
+ {
+  "q": 1,
+  "L": 13,
+  "alpha": "(0.3+0.4j)",
+  "beta": "(0.7-0.2j)",
+  "err6_vs_sibling": 0.0,
+  "err7_vs_sibling": 5.329070518200751e-15,
+  "err6_vs_leading": 2.5091101762594138e-14
+ },
+ {
+  "q": 1,
+  "L": 14,
+  "alpha": "0",
+  "beta": "0",
+  "err6_vs_sibling": 0.0,
+  "err7_vs_sibling": 8.881784197001252e-16,
+  "err6_vs_leading": 1.9206858326015208e-14
+ },
+ {
+  "q": 1,
+  "L": 14,
+  "alpha": "(0.3+0.4j)",
+  "beta": "(0.7-0.2j)",
+  "err6_vs_sibling": 0.0,
+  "err7_vs_sibling": 5.329070518200751e-15,
+  "err6_vs_leading": 3.28627890660426e-14
+ },
+ {
+  "q": 3,
+  "L": 12,
+  "alpha": "0",
+  "beta": "0",
+  "err6_vs_sibling": 0.0,
+  "err7_vs_sibling": 7.105427357601002e-15,
+  "err6_vs_leading": 5.684341886080802e-14
+ },
+ {
+  "q": 3,
+  "L": 12,
+  "alpha": "(0.3+0.4j)",
+  "beta": "(0.7-0.2j)",
+  "err6_vs_sibling": 1.2412670766236366e-16,
+  "err7_vs_sibling": 1.1382899616642112e-14,
+  "err6_vs_leading": 5.684341886080802e-14
+ },
+ {
+  "q": 3,
+  "L": 13,
+  "alpha": "0",
+  "beta": "0",
+  "err6_vs_sibling": 0.0,
+  "err7_vs_sibling": 7.105427357601002e-15,
+  "err6_vs_leading": 4.263256414560601e-14
+ },
+ {
+  "q": 3,
+  "L": 13,
+  "alpha": "(0.3+0.4j)",
+  "beta": "(0.7-0.2j)",
+  "err6_vs_sibling": 1.2412670766236366e-16,
+  "err7_vs_sibling": 1.4210854715202004e-14,
+  "err6_vs_leading": 6.395501382668091e-14
+ },
+ {
+  "q": 3,
+  "L": 14,
+  "alpha": "0",
+  "beta": "0",
+  "err6_vs_sibling": 0.0,
+  "err7_vs_sibling": 7.105427357601002e-15,
+  "err6_vs_leading": 5.684341886080802e-14
+ },
+ {
+  "q": 3,
+  "L": 14,
+  "alpha": "(0.3+0.4j)",
+  "beta": "(0.7-0.2j)",
+  "err6_vs_sibling": 1.2412670766236366e-16,
+  "err7_vs_sibling": 4.973799150320701e-14,
+  "err6_vs_leading": 1.4210854715202004e-13
+ }
+]

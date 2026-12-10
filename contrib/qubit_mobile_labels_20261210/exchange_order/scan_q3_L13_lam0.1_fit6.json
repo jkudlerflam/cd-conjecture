@@ -1,0 +1,4078 @@
+[
+ {
+  "name": "3:v=0.1",
+  "jets": {
+   "3": {
+    "v": "0.1"
+   }
+  },
+  "res3": 0.0,
+  "res4": 0.0,
+  "P4_same": true,
+  "order4_removed_min_eig": 4.0,
+  "P2_same": true,
+  "order3_on_P2": 0.0,
+  "res5": 3.3306690738754696e-16,
+  "order4_on_P4": 0.0,
+  "order5_on_P4": 3.3306690738754696e-16,
+  "min_gap2": 2.0,
+  "min_gap4": 4.0,
+  "ok": true,
+  "res6_after_onebody_fit": 2.7755575615628914e-17,
+  "order6_change_after_fit": 2.7755575615628914e-17,
+  "metric_order7": 0.0,
+  "herm_err": [
+   7.105427357601002e-15,
+   8.526512829121202e-14,
+   7.37543359718984e-12
+  ],
+  "order6": {
+   "kinds": {
+    "diagonal": 2,
+    "residue_conserving": 6
+   },
+   "exchange": [],
+   "max_number_changing": 2.7755575615628914e-17
+  },
+  "order7": {
+   "kinds": {
+    "diagonal": 3,
+    "one_body_residue_change": 6
+   },
+   "exchange": [],
+   "max_number_changing": 178.66666666666669
+  },
+  "order8": {
+   "kinds": {
+    "diagonal": 3,
+    "one_body_residue_change": 22,
+    "residue_conserving": 8,
+    "two_body_residue_change": 20,
+    "two_body_exchange": 2
+   },
+   "exchange": [
+    [
+     [
+      5,
+      -4,
+      -2
+     ],
+     [
+      -42.666666666666664,
+      0.0
+     ]
+    ],
+    [
+     [
+      5,
+      2,
+      4
+     ],
+     [
+      -42.666666666666664,
+      0.0
+     ]
+    ]
+   ],
+   "max_number_changing": 280.00000000000006
+  }
+ },
+ {
+  "name": "3:p=0.1",
+  "jets": {
+   "3": {
+    "p": "0.1"
+   }
+  },
+  "res3": 0.0,
+  "res4": 0.0,
+  "P4_same": true,
+  "order4_removed_min_eig": 4.0,
+  "P2_same": true,
+  "order3_on_P2": 0.0,
+  "res5": 5.329070518200751e-15,
+  "order4_on_P4": 0.0,
+  "order5_on_P4": 5.329070518200751e-15,
+  "min_gap2": 2.0,
+  "min_gap4": 4.0,
+  "ok": true,
+  "res6_after_onebody_fit": 0.5333333333333335,
+  "order6_change_after_fit": 0.5333333333333335,
+  "metric_order7": 0.0,
+  "herm_err": [
+   7.105427357601002e-15,
+   8.526512829121202e-14,
+   2.2737367544323206e-13
+  ],
+  "order6": {
+   "kinds": {
+    "diagonal": 3,
+    "residue_conserving": 6
+   },
+   "exchange": [],
+   "max_number_changing": 0.5333333333333335
+  },
+  "order7": {
+   "kinds": {
+    "diagonal": 3,
+    "one_body_residue_change": 14,
+    "residue_conserving": 6
+   },
+   "exchange": [],
+   "max_number_changing": 178.68666666666667
+  },
+  "order8": {
+   "kinds": {
+    "diagonal": 3,
+    "one_body_residue_change": 22,
+    "residue_conserving": 8,
+    "two_body_residue_change": 20,
+    "two_body_exchange": 2
+   },
+   "exchange": [
+    [
+     [
+      5,
+      -4,
+      -2
+     ],
+     [
+      -42.666666666666664,
+      0.0
+     ]
+    ],
+    [
+     [
+      5,
+      2,
+      4
+     ],
+     [
+      -42.666666666666664,
+      0.0
+     ]
+    ]
+   ],
+   "max_number_changing": 280.00000000000006
+  }
+ },
+ {
+  "name": "3:p=0.1j",
+  "jets": {
+   "3": {
+    "p": "0.1j"
+   }
+  },
+  "res3": 0.0,
+  "res4": 0.0,
+  "P4_same": true,
+  "order4_removed_min_eig": 4.0,
+  "P2_same": true,
+  "order3_on_P2": 0.0,
+  "res5": 4.440892098500626e-16,
+  "order4_on_P4": 0.0,
+  "order5_on_P4": 4.440892098500626e-16,
+  "min_gap2": 2.0,
+  "min_gap4": 4.0,
+  "ok": true,
+  "res6_after_onebody_fit": 0.5333333333333334,
+  "order6_change_after_fit": 0.5333333333333334,
+  "metric_order7": 0.0,
+  "herm_err": [
+   7.105427357601002e-15,
+   8.526512829121202e-14,
+   4.831690603168681e-12
+  ],
+  "order6": {
+   "kinds": {
+    "diagonal": 3,
+    "residue_conserving": 6
+   },
+   "exchange": [],
+   "max_number_changing": 0.5333333333333334
+  },
+  "order7": {
+   "kinds": {
+    "one_body_residue_change": 8
+   },
+   "exchange": [],
+   "max_number_changing": 178.68666666666667
+  },
+  "order8": {
+   "kinds": {
+    "diagonal": 3,
+    "one_body_residue_change": 22,
+    "residue_conserving": 8,
+    "two_body_residue_change": 20,
+    "two_body_exchange": 2
+   },
+   "exchange": [
+    [
+     [
+      5,
+      -4,
+      -2
+     ],
+     [
+      -42.666666666666664,
+      0.0
+     ]
+    ],
+    [
+     [
+      5,
+      2,
+      4
+     ],
+     [
+      -42.666666666666664,
+      0.0
+     ]
+    ]
+   ],
+   "max_number_changing": 280.00000000000006
+  }
+ },
+ {
+  "name": "3:a=0.1",
+  "jets": {
+   "3": {
+    "a": "0.1"
+   }
+  },
+  "res3": 0.0,
+  "res4": 4.829470157119431e-15,
+  "P4_same": true,
+  "order4_removed_min_eig": 3.999999999999982,
+  "P2_same": true,
+  "order3_on_P2": 0.0,
+  "res5": 2.55351295663786e-15,
+  "order4_on_P4": 8.881784197001252e-15,
+  "order5_on_P4": 2.6645352591003757e-15,
+  "min_gap2": 2.0,
+  "min_gap4": 3.999999999999982,
+  "ok": true,
+  "res6_after_onebody_fit": 9.14823772291129e-14,
+  "order6_change_after_fit": 8.526512829121202e-14,
+  "metric_order7": 0.0,
+  "herm_err": [
+   1.457167719820518e-14,
+   1.4210854715202004e-13,
+   1.4388490399142029e-12
+  ],
+  "order6": {
+   "kinds": {
+    "diagonal": 2,
+    "residue_conserving": 6
+   },
+   "exchange": [],
+   "max_number_changing": 1.0824674490095276e-15
+  },
+  "order7": {
+   "kinds": {},
+   "exchange": [],
+   "max_number_changing": 177.3666666666668
+  },
+  "order8": {
+   "kinds": {
+    "diagonal": 3,
+    "one_body_residue_change": 22,
+    "residue_conserving": 8,
+    "two_body_residue_change": 20,
+    "two_body_exchange": 2
+   },
+   "exchange": [
+    [
+     [
+      5,
+      -4,
+      -2
+     ],
+     [
+      -42.666666666666615,
+      0.0
+     ]
+    ],
+    [
+     [
+      5,
+      2,
+      4
+     ],
+     [
+      -42.66666666666663,
+      0.0
+     ]
+    ]
+   ],
+   "max_number_changing": 280.0
+  }
+ },
+ {
+  "name": "3:a=0.1j",
+  "jets": {
+   "3": {
+    "a": "0.1j"
+   }
+  },
+  "res3": 0.0,
+  "res4": 1.3877787807814457e-17,
+  "P4_same": true,
+  "order4_removed_min_eig": 3.999999999999992,
+  "P2_same": true,
+  "order3_on_P2": 0.0,
+  "res5": 1.3877787807814457e-17,
+  "order4_on_P4": 1.3877787807814457e-17,
+  "order5_on_P4": 2.7755575615628914e-17,
+  "min_gap2": 2.0,
+  "min_gap4": 3.999999999999992,
+  "ok": true,
+  "res6_after_onebody_fit": 8.805572576099142e-15,
+  "order6_change_after_fit": 8.526693527568553e-14,
+  "metric_order7": 0.0,
+  "herm_err": [
+   7.108895957933346e-15,
+   8.526549420866006e-14,
+   7.2191146870552396e-12
+  ],
+  "order6": {
+   "kinds": {
+    "diagonal": 2,
+    "residue_conserving": 6
+   },
+   "exchange": [],
+   "max_number_changing": 1.2260902842313977e-18
+  },
+  "order7": {
+   "kinds": {},
+   "exchange": [],
+   "max_number_changing": 178.69355829961466
+  },
+  "order8": {
+   "kinds": {
+    "diagonal": 3,
+    "one_body_residue_change": 22,
+    "residue_conserving": 8,
+    "two_body_residue_change": 20,
+    "two_body_exchange": 2
+   },
+   "exchange": [
+    [
+     [
+      5,
+      -4,
+      -2
+     ],
+     [
+      -42.666666666666664,
+      -9.71445146547012e-17
+     ]
+    ],
+    [
+     [
+      5,
+      2,
+      4
+     ],
+     [
+      -42.666666666666664,
+      9.020562075079397e-17
+     ]
+    ]
+   ],
+   "max_number_changing": 280.00000000000006
+  }
+ },
+ {
+  "name": "3:b=0.1",
+  "jets": {
+   "3": {
+    "b": "0.1"
+   }
+  },
+  "res3": 0.0,
+  "res4": 4.3298697960381105e-15,
+  "P4_same": true,
+  "order4_removed_min_eig": 3.999999999999988,
+  "P2_same": true,
+  "order3_on_P2": 0.0,
+  "res5": 2.1649348980190553e-15,
+  "order4_on_P4": 8.43769498715119e-15,
+  "order5_on_P4": 1.7763568394002505e-15,
+  "min_gap2": 2.0,
+  "min_gap4": 3.999999999999988,
+  "ok": true,
+  "res6_after_onebody_fit": 1.0480505352461478e-13,
+  "order6_change_after_fit": 1.1368683772161603e-13,
+  "metric_order7": 0.0,
+  "herm_err": [
+   7.105427357601002e-15,
+   1.1368683772161603e-13,
+   7.958078640513122e-13
+  ],
+  "order6": {
+   "kinds": {
+    "diagonal": 2,
+    "residue_conserving": 6
+   },
+   "exchange": [],
+   "max_number_changing": 1.0824674490095276e-15
+  },
+  "order7": {
+   "kinds": {},
+   "exchange": [],
+   "max_number_changing": 180.5666666666667
+  },
+  "order8": {
+   "kinds": {
+    "diagonal": 3,
+    "one_body_residue_change": 22,
+    "residue_conserving": 8,
+    "two_body_residue_change": 20,
+    "two_body_exchange": 2
+   },
+   "exchange": [
+    [
+     [
+      5,
+      -4,
+      -2
+     ],
+     [
+      -42.66666666666671,
+      0.0
+     ]
+    ],
+    [
+     [
+      5,
+      2,
+      4
+     ],
+     [
+      -42.66666666666672,
+      0.0
+     ]
+    ]
+   ],
+   "max_number_changing": 280.0000000000001
+  }
+ },
+ {
+  "name": "3:b=0.1j",
+  "jets": {
+   "3": {
+    "b": "0.1j"
+   }
+  },
+  "res3": 0.0,
+  "res4": 1.3877787807814457e-17,
+  "P4_same": true,
+  "order4_removed_min_eig": 3.999999999999992,
+  "P2_same": true,
+  "order3_on_P2": 0.0,
+  "res5": 1.3877787807814457e-17,
+  "order4_on_P4": 1.3877787807814457e-17,
+  "order5_on_P4": 2.7755575615628914e-17,
+  "min_gap2": 2.0,
+  "min_gap4": 3.999999999999992,
+  "ok": true,
+  "res6_after_onebody_fit": 8.805572576099142e-15,
+  "order6_change_after_fit": 8.526693527568553e-14,
+  "metric_order7": 0.0,
+  "herm_err": [
+   7.108895957933346e-15,
+   8.526628476568654e-14,
+   7.219114208981858e-12
+  ],
+  "order6": {
+   "kinds": {
+    "diagonal": 2,
+    "residue_conserving": 6
+   },
+   "exchange": [],
+   "max_number_changing": 1.226090284231397e-18
+  },
+  "order7": {
+   "kinds": {},
+   "exchange": [],
+   "max_number_changing": 178.69355829961466
+  },
+  "order8": {
+   "kinds": {
+    "diagonal": 3,
+    "one_body_residue_change": 22,
+    "residue_conserving": 8,
+    "two_body_residue_change": 20,
+    "two_body_exchange": 2
+   },
+   "exchange": [
+    [
+     [
+      5,
+      -4,
+      -2
+     ],
+     [
+      -42.666666666666664,
+      -9.020562075079397e-17
+     ]
+    ],
+    [
+     [
+      5,
+      2,
+      4
+     ],
+     [
+      -42.666666666666664,
+      9.71445146547012e-17
+     ]
+    ]
+   ],
+   "max_number_changing": 280.00000000000006
+  }
+ },
+ {
+  "name": "4:v=0.1",
+  "jets": {
+   "4": {
+    "v": "0.1"
+   }
+  },
+  "res3": 0.0,
+  "res4": 0.0,
+  "P4_same": true,
+  "order4_removed_min_eig": 4.0,
+  "P2_same": true,
+  "order3_on_P2": 0.0,
+  "res5": 0.0,
+  "order4_on_P4": 0.0,
+  "order5_on_P4": 0.0,
+  "min_gap2": 2.0,
+  "min_gap4": 4.0,
+  "ok": true,
+  "res6_after_onebody_fit": 6.88338275267597e-14,
+  "order6_change_after_fit": 5.684341886080802e-14,
+  "metric_order7": 0.0,
+  "herm_err": [
+   7.105427357601002e-15,
+   5.684341886080802e-14,
+   7.389644451905042e-12
+  ],
+  "order6": {
+   "kinds": {
+    "diagonal": 2,
+    "residue_conserving": 6
+   },
+   "exchange": [],
+   "max_number_changing": 1.0906156448609471e-18
+  },
+  "order7": {
+   "kinds": {},
+   "exchange": [],
+   "max_number_changing": 178.66666666666669
+  },
+  "order8": {
+   "kinds": {
+    "diagonal": 3,
+    "one_body_residue_change": 22,
+    "residue_conserving": 8,
+    "two_body_residue_change": 20,
+    "two_body_exchange": 2
+   },
+   "exchange": [
+    [
+     [
+      5,
+      -4,
+      -2
+     ],
+     [
+      -42.666666666666664,
+      0.0
+     ]
+    ],
+    [
+     [
+      5,
+      2,
+      4
+     ],
+     [
+      -42.666666666666664,
+      0.0
+     ]
+    ]
+   ],
+   "max_number_changing": 280.00000000000006
+  }
+ },
+ {
+  "name": "4:p=0.1",
+  "jets": {
+   "4": {
+    "p": "0.1"
+   }
+  },
+  "res3": 0.0,
+  "res4": 0.0,
+  "P4_same": true,
+  "order4_removed_min_eig": 4.0,
+  "P2_same": true,
+  "order3_on_P2": 0.0,
+  "res5": 1.939277141238735e-15,
+  "order4_on_P4": 0.0,
+  "order5_on_P4": 1.939277141238735e-15,
+  "min_gap2": 2.0,
+  "min_gap4": 4.0,
+  "ok": true,
+  "res6_after_onebody_fit": 9.059419880941277e-14,
+  "order6_change_after_fit": 1.1368683772161603e-13,
+  "metric_order7": 0.0,
+  "herm_err": [
+   2.6645352591003757e-15,
+   8.526512829121202e-14,
+   3.410605131648481e-13
+  ],
+  "order6": {
+   "kinds": {
+    "diagonal": 2,
+    "residue_conserving": 6
+   },
+   "exchange": [],
+   "max_number_changing": 3.9849086753037755e-19
+  },
+  "order7": {
+   "kinds": {},
+   "exchange": [],
+   "max_number_changing": 179.20000000000005
+  },
+  "order8": {
+   "kinds": {
+    "diagonal": 3,
+    "one_body_residue_change": 22,
+    "residue_conserving": 8,
+    "two_body_residue_change": 20,
+    "two_body_exchange": 2
+   },
+   "exchange": [
+    [
+     [
+      5,
+      -4,
+      -2
+     ],
+     [
+      -42.666666666666664,
+      0.0
+     ]
+    ],
+    [
+     [
+      5,
+      2,
+      4
+     ],
+     [
+      -42.666666666666664,
+      0.0
+     ]
+    ]
+   ],
+   "max_number_changing": 280.0
+  }
+ },
+ {
+  "name": "4:p=0.1j",
+  "jets": {
+   "4": {
+    "p": "0.1j"
+   }
+  },
+  "res3": 0.0,
+  "res4": 0.0,
+  "P4_same": true,
+  "order4_removed_min_eig": 4.0,
+  "P2_same": true,
+  "order3_on_P2": 0.0,
+  "res5": 0.0,
+  "order4_on_P4": 0.0,
+  "order5_on_P4": 0.0,
+  "min_gap2": 2.0,
+  "min_gap4": 4.0,
+  "ok": true,
+  "res6_after_onebody_fit": 4.440892098500626e-16,
+  "order6_change_after_fit": 4.440892098500626e-16,
+  "metric_order7": 0.0,
+  "herm_err": [
+   7.105427357601002e-15,
+   8.526512829121202e-14,
+   7.375433610559576e-12
+  ],
+  "order6": {
+   "kinds": {
+    "diagonal": 2,
+    "residue_conserving": 6
+   },
+   "exchange": [],
+   "max_number_changing": 0.0
+  },
+  "order7": {
+   "kinds": {},
+   "exchange": [],
+   "max_number_changing": 178.6674626847939
+  },
+  "order8": {
+   "kinds": {
+    "diagonal": 3,
+    "one_body_residue_change": 22,
+    "residue_conserving": 8,
+    "two_body_residue_change": 20,
+    "two_body_exchange": 2
+   },
+   "exchange": [
+    [
+     [
+      5,
+      -4,
+      -2
+     ],
+     [
+      -42.666666666666664,
+      6.938893903907228e-18
+     ]
+    ],
+    [
+     [
+      5,
+      2,
+      4
+     ],
+     [
+      -42.666666666666664,
+      6.938893903907228e-18
+     ]
+    ]
+   ],
+   "max_number_changing": 280.00000000000006
+  }
+ },
+ {
+  "name": "4:a=0.1",
+  "jets": {
+   "4": {
+    "a": "0.1"
+   }
+  },
+  "res3": 0.0,
+  "res4": 0.0,
+  "P4_same": true,
+  "order4_removed_min_eig": 4.0,
+  "P2_same": true,
+  "order3_on_P2": 0.0,
+  "res5": 2.220446049250313e-16,
+  "order4_on_P4": 0.0,
+  "order5_on_P4": 3.3306690738754696e-16,
+  "min_gap2": 2.0,
+  "min_gap4": 4.0,
+  "ok": true,
+  "res6_after_onebody_fit": 1.6653345369377348e-16,
+  "order6_change_after_fit": 1.942890293094024e-16,
+  "metric_order7": 0.0,
+  "herm_err": [
+   7.105427357601002e-15,
+   8.526512829121202e-14,
+   7.37543359718984e-12
+  ],
+  "order6": {
+   "kinds": {
+    "diagonal": 2,
+    "residue_conserving": 6
+   },
+   "exchange": [],
+   "max_number_changing": 1.942890293094024e-16
+  },
+  "order7": {
+   "kinds": {
+    "diagonal": 3,
+    "one_body_residue_change": 6
+   },
+   "exchange": [],
+   "max_number_changing": 178.66666666666669
+  },
+  "order8": {
+   "kinds": {
+    "diagonal": 3,
+    "one_body_residue_change": 22,
+    "residue_conserving": 8,
+    "two_body_residue_change": 20,
+    "two_body_exchange": 2
+   },
+   "exchange": [
+    [
+     [
+      5,
+      -4,
+      -2
+     ],
+     [
+      -42.666666666666664,
+      0.0
+     ]
+    ],
+    [
+     [
+      5,
+      2,
+      4
+     ],
+     [
+      -42.666666666666664,
+      0.0
+     ]
+    ]
+   ],
+   "max_number_changing": 280.00000000000006
+  }
+ },
+ {
+  "name": "4:a=0.1j",
+  "jets": {
+   "4": {
+    "a": "0.1j"
+   }
+  },
+  "res3": 0.0,
+  "res4": 0.0,
+  "P4_same": true,
+  "order4_removed_min_eig": 4.0,
+  "P2_same": true,
+  "order3_on_P2": 0.0,
+  "res5": 2.203387032055149e-19,
+  "order4_on_P4": 0.0,
+  "order5_on_P4": 2.203387032055149e-19,
+  "min_gap2": 2.0,
+  "min_gap4": 4.0,
+  "ok": true,
+  "res6_after_onebody_fit": 0.0,
+  "order6_change_after_fit": 0.0,
+  "metric_order7": 0.0,
+  "herm_err": [
+   7.105427357601002e-15,
+   8.526512829121202e-14,
+   7.37543359718984e-12
+  ],
+  "order6": {
+   "kinds": {
+    "diagonal": 2,
+    "residue_conserving": 6
+   },
+   "exchange": [],
+   "max_number_changing": 0.0
+  },
+  "order7": {
+   "kinds": {
+    "one_body_residue_change": 6
+   },
+   "exchange": [],
+   "max_number_changing": 178.66666666666669
+  },
+  "order8": {
+   "kinds": {
+    "diagonal": 3,
+    "one_body_residue_change": 22,
+    "residue_conserving": 8,
+    "two_body_residue_change": 20,
+    "two_body_exchange": 2
+   },
+   "exchange": [
+    [
+     [
+      5,
+      -4,
+      -2
+     ],
+     [
+      -42.666666666666664,
+      0.0
+     ]
+    ],
+    [
+     [
+      5,
+      2,
+      4
+     ],
+     [
+      -42.666666666666664,
+      0.0
+     ]
+    ]
+   ],
+   "max_number_changing": 280.00000000000006
+  }
+ },
+ {
+  "name": "4:b=0.1",
+  "jets": {
+   "4": {
+    "b": "0.1"
+   }
+  },
+  "res3": 0.0,
+  "res4": 0.0,
+  "P4_same": true,
+  "order4_removed_min_eig": 4.0,
+  "P2_same": true,
+  "order3_on_P2": 0.0,
+  "res5": 2.220446049250313e-16,
+  "order4_on_P4": 0.0,
+  "order5_on_P4": 3.3306690738754696e-16,
+  "min_gap2": 2.0,
+  "min_gap4": 4.0,
+  "ok": true,
+  "res6_after_onebody_fit": 1.6653345369377348e-16,
+  "order6_change_after_fit": 1.942890293094024e-16,
+  "metric_order7": 0.0,
+  "herm_err": [
+   7.105427357601002e-15,
+   8.526512829121202e-14,
+   7.37543359718984e-12
+  ],
+  "order6": {
+   "kinds": {
+    "diagonal": 2,
+    "residue_conserving": 6
+   },
+   "exchange": [],
+   "max_number_changing": 1.942890293094024e-16
+  },
+  "order7": {
+   "kinds": {
+    "diagonal": 3,
+    "one_body_residue_change": 6
+   },
+   "exchange": [],
+   "max_number_changing": 178.66666666666669
+  },
+  "order8": {
+   "kinds": {
+    "diagonal": 3,
+    "one_body_residue_change": 22,
+    "residue_conserving": 8,
+    "two_body_residue_change": 20,
+    "two_body_exchange": 2
+   },
+   "exchange": [
+    [
+     [
+      5,
+      -4,
+      -2
+     ],
+     [
+      -42.666666666666664,
+      0.0
+     ]
+    ],
+    [
+     [
+      5,
+      2,
+      4
+     ],
+     [
+      -42.666666666666664,
+      0.0
+     ]
+    ]
+   ],
+   "max_number_changing": 280.00000000000006
+  }
+ },
+ {
+  "name": "4:b=0.1j",
+  "jets": {
+   "4": {
+    "b": "0.1j"
+   }
+  },
+  "res3": 0.0,
+  "res4": 0.0,
+  "P4_same": true,
+  "order4_removed_min_eig": 4.0,
+  "P2_same": true,
+  "order3_on_P2": 0.0,
+  "res5": 2.203387032055149e-19,
+  "order4_on_P4": 0.0,
+  "order5_on_P4": 2.203387032055149e-19,
+  "min_gap2": 2.0,
+  "min_gap4": 4.0,
+  "ok": true,
+  "res6_after_onebody_fit": 0.0,
+  "order6_change_after_fit": 0.0,
+  "metric_order7": 0.0,
+  "herm_err": [
+   7.105427357601002e-15,
+   8.526512829121202e-14,
+   7.37543359718984e-12
+  ],
+  "order6": {
+   "kinds": {
+    "diagonal": 2,
+    "residue_conserving": 6
+   },
+   "exchange": [],
+   "max_number_changing": 0.0
+  },
+  "order7": {
+   "kinds": {
+    "one_body_residue_change": 6
+   },
+   "exchange": [],
+   "max_number_changing": 178.66666666666669
+  },
+  "order8": {
+   "kinds": {
+    "diagonal": 3,
+    "one_body_residue_change": 22,
+    "residue_conserving": 8,
+    "two_body_residue_change": 20,
+    "two_body_exchange": 2
+   },
+   "exchange": [
+    [
+     [
+      5,
+      -4,
+      -2
+     ],
+     [
+      -42.666666666666664,
+      0.0
+     ]
+    ],
+    [
+     [
+      5,
+      2,
+      4
+     ],
+     [
+      -42.666666666666664,
+      0.0
+     ]
+    ]
+   ],
+   "max_number_changing": 280.00000000000006
+  }
+ },
+ {
+  "name": "5:v=0.1",
+  "jets": {
+   "5": {
+    "v": "0.1"
+   }
+  },
+  "res3": 0.0,
+  "res4": 0.0,
+  "P4_same": true,
+  "order4_removed_min_eig": 4.0,
+  "P2_same": true,
+  "order3_on_P2": 0.0,
+  "res5": 0.0,
+  "order4_on_P4": 0.0,
+  "order5_on_P4": 0.0,
+  "min_gap2": 2.0,
+  "min_gap4": 4.0,
+  "ok": true,
+  "res6_after_onebody_fit": 0.0,
+  "order6_change_after_fit": 0.0,
+  "metric_order7": 0.0,
+  "herm_err": [
+   7.105427357601002e-15,
+   8.526512829121202e-14,
+   7.37543359718984e-12
+  ],
+  "order6": {
+   "kinds": {
+    "diagonal": 2,
+    "residue_conserving": 6
+   },
+   "exchange": [],
+   "max_number_changing": 0.0
+  },
+  "order7": {
+   "kinds": {
+    "diagonal": 3,
+    "one_body_residue_change": 6
+   },
+   "exchange": [],
+   "max_number_changing": 178.66666666666669
+  },
+  "order8": {
+   "kinds": {
+    "diagonal": 3,
+    "one_body_residue_change": 22,
+    "residue_conserving": 8,
+    "two_body_residue_change": 20,
+    "two_body_exchange": 2
+   },
+   "exchange": [
+    [
+     [
+      5,
+      -4,
+      -2
+     ],
+     [
+      -42.666666666666664,
+      0.0
+     ]
+    ],
+    [
+     [
+      5,
+      2,
+      4
+     ],
+     [
+      -42.666666666666664,
+      0.0
+     ]
+    ]
+   ],
+   "max_number_changing": 280.00000000000006
+  }
+ },
+ {
+  "name": "5:p=0.1",
+  "jets": {
+   "5": {
+    "p": "0.1"
+   }
+  },
+  "res3": 0.0,
+  "res4": 0.0,
+  "P4_same": true,
+  "order4_removed_min_eig": 4.0,
+  "P2_same": true,
+  "order3_on_P2": 0.0,
+  "res5": 0.0,
+  "order4_on_P4": 0.0,
+  "order5_on_P4": 0.0,
+  "min_gap2": 2.0,
+  "min_gap4": 4.0,
+  "ok": true,
+  "res6_after_onebody_fit": 0.0,
+  "order6_change_after_fit": 0.0,
+  "metric_order7": 0.0,
+  "herm_err": [
+   7.105427357601002e-15,
+   8.526512829121202e-14,
+   7.37543359718984e-12
+  ],
+  "order6": {
+   "kinds": {
+    "diagonal": 2,
+    "residue_conserving": 6
+   },
+   "exchange": [],
+   "max_number_changing": 0.0
+  },
+  "order7": {
+   "kinds": {
+    "diagonal": 3,
+    "one_body_residue_change": 6
+   },
+   "exchange": [],
+   "max_number_changing": 178.66666666666669
+  },
+  "order8": {
+   "kinds": {
+    "diagonal": 3,
+    "one_body_residue_change": 22,
+    "residue_conserving": 8,
+    "two_body_residue_change": 20,
+    "two_body_exchange": 2
+   },
+   "exchange": [
+    [
+     [
+      5,
+      -4,
+      -2
+     ],
+     [
+      -42.666666666666664,
+      0.0
+     ]
+    ],
+    [
+     [
+      5,
+      2,
+      4
+     ],
+     [
+      -42.666666666666664,
+      0.0
+     ]
+    ]
+   ],
+   "max_number_changing": 280.00000000000006
+  }
+ },
+ {
+  "name": "5:p=0.1j",
+  "jets": {
+   "5": {
+    "p": "0.1j"
+   }
+  },
+  "res3": 0.0,
+  "res4": 0.0,
+  "P4_same": true,
+  "order4_removed_min_eig": 4.0,
+  "P2_same": true,
+  "order3_on_P2": 0.0,
+  "res5": 0.0,
+  "order4_on_P4": 0.0,
+  "order5_on_P4": 0.0,
+  "min_gap2": 2.0,
+  "min_gap4": 4.0,
+  "ok": true,
+  "res6_after_onebody_fit": 0.0,
+  "order6_change_after_fit": 0.0,
+  "metric_order7": 0.0,
+  "herm_err": [
+   7.105427357601002e-15,
+   8.526512829121202e-14,
+   7.37543359718984e-12
+  ],
+  "order6": {
+   "kinds": {
+    "diagonal": 2,
+    "residue_conserving": 6
+   },
+   "exchange": [],
+   "max_number_changing": 0.0
+  },
+  "order7": {
+   "kinds": {},
+   "exchange": [],
+   "max_number_changing": 178.66666666666669
+  },
+  "order8": {
+   "kinds": {
+    "diagonal": 3,
+    "one_body_residue_change": 22,
+    "residue_conserving": 8,
+    "two_body_residue_change": 20,
+    "two_body_exchange": 2
+   },
+   "exchange": [
+    [
+     [
+      5,
+      -4,
+      -2
+     ],
+     [
+      -42.666666666666664,
+      0.0
+     ]
+    ],
+    [
+     [
+      5,
+      2,
+      4
+     ],
+     [
+      -42.666666666666664,
+      0.0
+     ]
+    ]
+   ],
+   "max_number_changing": 280.00000000000006
+  }
+ },
+ {
+  "name": "5:a=0.1",
+  "jets": {
+   "5": {
+    "a": "0.1"
+   }
+  },
+  "res3": 0.0,
+  "res4": 0.0,
+  "P4_same": true,
+  "order4_removed_min_eig": 4.0,
+  "P2_same": true,
+  "order3_on_P2": 0.0,
+  "res5": 0.0,
+  "order4_on_P4": 0.0,
+  "order5_on_P4": 0.0,
+  "min_gap2": 2.0,
+  "min_gap4": 4.0,
+  "ok": true,
+  "res6_after_onebody_fit": 6.705747068735946e-14,
+  "order6_change_after_fit": 7.105427357601002e-14,
+  "metric_order7": 0.0,
+  "herm_err": [
+   1.4210854715202004e-14,
+   8.526512829121202e-14,
+   4.945377440890297e-12
+  ],
+  "order6": {
+   "kinds": {
+    "diagonal": 2,
+    "residue_conserving": 6
+   },
+   "exchange": [],
+   "max_number_changing": 2.3145130904987187e-19
+  },
+  "order7": {
+   "kinds": {},
+   "exchange": [],
+   "max_number_changing": 178.9666666666667
+  },
+  "order8": {
+   "kinds": {
+    "diagonal": 3,
+    "one_body_residue_change": 22,
+    "residue_conserving": 8,
+    "two_body_residue_change": 20,
+    "two_body_exchange": 2
+   },
+   "exchange": [
+    [
+     [
+      5,
+      -4,
+      -2
+     ],
+     [
+      -42.666666666666664,
+      0.0
+     ]
+    ],
+    [
+     [
+      5,
+      2,
+      4
+     ],
+     [
+      -42.666666666666664,
+      0.0
+     ]
+    ]
+   ],
+   "max_number_changing": 280.00000000000006
+  }
+ },
+ {
+  "name": "5:a=0.1j",
+  "jets": {
+   "5": {
+    "a": "0.1j"
+   }
+  },
+  "res3": 0.0,
+  "res4": 0.0,
+  "P4_same": true,
+  "order4_removed_min_eig": 4.0,
+  "P2_same": true,
+  "order3_on_P2": 0.0,
+  "res5": 0.0,
+  "order4_on_P4": 0.0,
+  "order5_on_P4": 0.0,
+  "min_gap2": 2.0,
+  "min_gap4": 4.0,
+  "ok": true,
+  "res6_after_onebody_fit": 2.203387032055149e-19,
+  "order6_change_after_fit": 2.203387032055149e-19,
+  "metric_order7": 0.0,
+  "herm_err": [
+   7.105427357601002e-15,
+   8.526512829121202e-14,
+   7.375433598025447e-12
+  ],
+  "order6": {
+   "kinds": {
+    "diagonal": 2,
+    "residue_conserving": 6
+   },
+   "exchange": [],
+   "max_number_changing": 2.203387032055149e-19
+  },
+  "order7": {
+   "kinds": {},
+   "exchange": [],
+   "max_number_changing": 178.6669185321608
+  },
+  "order8": {
+   "kinds": {
+    "diagonal": 3,
+    "one_body_residue_change": 22,
+    "residue_conserving": 8,
+    "two_body_residue_change": 20,
+    "two_body_exchange": 2
+   },
+   "exchange": [
+    [
+     [
+      5,
+      -4,
+      -2
+     ],
+     [
+      -42.666666666666664,
+      0.0
+     ]
+    ],
+    [
+     [
+      5,
+      2,
+      4
+     ],
+     [
+      -42.666666666666664,
+      0.0
+     ]
+    ]
+   ],
+   "max_number_changing": 280.00000000000006
+  }
+ },
+ {
+  "name": "5:b=0.1",
+  "jets": {
+   "5": {
+    "b": "0.1"
+   }
+  },
+  "res3": 0.0,
+  "res4": 0.0,
+  "P4_same": true,
+  "order4_removed_min_eig": 4.0,
+  "P2_same": true,
+  "order3_on_P2": 0.0,
+  "res5": 0.0,
+  "order4_on_P4": 0.0,
+  "order5_on_P4": 0.0,
+  "min_gap2": 2.0,
+  "min_gap4": 4.0,
+  "ok": true,
+  "res6_after_onebody_fit": 7.355227538141662e-14,
+  "order6_change_after_fit": 1.1368683772161603e-13,
+  "metric_order7": 0.0,
+  "herm_err": [
+   1.4210854715202004e-14,
+   8.526512829121202e-14,
+   4.831690603168681e-12
+  ],
+  "order6": {
+   "kinds": {
+    "diagonal": 2,
+    "residue_conserving": 6
+   },
+   "exchange": [],
+   "max_number_changing": 3.2290336388919543e-19
+  },
+  "order7": {
+   "kinds": {},
+   "exchange": [],
+   "max_number_changing": 178.9666666666667
+  },
+  "order8": {
+   "kinds": {
+    "diagonal": 3,
+    "one_body_residue_change": 22,
+    "residue_conserving": 8,
+    "two_body_residue_change": 20,
+    "two_body_exchange": 2
+   },
+   "exchange": [
+    [
+     [
+      5,
+      -4,
+      -2
+     ],
+     [
+      -42.666666666666664,
+      0.0
+     ]
+    ],
+    [
+     [
+      5,
+      2,
+      4
+     ],
+     [
+      -42.666666666666664,
+      0.0
+     ]
+    ]
+   ],
+   "max_number_changing": 280.00000000000006
+  }
+ },
+ {
+  "name": "5:b=0.1j",
+  "jets": {
+   "5": {
+    "b": "0.1j"
+   }
+  },
+  "res3": 0.0,
+  "res4": 0.0,
+  "P4_same": true,
+  "order4_removed_min_eig": 4.0,
+  "P2_same": true,
+  "order3_on_P2": 0.0,
+  "res5": 0.0,
+  "order4_on_P4": 0.0,
+  "order5_on_P4": 0.0,
+  "min_gap2": 2.0,
+  "min_gap4": 4.0,
+  "ok": true,
+  "res6_after_onebody_fit": 2.203387032055149e-19,
+  "order6_change_after_fit": 2.203387032055149e-19,
+  "metric_order7": 0.0,
+  "herm_err": [
+   7.105427357601002e-15,
+   8.526512829121202e-14,
+   7.375433598025447e-12
+  ],
+  "order6": {
+   "kinds": {
+    "diagonal": 2,
+    "residue_conserving": 6
+   },
+   "exchange": [],
+   "max_number_changing": 2.203387032055149e-19
+  },
+  "order7": {
+   "kinds": {},
+   "exchange": [],
+   "max_number_changing": 178.6669185321608
+  },
+  "order8": {
+   "kinds": {
+    "diagonal": 3,
+    "one_body_residue_change": 22,
+    "residue_conserving": 8,
+    "two_body_residue_change": 20,
+    "two_body_exchange": 2
+   },
+   "exchange": [
+    [
+     [
+      5,
+      -4,
+      -2
+     ],
+     [
+      -42.666666666666664,
+      0.0
+     ]
+    ],
+    [
+     [
+      5,
+      2,
+      4
+     ],
+     [
+      -42.666666666666664,
+      0.0
+     ]
+    ]
+   ],
+   "max_number_changing": 280.00000000000006
+  }
+ },
+ {
+  "name": "6:v=0.1",
+  "jets": {
+   "6": {
+    "v": "0.1"
+   }
+  },
+  "res3": 0.0,
+  "res4": 0.0,
+  "P4_same": true,
+  "order4_removed_min_eig": 4.0,
+  "P2_same": true,
+  "order3_on_P2": 0.0,
+  "res5": 0.0,
+  "order4_on_P4": 0.0,
+  "order5_on_P4": 0.0,
+  "min_gap2": 2.0,
+  "min_gap4": 4.0,
+  "ok": true,
+  "res6_after_onebody_fit": 0.0,
+  "order6_change_after_fit": 0.0,
+  "metric_order7": 0.0,
+  "herm_err": [
+   7.105427357601002e-15,
+   8.526512829121202e-14,
+   7.37543359718984e-12
+  ],
+  "order6": {
+   "kinds": {
+    "diagonal": 2,
+    "residue_conserving": 6
+   },
+   "exchange": [],
+   "max_number_changing": 0.0
+  },
+  "order7": {
+   "kinds": {},
+   "exchange": [],
+   "max_number_changing": 178.66666666666669
+  },
+  "order8": {
+   "kinds": {
+    "diagonal": 3,
+    "one_body_residue_change": 22,
+    "residue_conserving": 8,
+    "two_body_residue_change": 20,
+    "two_body_exchange": 2
+   },
+   "exchange": [
+    [
+     [
+      5,
+      -4,
+      -2
+     ],
+     [
+      -42.666666666666664,
+      0.0
+     ]
+    ],
+    [
+     [
+      5,
+      2,
+      4
+     ],
+     [
+      -42.666666666666664,
+      0.0
+     ]
+    ]
+   ],
+   "max_number_changing": 280.00000000000006
+  }
+ },
+ {
+  "name": "6:p=0.1",
+  "jets": {
+   "6": {
+    "p": "0.1"
+   }
+  },
+  "res3": 0.0,
+  "res4": 0.0,
+  "P4_same": true,
+  "order4_removed_min_eig": 4.0,
+  "P2_same": true,
+  "order3_on_P2": 0.0,
+  "res5": 0.0,
+  "order4_on_P4": 0.0,
+  "order5_on_P4": 0.0,
+  "min_gap2": 2.0,
+  "min_gap4": 4.0,
+  "ok": true,
+  "res6_after_onebody_fit": 0.0,
+  "order6_change_after_fit": 0.0,
+  "metric_order7": 0.0,
+  "herm_err": [
+   7.105427357601002e-15,
+   1.1368683772161603e-13,
+   7.389644451905042e-12
+  ],
+  "order6": {
+   "kinds": {
+    "diagonal": 2,
+    "residue_conserving": 6
+   },
+   "exchange": [],
+   "max_number_changing": 0.0
+  },
+  "order7": {
+   "kinds": {},
+   "exchange": [],
+   "max_number_changing": 178.66666666666669
+  },
+  "order8": {
+   "kinds": {
+    "diagonal": 3,
+    "one_body_residue_change": 22,
+    "residue_conserving": 8,
+    "two_body_residue_change": 20,
+    "two_body_exchange": 2
+   },
+   "exchange": [
+    [
+     [
+      5,
+      -4,
+      -2
+     ],
+     [
+      -42.666666666666664,
+      0.0
+     ]
+    ],
+    [
+     [
+      5,
+      2,
+      4
+     ],
+     [
+      -42.666666666666664,
+      0.0
+     ]
+    ]
+   ],
+   "max_number_changing": 280.00000000000006
+  }
+ },
+ {
+  "name": "6:p=0.1j",
+  "jets": {
+   "6": {
+    "p": "0.1j"
+   }
+  },
+  "res3": 0.0,
+  "res4": 0.0,
+  "P4_same": true,
+  "order4_removed_min_eig": 4.0,
+  "P2_same": true,
+  "order3_on_P2": 0.0,
+  "res5": 0.0,
+  "order4_on_P4": 0.0,
+  "order5_on_P4": 0.0,
+  "min_gap2": 2.0,
+  "min_gap4": 4.0,
+  "ok": true,
+  "res6_after_onebody_fit": 0.0,
+  "order6_change_after_fit": 0.0,
+  "metric_order7": 0.0,
+  "herm_err": [
+   7.105427357601002e-15,
+   8.526512829121202e-14,
+   7.375433597242065e-12
+  ],
+  "order6": {
+   "kinds": {
+    "diagonal": 2,
+    "residue_conserving": 6
+   },
+   "exchange": [],
+   "max_number_changing": 0.0
+  },
+  "order7": {
+   "kinds": {},
+   "exchange": [],
+   "max_number_changing": 178.66666666666669
+  },
+  "order8": {
+   "kinds": {
+    "diagonal": 3,
+    "one_body_residue_change": 22,
+    "residue_conserving": 8,
+    "two_body_residue_change": 20,
+    "two_body_exchange": 2
+   },
+   "exchange": [
+    [
+     [
+      5,
+      -4,
+      -2
+     ],
+     [
+      -42.666666666666664,
+      0.0
+     ]
+    ],
+    [
+     [
+      5,
+      2,
+      4
+     ],
+     [
+      -42.666666666666664,
+      0.0
+     ]
+    ]
+   ],
+   "max_number_changing": 280.00000000000006
+  }
+ },
+ {
+  "name": "6:a=0.1",
+  "jets": {
+   "6": {
+    "a": "0.1"
+   }
+  },
+  "res3": 0.0,
+  "res4": 0.0,
+  "P4_same": true,
+  "order4_removed_min_eig": 4.0,
+  "P2_same": true,
+  "order3_on_P2": 0.0,
+  "res5": 0.0,
+  "order4_on_P4": 0.0,
+  "order5_on_P4": 0.0,
+  "min_gap2": 2.0,
+  "min_gap4": 4.0,
+  "ok": true,
+  "res6_after_onebody_fit": 0.0,
+  "order6_change_after_fit": 0.0,
+  "metric_order7": 0.0,
+  "herm_err": [
+   7.105427357601002e-15,
+   8.526512829121202e-14,
+   7.37543359718984e-12
+  ],
+  "order6": {
+   "kinds": {
+    "diagonal": 2,
+    "residue_conserving": 6
+   },
+   "exchange": [],
+   "max_number_changing": 0.0
+  },
+  "order7": {
+   "kinds": {
+    "diagonal": 3,
+    "one_body_residue_change": 6
+   },
+   "exchange": [],
+   "max_number_changing": 178.66666666666669
+  },
+  "order8": {
+   "kinds": {
+    "diagonal": 3,
+    "one_body_residue_change": 22,
+    "residue_conserving": 8,
+    "two_body_residue_change": 20,
+    "two_body_exchange": 2
+   },
+   "exchange": [
+    [
+     [
+      5,
+      -4,
+      -2
+     ],
+     [
+      -42.666666666666664,
+      0.0
+     ]
+    ],
+    [
+     [
+      5,
+      2,
+      4
+     ],
+     [
+      -42.666666666666664,
+      0.0
+     ]
+    ]
+   ],
+   "max_number_changing": 280.00000000000006
+  }
+ },
+ {
+  "name": "6:a=0.1j",
+  "jets": {
+   "6": {
+    "a": "0.1j"
+   }
+  },
+  "res3": 0.0,
+  "res4": 0.0,
+  "P4_same": true,
+  "order4_removed_min_eig": 4.0,
+  "P2_same": true,
+  "order3_on_P2": 0.0,
+  "res5": 0.0,
+  "order4_on_P4": 0.0,
+  "order5_on_P4": 0.0,
+  "min_gap2": 2.0,
+  "min_gap4": 4.0,
+  "ok": true,
+  "res6_after_onebody_fit": 0.0,
+  "order6_change_after_fit": 0.0,
+  "metric_order7": 0.0,
+  "herm_err": [
+   7.105427357601002e-15,
+   8.526512829121202e-14,
+   7.37543359718984e-12
+  ],
+  "order6": {
+   "kinds": {
+    "diagonal": 2,
+    "residue_conserving": 6
+   },
+   "exchange": [],
+   "max_number_changing": 0.0
+  },
+  "order7": {
+   "kinds": {
+    "one_body_residue_change": 6
+   },
+   "exchange": [],
+   "max_number_changing": 178.66666666666669
+  },
+  "order8": {
+   "kinds": {
+    "diagonal": 3,
+    "one_body_residue_change": 22,
+    "residue_conserving": 8,
+    "two_body_residue_change": 20,
+    "two_body_exchange": 2
+   },
+   "exchange": [
+    [
+     [
+      5,
+      -4,
+      -2
+     ],
+     [
+      -42.666666666666664,
+      0.0
+     ]
+    ],
+    [
+     [
+      5,
+      2,
+      4
+     ],
+     [
+      -42.666666666666664,
+      0.0
+     ]
+    ]
+   ],
+   "max_number_changing": 280.00000000000006
+  }
+ },
+ {
+  "name": "6:b=0.1",
+  "jets": {
+   "6": {
+    "b": "0.1"
+   }
+  },
+  "res3": 0.0,
+  "res4": 0.0,
+  "P4_same": true,
+  "order4_removed_min_eig": 4.0,
+  "P2_same": true,
+  "order3_on_P2": 0.0,
+  "res5": 0.0,
+  "order4_on_P4": 0.0,
+  "order5_on_P4": 0.0,
+  "min_gap2": 2.0,
+  "min_gap4": 4.0,
+  "ok": true,
+  "res6_after_onebody_fit": 0.0,
+  "order6_change_after_fit": 0.0,
+  "metric_order7": 0.0,
+  "herm_err": [
+   7.105427357601002e-15,
+   8.526512829121202e-14,
+   7.37543359718984e-12
+  ],
+  "order6": {
+   "kinds": {
+    "diagonal": 2,
+    "residue_conserving": 6
+   },
+   "exchange": [],
+   "max_number_changing": 0.0
+  },
+  "order7": {
+   "kinds": {
+    "diagonal": 3,
+    "one_body_residue_change": 6
+   },
+   "exchange": [],
+   "max_number_changing": 178.66666666666669
+  },
+  "order8": {
+   "kinds": {
+    "diagonal": 3,
+    "one_body_residue_change": 22,
+    "residue_conserving": 8,
+    "two_body_residue_change": 20,
+    "two_body_exchange": 2
+   },
+   "exchange": [
+    [
+     [
+      5,
+      -4,
+      -2
+     ],
+     [
+      -42.666666666666664,
+      0.0
+     ]
+    ],
+    [
+     [
+      5,
+      2,
+      4
+     ],
+     [
+      -42.666666666666664,
+      0.0
+     ]
+    ]
+   ],
+   "max_number_changing": 280.00000000000006
+  }
+ },
+ {
+  "name": "6:b=0.1j",
+  "jets": {
+   "6": {
+    "b": "0.1j"
+   }
+  },
+  "res3": 0.0,
+  "res4": 0.0,
+  "P4_same": true,
+  "order4_removed_min_eig": 4.0,
+  "P2_same": true,
+  "order3_on_P2": 0.0,
+  "res5": 0.0,
+  "order4_on_P4": 0.0,
+  "order5_on_P4": 0.0,
+  "min_gap2": 2.0,
+  "min_gap4": 4.0,
+  "ok": true,
+  "res6_after_onebody_fit": 0.0,
+  "order6_change_after_fit": 0.0,
+  "metric_order7": 0.0,
+  "herm_err": [
+   7.105427357601002e-15,
+   8.526512829121202e-14,
+   7.37543359718984e-12
+  ],
+  "order6": {
+   "kinds": {
+    "diagonal": 2,
+    "residue_conserving": 6
+   },
+   "exchange": [],
+   "max_number_changing": 0.0
+  },
+  "order7": {
+   "kinds": {
+    "one_body_residue_change": 6
+   },
+   "exchange": [],
+   "max_number_changing": 178.66666666666669
+  },
+  "order8": {
+   "kinds": {
+    "diagonal": 3,
+    "one_body_residue_change": 22,
+    "residue_conserving": 8,
+    "two_body_residue_change": 20,
+    "two_body_exchange": 2
+   },
+   "exchange": [
+    [
+     [
+      5,
+      -4,
+      -2
+     ],
+     [
+      -42.666666666666664,
+      0.0
+     ]
+    ],
+    [
+     [
+      5,
+      2,
+      4
+     ],
+     [
+      -42.666666666666664,
+      0.0
+     ]
+    ]
+   ],
+   "max_number_changing": 280.00000000000006
+  }
+ },
+ {
+  "name": "7:v=0.1",
+  "jets": {
+   "7": {
+    "v": "0.1"
+   }
+  },
+  "res3": 0.0,
+  "res4": 0.0,
+  "P4_same": true,
+  "order4_removed_min_eig": 4.0,
+  "P2_same": true,
+  "order3_on_P2": 0.0,
+  "res5": 0.0,
+  "order4_on_P4": 0.0,
+  "order5_on_P4": 0.0,
+  "min_gap2": 2.0,
+  "min_gap4": 4.0,
+  "ok": true,
+  "res6_after_onebody_fit": 0.0,
+  "order6_change_after_fit": 0.0,
+  "metric_order7": 0.0,
+  "herm_err": [
+   7.105427357601002e-15,
+   8.526512829121202e-14,
+   7.37543359718984e-12
+  ],
+  "order6": {
+   "kinds": {
+    "diagonal": 2,
+    "residue_conserving": 6
+   },
+   "exchange": [],
+   "max_number_changing": 0.0
+  },
+  "order7": {
+   "kinds": {},
+   "exchange": [],
+   "max_number_changing": 178.66666666666669
+  },
+  "order8": {
+   "kinds": {
+    "diagonal": 3,
+    "one_body_residue_change": 22,
+    "residue_conserving": 8,
+    "two_body_residue_change": 20,
+    "two_body_exchange": 2
+   },
+   "exchange": [
+    [
+     [
+      5,
+      -4,
+      -2
+     ],
+     [
+      -42.666666666666664,
+      0.0
+     ]
+    ],
+    [
+     [
+      5,
+      2,
+      4
+     ],
+     [
+      -42.666666666666664,
+      0.0
+     ]
+    ]
+   ],
+   "max_number_changing": 280.00000000000006
+  }
+ },
+ {
+  "name": "7:p=0.1",
+  "jets": {
+   "7": {
+    "p": "0.1"
+   }
+  },
+  "res3": 0.0,
+  "res4": 0.0,
+  "P4_same": true,
+  "order4_removed_min_eig": 4.0,
+  "P2_same": true,
+  "order3_on_P2": 0.0,
+  "res5": 0.0,
+  "order4_on_P4": 0.0,
+  "order5_on_P4": 0.0,
+  "min_gap2": 2.0,
+  "min_gap4": 4.0,
+  "ok": true,
+  "res6_after_onebody_fit": 0.0,
+  "order6_change_after_fit": 0.0,
+  "metric_order7": 0.0,
+  "herm_err": [
+   7.105427357601002e-15,
+   8.526512829121202e-14,
+   7.37543359718984e-12
+  ],
+  "order6": {
+   "kinds": {
+    "diagonal": 2,
+    "residue_conserving": 6
+   },
+   "exchange": [],
+   "max_number_changing": 0.0
+  },
+  "order7": {
+   "kinds": {},
+   "exchange": [],
+   "max_number_changing": 178.66666666666669
+  },
+  "order8": {
+   "kinds": {
+    "diagonal": 3,
+    "one_body_residue_change": 22,
+    "residue_conserving": 8,
+    "two_body_residue_change": 20,
+    "two_body_exchange": 2
+   },
+   "exchange": [
+    [
+     [
+      5,
+      -4,
+      -2
+     ],
+     [
+      -42.666666666666664,
+      0.0
+     ]
+    ],
+    [
+     [
+      5,
+      2,
+      4
+     ],
+     [
+      -42.666666666666664,
+      0.0
+     ]
+    ]
+   ],
+   "max_number_changing": 280.00000000000006
+  }
+ },
+ {
+  "name": "7:p=0.1j",
+  "jets": {
+   "7": {
+    "p": "0.1j"
+   }
+  },
+  "res3": 0.0,
+  "res4": 0.0,
+  "P4_same": true,
+  "order4_removed_min_eig": 4.0,
+  "P2_same": true,
+  "order3_on_P2": 0.0,
+  "res5": 0.0,
+  "order4_on_P4": 0.0,
+  "order5_on_P4": 0.0,
+  "min_gap2": 2.0,
+  "min_gap4": 4.0,
+  "ok": true,
+  "res6_after_onebody_fit": 0.0,
+  "order6_change_after_fit": 0.0,
+  "metric_order7": 0.0,
+  "herm_err": [
+   7.105427357601002e-15,
+   8.526512829121202e-14,
+   7.37543359718984e-12
+  ],
+  "order6": {
+   "kinds": {
+    "diagonal": 2,
+    "residue_conserving": 6
+   },
+   "exchange": [],
+   "max_number_changing": 0.0
+  },
+  "order7": {
+   "kinds": {},
+   "exchange": [],
+   "max_number_changing": 178.66666666666669
+  },
+  "order8": {
+   "kinds": {
+    "diagonal": 3,
+    "one_body_residue_change": 22,
+    "residue_conserving": 8,
+    "two_body_residue_change": 20,
+    "two_body_exchange": 2
+   },
+   "exchange": [
+    [
+     [
+      5,
+      -4,
+      -2
+     ],
+     [
+      -42.666666666666664,
+      0.0
+     ]
+    ],
+    [
+     [
+      5,
+      2,
+      4
+     ],
+     [
+      -42.666666666666664,
+      0.0
+     ]
+    ]
+   ],
+   "max_number_changing": 280.00000000000006
+  }
+ },
+ {
+  "name": "7:a=0.1",
+  "jets": {
+   "7": {
+    "a": "0.1"
+   }
+  },
+  "res3": 0.0,
+  "res4": 0.0,
+  "P4_same": true,
+  "order4_removed_min_eig": 4.0,
+  "P2_same": true,
+  "order3_on_P2": 0.0,
+  "res5": 0.0,
+  "order4_on_P4": 0.0,
+  "order5_on_P4": 0.0,
+  "min_gap2": 2.0,
+  "min_gap4": 4.0,
+  "ok": true,
+  "res6_after_onebody_fit": 0.0,
+  "order6_change_after_fit": 0.0,
+  "metric_order7": 0.0,
+  "herm_err": [
+   7.105427357601002e-15,
+   8.526512829121202e-14,
+   7.37543359718984e-12
+  ],
+  "order6": {
+   "kinds": {
+    "diagonal": 2,
+    "residue_conserving": 6
+   },
+   "exchange": [],
+   "max_number_changing": 0.0
+  },
+  "order7": {
+   "kinds": {},
+   "exchange": [],
+   "max_number_changing": 178.66666666666669
+  },
+  "order8": {
+   "kinds": {
+    "diagonal": 3,
+    "one_body_residue_change": 22,
+    "residue_conserving": 8,
+    "two_body_residue_change": 20,
+    "two_body_exchange": 2
+   },
+   "exchange": [
+    [
+     [
+      5,
+      -4,
+      -2
+     ],
+     [
+      -42.666666666666664,
+      0.0
+     ]
+    ],
+    [
+     [
+      5,
+      2,
+      4
+     ],
+     [
+      -42.666666666666664,
+      0.0
+     ]
+    ]
+   ],
+   "max_number_changing": 280.00000000000006
+  }
+ },
+ {
+  "name": "7:a=0.1j",
+  "jets": {
+   "7": {
+    "a": "0.1j"
+   }
+  },
+  "res3": 0.0,
+  "res4": 0.0,
+  "P4_same": true,
+  "order4_removed_min_eig": 4.0,
+  "P2_same": true,
+  "order3_on_P2": 0.0,
+  "res5": 0.0,
+  "order4_on_P4": 0.0,
+  "order5_on_P4": 0.0,
+  "min_gap2": 2.0,
+  "min_gap4": 4.0,
+  "ok": true,
+  "res6_after_onebody_fit": 0.0,
+  "order6_change_after_fit": 0.0,
+  "metric_order7": 0.0,
+  "herm_err": [
+   7.105427357601002e-15,
+   8.526512829121202e-14,
+   7.37543359718984e-12
+  ],
+  "order6": {
+   "kinds": {
+    "diagonal": 2,
+    "residue_conserving": 6
+   },
+   "exchange": [],
+   "max_number_changing": 0.0
+  },
+  "order7": {
+   "kinds": {},
+   "exchange": [],
+   "max_number_changing": 178.66666666666669
+  },
+  "order8": {
+   "kinds": {
+    "diagonal": 3,
+    "one_body_residue_change": 22,
+    "residue_conserving": 8,
+    "two_body_residue_change": 20,
+    "two_body_exchange": 2
+   },
+   "exchange": [
+    [
+     [
+      5,
+      -4,
+      -2
+     ],
+     [
+      -42.666666666666664,
+      0.0
+     ]
+    ],
+    [
+     [
+      5,
+      2,
+      4
+     ],
+     [
+      -42.666666666666664,
+      0.0
+     ]
+    ]
+   ],
+   "max_number_changing": 280.00000000000006
+  }
+ },
+ {
+  "name": "7:b=0.1",
+  "jets": {
+   "7": {
+    "b": "0.1"
+   }
+  },
+  "res3": 0.0,
+  "res4": 0.0,
+  "P4_same": true,
+  "order4_removed_min_eig": 4.0,
+  "P2_same": true,
+  "order3_on_P2": 0.0,
+  "res5": 0.0,
+  "order4_on_P4": 0.0,
+  "order5_on_P4": 0.0,
+  "min_gap2": 2.0,
+  "min_gap4": 4.0,
+  "ok": true,
+  "res6_after_onebody_fit": 0.0,
+  "order6_change_after_fit": 0.0,
+  "metric_order7": 0.0,
+  "herm_err": [
+   7.105427357601002e-15,
+   8.526512829121202e-14,
+   7.37543359718984e-12
+  ],
+  "order6": {
+   "kinds": {
+    "diagonal": 2,
+    "residue_conserving": 6
+   },
+   "exchange": [],
+   "max_number_changing": 0.0
+  },
+  "order7": {
+   "kinds": {},
+   "exchange": [],
+   "max_number_changing": 178.66666666666669
+  },
+  "order8": {
+   "kinds": {
+    "diagonal": 3,
+    "one_body_residue_change": 22,
+    "residue_conserving": 8,
+    "two_body_residue_change": 20,
+    "two_body_exchange": 2
+   },
+   "exchange": [
+    [
+     [
+      5,
+      -4,
+      -2
+     ],
+     [
+      -42.666666666666664,
+      0.0
+     ]
+    ],
+    [
+     [
+      5,
+      2,
+      4
+     ],
+     [
+      -42.666666666666664,
+      0.0
+     ]
+    ]
+   ],
+   "max_number_changing": 280.00000000000006
+  }
+ },
+ {
+  "name": "7:b=0.1j",
+  "jets": {
+   "7": {
+    "b": "0.1j"
+   }
+  },
+  "res3": 0.0,
+  "res4": 0.0,
+  "P4_same": true,
+  "order4_removed_min_eig": 4.0,
+  "P2_same": true,
+  "order3_on_P2": 0.0,
+  "res5": 0.0,
+  "order4_on_P4": 0.0,
+  "order5_on_P4": 0.0,
+  "min_gap2": 2.0,
+  "min_gap4": 4.0,
+  "ok": true,
+  "res6_after_onebody_fit": 0.0,
+  "order6_change_after_fit": 0.0,
+  "metric_order7": 0.0,
+  "herm_err": [
+   7.105427357601002e-15,
+   8.526512829121202e-14,
+   7.37543359718984e-12
+  ],
+  "order6": {
+   "kinds": {
+    "diagonal": 2,
+    "residue_conserving": 6
+   },
+   "exchange": [],
+   "max_number_changing": 0.0
+  },
+  "order7": {
+   "kinds": {},
+   "exchange": [],
+   "max_number_changing": 178.66666666666669
+  },
+  "order8": {
+   "kinds": {
+    "diagonal": 3,
+    "one_body_residue_change": 22,
+    "residue_conserving": 8,
+    "two_body_residue_change": 20,
+    "two_body_exchange": 2
+   },
+   "exchange": [
+    [
+     [
+      5,
+      -4,
+      -2
+     ],
+     [
+      -42.666666666666664,
+      0.0
+     ]
+    ],
+    [
+     [
+      5,
+      2,
+      4
+     ],
+     [
+      -42.666666666666664,
+      0.0
+     ]
+    ]
+   ],
+   "max_number_changing": 280.00000000000006
+  }
+ },
+ {
+  "name": "6:u=0.1 (one-body)",
+  "jets": {
+   "6": {
+    "u": "0.1"
+   }
+  },
+  "res3": 0.0,
+  "res4": 0.0,
+  "P4_same": true,
+  "order4_removed_min_eig": 4.0,
+  "P2_same": true,
+  "order3_on_P2": 0.0,
+  "res5": 0.0,
+  "order4_on_P4": 0.0,
+  "order5_on_P4": 0.0,
+  "min_gap2": 2.0,
+  "min_gap4": 4.0,
+  "ok": true,
+  "res6_after_onebody_fit": 2.0386470289679437e-14,
+  "order6_change_after_fit": 0.0,
+  "metric_order7": 0.0,
+  "herm_err": [
+   7.105427357601002e-15,
+   8.526512829121202e-14,
+   7.37543359718984e-12
+  ],
+  "order6": {
+   "kinds": {
+    "diagonal": 2,
+    "residue_conserving": 6
+   },
+   "exchange": [],
+   "max_number_changing": 0.0
+  },
+  "order7": {
+   "kinds": {},
+   "exchange": [],
+   "max_number_changing": 178.66666666666669
+  },
+  "order8": {
+   "kinds": {
+    "diagonal": 3,
+    "one_body_residue_change": 22,
+    "residue_conserving": 8,
+    "two_body_residue_change": 20,
+    "two_body_exchange": 2
+   },
+   "exchange": [
+    [
+     [
+      5,
+      -4,
+      -2
+     ],
+     [
+      -42.666666666666664,
+      0.0
+     ]
+    ],
+    [
+     [
+      5,
+      2,
+      4
+     ],
+     [
+      -42.666666666666664,
+      0.0
+     ]
+    ]
+   ],
+   "max_number_changing": 280.00000000000006
+  }
+ },
+ {
+  "name": "6:t=0.1 (one-body)",
+  "jets": {
+   "6": {
+    "t": "0.1"
+   }
+  },
+  "res3": 0.0,
+  "res4": 0.0,
+  "P4_same": true,
+  "order4_removed_min_eig": 4.0,
+  "P2_same": true,
+  "order3_on_P2": 0.0,
+  "res5": 0.0,
+  "order4_on_P4": 0.0,
+  "order5_on_P4": 0.0,
+  "min_gap2": 2.0,
+  "min_gap4": 4.0,
+  "ok": true,
+  "res6_after_onebody_fit": 2.7755575615628914e-17,
+  "order6_change_after_fit": 1.0906156448609471e-18,
+  "metric_order7": 0.0,
+  "herm_err": [
+   7.105427357601002e-15,
+   8.526512829121202e-14,
+   7.37543359718984e-12
+  ],
+  "order6": {
+   "kinds": {
+    "diagonal": 2,
+    "residue_conserving": 6
+   },
+   "exchange": [],
+   "max_number_changing": 1.0906156448609471e-18
+  },
+  "order7": {
+   "kinds": {},
+   "exchange": [],
+   "max_number_changing": 178.66666666666669
+  },
+  "order8": {
+   "kinds": {
+    "diagonal": 3,
+    "one_body_residue_change": 22,
+    "residue_conserving": 8,
+    "two_body_residue_change": 20,
+    "two_body_exchange": 2
+   },
+   "exchange": [
+    [
+     [
+      5,
+      -4,
+      -2
+     ],
+     [
+      -42.666666666666664,
+      0.0
+     ]
+    ],
+    [
+     [
+      5,
+      2,
+      4
+     ],
+     [
+      -42.666666666666664,
+      0.0
+     ]
+    ]
+   ],
+   "max_number_changing": 280.00000000000006
+  }
+ },
+ {
+  "name": "6:t=0.1j (one-body)",
+  "jets": {
+   "6": {
+    "t": "0.1j"
+   }
+  },
+  "res3": 0.0,
+  "res4": 0.0,
+  "P4_same": true,
+  "order4_removed_min_eig": 4.0,
+  "P2_same": true,
+  "order3_on_P2": 0.0,
+  "res5": 0.0,
+  "order4_on_P4": 0.0,
+  "order5_on_P4": 0.0,
+  "min_gap2": 2.0,
+  "min_gap4": 4.0,
+  "ok": true,
+  "res6_after_onebody_fit": 2.203387032055149e-19,
+  "order6_change_after_fit": 2.203387032055149e-19,
+  "metric_order7": 0.0,
+  "herm_err": [
+   7.105427357601002e-15,
+   8.526512829121202e-14,
+   7.37543359718984e-12
+  ],
+  "order6": {
+   "kinds": {
+    "diagonal": 2,
+    "residue_conserving": 6
+   },
+   "exchange": [],
+   "max_number_changing": 2.203387032055149e-19
+  },
+  "order7": {
+   "kinds": {},
+   "exchange": [],
+   "max_number_changing": 178.66666666666669
+  },
+  "order8": {
+   "kinds": {
+    "diagonal": 3,
+    "one_body_residue_change": 22,
+    "residue_conserving": 8,
+    "two_body_residue_change": 20,
+    "two_body_exchange": 2
+   },
+   "exchange": [
+    [
+     [
+      5,
+      -4,
+      -2
+     ],
+     [
+      -42.666666666666664,
+      0.0
+     ]
+    ],
+    [
+     [
+      5,
+      2,
+      4
+     ],
+     [
+      -42.666666666666664,
+      0.0
+     ]
+    ]
+   ],
+   "max_number_changing": 280.00000000000006
+  }
+ },
+ {
+  "name": "6:f=0.1 (one-body)",
+  "jets": {
+   "6": {
+    "f": "0.1"
+   }
+  },
+  "res3": 0.0,
+  "res4": 0.0,
+  "P4_same": true,
+  "order4_removed_min_eig": 4.0,
+  "P2_same": true,
+  "order3_on_P2": 0.0,
+  "res5": 0.0,
+  "order4_on_P4": 0.0,
+  "order5_on_P4": 0.0,
+  "min_gap2": 2.0,
+  "min_gap4": 4.0,
+  "ok": true,
+  "res6_after_onebody_fit": 0.0,
+  "order6_change_after_fit": 0.0,
+  "metric_order7": 0.0,
+  "herm_err": [
+   7.105427357601002e-15,
+   8.526512829121202e-14,
+   7.37543359718984e-12
+  ],
+  "order6": {
+   "kinds": {
+    "diagonal": 2,
+    "residue_conserving": 6
+   },
+   "exchange": [],
+   "max_number_changing": 0.0
+  },
+  "order7": {
+   "kinds": {},
+   "exchange": [],
+   "max_number_changing": 178.66666666666669
+  },
+  "order8": {
+   "kinds": {
+    "diagonal": 3,
+    "one_body_residue_change": 22,
+    "residue_conserving": 8,
+    "two_body_residue_change": 20,
+    "two_body_exchange": 2
+   },
+   "exchange": [
+    [
+     [
+      5,
+      -4,
+      -2
+     ],
+     [
+      -42.666666666666664,
+      0.0
+     ]
+    ],
+    [
+     [
+      5,
+      2,
+      4
+     ],
+     [
+      -42.666666666666664,
+      0.0
+     ]
+    ]
+   ],
+   "max_number_changing": 280.00000000000006
+  }
+ },
+ {
+  "name": "6:f=0.1j (one-body)",
+  "jets": {
+   "6": {
+    "f": "0.1j"
+   }
+  },
+  "res3": 0.0,
+  "res4": 0.0,
+  "P4_same": true,
+  "order4_removed_min_eig": 4.0,
+  "P2_same": true,
+  "order3_on_P2": 0.0,
+  "res5": 0.0,
+  "order4_on_P4": 0.0,
+  "order5_on_P4": 0.0,
+  "min_gap2": 2.0,
+  "min_gap4": 4.0,
+  "ok": true,
+  "res6_after_onebody_fit": 0.0,
+  "order6_change_after_fit": 0.0,
+  "metric_order7": 0.0,
+  "herm_err": [
+   7.105427357601002e-15,
+   8.526512829121202e-14,
+   7.37543359718984e-12
+  ],
+  "order6": {
+   "kinds": {
+    "diagonal": 2,
+    "residue_conserving": 6
+   },
+   "exchange": [],
+   "max_number_changing": 0.0
+  },
+  "order7": {
+   "kinds": {},
+   "exchange": [],
+   "max_number_changing": 178.66666666666669
+  },
+  "order8": {
+   "kinds": {
+    "diagonal": 3,
+    "one_body_residue_change": 22,
+    "residue_conserving": 8,
+    "two_body_residue_change": 20,
+    "two_body_exchange": 2
+   },
+   "exchange": [
+    [
+     [
+      5,
+      -4,
+      -2
+     ],
+     [
+      -42.666666666666664,
+      0.0
+     ]
+    ],
+    [
+     [
+      5,
+      2,
+      4
+     ],
+     [
+      -42.666666666666664,
+      0.0
+     ]
+    ]
+   ],
+   "max_number_changing": 280.00000000000006
+  }
+ },
+ {
+  "name": "7:u=0.1 (one-body)",
+  "jets": {
+   "7": {
+    "u": "0.1"
+   }
+  },
+  "res3": 0.0,
+  "res4": 0.0,
+  "P4_same": true,
+  "order4_removed_min_eig": 4.0,
+  "P2_same": true,
+  "order3_on_P2": 0.0,
+  "res5": 0.0,
+  "order4_on_P4": 0.0,
+  "order5_on_P4": 0.0,
+  "min_gap2": 2.0,
+  "min_gap4": 4.0,
+  "ok": true,
+  "res6_after_onebody_fit": 0.0,
+  "order6_change_after_fit": 0.0,
+  "metric_order7": 0.0,
+  "herm_err": [
+   7.105427357601002e-15,
+   8.526512829121202e-14,
+   7.37543359718984e-12
+  ],
+  "order6": {
+   "kinds": {
+    "diagonal": 2,
+    "residue_conserving": 6
+   },
+   "exchange": [],
+   "max_number_changing": 0.0
+  },
+  "order7": {
+   "kinds": {
+    "diagonal": 3
+   },
+   "exchange": [],
+   "max_number_changing": 178.66666666666669
+  },
+  "order8": {
+   "kinds": {
+    "diagonal": 3,
+    "one_body_residue_change": 22,
+    "residue_conserving": 8,
+    "two_body_residue_change": 20,
+    "two_body_exchange": 2
+   },
+   "exchange": [
+    [
+     [
+      5,
+      -4,
+      -2
+     ],
+     [
+      -42.666666666666664,
+      0.0
+     ]
+    ],
+    [
+     [
+      5,
+      2,
+      4
+     ],
+     [
+      -42.666666666666664,
+      0.0
+     ]
+    ]
+   ],
+   "max_number_changing": 280.00000000000006
+  }
+ },
+ {
+  "name": "7:t=0.1 (one-body)",
+  "jets": {
+   "7": {
+    "t": "0.1"
+   }
+  },
+  "res3": 0.0,
+  "res4": 0.0,
+  "P4_same": true,
+  "order4_removed_min_eig": 4.0,
+  "P2_same": true,
+  "order3_on_P2": 0.0,
+  "res5": 0.0,
+  "order4_on_P4": 0.0,
+  "order5_on_P4": 0.0,
+  "min_gap2": 2.0,
+  "min_gap4": 4.0,
+  "ok": true,
+  "res6_after_onebody_fit": 0.0,
+  "order6_change_after_fit": 0.0,
+  "metric_order7": 0.0,
+  "herm_err": [
+   7.105427357601002e-15,
+   8.526512829121202e-14,
+   7.37543359718984e-12
+  ],
+  "order6": {
+   "kinds": {
+    "diagonal": 2,
+    "residue_conserving": 6
+   },
+   "exchange": [],
+   "max_number_changing": 0.0
+  },
+  "order7": {
+   "kinds": {
+    "one_body_residue_change": 6
+   },
+   "exchange": [],
+   "max_number_changing": 178.66666666666669
+  },
+  "order8": {
+   "kinds": {
+    "diagonal": 3,
+    "one_body_residue_change": 22,
+    "residue_conserving": 8,
+    "two_body_residue_change": 20,
+    "two_body_exchange": 2
+   },
+   "exchange": [
+    [
+     [
+      5,
+      -4,
+      -2
+     ],
+     [
+      -42.666666666666664,
+      0.0
+     ]
+    ],
+    [
+     [
+      5,
+      2,
+      4
+     ],
+     [
+      -42.666666666666664,
+      0.0
+     ]
+    ]
+   ],
+   "max_number_changing": 280.00000000000006
+  }
+ },
+ {
+  "name": "7:t=0.1j (one-body)",
+  "jets": {
+   "7": {
+    "t": "0.1j"
+   }
+  },
+  "res3": 0.0,
+  "res4": 0.0,
+  "P4_same": true,
+  "order4_removed_min_eig": 4.0,
+  "P2_same": true,
+  "order3_on_P2": 0.0,
+  "res5": 0.0,
+  "order4_on_P4": 0.0,
+  "order5_on_P4": 0.0,
+  "min_gap2": 2.0,
+  "min_gap4": 4.0,
+  "ok": true,
+  "res6_after_onebody_fit": 0.0,
+  "order6_change_after_fit": 0.0,
+  "metric_order7": 0.0,
+  "herm_err": [
+   7.105427357601002e-15,
+   8.526512829121202e-14,
+   7.37543359718984e-12
+  ],
+  "order6": {
+   "kinds": {
+    "diagonal": 2,
+    "residue_conserving": 6
+   },
+   "exchange": [],
+   "max_number_changing": 0.0
+  },
+  "order7": {
+   "kinds": {
+    "one_body_residue_change": 6
+   },
+   "exchange": [],
+   "max_number_changing": 178.66666666666669
+  },
+  "order8": {
+   "kinds": {
+    "diagonal": 3,
+    "one_body_residue_change": 22,
+    "residue_conserving": 8,
+    "two_body_residue_change": 20,
+    "two_body_exchange": 2
+   },
+   "exchange": [
+    [
+     [
+      5,
+      -4,
+      -2
+     ],
+     [
+      -42.666666666666664,
+      0.0
+     ]
+    ],
+    [
+     [
+      5,
+      2,
+      4
+     ],
+     [
+      -42.666666666666664,
+      0.0
+     ]
+    ]
+   ],
+   "max_number_changing": 280.00000000000006
+  }
+ },
+ {
+  "name": "7:f=0.1 (one-body)",
+  "jets": {
+   "7": {
+    "f": "0.1"
+   }
+  },
+  "res3": 0.0,
+  "res4": 0.0,
+  "P4_same": true,
+  "order4_removed_min_eig": 4.0,
+  "P2_same": true,
+  "order3_on_P2": 0.0,
+  "res5": 0.0,
+  "order4_on_P4": 0.0,
+  "order5_on_P4": 0.0,
+  "min_gap2": 2.0,
+  "min_gap4": 4.0,
+  "ok": true,
+  "res6_after_onebody_fit": 0.0,
+  "order6_change_after_fit": 0.0,
+  "metric_order7": 0.0,
+  "herm_err": [
+   7.105427357601002e-15,
+   8.526512829121202e-14,
+   4.945377440890297e-12
+  ],
+  "order6": {
+   "kinds": {
+    "diagonal": 2,
+    "residue_conserving": 6
+   },
+   "exchange": [],
+   "max_number_changing": 0.0
+  },
+  "order7": {
+   "kinds": {},
+   "exchange": [],
+   "max_number_changing": 178.76666666666668
+  },
+  "order8": {
+   "kinds": {
+    "diagonal": 3,
+    "one_body_residue_change": 22,
+    "residue_conserving": 8,
+    "two_body_residue_change": 20,
+    "two_body_exchange": 2
+   },
+   "exchange": [
+    [
+     [
+      5,
+      -4,
+      -2
+     ],
+     [
+      -42.666666666666664,
+      0.0
+     ]
+    ],
+    [
+     [
+      5,
+      2,
+      4
+     ],
+     [
+      -42.666666666666664,
+      0.0
+     ]
+    ]
+   ],
+   "max_number_changing": 280.00000000000006
+  }
+ },
+ {
+  "name": "7:f=0.1j (one-body)",
+  "jets": {
+   "7": {
+    "f": "0.1j"
+   }
+  },
+  "res3": 0.0,
+  "res4": 0.0,
+  "P4_same": true,
+  "order4_removed_min_eig": 4.0,
+  "P2_same": true,
+  "order3_on_P2": 0.0,
+  "res5": 0.0,
+  "order4_on_P4": 0.0,
+  "order5_on_P4": 0.0,
+  "min_gap2": 2.0,
+  "min_gap4": 4.0,
+  "ok": true,
+  "res6_after_onebody_fit": 0.0,
+  "order6_change_after_fit": 0.0,
+  "metric_order7": 0.0,
+  "herm_err": [
+   7.105427357601002e-15,
+   8.526512829121202e-14,
+   7.37543359718984e-12
+  ],
+  "order6": {
+   "kinds": {
+    "diagonal": 2,
+    "residue_conserving": 6
+   },
+   "exchange": [],
+   "max_number_changing": 0.0
+  },
+  "order7": {
+   "kinds": {},
+   "exchange": [],
+   "max_number_changing": 178.6666946517391
+  },
+  "order8": {
+   "kinds": {
+    "diagonal": 3,
+    "one_body_residue_change": 22,
+    "residue_conserving": 8,
+    "two_body_residue_change": 20,
+    "two_body_exchange": 2
+   },
+   "exchange": [
+    [
+     [
+      5,
+      -4,
+      -2
+     ],
+     [
+      -42.666666666666664,
+      0.0
+     ]
+    ],
+    [
+     [
+      5,
+      2,
+      4
+     ],
+     [
+      -42.666666666666664,
+      0.0
+     ]
+    ]
+   ],
+   "max_number_changing": 280.00000000000006
+  }
+ },
+ {
+  "name": "random0",
+  "jets": {
+   "3": {
+    "v": "0.034558419206478605",
+    "p": "(0.08216181435011584+0.03304370761833871j)",
+    "a": "(-0.1303157231604361+0.09053558666731178j)",
+    "b": "(0.04463745723640113-0.053695323536028516j)"
+   },
+   "4": {
+    "v": "0.05811181041963531",
+    "p": "(0.03645723961860758+0.0294132496655526j)",
+    "a": "(0.002842224131579679+0.0546712986612447j)",
+    "b": "(-0.0736454087001667-0.016290994799305278j)"
+   },
+   "5": {
+    "v": "-0.04821193126799783",
+    "p": "(0.05988462126346276+0.003972210748165899j)",
+    "a": "(-0.029245675096508862-0.07819084623568422j)",
+    "b": "(-0.02571922406188707+0.0008142180518343508j)"
+   },
+   "6": {
+    "v": "-0.027560290529937043",
+    "p": "(0.12940638143982072+0.10067243153057943j)",
+    "a": "(-0.2711162478965969-0.18890132459676728j)",
+    "b": "(-0.017477209205516195-0.04221904115763536j)",
+    "u": "0.02136429974986111",
+    "f": "(0.02173219310225636+0.21178387550510483j)"
+   },
+   "7": {
+    "v": "-0.11120207626922814",
+    "p": "(-0.03776050071269981+0.20427716074923305j)",
+    "a": "(0.0646702996201847+0.06630633723762618j)",
+    "b": "(-0.051400637168746294-0.1648075170855653j)",
+    "u": "0.016746474422274112",
+    "f": "(0.010901408782154754-0.12273520542445743j)"
+   }
+  },
+  "res3": 0.0,
+  "res4": 1.1293811292261268e-14,
+  "P4_same": true,
+  "order4_removed_min_eig": 3.9999999999999947,
+  "P2_same": true,
+  "order3_on_P2": 0.0,
+  "res5": 2.831204766268183e-15,
+  "order4_on_P4": 2.1316282072803006e-14,
+  "order5_on_P4": 3.3862939755552233e-15,
+  "min_gap2": 2.0,
+  "min_gap4": 3.9999999999999947,
+  "ok": true,
+  "res6_after_onebody_fit": 0.4723072551869534,
+  "order6_change_after_fit": 0.4723072551869534,
+  "metric_order7": 0.0,
+  "herm_err": [
+   6.217248937900877e-15,
+   1.2789846342270575e-13,
+   1.2079226507921703e-12
+  ],
+  "order6": {
+   "kinds": {
+    "diagonal": 3,
+    "residue_conserving": 6
+   },
+   "exchange": [],
+   "max_number_changing": 0.4723072551869534
+  },
+  "order7": {
+   "kinds": {
+    "diagonal": 3,
+    "one_body_residue_change": 14,
+    "residue_conserving": 6
+   },
+   "exchange": [],
+   "max_number_changing": 182.11976949885118
+  },
+  "order8": {
+   "kinds": {
+    "diagonal": 3,
+    "one_body_residue_change": 22,
+    "residue_conserving": 8,
+    "two_body_residue_change": 20,
+    "two_body_exchange": 2
+   },
+   "exchange": [
+    [
+     [
+      5,
+      -4,
+      -2
+     ],
+     [
+      -42.666666666666444,
+      -1.2432997815760172e-16
+     ]
+    ],
+    [
+     [
+      5,
+      2,
+      4
+     ],
+     [
+      -42.666666666666444,
+      1.2547020238305764e-16
+     ]
+    ]
+   ],
+   "max_number_changing": 279.9999999999997
+  }
+ },
+ {
+  "name": "random1",
+  "jets": {
+   "3": {
+    "v": "-0.06832266617805623",
+    "p": "(-0.007204367972722743-0.09447516230607775j)",
+    "a": "(-0.009826996785221727+0.009548302746945434j)",
+    "b": "(0.0035586237055485713-0.05062916583143148j)"
+   },
+   "4": {
+    "v": "0.05937480717858228",
+    "p": "(0.08911669542823285+0.032084830456656374j)",
+    "a": "(-0.0818230227390307+0.07316522837854408j)",
+    "b": "(-0.050144001846705234+0.08791606182879853j)"
+   },
+   "5": {
+    "v": "-0.10717874168774442",
+    "p": "(0.09144672031287812-0.002006345461548042j)",
+    "a": "(-0.12487488903344156-0.031389947196684774j)",
+    "b": "(0.005410227877154389+0.027279133916445375j)"
+   },
+   "6": {
+    "v": "-0.09821881249409778",
+    "p": "(-0.11073730471651931+0.019958453284708084j)",
+    "a": "(-0.04667496168798021+0.023550561173022524j)",
+    "b": "(0.07595195224783792-0.16487873663509486j)",
+    "u": "0.02543881165176173",
+    "f": "(0.12246469675357324-0.029752684437047323j)"
+   },
+   "7": {
+    "v": "-0.081081458323757",
+    "p": "(0.07522438271795928+0.025344651620814146j)",
+    "a": "(0.08958830707775604-0.034521571005127975j)",
+    "b": "(-0.14818182737222113-0.0110010764711251j)",
+    "u": "-0.04458281530112322",
+    "f": "(0.07753238220475742+0.01936328483771538j)"
+   }
+  },
+  "res3": 0.0,
+  "res4": 1.1768601434078984e-14,
+  "P4_same": true,
+  "order4_removed_min_eig": 4.000000000000006,
+  "P2_same": true,
+  "order3_on_P2": 0.0,
+  "res5": 2.7721228522851696e-15,
+  "order4_on_P4": 2.842170943040401e-14,
+  "order5_on_P4": 2.744367627994267e-15,
+  "min_gap2": 2.0,
+  "min_gap4": 4.000000000000006,
+  "ok": true,
+  "res6_after_onebody_fit": 0.505330426324687,
+  "order6_change_after_fit": 0.505330426324687,
+  "metric_order7": 0.0,
+  "herm_err": [
+   2.3092643082211237e-14,
+   1.4210872062426177e-13,
+   1.4523493525725972e-11
+  ],
+  "order6": {
+   "kinds": {
+    "diagonal": 3,
+    "residue_conserving": 6
+   },
+   "exchange": [],
+   "max_number_changing": 0.5053304263246869
+  },
+  "order7": {
+   "kinds": {
+    "diagonal": 3,
+    "one_body_residue_change": 14,
+    "residue_conserving": 6
+   },
+   "exchange": [],
+   "max_number_changing": 179.85038870748755
+  },
+  "order8": {
+   "kinds": {
+    "diagonal": 3,
+    "one_body_residue_change": 22,
+    "residue_conserving": 8,
+    "two_body_residue_change": 20,
+    "two_body_exchange": 2
+   },
+   "exchange": [
+    [
+     [
+      5,
+      -4,
+      -2
+     ],
+     [
+      -42.66666666666661,
+      -9.010564006077908e-17
+     ]
+    ],
+    [
+     [
+      5,
+      2,
+      4
+     ],
+     [
+      -42.66666666666661,
+      7.989726058494748e-17
+     ]
+    ]
+   ],
+   "max_number_changing": 279.9999999999999
+  }
+ },
+ {
+  "name": "random2",
+  "jets": {
+   "3": {
+    "v": "-0.16308492324351012",
+    "p": "(-0.11951630801031998+0.08837890365872553j)",
+    "a": "(0.06797650174178466-0.06402433659084887j)",
+    "b": "(-0.00010487965672806811+0.04455735537761862j)"
+   },
+   "4": {
+    "v": "0.046840433584727795",
+    "p": "(0.08762421961143502+0.0256485627221562j)",
+    "a": "(-0.009482833896849818-0.025884806478784557j)",
+    "b": "(0.10557428005332513-0.22508542750785376j)"
+   },
+   "5": {
+    "v": "-0.013865532509133733",
+    "p": "(0.003300010398406011-0.14253489608701878j)",
+    "a": "(0.033281361313804665-0.0651281012443394j)",
+    "b": "(0.08624447963157468-0.01255920840343272j)"
+   },
+   "6": {
+    "v": "0.06691532407894528",
+    "p": "(0.12188436051712233+0.03829295827134724j)",
+    "a": "(-0.08757211434228455-0.15143186317046387j)",
+    "b": "(0.17533841175163728-0.011129219318751944j)",
+    "u": "-0.06885649476343217",
+    "f": "(0.014425708806082497-0.019141133048264924j)"
+   },
+   "7": {
+    "v": "0.08521422642126877",
+    "p": "(0.003392818243710029+0.0013749583618419498j)",
+    "a": "(-0.07145797210329641+0.046956809874749345j)",
+    "b": "(-0.10338667223549824+0.06658894397639671j)",
+    "u": "0.1523937512990132",
+    "f": "(-0.1524686038099152-0.2466229231351318j)"
+   }
+  },
+  "res3": 0.0,
+  "res4": 6.394948968347544e-16,
+  "P4_same": true,
+  "order4_removed_min_eig": 3.9999999999999933,
+  "P2_same": true,
+  "order3_on_P2": 0.0,
+  "res5": 1.831026719408895e-15,
+  "order4_on_P4": 3.552713678800501e-15,
+  "order5_on_P4": 2.7223112287176285e-15,
+  "min_gap2": 2.0,
+  "min_gap4": 3.9999999999999933,
+  "ok": true,
+  "res6_after_onebody_fit": 0.7927669192306436,
+  "order6_change_after_fit": 0.7927669192306435,
+  "metric_order7": 0.0,
+  "herm_err": [
+   1.7763678169133272e-14,
+   8.526541741130116e-14,
+   1.0032863586188e-11
+  ],
+  "order6": {
+   "kinds": {
+    "diagonal": 3,
+    "residue_conserving": 6
+   },
+   "exchange": [],
+   "max_number_changing": 0.7927669192306435
+  },
+  "order7": {
+   "kinds": {
+    "diagonal": 3,
+    "one_body_residue_change": 14,
+    "residue_conserving": 6
+   },
+   "exchange": [],
+   "max_number_changing": 178.78345281235445
+  },
+  "order8": {
+   "kinds": {
+    "diagonal": 3,
+    "one_body_residue_change": 22,
+    "residue_conserving": 8,
+    "two_body_residue_change": 20,
+    "two_body_exchange": 2
+   },
+   "exchange": [
+    [
+     [
+      5,
+      -4,
+      -2
+     ],
+     [
+      -42.66666666666665,
+      -2.775557561562893e-17
+     ]
+    ],
+    [
+     [
+      5,
+      2,
+      4
+     ],
+     [
+      -42.66666666666666,
+      1.3877787807814497e-17
+     ]
+    ]
+   ],
+   "max_number_changing": 280.0
+  }
+ },
+ {
+  "name": "random3",
+  "jets": {
+   "3": {
+    "v": "0.06168787551543195",
+    "p": "(0.2547897815483126-0.10009248488718936j)",
+    "a": "(-0.12506957588019882+0.05889689337804737j)",
+    "b": "(-0.08407215900583079-0.050602548393673646j)"
+   },
+   "4": {
+    "v": "-0.03481174666837779",
+    "p": "(0.05320020862917986-0.040530236139311865j)",
+    "a": "(0.02778828400801602-0.017653325889357536j)",
+    "b": "(-0.08446711036516033-0.03198262577432211j)"
+   },
+   "5": {
+    "v": "-0.09503996651679186",
+    "p": "(0.0006514985869748844-0.11238662275656366j)",
+    "a": "(-0.10928943692952431+0.14569618153052555j)",
+    "b": "(-0.005318422030534141-0.005390202547204296j)"
+   },
+   "6": {
+    "v": "0.0511536419917619",
+    "p": "(-0.04208570025488712-0.02285353674781581j)",
+    "a": "(0.04251487353319089+0.028241584224440154j)",
+    "b": "(-0.11592967269324297+0.08333425966696618j)",
+    "u": "-0.0590434943289043",
+    "f": "(-0.1056078950314186-0.09004750699990517j)"
+   },
+   "7": {
+    "v": "-0.03905453443553229",
+    "p": "(0.16273002546230675-0.11755359049207806j)",
+    "a": "(0.01600758925343408-0.21378243580905776j)",
+    "b": "(-0.0001566933145196906+0.08995664174760071j)",
+    "u": "-0.023666332206145516",
+    "f": "(-0.0629354923883342+0.02315110640585377j)"
+   }
+  },
+  "res3": 0.0,
+  "res4": 8.420157191561328e-15,
+  "P4_same": true,
+  "order4_removed_min_eig": 4.000000000000007,
+  "P2_same": true,
+  "order3_on_P2": 0.0,
+  "res5": 5.357904569797635e-15,
+  "order4_on_P4": 2.6645352591003757e-14,
+  "order5_on_P4": 4.47545209131181e-15,
+  "min_gap2": 2.0,
+  "min_gap4": 4.000000000000007,
+  "ok": true,
+  "res6_after_onebody_fit": 1.4599734627708614,
+  "order6_change_after_fit": 1.4599734627708612,
+  "metric_order7": 0.0,
+  "herm_err": [
+   1.465632539634342e-14,
+   1.1368705456184373e-13,
+   9.63495951289814e-12
+  ],
+  "order6": {
+   "kinds": {
+    "diagonal": 3,
+    "residue_conserving": 6
+   },
+   "exchange": [],
+   "max_number_changing": 1.4599734627708612
+  },
+  "order7": {
+   "kinds": {
+    "diagonal": 3,
+    "one_body_residue_change": 14,
+    "residue_conserving": 6
+   },
+   "exchange": [],
+   "max_number_changing": 180.6996328577115
+  },
+  "order8": {
+   "kinds": {
+    "diagonal": 3,
+    "one_body_residue_change": 22,
+    "residue_conserving": 8,
+    "two_body_residue_change": 20,
+    "two_body_exchange": 2
+   },
+   "exchange": [
+    [
+     [
+      5,
+      -4,
+      -2
+     ],
+     [
+      -42.66666666666656,
+      -7.979727989493208e-17
+     ]
+    ],
+    [
+     [
+      5,
+      2,
+      4
+     ],
+     [
+      -42.66666666666655,
+      7.979727989493257e-17
+     ]
+    ]
+   ],
+   "max_number_changing": 279.9999999999999
+  }
+ },
+ {
+  "name": "random4",
+  "jets": {
+   "3": {
+    "v": "0.07001517511506504",
+    "p": "(0.06636575710174067+0.19724738539297917j)",
+    "a": "(0.02091674723362768-0.05924100997529326j)",
+    "b": "(-0.012597918998664274-0.007249854561981205j)"
+   },
+   "4": {
+    "v": "0.010873738347811869",
+    "p": "(-0.003002781322943489+0.01739659388962034j)",
+    "a": "(-0.16708500606151128+0.08296289560400429j)",
+    "b": "(-0.05747392689210323-0.11731586964470248j)"
+   },
+   "5": {
+    "v": "0.06377511596414358",
+    "p": "(0.1317326007386082+0.04930281494994427j)",
+    "a": "(0.016115931384552033-0.09322203053719522j)",
+    "b": "(0.28715673378134987+0.08802586206615082j)"
+   },
+   "6": {
+    "v": "-0.11392946703429759",
+    "p": "(-0.07796379162397446+0.008697924857190436j)",
+    "a": "(-0.15547311319959864+0.016863040701051428j)",
+    "b": "(-0.045907155571275914+0.12262706003162174j)",
+    "u": "0.09621546636282469",
+    "f": "(-0.2711285437434773+0.004170258602731257j)"
+   },
+   "7": {
+    "v": "-0.16174674995236882",
+    "p": "(0.11096379992485231+0.016810586912782435j)",
+    "a": "(0.05484054521869972-0.1065124728803299j)",
+    "b": "(0.18284302379955003+0.20200733671504453j)",
+    "u": "-0.10647710426262125",
+    "f": "(0.03728151218663163-0.06733024283901869j)"
+   }
+  },
+  "res3": 0.0,
+  "res4": 4.996003610813204e-16,
+  "P4_same": true,
+  "order4_removed_min_eig": 3.9999999999999942,
+  "P2_same": true,
+  "order3_on_P2": 0.0,
+  "res5": 2.2412627309620348e-15,
+  "order4_on_P4": 2.6645352591003757e-15,
+  "order5_on_P4": 2.7686273630010993e-15,
+  "min_gap2": 2.0,
+  "min_gap4": 3.9999999999999942,
+  "ok": true,
+  "res6_after_onebody_fit": 1.1099350260550165,
+  "order6_change_after_fit": 1.1099350260550165,
+  "metric_order7": 0.0,
+  "herm_err": [
+   7.105915231829363e-15,
+   1.7053025658242404e-13,
+   3.865352584577501e-12
+  ],
+  "order6": {
+   "kinds": {
+    "diagonal": 3,
+    "residue_conserving": 6
+   },
+   "exchange": [],
+   "max_number_changing": 1.1099350260550165
+  },
+  "order7": {
+   "kinds": {
+    "diagonal": 3,
+    "one_body_residue_change": 14,
+    "residue_conserving": 6
+   },
+   "exchange": [],
+   "max_number_changing": 179.0855515712175
+  },
+  "order8": {
+   "kinds": {
+    "diagonal": 3,
+    "one_body_residue_change": 22,
+    "residue_conserving": 8,
+    "two_body_residue_change": 20,
+    "two_body_exchange": 2
+   },
+   "exchange": [
+    [
+     [
+      5,
+      -4,
+      -2
+     ],
+     [
+      -42.66666666666665,
+      6.754691924954645e-17
+     ]
+    ],
+    [
+     [
+      5,
+      2,
+      4
+     ],
+     [
+      -42.66666666666665,
+      -5.73531710207836e-17
+     ]
+    ]
+   ],
+   "max_number_changing": 280.00000000000006
+  }
+ },
+ {
+  "name": "random5",
+  "jets": {
+   "3": {
+    "v": "-0.0023569936860732103",
+    "p": "(-0.1265636979224564+0.18671455145806187j)",
+    "a": "(-0.0969179511082668-0.02960838149974946j)",
+    "b": "(0.05014829311105223-0.06475606784161285j)"
+   },
+   "4": {
+    "v": "-0.023931242973230217",
+    "p": "(-0.05636398464269646-0.013346075483629406j)",
+    "a": "(-0.11705426351003029-0.043798807560230066j)",
+    "b": "(-0.02068929247122443-0.03337260038041349j)"
+   },
+   "5": {
+    "v": "0.005668995489379499",
+    "p": "(-0.02931022193567212+0.0753211408439381j)",
+    "a": "(-0.03231959257858299-0.013664959629588417j)",
+    "b": "(-0.06647813359958525-0.0526514840115237j)"
+   },
+   "6": {
+    "v": "-0.12644927908197123",
+    "p": "(0.051878492087796414-0.11425180176524921j)",
+    "a": "(-0.0745856398188325+0.035924465201120456j)",
+    "b": "(0.04025733659445324-0.0400114751005071j)",
+    "u": "-0.20192658104888017",
+    "f": "(0.042051328729557524+0.025956345889205965j)"
+   },
+   "7": {
+    "v": "-0.14123812154717755",
+    "p": "(0.07703220827944961-0.07010998004334262j)",
+    "a": "(-0.11261881161533005+0.009573071096425679j)",
+    "b": "(-0.01784704313992151+0.020262400099114754j)",
+    "u": "-0.16057480583244388",
+    "f": "(0.18122301162723733-0.06026586145437281j)"
+   }
+  },
+  "res3": 0.0,
+  "res4": 6.346241440674654e-15,
+  "P4_same": true,
+  "order4_removed_min_eig": 3.999999999999978,
+  "P2_same": true,
+  "order3_on_P2": 0.0,
+  "res5": 3.614624287906422e-15,
+  "order4_on_P4": 1.0658141036401503e-14,
+  "order5_on_P4": 3.4577699597798524e-15,
+  "min_gap2": 2.0,
+  "min_gap4": 3.999999999999978,
+  "ok": true,
+  "res6_after_onebody_fit": 1.2030266229457347,
+  "order6_change_after_fit": 1.2030266229457347,
+  "metric_order7": 0.0,
+  "herm_err": [
+   1.5099441299614912e-14,
+   1.2789889710022523e-13,
+   5.088033007073967e-12
+  ],
+  "order6": {
+   "kinds": {
+    "diagonal": 3,
+    "residue_conserving": 6
+   },
+   "exchange": [],
+   "max_number_changing": 1.2030266229457343
+  },
+  "order7": {
+   "kinds": {
+    "diagonal": 3,
+    "one_body_residue_change": 14,
+    "residue_conserving": 6
+   },
+   "exchange": [],
+   "max_number_changing": 181.44111396493338
+  },
+  "order8": {
+   "kinds": {
+    "diagonal": 3,
+    "one_body_residue_change": 22,
+    "residue_conserving": 8,
+    "two_body_residue_change": 20,
+    "two_body_exchange": 2
+   },
+   "exchange": [
+    [
+     [
+      5,
+      -4,
+      -2
+     ],
+     [
+      -42.66666666666677,
+      -4.822965276574797e-16
+     ]
+    ],
+    [
+     [
+      5,
+      2,
+      4
+     ],
+     [
+      -42.66666666666678,
+      5.030264066973479e-16
+     ]
+    ]
+   ],
+   "max_number_changing": 280.00000000000017
+  }
+ }
+]

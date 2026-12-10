@@ -1,0 +1,49 @@
+{
+ "default": {
+  "6": {},
+  "7": {},
+  "8": {
+   "N1_Na_changing": 150,
+   "N2_Na_changing": 960,
+   "N3_Na_changing": 630
+  }
+ },
+ "alpha=1": {
+  "6": {},
+  "7": {
+   "N1_Na_changing": 30,
+   "N2_Na_changing": 270,
+   "N3_Na_changing": 300
+  },
+  "8": {
+   "N1_Na_changing": 150,
+   "N2_Na_changing": 960,
+   "N3_Na_changing": 630
+  }
+ },
+ "alpha=0.3i": {
+  "6": {},
+  "7": {
+   "N2_Na_changing": 120,
+   "N3_Na_changing": 180
+  },
+  "8": {
+   "N1_Na_changing": 150,
+   "N2_Na_changing": 960,
+   "N3_Na_changing": 630
+  }
+ },
+ "random_jets_3to7_fit6": {
+  "6": {},
+  "7": {
+   "N1_Na_changing": 30,
+   "N2_Na_changing": 270,
+   "N3_Na_changing": 300
+  },
+  "8": {
+   "N1_Na_changing": 150,
+   "N2_Na_changing": 960,
+   "N3_Na_changing": 630
+  }
+ }
+}

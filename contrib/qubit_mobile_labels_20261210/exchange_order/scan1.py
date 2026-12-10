@@ -20,8 +20,8 @@ rng = np.random.default_rng(1)
 for r in range(6):
     ex = {}
     for k in ((1, 2, 3, 4, 5, 6, 7) if 'low' in sys.argv else (3, 4, 5, 6, 7)):
-        if k <= 2:
-            ex[k] = {key: lam*(rng.normal() + (1j*rng.normal() if key != 'v' else 0)) for key in 'vab'}
+        if k <= 2:   # order-1 a, b, p and order-2 p are inadmissible (change the order-2 constraint)
+            ex[k] = {key: lam*(rng.normal() + (1j*rng.normal() if key != 'v' else 0)) for key in ('v' if k == 1 else 'vab')}
             continue
         ex[k] = {key: lam*(rng.normal() + (1j*rng.normal() if key not in 'vu' else 0)) for key in 'vpab'}
         if k >= 6:
@@ -59,4 +59,4 @@ for ex, name in dirs:
             row[f'order{6+j}'] = summarize(w, M)
     results.append(row)
     print(name, rep.get('ok'), rep.get('res6_after_onebody_fit'), {f'o{6+j}': (row.get(f'order{6+j}', {}).get('exchange')) for j in range(3)}, flush=True)
-json.dump(results, open(f'scan_q{q}_L{L}_lam{lam}' + ('_fit6' if FIT6 else '') + ('_low' if 'low' in sys.argv else '') + '.json', 'w'), indent=1)
+json.dump(results, open(f'scan_q{q}_L{L}_lam{lam}' + ('_fit6' if FIT6 else '') + ('_low' if 'low' in sys.argv else '') + ('_random' if ONLYRANDOM else '') + '.json', 'w'), indent=1)
