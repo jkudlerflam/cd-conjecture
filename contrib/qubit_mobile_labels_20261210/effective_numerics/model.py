@@ -67,15 +67,18 @@ class Sector:
         self.P = L // step
         self.k = 2 * np.pi * kidx / self.P
         self.mask = (1 << L) - 1
-        states = all_states(L, m, N) if states is None else states
-        reps = {}
-        for s in states:
-            if compo is not None and comp(s, L, m) != compo:
-                continue
-            r, R = self.rep(s)
-            if r == s:
-                if (kidx * R) % self.P == 0:  # compatible: k*R in 2pi Z
-                    reps[s] = R
+        if isinstance(states, Table):
+            pool = states.reps_by(compo)
+        else:
+            states = all_states(L, m, N) if states is None else states
+            pool = []
+            for s in states:
+                if compo is not None and comp(s, L, m) != compo:
+                    continue
+                r, R = self.rep(s)
+                if r == s:
+                    pool.append((s, R))
+        reps = {s: R for s, R in pool if (kidx * R) % self.P == 0}
         self.reps = sorted(reps)
         self.R = np.array([reps[s] for s in self.reps])
         self.index = {s: i for i, s in enumerate(self.reps)}
@@ -154,7 +157,7 @@ def moves(s, L, m, J, tau, R):
     return out
 
 
-def diag(s, L, m, lam):
+def diag(s, L, m, lam, kap=1.0):
     t = PAR[m]['t']
     xs = positions(s, L)
     N = len(xs)
@@ -164,18 +167,18 @@ def diag(s, L, m, lam):
     for i in range(N):
         g = (xs[(i + 1) % N] - xs[i]) % L
         if m == 4:
-            e += {4: -2 * lam, 5: 10 / 3, 6: 14 / 3}.get(g, 0.0)
+            e += {4: -2 * lam, 5: kap * 10 / 3, 6: kap * 14 / 3}.get(g, 0.0)
         else:
-            e += {3: -2 * t * lam, 8: 8.0}.get(g, 0.0)
+            e += {3: -2 * t * lam, 8: kap * 8.0}.get(g, 0.0)
     return e
 
 
-def hamiltonian(sec, J=0.0, tau=0.0, lam=1.0, R=None):
+def hamiltonian(sec, J=0.0, tau=0.0, lam=1.0, R=None, kap=1.0):
     L, m = sec.L, sec.m
     R = 3 * m if R is None else R
     rows, cols, vals = [], [], []
     for a, s in enumerate(sec.reps):
-        rows.append(a); cols.append(a); vals.append(diag(s, L, m, lam))
+        rows.append(a); cols.append(a); vals.append(diag(s, L, m, lam, kap))
         for ns, amp in moves(s, L, m, J, tau, R):
             rb, l = sec.rep_shift(ns)
             b = sec.index.get(rb)
@@ -196,3 +199,21 @@ def lowest(H, k=4):
     if n <= 600:
         return np.linalg.eigvalsh(H.toarray())[:k]
     return np.sort(eigsh(H, k=min(k, n - 2), which='SA', tol=1e-10)[0])
+
+
+class Table:
+    """Cache of T^step representatives (with period and residue composition) for (L,m,N)."""
+    def __init__(self, L, m, N, step):
+        self.L, self.m, self.N, self.step = L, m, N, step
+        tmp = Sector.__new__(Sector)
+        tmp.L, tmp.step, tmp.P, tmp.mask = L, step, L // step, (1 << L) - 1
+        self.data = {}
+        for s in all_states(L, m, N):
+            r, R = Sector.rep(tmp, s)
+            if r == s:
+                key = comp(s, L, m) if step % m == 0 else None
+                self.data.setdefault(key, []).append((s, R))
+    def reps_by(self, compo):
+        if compo is None:
+            return [x for v in self.data.values() for x in v]
+        return self.data.get(compo, [])
