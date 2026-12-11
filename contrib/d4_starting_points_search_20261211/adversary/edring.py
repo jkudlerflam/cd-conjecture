@@ -18,6 +18,8 @@ def registry(name):
     if name == 'p4c': return B.spin32_bond([0, 0.711, -0.644, -0.283])
     if name == 'four': return B.spinorb_four()
     if name.startswith('xxz:'): return B.su4_xxz(float(name[4:]))
+    if name.startswith('sp4r:'):   # Pauli-channel family -(r Pi0 + Pi2), r = w0/w2 (labels_r3 C3)
+        return B.sp4_bond(float(name[5:]), 1.0)
     if name.startswith('sp4:'):
         s = float(name[4:]); return s * B.sp4_bond(2/3, 2.0)
     raise ValueError(name)

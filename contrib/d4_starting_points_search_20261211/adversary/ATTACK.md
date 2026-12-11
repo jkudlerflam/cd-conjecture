@@ -243,3 +243,24 @@ search of generic d = 4 bonds; [numerical, L ≤ 12 rings and L ≤ 32 open chai
 
 * p4c L = 24 at chi = 900 and L = 32 at chi = 800 were stopped at the end of the session because they were over budget
   (35 min, still running). So p4c c_mid at L ≥ 24 stays truncation-limited, biased low.
+
+## C8 (added 2026-12-11, for labels_r3 C3): spin-3/2 Pauli-channel bond −(r Π₀ + Π₂) at r = w₀/w₂ = 1.5
+
+Question from the main d = 4 thread: does the ring reading c_chord = 4.29 at r = 1.5 (labels_r3/composites C3) survive
+the open-DMRG-vs-SU(4) protocol? `edring.py` registry name `sp4r:<r>`; `dmrg_open.py` with Sz charges, χ up to 600,
+data in `data/dmrg_open.jsonl` and `data/sp4r_*.log`. r = 1 is exactly (P − 1)/2, the SU(4) point (calibration).
+
+| r | L | χ | trunc | S(L/2) (centre bond) | S(L/2 ± 1) |
+|---|---|---|---|---|---|
+| 1 (SU(4)) | 8 / 16 / 32 | 600 / 600 / 200 | 1e−25 / 4e−10 / 2e−5 | 1.435 / 1.802 / 2.121 | 1.697 / 1.950 / 2.204 |
+| 1.5 | 8 / 16 / 32 | 600 / 600 / 400 | 0 / 5e−12 / 1e−9 | 0.641 / 0.682 / 0.685 | 1.414 / 1.428 / 1.429 |
+| 2 | 8 / 16 / 32 | 600 | ≤ 4e−14 | 0.268 / 0.285 / 0.287 | 1.393 / 1.398 / 1.398 |
+
+c_mid = 6ΔS(L/2)/ln 2: SU(4) 3.18 (8→16), 2.76 (16→32, χ = 200 only, truncation-limited); r = 1.5: 0.36, 0.03;
+r = 2: 0.15, 0.02. Off-centre bonds: r = 1.5 0.12, 0.01.
+
+**Verdict: r = 1.5 is gapped and dimerised, c = 0 [numerical, open DMRG L ≤ 32, converged].** The bond entropies
+alternate strongly (0.69 vs 1.43) and saturate by L = 16, as in a dimerised phase, consistent with the literature's
+dimerised J₀ > J₂ side of the Sp(4) line (lit/SURVEY.md). The ring c_chord = 4.29 is explained by the two
+near-degenerate dimer ground states (k = 0, π) of a dimerised ring, matching the near-degenerate ground state the
+labels_r3 adversary found. The SU(4)_1 basin of the Pauli family ends between r = 1 and r = 1.5 (not located).
