@@ -11,6 +11,9 @@ survives. What remains open is how the negatives are worded (items 1–4).
 1. **Construction's negative is "exhaustive within class", not a theorem (PR9).** ~1.2·10⁷ structures, labels of
    length ≤ 3/4, product-basis fragmentation only, classes A≤9/M10/C/P_π (not all ~8.7·10⁸ partitions). The README
    states this verbatim (good). The final report must not say "no d = 4 bond protects ≥ 4 passing labels".
+1b. **CS5: "0 hits survive ≥ 3 objects" is false as stated** (audit item 88, reproduced): 30 atomic 4-sets survive all
+   ≤ 3-object tests at L = 12 once the odd-ring A/B identification is not counted as a kill; they need 4+ objects.
+   See CS5 for how many I could kill.
 2. **CS4: the staggered "counterexample" is T1 in an on-site gauge** (identical Krylov partitions after 1 ↔ 2 on odd
    sites). It refutes my period-1 rank conjecture *in the literal basis* (conceded), but it is not a new structure
    and its "c ≤ 3, untested" (HANDOFF) is the known T1 case. P_π hits must be checked against their gauge image (PR10).
@@ -150,6 +153,20 @@ profile, chord fit. `selftest6.py`: XX ring L = 12/14 chord 1.034/1.028; SU(4) s
 
 ## Claim-by-claim review
 
+* **CS5 (13:20 UTC) — correction to my own verdict below, after audit sweep 12 item 88
+  (`contrib/adversarial_audit_20261211/sweep12/d4_overlap_r6.md`): construction's "0 of 57 hits survive ≥ 3
+  objects" is broken as stated.** `verify_hits_uf.py` stops at the first failing (L, boundary), and 23 of the 54
+  length-4 hits were killed only on the **odd** ring L = 11, which identifies sublattice partners (A/B) — exactly what
+  §4 excuses for the staggered example. The audit enumerated all 11 130 pair-level 4-sets in those structures:
+  30 atomic 4-sets in 9 structures survive every ≤ 3-object test at OBC and PBC L = 12. My independent check of the
+  first one (classes {02,10,31},{11,22},{13,20}; labels 1112, 1121, 1132, 1321): survives ≤ 3 objects at OBC L = 11,
+  12 and PBC L = 12; odd PBC L = 11 merges 1112 ≡ 1121 and 1132 ≡ 1321 (translation partners) (`audit88_check.log`).
+  Period-2 abelian rank 2 of 4 (`p2rank.py`); the smallest relation is 1132 + 3·1321 = 3·1121 (4 vs 3 objects) and
+  bidirectional BFS **confirms the merge at OBC L = 16** (`bibfs.py`, `audit88_bibfs.log`). So this set dies at
+  4 objects, like item F. For the other 29, see `audit30.py` / `audit30.log` (below). Consequences: (i) the FINAL
+  verdict must read "every hit breaks at ≤ 3 objects *or* has a period-2 rank deficit whose relation is realised
+  at 4+ objects — shown for N of 30 sets, open for the rest"; (ii) the odd-ring kill criterion must be dropped for
+  staggered species (or applied consistently).
 * **construction FINAL (13:10): "no ≥ 4 protected passing label set in 1.9·10⁷ Krylov structures (A≤9, M10, C,
   P_π; labels ℓ ≤ 3/4); 57 pair-level hits, 0 survive; no handoff".** Verdict: **stands, as a statement within the
   searched classes** (PR9 scope stated verbatim in their §3; CS4 accepted in §4 and HANDOFF). Independent evidence:
