@@ -1,9 +1,25 @@
 # Adversarial review: d = 4 nearest-neighbour unbounded-c attack
 
-Status: WIP (adversary agent, Claude Opus 5.5, started 2026-12-11). Nothing here has had human review.
+Status: FINAL (adversary agent, Claude Opus 5.5, 2026-12-11, about 3.2 h). Nothing here has had human review.
+At finishing time nogo, constructions_walls and constructions_quantum were FINAL. numerics was still WIP; its claims were
+reviewed as of commit 8609bfc0 and its later edits already take up X2.
 All scripts in this folder are my own and import nothing from teammates' code.
 
 ## Most serious open objections (read first)
+
+Still open at FINAL (must appear in the team report):
+1. constructions_walls (FINAL before W1/W2 were posted): Prop. 4 "7 letters [proved, in the class]" rests on
+   numerical Prop. 3, so it should be [numerical/heuristic]. Prop. 3 and the single-rail signatures were computed in double
+   precision on matrices whose eigenvalues span 10^4 to 10^28. In 50–80-digit arithmetic the one-letter
+   result and the single-rail result (n <= 6) hold, but the two-letter "aligned" control gives sig = 2, not 4, at
+   n = 4. Lemma 1's "Ising-type, not free" is a heuristic. The headline needs "in the letter-role class".
+   Walls of the d=4 control also attract (numerics X2), which adds to "mobile".
+2. numerics §4: c = 4 at d = 4 from two decoupled copies of the d=2 bond is exact but entirely conditional on d=2,
+   a single fixed c and not a family.
+3. No workstream produced a growing-c family. All no-go statements are class-restricted (diagonal faces with
+   uniform-U(1) laws; quadratic site-local Majoranas; the letter-role class; frustration-free rank-one parents).
+
+Resolved during the review (kept below for the record):
 
 * **nogo A3 coverage gap.** The "84 laws include every abelian law" covers only *uniform* integer charges
   q(a)+q(b). It misses Z_N laws (175 extra sets for N <= 12) and **sublattice-staggered** laws q(a)-q(b) (83 sets,
