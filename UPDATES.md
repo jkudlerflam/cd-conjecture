@@ -2,6 +2,16 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-11 — Unbounded c at d = 4 nearest neighbour: no family, class-restricted obstructions, a new requirement
+
+A five-agent attack on d = 4 nearest neighbour found no growing-c family and no general no-go. Proved: no classical
+d = 4 face carries a growing label set (27007 faces classified, at most 7 particle species); quadratic fermions have
+c ≤ 2 at d = 4; the d = 7/8 wall mechanism cannot be ported to d = 4 within its letter-role class, because aligned
+readout needs a traversal letter that d = 4 cannot supply. A two-leg qubit ladder of period-4 rank-one parents makes
+residue labels pass each other at the order of the hop, meeting the exchange requirement that single-leg qubit chains
+fail, but the labels demix: like labels are energetically preferred. This adds a requirement for any label mechanism.
+[Summary and open leads](contrib/d4_nn_unbounded_20261211/README.md) · REPORT §9.242
+
 ## 2026-12-10 — Independent review of the qubit compiler
 
 An independent AI review (proof referee, own numerics, adversarial pass) finds the qubit compilation theorem of

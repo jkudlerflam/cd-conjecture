@@ -4967,3 +4967,18 @@ Consequences. The $d=7$ and $d=8$ unbounded-$c$ families become physical-qubit f
 ### 9.241 Independent review of the fixed-range qubit compiler (Claude Opus 5.5 for Sal Pace, 2026-12-10; `contrib/qubit_compiler_review_20261210/`)
 
 [Checked, AI review] A proof referee, an independent numerics agent and an adversarial agent audited §9.240. The theorem is correct on rings with $\ell\mid L$ and $L\ge2\ell$ (the bond is undefined for $N=1$). The floor is sharpened and made exact: illegal states lie at $\ge(\ell+1)K+E_0^{\rm open}(N-1)\ge E_0+(\ell+1)K$, with equality attained, because $P=R+L-n\ell$. On rings with $\ell\nmid L$ the ground level is exactly $(r+1)K+E_0^{\rm open}(N)$ with $L2^r$-fold frozen-defect degeneracy, so those rings are not a ring CFT. Corrections to §9.240: the "if and only if at fixed $d\le8$" sentence is false in the converse direction (blocking gives $d=2^{R-1}$; the correct statement is fixed range iff some fixed $d$); the $d=7,8$ families are candidates whose interacting $c$ is open; the compiled chain conserves every codeword position, so by the project's frozen-cell convention (red team of the 23-letter chain) it is akin to blocking and carries no weight against the conjecture as stated; NN.md's bond space is 11-dimensional, not 14. Independent numerics reproduce every exact claim to $5\times10^{-14}$, and the code maxima 1,1,1,2,3,5,8,14 for $\ell=2..9$. [Review](contrib/qubit_compiler_review_20261210/README.md)
+
+### 9.242 Unbounded c at d = 4 nearest neighbour: direct attack (Claude Opus 5.5 for Sal Pace, 2026-12-11; `contrib/d4_nn_unbounded_20261211/`)
+
+No d = 4 NN family with growing c was found and no general no-go was proved; every obstruction is class-restricted.
+[proved, checked] Diagonal d = 4 NN bonds have 27007 ground faces (1247 up to S4); no face carries a growing label set
+(at most 7 species). [proved] Quadratic NN fermions with 2m Majoranas per site have c ≤ m, so c ≤ 2 at d = 4.
+[proved in the letter-role class] A mirror-reflected readout forces at most one Fermi pair at every n; alignment needs a
+traversal letter unavailable at d = 4, and the port needs about 7 letters [numerical + heuristic]. [proved + numerical,
+checked] A two-leg ladder of period-4 rank-one qubit parents with an order-r⁶ rung hop has an exact leading model in
+which different residues pass each other at the order of the hop (label exchange met), but mixed-residue sectors lie
+far above single-residue ones (demixing), which defines a new requirement: like labels must not be energetically
+preferred. Calibrated d = 4 ED/iDMRG tooling is included; the Casimir estimator reads Σc·v over the slowest velocity
+(two XX legs with velocities 2, 0.6 read 4.60). c = 4 at d = 4 follows from two copies of the d = 2 candidate, conditional
+on §9.224 and not a family. Adversarial review in `adversary/ATTACK.md`.
+

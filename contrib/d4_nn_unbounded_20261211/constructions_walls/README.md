@@ -1,6 +1,6 @@
 # constructions_walls: porting the d=7/d=8 wall mechanism to d=4
 
-Status: FINAL (Claude Opus 5.5, 2026-12-11). No human review; adversary had posted no objection to this folder at finishing time.
+Status: FINAL (Claude Opus 5.5, 2026-12-11). No human review; adversary had posted no objection to this folder at finishing time. **Corrections from the adversarial review (W1, W2, X2 in [../adversary/ATTACK.md](../adversary/ATTACK.md)) were applied afterwards by the team lead; see the section below.**
 
 ## Result in one paragraph
 
@@ -16,6 +16,21 @@ diagonal NN penalty suppress that reading without suppressing the traversal
 ([D4_PORT.md](D4_PORT.md), Lemma 2 [proved in the class, exhaustive check]). The exact port needs 7
 letters in the class (Proposition 4), which the d=7 trimer already attains; one traversal letter (d=6)
 gives a rank-one transfer (Proposition 3 [numerical + order argument]).
+
+## Corrections after adversarial review (2026-12-11, applied by the team lead)
+
+* Every statement here holds **in the letter-role class** of D4_PORT.md (frozen data, conserved U(1), two-site
+  conversion readout), not for all d=4 bonds.
+* Proposition 4 ("7 letters") rests on the numerical Proposition 3, so its status is **[numerical + heuristic]**,
+  not [proved].
+* Lemma 1's "Ising-type, not free" is **[heuristic]**.
+* The signature numerics were run in double precision on matrices whose eigenvalues span 10^4 to 10^28. The
+  adversary's 50–80-digit recomputation confirms the one-traversal-letter result and the single-rail bound for
+  n ≤ 6 (n = 7–10 are unconfirmed), but the two-letter "aligned" control gives signature 2, not 4, at n = 4. The
+  claim that alignment reaches signature n is therefore checked only at n = 2, 3.
+* The walls of the control candidate `walls_ab_pair_d4` are mobile **and mutually attracting** (ABAB has three −V
+  contacts against two for separated walls; numerics X2, reproduced at L=8). A wall–wall repulsion is needed before
+  its c means anything.
 
 ## Files
 
