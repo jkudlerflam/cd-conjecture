@@ -71,7 +71,7 @@ def main(name):
     S['locality_fits'] = fits
     # local-vs-local proxy: J*(g_eff_n - g_eff_nmax) on all eff sizes (both
     # are sums of local terms); compare with J*(g_eff_n - g_full) where both exist
-    nmax = orders[-1]
+    nmax = orders[-1] if orders else 0
     proxy = {}
     for n in orders[:-1]:
         rows = []
