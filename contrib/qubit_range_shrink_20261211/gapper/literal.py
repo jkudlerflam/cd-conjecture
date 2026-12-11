@@ -1,0 +1,220 @@
+"""Literal check of H = sum_i Gamma_i h'_{ab} Gamma_i + Lam sum_j [window j not a legal factor] on a qubit ring.
+Usage: python3 literal.py NAME rp L seed scale kappas(comma list) [mode]
+   Lam = kappa * Delta, Delta = lmax(h)-lmin(h) for h = scale*(A+A^dag), A complex Gaussian; h' = h - lmax.
+Everything is built from scratch on all 2^L basis strings (bit q of the integer = qubit q, windows wrap around).
+Reports: Hermiticity, legal-sector invariance (leakage), legal spectrum vs l copies of the parent ring (numpy kron),
+zero-penalty <=> legal, and the exact lowest energy outside the legal span (components of the move graph,
+Gershgorin pruning, exact diagonalisation of every component that could beat the current minimum).
+"""
+import itertools, sys, json, time
+import numpy as np
+from designs import DESIGNS
+
+
+def s2i(s):
+    return sum(1 << t for t, c in enumerate(s) if c == '1')
+
+
+def factors(W, r):
+    l = len(W[0]); nw = (r + l - 1) // l + 1
+    F = set()
+    for seq in itertools.product(range(len(W)), repeat=nw):
+        s = ''.join(W[a] for a in seq)
+        for p in range(l):
+            F.add(s[p:p + r])
+    return F
+
+
+def chain(h, d, N, ring):
+    I = np.eye(d); H = np.zeros((d ** N, d ** N), complex)
+    for k in range(N - 1):
+        H += np.kron(np.kron(np.eye(d ** k), h), np.eye(d ** (N - k - 2)))
+    if ring and N >= 2:
+        hh = h.reshape(d, d, d, d)  # [a',b',a,b] acting on sites (N-1, 0)
+        T = np.einsum('xyab->yxba', hh).reshape(d * d, d * d)  # on (0, N-1) ordering
+        # bond between last and first: permute so that it acts on sites 0 and N-1
+        M = np.zeros((d ** N, d ** N), complex)
+        idx = np.array(list(itertools.product(range(d), repeat=N)))
+        for b2 in range(d):
+            for a2 in range(d):
+                c = hh[a2, b2, idx[:, N - 1], idx[:, 0]]
+                j = idx.copy(); j[:, N - 1] = a2; j[:, 0] = b2
+                jr = np.ravel_multi_index(j.T, (d,) * N)
+                ir = np.arange(d ** N)
+                np.add.at(M, (jr, ir), c)
+        H += M
+    return H
+
+
+def main(name, rp, L, seed, scale, kappas, verbose=True):
+    t0 = time.time()
+    Dz = DESIGNS[name]; W, l, nd, rd, d = Dz['W'], Dz['l'], Dz['nd'], Dz['rd'], Dz['d']
+    rng = np.random.default_rng(seed)
+    A = rng.normal(size=(d * d, d * d)) + 1j * rng.normal(size=(d * d, d * d))
+    h = scale * (A + A.conj().T)
+    ev = np.linalg.eigvalsh(h); Delta = ev[-1] - ev[0]
+    hp = h - ev[-1] * np.eye(d * d)
+    n = 1 << L; full = n - 1
+    x = np.arange(n, dtype=np.int64)
+    # lookup tables
+    glut = -np.ones(1 << rd, dtype=np.int64)
+    gval = np.zeros((d, d), dtype=np.int64)
+    for a in range(d):
+        for b in range(d):
+            y = s2i(W[a] + W[b][:nd]); glut[y] = a * d + b; gval[a, b] = y
+    F = factors(W, rp)
+    flut = np.zeros(1 << rp, dtype=bool)
+    for f in F:
+        flut[s2i(f)] = True
+
+    def rot(v, i):  # bring position i to bit 0
+        return ((v >> i) | (v << (L - i))) & full if i else v
+
+    P = np.zeros(n, dtype=np.int16)
+    gates = []  # per position: gate index array (or -1), int8 to save memory
+    badw = []
+    for i in range(L):
+        ri = rot(x, i)
+        bw = ~flut[ri & ((1 << rp) - 1)]
+        badw.append(bw)
+        P += bw
+        gates.append(glut[ri & ((1 << rd) - 1)].astype(np.int8))
+        del ri
+    # nnear = number of firing gates whose window meets a bad penalty window (the proof's 'near' gates)
+    nnear = np.zeros(n, dtype=np.int16)
+    for i in range(L):
+        nb_ = np.zeros(n, dtype=bool)
+        for j in range(i - rp + 1, i + rd):
+            nb_ |= badw[j % L]
+        nnear += nb_ & (gates[i] >= 0)
+    del badw, nb_
+    # legal set built directly from the code
+    legal = np.zeros(n, dtype=bool)
+    if L % l == 0:
+        N = L // l
+        for seq in itertools.product(range(d), repeat=N):
+            s = ''.join(W[a] for a in seq)
+            for j in range(l):
+                legal[s2i(s[j:] + s[:j])] = True
+    out = dict(design=name, rp=rp, L=L, seed=seed, scale=scale, Delta=float(Delta), n_legal=int(legal.sum()))
+    out['zeroP_iff_legal'] = bool(np.array_equal(P == 0, legal))
+
+    def move(xs, i, gidx, newg):
+        a, b = gidx // d, gidx % d
+        a2, b2 = newg // d, newg % d
+        dy = gval[a, b] ^ gval[a2, b2]
+        dyr = ((dy << i) | (dy >> (L - i))) & full if i else dy
+        return xs ^ dyr
+
+    # diag part of data term and Gershgorin radius
+    diagD = np.zeros(n); rad = np.zeros(n)
+    absoff = np.abs(hp) - np.diag(np.abs(np.diag(hp)))
+    colsum = absoff.sum(axis=0)
+    nfire = np.zeros(n, dtype=np.int64)
+    for i in range(L):
+        g = gates[i].astype(np.int64); m = g >= 0
+        diagD[m] += np.real(np.diag(hp))[g[m]]
+        rad[m] += colsum[g[m]]
+        nfire += m
+    # leakage: legal -> must map to legal
+    leak = 0
+    for i in range(L):
+        g = gates[i].astype(np.int64); m = (g >= 0) & legal
+        xs = x[m]; gs = g[m]
+        for ng in range(d * d):
+            leak += int((~legal[move(xs, i, gs, ng)]).sum())
+    out['leakage_moves'] = leak
+    # components by label propagation (generators a->a+-1, b->b+-1)
+    lab = x.copy()
+    it = 0
+    while True:
+        it += 1
+        old = lab.copy()
+        for i in range(L):
+            g = gates[i]; m = np.nonzero(g >= 0)[0]
+            g = g.astype(np.int64)
+            gs = g[m]; a, b = gs // d, gs % d
+            for (da, db) in ((1, 0), (0, 1)):
+                ng = ((a + da) % d) * d + (b + db) % d
+                nb = move(m, i, gs, ng)
+                lm = np.minimum(lab[m], lab[nb])
+                np.minimum.at(lab, nb, lm)
+                lab[m] = np.minimum(lab[m], lm)
+        for _ in range(5):
+            lab = lab[lab]
+        if np.array_equal(lab, old):
+            break
+    out['label_iters'] = it
+    # sanity: legal components purely legal
+    leg_labels = np.unique(lab[legal])
+    mixed = int(np.isin(lab[~legal], leg_labels).sum())
+    out['mixed_components'] = mixed
+
+    def comp_matrix(mem, Lam):
+        mem = np.sort(mem); k = len(mem)
+        H = np.diag(Lam * P[mem] + diagD[mem]).astype(complex)
+        for i in range(L):
+            g = gates[i][mem].astype(np.int64); mm = np.nonzero(g >= 0)[0]
+            if len(mm) == 0:
+                continue
+            gs = g[mm]
+            for ng in range(d * d):
+                sel = gs != ng
+                if not sel.any():
+                    continue
+                xs2 = move(mem[mm[sel]], i, gs[sel], ng)
+                j = np.searchsorted(mem, xs2)
+                assert np.all(mem[j] == xs2)
+                np.add.at(H, (j, mm[sel]), hp[ng, gs[sel]])
+        return H, mem
+
+    # legal spectrum
+    res = []
+    if legal.any():
+        N = L // l
+        Hl, mem = comp_matrix(np.nonzero(legal)[0], 0.0)
+        out['herm_err_legal'] = float(np.abs(Hl - Hl.conj().T).max())
+        el = np.sort(np.linalg.eigvalsh(Hl))
+        ep = np.sort(np.linalg.eigvalsh(chain(hp, d, N, ring=True)))
+        out['legal_spec_err'] = float(np.abs(el - np.sort(np.repeat(ep, l))).max())
+        E0 = ep[0]; refname = 'E0_par(N)'
+    else:
+        N = L // l
+        E0 = np.linalg.eigvalsh(chain(hp, d, N, ring=False))[0] if N >= 2 else 0.0
+        refname = 'E_open(floor(L/l))'
+    out['ref'] = float(E0); out['refname'] = refname
+    ill = ~legal
+    labs_ill = lab[ill]; xs_ill = x[ill]
+    order = np.argsort(labs_ill, kind='stable')
+    labs_s = labs_ill[order]; xs_s = xs_ill[order]
+    starts = np.r_[0, np.nonzero(np.diff(labs_s))[0] + 1]
+    ends = np.r_[starts[1:], len(labs_s)]
+    out['n_ill_components'] = int(len(starts)); out['max_comp'] = int((ends - starts).max())
+    for kappa in kappas:
+        Lam = kappa * Delta
+        gl = Lam * P[xs_s] + diagD[xs_s] - rad[xs_s]
+        cmin = np.minimum.reduceat(gl, starts)
+        oc = np.argsort(cmin)
+        best = np.inf; ndiag = 0; herr = 0.0
+        for c in oc:
+            if cmin[c] >= best:
+                break
+            H, _ = comp_matrix(xs_s[starts[c]:ends[c]], Lam)
+            herr = max(herr, float(np.abs(H - H.conj().T).max()))
+            e = np.linalg.eigvalsh(H)[0] if len(H) < 6000 else None
+            ndiag += 1
+            best = min(best, e)
+        # diagnostic: the minimum of Lam*P - Delta*#near firing over illegal strings is >= (Lam - C Delta)
+        pb = float((Lam * P[xs_s] - Delta * nnear[xs_s]).min()) if len(xs_s) else np.inf
+        res.append(dict(proof_lower_bound_margin=pb, proof_ok=bool(best - E0 >= pb - 1e-9), kappa=kappa, Lam=float(Lam), min_illegal=float(best), margin=float(best - E0),
+                        margin_over_Delta=float((best - E0) / Delta), proof_bound_over_Delta=kappa - 4,
+                        n_exact=ndiag, herm_err=herr))
+    out['runs'] = res
+    out['time_s'] = round(time.time() - t0, 1)
+    print(json.dumps(out), flush=True)
+    return out
+
+
+if __name__ == '__main__':
+    a = sys.argv
+    main(a[1], int(a[2]), int(a[3]), int(a[4]), float(a[5]), [float(t) for t in a[6].split(',')])
