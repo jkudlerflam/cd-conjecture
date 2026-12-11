@@ -59,8 +59,9 @@ distinct restrictions of the n words to Λ∩O_x, so the window must contain the
 in Λ, so j ≥ (n − 1)/(2s₀) on each side: linear in n, consistent with composites C2. [proved]
 
 **Corollary A4 (partial windows come first).** Windows meeting j_x < s_W label sites of x and j_y of y exist from
-order ≈ (distance between the nearest label sites of x and y) on, i.e. 2(s_W − 1) orders before the full swap (for
-objects with label support s_W and no label-free caps; caps shift both orders equally). Their terms are generically
+order ≈ (distance between the nearest label sites of x and y) on, i.e. 2(s_W − 1) orders before the full swap when P is a
+product projector and the bond is NN (window ≤ k + 1), and ≥ 2(s_W − 1)/3 orders before it around a general classical
+face (window ≤ 3k + 1); s_W is the label support of an object, and label-free caps shift both orders equally. Their terms are generically
 label-sensitive with small OSR (contact energies and partial exchanges). Unless they vanish, label-diagonal energies
 and low-rank exchanges exceed the swap by a factor ε^{−2(s_W−1)}, which is ≳ n^{2 log₄(1/ε)}·ε² for s_W ≥ log₄ n:
 requirement (2) fails at every n ≥ 5 (see B) and increasingly with n. [proved for the order count; "generically nonzero" is checked numerically below]
@@ -106,6 +107,10 @@ trivial representation of the identity component, labels are related only by the
 A1, and cannot form a growing irreducible multiplet beyond that bound.) With SU(2) composites these are the Π_J
 channels of C2; with word labels (no symmetry) they are the end-contact energies of O2. The numerics above show the
 partial-window (rank-3) terms nonzero at order g + 1 in every random instance.
+One-object terms are different: by Schur's lemma a G-invariant operator on an irreducible V is ∝ 1, so a symmetry
+does make word self-energies label-blind; without a symmetry they are not, and a growing degenerate set needs n − 1
+tunings (agrees with adversary P1 in ../adversary/ATTACK.md). Symmetry therefore fixes self-energies but never
+two-object contacts for n ≥ 5.
 Equivalently: End_G(V⊗V) = span{1, P} would force the image of G to contain SU(n), impossible for n − 1 > rank G ≤ 3.
 
 The only other way to get label-blindness is that labels are never read because they ride on objects as in O1
