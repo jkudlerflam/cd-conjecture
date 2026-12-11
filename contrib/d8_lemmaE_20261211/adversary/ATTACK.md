@@ -546,3 +546,25 @@ my doubled-vertex rerun survives at 1.0e-4 and runs away at 1.2e-4; chiral_numer
 | CN9 | "Induced Fock energy V_ind(0)t⁴ is 30% of the narrow-band edge (3.6e-5) at t = 1e-4" | §2 readings | GAP (arithmetic, cosmetic) | 2.09e11 × 1e-16 = 2.09e-5, which is 58% of 3.6e-5 |
 | CN10 | t¹⁵: payload dependence vanishes at λ³g⁰, so the first unknown term is t¹⁷ | §4 | PENDING [assessment] | The structural argument (tree walk graph; flanks never see payload) is plausible but unchecked by computation, as the README says. Its weak point (heads crossing a wall through L†R terms) is not excluded. The threshold table is consistent with my H7 (c₁₅ = 1e-14 gives t < 3.6e-5) |
 | CN11 | Window: physical conditions hold jointly for t ≲ 4e-5. t ≲ 8e-5 is not consistent under a single-μ worst-case-ball proof, but is consistent if Δ_ps is tracked directly or χ is used as a second counterterm | §5 | SURVIVES (heuristic) | It agrees with my independent H4: termwise shift bounds close only for t ≲ 4e-5. With the exact O(t⁴) drift (CN6), the "track Δ_ps" window is looser (10% at 1.4e-4). Caveat: using χ as a counterterm changes the member with t, which is allowed only if the conjecture's family may retune controls per t. All entries are perturbative/one-loop |
+
+### Net (round 3)
+
+- **fr9:** Theorem S and Corollary S survive an independent rebuild (2.3e-14), so FR9 is closed as an identity. Proposition T(b) leans on an
+  open-chain Lemma E that is asserted, not written (F5).
+- **chiral_rg:** a correct *reduction*. Theorem C is conditional on H_K, which carries all the infrared content and is not in print.
+  Fixable gaps: Lemma 3's symmetry claim (twisted covariance; b = P is not time-invariant; CR4), the ℓ¹ constant (CR5) and the
+  H_P scaling c(β) ≍ 1/(βv) (CR9).
+- **chiral_numerics:** the numbers reproduce. The static induced-Fock drift of Δ_ps is ~4.5× too large against exact second
+  order (CN6). The window conclusion "t ≲ 4e-5 under a single-μ ball, Δ_ps-tracking to ≈ 1e-4" is consistent with my H4. The key
+  structural finding stands: Corollary E as written holds only at t ≲ 1e-9 (CN2), deep inside every physical window.
+- **Open:** t¹⁵ payload terms (H7, CN10). A t¹⁵ reciprocity-odd one-body coefficient above ~4e-16 (λ²g² units) would move
+  γ by 10% at t = 8e-5.
+
+Reproducing round 3 (from `chiral/`, numpy/scipy/mpmath):
+
+```
+python3 fermi_hf.py        # ~3 min: 50-digit Fermi data, first-order HF scan (fixed u / fixed density) -> fermi_hf.json
+OFF=0.5 python3 sigma2.py 150 300 600   # ~3 min: MP2 static self-energy, mismatch drift per t^4 -> sigma2.out/json
+python3 chi00_check.py     # ~1 min: Lindhard chi00 -> chi00_check.json
+python3 fr9_indep.py       # ~1 min: Theorem S, 288 cases -> fr9_indep.json
+```
