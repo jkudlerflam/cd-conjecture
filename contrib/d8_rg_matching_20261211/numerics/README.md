@@ -108,8 +108,9 @@ connected entry.
 ED was run on rings of L cells (2L modes) at fixed N, with fermion BC
 (−1)^(N−1) (the spin-word closing bond), and the minimum taken over an N
 window at μ = 0. It agrees with free single-particle sums at t = 0 to
-10⁻¹⁵. **[numerical]** We reached L ≤ 7 (dense ED, a few seconds per
-sector), plus L = 8 if it is listed in `ed_L8.json`.
+10⁻¹⁵. **[numerical]** Completed: L = 4–6 at t ∈ {0, 1, 2, 3, 10}×10⁻⁴ and L = 7 at t = 0
+(`ed_L4-7.json`). The interacting runs at L = 7 (175 s per t on one
+core) and L = 8 did not finish within the time budget.
 
 **Main finite-size finding (negative).** These sizes cannot test c = F.
 - **Free reference.** We fitted S(ℓ) = (c/3)ln[(L/π)sin(πℓ/L)] + b on the
@@ -141,6 +142,7 @@ This is far beyond floating-point ED.
 
 The scripts are run in the following order: `extract_model.py` (≈1 s, needs
 python-flint and sympy) → `rg_hf.py` (≈4 s) → `hf_scan.py` (≈15 s) →
-`free_ee.py` (≈2 min) → `filling_scan.py` and `ed.py` (seconds to minutes;
+`free_ee.py` (L ≤ 128 in ≈2 min; L = 256 not completed) → `filling_scan.py` and `ed.py` (seconds to minutes;
 set OMP_NUM_THREADS=1 when several run at once). All runs were on a
-4-core container.
+4-core container. `ed_L4-7.json` and `free_ee.json` were parsed from
+the run logs.

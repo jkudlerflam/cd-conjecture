@@ -1,0 +1,117 @@
+{
+ "status": "[numerical] free reference c-fits L=4..128 (L=256 not completed), parsed from run log",
+ "runs": [
+  {
+   "L": 4,
+   "N": 4,
+   "c_fit_all": 2.419,
+   "c_fit_lmin_L8": 2.419,
+   "single_particle_gap": 0.00020952043705534665
+  },
+  {
+   "L": 5,
+   "N": 4,
+   "c_fit_all": 4.948,
+   "c_fit_lmin_L8": 4.948,
+   "single_particle_gap": 0.0005651607823762381
+  },
+  {
+   "L": 6,
+   "N": 5,
+   "c_fit_all": 4.145,
+   "c_fit_lmin_L8": 4.145,
+   "single_particle_gap": 0.00022218645031427424
+  },
+  {
+   "L": 7,
+   "N": 6,
+   "c_fit_all": 3.748,
+   "c_fit_lmin_L8": 3.748,
+   "single_particle_gap": 0.0001639774600049813
+  },
+  {
+   "L": 8,
+   "N": 8,
+   "c_fit_all": 5.222,
+   "c_fit_lmin_L8": 5.222,
+   "single_particle_gap": 8.811301698857528e-06
+  },
+  {
+   "L": 9,
+   "N": 10,
+   "c_fit_all": 4.9,
+   "c_fit_lmin_L8": 4.9,
+   "single_particle_gap": 4.772530961379362e-05
+  },
+  {
+   "L": 10,
+   "N": 9,
+   "c_fit_all": 3.573,
+   "c_fit_lmin_L8": 3.573,
+   "single_particle_gap": 1.2885078072735312e-05
+  },
+  {
+   "L": 11,
+   "N": 12,
+   "c_fit_all": 4.971,
+   "c_fit_lmin_L8": 4.971,
+   "single_particle_gap": 5.615986637138627e-05
+  },
+  {
+   "L": 12,
+   "N": 12,
+   "c_fit_all": 5.017,
+   "c_fit_lmin_L8": 5.017,
+   "single_particle_gap": 4.481098998833382e-05
+  },
+  {
+   "L": 16,
+   "N": 16,
+   "c_fit_all": 4.801,
+   "c_fit_lmin_L8": 5.035,
+   "single_particle_gap": 5.717755816076137e-05
+  },
+  {
+   "L": 24,
+   "N": 24,
+   "c_fit_all": 4.644,
+   "c_fit_lmin_L8": 4.31,
+   "single_particle_gap": 8.811301698857365e-06
+  },
+  {
+   "L": 32,
+   "N": 32,
+   "c_fit_all": 4.497,
+   "c_fit_lmin_L8": 4.277,
+   "single_particle_gap": 2.8723726616813026e-05
+  },
+  {
+   "L": 48,
+   "N": 48,
+   "c_fit_all": 4.325,
+   "c_fit_lmin_L8": 3.953,
+   "single_particle_gap": 1.5132950646341652e-05
+  },
+  {
+   "L": 64,
+   "N": 64,
+   "c_fit_all": 4.192,
+   "c_fit_lmin_L8": 3.784,
+   "single_particle_gap": 8.745154314597774e-06
+  },
+  {
+   "L": 96,
+   "N": 96,
+   "c_fit_all": 3.97,
+   "c_fit_lmin_L8": 3.47,
+   "single_particle_gap": 2.622684808936096e-06
+  },
+  {
+   "L": 128,
+   "N": 126,
+   "c_fit_all": 3.783,
+   "c_fit_lmin_L8": 3.184,
+   "single_particle_gap": 8.203257545032476e-06
+  }
+ ]
+}
