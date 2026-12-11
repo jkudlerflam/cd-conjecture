@@ -16,8 +16,8 @@ hard-core objects the only effect is the sign of the occupied-pair exchange, whi
 
 Special points [proved, see README C3]:
   * Pauli choice e_1 = -w, e_0 = e_2 = 0:  contact = (w/2)(P - 1) on occupied pairs (P = flavour swap), i.e. the
-    SU(3) t-J model with exchange J = w/2 and NN density term -w/2 n n.  At w = 2t, stat='fermi' it equals
-    -(graded permutation) - (1/2)... up to diagonal one-site terms: Sutherland's SU(3|1) point, c = 3 (1 charge + 2
+    SU(3) t-J model with exchange J = w/2 and NN density term -w/2 n n.  At w = 2t (J = t), stat='fermi', it is
+    the supersymmetric SU(3|1) t-J point up to one-site/density terms (Sutherland), c = 3 (1 charge + 2
     label) [read: Sutherland 1975; Schlottmann].  n = 3 labels, no family parameter: at d = 4 a point object
     carries at most 3 labels.
   * Ferro choice e_2 = -V < 0 (large): objects bind into ferromagnetic clusters of k objects, spin S = k, 2k+1 labels,
