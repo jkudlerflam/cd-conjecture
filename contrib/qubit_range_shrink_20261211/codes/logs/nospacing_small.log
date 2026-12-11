@@ -1,0 +1,7 @@
+{"d": 3, "r": 8, "spacing": false, "frames": 54, "stats": {"unsat": 54}, "hits": 0, "sec": 0}
+{"d": 3, "r": 7, "spacing": false, "frames": 22, "stats": {"unsat": 22}, "hits": 0, "sec": 0}
+{"d": 4, "r": 10, "spacing": false, "frames": 280, "stats": {"unsat": 280}, "hits": 0, "sec": 2}
+{"d": 4, "r": 9, "spacing": false, "frames": 123, "stats": {"unsat": 123}, "hits": 0, "sec": 0}
+{"d": 5, "r": 11, "spacing": false, "frames": 169, "stats": {"unsat": 169}, "hits": 0, "sec": 9}
+{"d": 6, "r": 11, "spacing": false, "frames": 169, "stats": {"unsat": 169}, "hits": 0, "sec": 8}
+{"d": 5, "r": 10, "spacing": false, "frames": 70, "stats": {"unsat": 70}, "hits": 0, "sec": 2}
