@@ -12,7 +12,7 @@ not attacked it yet.
 | 5 | 12 | 5 | **8** | 8 |
 | 6 | 12 | 6 | **8** | 8 |
 | 7 | 13 | 6 | **9** | 9 |
-| 8 | 14 | 7 | **10** (see status below) | 10 |
+| 8 | 14 | 7 | **10** | 10 |
 
 * **Theorem A [proved; computer-assisted, with checkable certificates].** Any exact codeword compiler (class
   $\mathcal C_{\rm inv}$ below; **no gap assumed**) of generic nearest-neighbour $d$-state bonds into a
@@ -98,13 +98,22 @@ recomputes windows and parent elements with its own code. Result (largest set pa
 
 | $r$ | 4 | 5 | 6 | 7 | 8 | 9 |
 |---:|---:|---:|---:|---:|---:|---:|
-| largest $d$ passing $(\ast)$ | 2 | 2 | 3 | 4 | 6 | see `lb_search_r9.log` |
+| largest $d$ passing $(\ast)$ | 2 | 2 | 3 | 4 | 6 | 7 |
 
 So no compiler in $\mathcal C_{\rm inv}$ exists for $d\ge3$ at $r\le5$, $d\ge4$ at $r\le6$, $d\ge5$ at $r\le7$, $d\ge7$ at
-$r\le8$ (monotonicity in $r$: a range-$r$ term is also a range-$(r+1)$ term). Certificates found are small: two
+$r\le8$, $d\ge8$ at $r\le9$ (monotonicity in $r$: a range-$r$ term is also a range-$(r+1)$ term). Certificates found are small: two
 equations with identical left side and different right side ("the window cannot tell an aligned transition from a
 misaligned or differently-labelled one"), or 4 to 8 equations (cancellations between the $r-s+1$ windows; these occur,
-so allowing cancellations is necessary and is handled exactly).
+so allowing cancellations is necessary and is handled exactly). Largest certificate used anywhere: 12 equations.
+At $r=9$: 2770 rejected sets, all certificates re-verified (`lb_search_r9.log`; the $(\ell,c)=(5,1)$ case and
+$\ell\ge6$ were run with `lb_one.py` after the first full run was killed by the environment, and the log is the
+concatenation; 174 $(\ell,c)$ cases, all of them present). The ($\ell$ = 6, c=001) maximal set at $r=9$ is exactly the
+$d=7$ design of Theorem B.
+
+**Cross-check of the enumeration** (`brute_check.py`, no DFS, no heredity): every $d$-subset of every candidate list is
+tested directly. $r=6,d=4$: 75 sets, all rejected; $r=7,d=5$: 168, all rejected; $r=7,d=4$: exactly 4 pass (the
+$xy\,001$ design and its complements/variants); $r=8,d=7$: all 11480 sets rejected (11474 by a two-equation
+certificate, 6 by combinations), all certificates verified. This reproduces the DFS answers 3, 4, 6.
 
 ## Theorem B (constructions in $\mathcal C_{\rm inv}$, no gap claimed)
 
@@ -136,8 +145,8 @@ all $L$ windows including wrap-around; leakage 0, $\max|H_L|_{V_0}-P_N(h)|=0$, $
 
 `gap_probe.py` adds a diagonal penalty $K'$ for every $r$-window that is not a factor of any legal string and
 diagonalises the full $2^L$ Hamiltonian (with $h'=h-\lambda_{\max}\le0$ in the data term). Results in
-`gap_probe.jsonl`. For $d=3$ with $K'=30$ (random $\|h\|\approx 6$): lowest illegal energy minus $E^{\rm par}_0(N)$ is
-large and positive on $L=8,12,16$; with $\ell\nmid L$ the illegal minimum is above $E^{\rm open}_0(\lfloor L/\ell\rfloor)$
+`gap_probe.jsonl`. For $d=3$ ($r=6$) with $K'=30$: lowest illegal energy minus $E^{\rm par}_0(N)$ is
+large and positive on $L=8,12,16$, and for $d=4$ ($r=7$) on $L=10$; with $\ell\nmid L$ the illegal minimum is above $E^{\rm open}_0(\lfloor L/\ell\rfloor)$
 by 33 to 83. With $K'=1$ the margins for $\ell\nmid L$ are negative. This is consistent with a gap for $K'$ of order
 $\|h\|$ but proves nothing uniform in $L$; a Theorem-1-style proof would be needed (handed to the constructions
 workstreams).
@@ -155,8 +164,9 @@ workstreams).
 
 From this folder (python3, no external packages for the bound; numpy/scipy for the checks):
 
-* `python3 lb_search.py R 9` for R = 4..8 (seconds each); `python3 lb_search.py 9 8` (see log for runtime).
+* `python3 lb_search.py R 9` for R = 4..8 (seconds each); `python3 lb_search.py 9 8` (about 15 min of CPU in total;
+  the $(\ell,c)=(5,1)$ case alone takes 9 min; `python3 lb_one.py 9 5 1 8` runs a single case).
   Logs: `lb_search_rR.log` (per $(\ell,c)$: largest passing set, number of tests, kills by type, largest certificate).
-* `python3 brute_check.py 7 5`, `python3 brute_check.py 6 4`, `python3 brute_check.py 7 4` (cross-check of the DFS).
+* `python3 brute_check.py 7 5`, `python3 brute_check.py 6 4`, `python3 brute_check.py 7 4`, `python3 brute_check.py 8 7` (10 min) (cross-check of the DFS).
 * `python3 search_sync.py R 8` (constructions), `python3 check_literal.py` (literal check, ~1 min).
 * `python3 gap_probe.py d L Kp seed` (gap probe).
