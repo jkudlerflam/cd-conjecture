@@ -24,6 +24,8 @@ c in {1, 2} at generic points, no growth with wall density.  Use it as a control
 a counterexample candidate.
 ASSUMPTIONS for the intended regime: w, g << eps_c, V; work at fixed N_c = 2L/(n+3) (one wall per n+3 sites)
 and N_f near half the data sites; the bond does not select the wall spacing.
+SANITY [numerical]: default couplings, ring L=10, sector N_c=2, N_f=4 (9450 states): ground energy 0.41594,
+weight 0.982 on configurations containing an adjacent AB/BA pair, i.e. the wall is a bound pair as intended.
 """
 import numpy as np
 
