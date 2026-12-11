@@ -152,11 +152,11 @@ def main():
         cases += [(5, 6, 8), (5, 7, 8)]
     for (l, d, n) in cases:
         best = None
-        restarts = 10 if l <= 3 else (6 if l == 4 else 2)
+        restarts = 10 if l <= 3 else (20 if l == 4 else 3)
         t0 = time.time()
         for rs in range(restarts):
             x0 = rng.normal(size=2 * 2 ** l * d)
-            r = minimize(objective, x0, args=(l, d, n), method='L-BFGS-B', options={'maxiter': 400})
+            r = minimize(objective, x0, args=(l, d, n), method='L-BFGS-B', options={'maxiter': 2000})
             if best is None or r.fun < best[0]:
                 best = (r.fun, r.x)
         X = (best[1][:2 ** l * d] + 1j * best[1][2 ** l * d:]).reshape(2 ** l, d)

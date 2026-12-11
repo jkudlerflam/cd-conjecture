@@ -141,12 +141,20 @@ Theorem 2 of PROOF.md.
   rings ($\ell=3,4$, $N\le4$; error $10^{-16}$) and the momentum-sector dimensions for $\ell\le8$; all seven
   existing designs have nilpotent transfer maps. It then minimises $\sum_i\mathrm{Tr}(E_i^n)^{1/n}$ over random codes
   (L-BFGS, restarts): $\ell=3$: $d=2$ reaches $10^{-4}$, while $d=3$ (> Lyn) stays at 0.32 (spectral radius 0.165).
-  $\ell=4$: RESULT_L4.
+  $\ell=4$ (20 restarts): $d=3$ reaches 0.005 and is still decreasing; the classical thermometer code is an exact
+  zero. $d=4$ (> Lyn) stalls at 0.059, with spectral radius 0.069. RESULT_L5 The optimiser converges slowly near
+  nilpotent points, so these numbers illustrate the theorem; they do not quantify a gap.
   These are sanity checks at small $d$ (3, 4); the theorem itself is proved.
 * `qmatch_check.py` → `qmatch_check.json` computes, independently of the proof, the space of **all** operators on each
   window commuting with $P_A\otimes P_B$, their logical actions, and the least $r$ at which these span
   $M_d\otimes M_d$ modulo one-site terms. Codes: random entangled, partially entangled with correctable
-  prefix/suffix, classical, and the noisy example; $d=2,3,4$, $\ell=2,3,4$. RESULT_QM
+  prefix/suffix, classical, and the noisy example; $d=2,3,4$, $\ell=2,3,4$. In all 14 termwise-invariant cases
+  $r_{\rm direct}=2\ell-c_{\rm pre}-c_{\rm suf}$ exactly, so Theorem B is tight for the data part. The commutant
+  lemma held for every window (`lemma_ok`). Examples: random entangled $\ell=3$ codes need $r=6=2\ell$; codes with
+  one correctable end qubit need 5; the d=3 thermometer code (the existing range-9 design) needs $r_{\rm direct}=6$,
+  so its gate costs 3 extra qubits. Without invariance (compressions only), the noisy $d=2$ code needs $r=2$ and a
+  random $d=3,\ell=3$ code needs $r=4$ instead of 6: this is the H4 loophole. Runtime about 10 min, 1 core
+  (`OMP_NUM_THREADS=1`; multithreaded BLAS is much slower on this shared machine).
 
 ## Status of the brief's deliverable
 
