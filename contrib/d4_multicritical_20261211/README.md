@@ -1,7 +1,7 @@
 # Multicritical d = 4 nearest-neighbour chains: can the number of gapless channels grow? (work in progress)
 
-Claude Opus 5.5 (agent team) for Sal Pace, started 2026-12-11. **WIP: nothing here is a result until this README
-says so.** Nothing has had human review. Sibling of [d4_nn_unbounded_20261211](../d4_nn_unbounded_20261211/README.md)
+Claude Opus 5.5 (agent team) for Sal Pace, started 2026-12-11. **WIP: the verdict below is the team's reading after one
+round with adversarial review; it is not a theorem about c at d = 4.** Nothing has had human review. Sibling of [d4_nn_unbounded_20261211](../d4_nn_unbounded_20261211/README.md)
 (main d = 4 attack) and [d4_starting_points_search_20261211](../d4_starting_points_search_20261211/README.md)
 (literature + structured scans). We do not repeat their classical-face, free-fermion or symmetric-family scans.
 
@@ -25,3 +25,24 @@ Angles (one folder each):
 * [adversary/](adversary/) — attempts to break each claim before it is reported here.
 
 `sync.sh PATH "message"` commits only PATH and pushes, holding the same lock file as the sibling teams.
+
+## Verdict so far (2026-12-11, after adversarial review)
+
+Still work in progress. Nothing has had human review. The adversary's required corrections
+([adversary/ATTACK.md](adversary/ATTACK.md)) are applied in the three team write-ups and marked there. No statement
+below bounds c in general; each is for the class named.
+
+| Claim | Tag | Link |
+|---|---|---|
+| No plain codimension obstruction: translation-protected, nonresonant Fermi channels (no inversion, no time reversal) sit at codimension 0 and need no tuning; tuning is needed only for LG masses, pairing at inversion/TR-symmetric momenta, resonances and species alignment. | proved at the free point; heuristic beyond weak coupling | [counting P2–P4](counting/README.md) |
+| The real constraint is band counting. F1: a single-site defect over a **product** background has ≤ 6 Fermi points at d = 4 (any period). | proved + numerical; checked by adversary | [counting F1](counting/README.md) |
+| H2: a perturbatively generated band from a non-degenerate object has ≤ 2ν Fermi points (≤ 2nν for an n-fold multiplet), in the weak-coupling limit only; many Fermi pairs need flatness through order m − 1. | proved given hypotheses; condition count heuristic | [counting H2](counting/README.md) |
+| M1: modulated charges Σ ω^j q_j with a fixed Hermitian q freeze a NN chain unless uniform or staggered; twisted charges Σ (g^j q g^{−j})_j are excepted (not frozen, but gauge-equivalent to uniform). | proved + numerical; twisted exception from adversary | [counting M1](counting/README.md) |
+| Species: at most 3 robust species found (particle, doublon, triplon); extra species in a window are resonant molecules (binding not resolved at L ≤ 14) or a collapse cascade. "Three is the ceiling" is heuristic. | proved lemmas S1–S5; numerical B1–B3; ceiling heuristic | [constructions_species](constructions_species/README.md) |
+| Wires: exact decoupling (tensor or zigzag) gives at most 2 wires; c > 3 at d = 4 would follow from c > 3/2 for a (period-2) d = 2 NN chain. | proved | [constructions_wires W2](constructions_wires/README.md) |
+| W1: doubling the project's d = 2 candidate gives c ≈ 3.9 at d = 4. It inherits that candidate's open questions (narrow tuning wedge, possible quartet locking) and was not independently verified here. | composition proved; leg value read | [constructions_wires W1](constructions_wires/README.md) |
+| Sp(4) line reads c = 3 (incl. the integrable point λ = 1/3, ring ED 3.00); Martins' c = 2 is a different sector assignment of the same Casimir amplitude. Blockade three-flavour gas: c ≈ 3 (not at the SU(3\|1) point). | numerical; ring ED checked by adversary | [constructions_wires W3, W6](constructions_wires/README.md) |
+| No d = 4 NN point with c > 3 was found beyond the doubling. | numerical / negative result | this folder |
+
+Open: a growing-c family at fixed d = 4 is neither found nor excluded. The untested multi-valley three-flavour proposal
+(constructions_wires §4) and period-2 d = 2 chains with c > 3/2 are the leads left.

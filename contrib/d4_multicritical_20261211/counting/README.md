@@ -1,7 +1,7 @@
 # counting/: counting obstructions to many gapless channels at fixed d = 4, nearest neighbour
 
-Status: FINAL for this round (Claude Opus 5.5, 2026-12-11, for Sal Pace). Nothing here has had human review or
-adversarial review yet. Microscopic d = 4 everywhere (one 4-state site, translation-invariant Hermitian NN bond h on
+Status: FINAL for this round (Claude Opus 5.5, 2026-12-11, for Sal Pace). Nothing here has had human review. The
+adversarial review ([adversary/ATTACK.md](../adversary/ATTACK.md)) has been applied: edits are marked (corrected after adversary, see adversary/ATTACK.md). Microscopic d = 4 everywhere (one 4-state site, translation-invariant Hermitian NN bond h on
 C^4 ⊗ C^4) unless a statement says "any d". Tags: [proved] = complete argument here; [numerical] = finite check by a
 script here; [heuristic]; [read]/[recalled] as in CONTRIBUTING.md. "New" = not in the sibling
 [nogo/README.md](../../d4_nn_unbounded_20261211/nogo/README.md); overlaps are marked.
@@ -15,8 +15,11 @@ that must be *tuned* gapless: order-parameter (Landau–Ginzburg) channels, band
 pairing channels at inversion-symmetric momenta (P2, S1, G1). For Fermi-type channels the obstruction moves to **band
 counting**: exact one-object sectors carry at most 2·rank(B) Fermi points (one site defect over *any* product background:
 ≤ 6 at d = 4; F1, F2), a perturbatively generated band has at most 2ν Fermi points where ν is the first order at which
-it disperses (H2), and the only exact abelian selection rules that could kill the short hops identically are
-modulated charges, which freeze a NN chain unless the modulation is uniform or staggered (M1, M2). Anomalies/LSM give
+it disperses, for a band from a non-degenerate unperturbed object in the weak-coupling limit (H2; 2nν for an n-fold
+internal multiplet), and exact abelian modulated charges Σ_j ω^j q_j with one **fixed Hermitian** q freeze a NN chain
+unless the modulation is uniform or staggered (M1, M2). Twisted charges Σ_j (g^j q g^{−j})_j are not frozen but are
+on-site-gauge-equivalent to uniform ones; that every non-frozen modulated abelian charge is of twisted-uniform or
+staggered type is a conjecture (corrected after adversary, see adversary/ATTACK.md). Anomalies/LSM give
 only lower bounds (L1). None of this bounds c in general; each statement is for the class named.
 
 ## Claim table
@@ -25,14 +28,14 @@ only lower bounds (L1). None of this bounds c in general; each statement is for 
 |---|---|---|---|
 | P1 | Real parameter counts of d = 4 NN bonds by symmetry: 224 physical parameters without symmetry; 37 / 59 / 99 / 81 for U(1) with q = (0,1,2,3)/(0,1,1,2)/(0,1,1,1)/(0,0,1,1); 30 for U(1)²; 23 for U(1)³; 56 Z4 clock; 2 SU(2) spin-3/2; 1 Sp(4); 0 SU(4) (table below). | proved (exact linear algebra, floating-point rank) | new except 37, 30 (nogo C2) |
 | P2 | If each channel needs ≥ 1 independent symmetric relevant coupling tuned and the tuning map is a submersion (transversality T), the number of tuned channels is ≤ D_S (≤ 224; ≤ 23 with U(1)³). | proved given T; T heuristic | new |
-| P3 | At an N-band free-fermion point with nonresonant momenta and **no inversion**, the zero-momentum operators of dimension ≤ 2 are exactly the 2N chiral densities and N(2N−1)+2N density–density/velocity terms, with or without U(1). With inversion (K_L = −K_R) the same count with U(1) is 3N², the extra N(N−1) being interband Cooper pair hopping; without U(1) N pairing terms (relevant) appear. So translation protects nonresonant channels at codimension 0; the obstruction is not a codimension count. | proved at the free point (enumeration, operators.py); heuristic beyond weak coupling | new |
-| P4 | Exact on-site abelian protection has rank ≤ 3 (Cartan of su(4)); any further independently protected channel must use translation (distinct incommensurate momenta). | proved (rank) / heuristic ("must") | new (cf. nogo A3 remark) |
+| P3 | At an N-band free-fermion point with nonresonant momenta and **no inversion and no time reversal** (corrected after adversary, see adversary/ATTACK.md), the zero-momentum operators of dimension ≤ 2 are exactly the 2N chiral densities and N(2N−1)+2N density–density/velocity terms, with or without U(1). With inversion (K_L = −K_R) the same count with U(1) is 3N², the extra N(N−1) being interband Cooper pair hopping; without U(1) N pairing terms (relevant) appear. So translation protects nonresonant channels at codimension 0; the obstruction is not a codimension count. | proved at the free point (enumeration, operators.py); heuristic beyond weak coupling | new |
+| P4 | Exact on-site abelian protection has rank ≤ 3 (Cartan of su(4)); any further independently protected channel must use translation (distinct incommensurate momenta). Twisted charges (M1) are a further, harmless loophole: gauge-equivalent to uniform ones (corrected after adversary, see adversary/ATTACK.md). | proved (rank) / heuristic ("must") | new (cf. nogo A3 remark) |
 | F1 | One-site-defect sector over a product background of any period p (one-particle sector over a product vacuum for p = 1): ≤ 2(d − 1) = 6 Fermi points for every μ, for every p. The 3×3 (p = 1) Bloch matrix has first harmonics only. | proved + numerical | new |
 | F2 | Any exact "one-object" sector with internal label set I moving between neighbouring cells: ≤ 2 rank B ≤ 2|I| Fermi points; for a compact object of length ≤ w over a period-p background, ≤ 2 b d^w (b = cell length ≥ max(w, p)). Growing Fermi number needs growing object size or rank (as in the d = 8 cell bands). | proved (weak bound) | new |
 | H1 | Arc lemma: f = A sin(mk+φ) + r with ‖r‖∞ ≤ α|A|, ‖r′‖∞ < √(1−α²) m|A| has exactly 2m simple zeros. The naive condition m|a_m| > Σ_{j≠m} j|a_j| is **false** as a criterion (counterexample cos k + 0.009 cos 100k: 144 zeros of ε′, 14 Fermi points). | proved + numerical | new |
-| H2 | Valuation lemma: for an analytic family of bands with |a_j(ε)| ≤ C(Kε)^j, ν = min_{j≥1} ord a_j, for small ε the number of Fermi points at any μ is ≤ 2ν; band width and all velocities are O(ε^ν). So 2m Fermi points need the band flat through order m−1, i.e. m(m−1)/2 complex Taylor conditions unless a selection rule enforces them. | proved given hypotheses; condition count heuristic | new |
+| H2 | Valuation lemma: for an analytic family of bands from a **non-degenerate** unperturbed object with |a_j(ε)| ≤ C(Kε)^j, ν = min_{j≥1} ord a_j, for small ε (ε_0 family-dependent: says nothing about a fixed-coupling member) the number of Fermi points at any μ is ≤ 2ν (2nν for an n-fold internal multiplet) (corrected after adversary, see adversary/ATTACK.md); band width and all velocities are O(ε^ν). So 2m Fermi points need the band flat through order m−1, i.e. m(m−1)/2 complex Taylor conditions unless a selection rule enforces them. | proved given hypotheses; condition count heuristic | new |
 | H3 | Sturm–Hurwitz: if harmonics < m vanish identically, ε − a_0 has ≥ 2m zeros. | recalled theorem, numerical check | — |
-| M1 | A NN chain (any d) conserving Q_ω = Σ_j ω^j q_j, q any on-site Hermitian, ω^L = 1, ω ∉ ℝ, L ≥ 3, is (modulo telescoping terms) a sum of bonds commuting with q⊗1 and 1⊗q: every local q_j is conserved. Same for any periodic modulation other than uniform/staggered. | proved + numerical (L = 3, 4) | new |
+| M1 | A NN chain (any d) conserving Q_ω = Σ_j ω^j q_j, q one **fixed** on-site Hermitian operator, ω^L = 1, ω ∉ ℝ, L ≥ 3, is (modulo telescoping terms) a sum of bonds commuting with q⊗1 and 1⊗q: every local q_j is conserved. Same for any periodic modulation f(j) q_j other than uniform/staggered. Not covered: twisted charges Σ_j (g^j q g^{−j})_j, e.g. Σ_j (cos θj S^x_j + sin θj S^y_j), conserved by the non-frozen bond (1⊗e^{−iθS^z}) h_0 (1⊗e^{iθS^z}) and gauge-equivalent to a uniform charge (corrected after adversary, see adversary/ATTACK.md). | proved + numerical (L = 3, 4) | new |
 | M2 | Charge + dipole conservation (open chain, L ≥ 3) ⇒ same freezing. | proved + numerical | new (standard folklore) |
 | S1 | Species route: N gapless species with r ≤ 3 conserved U(1)'s need N − r near-coincidences of band centres to within the band widths, unless a degenerate classical face aligns them at zeroth order. | heuristic | new |
 | L1 | Anomaly matching / LSM / Luttinger's theorem give only lower bounds or one linear relation; they cannot bound c from above. | proved (formal) / recalled | partly in lit/SURVEY |
@@ -95,7 +98,9 @@ derivatives):
 | dim-1 | 2N | 2N | 4N | 2N |
 | dim-2 | 3N² | N(2N−1)+2N | 5,26,63,116,185,270 (N=1..6) | N(2N−1)+2N |
 
-* **No inversion, nonresonant (with or without U(1))**: the only dimension-1 operators are the 2N chiral densities
+* **No inversion and no time reversal, nonresonant (with or without U(1))** (corrected after adversary, see adversary/ATTACK.md). Time reversal must be
+  excluded too: any real bond has E(k) = E(−k), so K_{aR} = −K_{aL} automatically and the Cooper/pairing operators of
+  the next bullet return. Under these hypotheses: the only dimension-1 operators are the 2N chiral densities
   ψ_p†ψ_p, which shift Fermi points (φ_p → φ_p + δx) and never open a gap; the dimension-2 ones are density–density and
   velocity terms, i.e. Gaussian deformations (stable for a positive velocity matrix, an open condition). Hence the
   N-channel point is **codimension 0**: no tuning at all, only avoidance of finitely many resonance hypersurfaces
@@ -123,7 +128,9 @@ independently protected channel needs a selection rule from translation, i.e. it
 closure of {T^n} acting on N channels with momenta k_a is a subtorus of dimension rank_ℚ(k_1, …, k_N, π) − 1, which is N
 for ℚ-independent momenta (Kronecker). So a growing N at fixed d = 4 must be Fermi-type (momentum-protected) channels
 with distinct Fermi momenta. Non-abelian and non-on-site (e.g. modulated, M1) protections are the remaining
-loopholes; M1 closes the modulated abelian ones.
+loopholes; M1 closes the modulated abelian ones with a fixed Hermitian q. Twisted charges Σ_j (g^j q g^{−j})_j escape
+M1 but are mapped to uniform charges by the on-site gauge twist U = Π_j g_j^j, so they add no protection beyond the
+rank-3 budget (harmless loophole) (corrected after adversary, see adversary/ATTACK.md).
 
 ## 2. Fermi-point counting
 
@@ -149,8 +156,9 @@ Check: many-body ring L = 6 with random such bond: zero leakage out of the secto
 Random + hill-climbed supercells p = 1, 2, 3, 5, 8: max 6, 6, 4, 4, 4 Fermi points (bound 6; 6 is attained by three
 decoupled cos k bands). Control with full-rank B: 6, 8, 8, 10, 14 (grows with p).
 
-So the exact one-particle physics of a d = 4 NN chain never has more than 3 Fermi pairs, whatever crystal background it
-moves in, and a dilute gas of such particles has c ≤ 3 in the free-fermion counting [heuristic for the interacting
+So the exact one-particle physics of a d = 4 NN chain never has more than 3 Fermi pairs, whatever **product** background
+it moves in (corrected after adversary, see adversary/ATTACK.md) (entangled/MPS backgrounds and defects that are not single-site are outside F1; F2 covers only
+compact objects over product backgrounds; for p > 1 invariance of the one-defect span is a genuine extra hypothesis), and a dilute gas of such particles has c ≤ 3 in the free-fermion counting [heuristic for the interacting
 identification]. Classical NN d = 4 crystals have period ≤ 4 anyway (minimum-mean cycles are simple cycles of K4°, nogo A1);
 F1 shows the period is irrelevant for one-site defects.
 
@@ -184,11 +192,17 @@ circle); applied to f = ε − μ it gives exactly 2m when |a_0 − μ| + Σ_{j�
 ### H2. Valuation lemma: Fermi points need flatness [proved given the hypotheses; `harmonic.py`]
 
 Hypotheses: a band ε(k; ε) = Σ_j a_j(ε) cos(jk + φ_j(ε)) (equivalently complex Fourier amplitudes) with each a_j analytic
-at ε = 0 and the locality bound |a_j(ε)| ≤ C (Kε)^j ("a hop of range j first appears at order j", true when each
-application of the perturbation moves the object by at most one site; for an exact one-particle sector a_j = 0 for
-j ≥ 2). Let ν = min_{j≥1} ord_ε a_j and g(k) = lim ε^{−ν}(ε(k) − a_0) (a nonconstant trig polynomial of degree D ≤ ν).
+at ε = 0 and the locality bound |a_j(ε)| ≤ C (Kε)^j ("a hop of range j first appears at order j", true when the
+unperturbed object is **non-degenerate** and each application of the perturbation moves it by at most one site; for an
+exact one-particle sector a_j = 0 for j ≥ 2). (corrected after adversary, see adversary/ATTACK.md): the bound fails for an object with an n-fold internal
+multiplet split at the same order as it hops. One eigenvalue branch of H(k) = ε(A + Be^{ik} + h.c.) (n × n, NN hop,
+ν = 1) has up to 2n Fermi points (4 for n = 2, 6 for n = 3; `../adversary/h2_multiplet.py`). For such objects replace
+2ν by 2nν below (what F2's rank bound gives); consequences (i)–(iii) hold only for non-degenerate objects. Let ν = min_{j≥1} ord_ε a_j and g(k) = lim ε^{−ν}(ε(k) − a_0) (a nonconstant trig polynomial of degree D ≤ ν).
 
 **Lemma H2.** For all small ε, #zeros of ε − μ (any μ) ≤ #zeros of ∂_k ε ≤ 2D ≤ 2ν, and max_k|∂_k ε| = O(ε^ν).
+Scope (corrected after adversary, see adversary/ATTACK.md): "small ε" means ε < ε_0(C, K), which is family-dependent, so H2 constrains weak-coupling
+limits only and says nothing about a fixed-coupling member (e.g. a_1 = ε, a_3 = −Cε³ with Cε² > 1/9 has 6 Fermi
+points at ν = 1).
 Proof: ε^{−ν}∂_k ε → g′ uniformly on the strip |Im k| ≤ 1 (the tail Σ_{j>ν} C(Kε)^j e^j ε^{−ν} → 0, and every a_j with
 ord > ν contributes o(1)). g′ ≢ 0 and, with z = e^{ik}, z^D g′ is a polynomial of degree 2D, so g′ has ≤ 2D zeros in the
 annulus counted with multiplicity. By Hurwitz's theorem, for small ε ∂_k ε has the same number of zeros as g′ in a
@@ -205,7 +219,8 @@ needs g to oscillate 2ν times). [The m(m−1)/2 count presumes the conditions a
 ### H3. Sturm–Hurwitz [recalled; 200 random checks, 0 violations]
 
 If a_j = 0 for 1 ≤ j < m, then ε − a_0 has ≥ 2m zeros. So an exact selection rule removing all hops of range < m would
-give ≥ m Fermi pairs at μ = a_0 robustly. M1 rules out the abelian modulated selection rules that would do this.
+give ≥ m Fermi pairs at μ = a_0 robustly. M1 rules out the abelian modulated selection rules with a fixed Hermitian q
+that would do this (twisted charges are gauge-equivalent to uniform ones) (corrected after adversary, see adversary/ATTACK.md).
 
 ### M1/M2. Modulated and dipole charges freeze a NN chain [proved; `modulated.py`, ~6 min]
 
@@ -237,8 +252,17 @@ constant): q generic Hermitian: 28 = 28 at L = 3 (ω = e^{2πi/3}) and L = 4 (ω
 with charge + dipole: 16 = dim C(q) (charge only: 28). q = diag(0,0,1,1): 72 = 72 (controls 104; dipole 64 = dim C(q),
 charge only 96). q = diag(0,1,2,3): 28 = 28 (controls 56; dipole 16 = dim C(q), charge only 44). Full output in `modulated.out`.
 
-So **no exact abelian modulated selection rule can make the short-range hops vanish identically in a non-frozen NN
-chain**; harmonic suppression must come from energetics (perturbative flatness, H2) or from exact sectors with large
+**Scope (corrected after adversary, see adversary/ATTACK.md).** The theorem is for one fixed Hermitian q. It does not cover modulated charges whose
+on-site operator rotates with j. Counterexample class (not frozen): Q = Σ_j (g^j q g^{−j})_j, e.g.
+Q = Σ_j (cos θj S^x_j + sin θj S^y_j) (Hermitian, abelian, non-uniform; equivalently Re Σ_j ω^j S^−_j with
+non-Hermitian q = S^−), conserved by the translation-invariant NN bond h = (1⊗e^{−iθS^z}) h_0 (1⊗e^{iθS^z}) for any
+S^z-symmetric h_0 conserving total S^x (spin-3/2 Heisenberg, Sp(4) P + K/3), with [H, S^x_0] ≠ 0
+(`../adversary/modcharge.py`, [H, Q] ~ 1e−15 at L = 3, 4, 5). The on-site gauge twist U = Π_j g_j^j maps such a Q to a
+uniform charge, preserving NN-ness and translation invariance when [h, g⊗g] = 0 (momenta shift by the twist).
+Conjecture [heuristic]: every non-frozen modulated abelian charge is of twisted-uniform or staggered type.
+
+So **no exact abelian modulated selection rule with a fixed Hermitian on-site q can make the short-range hops vanish
+identically in a non-frozen NN chain**, and twisted charges reduce to uniform ones by a gauge twist; harmonic suppression must come from energetics (perturbative flatness, H2) or from exact sectors with large
 internal space (F2).
 
 ### S1. Species alignment [heuristic]
@@ -291,8 +315,10 @@ dimension growing with the denominator of ν, and does not bound N.
   higher order); emergent inversion at low energy (then the Cooper channel returns).
 * P4: a non-abelian or non-on-site symmetry protecting many channels at d = 4 (e.g. a non-invertible or MPO symmetry).
 * F1/F2: nothing within the hypotheses; they say nothing about non-exact or many-body (non one-object) channels.
-* H2: violations of the locality bound (objects that move far in one step) or non-analytic families.
-* M1: L < 3 or ω ∈ {±1} (as stated); non-abelian modulated symmetries are not covered.
+* H2: violations of the locality bound (objects that move far in one step, or degenerate internal multiplets, which
+  give up to 2nν), non-analytic families, or couplings outside the family-dependent small-ε range (corrected after adversary, see adversary/ATTACK.md).
+* M1: L < 3 or ω ∈ {±1} (as stated); on-site operators that rotate with j (twisted charges, which are not frozen;
+  see the scope note) (corrected after adversary, see adversary/ATTACK.md); non-abelian modulated symmetries are not covered.
 
 ## Files and runtimes
 
