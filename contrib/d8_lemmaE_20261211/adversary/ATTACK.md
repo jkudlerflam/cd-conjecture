@@ -32,7 +32,7 @@ The first-round audit is
 |---|---|---|---|---|
 | P1 | Lemma D: H_bd ≥ Js + 𝒟*(H_code) + (λ/2)N_def, including when Y₁ creates pins next to deep defects | reduction/README.md §3 @ ea02880d | SURVIVES | §P1 [line-check] |
 | P2 | "A defect costs λ/2 relative to the code, whatever the code state", read as decay of e^{−sH} in the defect sector *relative to the code dynamics* | reduction §5 heuristic; the premise of construction/ | BROKEN as a semigroup statement; a correct trace version exists | §P2 [independent] `opineq_counterexample.py` |
-| P3 | Imaginary-time locality: ‖e^{sH}Ae^{−sH}‖ grows only like e^{c s} | reduction §5–6 ("Araki only valid for s ≲ t⁻¹²") | see §P3 | §P3 [read] + [independent] `imag_time_growth.py` |
+| P3 | Imaginary-time locality: ‖e^{sH}Ae^{−sH}‖ grows only like e^{c s} | reduction §5–6 ("Araki only valid for s ≲ t⁻¹²") | BROKEN for interacting chains (super-exponential); true for free fermions. Irrelevant to the Hölder route | §P3 [read] + [independent] `imag_time_profile.py` |
 | P4 | Optimal truncation: per-step gain λ = t⁵ uniform in the step number; ADHH applies | reduction §2 Remark (c) | GAP as worded in reduction; **resolved** by T1 below | §P4 [line-check] |
 | P5 | c-notions: T² theorem gives Σ1/\|v_a\|; Casimir theorem; variational bounds give lower bounds on c | reduction §6, first-round audit §4 | see §P5 | §P5 [read] + [assessment] |
 
@@ -44,6 +44,13 @@ The first-round audit is
 | C2 | Theorem W (W1–W3, Corollary W): RG-free thermal window C_n t¹³ ≲ T ≲ c_n t¹², full-chain entropy lower bound | c_notion §4 @ 8183bd85 | SURVIVES; the reading needs a caveat | §C2 [line-check] + [rerun] `window_n2.py` (T₊ = 5.62e-6, t_max = 1.42e-7, identical) |
 | C3 | §1 literature table: no T², Casimir or entanglement theorem for interacting Luttinger-class lattice fermions; GM 2013 c = 1/2 only | c_notion §1 @ 8183bd85 | SURVIVES | [read] I independently fetched GM 2013 (arXiv:1211.3030): it says the c = 1 case is "unproved so far" and uses a ferromagnetic inequality |
 | C4 | §5: one-sided variational route needs e from below; no flow-insensitive argument reaches T → 0 | c_notion §5 @ 8183bd85 | SURVIVES | Same sign analysis as my P5.2, reached independently |
+
+| E1 | Lemmas 1–2 (doubling; removal of P_W with the d_c^{−u} factor) | construction/README.md §2 @ f4ac19d3 | SURVIVES | [rerun] `lift_check.py` (all identities to 1e-15). [independent] `doubling_check.py` builds H̃ in the README's *local* form −k_X⊗Q_X + L_X(b_X) on a ring, with pin and deep types, Y₁ annihilating P_X and Ỹ not commuting with Z_i. H̃W = WH to 1.3e-15; trace identity and inclusion–exclusion agree to 1e-15. [line-check] of the absorption argument for P_W |
+| E2 | Theorem 1: exact hard-core polymer representation in the word algebra; Hölder bound \|⟨f⟩\| ≤ ‖f‖Z_code | construction §3 @ f4ac19d3 | SURVIVES | §E [line-check]. Hölder also checked numerically (`doubling_check.py` item 4) |
+| E3 | Theorems 2–3: KP via anchored spanning trees, convergent T exp(𝒲), uniform in β ≥ β₀ and J | construction §5 @ f4ac19d3 | SURVIVES, with two cosmetic gaps | §E [line-check]. Slot factor: the a-priori box gives ≤ 5, not 4 (harmless: use the tighter box). Winding γ₀ has no start point (use any point) |
+| E4 | Corollary E for d = 8: (R1) and (R2) hold with η = 1/128 | construction §6 @ f4ac19d3 | SURVIVES; Remark 1 overstated | Rates check (Y₁ only at deep anchors, since Y₁P = 0; ∂- and Ỹ-events ≤ ‖Y₂‖_κ ≤ Cλ² at pins). Remark 1's "𝒲 ≪ H_code interactions since t^K ≪ t¹⁴" compares with t¹⁴, but the band is t¹²\|T00\| (\|T00\| = 5.5e-20 at n = 2). Use K large, or Lemma A\* (T1) |
+| E5 | Proposition 4 (fermionic form): "every cluster word of Theorem 3 can be rewritten exactly" as local fermion operators | construction §7 @ f4ac19d3 | GAP (fixable; wording) | §E5 [line-check] |
+| E6 | §8(b): the Araki/PGPH growth is double exponential but irrelevant | construction §8 @ f4ac19d3 | SURVIVES | Agrees with my P3 (numerics) and P2 (Hölder route) |
 
 (Further sibling claims are appended below as they are pushed.)
 
@@ -120,7 +127,31 @@ where Σ_k Ω\*_k(x) z^k = exp(x Σ_k Ω_k z^k). For finite range this is ≈ ex
 
 So the issue is genuine for interacting chains. For free fermions only ω ≤ bandwidth occurs, and the growth is single exponential.
 
-**Numerics** [independent, `imag_time_growth.py` → `.json`]: PENDING (running; see §P3 results below when filled).
+**Numerics** [independent, `imag_time_profile.py` → `.json`; open chains at half filling, A = n_j − ½ at the centre].
+
+**Floating-point warning.** A first attempt (`imag_time_growth.py`, kept for the record, not used) computed ‖A_mn e^{s(E_m−E_n)}‖ directly. Round-off noise of order 1e-16 in A_mn is amplified by e^{sω_max}. For *free* XX this produces spurious slopes d ln G/ds ≈ 14–17, against the exact ≤ 4. The profile script therefore drops entries below 1e-12.
+
+Energy-transfer profile a(ω), the max of \|A_mn\| with \|E_m−E_n\| ∈ [ω, ω+½), given as log₁₀:
+
+| model | ω = 4 | 6 | 8 | 10 | 12 |
+|---|---|---|---|---|---|
+| XX (free), L = 10/12/14 | −14.5 / −15.1 / −15.2 (noise) | noise | noise | noise | noise |
+| XXZ Δ = 1, L = 12 / 14 | −0.8 / −0.8 | −2.5 / −2.6 | −3.9 / −3.9 | −5.3 / −5.4 | −7.2 / −7.3 |
+| XXZ Δ = ½ + NNN J₂ = ½, L = 12 | −0.7 | −2.4 | −3.1 | −4.4 | −5.5 |
+
+Growth slope d ln G/ds over s ∈ [0,1], …, [6,8] (G built from the entries above the floor):
+
+- XX: 3.1, 3.6, 3.8, 3.8, … → saturates below the one-particle bound 4 (bandwidth 2 × 2), at every L. **Single exponential.**
+- XXZ Δ = 1: L = 10: 3.5, 6.3, 10.3, 11.5, 12.1; L = 12: 3.5, 6.4, 11.3, 13.7, 14.4; L = 14: 3.5, 6.5, 11.8, 14.9, 15.8.
+- Non-integrable chain: L = 12: 4.1, 9.6, 12.8, 13.8, 14.3.
+
+**Reading.**
+
+- For interacting chains the slope keeps increasing with s and saturates only at the finite-size ω_max, which grows with L (12, 14.5, 15.5 for L = 10, 12, 14).
+- a(ω) decays faster than exponentially: successive log₁₀ decrements per Δω = 2 are 1.4, 1.4, 1.9.
+- This is consistent with the e^{−cω log ω} profile, and hence with growth faster than any single exponential in the thermodynamic limit, as the PGPH bound allows.
+- Free fermions are genuinely single exponential.
+- So "decay λ/2 against growth rate ~ local norm" is **not** a valid comparison for arbitrarily long excursions when the code is interacting. This is consistent with reduction §6(c). Small sizes cannot separate double exponential from other super-exponential forms; I claim only "not single exponential". [numerical]
 
 **Consequence for Lemma E** [assessment].
 
@@ -223,13 +254,75 @@ The m-dependence of the per-step gain (my P4.1) is handled correctly through m �
    - The uncomputed t¹⁵ payload terms enter δ as C₁₅t³/|T00|. At t = 1.4×10⁻⁷ that is ≈ 0.05·C₁₅ in band units, against δ = 9×10⁻⁹. So the window survives only if C₁₅ ≲ 2×10⁻⁷.
    - The README flags the t¹⁵ issue. I add the quantitative threshold.
 
+## E. construction/ line check (Lemma E, operator form)
+
+[line-check, construction/README.md @ f4ac19d3]
+
+**Lemma 2 (P_W removal).**
+
+- Between b-events, H̃ restricted to an aux sector is (H_code − H^∂_S) ⊗ 1 + D. Its code part does not touch S, so the fictitious code factor of a defect cell is frozen.
+- Every b-event touching a defect cell i applies W_i^\* (reads ⟨ω\|) and, if i stays a defect, outputs ω. Hence, going backwards cyclically from time 0, the state already carries ω at i, and P_W is redundant.
+- The exception is a cell that is a defect at all times and untouched by b-events. Its frozen factor is traced freely and gives d_c, cancelled by d_c^{−u}.
+- Signs: ∂-events carry (−1)(−k) = +, b-events carry −. ✓
+- Both my own construction and theirs confirm this numerically.
+
+**Theorem 1.**
+
+- H̃₀ = H_code ⊗ 1 + Σ_i 1 ⊗ D_i, and the events are (code unit) ⊗ (⊗ aux units). So the trace factorizes into one global code trace and per-cell aux traces.
+- At code times the aux state is \|∅⟩ with D = 0, so each cell's aux trace splits into one matrix element per defect interval.
+- In a history, a ∂-event touching the defects of two components would lie in both footprints. So histories ↔ compatible families is a bijection.
+- Neutrality: the doubled charge is conserved, and ω has charge 0.
+- Hölder (Schatten exponents β/a_j summing to 1) holds for non-Hermitian A_j.
+
+**Theorems 2–3.**
+
+- Reduction (i): three overlap cases plus the interval count 2Σ\|X_e\| + N_wind. ✓
+- Two small slips:
+  - for a winding γ₀-interval there is no "starting point"; any fixed point works;
+  - the slot factor in the a-priori box F, G ≤ 1 is 1 + G^d + G^b + G^dG^b + F ≤ 5, not 4. Since the fixed point has F, G^d = O(ε/λ) and G^b ≤ 3η, the box can be shrunk, and 4 holds.
+- The anchored densities B, D and R follow from (R1) and (R2) plus Σ_j e^{−2(\|i−j\|+1)} ≈ 0.178 ≤ 0.2 in 1D. ✓
+- Interval integrals: BD/(Δ'−R)², etc. ✓
+- Winding term: Δe^{−cβΔ} is decreasing for cβΔ_min ≥ 1, so the bound by Δ_max e^{−(1−3η)Δ_minβ} ≤ ε at β ≥ β₀ holds. ✓
+- Fixed point Φ ≤ 12mε. ✓
+- Banach-algebra KP:
+  - the merge product is commutative and submultiplicative (shuffle partition);
+  - the scalar KP bound on ŵ ≥ ‖A_γ‖ gives absolute convergence in 𝔚;
+  - the Mayer/exponential identity holds coefficientwise in z, and both sides are analytic on \|z\| ≤ 1.
+
+  The KP theorem itself, in its measure-space form with a decay weight, is [recalled] (Ueltschi 2004; Fernández–Procacci 2007). The form used is standard.
+
+**Assessment.** The key idea is sound. The gapless interacting code enters only through one bounded linear functional, applied after the expansion. It replaces the semigroup-domination fallacy of P2 and the imaginary-time locality of P3 by Hölder. I found no counterexample.
+
+What Theorem 3 does **not** give:
+
+1. Any control of ⟨T exp 𝒲⟩/Z_code itself. That is the RG problem, now with retarded multi-time vertices.
+2. The O(t^{2K}) size. This is heuristic (Remark 1). The proved size is first order in t^K/λ.
+3. β < β₀.
+
+None of these is claimed.
+
+## E5. Proposition 4 (fermionic form) — GAP (fixable)
+
+As written, the proof rewrites "every cluster word of Theorem 3", i.e. Ursell-weighted ⋆-products of *overlapping* polymers, by transporting JW strings through the polymer footprint. The transport step uses two facts:
+
+- operators of *compatible* polymers do not act on the transport cell x;
+- the exact sector propagator Ẽ commutes with s_{<x}.
+
+Neither holds inside a cluster (its polymers overlap) or between clusters in T exp(𝒲_F) (clusters are not hard-core). Moreover, after re-expansion of Ẽ, a ∂-event k_X with x ∈ X can be odd on X ∩ {< x} and does not commute with s_{<x}.
+
+So "A_γ = A_γ^F" is **not** an identity in 𝔚. It holds only inside ⟨·⟩ for compatible families at the skeleton level.
+
+**Fix.** Define A_γ^F per polymer, by transport at the skeleton level and then re-expansion. Prove Theorem 1 with A_γ^F (each compatible family gives the same trace, by the stated commutation facts). Then rerun Theorems 2–3 with the same norms. The conclusion of Prop. 4 then follows. The Wick/Grassmann step remains [recalled].
+
 ## Reproducing
 
 From this folder (numpy, scipy):
 
 ```
 python3 opineq_counterexample.py    # < 5 s, writes opineq_counterexample.json
-OMP_NUM_THREADS=4 python3 imag_time_growth.py   # ~30 min (L = 14 sectors), writes imag_time_growth.json
+OMP_NUM_THREADS=4 python3 imag_time_profile.py  # ~6 min, writes imag_time_profile.json
+python3 doubling_check.py           # ~1 min, writes doubling_check.json
+# imag_time_growth.py: first, noise-dominated attempt (see P3); not needed
 ```
 
 ## Provenance
