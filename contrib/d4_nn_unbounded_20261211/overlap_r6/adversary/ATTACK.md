@@ -16,6 +16,16 @@ All scripts in this folder are my own and import nothing from teammates' code (c
   (a word-length chemical potential is range k, not NN). Required: ε_w for every label from the literal bond, and the
   global ground state over **all** contents (not equal contents chosen by hand) at several L and densities.
 
+* **PR9 (12:00 UTC) — scope of any "exhaustive search" no-go from `monoid_search.py`.** A negative result is only as
+  wide as the search: (a) labels are words of length ≤ 3 (padded with 0); longer labels — the natural home of
+  "unbounded" families — are not searched; (b) only product-basis (classical) fragmentation in the given basis:
+  Krylov classes depend only on the bond's 16-node off-diagonal component partition (correct, I checked the logic),
+  but quantum/entangled-basis fragmentation (Temperley–Lieb-type, fine-tuned cancellations) and labels protected by a
+  non-abelian symmetry (SU(2)×U(1) Hubbard is d = 4, NN, c = 2) are outside it; (c) the enumerated classes are C
+  (free vacancy + any partition of the remaining 13) and A/M (≤ m active configurations) — not all Bell(16)/4!
+  partitions; (d) mobility = translation by 2. Any no-go must state these four restrictions verbatim. And a hit with
+  |S| = 4 would be a finite member (beats the T1 ceiling of 3) — not unbounded c (PR6).
+
 ### Objections on WIP
 
 * **CS2 (~11:47 UTC; an earlier draft mislabelled it 12:15) — both |S| = 4 hits of `monoid_search.py` A8 are broken by three-object contents.** Own
@@ -110,6 +120,16 @@ profile, chord fit. `selftest6.py`: XX ring L = 12/14 chord 1.034/1.028; SU(4) s
   and every component carries one invariant value). Their "c ≤ 3" / "c = 1 + frozen labels" is a qualitative
   expectation, not computed; the tw = 0 frozen-order phase has extensive degeneracy lifted only at O(t) via the
   label-dependent diagonal environment, so "c = 1" is exactly the T1/O1 cannot-pass outcome. No objection as a control.
+* **`manybody/heis_pr8.py` (data/heis_pr8.jsonl): SU(n) swap-ring label sector, all contents; D_c (all n species
+  in the global ground state) — n = 2: 4; n = 3, N = 9: 2.18 / 1.82 (lin / one); n = 4, N = 8: 1.30 / 0.757;
+  n = 5, N = 10: 0.584 / 0.557.** Verdict: **stands** (own independent code `heis_own.py`, all contents, bisection;
+  identical to 6 digits, `heis_own.log`). Caveats for the report: (i) these are in units of the label exchange J,
+  which for soft rods is J ~ t δ(s,U) ~ t e^{−2 s} (their summary_table), so the absolute tolerance on species
+  self-energies is ~ t e^{−2 s}/n²; (ii) periodic squeezed ring ignores the charge-momentum twist of the t-J
+  squeezing (small effect on thresholds at these N, but N = n, 2n are strongly finite-size: n = 3 values are
+  non-monotone in N); (iii) `ff_pr8.py` free-fermion D_c·n² → const (0.22, 2.0, 8.1 at ρ = 0.1, 0.3, 0.6) is the
+  correct Fermi-energy scaling (ε_F per species ~ (ρ/n)²). Together: PR8 holds quantitatively — a fixed bond with
+  O(1) self-energy spread keeps O(1) species, and growing n needs spread ≲ J/n².
 * **`manybody/contact.py`: tolerance |dV|/U for |Γ/J| = 1 falls ~ e^{−2 s} (s = 2..10, U = 1, 2, 4).**
   Verdict: **stands with correction (heuristic, not ED).** Own two-species rod ED (`rods_own.py`, `demix_dv.py`,
   N = 4 OBC) finds the demixing crossing E(4,0) = E(2,2) at dV/U = −1.68 for s = 2 (heuristic Γ/J = −2 predicts
