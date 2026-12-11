@@ -10,8 +10,8 @@ per pure vacuum.
 | Item | Outcome |
 |---|---|
 | A. Compiled qubit chain of the literal eight-state bond (l = 8, range 16) | **[numerical, exact to 1e-12]** Every prediction of the compiler theorem holds on rings L = 16, 24 (whole 2^L space) and L = 32 (legal-pattern subspace), and on incompatible rings L = 17, 18, 20, 23. |
-| B(i). Range-10 wall-spacing chain, λ = 0 | c = 1 exactly by reduction to the SU(2) chain; open-chain DMRG reads RESULT_I0 |
-| B(i). Range-10 wall-spacing chain, λ = J | c = 2 exactly by reduction to the SU(3) chain; open-chain DMRG reads RESULT_I1 |
+| B(i). Range-10 wall-spacing chain, λ = 0 | c = 1 exactly by reduction to the SU(2) chain; open-chain readings 0.84 → 0.92 for 32 → 128 cells, extrapolated **1.0 ± 0.1** |
+| B(i). Range-10 wall-spacing chain, λ = J | c = 2 exactly by reduction to the SU(3) chain; open-chain readings 1.54 → 1.68 for 24 → 48 cells, extrapolated **2.0 ± 0.3** (marginal log corrections) |
 | B(i). Family p → c = p − 2 | Exists (range 2p + 2), checked exactly for p = 3..7; **at fixed range c saturates** (range ≤ 10 means p ≤ 4, c ≤ 2). |
 | B(ii). δ = 1/8, h = 1.755, the slopes 3.06 / 2.60 | Converged in χ at L ≤ 80 (48 → 80 reads 2.97 at χ = 256) but a finite-size effect: 80 → 160 reads 2.07 at χ = 256 (≈ 2.3 extrapolated in χ); bulk iDMRG with the chirality broken reads **c = 1.07 ± 0.02** (c = 1 control 1.05 ± 0.04). |
 | B(iii). δ = 3/16, h = 1.783 | Independent iDMRG: **c = 2.00 ± 0.05** (c = 2 control 2.02 ± 0.12). |
@@ -70,7 +70,7 @@ examples of qubit_wall_spacing, the range-16/18 compiled chains and the range-13
 
 | # | Chain (range) | Claimed / suggested | Evidence before this session | This session | Fixed-range family with growing c? |
 |---|---|---|---|---|---|
-| 1 | Wall-spacing chain, spacings {3,4}, λ ∈ {0, J} ([wall_spacing](../../qubit_wall_spacing_20261207/README.md)) (10) | c = 1 → 2 | proved reduction to SU(2)/SU(3) permutation chains + read Sutherland / SU(3)₁; ring ED to L = 24 | WALL_ROW | No: one member. |
+| 1 | Wall-spacing chain, spacings {3,4}, λ ∈ {0, J} ([wall_spacing](../../qubit_wall_spacing_20261207/README.md)) (10) | c = 1 → 2 | proved reduction to SU(2)/SU(3) permutation chains + read Sutherland / SU(3)₁; ring ED to L = 24 | reduction rechecked; qubit DMRG from the embedded state = logical ground state; c(λ=0) = **1.0 ± 0.1**, c(λ=J) = **2.0 ± 0.3** (open chains, extrapolated) | No: one member. |
 | 2 | Wall-spacing family, spacing p only (2p + 2) | c = p − 2, unbounded | proved sector selection, read continuum identification | reduction rechecked exactly for p = 3..7 (`wall_ed.py`) | **No: range grows with c. Saturates at fixed range**: range ≤ 10 gives c ≤ 2. |
 | 3 | Jordan–Wigner free fermions with hopping up to distance r − 1 ([range3](../../qubit_range3_20261210/README.md), REPORT §9.134) (r) | c ≤ r − 1, attained | proved | not rerun (exact) | **Saturates** at r − 1 for fixed range r (c = 2 at range 3, c = 9 at range 10). |
 | 4 | Four-term NN chain δ = 3/16, h = 1.783 ([chirality iMPS](../../d2_xy_yx_chirality_imps_20261118/README.md)) (2) | c ≈ 2 | iDMRG 1.973 ± 0.010; open 1.96 ± 0.08 (L ≤ 384); quartet relevance open | iDMRG, independent code: **2.00 ± 0.05** | Single point. |
@@ -121,13 +121,15 @@ q-averaged entropies of m and 2m).
 | 0 | 2 | 64 | 128 | 0.89 ± 0.03 | 0.93 (64 → 128) |
 | 0 | 2 | 128 | 128 | 0.92 ± 0.01 | — |
 | J | 3 (c = 2) | 12 | 256 | 1.19 ± 0.37 | 1.69 (12 → 24) |
-| J | 3 | 24 | 256 | 1.54 ± 0.24 | SU3_PAIR24 |
-| J | 3 | 48 | 128 | SU3_48 | SU3_PAIR48 |
-| J | 3 | 96 | SU3_CHI96 | SU3_96 | — |
+| J | 3 | 24 | 256 | 1.54 ± 0.24 | 1.73 (24 → 48) |
+| J | 3 | 48 | 128 | 1.68 ± 0.04 | 1.63 (48 → 96, biased low by m = 96) |
+| J | 3 | 96 | 160 (not converged: S_mid +0.023 from χ = 128 to 160) | 1.59 ± 0.05 (lower bound) | — |
 
 Both chains approach their exact c from below with the slow drift expected from the marginally irrelevant current–
 current coupling (log corrections). Extrapolating the SU(2) profile values in 1/ln m, 1/ln²m, 1/ln³m and 1/m gives
-1.14, 1.01, 0.97, 0.95: **c(λ = 0) = 1.0 ± 0.1**. SU3_EXTRAP
+1.14, 1.01, 0.97, 0.95: **c(λ = 0) = 1.0 ± 0.1**. For SU(3) only m = 24 and 48 are converged in χ; extrapolating their profile values in 1/ln m, 1/ln²m
+and 1/m gives 2.32, 1.97, 1.82: **c(λ = J) = 2.0 ± 0.3**, distinguishable from 1 and consistent with 2, but the
+marginal corrections make the finite-size reading poor (1.68 at 48 cells, 194 qubits).
 
 These open-chain numbers are a calibration as much as a measurement: the qubit chain reduces exactly to the SU(2) and
 SU(3) chains (c = 1 and 2, [read]: Sutherland; Affleck), so the finite-size readings above are exactly what any
