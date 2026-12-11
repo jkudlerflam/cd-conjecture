@@ -36,12 +36,22 @@ Spinless fermions on a chain, one orbital per site, filling ν = 1/4:
 | 2 | Compared with one loop at q = 0: one loop predicts runaway for both signs, with ξ₀^{1L} = e^{ℓ*}/Λ = 6.3, 10, 16 and 25 at V = −2, −1.5, −1.2 and −1.0. The measured ξ₁ ≈ 2.2 ξ₀^{1L}, a stable ratio, so one loop over-estimates the q = 0 gap by about 2× in length. | [numerical] vs [heuristic RG] |
 | 3 | Repulsive sign at q = 0: V = +3 locks (c_fes ≈ 1.2 for χ ≥ 48, ξ₁ ≈ 22). At V = +2 the locked branch has lower energy than the unlocked one at equal χ = 96 (ΔE = −3.6e-5), with ξ₁ ≈ 43. One loop puts both signs in runaway, but for V > 0 it predicts ξ₀^{1L} = 77 (V=3) and 560 (V=2). Locking is stronger than one loop predicts, by ~10× in ξ at V = +2. This is provisional, since the V > 0 branches were not χ-extrapolated. | [numerical] |
 | 4 | For q > 0 (V < 0), the gapped phase is a commensurate plateau. Below q_c the ground state barely depends on φ: at V = −1.5 and χ = 96, ξ₁ = 17.84, 17.86, 17.87, 17.9 for q = 0, 0.068, 0.136, 0.271, and E − E(q=0) ∝ φ² (+3.4e-5, +1.35e-4). Above q_c a c = 2 branch with ξ₁ ∝ ξ_χ takes over. This is the commensurate–incommensurate (Pokrovsky–Talapov-type) locking of the Cooper phase. | [numerical] |
-| 5 | **Numerical boundary q_c(V)**: I compared the χ→∞ energies of the locked and unlocked branches (`compare.py`). The results: q_c(−1.25) ∈ (0.203, 0.271), q_c(−1.5) ∈ (0.271, 0.339), q_c(−1.75) > 0.406 and q_c(−2.0) ∈ (0.406, 0.607). V = −1.0 is locked or marginal up to q = 0.136 and unlocked at 0.170 (limited by ξ₁ ≳ ξ_χ). Equivalently, g_c(q) is ≈ −1.0 to −1.25 at q = 0.2 and ≈ −1.25 to −1.5 at q = 0.27. | [numerical] |
+| 5 | **Numerical boundary q_c(V)** from comparing the χ→∞ energies of the locked and unlocked branches, each seeded both ways (`branch.py`, `compare.py`): q_c(−1.25) ∈ (0.20, 0.27); q_c(−1.5) ≈ 0.27, where the branches are degenerate to 3e-6 with locked at 0.136 and unlocked at 0.339; q_c(−1.75) ∈ (0.34, 0.41); q_c(−2.0) ∈ (0.41, 0.50). V = −1.0 is unresolved because ξ₁ ≳ ξ_χ already at q = 0; it is unlocked at q ≥ 0.17. Inverting gives the critical coupling at fixed q: V_c ≈ −1.25 at q = 0.20, ≈ −1.5 at q = 0.27, between −1.75 and −2.0 at q = 0.41, and between −2.0 and −2.25 (one-sided) at q = 0.5. In all cases q_c ξ₁(q=0) ≈ 6–8. | [numerical] |
 | 6 | **One-loop prediction** (fragility.py, bare Fermi data, Λ = half separation): q_c^{1L} = 0.039, 0.068, 0.094, 0.121 and 0.146 at V = −1.0, −1.25, −1.5, −1.75 and −2.0. At fixed q: V_c^{1L} = −1.25 (q=0.068), −1.87 (0.136), −2.66 (0.203), −3.39 (0.271). With Λ = 0.1, q_c^{1L} is ≈ 3.7× smaller still (0.014 to 0.040). | [heuristic RG] |
-| 7 | **Calibration: the one-loop criterion is optimistic.** It predicts gaplessness where the system is gapped. The true q_c is 3–4× the one-loop q_c with Λ = half separation, and ≈ 10–15× with Λ = 0.1. At fixed q the true critical |V| is 2–2.5× smaller than one loop's. In RG time the switch-off must be moved from ℓ_q = ln(Λ/q) to about ℓ_q + 1.2 (Λ = half separation) or ℓ_q + 2.5 (Λ = 0.1). Equivalently q_c ξ₁ ≈ 7–8, not ~1. | [numerical] vs [heuristic RG] |
-| 8 | **Part of the miss is one-body.** Self-consistent Fock (`hf.py`) reduces q by ×0.63 at V = −1.5 (attraction), because the Fock term renormalises the chirality invariant. It increases q for V > 0 (×1.6 at V = +1, and a Lifshitz transition to 2 Fermi points for φ ≥ 0.3, V = +2). One loop on HF-dressed Fermi data (`hf_oneloop.py`) gives V_c = −1.10, −1.45, −2.05, −2.65 at q = 0.068, 0.136, 0.271, 0.406. That is still optimistic, by a factor ≈ 1.5 in V or ≈ 2 in q. | [mean field] + [heuristic RG] |
+| 7 | **Calibration: the one-loop criterion is optimistic.** It predicts gaplessness in regions where the system is actually gapped. Measured against the one-loop q_c with Λ = half separation, the true q_c is larger by a factor ≈ 3.1 ± 0.3, consistently across V = −1.25 to −2 (2.9–4.0, ≈2.9, 2.8–3.4, 2.8–3.4). With Λ = 0.1 the factor is ≈ 10–14. At fixed q, the true critical |V| is smaller than one loop's by a factor of 2.1 (q = 0.20) and 2.3 (q = 0.27). At q = 0.41 one loop predicts no gap at all before the forward vertex leaves weak coupling. In RG time, the switch-off must move from ℓ_q = ln(Λ/q) to ≈ ℓ_q + 1.1 (Λ = half separation) or ℓ_q + 2.4 (Λ = 0.1). | [numerical] vs [heuristic RG] |
+| 8 | **Part of the miss is one-body.** Self-consistent Fock (`hf.py`) reduces q by ×0.63 at V = −1.5 (attraction), because the Fock term renormalises the chirality invariant. It increases q for V > 0 (×1.6 at V = +1, and a Lifshitz transition to 2 Fermi points for φ ≥ 0.3, V = +2). One loop on HF-dressed Fermi data (`hf_oneloop.py`) gives V_c = −1.10, −1.45, −2.05, −2.65 at q = 0.068, 0.136, 0.271, 0.406. That is still optimistic: true V_c is −1.5 against −2.05 at q = 0.27, and −1.75 to −2 against −2.65 at q = 0.41. This is a factor ≈ 1.3–1.4 in V and ≈ 1.6–1.9 in q. | [mean field] + [heuristic RG] |
 | 9 | **Higher-order processes do not matter here.** At ν = 1/4, the 16-fermion umklapp l = (4,−4,4,−4) is exactly resonant for every φ (Luttinger's theorem), but its free dimension is 32. The nearest sextic for φ = 0.1 has mismatch 0.0043 and free dimension 7. Both are irrelevant at any coupling reached here, and no locking was seen that the Cooper channel does not explain. The beyond-one-loop effect is the non-perturbative C–IC locking of the *same* Cooper channel, plus the HF renormalisation of q. It is not a new process. | [exact] (kinematics) + [numerical] |
-| 10 | Implication for d = 8 (extrapolation, not tested): with t_c ∝ ℓ_q^{-1/2} (degree-two flow, ℓ* = s*/(C t²)), the n = 2 COEFFICIENT member with Λ = 0.1 and Δ_ps = 1.92e-4 has ℓ_q = 6.25. Using the toy shift (q_c ≈ 3.5·(sep/2)·e^{−ℓ*}, sep/2 = 0.41) gives an effective ℓ_q ≈ 8.9, so t_c falls by ≈ 0.84, e.g. 1.13e-4 → ≈ 0.95e-4. The log makes the correction mild. The fragility caveat about Hartree–Fock shrinking the margin adds to it, and for n = 2 that margin bound (t ≲ 4e-5) is already the tighter one. | [heuristic] |
+| 10 | Implication for d = 8 (extrapolation, not tested): with t_c ∝ ℓ_q^{-1/2} (degree-two flow, ℓ* = s*/(C t²)), the n = 2 COEFFICIENT member with Λ = 0.1 and Δ_ps = 1.92e-4 has ℓ_q = 6.25. Using the toy shift (q_c ≈ 3.1·(sep/2)·e^{−ℓ*}, sep/2 = 0.41) gives an effective ℓ_q ≈ 8.8, so t_c falls by ≈ 0.84, e.g. 1.13e-4 → ≈ 0.95e-4. The log makes the correction mild. The fragility caveat about Hartree–Fock shrinking the margin adds to it, and for n = 2 that margin bound (t ≲ 4e-5) is already the tighter one. | [heuristic] |
+
+### g_c(q) summary (V < 0, ν = 1/4)
+
+| V | q_c numerics | q_c one loop, Λ = sep/2 | q_c one loop, Λ = 0.1 | ratio (sep/2) | ξ₁(q=0) | ξ₀^{1L} |
+|---|---|---|---|---|---|---|
+| −1.0 | ≲ 0.17 (unresolved) | 0.039 | ≈ 0.014 | — | ≳ 60 | 25 |
+| −1.25 | 0.20–0.27 | 0.068 | 0.017 | 2.9–4.0 | 35 | 16–19 |
+| −1.5 | ≈ 0.27 | 0.094 | 0.026 | ≈ 2.9 | 23 | 10 |
+| −1.75 | 0.34–0.41 | 0.121 | 0.033 | 2.8–3.4 | 18 | ~8 |
+| −2.0 | 0.41–0.50 | 0.146 | 0.040 | 2.8–3.4 | 13 | 6.3 |
 
 ## Evidence details
 
@@ -64,16 +74,20 @@ stuck). So the boundary is decided on energies, as follows:
 * `compare.py` extrapolates each branch with E(χ) = E∞ + a/ξ_χ². For c = 2 and V = 0 this ansatz holds:
   a ≈ 0.087 at χ = 32, 64, 128.
 
-Examples:
-* q = 0.136, V = −1.0: the unlocked seed relaxes into the locked state at χ = 96, with the same E and ξ₁ = 34.
-* q = 0.136, V = −1.5: the unlocked seed (`warm.py`) relaxes to the locked state at the same energy, −0.6247577.
-* q = 0.271, V = −1.5: the locked state persists to χ = 160 (ξ₁ = 19.5, ξ_χ = 152, c_fes(64–160) = 1.03).
-* q = 0.339, V = −1.5: the unlocked branch has E∞ lower by 1.3e-4. At χ = 128 both seeds converge to the unlocked
-  state.
-* q = 0.271, V = −1.25: both seeds give unlocked, with E(χ=128) = −0.603058, below the locked E∞ estimate of ≈ −0.60300.
-
-TODO-final: the two runs `branchU3_*` (unlocked seed at (q,V) = (0.271,−1.5) to χ = 160 and (0.203,−1.25)) settle the
-lower brackets; see the last section.
+Examples, as (q, V):
+* (0.136, −1.0) and (0.136, −1.25): the unlocked seed relaxes into the locked state, with the same E and ξ₁.
+* (0.136, −1.5): the unlocked seed (`warm.py`) relaxes into the locked state at the same energy, −0.6247577.
+* (0.271, −1.5): the locked state persists to χ = 160 (ξ₁ = 19.5, ξ_χ = 152, c_fes(64–160) = 1.03). The unlocked
+  seed stays unlocked: E(160) = −0.6243669, ξ₁ = 385, ξ_χ = 312. The extrapolated energies agree to 3e-6, so this
+  point is the transition.
+* (0.339, −1.5): the unlocked E∞ is lower by 2e-4. At χ = 128 both seeds converge to the unlocked state.
+* (0.271, −1.25): both seeds give unlocked, E(128) = −0.603058, below the locked E∞ estimate of ≈ −0.60300.
+* (0.203, −1.25): locked, but marginal (ΔE∞ = −9e-6).
+* (0.339, −1.75) and (0.406, −2.0): the unlocked seed relaxes into the locked state.
+* (0.406, −1.75) and (0.500, −2.0): unlocked, with ΔE∞ = +1.3e-4 and +9e-5. In both cases the cold start had stayed
+  in a *metastable locked* state up to χ = 96. So cold-start verdicts are not reliable on either side; only
+  two-seed energy comparisons are used for q_c.
+* The cold start at (0.237, −1.25) jumped at χ = 96 to a non-variational state and is ignored.
 
 Data: `data/idmrg_*.json` (cold-start χ series), `data/branch_*.json`, `data/warm_*.json`, `data/summary.json`
 (`analyze.py`), `data/compare.json`, `data/oneloop.json`, `data/hf.json`, `data/hf_oneloop.json`,
@@ -103,7 +117,8 @@ that load.
   and may shrink at weak coupling.
 * V ≤ −2.5: the Luttinger matrix is non-positive (compressibility instability at RPA level). V = −3 gave erratic
   iDMRG and is excluded. The boundary was mapped only for −2 ≤ V ≤ −1.
-* V > 0 boundary at q > 0: one loop gives q_c^{1L}(V=+3) = 0.013. At q = 0.068 and 0.136, only the unlocked branch
-  was found from cold starts, which is consistent but not a test. HF makes q grow with V > 0.
+* V > 0 boundary at q > 0 is **unresolved**. One loop gives q_c^{1L}(V=+3) = 0.013. At q = 0.068, cold and seeded runs
+  give non-variational sequences: E(χ=96, 128) lies above E(χ=64), so these runs are not trustworthy. HF makes q grow
+  with V > 0 and can trigger a Lifshitz transition. For V > 0, only the q = 0 lock (claim 3) is reported.
 * Toy ≠ member: the d = 8 members have velocities ~1e-4, Λ = 0.1, and different vertex structure (forward/Cooper
   ratio). The toy tests the *criterion*, not the members.

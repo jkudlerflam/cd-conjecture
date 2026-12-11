@@ -93,16 +93,34 @@
   "phi": 0.3,
   "q": 0.40613625354869054,
   "V": -2.0,
-  "E_locked": -0.6700588156055834,
+  "E_locked": -0.6700599869077623,
   "chis_locked": [
-   48,
    64,
-   96
+   96,
+   128
   ],
   "E_unlocked": null,
   "chis_unlocked": null,
   "gs": "locked*",
   "dE": null
+ },
+ {
+  "phi": 0.37,
+  "q": 0.5002403799773791,
+  "V": -2.0,
+  "E_locked": -0.6694620825701966,
+  "chis_locked": [
+   48,
+   64,
+   96
+  ],
+  "E_unlocked": -0.6695547325763529,
+  "chis_unlocked": [
+   96,
+   128
+  ],
+  "gs": "unlocked",
+  "dE": 9.265000615632513e-05
  },
  {
   "phi": 0.45,
@@ -150,6 +168,21 @@
   "dE": null
  },
  {
+  "phi": 0.25,
+  "q": 0.33870796632137434,
+  "V": -1.75,
+  "E_locked": -0.6466641681782376,
+  "chis_locked": [
+   64,
+   96,
+   128
+  ],
+  "E_unlocked": null,
+  "chis_unlocked": null,
+  "gs": "locked*",
+  "dE": null
+ },
+ {
   "phi": 0.3,
   "q": 0.40613625354869054,
   "V": -1.75,
@@ -159,10 +192,13 @@
    64,
    96
   ],
-  "E_unlocked": null,
-  "chis_unlocked": null,
-  "gs": "locked*",
-  "dE": null
+  "E_unlocked": -0.646430750426435,
+  "chis_unlocked": [
+   96,
+   128
+  ],
+  "gs": "unlocked",
+  "dE": 0.0001257196626128776
  },
  {
   "phi": 0.0,
@@ -219,12 +255,14 @@
    128,
    160
   ],
-  "E_unlocked": -0.6243416329467142,
+  "E_unlocked": -0.6243699624785244,
   "chis_unlocked": [
-   96
+   96,
+   128,
+   160
   ],
-  "gs": "locked",
-  "dE": -2.534415533572698e-05
+  "gs": "unlocked",
+  "dE": 2.985376474473611e-06
  },
  {
   "phi": 0.25,
@@ -235,13 +273,14 @@
    48,
    64
   ],
-  "E_unlocked": -0.6241917937612245,
+  "E_unlocked": -0.6242779658358937,
   "chis_unlocked": [
+   64,
    96,
    128
   ],
   "gs": "unlocked",
-  "dE": 0.00013008311414319795
+  "dE": 0.00021625518881240868
  },
  {
   "phi": 0.3,
@@ -307,11 +346,11 @@
   "phi": 0.1,
   "q": 0.13568191310654143,
   "V": -1.25,
-  "E_locked": -0.6034113837256381,
+  "E_locked": -0.603409985619889,
   "chis_locked": [
-   48,
    64,
-   96
+   96,
+   128
   ],
   "E_unlocked": null,
   "chis_unlocked": null,
@@ -328,10 +367,13 @@
    64,
    96
   ],
-  "E_unlocked": null,
-  "chis_unlocked": null,
-  "gs": "locked*",
-  "dE": null
+  "E_unlocked": -0.6032297136474226,
+  "chis_unlocked": [
+   96,
+   128
+  ],
+  "gs": "locked",
+  "dE": -8.772464539341662e-06
  },
  {
   "phi": 0.175,
@@ -571,11 +613,11 @@
   "V": 3.0,
   "E_locked": null,
   "chis_locked": null,
-  "E_unlocked": -0.40791143923262796,
+  "E_unlocked": -0.407901683832861,
   "chis_unlocked": [
-   48,
    64,
-   96
+   96,
+   128
   ],
   "gs": "unlocked*",
   "dE": null
