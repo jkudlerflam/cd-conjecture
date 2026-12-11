@@ -191,6 +191,7 @@
 | d7 | 18 | yes | projmax | 0.616 | 1.188 | 2.265 | 4.330 | 8.375 | 10.385 | 2e-15 | 0.0 | True |
 | d7 | 18 | yes | ferro0 | 1.500 | 2.000 | 3.000 | 5.000 | 9.000 | 11.000 | 0e+00 | 0.0 | True |
 | d7 | 18 | yes | swap | 0.500 | 1.000 | 2.000 | 4.000 | 8.000 | 10.000 | 2e-14 | 0.0 | True |
+| d7 | 18 | yes | rand | 0.484 | 1.219 | 2.244 | 4.261 | 8.272 | 10.275 | 7e-13 | 0.0 | True |
 | d8 | 14 | yes | rand | 0.660 | 1.247 | 2.271 | 4.286 | 8.295 | 10.297 | 3e-13 | 0.0 | True |
 | d8 | 14 | yes | antiproj | -0.250 | 0.500 | 2.000 | 4.000 | 8.000 | 10.000 | 3e-15 | 0.0 | True |
 | d8 | 14 | yes | mswap | 0.500 | 1.000 | 2.000 | 4.000 | 8.000 | 10.000 | 0e+00 | 0.0 | True |
@@ -214,3 +215,32 @@
 | d8 | 17 | no | rand | -0.550 | -0.029 | 0.764 | 1.793 | 3.808 | 4.811 | - | - | True |
 | d8 | 17 | no | antiproj | -1.990 | -1.000 | -0.000 | 1.000 | 3.000 | 4.000 | - | - | True |
 | d8 | 17 | no | mswap | -0.881 | -0.384 | 0.310 | 1.398 | 3.444 | 4.454 | - | - | True |
+| d8 | 16 | no | rand | -0.421 | 0.086 | 0.628 | 1.651 | 3.665 | 4.668 | - | - | True |
+
+| design (range) | L | l divides L | #bonds | worst margin/Delta at kappa=0.5 | 1 | 2 | 4 | 5 | worst - (kappa-4) at kappa=4 | max legal spec err | leakage |
+|---|---:|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| d3 (6) | 8 | yes | 10 | 0.830 (diagrand) | 1.830 (diagrand) | 3.830 (diagrand) | 7.830 (diagrand) | 9.830 (diagrand) | 7.830 | 3e-14 | 0.0 |
+| d3 (6) | 9 | no | 10 | -0.500 (antiproj) | -0.000 (antiproj) | 1.000 (antiproj) | 3.000 (antiproj) | 4.000 (antiproj) | 3.000 | 0e+00 | - |
+| d3 (6) | 10 | no | 10 | -1.000 (antiproj) | -0.000 (antiproj) | 2.000 (antiproj) | 6.000 (antiproj) | 8.000 (antiproj) | 6.000 | 0e+00 | - |
+| d3 (6) | 11 | no | 10 | -1.500 (antiproj) | -1.000 (antiproj) | -0.000 (antiproj) | 2.000 (antiproj) | 3.000 (antiproj) | 2.000 | 0e+00 | - |
+| d3 (6) | 12 | yes | 10 | -0.593 (diagrand) | 1.147 (diagrand) | 3.147 (diagrand) | 7.147 (diagrand) | 9.147 (diagrand) | 7.147 | 6e-14 | 0.0 |
+| d3 (6) | 13 | no | 10 | -0.500 (antiproj) | -0.000 (antiproj) | 1.000 (antiproj) | 3.000 (antiproj) | 4.000 (antiproj) | 3.000 | 0e+00 | - |
+| d3 (6) | 14 | no | 10 | -1.000 (antiproj) | -0.000 (antiproj) | 2.000 (antiproj) | 6.000 (antiproj) | 8.000 (antiproj) | 6.000 | 0e+00 | - |
+| d3 (6) | 15 | no | 10 | -1.500 (antiproj) | -1.000 (antiproj) | -0.000 (antiproj) | 2.000 (antiproj) | 3.000 (antiproj) | 2.000 | 0e+00 | - |
+| d3 (6) | 16 | yes | 10 | -0.178 (diagrand) | 1.562 (diagrand) | 3.562 (diagrand) | 7.562 (diagrand) | 9.562 (diagrand) | 7.562 | 1e-13 | 0.0 |
+| d4 (7) | 10 | yes | 10 | 0.565 (antiproj) | 2.000 (antiproj) | 4.000 (antiproj) | 8.000 (antiproj) | 10.000 (antiproj) | 8.000 | 5e-14 | 0.0 |
+| d4 (7) | 11 | no | 10 | -0.980 (antiproj) | -0.000 (antiproj) | 1.000 (antiproj) | 3.000 (antiproj) | 4.000 (antiproj) | 3.000 | 0e+00 | - |
+| d4 (7) | 12 | no | 10 | -1.000 (antiproj) | 0.000 (antiproj) | 1.000 (antiproj) | 3.000 (antiproj) | 4.000 (antiproj) | 3.000 | 0e+00 | - |
+| d4 (7) | 13 | no | 10 | -1.500 (antiproj) | -1.000 (antiproj) | -0.000 (antiproj) | 2.000 (antiproj) | 3.000 (antiproj) | 2.000 | 0e+00 | - |
+| d4 (7) | 14 | no | 10 | -1.500 (antiproj) | -1.000 (antiproj) | 0.000 (antiproj) | 2.000 (antiproj) | 3.000 (antiproj) | 2.000 | 0e+00 | - |
+| d4 (7) | 15 | yes | 10 | 0.522 (antiproj) | 1.740 (diagrand) | 3.740 (diagrand) | 7.740 (diagrand) | 9.740 (diagrand) | 7.740 | 1e-13 | 0.0 |
+| d7 (9) | 13 | no | 7 | -0.500 (antiproj) | -0.000 (antiproj) | 1.000 (antiproj) | 3.000 (antiproj) | 4.000 (antiproj) | 3.000 | 0e+00 | - |
+| d7 (9) | 14 | no | 7 | -1.000 (antiproj) | 0.000 (antiproj) | 1.143 (antiproj) | 3.000 (antiproj) | 4.000 (antiproj) | 3.000 | 0e+00 | - |
+| d7 (9) | 15 | no | 7 | -1.000 (antiproj) | 0.000 (antiproj) | 2.000 (antiproj) | 6.000 (antiproj) | 8.000 (antiproj) | 6.000 | 0e+00 | - |
+| d7 (9) | 16 | no | 7 | -1.500 (antiproj) | -1.000 (antiproj) | 0.000 (antiproj) | 2.000 (antiproj) | 3.000 (antiproj) | 2.000 | 0e+00 | - |
+| d7 (9) | 17 | no | 7 | -1.500 (antiproj) | -1.000 (antiproj) | 0.000 (antiproj) | 2.000 (antiproj) | 3.000 (antiproj) | 2.000 | 0e+00 | - |
+| d7 (9) | 18 | yes | 7 | 0.500 (antiproj) | 2.000 (mswap) | 4.000 (antiproj) | 8.000 (mswap) | 10.000 (antiproj) | 8.000 | 7e-13 | 0.0 |
+| d8 (10) | 14 | yes | 7 | 0.500 (antiproj) | 2.000 (mswap) | 4.000 (mswap) | 8.000 (antiproj) | 10.000 (mswap) | 8.000 | 3e-13 | 0.0 |
+| d8 (10) | 15 | no | 7 | -0.995 (antiproj) | 0.000 (antiproj) | 1.089 (mswap) | 3.000 (antiproj) | 4.000 (antiproj) | 3.000 | 0e+00 | - |
+| d8 (10) | 16 | no | 7 | -1.000 (antiproj) | 0.000 (antiproj) | 1.000 (antiproj) | 3.000 (antiproj) | 4.000 (antiproj) | 3.000 | 0e+00 | - |
+| d8 (10) | 17 | no | 3 | -1.000 (antiproj) | -0.000 (antiproj) | 1.000 (antiproj) | 3.000 (antiproj) | 4.000 (antiproj) | 3.000 | 0e+00 | - |
