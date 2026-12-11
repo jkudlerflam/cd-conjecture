@@ -14,11 +14,12 @@ Exact charges: kink number (on-site U(1), charges [0,1,1,1]); for 'shift' each k
 Family parameter n is fixed at 4 (the number of phases cannot exceed d for an on-site Z_n): NO FAMILY.
 Ratio of nonzero coefficients: t : lam : mu.
 
-Expected: 'shift', sign=+1: three kink flavours + vacancy with label exchange at the hop order, label-blind,
-non-stoquastic: the XY-anisotropic SU(4) chain, c = 3 at the symmetric filling (starting-points thread item 5
-reads c ~ 3 at Delta = 0); this is the ceiling of the domain-type mechanism at d = 4, not a family.
-'shift', sign=-1: stoquastic, ferromagnetic labels (obstruction O1).  'potts': kink types not conserved; numerics
-in labels_r3/domain_types/README.md (frustrated sign: frustration-free degenerate; stoquastic: c_label -> 0).
+Expected: 'shift': three kink flavours + vacancy, passing = hopping (label exchange at the hop order); like pairs
+have no move, so unlike neighbours are favoured (2').  It is the XY-anisotropic SU(4) chain (swap minus its
+diagonal), i.e. the Delta = 0 point of the starting-points thread's item 5 (c ~ 3); the sign of t is gauge-irrelevant
+(inversion parity).  [numerical] ring L = 8, density 3/4, equal content: c_chord 3.80 vs SU(4) calibration 3.74.
+This is the ceiling of the domain-type mechanism at d = 4 (c = 3), not a family and not new physics.
+'potts': kink types not conserved; numerics in labels_r3/domain_types/README.md (B3).
 """
 import os, sys
 import numpy as np
