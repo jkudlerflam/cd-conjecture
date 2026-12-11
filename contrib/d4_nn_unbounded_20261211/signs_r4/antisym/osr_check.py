@@ -23,6 +23,7 @@ def bond_op(v, L, i):
                    sp.identity(4**(L - i - 2), format='csr'), format='csr')
 
 def main(s, g, kind, seed, lams=(0.005, 0.01, 0.02)):
+    lams = tuple(float(x) for x in sys.argv[5].split(',')) if len(sys.argv) > 5 else lams
     rng = np.random.default_rng(seed)
     v = rng.normal(size=(16, 16)); v = (v + v.T) / 2
     if kind == 'stoq':
@@ -71,6 +72,7 @@ def main(s, g, kind, seed, lams=(0.005, 0.01, 0.02)):
         # coefficient of P after removing identity: beta = (tr HP - tr H tr P / m) / (tr P^2 - tr P^2 / m)
         beta = (np.trace(Heff @ Pm) - np.trace(Heff) * n / m) / (m - n * n / m)
         out['sv'].append(sv.tolist()); out['swap_coef'].append(float(beta))
+        off = Heff - np.diag(np.diag(Heff)); out.setdefault('max_offdiag', []).append(float(off.max()))
     sv = np.array(out['sv'])
     expo = np.log(sv[1:] / sv[:-1]) / np.log(np.array(lams[1:]) / np.array(lams[:-1]))[:, None]
     out['exponents'] = expo.tolist()
@@ -79,6 +81,7 @@ def main(s, g, kind, seed, lams=(0.005, 0.01, 0.02)):
     for i in range(sv.shape[1]):
         print(f"{i:2d}  {sv[0,i]:.3e}   " + " ".join(f"{e:5.2f}" for e in expo[:, i]))
     print("swap coefficient beta(lam):", ["%.3e" % b for b in out['swap_coef']])
+    print("max off-diagonal entry of H_eff(lam):", ["%.3e" % b for b in out['max_offdiag']])
     json.dump(out, open(f"data_osr_s{s}_g{g}_{kind}_{seed}.json", 'w'), indent=1)
 
 if __name__ == '__main__':
