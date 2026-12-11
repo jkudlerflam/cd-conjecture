@@ -1,0 +1,10 @@
+(a) JW image of parity-even range-3 fermion operators has qubit support 3: True
+(b) L=6 N=2 fermionic: 22 fundamental cycles, violations of [cycle sign == perm parity]: 0, connected=True
+(b) L=6 N=2 bosonic  : 22 fundamental cycles, violations of [cycle sign == +1]: 0, connected=True
+(b) L=7 N=3 fermionic: 76 fundamental cycles, violations of [cycle sign == perm parity]: 0, connected=True
+(b) L=7 N=3 bosonic  : 76 fundamental cycles, violations of [cycle sign == +1]: 0, connected=True
+(b) L=8 N=4 fermionic: 191 fundamental cycles, violations of [cycle sign == perm parity]: 0, connected=True
+(b) L=8 N=4 bosonic  : 191 fundamental cycles, violations of [cycle sign == +1]: 0, connected=True
+(b) L=9 N=3 fermionic: 232 fundamental cycles, violations of [cycle sign == perm parity]: 0, connected=True
+(b) L=9 N=3 bosonic  : 232 fundamental cycles, violations of [cycle sign == +1]: 0, connected=True
+runtime 31.8s
