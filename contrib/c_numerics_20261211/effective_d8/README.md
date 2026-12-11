@@ -59,8 +59,10 @@ open chains. For F gapless free Fermi pairs it equals F whatever the velocities 
    * **F = 2** (the walk-1/8 n = 2 momenta) is stable: c = 1.97 ± 0.09 at V = +1 and 2.06 ± 0.06 at V = −1. At V = 4 it
      becomes an insulating product state (c ≈ 0).
    * **F = 3** (the n = 3 momenta, half filling, k → π − k symmetric Fermi set) loses entanglement already at small V.
-     At V = 0.25, c = 2.4 ± 0.4 (N = 96). At V = 0.5, c = 2.1 ± 0.8 at N = 96 and 1.2 ± 0.5 at N = 192, so the
-     deficit grows with size. It is fully gapped at V = 1, where S saturates at 1.29. This is the umklapp /
+     At V = 0.25, c = 2.4 ± 0.4 (N = 96). At V = 0.5 the entropy is about 0.5 below the free chain at N = 96 (the
+     V = 0 control's deficit is 0.04). An N = 192 point (1.2 ± 0.5) was withdrawn: the same script reads only
+     1.33 ± 0.21 on the exact c = 3 chain at N = 192, so it carries no information and no size trend is claimed
+     ([ATTACK.md](../adversary/ATTACK.md)). V = 0.25 is indistinguishable from the control. It is fully gapped at V = 1, where S saturates at 1.29. This is the umklapp /
      k_a + k_b = π channel that the real members leave open.
    * **F = 4** (the n = 6 momenta) is fully gapped at V = 1, where S saturates at 0.83.
 
@@ -166,7 +168,7 @@ smoothing widths. The error is the spread. c = F + Δc. At N = 96 the same chord
 | 3 (wall_n3) | +0.25 | 2.4 ± 0.4 | 8e-6 | entropy below free by 0.1–0.25 |
 | 3 | +0.5 | 2.1 ± 0.8 | 1e-6 | entropy below free by ~0.5, uniformly |
 | 3 | +1 | 0.1 ± 0.2 (S saturates at 1.29) | 2e-10 | fully gapped |
-| 3 | +0.5, N = 192 | 1.2 ± 0.5 (raw chord fit 1.09; free 2.89) | 2e-6 | entropy deficit grows with N (0.5 → 0.8): flows toward gapping |
+| 3 | +0.5, N = 192 | withdrawn (estimator reads 1.33 ± 0.21 on the exact c = 3 control at this N) | 2e-6 | no size trend claimed |
 | 4 (wall_n6) | +1 | ≈ 0 (S saturates at 0.83; Δc = −1.6 ± 2 is boundary-dominated) | 4e-10 | fully gapped |
 
 The DMRG was validated against exact free entropies on the F = 2 chain at V = 0 and N = 48, where they agree to 6e-4.

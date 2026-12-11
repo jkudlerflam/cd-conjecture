@@ -55,7 +55,7 @@ c = value ± stat ± sys as returned by the estimator; "bias" = value − true c
 Full rows (L = 32..1024) in `data/ff_log2.txt`, `data/ff_generic.json`.
 
 Findings [numerical]:
-* **Ring entropy is the best estimator** for multi-pair systems: |bias| ≤ 0.03 for L ≥ 256 up to F = 6; small rings
+* **Ring entropy is the best estimator** for multi-pair systems: |bias| ≤ 0.03 when L·δk_min ≳ 50 (L ≥ 512 for generic random seas; the adversary found +0.07 and +0.10 at L = 257 for F = 3, 6 with Fermi points 0.16 apart) up to F = 6; small rings
   overestimate (F = 6, L = 65: 6.67). Its quoted sys is conservative (≥ |bias|) for L ≥ 128.
 * **Open-chain fits are biased low** with incommensurate Fermi points and the bias grows with F: −0.05 (F=1, L=64),
   −0.10 (F=3, L=256), −0.4 (F=6, L=256), still −0.2 at F = 6, L = 512. The quoted sys does **not** cover this bias

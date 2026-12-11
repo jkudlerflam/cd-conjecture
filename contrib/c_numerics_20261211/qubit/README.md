@@ -11,10 +11,10 @@ per pure vacuum.
 |---|---|
 | A. Compiled qubit chain of the literal eight-state bond (l = 8, range 16) | **[numerical, exact to 1e-12]** Every prediction of the compiler theorem holds on rings L = 16, 24 (whole 2^L space) and L = 32 (legal-pattern subspace), and on incompatible rings L = 17, 18, 20, 23. |
 | B(i). Range-10 wall-spacing chain, λ = 0 | c = 1 exactly by reduction to the SU(2) chain; open-chain readings 0.84 → 0.92 for 32 → 128 cells, extrapolated **1.0 ± 0.1** |
-| B(i). Range-10 wall-spacing chain, λ = J | c = 2 exactly by reduction to the SU(3) chain; open-chain readings 1.54 → 1.68 for 24 → 48 cells, extrapolated **2.0 ± 0.3** (marginal log corrections) |
+| B(i). Range-10 wall-spacing chain, λ = J | c = 2 exactly by reduction to the SU(3) chain; open-chain readings 1.54 (24 cells) and 1.71 (48 cells, χ = 256, corrected by the adversary) approach it from below; iDMRG of the same logical ULS chain gives 1.99–2.02. No extrapolated error bar is quoted |
 | B(i). Family p → c = p − 2 | Exists (range 2p + 2), checked exactly for p = 3..7; **at fixed range c saturates** (range ≤ 10 means p ≤ 4, c ≤ 2). |
-| B(ii). δ = 1/8, h = 1.755, the slopes 3.06 / 2.60 | Converged in χ at L ≤ 80 (48 → 80 reads 2.97 at χ = 256) but a finite-size effect: 80 → 160 reads 2.07 at χ = 256 (≈ 2.3 extrapolated in χ); bulk iDMRG with the chirality broken reads **c = 1.07 ± 0.02** (c = 1 control 1.05 ± 0.04). |
-| B(iii). δ = 3/16, h = 1.783 | Independent iDMRG: **c = 2.00 ± 0.05** (c = 2 control 2.02 ± 0.12). |
+| B(ii). δ = 1/8, h = 1.755, the slopes 3.06 / 2.60 | Converged in χ at L ≤ 80 (48 → 80 reads 2.97 at χ = 256) but a finite-size effect: 80 → 160 reads 2.07 at χ = 256 (≈ 2.3 extrapolated in χ); bulk iDMRG with the chirality broken reads **c ≈ 1** (slopes 1.14 → 1.05, drifting down; c = 1 control 1.05 ± 0.04). |
+| B(iii). δ = 3/16, h = 1.783 | Independent iDMRG: **c = 2.00 ± 0.05** fit error; the c = 2 control at the same settings scatters by ±0.12, which is the honest error. |
 
 ## A. Compiled qubit version of the eight-state family
 
