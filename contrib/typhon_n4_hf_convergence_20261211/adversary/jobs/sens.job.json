@@ -1,0 +1,25 @@
+{
+ "files": [
+  "contrib/typhon_n4_hf_convergence_20261211/adversary/run_adv.sh",
+  "contrib/typhon_n4_hf_convergence_20261211/adversary/sens.py",
+  "contrib/d8_chiral_stability_20261211/nscaling/data/fermi_chiral_n4_e14_bpi_3.json",
+  "contrib/d8_chiral_stability_20261211/nscaling/data/model_chiralrail_n4_arb.json",
+  "contrib/typhon_n4_hf_convergence_20261211/adversary/data/smoke2.json"
+ ],
+ "command": [
+  "bash",
+  "contrib/typhon_n4_hf_convergence_20261211/adversary/run_adv.sh",
+  "sens_smoke2.json",
+  "contrib/typhon_n4_hf_convergence_20261211/adversary/sens.py",
+  "contrib/d8_chiral_stability_20261211/nscaling/data/fermi_chiral_n4_e14_bpi_3.json",
+  "contrib/d8_chiral_stability_20261211/nscaling/data/model_chiralrail_n4_arb.json",
+  "contrib/typhon_n4_hf_convergence_20261211/adversary/data/smoke2.json"
+ ],
+ "seed": null,
+ "resources": {
+  "cpus-per-task": 1,
+  "mem": "4G",
+  "time": "01:00:00",
+  "qos": "short"
+ }
+}

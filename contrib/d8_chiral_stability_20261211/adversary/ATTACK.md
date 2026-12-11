@@ -227,7 +227,7 @@ Same rules as above: my own code (`adv_hf_check.py`, new), no teammate scripts i
 | n2 e6 | 2.03e7 (N = 4096: 4.8e7) | **2.38e7** (converged) | 1.02e-4 | 1.03 |
 | n3 e9 | 2.17e14 | 2.18e14 (converged) | 3.38e-8 | 1.10 |
 | n3 e10 | 4.44e14 | 4.55e14 (converged) | 2.34e-8 | 1.09 |
-| n4 e14 | 1.42e20 | 1.39e20 (64×16; 48×8 gave 1.1e23, so not shown converged) | 4.2e-11 | 1.01 |
+| n4 e14 | 1.42e20 (8.6 % high: midpoint jump error, plateaus at 1.29e20 for larger N) | **1.307e20** (converged on Typhon, 6 grids to 128×64 and independent adaptive quadrature; [typhon_n4_hf_convergence](../../typhon_n4_hf_convergence_20261211/README.md)) | 4.37e-11 | 1.02 |
 | n5 e18 | 1.71e31 | not converged (48×8: 3.9e36); see note | – | – |
 
 * n = 2 e = 6 is the member the README itself flagged (N = 4096 vs 8192 differ by 2.4×); the converged value is 2.4e7,
