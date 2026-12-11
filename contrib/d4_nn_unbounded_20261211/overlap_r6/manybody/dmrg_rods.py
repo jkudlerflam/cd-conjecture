@@ -3,7 +3,7 @@
 usage: python dmrg_rods.py L N s U chi [Vlike_r>=1 offset dV]   -> data/dmrg.jsonl
 dV != 0 makes overlaps of like labels cost U + dV and of unlike labels U (label-dependent overlap cost)."""
 import os, sys, json, time
-os.environ.setdefault('OMP_NUM_THREADS', '2')
+os.environ.setdefault('OMP_NUM_THREADS', '1')
 import numpy as np
 from tenpy.networks.site import SpinHalfFermionSite
 from tenpy.models.model import CouplingMPOModel
