@@ -83,30 +83,25 @@ def window_logicals(V, l, s, t, invariant=True):
     Vt = Vab.reshape(p_, w_, q_, D)
     # columns indexed by matrix units (a,b) of T on W: X Vab = e_a (x) Vt[:, b, :, :]
     nT = w_ * w_
+    Vt = Vab.reshape(p_, w_, q_, D)
     if invariant:
-        # condition 1: Q X Vab = 0 ; condition 2: Vab^dag X Q = 0
-        cols1 = np.zeros((n2 * D, nT), complex)
-        cols2 = np.zeros((D * n2, nT), complex)
+        # condition 1: Q X Vab = 0 ; condition 2: Vab^dag X Q = 0 ; X = 1 (x) T (x) 1, T = sum T_ab |a><b|
         Q4 = Q.reshape(n2, p_, w_, q_)
-        Vc = Vab.conj().reshape(p_, w_, q_, D)
-        for a in range(w_):
-            for b in range(w_):
-                # X Vab where X = 1 (x) |a><b| (x) 1 : entries at (p,a,q) = Vt[p,b,q,:]
-                Y = np.einsum('mpq,pqD->mD', Q4[:, :, a, :], Vt[:, b, :, :])
-                cols1[:, a * w_ + b] = Y.reshape(-1)
-                # Vab^dag X Q: rows D, cols n2 ; (Vab^dag X)[D, (p,b,q)] = conj(Vab[(p,a,q),D])
-                Z = np.einsum('pqD,pqm->Dm', Vc[:, a, :, :], Q.reshape(p_, w_, q_, n2)[:, b, :, :])
-                cols2[:, a * w_ + b] = Z.reshape(-1)
-        N = nullspace(np.vstack([cols1, cols2]))
+        c1 = np.einsum('mpaq,pbqD->mDab', Q4, Vt).reshape(n2 * D, nT)
+        c2 = np.einsum('paqD,pbqm->Dmab', Vt.conj(), Q.reshape(p_, w_, q_, n2)).reshape(D * n2, nT)
+        G = c1.conj().T @ c1 + c2.conj().T @ c2
+        ev, U = np.linalg.eigh(G)
+        N = U[:, ev < 1e-9 * max(1.0, ev[-1])]
     else:
         N = np.eye(nT)
-    # logical action of each basis element
-    logs = []
-    for k in range(N.shape[1]):
-        T = N[:, k].reshape(w_, w_)
-        XV = np.einsum('ab,pbqD->paqD', T, Vt).reshape(n2, D)
-        logs.append((Vab.conj().T @ XV).reshape(-1))
-    return np.array(logs).reshape(-1, D * D) if logs else np.zeros((0, D * D))
+    Ts = N.T.reshape(-1, w_, w_)
+    XV = np.einsum('kab,pbqD->kpaqD', Ts, Vt).reshape(-1, n2, D)
+    logs = np.einsum('mE,kmD->kED', Vab.conj(), XV).reshape(-1, D * D)
+    # orthonormal basis of the row space
+    if len(logs) == 0:
+        return np.zeros((0, D * D))
+    u, sv, vh = np.linalg.svd(logs, full_matrices=False)
+    return vh[sv > 1e-8 * sv[0]]
 
 
 def local_span(d):
@@ -182,7 +177,6 @@ def main():
     # l = 4, d = 3 (two blocks = 8 qubits); limit window size to keep it cheap
     out.append(analyse('thermometer 0001,0011,0111', basis_code(['0001', '0011', '0111'], 4), 4, rmax=6))
     out.append(analyse('|0>(x)random(2q)(x)|0> l=4 d=3', np.kron(np.kron(ket0[:, None], rand_iso(4, 3)), ket0[:, None]), 4, rmax=6))
-    out.append(analyse('|0>(x)random(3q) l=4 d=3', np.kron(ket0[:, None], rand_iso(8, 3)), 4, rmax=6))
     json.dump(out, open(HERE + 'qmatch_check.json', 'w'), indent=1)
 
 
