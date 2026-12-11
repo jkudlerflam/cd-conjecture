@@ -1,7 +1,20 @@
 # nogo: classical d=4 NN starting points and no-go results for well-defined classes
 
-Status: WIP (Claude Opus 5.5, 2026-12-11, for Sal Pace). Claims tagged [proved] / [numerical] / [heuristic].
-Nothing has had human review. Microscopic d = 4 everywhere (one 4-state site, no markers or vacancies).
+Status: FINAL (Claude Opus 5.5, 2026-12-11, for Sal Pace). Claims tagged [proved] / [numerical] / [heuristic] /
+[read]. Nothing has had human review. Microscopic d = 4 everywhere (one 4-state site, no markers or vacancies).
+
+## Verdict
+
+No construction lead was found; no classical d = 4 face carries a growing label set.
+
+| # | Statement | Status |
+|---|---|---|
+| A1 | Ground manifolds of diagonal d = 4 NN bonds = closed walks in a "cycle-union" subgraph H of the looped K4: 27007 faces, 1247 up to S4, 1236 of them exponentially degenerate. Valid on rings with tr A_H^L > 0. | proved + exhaustive check (adversary reproduced counts) |
+| A2 | Run lengths carry no finite label (unlooped colour: length 1; looped: free). Elementary particle alphabet ≤ 2^{|U|}−1 ≤ 7, attained only by the increasing-word face. Every other finite datum is a colour sequence and every unbounded datum is a position or a bulk liquid. | proved |
+| A3 | Generic NN perturbations interconvert species at first order. Charge-protected species freeze their order at first order (exponential fragmentation), which partly lifts at second order. | numerical, L = 6, 8 |
+| B | Quadratic fermions with 2m Majoranas per site, NN: c = N/4 ≤ rank(B)/2 ≤ m ≤ log2 d; at d = 4, c ≤ 2, sharp. | proved + numerical check |
+| C | Every d = 4 class with a proved velocity-weighted bound already has bounded c. The U(1) qubit proof (Bethe) does not transfer: U(1) d = 4 bonds form a 39-dim normalised family, U(1)² a 31-dim one. Precise statement of what compactness + a velocity bound imply. | proved (C1, C3) / heuristic (C2) |
+| D | At fixed perturbative order k around a classical h_*, the effective model is a range ≤ 3k+1 chain on the face, so it resolves ≤ N_H(3k+1) ~ ρ^{3k+1} label species. Growing labels need growing order, with power-law-small label velocities. Not a bound on c. | proved (elementary) / heuristic reading |
 
 ## A. Classical (diagonal) d = 4 nearest-neighbour bonds
 
@@ -73,7 +86,9 @@ and L = 6 (order 2). Findings:
 * Generic V: 1081 of 1246 classes are a single sector at first order (L = 6), 1185 at second order. Most
   multi-sector cases at order 2 are faces whose graph has several strongly connected components (distinct phases,
   e.g. an isolated uniform state 3333…, which no local move reaches); 22 classes have more sectors than SCCs at
-  L = 6, order 2, all rigid loopless faces with ρ small. **Without a symmetry, no species label survives first
+  L = 6, order 2, with 2–5 sectors each: 6 have ρ = 1 (translated copies of a rigid crystal) and 16 have ρ ≤ 2,
+  mostly loopless (sublattice/period invariants that a 4-site window cannot change on L = 6). None shows a growing
+  number of sectors from labels. **Without a symmetry, no species label survives first
   order**: on every face with particles, a one-site term converts 0x0 ↔ 0y0 whenever both are ground.
 * With a conservation law, species can be protected, but then the label *order* fragments the dynamics. On the
   increasing-word face H_inc (7 species) and on the 3-species blockade {00, 0↔1, 0↔2, 0↔3} (ρ = 2.30), the laws that
@@ -129,9 +144,10 @@ class with 2 modes per site (A ≤ 2M); (ii) the C201 exchange class with site s
 (2,2), (3,1) (A ≤ 2M at V = 0, constant 1682 for 0 ≤ V/2t ≤ 1); (iii) decoupled stacks of two U(1) qubit chains
 (constant ≤ K_max log2 d); (iv) the critical Q = 4 ferromagnetic Potts chain (L(Le0 − E_L) ≤ 560.7 M).
 
-**Observation C1 [proved, elementary].** In each of (i)–(iv) c is already bounded directly (c ≤ 2 by Theorem B;
-one fast sector plus a twist-only register in (ii), so c ≤ 1; c ≤ 2 for two stacked qubit chains, each c ≤ 1 in the
-U(1) qubit class by the §9.207 theorem plus the XXZ IR; c = 1 for Q = 4 Potts). So no d = 4 class with a proved
+**Observation C1 [proved for (i); read/recalled for (ii)–(iv)].** In each of (i)–(iv) c is already bounded
+directly: c ≤ 2 by Theorem B; in (ii) the internal register enters only as a boundary twist (C201 Theorem B), leaving
+one XXZ-type sector, c ≤ 1; in (iii) each U(1) qubit chain is a twisted XXZ chain in a field, c ≤ 1 from its Bethe
+solution [recalled], so c ≤ 2; Q = 4 Potts has c = 1. So no d = 4 class with a proved
 velocity-weighted bound is one in which c could a priori grow; the bound has not been tested where it would matter.
 
 **Observation C2 [heuristic, with a count].** The §9.207 proof does not extend to U(1) d = 4 bonds by the same method:
@@ -158,14 +174,15 @@ Setting. h_n = h_* + ε_n V_n with h_* diagonal (face H), V_n NN in a compact se
 tr A_H^L > 0. Order-k Schrieffer–Wolff / Kato effective Hamiltonian on the ground space P = span X_H(L):
 H_eff^{(k)} = Σ_{ℓ≤k} ε^ℓ (P V R V … R V P + lower corrections), R the reduced resolvent of the diagonal h_*.
 
-**Proposition D1 [proved, elementary].** (a) H_eff^{(k)} is a translation-invariant operator on span X_H whose terms
-act on at most k+1 consecutive sites and whose coefficients depend on the configuration within distance 1 of them
-(h_* diagonal NN: energy denominators only see bonds touching changed sites); so it has range ≤ k+3. Blocking k+3
-sites, it is a NN chain on an alphabet of at most N_H(k+3) ≤ 4^{k+3} letters (N_H(ℓ) = number of H-words of length
-ℓ). (b) Hence any "label" an order-k model resolves, i.e. a local degree of freedom it can distinguish and move,
-lives in an alphabet of size ≤ N_H(k+3) ~ ρ_H^{k+3}. A label mechanism needing N distinct exchangeable species
-therefore needs order k ≥ log N / log ρ_H − 3 ≥ log_4 N − 3. (c) Exchange of two labels then costs amplitude
-O(ε^k), so in the label-mechanism picture the label velocities are ≤ N^{−log(1/ε)/log ρ_H}·const, i.e. they decay as
+**Proposition D1 [proved given the standard linked-cluster form of Schrieffer–Wolff; elementary].** (a) H_eff^{(k)} is a translation-invariant operator on span X_H of range ≤ 3k+1. Reason:
+by the linked-cluster property of Schrieffer–Wolff (Bravyi–DiVincenzo–Loss) only connected products survive; because
+h_* is diagonal NN, two V-terms are connected if their supports overlap or are separated by one bond (the energy
+denominator is non-additive across that bond), so k NN terms span ≤ 3k−1 sites, and the denominators read one more
+site on each side. Blocking 3k+1 sites, it is a NN chain on an alphabet of at most N_H(3k+1) ≤ 4^{3k+1} letters
+(N_H(ℓ) = number of H-words of length ℓ). (b) Hence any "label" an order-k model resolves, i.e. a local degree of freedom it can distinguish and move,
+lives in an alphabet of size ≤ N_H(3k+1) ~ ρ_H^{3k+1}. A label mechanism needing N distinct exchangeable species
+therefore needs order k ≥ (log N / log ρ_H − 1)/3 ≥ (log_4 N − 1)/3. (c) Exchange of two labels then costs amplitude
+O(ε^k), so in the label-mechanism picture the label velocities are ≤ const·ε^{(log N/log ρ_H − 1)/3}, a negative power of N, i.e. they decay as
 a power of N — consistent with (not a proof of) A = Σ c_a v_a bounded.
 
 What is and is not covered. D1 is not a bound on c: the order-k model is again a NN chain at larger local dimension,
