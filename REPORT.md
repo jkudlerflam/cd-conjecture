@@ -5019,7 +5019,7 @@ exclusion is an additional evasion.
 
 No d = 4 NN family. [proved] Window lemma: an effective term on a window has operator Schmidt rank across two objects
 ≤ 16^(overlap), so a full SU(n) label swap needs order ≳ (2 log₄ n − 1)/3 whatever its sign; this bounds the swap,
-not c. [proved + numerical] In the SU(n) t-J chain at fixed n, c = n for every J > 0; as J → 0⁺ the open ground state
+not c. [proved + numerical] In the SU(n) t-J chain at fixed n and incommensurate filling, c = n for 0 < J ≪ t [recalled + heuristic; corrected per audit sweep 10: the SU(2) t-J chain has a spin-gap region at low density near J/t ≈ 2–3 and phase separation for J/t ≳ 3.2]; as J → 0⁺ the open ground state
 factorises exactly and entanglement shows c = n with no crossover length, so a slow label velocity is an estimation
 problem, not an obstruction. c is removed only by slow-sector couplings that do not scale with the label velocity.
 O1's hypothesis corrected (audit item 70): all off-diagonal moves ≤ 0 in a label-blind gauge. Open: resonant real

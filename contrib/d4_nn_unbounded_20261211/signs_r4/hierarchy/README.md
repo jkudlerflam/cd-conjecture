@@ -20,8 +20,8 @@ This folder went FINAL before these were posted; they override the text below.
 
 1. **A velocity hierarchy by itself does not remove central charge at fixed n.** It makes energy-based
    estimators fail, but not the infrared theory. The calibrator is the literal d = 4 SU(3) t-J bond
-   (`candidates/r4_hier_tJ.py`), where J/t is the label/charge velocity ratio. For every J > 0 the expected
-   c = n = 3 (1 charge + 2 label) [recalled + heuristic]. Ground-state entanglement shows this **with no
+   (`candidates/r4_hier_tJ.py`), where J/t is the label/charge velocity ratio. For 0 < J ≪ t the expected
+   c = n = 3 (1 charge + 2 label) [recalled + heuristic] (not for every J > 0: spin-gap and phase-separated regions exist at J ~ t, audit sweep 10). Ground-state entanglement shows this **with no
    crossover length tied to t/J**: ring ED reads the same chord c from J/t = 1 down to 10⁻⁴, and the exact J → 0⁺
    open-chain state (Ogata–Shiba factorisation) reads c → n at L = 256 [numerical]. The worry "c = n only becomes
    visible beyond ξ ~ v_charge/v_label" is wrong for entanglement. It is right for Casimir-type estimators, which read
@@ -80,7 +80,7 @@ relevant SU(n)₁ primaries carry momentum 2k_F and are forbidden at incommensur
 J²/t (squeezed J₂, three-site terms) are a relative O(J/t) perturbation of the SU(n) chain, far below the
 dimerisation threshold [heuristic].
 
-**Order of limits.** c is defined at fixed bond as L → ∞, so c(J) = n for every J > 0 at generic filling. At J = 0
+**Order of limits.** c is defined at fixed bond as L → ∞, so c(J) = n for 0 < J ≪ t at generic filling (regions with J ~ t can be spin-gapped or phase separated). At J = 0
 the ground state is n^N-fold degenerate (open chain) and not a CFT. The limit J → 0⁺ of the open-chain ground state exists, and
 its entanglement still carries c = n. Nothing in c jumps at the scale L ~ t/J.
 

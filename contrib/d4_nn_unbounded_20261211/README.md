@@ -63,7 +63,7 @@ objects of size and perturbative order growing like log n, so label velocities f
 
 [signs_r4/](signs_r4/README.md): sign-indefinite exchange fixes like/unlike energetics but not visibility. A window
 lemma (operator Schmidt rank) forces the full SU(n) swap to order ≳ log n. Separately, in the SU(n) t-J chain slow
-labels keep c = n at fixed n; only energy-based estimators fail. What removes c is a slow-sector coupling that does
+labels keep c = n at fixed n for 0 < J ≪ t; only energy-based estimators fail. What removes c is a slow-sector coupling that does
 not scale with the label velocity, which is the test the d = 7/8 families need.
 
 ## Round 5 (resonant passing; does operator rank bound c?): negative
