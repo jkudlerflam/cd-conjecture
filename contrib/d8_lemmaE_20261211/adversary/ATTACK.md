@@ -324,7 +324,7 @@ The numbers reproduce (N1, N2). On the reading [assessment]:
 
 1. **c = 1.0000 is not a test of Lemma E.** Any single-component Luttinger liquid gives c = 1 by the Casimir/current-mode method, with or without a non-local or retarded correction that keeps it a Luttinger liquid. The discriminating quantity is the one the README also uses: J·δg flat in J for the SW-truncated *local* model, together with the charge/current ratio, which carries K.
 2. **The ranges are short.** J ≤ 16 (eff-vs-eff to 24) and τ/λ = 1/8. Any reduction §6(c)-type effect is O(e^{−cλ/τ}) or sets in at J ≳ e^{cλ/τ}, so it is invisible here. The README states this (§4).
-3. **Not covered by construction/ either.** Corollary E's rate condition (R1) needs code-touching rates ≤ ηΔ with η = 1/128. M1's μ, μ₁ and τ at λ = 8τ violate it by about two orders. These toys therefore probe a regime *beyond* the proved one, which is consistent with Lemma E but is not a test of its proof.
+3. **Not covered by construction/ either.** Corollary E's rate condition (R1) needs code-touching rates ≤ ηΔ with η = 1/128. M1's μ, μ₁ and τ at λ = 8τ violate it: ηλ = 0.0625 against μ + μ₁ = 0.5, before the d^{4|X|}e^{x|X|} weights. These toys therefore probe a regime *beyond* the proved one, which is consistent with Lemma E but is not a test of its proof.
 4. **M3 is a spin ladder** (mutually bosonic channels), not the d = 8 n-orbital fermion code. The README says so.
 
 ## Reproducing
