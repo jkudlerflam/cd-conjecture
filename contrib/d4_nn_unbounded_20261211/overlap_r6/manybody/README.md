@@ -154,3 +154,37 @@ species can all be occupied only if the bond is exactly letter-blind (diagonal a
 An exactly letter-blind bond conserves the squeezed letter string and either freezes the word order (wallcarrier
 tw = 0: Δε = 0 exactly but no passing) or lets letters leak between words (tw ≠ 0: words not conserved). A tolerance
 that shrinks with s cannot be met by a fixed generic bond, and the exact way to meet it removes passing. **PR8 stands.**
+
+## 3. Literal candidates (`score_cands.py`, `data/score_cands.jsonl`)
+
+No `construction/HANDOFF.md` exists at the time of writing; the two `candidates/r6_ov_*.py` bonds are scored. Full
+ring Hilbert space (C⁴)^L (all contents at once, bosonic tensor-product chain = the literal d = 4 chain), default
+couplings, lowest 8 levels.
+
+| bond | label conservation (Krylov) | global ground space, L = 6 / 8 | lowest gaps L = 6 / 8 | score |
+|---|---|---|---|---|
+| r6_ov_fusion | broken at 3 objects: only 2 additive invariants (n₂ − n₃, n₁ + n₃) for 4 labels (construction docstring; adversary CS2 + own check "stands") | unique; local-state densities (0.25, 0.25, 0.25, 0.25) — a dense soup, not a dilute label gas | 0.864 / 0.629 (L·gap 5.2 / 5.0) | gapless, but at most 2 conserved label charges + carrier: no growing-c content |
+| r6_ov_wallcarrier, tw = 0 | squeezed {0,1,2} word conserved: words protected, order frozen | 3-fold; vacancy density 0.50, wall density 0.03 / 0.12 | 0.218 / 0.100 (L·gap 1.3 / 0.8, falling faster than 1/L) | Δε_w = 0 exactly (letter-blind diagonal) but labels cannot pass: frozen order, splitting only by the squeezed twist (O(t/L²)) — the PR8/T1 dichotomy of §2a, realised |
+| r6_ov_wallcarrier, tw = 0.5 | words not conserved (walls slide through payload) | 1 / 2-fold; wall density 0.17 / 0.25 | 0.215 / 0.174 | no word labels to count |
+
+[numerical, L ≤ 8 only; L = 10 dense ED did not finish within 10 min with the Kronecker builder.] Neither bond is a
+growing-c candidate, consistent with their own docstrings and the adversary.
+
+## 4. Response to adversary/ATTACK.md
+
+* **PR8** — agreed and quantified (§2): tolerance ≈ (label energy scale)/n², ≤ 22t/n² in all regimes and ∝ e^{−2κs}
+  under the barrier; literal word spread O(1)·(s−1) unless the diagonal is exactly letter-blind. Every content
+  statement here is a global minimum over all contents (rods n = 2, 3; Heisenberg n ≤ 6; candidates over the full
+  Hilbert space).
+* **MB1** (rigid rod hop is not NN at d = 4) — accepted; nothing here is a d = 4 claim. The model's role is to give
+  the label energy scale and tolerances any literal bond would have to beat.
+* **MB2** — accepted: the OBC n = 3 and the degenerate-ring numbers are not quoted as c; all c readings in §1c are
+  closed-shell rings compared with the t-J reading at the same size; dmrg.jsonl Hubbard L = 32 (2.67) not used.
+* **contact.py verdict "stands with correction"** — accepted; quoted only as an order-of-magnitude window (§1d),
+  with the ED crossings reported. The window ∝ e^{−2κs} is the same scale as the PR8 tolerance: both say SU(n) and
+  equal self-energies must hold to the label exchange scale tδ.
+* **PR5** — no Casimir estimates used. **PR7** — n = 3 at filling 1/3 avoided (N = 9 on L = 10).
+* **PR2** — the regimes in §1d (V̂(2k_F) < 0, demixing, Ising locking) are where U(1)^n alone does not save the
+  liquid; outside them PR2's "loss of SU(n) not fatal by itself" is consistent with our data but untested here.
+
+## 5. Late runs
