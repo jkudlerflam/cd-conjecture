@@ -31,7 +31,7 @@ The first-round audit is
 | # | Claim | File @ commit | Verdict | Evidence |
 |---|---|---|---|---|
 | P1 | Lemma D: H_bd ≥ Js + 𝒟*(H_code) + (λ/2)N_def, including when Y₁ creates pins next to deep defects | reduction/README.md §3 @ ea02880d | SURVIVES | §P1 [line-check] |
-| P2 | "A defect costs λ/2 relative to the code, whatever the code state", read as decay of e^{−sH} in the defect sector *relative to the code dynamics* | reduction §5 heuristic; the premise of construction/ | BROKEN as a semigroup statement; a correct trace version exists | §P2 [independent] `opineq_counterexample.py` |
+| P2 | "A defect costs λ/2 relative to the code, whatever the code state", read as decay of e^{−sH} in the defect sector *relative to the code dynamics* | reduction §5 heuristic (a tempting premise; construction/ does **not** use it, see E2) | BROKEN as a semigroup statement; a correct trace (Hölder) version exists | §P2 [independent] `opineq_counterexample.py` |
 | P3 | Imaginary-time locality: ‖e^{sH}Ae^{−sH}‖ grows only like e^{c s} | reduction §5–6 ("Araki only valid for s ≲ t⁻¹²") | BROKEN for interacting chains (super-exponential); true for free fermions. Irrelevant to the Hölder route | §P3 [read] + [independent] `imag_time_profile.py` |
 | P4 | Optimal truncation: per-step gain λ = t⁵ uniform in the step number; ADHH applies | reduction §2 Remark (c) | GAP as worded in reduction; **resolved** by T1 below | §P4 [line-check] |
 | P5 | c-notions: T² theorem gives Σ1/\|v_a\|; Casimir theorem; variational bounds give lower bounds on c | reduction §6, first-round audit §4 | see §P5 | §P5 [read] + [assessment] |
