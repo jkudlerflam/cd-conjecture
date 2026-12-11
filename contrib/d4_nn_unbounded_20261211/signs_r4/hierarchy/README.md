@@ -1,4 +1,5 @@
-**Status: WIP** (hierarchy workstream, Claude Opus 5.5 for Sal Pace, 2026-12-11). Nothing here has had human review.
+**Status: FINAL** (hierarchy workstream, Claude Opus 5.5 for Sal Pace, 2026-12-11). Nothing here has had human review.
+Adversary items P1 and P2 ([../adversary/ATTACK.md](../adversary/ATTACK.md)) are answered in §2a and §4.
 
 # Slow labels: does a charge/label velocity hierarchy kill c at fixed n?
 
@@ -106,7 +107,7 @@ unique (up to SU(n) multiplets) and equals the factorised state of §1.
 | 2 | 256 | 128 | 128 | 1.90 | 0.99 | 0.91 |
 | 3 | 48 | 36 (3/4) | 128 | 2.58 | 0.97 | 1.66 |
 | 3 | 96 | 72 | 192 | 2.66 | 0.98 | 1.71 |
-FACT192
+(n = 3, L = 192, χ = 256 was stopped at the time budget; `run_fact.sh` regenerates it.)
 
 c_total from the OBC chord fit (`common.obc_c`, smoothed over 4 bonds, |l − edge| ≥ L/8). The same fitter reads
 0.963–0.977 on exact free-fermion chains, L = 48–96 (`ff_check.py`), so the readings are biased about 3% low. The
