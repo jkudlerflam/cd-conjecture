@@ -8,12 +8,14 @@ every chain below is one-site translation invariant and every qubit is counted.
 
 | # | Claim | Status |
 |---|---|---|
-| 1 | **Data-term floor.** In a classical block encoding by a fixed-length code (legal sector = concatenations of codewords), the off-diagonal (data) term must contain both words' varying positions *and* recognise the alignment on legal strings (ALIGN). With codeword length l <= 7 the smallest such data term has range **9 for d=7 and 10 for d=8**; for l >= 8 the matching-form bound already gives >= l+3 >= 11. So 9 / 10 is a floor for *any* exact codeword compiler, whatever its penalty terms. | [numerical: exhaustive], `align_search.py` |
+| 1 | **Data-term floor.** In a classical block encoding by a fixed-length code (legal sector = concatenations of codewords), the off-diagonal (data) term must contain both words' varying positions *and* recognise the alignment on legal strings (ALIGN). With codeword length l <= 7 the smallest such data term has range **9 for d=7 and 10 for d=8**; for l >= 8 the matching-form bound already gives >= l+3 >= 11. The ALIGN search is exhaustive; the step "so 9 / 10 is a floor for any exact codeword compiler" is a heuristic as argued here (it ignores cancellations between overlapping windows, which do occur) and follows instead from ../lowerbound/ Thm A, for **generic bonds only** (not for a specific bond such as the d=8 wall bond, where penalty-independence is not established). | [numerical: exhaustive] (ALIGN search, `align_search.py`); floor: via lowerbound Thm A (generic bonds) |
 | 2 | **Split compiler (Theorem S).** Separate the data term (gate = "window is a legal factor at the aligned phase", range r_d) from a diagonal penalty Lam * sum_j Pi_j (range r_p) that is conserved term by term by every data move, and whose zero set is exactly the legal set. Then on rings with L >= r_d + r_p - 1: the legal sector is l translated copies of the parent ring spectrum, exactly, and every other state is >= E0 + K, uniformly in L, for Lam >= K + c*Delta (Delta = spread of h, c a design constant). | [proved] given the finite checks (below) |
 | 3 | The split compiler is **strictly shorter than Theorem 1 at small d**: d=2 range 6 (Thm 1: 7), d=3 range **8** (Thm 1: 9), d=4 range **10** (Thm 1: 11). Within the split family these are minimal (exhaustive at range-1 for l <= 7). d=5, 6 not searched. | [proved via Thm S + exhaustive finite checks]; literal Hamiltonians [checked] |
 | 4 | **For d=7 and d=8 the split route gave nothing shorter than 13 / 14** in the searched space (d=7 at range 11, d=8 at range 12; capped searches, see below). The obstruction is identified: the best conserved penalty is the union of rewrite-components of non-factor blocks, and for every short ALIGN gate found for d=7,8 the data moves link almost every garbage block to a legal factor (e.g. the d=7, r_d=9 gate leaves 158 to 3788 unpenalisable non-factor blocks at r_p=8..12 and the zero set is not legal). | [numerical, partial search] |
 | 5 | Perturbative gadgets (KKR / Oliveira-Terhal / Schrieffer-Wolff) cannot give an *exact* compiler; what they give is stated in "Route 2". No range below 13/14 with a uniform-in-L spectral guarantee follows from them. | [heuristic + read] |
-| 6 | Two-step compilation (d -> d' -> qubits) composes to a single fixed-length codeword encoding, so claim 1 applies to it; it cannot beat 9 / 10, and the naive composites are longer than direct compilation. | [proved] (reduction) |
+| 6 | Two-step compilation (d -> d' -> qubits) composes to a single fixed-length codeword encoding, so claim 1 applies to it; it cannot beat 9 / 10 (generic bonds), and the naive composites are longer than direct compilation. | [proved] (reduction) |
+
+Claims 4 and 5 compare with 13 / 14; see ../gapper/ for a range-9/10 gapped construction, under adversarial review.
 
 ## 1. ALIGN floor for the data term
 
@@ -34,6 +36,9 @@ positions:
 Runtime under 10 s. For l >= 8 the matching-form bound gives r_d >= l + spread(D) >= 8 + 3. So **a gated exact codeword
 compiler of generic d=7 (d=8) bonds needs range >= 9 (>= 10)** [numerical, exhaustive for l <= 7; proved for l >= 8].
 This is stronger than Theorem 2 (6 and 7) but only for the classical-block class.
+*Correction (adversary):* the "must vanish on misaligned windows" step assumes a single gated term; overlapping windows
+can cancel (see ../lowerbound/), so this section alone is [heuristic]. The floor 9 / 10 holds via ../lowerbound/ Thm A,
+for generic bonds only. [checked] by adversary, see ../adversary/ATTACK.md (G-1: survives with this correction).
 
 ## 2. The split compiler (Theorem S)
 
@@ -113,6 +118,12 @@ ring to <= 5e-14**, and zero penalty <=> legal (checked over all 2^L configurati
   Lam = 0 and becomes positive at **Lam ~ 0.25 to 1 Delta** (d=2 L=10: 0.5; d=3 L=13: 1.0; d=4 L=12: 0.25-0.5).
   So a penalty of order the bond spread is needed and sufficient on these rings; the proof's c is a crude overestimate.
   Uniformity in L is from the proof, not from these few sizes.
+* Note: the d=4 rings above (L = 10, 12) lie below the hypothesis L >= r_d + r_p - 1 = 16. The adversary's independent
+  rebuild covers it: full H at d=4 L = 15, 16, 17 and d=3 L = 12..17 (random, weak, diagonal, rank-1 and sparse bonds),
+  leakage 0, legal spectrum = l copies of the parent to 1.5e-13; zero penalty <=> legal for d=3 L=5..20, d=4 L=5..21
+  (`../adversary/logs/split_full_d4.log`, `split_full.log`, `split_zero_d*.log`).
+
+[checked] by adversary, see ../adversary/ATTACK.md (G-S survives; the uniform-in-L gap rests on the proof).
 
 ### d = 7, 8: what was searched and why it fails
 
@@ -155,7 +166,7 @@ Status: [heuristic]. Negative in the sense that this route cannot deliver an exa
 
 A composite compiler (d states -> words over d' letters -> qubit words) is again a classical block encoding by a
 fixed-length binary code (length l1 l2 if the inner code has fixed length l2), so claim 1 applies to it: range >= 9
-(d=7) and >= 10 (d=8). [proved reduction.] Concretely the composites are worse: the first step turns a NN bond into a
+(d=7) and >= 10 (d=8) for generic bonds (via lowerbound Thm A). [proved reduction.] Concretely the composites are worse: the first step turns a NN bond into a
 d'-letter interaction of range >= l1 + spread >= 3 letters (d'=3, d=8: 2 data letters + sync), and the second step
 must then compile a range-R parent, whose gate must hold R+1 inner words; with the inner words of the
 range-16/Theorem 1 compilers (l2 >= 3 for d'=3) this gives >= 3*4 = 12 plus sync, already not better than 13/14 and

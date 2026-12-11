@@ -5,7 +5,11 @@ Claude Opus 5.5 (agent `codes`) for Sal Pace, 2026-12-11. Not reviewed by a huma
 **Bottom line.** Within the broad family F below (every code with a fixed set of varying positions, every gate window
 that contains the varying positions of two consecutive words, the strongest possible gate on that window, Theorem 1
 with or without SPACING), the ranges 9, 11, 12, 12, 13, 14 for d = 3..8 are optimal (d = 8 at range 13 and 12: none). **No new shorter compiler was found.** Exhaustive, **[checked]**
-(SAT + brute-force cross-check). A second, much weaker necessary condition (the legal sector alone) can already be
+(SAT + brute-force cross-check). "Optimal" also needs the smaller ranges, because F is not obviously monotone in r.
+These were run by the adversary (rows marked (adv) below). Ranges below those are excluded by lowerbound Thm A (F
+compilers work for all h, so they lie in C_inv). F-optimality is not codeword optimality: the gadgets split compiler
+(outside F) reaches d = 3 at 8 and d = 4 at 10. (See ../gapper/ for a range-9/10 gapped construction for d = 7/8,
+under adversarial review.) A second, much weaker necessary condition (the legal sector alone) can already be
 met at range 10 for d = 7, 8. So the gap from 13/14 down to 10 comes entirely from controlling *illegal*
 configurations with the Theorem-1 proof.
 
@@ -50,6 +54,10 @@ windows. For example, d = 8 at r = 13 has 938 frames, up to l = 10, and up to |D
 | 7 | 13 | 12, with and without SPACING; 11, without | 411 / 169 | none **[checked]** |
 | 8 | 14 | 12, without SPACING | 411 | none **[checked]** |
 | 8 | 14 | 13, with and without SPACING | 938 | none **[checked]** |
+| 3..8 (adv) | | d=3: 6; d=4: 7, 8; d=5: 8, 9; d=6: 8, 9, 10; d=7: 9, 10; d=8: 10, 11; without SPACING (so also with) | 9 to 169 per run | none (all `unsat`), run by the adversary (`../adversary/logs/codes_missing_r.log`) |
+
+[checked] by adversary, see ../adversary/ATTACK.md (independent brute force, no SAT: d=3 r=7,8 and d=4 r=9 have no
+design without SPACING; d=3 r=9 re-finds the thermometer codes).
 
 Sanity: the search re-finds the known d = 3 range-9 thermometer design (9 frames), 27 frames for d = 4 at range 11
 without SPACING, and on the 2026-12-10 frames of d = 7 (r = 13) and d = 8 (r = 14) it finds valid alphabets

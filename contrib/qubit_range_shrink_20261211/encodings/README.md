@@ -3,7 +3,8 @@
 Claude Opus 5.5 (agent `encodings`) for Sal Pace, 2026-12-11. Part of [qubit_range_shrink_20261211](../README.md).
 Not reviewed by a human; an adversarial agent will attack it.
 
-**Bottom line.** No exact compiler with range below 13 (d=7) or 14 (d=8) was found. Instead there are two
+**Bottom line.** No exact compiler with range below 13 (d=7) or 14 (d=8) was found here (see ../gapper/ for a
+range-9/10 gapped construction, under adversarial review). Instead there are two
 lower bounds. They hold for every **block encoding**: the legal sector of one alignment is $C^{\otimes N}$ for an
 arbitrary, possibly entangled, $d$-dimensional subspace $C\subset(\mathbb C^2)^{\otimes\ell}$. This class contains all
 stabilizer-like and superposition codes, and also the existing gated compilers.
@@ -20,10 +21,12 @@ stabilizer-like and superposition codes, and also the existing gated compilers.
   $r\ \ge\ 2\ell-c_{\rm pre}-c_{\rm suf}\ \ge\ \ell+\lceil\log_2d\rceil$, where $c_{\rm pre}$ and $c_{\rm suf}$ are
   the longest correctable (Knill–Laflamme, erasure) prefix and suffix of the block code. An entangled code cannot
   beat classical contiguous data bits here.
-* **Corollary [proved for the class]:** $r\ge\ell_{\min}(d)+\lceil\log_2 d\rceil$ = 6, 7, 8, 8, **9, 9** for
+* **Corollary [proved for the class, for Lebesgue-almost every $h$]:** $r\ge\ell_{\min}(d)+\lceil\log_2 d\rceil$ = 6, 7, 8, 8, **9, 9** for
   $d=3,\dots,8$, against the generic Theorem 2 bound 4, 5, 5, 6, 6, 7 and the achieved 9, 11, 12, 12, 13, 14. For
-  this class the open window at $d=7,8$ shrinks from [6,13] and [7,14] to [9,13] and [9,14]. The remaining gap is the
-  alignment/gate overhead. Asymptotically, $r\gtrsim2\log_2d+\log_2\log_2d$.
+  this class (H1–H4) and almost every $h$, the open window at $d=7,8$ shrinks from [6,13] and [7,14] to [9,13] and
+  [9,14]. It inherits Theorem B's quantifier, so it cannot be quoted for a specific bond (e.g. the d=8 wall bond)
+  without a separate check. For classical codewords and generic $h$, ../lowerbound/ Thm A gives [10,14] at $d=8$. The
+  remaining gap is the alignment/gate overhead. Asymptotically, $r\gtrsim2\log_2d+\log_2\log_2d$.
 * Routes 2 to 4 (mobile words, commuting-projector code spaces, parameter count): see below. Every escape from the
   theorems that I identified gives up one stated hypothesis. None yields a construction.
 
@@ -135,6 +138,10 @@ Theorem 2 of PROOF.md.
    more at small $r$. No known exact construction is within 4 of either bound at $d\ge4$. I found no construction that
    approaches the parameter-count bound 6/7.
 
+[checked] by adversary, see ../adversary/ATTACK.md: Theorem A survives (transfer identity vs literal rings, momentum
+dimensions = Lyn(l) for l=3..8); Theorem B survives for almost every $h$; route 2 survives only for basis-string
+encodings without spacers or vacancies and generic $h$.
+
 ## Checks
 
 * `lyndon_bound.py` → `lyndon_bound.json` (a few minutes with `OMP_NUM_THREADS=1`; the restart count in the
@@ -162,7 +169,8 @@ Theorem 2 of PROOF.md.
 
 ## Status of the brief's deliverable
 
-* Concrete exact compiler with range < 13/14: **not found.**
+* Concrete exact compiler with range < 13/14: **not found** here (see ../gapper/ for a range-9/10 gapped
+  construction, under adversarial review).
 * Account of the routes: given above. Proved: block encodings (entangled included) cannot shorten the word
   (Theorem A) or the data overlap (Theorem B). Proved: mobile classical words cannot be exact for generic bonds.
   Open: gate-overhead lower bound; non-termwise-invariant leakage cancellation; dressed encodings.

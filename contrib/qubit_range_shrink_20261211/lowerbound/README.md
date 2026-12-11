@@ -1,11 +1,11 @@
 # Lower bound on the range of exact codeword compilers (workstream `lowerbound/`)
 
-Claude Opus 5.5 for Sal Pace, 2026-12-11. Not yet reviewed by a human. The adversarial agent of this folder tree has
-not attacked it yet.
+Claude Opus 5.5 for Sal Pace, 2026-12-11. Not yet reviewed by a human. Attacked by the adversary: see
+[../adversary/ATTACK.md](../adversary/ATTACK.md) (corrections applied below).
 
 ## Summary
 
-| $d$ | gapped designs so far ([gated compiler](../../qubit_range3_20261210/compiler/README.md)) | Thm 2 (generic, any encoding) | **lower bound, codeword class (this work)** | **ungapped codeword designs (this work)** |
+| $d$ | gapped designs so far ([gated compiler](../../qubit_range3_20261210/compiler/README.md)) | Thm 2 (generic, any encoding) | **lower bound, codeword class (this work), for compilers valid on a positive-measure set of bonds (equivalently, all bonds); not for a fixed bond** | **ungapped codeword designs (this work)** |
 |---:|---:|---:|---:|---:|
 | 3 | 9 | 4 | **6** | 6 |
 | 4 | 11 | 5 | **7** | 7 |
@@ -18,16 +18,26 @@ not attacked it yet.
   $\mathcal C_{\rm inv}$ below; **no gap assumed**) of generic nearest-neighbour $d$-state bonds into a
   one-site-invariant qubit ring has range $r\ge6,7,8,8,9$ for $d=3,4,5,6,7$, and $r\ge10$ for $d=8$.
   The same bounds hold a fortiori for gapped codeword compilers (a subclass).
+  **Scope (adversary correction):** the bound is for bonds in general position only; it does not hold for a fixed
+  bond. Counterexample: $h={\rm SWAP}$ on $\mathbb C^3\otimes\mathbb C^3$ (SU(3) Heisenberg), words 000, 001, 010
+  ($\ell=3$), has a real symmetric range-5 $\mathcal C_{\rm inv}$ compiler (no gap) with $d=3$, residual 1e-13 on
+  $N=4..7$ (`../adversary/swap_construct.py --herm`, `../adversary/logs/swap_construct.log`; 16 word sets pass at
+  $r=5$, none at $r\le4$, `../adversary/logs/spec_bond.log`). It therefore **cannot be quoted for the sparse d=8 wall
+  bond or the d=7 trimer bond** until it is rerun on those bonds (their parameter span, every labelling of words to
+  letters). Lemma 4 ("symbol nonzero") also uses genericity. [checked] by adversary for generic bonds, see
+  ../adversary/ATTACK.md (independent solver reproduces the r=5,6,7 tables; r=8,9 not re-derived independently).
+* (See ../gapper/ for a range-9/10 gapped construction for $d=7,8$, under adversarial review.)
 * **Theorem B [proved, elementary; literal check].** These bounds are **tight in $\mathcal C_{\rm inv}$**: there are
   codeword compilers with an invariant legal sector carrying the exact parent ring spectrum at ranges
   6, 7, 8, 8, 9, 10 for $d=3,\dots,8$. Example for $d=8$: words $xyz\,0001$ ($xyz\in\{0,1\}^3$, $\ell=7$), and
   the term acts only on windows $xyz\,0001\,x'y'z'$ (range 10). No gap is claimed for these: whether a
   gap can be added cheaply is the open question (numerical probe below), and it is the only room
-  left for a codeword lower bound above 9 / 10 for $d=7,8$.
+  left for a codeword lower bound above 9 / 10 for $d=7,8$. [checked] by adversary, see ../adversary/ATTACK.md
+  (independent literal check, $N=2..5$, random complex $h$, plus a mutation test of the checker).
 
 Consequence: **the matching-form bound $r\ge\ell+{\rm spread}$ plus synchronisation, without the gap, cannot
 exceed 9 (d=7) and 10 (d=8).** So a codeword lower bound matching the existing 13 / 14 cannot exist unless it uses the
-gap. If the designs of Theorem B can be gapped (the numerical probe below suggests a large diagonal penalty
+gap (for generic bonds; for a specific bond the bound of Theorem A may be lower, see Scope above). If the designs of Theorem B can be gapped (the numerical probe below suggests a large diagonal penalty
 works on small rings, not proved), the codeword range for $d=7,8$ would drop from 13 / 14 to 9 / 10.
 
 ## The class $\mathcal C_{\rm inv}(d,r)$
