@@ -10,7 +10,7 @@ every chain below is one-site translation invariant and every qubit is counted.
 |---|---|---|
 | 1 | **Data-term floor.** In a classical block encoding by a fixed-length code (legal sector = concatenations of codewords), the off-diagonal (data) term must contain both words' varying positions *and* recognise the alignment on legal strings (ALIGN). With codeword length l <= 7 the smallest such data term has range **9 for d=7 and 10 for d=8**; for l >= 8 the matching-form bound already gives >= l+3 >= 11. So 9 / 10 is a floor for *any* exact codeword compiler, whatever its penalty terms. | [numerical: exhaustive], `align_search.py` |
 | 2 | **Split compiler (Theorem S).** Separate the data term (gate = "window is a legal factor at the aligned phase", range r_d) from a diagonal penalty Lam * sum_j Pi_j (range r_p) that is conserved term by term by every data move, and whose zero set is exactly the legal set. Then on rings with L >= r_d + r_p - 1: the legal sector is l translated copies of the parent ring spectrum, exactly, and every other state is >= E0 + K, uniformly in L, for Lam >= K + c*Delta (Delta = spread of h, c a design constant). | [proved] given the finite checks (below) |
-| 3 | The split compiler is **strictly shorter than Theorem 1 at small d**: d=2 range 6 (Thm 1: 7), d=3 range **8** (Thm 1: 9); d=4 needs >= 10 (searched exhaustively at 9). | [proved via Thm S + exhaustive finite checks]; literal Hamiltonians [checked] |
+| 3 | The split compiler is **strictly shorter than Theorem 1 at small d**: d=2 range 6 (Thm 1: 7), d=3 range **8** (Thm 1: 9), d=4 range **10** (Thm 1: 11). Within the split family these are minimal (exhaustive at range-1 for l <= 7). d=5, 6 not searched. | [proved via Thm S + exhaustive finite checks]; literal Hamiltonians [checked] |
 | 4 | **For d=7 and d=8 the split route gave nothing shorter than 13 / 14** in the searched space (d=7 at range 11, d=8 at range 12; capped searches, see below). The obstruction is identified: the best conserved penalty is the union of rewrite-components of non-factor blocks, and for every short ALIGN gate found for d=7,8 the data moves link almost every garbage block to a legal factor (e.g. the d=7, r_d=9 gate leaves 158 to 3788 unpenalisable non-factor blocks at r_p=8..12 and the zero set is not legal). | [numerical, partial search] |
 | 5 | Perturbative gadgets (KKR / Oliveira-Terhal / Schrieffer-Wolff) cannot give an *exact* compiler; what they give is stated in "Route 2". No range below 13/14 with a uniform-in-L spectral guarantee follows from them. | [heuristic + read] |
 | 6 | Two-step compilation (d -> d' -> qubits) composes to a single fixed-length codeword encoding, so claim 1 applies to it; it cannot beat 9 / 10, and the naive composites are longer than direct compilation. | [proved] (reduction) |
@@ -31,7 +31,7 @@ positions:
 | 7 | **9** | l=6, words `xxx001` with x != 001... (`["000001","010001","011001","100001","101001","110001","111001"]`), window = word 0 + first 3 bits of word 1 |
 | 8 | **10** | l=6, `["000001","000101","001101","011001","011101","100001","110001","111001"]`, window [0,10) |
 
-Runtime under 10 s. For l >= 8 the matching-form bound gives r_d >= l + spread(D) >= 8 + 3. So **an exact codeword
+Runtime under 10 s. For l >= 8 the matching-form bound gives r_d >= l + spread(D) >= 8 + 3. So **a gated exact codeword
 compiler of generic d=7 (d=8) bonds needs range >= 9 (>= 10)** [numerical, exhaustive for l <= 7; proved for l >= 8].
 This is stronger than Theorem 2 (6 and 7) but only for the classical-block class.
 
@@ -95,7 +95,7 @@ diagonal penalty projector with one coupling Lam. Unlike Theorem 1 the proof nee
 |---|---:|---:|---|---|---:|---:|---|
 | 2 | 6 | 7 | `010`, `110` (3) | [-1, 5) | 4 | 0 | none at 5, exhaustive (l <= 6) |
 | 3 | **8** | 9 | `0010`, `0110`, `1110` (4) | [-1, 7) | 5 | 0 | none at 7, exhaustive (l <= 7) |
-| 4 | >= 10 | 11 | (search at 10 running/see log) | | | | none at 9, exhaustive (l <= 7) |
+| 4 | **10** | 11 | `00100`, `01100`, `10100`, `11100` (5) | [-2, 8) | 7 | 1 | none at 9, exhaustive (l <= 7) |
 
 d=2 is only a calibration (the parent is already a qubit chain at range 2).
 
@@ -103,12 +103,24 @@ d=2 is only a calibration (the parent is already a qubit chain at range 2).
 
 The full sparse Hamiltonian on 2^L states is built from scratch; legal configurations are enumerated directly from the
 code (not from the penalty). Random complex bonds and 1e-3 times random bonds, Lam/Delta in {0, 0.05, ..., 4}.
-RESULTS_PLACEHOLDER
+Every run: Hermitian, legal dimension l d^N, **zero legal-illegal coupling, legal spectrum = l copies of the parent
+ring to <= 5e-14**, and zero penalty <=> legal (checked over all 2^L configurations).
+* d=2 (range 6): L = 9, 12, 15, 18 (l | L) and 10, 11, 13, 14; d=3 (range 8): L = 8, 12 and 10, 13; d=4 (range 10):
+  L = 10 and 12. Only d=2 at L >= 9 and d=3 at L >= 12 satisfy the hypothesis L >= r_d + r_p - 1; the others go
+  beyond it.
+* l | L: lowest illegal - E0 is >= 1.1 Delta already at Lam = 0 on these small rings (no defect is favourable yet).
+* l does not divide L (no legal state; compared with E_open(floor(L/l))): lowest - E_open is about -0.4 to -0.8 Delta at
+  Lam = 0 and becomes positive at **Lam ~ 0.25 to 1 Delta** (d=2 L=10: 0.5; d=3 L=13: 1.0; d=4 L=12: 0.25-0.5).
+  So a penalty of order the bond spread is needed and sufficient on these rings; the proof's c is a crude overestimate.
+  Uniformity in L is from the proof, not from these few sizes.
 
 ### d = 7, 8: what was searched and why it fails
 
 `split_search.py` / `split_scan.py` enumerate ALIGN codes (l = 5..7, every window, r_d <= T), and for each tries every
-r_p <= T with the largest conserved penalty. SEARCH_PLACEHOLDER
+r_p <= T with the largest conserved penalty. Results: **d=7, range 11: none** (l = 6, 7, at most 300 ALIGN codes per (l, r_d, s); `split_search_d7_T11.log`).
+**d=8, range 12: none** among those tried (l = 6, r_d <= 12 at most 300 codes per (r_d, s); stopped before l = 7;
+`split_search_d8_T12.log`). These are capped, not exhaustive, and ranges 12 (d=7) and 13 (d=8), which would still be
+improvements, were not searched for lack of time. Status: [numerical, partial].
 
 Reason (diagnosed on examples): a penalty window that sees part of an active gate's words and some bits outside the
 gate window cannot, in general, have its legality independent of the words' labels, so the conserved-penalty set F
@@ -157,4 +169,9 @@ From this folder (OMP_NUM_THREADS=1):
   finds the range-8 design.
 * `python3 check_split.py designs_small.json '' check_split.json` — literal checks (minutes).
 * `python3 split_search.py 7 11 6 7 300`, `python3 split_search.py 8 12 6 7 300` — capped d=7,8 searches (~10-40 min).
-* `python3 ../../qubit_range3_20261210/compiler/...`: not needed; `cons_only.py 3 8 13 7` is run from the repo root.
+* `python3 contrib/qubit_range_shrink_20261211/gadgets/cons_only.py 3 8 13 7` (from the repo root, ~5 s; `3 7 12 7` likewise).
+* `designs_d34.json`, `designs_nondiv.json`: further literal checks (`check_split_d34.log`, `check_split_nondiv.log`).
+
+Caveats for the adversary: `transient_length` uses a memoised DFS that may misreport tau inside strongly connected
+parts (tau only enters the proof constant c); the zero-penalty <=> legal property was also checked literally on all
+rings above. The tau values in the table are as computed by that routine.
