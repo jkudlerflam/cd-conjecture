@@ -1,0 +1,6 @@
+#!/bin/sh
+export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1
+K3=0.388825241685,1.570796327806,2.752767414022
+run() { SWEEPS=24 python3 -W ignore dmrg.py band $1 $2 $3 $4 | tail -1; }
+run 0.25 96 400 $K3
+run 0.5 96 400 $K3

@@ -62,3 +62,19 @@ def dyadic_n11():
     eps = fmpq(1, 10**17)
     return dict(name="bands_n11_D64", n=11, T=T/s, u=eps, chi=eps, abs_T00=s,
                 expected_points=10, source="small_d_campaign_20261207/bands.json case 0")
+
+
+def chiral_arb(n=32, exponent=120, expected=30):
+    """d8_arbitrary_chirality_20261207/audit_intervals.py member: V=1, a=4, w=1/2, D=4^(n+4),
+    u=chi=10^-exponent |T00|. Transfer from its Arb block elimination at 3584 bits (midpoints kept)."""
+    from flint import ctx
+    from audit_intervals import physical_transfer
+    old = ctx.prec
+    ctx.prec = 3584
+    t = physical_transfer(n, 4**(n+4))
+    s = abs(t[0, 0])
+    Tn = [[(t[i, j]/s).mid().man_exp() for j in range(n)] for i in range(n)]
+    ctx.prec = old
+    eps = fmpq(1, 10**exponent)
+    return dict(name=f"chiral_n{n}_V1", n=n, T=Tn, T_is_manexp=True, u=eps, chi=eps, abs_T00=s.mid().man_exp(),
+                expected_points=expected, source="d8_arbitrary_chirality_20261207/audit_intervals.py")

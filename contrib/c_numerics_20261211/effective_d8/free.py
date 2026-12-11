@@ -40,6 +40,37 @@ def projectors_control(kfs, N):
     return P
 
 
+def entropies_lanczos(P, ls, kmax=400, thr=1e-13):
+    """S(l) from the nontrivial eigenvalues of C(1-C) only, with FFT block-Toeplitz matvecs (ARPACK)."""
+    from scipy.sparse.linalg import LinearOperator, eigsh
+    N, n, _ = P.shape
+    Cr = np.fft.fft(P, axis=0) / N
+    out = []
+    for l in ls:
+        if l*n <= 1500:
+            out.append(entropies(P, [l])[0]); continue
+        L2 = 2*l
+        K = np.zeros((L2, n, n), complex)
+        K[:l] = Cr[:l]
+        K[L2-l+1:] = Cr[N-l+1:]
+        Kf = np.fft.fft(K, axis=0)
+        def cmv(v):
+            V = np.zeros((L2, n), complex); V[:l] = v.reshape(l, n)
+            W = np.fft.ifft(np.einsum("fij,fj->fi", Kf, np.fft.fft(V, axis=0)), axis=0)
+            return W[:l].reshape(-1)
+        op = LinearOperator((l*n, l*n), matvec=lambda v: cmv(v) - cmv(cmv(v)), dtype=complex)
+        k = 120
+        while True:
+            vals = eigsh(op, k=min(k, l*n-2), which="LA", return_eigenvectors=False, tol=1e-12)
+            if vals.min() < thr or k >= kmax or k >= l*n-2:
+                break
+            k *= 2
+        q = vals[vals > thr]
+        lam = 0.5 - np.sqrt(np.clip(0.25 - q, 0, None))  # eigenvalue of C below 1/2 with lam(1-lam)=q
+        out.append(float(-np.sum(lam*np.log(lam) + (1-lam)*np.log(1-lam))))
+    return out
+
+
 def entropies(P, ls):
     N, n, _ = P.shape
     # C(r)_{ij} = <c^dag_{x+r,j} c_{x,i}>-type kernel; any consistent convention gives the same spectrum
@@ -84,10 +115,18 @@ if __name__ == "__main__":
     else:
         m = {"coef2": coefficient_n2, "chiral11": chiral, "dyadic11": dyadic_n11}.get(name)
         m = m() if m else wall(int(name[4:]))
-        P = projectors_member(m, N, dps); tag = m["name"]
+        import os
+        cache = f"data/P_{m['name']}_N{N}.npy"
+        if os.path.exists(cache):
+            P = np.load(cache)
+        else:
+            P = projectors_member(m, N, dps)
+            if P.nbytes < 4e9:
+                np.save(cache, P)
+        tag = m["name"]
     t1 = time.time()
     ls = lgrid(min(lmax, N//2))
-    S = entropies(P, ls)
+    S = entropies_lanczos(P, ls)
     out = dict(member=tag, N=N, dps=dps, l=ls, S=S, c_window=slopes(ls, S, N),
                t_projectors=t1-t0, t_entropy=time.time()-t1)
     json.dump(out, open(f"data/free_{tag}_N{N}.json", "w"))

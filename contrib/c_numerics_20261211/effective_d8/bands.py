@@ -6,10 +6,12 @@ of h(k_a), v_a = psi^dag (i e^{ik} T - i e^{-ik} T^T) psi, in |T00| units per un
 """
 import json, sys
 import mpmath as mp
-from members import wall, coefficient_n2, chiral, equal_walk, dyadic_n11
+from members import wall, coefficient_n2, chiral, equal_walk, dyadic_n11, chiral_arb
 
 
 def to_mp(q):
+    if isinstance(q, tuple):  # (mantissa, exponent) of an Arb midpoint
+        return mp.ldexp(mp.mpf(int(q[0])), int(q[1]))
     return mp.mpf(int(q.p)) / int(q.q)
 
 
@@ -18,7 +20,7 @@ def mp_member(m):
     T = mp.matrix(n, n)
     for i in range(n):
         for j in range(n):
-            T[i, j] = to_mp(m["T"][i, j])
+            T[i, j] = to_mp(m["T"][i][j] if m.get("T_is_manexp") else m["T"][i, j])
     M = mp.matrix(n, n)
     u, chi = to_mp(m["u"]), to_mp(m["chi"])
     for i in range(n):
@@ -90,6 +92,8 @@ if __name__ == "__main__":
             todo = [(chiral(), 700)]
         elif w == "dyadic":
             todo = [(dyadic_n11(), 300)]
+        elif w == "chiral32":
+            todo = [(chiral_arb(), 400)]
         elif w == "equal":
             todo = [(equal_walk(), 1200)]
         for m, dps in todo:

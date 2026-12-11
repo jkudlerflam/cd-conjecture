@@ -1,0 +1,3 @@
+data/P_*.npy
+*.npy
+__pycache__/

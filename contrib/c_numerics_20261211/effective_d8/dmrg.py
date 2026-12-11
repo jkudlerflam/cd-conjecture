@@ -136,7 +136,7 @@ def run(model, param, Ncell, chi, kfs=None):
     occ = np.zeros(L, int)
     occ[np.round(np.linspace(0, L-1, filling)).astype(int)] = 1
     psi = MPS.from_product_state(M.lat.mps_sites(), ["full" if o else "empty" for o in occ], bc="finite")
-    params = dict(mixer=True, max_E_err=1e-12, max_S_err=1e-6, min_sweeps=6, max_sweeps=40,
+    params = dict(mixer=True, max_E_err=1e-13, max_S_err=1e-7, min_sweeps=8, max_sweeps=int(__import__("os").environ.get("SWEEPS", 40)),
                   chi_list={0: 32, 4: 96, 8: chi//2, 12: chi}, trunc_params=dict(chi_max=chi, svd_min=1e-12))
     t0 = time.time()
     info = dmrg.run(psi, M, params)
@@ -160,6 +160,7 @@ if __name__ == "__main__":
     model, param, Ncell, chi = sys.argv[1], float(sys.argv[2]), int(sys.argv[3]), int(sys.argv[4])
     kfs = [float(k) for k in sys.argv[5].split(",")] if len(sys.argv) > 5 else None
     r = run(model, param, Ncell, chi, kfs)
+    r["E_free_exact"] = None
     r["c_fit"], r["c_fit_free"] = fit_c(r["S_cells"], Ncell), fit_c(r["S_free_cells"], Ncell)
     tag = model if model == "coef2" else f"band{len(kfs)}"
     json.dump(r, open(f"data/dmrg_{tag}_{param:g}_N{Ncell}.json", "w"))
