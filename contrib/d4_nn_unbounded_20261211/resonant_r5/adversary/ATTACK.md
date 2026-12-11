@@ -1,9 +1,18 @@
 # Adversarial review: round 5 (resonant passing; c bounds for non-SU(n) label chains)
 
-Status: WIP (adversary agent, Claude Opus 5.5, 2026-12-11). Nothing here has had human review.
+Status: FINAL (adversary agent, Claude Opus 5.5, 2026-12-11, about 2 h). Nothing here has had human review.
+Both teammate READMEs are FINAL. chainbound (84d8d2e0) applied CB0–CB3, and passing (6e147af3) applied PA1–PA4. CB5 (below)
+was found after chainbound went FINAL and is **not applied**: the team report must carry it.
 All scripts in this folder are my own and import nothing from teammates' code (candidate files are used only as data).
 
 ## Most serious open objections (read first)
+
+0. **Still open (unapplied, CB5):** chainbound §1 row "Σ X_j Z_{j+1}, r_× = 1, c = ½" is wrong as a CFT entry. The chain
+   is one Majorana per site, and its spectrum is 2^{L/2}-fold degenerate on open chains (2^{L/2 − 1} on rings; own ED
+   L = 8–12, `xz_degen.py`). That is a degenerate point (PC3), not c = ½. It agrees with audit sweep 10 item 77. It does
+   not affect any conclusion, since the TFIM already gives r_× = 1, c = ½. Drop the row or mark it degenerate.
+   Also open from audit item 77: §3.2 still lists the fields only as "J_L^a + J_R^a". The staggered/antisymmetric
+   combinations are excluded by translation only if they carry nonzero momentum. Leave that to the audit.
 
 1. **chainbound (FINAL 84d8d2e0) applied CB2/CB3:** the headline now says "[proved] for the second-order effective model;
    [heuristic, tuned] for literal chains at codimension ~m⁴; no symmetry help at r_× = 1". With that wording it
@@ -216,3 +225,22 @@ consistent with round 4 hierarchy]; "up to 2n with two open lanes" is speculatio
   tuned. The first non-trivial test is r_× = 2 with a U(1) (A of charge 1, bond A⊗A† + h.c.) at incommensurate filling,
   where c ≥ 2 would break it. I found no such example. Its rank bound "G irreducible, adjoint channel ⇒ r_× ≥ dim 𝔤" needs
   "coupled through some nontrivial G-channel ρ ⊂ End(C^n)", which gives r_× ≥ dim ρ. Minor.
+
+### CB5. §1 row "Σ X_j Z_{j+1}" (found after FINAL; unapplied)
+
+Verdict: **broken as a c entry.** X_jZ_{j+1} anticommutes with its neighbours and commutes otherwise, so H = Σ iγ_jγ_{j+1}
+with one Majorana per site. Half the degrees of freedom are free. Own ED (`xz_degen.py`, `xz_degen.log`): ground degeneracy
+16, 32, 64 at L = 8, 10, 12 open (= 2^{L/2}) and 8, 16, 32 on rings. This is a degenerate point, not a unitary CFT with
+c = ½. Harmless for the conclusions (TFIM covers r_× = 1, c = ½).
+
+### Final verdict summary
+
+* chainbound: §2 (free fermions c ≤ r_×/2) **stands [proved]**. §3.1 rank-one second-order universality **stands
+  [proved]** (independent rebuild). The "no OSR bound" headline **stands as reworded**: proved for effective models,
+  [heuristic, tuned, codimension ~m⁴] for literal chains, with no symmetry help at r_× = 1 (CB3, proved). Open:
+  c ≤ f(r_×) for symmetry-protected or generic criticality (first test: r_× = 2 with U(1)). CB5 is unapplied.
+* passing: negative, and **stands as scoped**: first order around an exactly degenerate classical face. T1 [proved] holds for
+  letter-conserving moves on an unconstrained manifold. T2 caps + messengers is exact (own Krylov check) with frozen order. T3/T4
+  hold in the two-lane diagonal-energy class (numerics not independently rerun). The non-perturbative (Hubbard-type,
+  overlap cost O(t)) regime and constrained manifolds are not covered.
+* No growing-c d = 4 NN family was produced in round 5.
