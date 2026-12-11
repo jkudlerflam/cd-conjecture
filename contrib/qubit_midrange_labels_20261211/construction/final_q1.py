@@ -6,7 +6,8 @@ order-6 change (all N), orders 4,5, and h7, h8 (classification), and dumps the j
 import sys, json, time
 import numpy as np
 from rmicro import *
-from seeds import WaC_q1, WbC_q1
+from seeds import SEEDS
+from onshell6 import read, TwoBody
 from counter import fit_counter, union_span, span_report
 from analyze import classify_matrix, two_body
 
@@ -14,7 +15,9 @@ q, m, R = 1, 4, 7
 L = int(sys.argv[1]); la = float(sys.argv[2]); lb = float(sys.argv[3]); order = int(sys.argv[4]) if len(sys.argv) > 4 else 8
 t0 = time.time()
 Jd = default_jets(q)
-seeds = {3: [la * WaC_q1, lb * WbC_q1]}
+_, sd = SEEDS['q1_C2x']
+Wa, Wb = sd[3]
+seeds = {3: [la * Wa, lb * Wb]}
 w0, F0, _ = hierarchy_H(build(L, Jd, {}, 6))
 w, F, info = hierarchy_H(build(L, Jd, seeds, 6))
 assert (w == w0).all()
@@ -49,6 +52,12 @@ for j in range(len(hj)):
         out['order6_N3_offdiag'] = n3
         print('   N=3 off-diagonal order-6 elements:', n3[:8], '... total', len(n3))
 np.save(f'final_q1_C6_L{L}.npy', C6)
+# dilute two-body physics of the final order-6 operator
+data = read(wj, hj[0], hd[0], L, q)
+tb = TwoBody(data)
+out['twobody'] = dict(t=data['t'], V=data['V'], paths={r: [[d1, d2, [a.real, a.imag], g] for d1, d2, a, g in p] for r, p in data['paths'].items()},
+                      ratio=[tb.ratio(P) for P in (0.0, 1.0, 2.0)], lowest=tb.lowest(), Jc_scale=tb.Jc())
+print('two-body:', out['twobody'])
 out['time_s'] = time.time() - t0
 json.dump(out, open(f'final_q1_L{L}_la{la}_lb{lb}.json', 'w'), indent=1, default=str)
 print('time', out['time_s'])

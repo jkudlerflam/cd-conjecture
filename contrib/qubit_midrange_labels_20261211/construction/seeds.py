@@ -57,3 +57,9 @@ def WbKx(K):
 WaCx_q1 = term(7, 1., {0: 'A', 1: 'C', 2: 'C', 3: 'E', 4: 'C', 5: 'N', 6: 'C'})
 SEEDS['q1_C2x'] = (1, {3: [WaCx_q1, WbKx((2, 4, 5, 6)) - 3 * WbKx((2, 3, 4, 5))]})
 SEEDS['q1_C3x'] = (1, {3: [WaCx_q1, WbKx((2, 4, 5, 6)) + WbKx((2, 3, 5, 6)) + WbKx((2, 3, 6, 7))]})
+
+# q=3 two-step composite (range 7):  {x,x+5} -Wa-> {x-1, x+2,x+3,x+4,x+5} -Wb-> {x-1, x+6}
+from family import cluster_op
+Wa_q3 = cluster_op([0], [-1, 2, 3, 4], cond=[5])[0]      # sites x-1..x+5 (range 7), exact pattern
+Wb_q3 = cluster_op([2, 3, 4, 5], [6])[0]                 # sites x+2..x+6 (range 5), exact pattern
+SEEDS['q3_S'] = (3, {3: [Wa_q3, Wb_q3]})
