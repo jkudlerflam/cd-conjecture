@@ -1,6 +1,8 @@
+Status: FINAL
+
 # overlap_r6/manybody — soft-rod SU(n) label liquids, label velocity, PR8 tolerance
 
-Status: WIP (being written; numbers below are final for the runs listed, conclusions still being assembled).
+Status: FINAL (2026-12-11). Claims tagged [numerical]/[proved]/[heuristic]/[recalled]; no human review yet.
 
 Claude Opus 5.5 for Sal Pace, 2026-12-11. Many-body study of extended label-carrying objects (rods of length s)
 whose overlaps cost O(t) and which pass with a fermionic sign. Effective model (`rods.py`): SU(n) fermions, the
@@ -87,7 +89,7 @@ J_equiv = the t-J exchange (J(P − 1) convention, `signs_r4/hierarchy/ed_tJ.py`
   with a different short-distance structure). **The reading is robust to the velocity ratio**, as in the t-J
   hierarchy study; no reading falls towards 1 when labels become slow.
 * [numerical] n = 3: Hubbard SU(3) (s = 1) ring L = 10, N = 9, (3,3,3), U = 4: chord 3.40 (t-J (3,3,3) L = 10:
-  3.50 from `signs_r4/hierarchy`; true c = 3). U = 16, 64: see `data/gapscan_n3_N9.log` (§5 if completed).
+  3.50 from `signs_r4/hierarchy`; true c = 3). U = 16: 3.54 (§5).
   Rods n = 3 with s ≥ 2 at N = 9 are beyond ED here; N = 6 rings are open-shell (ground multiplets degenerate
   across contents (2,2,2)/(3,2,1)/(3,3,0) to 10⁻¹³ at s = 2, U = 4), so no n = 3, s ≥ 2 c is quoted.
 * Estimator caveats (adversary MB2, accepted): OBC fits at L ≤ 32 overestimate (Hubbard L = 32 read 2.67);
@@ -100,7 +102,7 @@ J_equiv = the t-J exchange (J(P − 1) convention, `signs_r4/hierarchy/ed_tJ.py`
 * [recalled g-ology + heuristic] Weak coupling (over the barrier): the label sector is gapped (Luther–Emery-type)
   when the backscattering g₁ ∝ V̂(2k_F) = U sin((2s − 1)k_F)/sin k_F < 0 (k_F = πρ_real/n). For s = 1 never; for
   s = 2 when 1 + 2cos 2k_F < 0, i.e. π/3 < k_F < 2π/3, real density n/3 < ρ < 2n/3 (n = 2: ρ > 2/3). The ED geometry of §1b (real density
-  0.375/0.27 for s = 2/3) has g₁ > 0. DMRG probe at ρ = 0.83, s = 2, U = 4: §5 (if completed).
+  0.375/0.27 for s = 2/3) has g₁ > 0. DMRG probe at ρ ≈ 0.82, s = 2, U = 4: no gap resolvable at L ≤ 32 (§5), so this regime is untested numerically.
 * [numerical, inherited; adversary verdict "stands with correction"] Label-dependent overlap cost (like pairs
   U + dV): like-favouring dV < 0 demixes, unlike-favouring dV > 0 Ising-locks n = 2 (XXZ Δ > 1). Ring ED
   (`contact_ed.py`, N = 6): s = 2, U = 4 ground content leaves (3,3) at dV ≈ −1.2 (dV/U = −0.3); s = 3, U = 2 still
@@ -176,6 +178,9 @@ growing-c candidate, consistent with their own docstrings and the adversary.
   under the barrier; literal word spread O(1)·(s−1) unless the diagonal is exactly letter-blind. Every content
   statement here is a global minimum over all contents (rods n = 2, 3; Heisenberg n ≤ 6; candidates over the full
   Hilbert space).
+* **heis_pr8 verdict "stands"** (adversary reproduced D_c to 6 digits with independent code) — caveats accepted:
+  the squeezed ring omits the charge-twist coupling, and n = 3 values are non-monotone in N (finite size); the
+  1/n² law is therefore quoted as an approximate fit at small N, not an asymptotic result.
 * **MB1** (rigid rod hop is not NN at d = 4) — accepted; nothing here is a d = 4 claim. The model's role is to give
   the label energy scale and tolerances any literal bond would have to beat.
 * **MB2** — accepted: the OBC n = 3 and the degenerate-ring numbers are not quoted as c; all c readings in §1c are
@@ -188,3 +193,20 @@ growing-c candidate, consistent with their own docstrings and the adversary.
   liquid; outside them PR2's "loss of SU(n) not fatal by itself" is consistent with our data but untested here.
 
 ## 5. Late runs
+
+* [numerical] n = 3 calibration, Hubbard SU(3) ring L = 10, N = 9, (3,3,3): chord c = 3.40 (U = 4), 3.54 (U = 16)
+  vs t-J (3,3,3) L = 10: 3.50 (true c = 3). Label gap L·gap = 6.23 (U = 4), 1.84 (U = 16) (`gapscan_n3_N9.log`).
+* [numerical, inconclusive] §1d probe, DMRG OBC s = 2, U = 4, χ = 96 (`dmrg_g1*.log`): real density ≈ 0.82
+  (V̂(2k_F) < 0 window): L·gap = 3.38 (L = 24, N = 20), 3.48 (L = 32, N = 26) — no label gap resolvable at L ≤ 32
+  (U = 4 is not weak coupling, and a Luther–Emery gap would be exponentially small). Control ρ ≈ 0.43: L·gap = 0.54,
+  0.69 (slow labels, under the barrier). OBC c fits from these runs are not used (MB2).
+
+## Files
+
+* `rods.py` — SU(n) soft-rod ring/open ED (species-major JW, fermionic boundary sign), fermionic entanglement.
+  `test_rods.py` — free-fermion / Hubbard checks.
+* `twobody.py` (δ = a_odd − a_even), `transmit.py` (|T(k)|²), `contact.py` (heuristic dV window), `contact_ed.py`.
+* `gapscan.py` (ring label gap + chord c), `summarize.py` (→ `data/summary_table.md`).
+* `pr8.py` (rods, all contents), `heis_pr8.py` (SU(n) Heisenberg, all contents), `ff_pr8.py` (free fermions).
+* `score_cands.py` (literal candidates, full Hilbert space). `dmrg_rods.py` (TeNPy, n = 2 OBC), `cfit.py`.
+* Calibration logs `data/calib_tJ_*.log` were produced with `../../signs_r4/hierarchy/ed_tJ.py` (unchanged).
