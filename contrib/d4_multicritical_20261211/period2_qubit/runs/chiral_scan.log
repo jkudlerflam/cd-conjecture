@@ -1,0 +1,8 @@
+uniform real (candidate line)              |D_AA|=0.0000  c_free over lower 60% of band: 2444444444422222222222222222222  frac(c=2)=0.32
+period-2 real, p_e=-0.8                    |D_AA|=0.0094  c_free over lower 60% of band: 0000000000000000000000000000000  frac(c=2)=0.00
+period-2 chiral theta=0.3, p_e=-0.8        |D_AA|=0.0156  c_free over lower 60% of band: 0222224424222222222222222222222  frac(c=2)=0.10
+uniform-ratio chiral theta=0.3, p_e=-1     |D_AA|=0.0140  c_free over lower 60% of band: 0222224444444222222222222222222  frac(c=2)=0.23
+period-2 chiral theta=0.6, p_e=-0.8        |D_AA|=0.0265  c_free over lower 60% of band: 0222222222244222222222222222222  frac(c=2)=0.06
+uniform-ratio chiral theta=0.6, p_e=-1     |D_AA|=0.0277  c_free over lower 60% of band: 0222222222244444222222222222222  frac(c=2)=0.16
+period-2 chiral theta=1.0, p_e=-0.8        |D_AA|=0.0413  c_free over lower 60% of band: 0222222222222222222222222222222  frac(c=2)=0.00
+uniform-ratio chiral theta=1.0, p_e=-1     |D_AA|=0.0449  c_free over lower 60% of band: 0222222222222222244422222222222  frac(c=2)=0.06
