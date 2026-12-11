@@ -163,7 +163,14 @@ profile, chord fit. `selftest6.py`: XX ring L = 12/14 chord 1.034/1.028; SU(4) s
   every letter; "0 1 → 2 3" deletes a separator 0 and merges the adjacent {2,3}-blocks; both words reduce to
   [] 0 [] 0 [2⁷3⁷]; relations are symmetric and length-preserving, so OBC Krylov sectors = monoid classes).
   Consistent with the rank count (rank 2 < 4).
-* **manybody README (WIP, 12:45 UTC) — review.**
+* **PR10 (pre-registered for construction's P-class / staggered search, 12:45 UTC).** Any hit with sublattice-
+  resolved species must report (a) whether a site-dependent relabelling (π on odd sites) maps it to a period-1
+  structure — if so it is bounded by the period-1 result (the staggered example is T1 in disguise); (b) whether
+  labels come in translation pairs (w on even ↔ w on odd): translation then forces ε_A = ε_B exactly (good for
+  PR8), but such pairs are only 2 per word, so PR8 still bites across words; (c) rings of both parities (odd rings
+  identify the pair, so c must be quoted on even rings only and the odd-L ground state compared); (d) ≥ 4 objects
+  wherever the rank count leaves a relation (the fusion case broke only at 4).
+* **manybody README (FINAL 12:40; reviewed on WIP 12:45 and rechecked on FINAL) — review.**
   - §1b table (ring ED, N = 6): **stands** — own ring code (`rods_ring_check.py`, species-major fermions, independent
     of `rods.py`) reproduces gap and dEc1 to 4 digits for (s,U) = (1,4), (2,4), (2,1) (`rods_ring_check.log`).
   - §0.1 "gapless mixed label liquid in every regime tested": **not established as worded** — one size per point
@@ -171,7 +178,8 @@ profile, chord fit. `selftest6.py`: XX ring L = 12/14 chord 1.034/1.028; SU(4) s
     "consistent with the SU(2) t-J liquid at the same size; gaplessness inferred from the SU(n) strong-coupling map,
     not from size scaling". At L·gap = 0.07 (s = 2, U = 16) the finite-size label gap is far below any O(t) scale:
     any label-dependent perturbation ≳ J decides the phase (PR2/PR8), so "robust to velocity ratio" holds only for the
-    exactly SU(n) model.
+    exactly SU(n) model. (FINAL §1b line 80 does say "gaplessness is inferred"; the §0.1 headline still reads as a
+    finding — open, minor: quote as "consistent with".)
   - §2 free-fermion asymptote Δε_c → 2.25(πρ)² t/n²: **stands** (checked: Σ_j √(j/(n−1)) ≈ 2n/3; ρ = 0.1, n = 64
     gives 5.42·10⁻⁵ vs their exact 5.47·10⁻⁵). "Δε_c ≤ 22 t/n² in every regime" is **heuristic** (no proof that
     interactions cannot raise the tolerance above the free value; plausible since stronger repulsion only lowers the
