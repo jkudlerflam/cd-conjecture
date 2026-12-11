@@ -126,7 +126,7 @@ for j in (0, 1, 2):
     seen = set(); cands = []
     for s, c, cp in ex:
         lo = min(c[0], cp[0]) - 3; hi = max(c[-1], cp[-1]) + 3
-        for n in range(1, 5):
+        for n in range(1, int(__import__("os").environ.get("NMAX", "4")) + 1):
             for r in itertools.combinations(range(lo, hi + 1), n):
                 if level(r, lev) != j:
                     continue
@@ -151,5 +151,5 @@ for j in (0, 1, 2):
         results.append(rec)
         print(j, c, cp, r, {k: rec.get(k) for k in ('ok', 'why', 'clean', 'exchange', 'offdiag_residual')}, flush=True)
 json.dump(dict(q=q, R=R, L=L, time_s=time.time() - t0, results=results),
-          open('gscan_q%d_R%d_L%d.json' % (q, R, L), 'w'), indent=1)
+          open('gscan_q%d_R%d_L%d%s.json' % (q, R, L, __import__('os').environ.get('TAG', '')), 'w'), indent=1)
 print('time', time.time() - t0)
