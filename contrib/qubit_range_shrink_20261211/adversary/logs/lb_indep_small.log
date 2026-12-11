@@ -1,0 +1,5 @@
+{"r": 5, "d": 3, "lmin": 1, "lmax": 4, "sets": 12, "passing": 0, "kinds": {"dup-lhs": 12}, "examples": []}
+{"r": 6, "d": 3, "lmin": 1, "lmax": 5, "sets": 76, "passing": 2, "kinds": {"dup-lhs": 74, "null": 2}, "examples": [["0001", "1001", "1101"], ["0010", "0110", "1110"]]}
+{"r": 6, "d": 4, "lmin": 1, "lmax": 5, "sets": 75, "passing": 0, "kinds": {"dup-lhs": 75}, "examples": []}
+{"r": 7, "d": 4, "lmin": 1, "lmax": 6, "sets": 219, "passing": 4, "kinds": {"dup-lhs": 215, "null": 4}, "examples": [["00001", "01001", "10001", "11001"], ["00011", "01011", "10011", "11011"], ["00100", "01100", "10100", "11100"], ["00110", "01110", "10110", "11110"]]}
+{"r": 7, "d": 5, "lmin": 1, "lmax": 6, "sets": 168, "passing": 0, "kinds": {"dup-lhs": 168}, "examples": []}

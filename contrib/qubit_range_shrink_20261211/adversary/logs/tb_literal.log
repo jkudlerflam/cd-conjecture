@@ -1,0 +1,17 @@
+{"design": "d3", "d": 3, "r": 6, "l": 4, "N": 2, "L": 8, "hermQ": true, "leaks": 0, "maxdev": 0.0}
+{"design": "d3", "d": 3, "r": 6, "l": 4, "N": 3, "L": 12, "hermQ": true, "leaks": 0, "maxdev": 0.0}
+{"design": "d3", "d": 3, "r": 6, "l": 4, "N": 4, "L": 16, "hermQ": true, "leaks": 0, "maxdev": 0.0}
+{"design": "d3", "d": 3, "r": 6, "l": 4, "N": 5, "L": 20, "hermQ": true, "leaks": 0, "maxdev": 0.0}
+{"design": "d4", "d": 4, "r": 7, "l": 5, "N": 2, "L": 10, "hermQ": true, "leaks": 0, "maxdev": 0.0}
+{"design": "d4", "d": 4, "r": 7, "l": 5, "N": 3, "L": 15, "hermQ": true, "leaks": 0, "maxdev": 0.0}
+{"design": "d4", "d": 4, "r": 7, "l": 5, "N": 4, "L": 20, "hermQ": true, "leaks": 0, "maxdev": 0.0}
+{"design": "d5", "d": 5, "r": 8, "l": 5, "N": 2, "L": 10, "hermQ": true, "leaks": 0, "maxdev": 0.0}
+{"design": "d5", "d": 5, "r": 8, "l": 5, "N": 3, "L": 15, "hermQ": true, "leaks": 0, "maxdev": 0.0}
+{"design": "d6", "d": 6, "r": 8, "l": 5, "N": 2, "L": 10, "hermQ": true, "leaks": 0, "maxdev": 0.0}
+{"design": "d6", "d": 6, "r": 8, "l": 5, "N": 3, "L": 15, "hermQ": true, "leaks": 0, "maxdev": 0.0}
+{"design": "d7", "d": 7, "r": 9, "l": 6, "N": 2, "L": 12, "hermQ": true, "leaks": 0, "maxdev": 0.0}
+{"design": "d7", "d": 7, "r": 9, "l": 6, "N": 3, "L": 18, "hermQ": true, "leaks": 0, "maxdev": 0.0}
+{"design": "d7", "d": 7, "r": 9, "l": 6, "N": 4, "L": 24, "hermQ": true, "leaks": 0, "maxdev": 0.0}
+{"design": "d8", "d": 8, "r": 10, "l": 7, "N": 2, "L": 14, "hermQ": true, "leaks": 0, "maxdev": 0.0}
+{"design": "d8", "d": 8, "r": 10, "l": 7, "N": 3, "L": 21, "hermQ": true, "leaks": 0, "maxdev": 0.0}
+{"design": "d8", "d": 8, "r": 10, "l": 7, "N": 4, "L": 28, "hermQ": true, "leaks": 0, "maxdev": 0.0}

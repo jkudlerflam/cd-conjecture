@@ -1,0 +1,12 @@
+{"d": 3, "r": 6, "spacing": false, "legalonly": false, "frames": 9, "stats": {"unsat": 9}, "hits": 0, "sec": 0}
+{"d": 4, "r": 7, "spacing": false, "legalonly": false, "frames": 22, "stats": {"unsat": 22}, "hits": 0, "sec": 0}
+{"d": 4, "r": 8, "spacing": false, "legalonly": false, "frames": 54, "stats": {"unsat": 54}, "hits": 0, "sec": 0}
+{"d": 5, "r": 8, "spacing": false, "legalonly": false, "frames": 10, "stats": {"unsat": 10}, "hits": 0, "sec": 0}
+{"d": 5, "r": 9, "spacing": false, "legalonly": false, "frames": 26, "stats": {"unsat": 26}, "hits": 0, "sec": 0}
+{"d": 6, "r": 8, "spacing": false, "legalonly": false, "frames": 10, "stats": {"unsat": 10}, "hits": 0, "sec": 0}
+{"d": 6, "r": 9, "spacing": false, "legalonly": false, "frames": 26, "stats": {"unsat": 26}, "hits": 0, "sec": 0}
+{"d": 6, "r": 10, "spacing": false, "legalonly": false, "frames": 70, "stats": {"unsat": 70}, "hits": 0, "sec": 2}
+{"d": 7, "r": 9, "spacing": false, "legalonly": false, "frames": 26, "stats": {"unsat": 26}, "hits": 0, "sec": 0}
+{"d": 7, "r": 10, "spacing": false, "legalonly": false, "frames": 70, "stats": {"unsat": 70}, "hits": 0, "sec": 2}
+{"d": 8, "r": 10, "spacing": false, "legalonly": false, "frames": 70, "stats": {"unsat": 70}, "hits": 0, "sec": 2}
+{"d": 8, "r": 11, "spacing": false, "legalonly": false, "frames": 169, "stats": {"unsat": 169}, "hits": 0, "sec": 8}
