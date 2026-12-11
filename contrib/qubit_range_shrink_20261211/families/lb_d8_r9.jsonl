@@ -1,2 +1,2 @@
-{"bond": "d8", "r": 9, "l": 1, "n_pass": 0, "passed": [], "nodes_checked": {}, "t": 0.0}
-{"bond": "d8", "r": 9, "l": 2, "n_pass": 0, "passed": [], "nodes_checked": {"2": 12}, "t": 10.8}
+{"bond": "d8", "r": 9, "l": 1, "n_survive": 0, "survivors": [], "nodes_checked": {}, "t": 0.0}
+{"bond": "d8", "r": 9, "l": 2, "n_survive": 0, "survivors": [], "nodes_checked": {"2": 12, "reject2": 12}, "t": 50.3}

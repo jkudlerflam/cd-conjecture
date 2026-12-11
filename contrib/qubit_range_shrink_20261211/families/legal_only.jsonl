@@ -1,0 +1,10 @@
+{"bond": "d8", "couplingset": 0, "N": 2, "L": 14, "rp": 8, "rd": 10, "leakage": 0, "penalty_on_legal": 0, "misaligned_firings": 0, "entry_err": 0.0, "herm_err": 0.0, "spec_err": 0.0, "E0": -40.2, "t": 0.0}
+{"bond": "d8", "couplingset": 1, "N": 2, "L": 14, "rp": 8, "rd": 10, "leakage": 0, "penalty_on_legal": 0, "misaligned_firings": 0, "entry_err": 0.0, "herm_err": 0.0, "spec_err": 0.0, "E0": -40.2, "t": 0.0}
+{"bond": "d7", "couplingset": 0, "N": 2, "L": 12, "rp": 7, "rd": 9, "leakage": 0, "penalty_on_legal": 0, "misaligned_firings": 0, "entry_err": 0.0, "herm_err": 0.0, "spec_err": 0.0, "E0": -52.00000253125001, "t": 0.0}
+{"bond": "d7", "couplingset": 1, "N": 2, "L": 12, "rp": 7, "rd": 9, "leakage": 0, "penalty_on_legal": 0, "misaligned_firings": 0, "entry_err": 0.0, "herm_err": 0.0, "spec_err": 0.0, "E0": -52.40000000000002, "t": 0.0}
+{"bond": "d8", "couplingset": 1, "N": 3, "L": 21, "rp": 8, "rd": 10, "leakage": 0, "penalty_on_legal": 0, "misaligned_firings": 0, "entry_err": 0.0, "herm_err": 0.0, "spec_err": 0.0, "E0": -60.44641016151377, "t": 0.3}
+{"bond": "d7", "couplingset": 0, "N": 3, "L": 18, "rp": 7, "rd": 9, "leakage": 0, "penalty_on_legal": 0, "misaligned_firings": 0, "entry_err": 0.0, "herm_err": 0.0, "spec_err": 0.0, "E0": -78.00000472337688, "t": 0.1}
+{"bond": "d7", "couplingset": 1, "N": 4, "L": 24, "rp": 7, "rd": 9, "leakage": 0, "penalty_on_legal": 0, "misaligned_firings": 0, "entry_err": 0.0, "herm_err": 0.0, "spec_err": 0.0, "E0": -105.00000000000028, "t": 11.3}
+{"bond": "d8", "couplingset": 1, "N": 4, "L": 28, "rp": 8, "rd": 10, "leakage": 0, "penalty_on_legal": 0, "misaligned_firings": 0, "entry_err": 0.0, "herm_err": 0.0, "spec_err": 0.0, "E0": -80.60000000000002, "t": 64.7}
+{"bond": "d7", "couplingset": 0, "N": 4, "L": 24, "rp": 7, "rd": 9, "leakage": 0, "penalty_on_legal": 0, "misaligned_firings": 0, "entry_err": 0.0, "herm_err": 0.0, "spec_err": 0.0, "E0": -104.00000632812473, "t": 10.9}
+{"bond": "d8", "couplingset": 0, "N": 4, "L": 28, "rp": 8, "rd": 10, "leakage": 0, "penalty_on_legal": 0, "misaligned_firings": 0, "entry_err": 0.0, "herm_err": 0.0, "spec_err": 0.0, "E0": -80.40022499999998, "t": 61.5}

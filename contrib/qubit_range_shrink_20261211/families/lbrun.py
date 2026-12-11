@@ -1,7 +1,10 @@
-"""Driver: python3 lbrun.py d8|d7 r [lmin lmax]. For each word length l: DFS (lbfam.search) over all letter->word
-assignments with span pruning and partial necessary checks (generic in the bond's parameter family); each surviving
-complete assignment is re-checked with the full system built by ../lowerbound/lb_linear.equations (mapped RHS).
-Also, every node rejected generically is NOT re-tried at the member point here; see lbpoint.py."""
+"""Driver: python3 lbrun.py d8|d7 r [lmin lmax].
+For each word length l: DFS (lbfam.search_all) over ALL letter->word assignments (labellings matter), with
+(i) exact span pruning, (ii) partial necessary checks whose rejections are kept only when the residual linear form in
+the couplings cannot vanish for ANY member of the family (all real coefficients of one sign; w, g, s=sqrt(lam U), hb,
+lam and the unit pattern all have positive coefficients for every member).  Complete assignments that survive are
+reported with the residual conditions they impose (kind 'chi' = only chi = 0 members; 'real-indefinite' = a
+codimension >= 1 coupling condition), and re-checked with ../lowerbound/lb_linear.equations (mapped RHS)."""
 import sys, os, json, time
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import lbfam, bonds
@@ -17,11 +20,13 @@ else:
 out = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'lb_%s_r%d.jsonl' % (which, r))
 for l in range(lmin, lmax + 1):
     t0 = time.time(); stats = {}; passed = []
-    for W in lbfam.search(d, l, r, pats, order, stats=stats):
+    for W, kinds, res in lbfam.search_all(d, l, r, pats, order, stats=stats):
         full = lbfam.check(W, r, pats)
-        passed.append(dict(words={L[c]: ''.join(map(str, W[c])) for c in range(d)}, full_check=full is None))
-    rec = dict(bond=which, r=r, l=l, n_pass=len(passed), passed=passed[:20], nodes_checked=stats,
-               t=round(time.time() - t0, 1))
+        passed.append(dict(words={L[c]: ''.join(map(str, W[c])) for c in range(d)}, kinds=sorted(map(str, kinds)),
+                           residuals=[(list(E), k, {p: str(v) for p, v in rr.items()}) for E, k, rr in res[:6]],
+                           lb_linear_generic_check=str(full)))
+    rec = dict(bond=which, r=r, l=l, n_survive=len(passed), survivors=passed[:30],
+               nodes_checked={str(k): v for k, v in stats.items()}, t=round(time.time() - t0, 1))
     print(json.dumps(rec), flush=True)
     with open(out, 'a') as f:
         f.write(json.dumps(rec) + '\n')

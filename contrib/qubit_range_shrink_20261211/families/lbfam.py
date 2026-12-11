@@ -257,6 +257,145 @@ def search(d, l, r, pats, order, point=None, check_from=2, stats=None):
     yield from rec(0)
 
 
+# ---------------- residual-classifying solver (all members of the family at once) -------------------------
+FULL_INTERIOR = False
+POSITIVE = {'1', 'w', 'g', 's', 'hb', 'lam'}   # coefficients of the real patterns are positive for every member
+
+
+def classify(res):
+    """res: dict param -> coef, a residual (combination of equations with zero LHS).  The members for which the
+    system is solvable must satisfy res == 0 (real part: real params; imaginary part: chi).  Returns
+    'real-definite' (no member with these signs: all real coefs of one sign), 'real-indefinite' (a codimension>=1
+    condition on the couplings), 'chi' (forces chi = 0) or None."""
+    re = {p: c for p, c in res.items() if p != 'chi'}
+    if re:
+        if all(c > 0 for c in re.values()) or all(c < 0 for c in re.values()):
+            return 'real-definite'
+        return 'real-indefinite'
+    if res.get('chi'):
+        return 'chi'
+    return None
+
+
+def solve_all(eqs, stop_on_definite=True):
+    """Exact elimination that does not stop at the first inconsistency: returns the list of (kind, residual)."""
+    from fractions import Fraction as Fr
+    vid = {}; seen = {}; pivots = {}; found = []
+    for vars_, rhs, desc in eqs:
+        rh = {sym: Fr(c) for sym, c in rhs}
+        if vars_ in seen:
+            r0 = seen[vars_]
+            diff = dict(rh)
+            for k, v in r0.items():
+                diff[k] = diff.get(k, 0) - v
+            diff = {k: v for k, v in diff.items() if v != 0}
+            if diff:
+                kind = classify(diff); found.append((kind, diff))
+                if stop_on_definite and kind == 'real-definite':
+                    return found
+            continue
+        seen[vars_] = rh
+        row = {}
+        for v in vars_:
+            i = vid.setdefault(v, len(vid))
+            row[i] = row.get(i, 0) + 1
+        rh = dict(rh)
+        while row:
+            piv = max(row)
+            if piv in pivots:
+                c = row[piv]; prow, prhs = pivots[piv]
+                for dst, src_ in ((row, prow), (rh, prhs)):
+                    for j, cj in src_.items():
+                        v = dst.get(j, 0) - c * cj
+                        if v == 0:
+                            dst.pop(j, None)
+                        else:
+                            dst[j] = v
+            else:
+                c = Fr(row[piv])
+                row = {j: Fr(v) / c for j, v in row.items()}
+                rh = {sy: v / c for sy, v in rh.items()}
+                pivots[piv] = (row, rh)
+                break
+        else:
+            if rh:
+                kind = classify(rh); found.append((kind, rh))
+                if stop_on_definite and kind == 'real-definite':
+                    return found
+    return found
+
+
+def node_status(Wd, U, l, r, pats, ctx_letters=None):
+    """Run all partial shapes; return ('reject', E, residual) on a real-definite residual, else
+    ('open', set of residual kinds, list of residuals)."""
+    kinds = set(); resid = []
+    Wc = Wd if ctx_letters is None else Wd
+    for E in partial_shapes(Wd, l):
+        eqs = partial_equations(Wd, U, l, r, E, pats)
+        if ctx_letters is not None:
+            eqs = (e for e in eqs if all(c in ctx_letters for c in e[2][1]))
+        for kind, res in solve_all(eqs):
+            if kind == 'real-definite':
+                return ('reject', E, res)
+            kinds.add(kind); resid.append((E, kind, res))
+    return ('open', kinds, resid)
+
+
+def search_all(d, l, r, pats, order, check_from=2, stats=None):
+    """DFS; prunes only on residuals that no member can satisfy.  Yields (W, kinds, residuals) for complete
+    assignments not rejected."""
+    els = two_word_elems(pats)
+    pos = {c: k for k, c in enumerate(order)}
+    cons = {k: [] for k in range(d)}
+    for el in els:
+        cons[max(pos[x] for x in el)].append(el)
+    words = [tuple((x >> (l - 1 - i)) & 1 for i in range(l)) for x in range(1 << l)]
+    W = [None] * d
+    stats = stats if stats is not None else {}
+
+    def rec(k):
+        if k == d:
+            if len({w[0] for w in W}) > 1:
+                Wd = {x: W[x] for x in range(d)}
+                # cheap passes first: contexts restricted to 2- and 3-letter sub-alphabets (subsets of the equations)
+                for size in (2, 3, 4):
+                    for sub in itertools.combinations(range(d), size):
+                        if node_status(Wd, [], l, r, pats, ctx_letters=set(sub))[0] == 'reject':
+                            stats['leaf_cheap_reject'] = stats.get('leaf_cheap_reject', 0) + 1
+                            return
+                stats['leaf_full'] = stats.get('leaf_full', 0) + 1
+                st = node_status(Wd, [], l, r, pats)
+                if st[0] == 'open':
+                    yield list(W), st[1], st[2]
+            return
+        c = order[k]
+        used = {W[x] for x in order[:k]}
+        for w in words:
+            if (k == 0 and w[0] == 1) or w in used:
+                continue
+            W[c] = w
+            if not all(span_ok(W, l, r, el) for el in cons[k]):
+                continue
+            if check_from <= k < d - 1:
+                Wd = {x: W[x] for x in order[:k + 1]}
+                stats[k] = stats.get(k, 0) + 1
+                # contexts restricted to 3-letter sub-alphabets containing the new letter (subsets of the
+                # equations: rejections are rigorous); the full context set is used only at the leaves.
+                rej = False
+                for sub in itertools.combinations(order[:k], min(2, k)):
+                    st = node_status(Wd, order[k + 1:], l, r, pats, ctx_letters=set(sub) | {c})
+                    if st[0] == 'reject':
+                        rej = True; break
+                if rej:
+                    stats['reject%d' % k] = stats.get('reject%d' % k, 0) + 1
+                    continue
+                if FULL_INTERIOR and node_status(Wd, order[k + 1:], l, r, pats)[0] == 'reject':
+                    continue
+            yield from rec(k + 1)
+        W[c] = None
+    yield from rec(0)
+
+
 if __name__ == '__main__':
     which, r = sys.argv[1], int(sys.argv[2])
     lmax = int(sys.argv[3]) if len(sys.argv) > 3 else None
