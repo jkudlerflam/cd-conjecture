@@ -148,14 +148,14 @@ class Sector:
     def lowest(self, nev=4, vecs=False, tol=1e-10, v0=None):
         if self.dim == 0:
             return (np.array([]), None) if vecs else np.array([])
-        if self.dim <= 400:
+        if self.dim <= 2500:
             M = self.dense()
             w, V = np.linalg.eigh(M)
             w, V = w[:nev], V[:, :nev]
         else:
             op = sla.LinearOperator((self.dim, self.dim), matvec=self.matvec, dtype=complex)
             nev2 = min(nev, self.dim - 2)
-            w, V = sla.eigsh(op, k=nev2, which='SA', tol=tol, v0=v0, ncv=max(2 * nev2 + 10, 30))
+            w, V = sla.eigsh(op, k=nev2, which='SA', tol=tol, v0=v0, ncv=min(self.dim - 1, max(4 * nev2 + 20, 60)))
             o = np.argsort(w); w, V = w[o], V[:, o]
         return (w, V) if vecs else w
 
@@ -198,3 +198,175 @@ def spectrum(h, d, L, nev=6, momenta=None, charges=None, Q=None):
         sec = Sector(h, d, L, n, charges, Q, cache=cache)
         res[n] = sec.lowest(nev)
     return res
+
+
+# ---------------------------------------------------------------------------------------------------------------
+# Charge-sector ED without a d^L map (for longer rings in dilute sectors).  Several U(1) charges allowed:
+# qloc has shape (d, m); the sector is sum_j qloc[s_j] = Q (length m).  States are enumerated by DFS, only orbit
+# representatives (minimal integer) are stored, lookups rotate to the representative and binary-search.
+
+@nb.njit(cache=True)
+def _rep_of(s, L, d, dL1):
+    r = s; t = s; m = 0
+    for l in range(1, L + 1):
+        t = _rot(t, L, d, dL1)
+        if t == s:
+            break
+        if t < r:
+            r = t; m = l
+    # s = T^? r : we found r = T^m s, so s = T^{-m} r = T^{P-m} r
+    return r, m
+
+
+@nb.njit(cache=True)
+def _period(s, L, d, dL1):
+    t = s
+    for l in range(1, L + 1):
+        t = _rot(t, L, d, dL1)
+        if t == s:
+            return l
+    return L
+
+
+@nb.njit(cache=True)
+def _enum(L, d, qloc, Q, maxn):
+    m = qloc.shape[1]
+    out = np.empty(maxn, np.int64)
+    cnt = 0
+    dig = np.zeros(L, np.int64)
+    rem = np.zeros((L + 1, m), np.int64)
+    # min/max achievable per remaining sites for pruning
+    qmin = np.zeros(m, np.int64); qmax = np.zeros(m, np.int64)
+    for c in range(m):
+        qmin[c] = qloc[:, c].min(); qmax[c] = qloc[:, c].max()
+    for c in range(m):
+        rem[0, c] = Q[c]
+    pw = np.ones(L, np.int64)
+    for j in range(1, L):
+        pw[j] = pw[j - 1] * d
+    dL1 = pw[L - 1]
+    j = 0
+    dig[0] = -1
+    while j >= 0:
+        dig[j] += 1
+        if dig[j] >= d:
+            j -= 1
+            continue
+        ok = True
+        left = L - j - 1
+        for c in range(m):
+            r = rem[j, c] - qloc[dig[j], c]
+            if r < qmin[c] * left or r > qmax[c] * left:
+                ok = False
+                break
+            rem[j + 1, c] = r
+        if not ok:
+            continue
+        if j == L - 1:
+            s = 0
+            for i in range(L):
+                s += dig[i] * pw[i]
+            r, sh = _rep_of(s, L, d, dL1)
+            if r == s:
+                if cnt < maxn:
+                    out[cnt] = s
+                cnt += 1
+        else:
+            j += 1
+            dig[j] = -1
+    return out[:min(cnt, maxn)], cnt
+
+
+@nb.njit(cache=True)
+def _matvecQ(x, out, reps, periods, L, d, bin_, bout, bval, kphase, pw):
+    nr = reps.shape[0]
+    dL1 = pw[L - 1]
+    for i in range(nr):
+        out[i] = 0.0
+    for i in range(nr):
+        r = reps[i]
+        Pr = periods[i]
+        xi = x[i]
+        if xi == 0:
+            continue
+        for j in range(L):
+            j2 = j + 1
+            if j2 == L:
+                j2 = 0
+            a = (r // pw[j]) % d
+            b = (r // pw[j2]) % d
+            ab = a * d + b
+            base = r - a * pw[j] - b * pw[j2]
+            for e in range(bin_.shape[0]):
+                if bin_[e] != ab:
+                    continue
+                o = bout[e]
+                a2 = o // d
+                b2 = o - a2 * d
+                s2 = base + a2 * pw[j] + b2 * pw[j2]
+                r2, mm = _rep_of(s2, L, d, dL1)
+                i2 = np.searchsorted(reps, r2)
+                if i2 >= nr or reps[i2] != r2:
+                    continue
+                P2 = periods[i2]
+                m = (P2 - mm) % P2      # s2 = T^m r2
+                out[i2] += bval[e] * kphase[m] * np.sqrt(Pr / P2) * xi
+    return out
+
+
+class SectorQ:
+    """Momentum sector n of the charge sector sum_j qloc[s_j] = Q (qloc: d x m integer array, Q: length m)."""
+
+    def __init__(self, h, d, L, n, qloc, Q, maxn=60_000_000, reps_cache=None):
+        h = np.asarray(h, complex)
+        assert np.allclose(h, h.conj().T, atol=1e-12)
+        qloc = np.asarray(qloc, np.int64).reshape(d, -1)
+        Q = np.asarray(Q, np.int64).reshape(-1)
+        self.d, self.L, self.n, self.k = d, L, n, 2 * np.pi * n / L
+        key = (d, L, qloc.tobytes(), Q.tobytes())
+        if reps_cache is not None and reps_cache.get('key') == key:
+            reps, periods = reps_cache['val']
+        else:
+            reps, cnt = _enum(L, d, qloc, Q, maxn)
+            reps = np.sort(reps)
+            assert cnt <= maxn, 'sector too large'
+            pw = d ** np.arange(L, dtype=np.int64)
+            periods = np.array([_period(s, L, d, pw[L - 1]) for s in reps], np.int64) if reps.size < 2000 else _periods(reps, L, d)
+            if reps_cache is not None:
+                reps_cache['key'] = key; reps_cache['val'] = (reps, periods)
+        ok = (n * periods) % L == 0
+        self.reps = np.ascontiguousarray(reps[ok]); self.periods = np.ascontiguousarray(periods[ok])
+        self.dim = self.reps.size
+        nz = np.nonzero(np.abs(h) > 1e-14)
+        self.bout = nz[0].astype(np.int64); self.bin = nz[1].astype(np.int64); self.bval = h[nz].astype(complex)
+        self.kphase = np.exp(1j * self.k * np.arange(L + 1))
+        self.pw = d ** np.arange(L, dtype=np.int64)
+
+    def matvec(self, x):
+        x = np.ascontiguousarray(x, complex).ravel()
+        out = np.empty(self.dim, complex)
+        return _matvecQ(x, out, self.reps, self.periods, self.L, self.d, self.bin, self.bout, self.bval, self.kphase, self.pw)
+
+    dense = Sector.dense
+    lowest = Sector.lowest
+
+    def to_full_states(self, v):
+        """Return (states, amplitudes) of the full-basis expansion (sparse)."""
+        L, d = self.L, self.d
+        S = []; A = []
+        for i, r in enumerate(self.reps):
+            P = self.periods[i]
+            t = int(r)
+            for m in range(P):
+                S.append(t); A.append(v[i] * np.exp(-1j * self.k * m) / np.sqrt(P))
+                top = t // d ** (L - 1); t = (t - top * d ** (L - 1)) * d + top
+        return np.array(S), np.array(A)
+
+
+@nb.njit(cache=True)
+def _periods(reps, L, d):
+    dL1 = d ** (L - 1)
+    out = np.empty(reps.size, np.int64)
+    for i in range(reps.size):
+        out[i] = _period(reps[i], L, d, dL1)
+    return out

@@ -31,13 +31,43 @@ def split_bond(h, d, tol=1e-12):
     return A, B
 
 
+def split_bond_charged(h, d, qloc, tol=1e-12):
+    """Split h = sum A_n (x) B_n with each A_n of definite charge change (qloc: d x m integer charges)."""
+    q = np.asarray(qloc).reshape(d, -1)
+    T = np.asarray(h, complex).reshape(d, d, d, d)
+    A, B = [], []
+    deltas = {}
+    for a2 in range(d):
+        for a in range(d):
+            deltas.setdefault(tuple(q[a2] - q[a]), []).append((a2, a))
+    for dl, pairs in deltas.items():
+        mask = np.zeros((d, d), bool)
+        for a2, a in pairs:
+            mask[a2, a] = True
+        Tm = T * mask[:, None, :, None]
+        if np.abs(Tm).max() < tol:
+            continue
+        M = Tm.transpose(0, 2, 1, 3).reshape(d * d, d * d)
+        U, s, Vh = np.linalg.svd(M)
+        for n in np.nonzero(s > tol * max(1, s[0]))[0]:
+            A.append((U[:, n] * np.sqrt(s[n])).reshape(d, d)); B.append((Vh[n, :] * np.sqrt(s[n])).reshape(d, d))
+    # check reconstruction (fails if h does not conserve the charges)
+    R = sum(np.kron(a, b) for a, b in zip(A, B))
+    assert np.allclose(R, h, atol=1e-10), 'bond does not conserve the given charges'
+    return A, B
+
+
 class BondModel(CouplingModel, MPOModel):
-    def __init__(self, h, d, L, bc='open', bc_MPS='finite'):
-        A, B = split_bond(h, d)
+    def __init__(self, h, d, L, bc='open', bc_MPS='finite', qloc=None):
+        A, B = split_bond(h, d) if qloc is None else split_bond_charged(h, d, qloc)
         ops = {}
         for n, (a, b) in enumerate(zip(A, B)):
             ops[f'A{n}'] = a; ops[f'B{n}'] = b
-        leg = npc.LegCharge.from_trivial(d)
+        if qloc is None:
+            leg = npc.LegCharge.from_trivial(d)
+        else:
+            q = np.asarray(qloc).reshape(d, -1)
+            leg = npc.LegCharge.from_qflat(npc.ChargeInfo([1] * q.shape[1]), q)
         site = Site(leg, [str(i) for i in range(d)], sort_charge=False, **ops)
         lat = Chain(L, site, bc=bc, bc_MPS=bc_MPS)
         CouplingModel.__init__(self, lat)
@@ -47,7 +77,9 @@ class BondModel(CouplingModel, MPOModel):
         self.site = site
 
 
-def _init_psi(M, d, L, bc, seed=0):
+def _init_psi(M, d, L, bc, seed=0, init=None):
+    if init is not None:   # product state of basis labels (needed with charges)
+        return MPS.from_product_state(M.lat.mps_sites(), [int(x) for x in init], bc=bc, dtype=complex)
     rng = np.random.default_rng(seed)
     # random product state (complex) to avoid symmetry traps
     states = []
@@ -57,10 +89,10 @@ def _init_psi(M, d, L, bc, seed=0):
     return MPS.from_product_state(M.lat.mps_sites(), states, bc=bc, dtype=complex)
 
 
-def idmrg_scan(h, d, chis, cell=2, seed=0, max_sweeps=200, min_sweeps=20, verbose=False, psi=None):
-    M = BondModel(h, d, cell, bc='periodic', bc_MPS='infinite')
+def idmrg_scan(h, d, chis, cell=2, seed=0, max_sweeps=200, min_sweeps=20, verbose=False, psi=None, qloc=None, init=None):
+    M = BondModel(h, d, cell, bc='periodic', bc_MPS='infinite', qloc=qloc)
     if psi is None:
-        psi = _init_psi(M, d, cell, 'infinite', seed)
+        psi = _init_psi(M, d, cell, 'infinite', seed, init)
     rows = []
     for chi in chis:
         pars = dict(trunc_params=dict(chi_max=chi, svd_min=1e-12), mixer=True, max_E_err=1e-11, max_S_err=1e-7,
@@ -86,10 +118,10 @@ def fit_fes(rows, last=4):
     return 6 * p[0], slopes
 
 
-def fdmrg(h, d, L, chi, bc='open', seed=0, sweeps=30, psi=None, chi_ramp=None):
-    M = BondModel(h, d, L, bc=bc, bc_MPS='finite')
+def fdmrg(h, d, L, chi, bc='open', seed=0, sweeps=30, psi=None, chi_ramp=None, qloc=None, init=None):
+    M = BondModel(h, d, L, bc=bc, bc_MPS='finite', qloc=qloc)
     if psi is None:
-        psi = _init_psi(M, d, L, 'finite', seed)
+        psi = _init_psi(M, d, L, 'finite', seed, init)
     ramp = chi_ramp or {0: min(chi, 32), 4: min(chi, 96), 8: chi}
     pars = dict(trunc_params=dict(chi_max=chi, svd_min=1e-12), chi_list=ramp, mixer=True,
                 max_E_err=1e-11, max_S_err=1e-7, max_sweeps=sweeps, min_sweeps=10)

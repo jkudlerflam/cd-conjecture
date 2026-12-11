@@ -64,8 +64,17 @@ def analyse(spec_by_L, L_list, period=1):
             if cand:
                 dk.append(min(cand) - E0)
         v = L * min(dk) / (2 * np.pi) if dk else np.nan
-        gap = min([e for e, n, Q in lv if e - E0 > 1e-8 * max(1, abs(E0))] + [np.inf]) - E0
-        res[L] = dict(E0=E0, e0=E0 / L, k0=n0, Q0=Q0, deg=deg, v=v, gap=gap, Lgap=L * gap)
+        exc = [(e, n, Q) for e, n, Q in lv if e - E0 > 1e-8 * max(1, abs(E0))]
+        gap = (exc[0][0] if exc else np.inf) - E0
+        # v2: first descendant of the lowest excitation phi: E_min(k_phi +- 2pi/L, same Q) - E_phi  (assumes L_{-1}phi)
+        v2 = np.nan
+        if exc:
+            e1, n1, Q1 = exc[0]
+            d2 = [min([e for e, n, Q in lv if n == (n1 + s) % L and Q == Q1 and e > e1 - 1e-12] + [np.inf]) - e1 for s in (1, -1)]
+            if np.isfinite(min(d2)):
+                v2 = L * min(d2) / (2 * np.pi)
+        res[L] = dict(E0=E0, e0=E0 / L, k0=n0, Q0=Q0, deg=deg, v=v, v2=v2, gap=gap, Lgap=L * gap,
+                      x1=(L * gap / (2 * np.pi * v) if v > 0 else np.nan))
     Ls = sorted(L_list)
     pairs = []
     for b in Ls:   # pair each L with the next smaller size in the same residue class mod period
@@ -77,6 +86,7 @@ def analyse(spec_by_L, L_list, period=1):
         cv = 6 * (ea - eb) / (np.pi * (1 / b ** 2 - 1 / a ** 2))
         res[b]['cv'] = cv
         res[b]['c_cas'] = cv / res[b]['v']
+        res[b]['c_cas2'] = cv / res[b]['v2']
         res[b]['pair'] = (a, b)
     return res
 
