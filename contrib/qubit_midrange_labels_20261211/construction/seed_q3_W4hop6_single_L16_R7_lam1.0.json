@@ -1,0 +1,90 @@
+{
+ "info_before_ct4": {
+  "order1_on_P": 0.0,
+  "order3_on_P2": 0.0,
+  "offdiag_order2": 0.0,
+  "offdiag_order4": 0.0,
+  "min_diag_order2": 0.0,
+  "min_diag_order4": 0.0,
+  "P2_dim": 453,
+  "P4_dim": 225
+ },
+ "order4_change_before_ct": 0.0,
+ "info_before_ct5": {
+  "order1_on_P": 0.0,
+  "order3_on_P2": 0.0,
+  "offdiag_order2": 0.0,
+  "offdiag_order4": 0.0,
+  "min_diag_order2": 0.0,
+  "min_diag_order4": 0.0,
+  "P2_dim": 453,
+  "P4_dim": 225
+ },
+ "order5_change_before_ct": 1.0,
+ "ct5_residual": 3.747268513329687e-15,
+ "info_final": {
+  "order1_on_P": 0.0,
+  "order3_on_P2": 0.0,
+  "offdiag_order2": 0.0,
+  "offdiag_order4": 0.0,
+  "P2_dim": 453,
+  "P4_dim": 225,
+  "order4_on_P4": 0.0,
+  "order5_on_P4": 1.97758476261356e-15
+ },
+ "order4_change": 0.0,
+ "order5_change": 1.97758476261356e-15,
+ "onebody6": {
+  "0": [
+   0.06956757059571927,
+   0.0
+  ],
+  "-1": [
+   -0.11999999999998678,
+   0.0
+  ],
+  "-2": [
+   0.3600000000000003,
+   0.0
+  ],
+  "-4": [
+   -0.2754162147021231,
+   0.0
+  ],
+  "4": [
+   -0.2754162147021231,
+   0.0
+  ],
+  "2": [
+   0.3600000000000003,
+   0.0
+  ],
+  "1": [
+   -0.11999999999999034,
+   0.0
+  ]
+ },
+ "span_gt_R": [
+  {
+   "inp": [
+    0,
+    8
+   ],
+   "out": [
+    0,
+    8
+   ],
+   "kind": "diagonal",
+   "amp": [
+    -1.1003999999999508,
+    0.0
+   ],
+   "spread": 2.842170943040401e-14,
+   "count": 8
+  }
+ ],
+ "n_elements_span_le_R": 416,
+ "time_s": 4.925955772399902,
+ "seed": "q3_W4hop6_single",
+ "lam": 1.0
+}

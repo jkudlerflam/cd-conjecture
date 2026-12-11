@@ -1,0 +1,9 @@
+t 1.0 V {4: np.float64(-2.0), 5: np.float64(3.333333), 6: np.float64(4.666667), 7: np.float64(0.0), 8: np.float64(0.0)}
+exchange paths per unit J (d1, d2, amp, new gap): {1: [(1, 3, (1+0j), 7), (-3, -1, (1+0j), 7)], 3: [(3, 1, (1+0j), 5), (-1, -3, (1+0j), 5)]}
+{'P': 0.0, 'k': 0.01, 'dphi': np.float64(0.012500019531427126), 'R_per_J': np.float64(0.5999960959518609), 's_over_dphi_at_J_eq_t': np.float64(0.9599133911211127), 'T_exchange_at_J_eq_t': np.float64(0.00014397446843161994)}
+{'P': 0.0, 'k': 0.005, 'dphi': np.float64(0.006250002441411839), 'R_per_J': np.float64(0.5999990256470121), 's_over_dphi_at_J_eq_t': np.float64(0.9599783456951518), 'T_exchange_at_J_eq_t': np.float64(3.599840406925422e-05)}
+{'P': 1.0, 'k': 0.01, 'dphi': np.float64(0.013101465214799927), 'R_per_J': np.float64(0.5265457730831298), 's_over_dphi_at_J_eq_t': np.float64(0.8037445567674343), 'T_exchange_at_J_eq_t': np.float64(0.00011088577232818804)}
+{'P': 1.0, 'k': 0.005, 'dphi': np.float64(0.006550723847569134), 'R_per_J': np.float64(0.5265485975089784), 's_over_dphi_at_J_eq_t': np.float64(0.8037891021917597), 'T_exchange_at_J_eq_t': np.float64(2.7724441795065935e-05)}
+{'P': 2.0, 'k': 0.01, 'dphi': np.float64(0.015103702482079168), 'R_per_J': np.float64(0.3241783029725861), 's_over_dphi_at_J_eq_t': np.float64(0.429257882415548), 'T_exchange_at_J_eq_t': np.float64(4.2034259586446466e-05)}
+{'P': 2.0, 'k': 0.005, 'dphi': np.float64(0.007551839446279554), 'R_per_J': np.float64(0.3241806139691751), 's_over_dphi_at_J_eq_t': np.float64(0.4292706851604018), 'T_exchange_at_J_eq_t': np.float64(1.0509158920886098e-05)}
+J 0.0 same(r=0) {'E_min': -3.9999978082126186, 'P': 0.0, 'threshold': np.float64(-4.0), 'bound': np.False_}

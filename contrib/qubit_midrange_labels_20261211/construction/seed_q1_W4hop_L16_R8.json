@@ -1,0 +1,61 @@
+{
+ "info_before_ct4": {
+  "order1_on_P": 0.0,
+  "order3_on_P2": 0.0,
+  "offdiag_order2": 0.0,
+  "offdiag_order4": 0.0,
+  "min_diag_order2": 0.0,
+  "min_diag_order4": 0.0,
+  "P2_dim": 453,
+  "P4_dim": 173
+ },
+ "order4_change_before_ct": 0.0,
+ "info_before_ct5": {
+  "order1_on_P": 0.0,
+  "order3_on_P2": 0.0,
+  "offdiag_order2": 0.0,
+  "offdiag_order4": 0.0,
+  "min_diag_order2": 0.0,
+  "min_diag_order4": 0.0,
+  "P2_dim": 453,
+  "P4_dim": 173
+ },
+ "order5_change_before_ct": 1.0,
+ "ct5_residual": 1.557404614198755e-15,
+ "info_final": {
+  "order1_on_P": 0.0,
+  "order3_on_P2": 0.0,
+  "offdiag_order2": 0.0,
+  "offdiag_order4": 0.0,
+  "P2_dim": 453,
+  "P4_dim": 173,
+  "order4_on_P4": 0.0,
+  "order5_on_P4": 1.7763568394002505e-15
+ },
+ "order4_change": 0.0,
+ "order5_change": 1.7763568394002505e-15,
+ "onebody6": {
+  "0": [
+   0.9800885968727817,
+   0.0
+  ],
+  "-1": [
+   0.09569377990430722,
+   0.0
+  ],
+  "-3": [
+   -0.5857380783406976,
+   0.0
+  ],
+  "3": [
+   -0.585738078340698,
+   0.0
+  ],
+  "1": [
+   0.09569377990430773,
+   0.0
+  ]
+ },
+ "span_gt_R": [],
+ "n_elements_span_le_R": 464
+}
