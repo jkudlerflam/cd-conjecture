@@ -56,7 +56,8 @@ class FermiSet:
         B = 1.0 / (np.pi * (self.av[:, None] + self.av[None, :]))
         self.Lpp = np.where(opp, B, 0.0)
         qs = np.unique(self.mis[(self.mis > 0) & (self.mis < self.Lambda)])
-        self.switch = np.sort(np.log(self.Lambda / qs))
+        # switch-off scales l_q = ln(Lambda/q), rounded up to a 0.05 grid (keeps the number of RK segments small)
+        self.switch = np.unique(np.ceil(np.log(self.Lambda / qs) * 20) / 20) if len(qs) else np.array([])
         self.Lph = np.where(opp, -B, 0.0)
 
     # ---------------------------------------------------------------- (b) vertices
@@ -161,7 +162,8 @@ class FermiSet:
         return (pp + ph) * mask
 
     def mask_at(self, l):
-        return ((self.mis == 0) | (self.mis < self.Lambda * np.exp(-l))).astype(float)
+        lq = np.where(self.mis > 0, np.ceil(np.log(self.Lambda / np.where(self.mis > 0, self.mis, 1.0)) * 20) / 20, np.inf)
+        return (lq > l + 1e-9).astype(float)
 
     def dimless(self, G):
         w = self.av ** 0.25

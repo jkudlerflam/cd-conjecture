@@ -48,7 +48,7 @@ for name, terms in dirs:
         rec.update(reason=r["reason"], s_star=r["l_end"] * lam if r["reason"] == "strong" else None,
                    top="".join(fs.label(i) for i in top[:2]) + "<-" + "".join(fs.label(i) for i in top[2:]))
     else:
-        lc = fs.critical_scale(G1, l_last + 1.0, 1.0, lo=1e-4, hi=10.0, iters=30)
+        lc = fs.critical_scale(G1, l_last + 1.0, 1.0, lo=1e-4, hi=10.0, iters=18)
         rec.update(lam_c=lc, l_last=l_last)
     out["results"].append(rec)
     print(json.dumps(rec), flush=True)
