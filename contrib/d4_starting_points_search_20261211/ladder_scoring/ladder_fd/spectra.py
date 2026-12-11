@@ -1,16 +1,17 @@
 """Low-lying levels per residue content and T^m momentum (kidx = 0..kmax), via lad.py.
-usage: python3 spectra.py POINT L N CONTENTS|all KMAX NLEV [maxdim]
+usage: python3 spectra.py POINT L N CONTENTS|all KMAX|k1,k2,.. NLEV [maxdim]
 Writes one JSON line per (content, k) to data/spec_POINT.jsonl; energies in units of t_m (E/t)."""
 import sys
 from common import *
 name, L, N = sys.argv[1], int(sys.argv[2]), int(sys.argv[3])
-cs, kmax, nlev = sys.argv[4], int(sys.argv[5]), int(sys.argv[6])
+cs, nlev = sys.argv[4], int(sys.argv[6])
+ks = [int(x) for x in sys.argv[5].split(',')] if ',' in sys.argv[5] else list(range(int(sys.argv[5]) + 1))
 maxdim = int(sys.argv[7]) if len(sys.argv) > 7 else 3_000_000
 M, t = model(name, L)
 conts = cyc_reps(N, M.m) if cs == 'all' else [tuple(int(ch) for ch in w) for w in cs.split(',')]
 out = open(os.path.join(HERE, 'data', 'spec_%s.jsonl' % name), 'a')
 for c in conts:
-    for k in range(kmax + 1):
+    for k in ks:
         t0 = time.time()
         d = len(M.basis(c, k)[0])
         if d > maxdim:
