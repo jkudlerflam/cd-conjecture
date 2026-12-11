@@ -23,7 +23,7 @@ def wrap(x):
 
 
 class FermiSet:
-    def __init__(self, k, v, u=None, Lambda=None, snap=1e-10):
+    def __init__(self, k, v, u=None, Lambda=None, snap=1e-10, k_str=None):
         self.k = np.asarray(k, float)
         self.v = np.asarray(v, float)
         self.P = len(self.k)
@@ -38,6 +38,18 @@ class FermiSet:
         # mismatch tensor for psi^dag_a psi^dag_b psi_d psi_c : q = k_a + k_b - k_c - k_d (mod 2pi)
         self.mis = np.abs(wrap(k[:, None, None, None] + k[None, :, None, None]
                                - k[None, None, :, None] - k[None, None, None, :]))
+        if k_str is not None:  # recompute mismatches at high precision
+            import mpmath as mp
+            mp.mp.dps = 60
+            K = [mp.mpf(x) for x in k_str]
+            P = self.P
+            S = [[K[a] + K[b] for b in range(P)] for a in range(P)]
+            for a in range(P):
+                for b in range(P):
+                    for c in range(P):
+                        for d in range(P):
+                            x = S[a][b] - S[c][d]
+                            self.mis[a, b, c, d] = float(abs(2 * mp.asin(mp.sin(x / 2))))
         self.mis[self.mis < snap] = 0.0  # 'exact within input precision'
         S = self.s
         opp = (S[:, None] != S[None, :])
@@ -149,7 +161,7 @@ class FermiSet:
         return (pp + ph) * mask
 
     def mask_at(self, l):
-        return (self.mis < self.Lambda * np.exp(-l)).astype(float)
+        return ((self.mis == 0) | (self.mis < self.Lambda * np.exp(-l))).astype(float)
 
     def dimless(self, G):
         w = self.av ** 0.25
@@ -169,7 +181,7 @@ class FermiSet:
                 hist.append((l, gmax))
             if gmax > threshold:
                 return dict(l_end=l, reason="strong", G=G, history=hist, gmax=gmax)
-            h = min(0.02 / max(gmax, 1e-12), 0.5, lmax - l) if dl is None else min(dl, lmax - l)
+            h = min(0.02 / max(gmax, 1e-12), lmax - l) if dl is None else min(dl, lmax - l)
             # do not step across a mask change
             j = np.searchsorted(self.switch, l + 1e-12, side='right')
             if j < len(self.switch):
