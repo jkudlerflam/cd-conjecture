@@ -375,10 +375,32 @@ is always even, so "polymer fermion parity" = (Q_aux/2) mod 2 is defined. But a 
 heads straddle the cut contributes phases i^{±1} under the conserved Z₄ string. This is the
 point to check in any polymer-level argument.
 
+**Single and linked excursions on the XX ring** (`single_excursion.py`, L = 5, the setting of
+sweep 5's `jw_ring.py`). The code fermion is c_x = s_{<x}a_x, and in sector σ the closing bond has
+a fixed sign.
+
+- **One odd excursion, not straddling τ = 0.** Spin word 401.978936523440 against
+  parity-sector fermion word 401.978936523440 (difference 6e-14). Inside the excursion, string
+  conjugation flips the closing bond exactly as the parity flip does (‖s H′_F(−σ) s − H′_F(σ)‖ = 0).
+  So sweep 5's spin-level non-commutation is **not** a counterexample to the parity-sector form.
+- **The same excursion straddling τ = 0**, with the sector taken as code parity at time 0:
+  236.96 against 401.98. The label must be the parity *outside* the odd excursions, P_tot. In
+  operator form this is a local repair: write P_σ = ½Σ_k (σP)^k and give each odd polymer that
+  straddles τ = 0 the sign (−1)^k. In a Grassmann integral with (anti)periodic fields it is
+  automatic.
+- **Two time-linked odd excursions** at x₁ ≠ x₂ (t_a < t_b < t_c < t_d). The plain time-ordered
+  operator product of the fermion words is exactly **−1 ×** the spin word, for both spatial orders.
+  So the words must be merged with the *fermionic* (super-)shuffle sign, i.e. as Grassmann
+  elements. The commutative bosonic merge ⋆ of construction §3, applied to fermion words with odd
+  constituents, is wrong by (−1)^{#linked pairs}. The sign does not depend on spatial order, so it
+  is local once Grassmann ordering is used.
+
 | # | Claim | File @ commit | Verdict | Evidence |
 |---|---|---|---|---|
 | R0 | (bench) A parity-sector fermionic form with code-parity sectors and a bosonic auxiliary factor is exact on the ring | own formulation, `ring/` | BROKEN | Toy D: 3e-2 to 1.4e-1 relative error, L = 4–7, static and mobile |
 | R0′ | (bench) With odd-charged defects fermionic and P_tot sectors it is exact, when a consistent letter grading exists | own formulation | SURVIVES (exact to 1e-14) | Toy D |
+| R0‴ | (bench) Sweep 5's ring counterexample (`jw_ring.py`) refutes the parity-sector form | sweep5 scripts_b | BROKEN (as a refutation): the single-excursion word is exact in the sector form, 6e-14 | `single_excursion.py` |
+| R0⁗ | (bench) Bosonic merge ⋆ of fermion words with odd constituents; time-0 code-parity label | own formulation | BROKEN: (−1) per linked pair; straddling excursion 237 vs 402 | `single_excursion.py` |
 | R0″ | (bench) A letter-level fermionic rule exists in a Lemma C (semionic) situation | own formulation | BROKEN | Toy S: all 16 gradings fail |
 
 ## Reproducing
@@ -395,6 +417,7 @@ cd ring
 python3 ring_parity_test.py   # ~35 s, first bench (code-parity sectors), ring_parity_test.json
 python3 ring_gradings.py      # ~2 min, toys D and S, all gradings, ring_gradings.json
 python3 ring_cutdiag.py       # ~1 min, toy D ingredient-by-ingredient, ring_cutdiag.json
+python3 single_excursion.py   # ~5 s, single / straddling / linked excursions, single_excursion.out
 ```
 
 ## Provenance
