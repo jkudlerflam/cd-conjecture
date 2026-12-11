@@ -15,7 +15,7 @@
 The "Missing Lemma E" of [reduction/README.md §6](../../d8_rg_matching_20261211/reduction/README.md)
 holds in operator form for the d = 8 model. It holds for all ring lengths J and all β ≥ β₀ = O(t⁻⁵ log 1/t). [proved, §§1–6]
 
-It also holds in a fermionic (Jordan–Wigner) form with local vertices. [proved, §7]
+It also holds in a fermionic (Jordan–Wigner) form with local vertices: on open chains as in §7; on the ring §7's Proposition 4 is wrong as stated, and the correct form (four spin structures, string nets, Koszul signs) is in [../fermionic_ring/](../fermionic_ring/README.md). [edited Dec 11, fermionic_ring]
 
 The passage to a Grassmann integral is the standard Wick-rule identification. [recalled]
 
@@ -277,7 +277,7 @@ where the right side keeps only the incidence constraints of tree edges. It also
 Set Δ_a' := Δ_a − μ₁Δ_min ≥ (1−η)Δ_a and Φ := Σ_a Δ_a max(F_a, G^d_a). Assume a priori that F, G^b, G^d ≤ 1; this is verified in (iv).
 
 *Event subtrees.* Take an event whose parent is an interval.
-- Each other slot carries at most one ending and one starting interval, or one passing interval. It contributes a factor ≤ (1+G^d)(1+G^b) or (1+F), so at most 4.
+- Each other slot carries at most one ending and one starting interval, or one passing interval. Its alternatives sum to 1 + G^d + G^b + G^dG^b + F, which is ≤ 5 (not 4) on the a-priori box F, G ≤ 1. [edited Dec 11, fermionic_ring, per ATTACK E3: run the induction in the box F, G^d, G^b ≤ 1/2, which (iv) preserves since its output is F, G^d ≤ 4ε/Δ_min and G^b ≤ 3η; there the slot factor is ≤ 2.75 ≤ 4, as used below.]
 - The anchor, if it is not the parent, is a forced child. It is alive at τ_e^−, so its factor is F_c or G^d_c, where c is its type.
 
 Write e^{x|X|} ≥ 4^{|X|}e^{2|X|}e^{3μ₁|X|}. A sum over the anchor cell j of e^{−2|X|} with X ∋ i, j is at most 0.2. Then (R1) and (R2) give the following densities per unit time, at a cell i inside a type-a interval I:
@@ -370,12 +370,14 @@ Here 𝒲 is a sum of code-neutral, local, time-ordered words, invariant under o
 The same holds with H_code^{(K)} replaced by H_code^{(K)} + Σ_X s_X, for static code-local sources s_X = Z_X s_X Z_X small enough to keep (R1). This covers generating functions of static code observables.
 
 *Remarks.*
-1. **Sharper size [heuristic].** The norm bound is first order in t^K. Every non-winding cluster contains at least one creation and one annihilation, because v-events never remove the last defect in X. So the true size should be O(t^{2K}/λ²) per point, i.e. O(t^{2K}/λ) per unit time and cell, the form quoted in reduction §6. The refinement of (iii) that separates annihilation rates was not written out. The first-order bound already gives convergence and 𝒲 ≪ H_code interactions, since t^K ≪ t^{14}.
+1. **Sharper size [heuristic].** The norm bound is first order in t^K. Every non-winding cluster contains at least one creation and one annihilation, because v-events never remove the last defect in X. So the true size should be O(t^{2K}/λ²) per point, i.e. O(t^{2K}/λ) per unit time and cell, the form quoted in reduction §6. The refinement of (iii) that separates annihilation rates was not written out. The first-order bound already gives convergence. [edited Dec 11, fermionic_ring, per ATTACK E4 and sweep 5: the comparison scale for 𝒲 is the band scale t^{12}|T00| (|T00| ≈ 5.5e-20 at n = 2), not t^{14}; 𝒲 (activity O(C_K t^K) per cell and unit time) is small against it only once C_K t^K ≪ t^{12}|T00|, i.e. for K > 12 and t below a threshold lowered by |T00|.]
 2. **Why β ≥ β₀.** The restriction is used only for winding polymers, i.e. cells that stay defects for the whole period. For T ≳ λ/(K log 1/t), Theorem F of the reduction already controls the free energy.
 
 ---
 
-## 7. Fermionic form (Proposition 4) [proved; Wick/Grassmann step recalled]
+## 7. Fermionic form (Proposition 4) [holds on open chains; ring: see ../fermionic_ring/]
+
+> [edited Dec 11, fermionic_ring] On the ring the proof below fails twice: closing-bond terms of the propagator do not commute with s_{<x} (sweep-5 audit, XX ring L = 5), and odd operators of other polymers anticommute with the strings (signs between polymers). The correct ring statement, Corollary R of [../fermionic_ring/](../fermionic_ring/README.md), has four spin structures (s, b), string nets inside each polymer's footprint, and Koszul-signed even words; it is [proved] there with exact numerical checks. Even on open chains the inter-polymer signs are Koszul signs (fermionic_ring Lemma R3), which the proof below omits.
 
 Work in a fixed sector of the code fermion parity, which every word preserves: Z = Σ_± Tr[P_± ⋯]. In that sector the Jordan–Wigner map sends each even code operator on an interval to an even local fermion polynomial on the same interval (closing-bond terms take a fixed sign).
 
