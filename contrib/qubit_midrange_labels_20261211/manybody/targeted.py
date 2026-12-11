@@ -10,7 +10,7 @@ sgn = int(sys.argv[4]); Js = [float(x) for x in sys.argv[5].split(',')]
 comps = [tuple(int(ch) for ch in c) for c in sys.argv[6].split(',')]
 ks = [int(k) for k in sys.argv[7].split(',')]
 p = params(q); t = p['t']; m = p['m']; out = {}
-fn = f'targeted_q{q}_L{L}_r{ratio}_s{sgn}.json'
+fn = f'targeted_q{q}_L{L}_r{ratio}_s{sgn}_' + sys.argv[6].replace(',', '-') + '.json'
 for c in comps:
     t0 = time.time(); reps = enum_reps(L, m, sum(c), c)
     for k in ks:
