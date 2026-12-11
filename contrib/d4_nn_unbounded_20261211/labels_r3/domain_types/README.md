@@ -12,9 +12,9 @@ most a bounded number of them for every bond (A1), or they are translates of a p
 is a phase shift, i.e. a residue, and the round-2 obstruction applies (A2), or they are accidental, and coexistence
 of many phases is not generic (A3). Among wall types, the good kind is the **abelian shift kink**: its passing rule
 is exactly a permutation of kink types, at the hop order, label-blind (B2). With an internal Z_q this needs a site with
-q states, so at d = 4 it stops at the SU(4)-type chain (c = 3). Potts (S_q) walls are worse: their types are not
-conserved, and the label sector of the resulting kink liquid is degenerate or ordered rather than an SU(q−1)-type
-liquid; c does not grow with q (B3).
+q states, so at d = 4 it stops at the SU(4)-type chain (c = 3). It also shows how wall types satisfy (2′) for free: two like walls
+have no passing move, so unlike neighbours gain a resonance at the hop scale. Potts (S_q) walls are worse: their types
+are not conserved; at full kink density their label sector is degenerate or ordered (B3).
 
 | # | Statement | Status |
 |---|---|---|
@@ -24,8 +24,8 @@ liquid; c does not grow with q (B3).
 | A2 | Translation-related phases (period-q orders): the wall type is a shift s ∈ Z_q. Two walls pass by moving the middle domain by s₂ − s₁ sites; for one-object-per-period orders this is one object moving min(|s₂ − s₁|, q − |s₂ − s₁|) sites, which needs effective range > ⌊q/2⌋ for all pairs, order k ≳ q/6 around a classical face. Same structure as round 2 (residue labels). | proved for one-object-per-period orders; heuristic in general |
 | A3 | Accidental coexistence of q unrelated phases costs q − 1 tunings in a normalised bond space of real dimension 254: generically q ≤ 255, and any growing family needs ever-higher codimension. | heuristic |
 | B1 | Domain-variable (3-site) wall models are exactly NN chains in kink variables s_j = φ_{j+1} − φ_j (up to a Z_q flux sector). | proved + numerical (1e-14) |
-| B2 | Abelian (Z_q) walls: the passing rule φ_j → φ_{j−1} + φ_{j+1} − φ_j is the swap of kink types, and hopping is the same rule. Label-blind; stoquastic sign is ferromagnetic (O1), frustrated sign gives the SU(q)-type chain (c = q − 1 expected). | proved (mapping) / numerical (c at q = 3, 4) |
-| B3 | Potts (S_q) walls, q ≥ 4: types not conserved (only kink number and Z_q). Frustrated sign: frustration-free with degenerate ground space (q = 4: E₀ = −L exactly; q = 5: degeneracy 14, 51, 119, 326 at L = 3..6). Stoquastic sign: c reading falls with L and with q (q = 4: 1.0 → 0.68 with gap ∝ 1/L²; q = 5: c_half → 0.13, gap closing exponentially). **c does not grow with q.** | numerical |
+| B2 | Abelian (Z_q) walls: the passing rule φ_j → φ_{j−1} + φ_{j+1} − φ_j is the swap of kink types, and hopping is the same rule. Like pairs have no move, so the chain is the swap minus its diagonal: unlike neighbours favoured at the hop scale (O3's easy-plane side), sign gauge-irrelevant, c = q − 1 (reads 2.0–2.1 at q = 3, 4 and 3.80 vs SU(4) calibration 3.74 at L = 8). All requirements met, but an internal Z_q needs d ≥ q: at d = 4 this is n = 4, c = 3. | proved (mapping, sign) / numerical (c) |
+| B3 | Potts (S_q) walls, q ≥ 4: types not conserved (only kink number and Z_q). Frustrated sign: frustration-free with degenerate ground space (q = 4: E₀ = −L exactly; q = 5: degeneracy 14, 51, 119, 326 at L = 3..6). Stoquastic sign, full kink density: c reading falls with L and with q (q = 4: 1.0 → 0.68 with gap ∝ 1/L²; q = 5: c_half → 0.13; q = 6: 0.08). At kink density 1/2 readings are 2.0 (q = 3), 2.6 (q = 4), unresolved for q = 5. Irrelevant at d = 4 (q ≤ 4 by A1). | numerical |
 | B4 | Literal d = 4 Potts-wall bond (candidates/r3_dw_potts_kinks.py) matches the first-order kink model in every N-kink band with error ≈ (7–23)·Γ²/J (n = 3, 4; Γ = 0.01, 0.02; all levels, L = 6). These bands are excited: kink number is not protected. | numerical |
 | C | Walls with internal zero modes: a wall of width w has ≤ 4^w internal states; protection needs Sym(h) (A1) or growing w; this is obstruction O2's regime (labels visible only through R − 1 sites). | heuristic |
 
@@ -88,16 +88,25 @@ of the s-model with Σ s ≡ 0 and the phase ω^{kδ} on the wrap-around bond (a
 `python3 effmodel_kinks.py` checks all levels for q = 3, 4, 5, N = 2..6, both kinds and signs: max error 3e-14
 (data/effmodel_check.txt).
 
-**B2 [proved].** For abelian phases, the unique rule that lets two walls (s₁, s₂) pass while keeping the outer
-domains is φ_j → φ_{j−1} + φ_{j+1} − φ_j (the middle domain takes φ_L + s₂). In kink variables it is the swap
-(s_{j−1}, s_j) → (s_j, s_{j−1}); applied when one of the two is 0 it is the hop. So a label-blind abelian wall gas
-with hop = passing amplitude is H = ±t Σ_j (P_{j,j+1} − diag P_{j,j+1}) on Z_q kink variables: requirement (2) holds
-exactly, (2′) holds (no like/unlike energy at all), sign −1 is stoquastic and therefore ferromagnetic (obstruction
-O1), sign +1 is the XY-anisotropic SU(q) chain. Numerics [numerical; c_scan.py, data/c_nu1.txt]: q = 4 at full kink
-density (pure 3-flavour label chain) reads c_half(9→12) = 2.10, c_chord 2.24 (expected 2 = c of SU(3)_1).
-For internal Z_q this needs q states per site: at d = 4, q ≤ 4 and the chain is candidates/r3_dw_kinkvars4.py,
-c = 3 at best (the starting-points thread reads c ≈ 3 for the Δ = 0 anisotropic SU(4) chain). For translation Z_q,
-see A2.
+**B2 [proved; numerical].** For abelian phases, the unique rule that lets two walls (s₁, s₂) pass while keeping the
+outer domains is φ_j → φ_{j−1} + φ_{j+1} − φ_j (the middle domain takes φ_L + s₂). In kink variables it is the swap
+(s_{j−1}, s_j) → (s_j, s_{j−1}); applied when one of the two is 0 it is the hop. So a wall gas with one amplitude t for
+hops and passings is H = ±t Σ_j (P_{j,j+1} − D_{j,j+1}) on Z_q kink variables, D = diagonal part of the swap
+(like pairs, including two empty bonds, have no move: for s₁ = s₂ the rule is the identity). Consequences:
+* Requirement (2) holds exactly: passing *is* hopping. Kink-type content is conserved (U(1)^{q−1}), so (1) holds.
+* The sign does not matter: on an open chain every move is an adjacent transposition of two distinct letters and
+  changes the inversion number by ±1, so (−1)^{inversions} maps −H to +H [proved]; on rings the spectra coincide in
+  every sector computed (data/c_nu_lt1.txt) [numerical].
+* (2′) holds automatically, and this is the instructive point. The model is not label-blind in the sense of
+  obstruction O1: the label-blind version −tP would include the trivial move on like pairs and is a ferromagnet;
+  P − D removes it, i.e. unlike neighbours gain a resonance that like neighbours lack. This is O3's unlike-favouring
+  (easy-plane) side at Γ ~ t, not a small window: c_label = q − 1 with all velocities O(t).
+* Numerics [c_scan.py; data/c_nu1.txt, data/c_nu_lt1.txt]: q = 4 at full kink density (three kink types, SU(3)-type)
+  c_half(9→12) = 2.10, c_chord 2.24 (expected 2); q = 3 at density 1/2 c_half(8→12) = 2.01 (expected 2); q = 4 at
+  density 3/4 with equal type content (SU(4)-type, the d = 4 candidate) c_chord(L = 8) = 3.80, against 3.74 for the
+  SU(4) swap chain at L = 8 in the numerics calibration (expected 3).
+* For an internal Z_q this needs q states per site: at d = 4, q ≤ 4 and the chain is
+  candidates/r3_dw_kinkvars4.py, c = 3, the ceiling (no family). For translation Z_q, see A2.
 
 **B3 [numerical].** Potts (S_q-symmetric) walls: the transverse term moves φ_j to any colour that keeps the local
 kink number. In kink variables: (x, y) → (x′, y′) with x + y ≡ x′ + y′ and the same number of nonzeros. For q = 3 this
@@ -111,7 +120,14 @@ SU(q − 1)-type structure.
 * Stoquastic sign (−), full density: unique ground state; q = 4: c_chord 1.32, 1.19, 1.09, 1.00 and
   c_half 1.00, 0.85, 0.68 for L = 6..12, k = 0 gap ×L² ≈ 11.6, 11.2, 10.3 (z ≈ 2, ferromagnet-like);
   q = 5: c_half 0.35, 0.13 (L = 6→8→10), gap 0.135, 0.048, 0.018 (exponential: ordering).
-* So for Potts walls the label sector reads c ≲ 1 and falls with q, against q − 2 for the SU(q − 1) count.
+* At kink density 1/2 (stoquastic sign, k = 0, even N only) the readings are larger and unresolved: q = 3 (= the Z_3
+  shift model) c_half(8→12) = 2.01; q = 4 c_chord 3.19 / 2.97 at L = 8 / 12, c_half(8→12) = 2.56 (L = 10, odd N:
+  degenerate, discarded); q = 5 c_chord 4.17 at L = 8 (chord fits at L = 8 read ~25 % high at c = 3).
+  The Potts model is the shift model plus label-changing recolourings that break U(1)^{q−1} to kink number × Z_q, so
+  c ≤ q − 1 is the natural expectation; whether c grows with q at finite kink density was not settled. It does not
+  matter for d = 4: Potts walls with q phases need an on-site S_q, i.e. q ≤ 4 states (A1).
+* At full kink density (pure label chain) the label sector reads c ≲ 1 and falls with q (q = 4, 5, 6), against
+  q − 2 for the SU(q − 1) count.
 
 **B4 [numerical].** Literal d = 4 Potts bond h = −J Σ_a |aa⟩⟨aa| − (Γ/2)(X⊗1 + 1⊗X) (n ≤ 4 phases): every level of
 the N-kink band (N = 2, 3, 4; L = 6) equals −J(L − N) + Γ·(first-order kink model) up to (7–23)·Γ²/J
@@ -129,9 +145,9 @@ visible (obstruction O2). Protected internal multiplets need Sym(h): finitely ma
 
 | construction | (1) growing protected labels | (2) exchange at label-diagonal order | (2′) no like preference | (3) no locking | family at d = 4? |
 |---|---|---|---|---|---|
-| abelian walls, internal Z_q (r3_dw_kinkvars4, shift) | protected (U(1)^{q−1}) but q ≤ d = 4 | yes, exactly (swap = hop) | yes (label-blind) | sign +: yes (SU(q)_1-like) | no: n = 4 fixed, c ≤ 3 |
+| abelian walls, internal Z_q (r3_dw_kinkvars4, shift) | protected (U(1)^{q−1}) but q ≤ d = 4 | yes, exactly (swap = hop) | yes, automatically (like pairs have no move) | yes at L ≤ 12 (c = q − 1 readings) | no: n = 4 fixed, c = 3 |
 | abelian walls, translation Z_q (period-q orders) | yes if the order exists | no: passing amplitude depends on |Δs| (A2) | — | — | no (round-2 obstruction) |
-| Potts walls (r3_dw_potts_kinks; B3) | no: types recoloured, only kink number | — | — | label sector degenerate or ordered | no (n ≤ 4, and c falls with q even for q > 4) |
+| Potts walls (r3_dw_potts_kinks; B3) | no: types recoloured, only kink number; at d = 4 kink number itself unprotected | — | — | full density: label sector degenerate or ordered | no (n ≤ 4) |
 | symmetry-protected discrete phases | ≤ 2·3³¹ for every bond (A1) | — | — | — | no |
 | walls with zero modes | needs width ~ log₄ n (C) | power-law small (O2) | — | — | not excluded; velocities ~ power of n |
 
