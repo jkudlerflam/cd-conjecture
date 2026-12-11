@@ -62,9 +62,14 @@ def entropies_lanczos(P, ls, kmax=400, thr=1e-13):
         k = 120
         while True:
             vals = eigsh(op, k=min(k, l*n-2), which="LA", return_eigenvectors=False, tol=1e-12)
-            if vals.min() < thr or k >= kmax or k >= l*n-2:
+            if vals.min() < thr or k >= l*n-2:
+                break
+            if 2*k > kmax:  # too many nontrivial modes for Lanczos: fall back to dense
+                vals = None
                 break
             k *= 2
+        if vals is None:
+            out.append(entropies(P, [l])[0]); continue
         q = vals[vals > thr]
         lam = 0.5 - np.sqrt(np.clip(0.25 - q, 0, None))  # eigenvalue of C below 1/2 with lam(1-lam)=q
         out.append(float(-np.sum(lam*np.log(lam) + (1-lam)*np.log(1-lam))))
