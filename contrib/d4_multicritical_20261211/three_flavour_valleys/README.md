@@ -48,7 +48,29 @@ charge-neutral transfer-matrix length (`fes.py`). Calibrations in the same code:
 d = 2 folder's −1.0100667 at χ = 128. Slopes are 0.84, 1.41, 1.98, 2.26, 2.30 (χ 32→200), fit over χ ≥ 96 2.16. The
 d = 2 folder reads 1.997 ± 0.044 with chirality pinning. Scatter is about ±0.3.
 
-RESULTS_PLACEHOLDER
+Results at V_zz = 1 (V/Δ = 4), δ = 3/16:
+
+| point | cell, init | χ | E/site | S | ξ | densities (0; 1, 2, 3) | reading |
+|---|---|---|---|---|---|---|---|
+| J = 0, hz = 0.8 | 2, vacuum | 32 | −0.97990 | 0.79 | 71 | 0.498; 0.490, 0.006, 0.005 | S3 broken: one flavour is chosen, so the chain reduces to a d = 2-like chain (V2 sector selection) |
+| J = 0 and J = 1, hz = 1.6 to 2.6 | 2, vacuum | 32 | – | 0.2 to 0.4 | < 1 | particles 0.09 to 0.19, all virtual pairs | gapped dressed vacuum (`data/scan_J*.jsonl`) |
+| J = 1, hz = 1.0 | 4, vacuum | 32, 64 | −1.011638, −1.011776 | 1.672, 1.906 | 4.66, 8.12 | 0.4999; 1/6 each | S3 symmetric, **density locked at 1/2** (commensurate); one slope **2.5** |
+| J = 1, hz = 1.0, δ = 1 (single valley) | 4, vacuum | 32 | −1.29249 | 1.945 | 3.18 | 0.498; 1/6 each | dense, same density |
+| J = 4, hz = 0.6 to 1.4 | 2, vacuum | 32 | erratic | – | – | ~0.3 each | not converged, discarded |
+
+Ring ED, L = 8 (`ed_labels.py`, run interactively, output not saved): at hz = 1.0 the ground state has N = 4. At J = 0
+the gaps are 10^−4 (fragmentation) and p_same = 0.75, a flavour-ferromagnetic tendency. At J = 1, p_same = 0.23, below
+the uncorrelated 1/3, so antiferromagnetic labels. At J = 4, N = 6 and p_same = 0.11. At hz = 1.4 the ground state is
+the dressed vacuum, with N ≈ 1.8 virtual and gap 0.48. So particles appear only between hz = 1.0 and 1.4, right next to
+the pair resonance hz = 1 of V4, and at hz = 1.0 they sit at the commensurate density 1/2. This is the V4 failure:
+there is no dilute single-particle gas.
+
+c evidence for the one S3-symmetric gapless-looking point (J = 1, hz = 1.0): a single FES slope of 2.5 between
+χ = 32 and 64. ξ is only 8 and the χ = 96 step did not finish in the budget (> 25 min with four jobs sharing four
+cores). This is **not** a c reading; it is compatible with 2 (SU(3)_1 labels on a locked charge) or 3 (1 + 2) within
+the ±0.3 calibration scatter plus the short-χ drift seen in the d = 2 control (0.84 → 2.3). Nothing reads above 3. Runs
+at hz = 0.9 and 1.1 (4-site cell) and a V_zz = 2.5 (V/Δ = 10), δ = 0.08, J = 2.5 hz scan did not finish their first
+χ = 32 step within about 25 minutes and were stopped; no data.
 
 ## Most serious objection
 
@@ -56,7 +78,7 @@ V3 is a heuristic about the dilute limit. Away from it, for example at J compara
 flavour pairs are unblockaded, the gas is not dilute and the U = ∞ factorisation does not apply. I have no argument
 that a dense three-flavour state cannot carry more than 4 modes, and I did not test such points beyond one coarse,
 badly converged χ = 32 scan at J = 4 (`data/scan_J4.jsonl`: erratic energies, discarded). The numerics cover one
-blockade ratio (V/Δ = 4) and one coarse scan at V/Δ = 10, so they cannot exclude a large-blockade window. By V3,
+blockade ratio (V/Δ = 4); the V/Δ = 10 scan did not finish, so a large-blockade window is untested. By V3,
 though, such a window could give at most c = 4, and only if the d = 2 two-valley mechanism already works.
 
 ## Files (run from this folder)
