@@ -121,12 +121,14 @@ charge. A growing family needs, at every n, a chiral member with γ_n > 0, Lemma
 with 2F_n points; t_*(n) → 0 superexponentially. Independent stability tests across n are running in
 [d8_chiral_stability_20261211](../d8_chiral_stability_20261211/).
 
-**External calibration (d8_chiral_stability_20261211, commit d4f70bf6, adversary-checked there).**
-iDMRG on a 4-Fermi-point toy finds the one-loop "switch off at ln(Λ/q)" rule optimistic by a factor
-2.2–3.6 in q_c (about ln 3 later in RG time), calibrated only at strong coupling. Lemma 5 is kinematic and
-unaffected; the γ/8 cutoff leaves about ln 8 of margin. The open risk sits in the scales above γ/8, which the
-constructive bounds (H_K) must cover, and in the one-loop t_c = 1.13e-4, which should be read as an upper
-estimate. For members with n ≥ 3: exact non-forward resonances occur at isolated slopes (n = 3: β* ≈ 1.4422;
+**External calibration (d8_chiral_stability_20261211; corrected 11:43 UTC).** The earlier "one-loop
+switch-off optimistic by ≈3×" number is withdrawn by its authors: the unlocked iDMRG states were unconverged
+and 8-site iDMRG is biased toward locking. No q_c interval or ratio to one loop is established; only q = 0
+(exactly resonant Cooper channel gaps, ξ ≈ 2.2× one-loop) stands. So t_c = 1.13e-4 is a one-loop estimate
+with an unknown beyond-one-loop correction. Lemma 5 is kinematic and unaffected; the open risk remains the
+scales above γ/8 (H_K). Their velocity_scaling/ (not yet audited) finds every dimensionless slow-sector
+coupling → 0 as t → 0 at fixed n (powers t², t³, t⁴ relative to the t^12 band), consistent with Theorem C's
+"t < t_*" form. For members with n ≥ 3: exact non-forward resonances occur at isolated slopes (n = 3: β* ≈ 1.4422;
 n = 5: ≈ 1.27), from a part ∝ u present even in real members, so q_min is affine in β, not ∝ χ. Any n ≥ 3
 extension of Theorem C must check its member's slope avoids these. The t_c(n) ≈ 10^(−0.6 n²) law there is a
 perturbativity bound, not a flow result.
