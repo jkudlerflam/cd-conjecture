@@ -1,0 +1,1 @@
+shift sign=+1 q=4 nu=3/4 L=8 N=6 E0=-7.242001 e=-0.905250 k=0 gap_k=1.6841 S_half=2.5201 c_chord=3.800 dim=318 t=1s

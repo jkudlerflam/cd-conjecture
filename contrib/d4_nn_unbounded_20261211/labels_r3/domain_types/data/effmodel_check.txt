@@ -17,3 +17,4 @@ shift  q=3 L=6 N=4 sign=-1: dim phi=270 = q*90 (union of q flux sectors)  max|dE
 shift  q=4 L=6 N=2 sign=+1: dim phi=180 = q*45 (union of q flux sectors)  max|dE|=1.3e-14
 shift  q=4 L=6 N=2 sign=-1: dim phi=180 = q*45 (union of q flux sectors)  max|dE|=9.7e-15
 shift  q=4 L=6 N=4 sign=+1: dim phi=1260 = q*315 (union of q flux sectors)  max|dE|=3.0e-14
+shift  q=4 L=6 N=4 sign=-1: dim phi=1260 = q*315 (union of q flux sectors)  max|dE|=3.4e-14

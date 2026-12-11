@@ -5,3 +5,6 @@ potts sign=-1 q=4 nu=1 L=12 N=12 E0=-16.869556 e=-1.405796 k=0 gap_k=0.0719 S_ha
 potts sign=-1 q=5 nu=1 L=6 N=6 E0=-13.825318 e=-2.304220 k=0 gap_k=0.1352 S_half=1.6817 c_chord=0.901 dim=700 t=1s
 potts sign=-1 q=5 nu=1 L=8 N=8 E0=-18.330944 e=-2.291368 k=0 gap_k=0.0482 S_half=1.7154 c_chord=0.640 c_half(6->8)=0.352 dim=8230 t=2s
 potts sign=-1 q=5 nu=1 L=10 N=10 E0=-22.880205 e=-2.288020 k=0 gap_k=0.0179 S_half=1.7250 c_chord=0.478 c_half(8->10)=0.129 dim=104968 t=45s
+potts sign=-1 q=6 nu=1 L=6 N=6 E0=-19.384984 e=-3.230831 k=0 gap_k=0.0594 S_half=1.8409 c_chord=0.518 dim=2635 t=1s
+potts sign=-1 q=6 nu=1 L=8 N=8 E0=-25.792205 e=-3.224026 k=0 gap_k=0.0134 S_half=1.8488 c_chord=0.305 c_half(6->8)=0.083 dim=48915 t=19s
+shift sign=+1 q=5 nu=1 L=8 N=8 E0=-7.242001 e=-0.905250 k=0 gap_k=1.6841 S_half=2.5201 c_chord=3.800 dim=318 t=1s
