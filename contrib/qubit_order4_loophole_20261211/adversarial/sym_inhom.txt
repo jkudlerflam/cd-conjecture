@@ -1,0 +1,7 @@
+y  at X3(x)=0   : -b2
+y' at X3(x+1)=0 : -a1
+y - y' = a1 - b2
+period 2, X3e=X3o=0 => X4 = (ae - bo)*(ao - be)/2
+period 2, X3e=X4=0 => X3o = -(ae - bo)*(ao - be)  with {pe: ae*be, po: ae*ao - ae*be + be*bo}
+  at ae=ao=1, be=bo=-1: {pe: -1, po: 3} X3o = -4
+X3(x)=X4(x)=0  =>  p_{x+2} = a2*b2 ;  X3(x+1) = -(a1 - b2)*(a2 - b3)

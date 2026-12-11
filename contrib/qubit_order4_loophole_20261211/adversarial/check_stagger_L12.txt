@@ -1,0 +1,15 @@
+### period 2
+L=12 period=2
+random trial 0: dimP2=98 ord1|P=0.0e+00 min eig ord2=-2.5e-14 ord3|P2=3.6e-15 ct4res=3.4e-14  |K4 - pair formula| = 2.24e-13  max diag 91.288
+random trial 1: dimP2=98 ord1|P=0.0e+00 min eig ord2=-2.2e-14 ord3|P2=1.5e-14 ct4res=1.1e-13  |K4 - pair formula| = 3.13e-13  max diag 162.544
+random trial 2: dimP2=98 ord1|P=0.0e+00 min eig ord2=-6.2e-15 ord3|P2=1.4e-15 ct4res=1.8e-14  |K4 - pair formula| = 4.19e-14  max diag 27.522
+### period 3
+L=12 period=3
+random trial 0: dimP2=98 ord1|P=0.0e+00 min eig ord2=-4.7e-14 ord3|P2=2.5e-14 ct4res=5.7e-14  |K4 - pair formula| = 1.75e-12  max diag 26.975
+random trial 1: dimP2=98 ord1|P=0.0e+00 min eig ord2=-1.3e-14 ord3|P2=7.1e-15 ct4res=4.3e-14  |K4 - pair formula| = 1.53e-13  max diag 37.851
+random trial 2: dimP2=98 ord1|P=0.0e+00 min eig ord2=-1.9e-14 ord3|P2=9.8e-15 ct4res=7.1e-14  |K4 - pair formula| = 7.54e-13  max diag 28.629
+### period 4
+L=12 period=4
+random trial 0: dimP2=98 ord1|P=0.0e+00 min eig ord2=-9.9e-15 ord3|P2=2.1e-14 ct4res=6.0e-14  |K4 - pair formula| = 3.04e-13  max diag 36.500
+random trial 1: dimP2=98 ord1|P=0.0e+00 min eig ord2=-4.7e-15 ord3|P2=2.0e-14 ct4res=2.8e-14  |K4 - pair formula| = 1.07e-13  max diag 15.247
+random trial 2: dimP2=98 ord1|P=0.0e+00 min eig ord2=-2.3e-14 ord3|P2=2.0e-14 ct4res=4.6e-14  |K4 - pair formula| = 1.76e-13  max diag 30.672

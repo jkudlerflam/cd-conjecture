@@ -1,0 +1,15 @@
+p_e=1 p_o=1
+  x=0 g=3: K4 pair diag    2.6667  K5 {x}->{x,x+g} -2.6667+0.0000j  K5 {x+g}->{x,x+g} 2.6667+0.0000j  level-K K6 hop x->x+g -2.6667-0.0000j
+  x=0 g=4: K4 pair diag    0.0000  K5 {x}->{x,x+g} 0.0000-0.0000j  K5 {x+g}->{x,x+g} 0.0000+0.0000j  level-K K6 hop x->x+g -1.0000-0.0000j
+  x=1 g=3: K4 pair diag    2.6667  K5 {x}->{x,x+g} -2.6667+0.0000j  K5 {x+g}->{x,x+g} 2.6667+0.0000j  level-K K6 hop x->x+g -2.6667+0.0000j
+  x=1 g=4: K4 pair diag    0.0000  K5 {x}->{x,x+g} 0.0000+0.0000j  K5 {x+g}->{x,x+g} -0.0000-0.0000j  level-K K6 hop x->x+g -1.0000-0.0000j
+p_e=3 p_o=3
+  x=0 g=3: K4 pair diag   -0.0000  K5 {x}->{x,x+g} -0.0000+0.0000j  K5 {x+g}->{x,x+g} 0.0000+0.0000j  level-K K6 hop x->x+g -42.6667-0.0000j
+  x=0 g=4: K4 pair diag    4.0000  K5 {x}->{x,x+g} 4.0000-0.0000j  K5 {x+g}->{x,x+g} -4.0000+0.0000j  level-K K6 hop x->x+g -4.0000-0.0000j
+  x=1 g=3: K4 pair diag   -0.0000  K5 {x}->{x,x+g} -0.0000+0.0000j  K5 {x+g}->{x,x+g} 0.0000+0.0000j  level-K K6 hop x->x+g -42.6667+0.0000j
+  x=1 g=4: K4 pair diag    4.0000  K5 {x}->{x,x+g} 4.0000+0.0000j  K5 {x+g}->{x,x+g} -4.0000-0.0000j  level-K K6 hop x->x+g -4.0000-0.0000j
+p_e=-1 p_o=3
+  x=0 g=3: K4 pair diag   -0.0000  K5 {x}->{x,x+g} 16.0000-0.0000j  K5 {x+g}->{x,x+g} -16.0000-0.0000j  level-K K6 hop x->x+g 0.0000+0.0000j
+  x=0 g=4: K4 pair diag   -0.0000  K5 {x}->{x,x+g} -16.0000-0.0000j  K5 {x+g}->{x,x+g} -16.0000-0.0000j  level-K K6 hop x->x+g -0.0000-0.0000j
+  x=1 g=3: K4 pair diag   10.6667  K5 {x}->{x,x+g} -26.6667-0.0000j  K5 {x+g}->{x,x+g} 26.6667-0.0000j  level-K K6 hop x->x+g -10.6667+0.0000j
+  x=1 g=4: K4 pair diag   -0.0000  K5 {x}->{x,x+g} 16.0000-0.0000j  K5 {x+g}->{x,x+g} 16.0000-0.0000j  level-K K6 hop x->x+g -0.0000+0.0000j

@@ -1,0 +1,25 @@
+L 12
+trial 0: a1=1.000 b1=-1.000 p2=1.000  dimP2=98
+  order1|P=0.0e+00 ct2res=2.0e-15 min eig ord2=-1.55e-14 ord3|P2 after ct=4.0e-15
+  c3 fit=2.666666666667 formula=2.666666666667  c4 fit=0.000000000000 formula=0.000000000000
+  matrix residual=2.0e-14 offdiag=5.5e-15  X3-X4=-2.000000  -(a1-b1)^2/2=-2.000000
+trial 1: a1=0.897-0.233j b1=-0.744+0.385j p2=1.434-0.600j  dimP2=98
+  order1|P=0.0e+00 ct2res=1.8e-15 min eig ord2=-6.11e-15 ord3|P2 after ct=1.6e-15
+  c3 fit=0.611040694999 formula=0.611040694999  c4 fit=0.744973625068 formula=0.744973625068
+  matrix residual=1.4e-14 offdiag=3.2e-15  X3-X4=-1.155147+1.014249j  -(a1-b1)^2/2=-1.155147+1.014249j
+trial 2: a1=0.599-0.105j b1=0.492-0.522j p2=2.172+1.210j  dimP2=98
+  order1|P=0.0e+00 ct2res=1.4e-15 min eig ord2=-1.79e-15 ord3|P2 after ct=9.9e-16
+  c3 fit=4.397863280619 formula=4.397863280619  c4 fit=6.396352853632 formula=6.396352853632
+  matrix residual=1.8e-13 offdiag=7.1e-14  X3-X4=0.081262-0.044236j  -(a1-b1)^2/2=0.081262-0.044236j
+trial 3: a1=0.308-0.093j b1=-0.222-1.285j p2=-0.972+2.413j  dimP2=98
+  order1|P=0.0e+00 ct2res=1.1e-15 min eig ord2=-6.37e-15 ord3|P2 after ct=2.7e-15
+  c3 fit=1.635688198456 formula=1.635688198456  c4 fit=4.697260888721 formula=4.697260888721
+  matrix residual=4.4e-14 offdiag=1.3e-14  X3-X4=0.570131-0.631209j  -(a1-b1)^2/2=0.570131-0.631209j
+trial 4: a1=1.017-0.112j b1=-0.698-0.732j p2=-0.976-2.260j  dimP2=98
+  order1|P=0.0e+00 ct2res=2.2e-15 min eig ord2=-1.08e-14 ord3|P2 after ct=4.4e-15
+  c3 fit=14.239563822094 formula=14.239563822094  c4 fit=9.200211458821 formula=9.200211458821
+  matrix residual=5.7e-14 offdiag=1.8e-14  X3-X4=-1.278957-1.063278j  -(a1-b1)^2/2=-1.278957-1.063278j
+trial 5: a1=0.316+0.093j b1=-0.448-0.165j p2=-0.991+0.776j  dimP2=98
+  order1|P=0.0e+00 ct2res=3.3e-16 min eig ord2=-2.14e-15 ord3|P2 after ct=8.9e-16
+  c3 fit=1.425164117875 formula=1.425164117875  c4 fit=1.715494633425 formula=1.715494633425
+  matrix residual=7.1e-15 offdiag=2.6e-15  X3-X4=-0.258682-0.196681j  -(a1-b1)^2/2=-0.258682-0.196681j

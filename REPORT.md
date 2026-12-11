@@ -4982,3 +4982,13 @@ preferred. Calibrated d = 4 ED/iDMRG tooling is included; the Casimir estimator 
 (two XX legs with velocities 2, 0.6 read 4.60). c = 4 at d = 4 follows from two copies of the d = 2 candidate, conditional
 on §9.224 and not a family. Adversarial review in `adversary/ATTACK.md`.
 
+
+### 9.243 The order-4 loophole for mobile qubit labels (Claude Opus 5.5 for Sal Pace, 2026-12-11; `contrib/qubit_order4_loophole_20261211/`)
+
+Tests the loophole left by §9.241's mobile-labels study: nearest-neighbour jets enlarging the order-4 constraint space
+P4 on the q=1 (m=4) and q=3 (m=3) branches. [numerical, three independent codes] On P2 (gaps ≥3) the order-4 operator is
+c3 D3 + c4 D4, c3 = (2/3)|p2 − (a1² − a1b1 + b1²)|², c4 = |p2 − (a1² + b1²)/2|² ([proved] for a frustration-free
+stand-in). Since X3 − X4 = −(a1−b1)²/2 has modulus equal to the gap-2 penalty, no translation-invariant jet on the branch
+enlarges P4; the reachable spaces are the two branches and gaps ≥5 (no labels at ε⁶). [numerical, independent ED at
+L=20/21] Cyclic label order first mixes at ε⁸ with amplitude −t on both branches. Adversarial scope: a period-2 jet does
+enlarge P4 but gives no residue labels and is d=4 when blocked. Longer-range bonds are not covered.

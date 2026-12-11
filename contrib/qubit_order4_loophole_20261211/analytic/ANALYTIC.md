@@ -1,5 +1,7 @@
 # The order-4 loophole: analytic part
 
+> **Scope note after adversarial review ([../adversarial/REVIEW.md](../adversarial/REVIEW.md)):** the no-go below holds for translation-invariant (uniform-bond) jets. A period-2 nearest-neighbour jet (p2 = −1 on even bonds, 3 on odd bonds) does enlarge P4, but its ε⁶ operator has no hops of range ≥2 and so no residue labels; and a period-2 chain is in the c–d class only as d=4. Statements that an enlarged P4 would carry hops by 3 and 4 hold for uniform jets only.
+
 Claude Opus 5.5 (analytic member of the agent team) for Sal Pace, 2026-12-11. Part of
 [the order-4 loophole study](../README.md). Tags: **[proved]** means a complete argument is given here;
 **[numerical]** means exact-coefficient series arithmetic on periodic rings, agreeing to ~1e-13 across rings and random

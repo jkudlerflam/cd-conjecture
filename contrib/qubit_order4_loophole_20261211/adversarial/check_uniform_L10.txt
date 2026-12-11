@@ -1,0 +1,17 @@
+L 10
+trial 0: a1=1.000 b1=-1.000 p2=1.000  dimP2=46
+  order1|P=0.0e+00 ct2res=8.9e-16 min eig ord2=-4.54e-15 ord3|P2 after ct=3.3e-16
+  c3 fit=2.666666666667 formula=2.666666666667  c4 fit=-0.000000000000 formula=0.000000000000
+  matrix residual=7.8e-15 offdiag=1.2e-15  X3-X4=-2.000000  -(a1-b1)^2/2=-2.000000
+trial 1: a1=-1.530-0.478j b1=-0.979-0.809j p2=2.122-1.615j  dimP2=46
+  order1|P=0.0e+00 ct2res=1.8e-15 min eig ord2=-2.06e-15 ord3|P2 after ct=8.9e-16
+  c3 fit=6.265286238086 formula=6.265286238086  c4 fit=10.678985322727 formula=10.678985322727
+  matrix residual=1.1e-13 offdiag=1.1e-13  X3-X4=-0.097332+0.182631j  -(a1-b1)^2/2=-0.097332+0.182631j
+trial 2: a1=0.899+1.145j b1=-1.324-0.795j p2=1.294-3.985j  dimP2=46
+  order1|P=0.0e+00 ct2res=4.4e-16 min eig ord2=-1.18e-14 ord3|P2 after ct=2.0e-15
+  c3 fit=71.890805972531 formula=71.890805972531  c4 fit=37.765906862377 formula=37.765906862377
+  matrix residual=5.8e-14 offdiag=1.2e-14  X3-X4=-0.587753-4.310944j  -(a1-b1)^2/2=-0.587753-4.310944j
+trial 3: a1=0.164+2.245j b1=-0.832-0.624j p2=0.411+0.986j  dimP2=46
+  order1|P=0.0e+00 ct2res=3.3e-15 min eig ord2=-7.20e-15 ord3|P2 after ct=2.7e-15
+  c3 fit=32.244936258923 formula=32.244936258923  c4 fit=7.658244865276 formula=7.658244865277
+  matrix residual=5.7e-14 offdiag=2.2e-14  X3-X4=3.618936-2.856583j  -(a1-b1)^2/2=3.618936-2.856583j

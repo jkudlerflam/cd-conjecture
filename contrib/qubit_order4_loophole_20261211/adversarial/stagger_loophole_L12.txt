@@ -1,0 +1,132 @@
+a_e,b_e,a_o,b_o = 1.0 -1.0 1.0 -1.0
+L=12 p_even=-1.0 p_odd=3.0
+order1|P 0.0 ord2 min eig -6.887550244182934e-15 ord3|P2 7.539698913893219e-15 ord4 min eig on P2 -5.499639733474726e-14
+  K4 diag pair (0,3) = 0.0000000000
+  K4 diag pair (0,4) = 0.0000000000
+  K4 diag pair (0,5) = 0.0000000000
+  K4 diag pair (0,6) = 0.0000000000
+  K4 diag pair (1,4) = 10.6666666667
+  K4 diag pair (1,5) = 0.0000000000
+  K4 diag pair (1,6) = 0.0000000000
+  K4 diag pair (1,7) = 0.0000000000
+dim P2 98 dim P4 65
+two-particle P4 states (parity of left particle, short gap): [(0, 3), (0, 4), (0, 5), (0, 6), (1, 4), (1, 5), (1, 6)]
+max |K5| on P4 after ct5: 1.601133915264142e-14  ct5 fit res 1.2434497875801753e-14
+ct6 (n_e,n_o,t_e re/im,t_o re/im,f_e re/im,f_o re/im,1): [ 100.  100.    0.   -0.  -80.    0.   -0.    0.    0.    0. -120.]
+one-body K6 hops (start parity, range): amp
+sites reachable from 0 by eps^6 one-body hops: [0]
+max N-changing |K6|: 0.0
+number of correlated (>=2 particles move) K6 elements: 0 []
+max deviation of 2-particle single-mover element from free one-body hop: 0.0
+a_e,b_e,a_o,b_o = 1.0 -1.0 (-1.646579+1.8926j) (-0.529684-1.288435j)
+L=12 p_even=-1.0 p_odd=(-0.11689475915802983+3.181035549850211j)
+order1|P 0.0 ord2 min eig -1.6263645491659123e-14 ord3|P2 9.841754261212282e-15 ord4 min eig on P2 -3.2900291504683875e-13
+  K4 diag pair (0,3) = -0.0000000000
+  K4 diag pair (0,4) = -0.0000000000
+  K4 diag pair (0,5) = -0.0000000000
+  K4 diag pair (0,6) = -0.0000000000
+  K4 diag pair (1,4) = 10.6666666667
+  K4 diag pair (1,5) = -0.0000000000
+  K4 diag pair (1,6) = -0.0000000000
+  K4 diag pair (1,7) = -0.0000000000
+dim P2 98 dim P4 65
+two-particle P4 states (parity of left particle, short gap): [(0, 3), (0, 4), (0, 5), (0, 6), (1, 4), (1, 5), (1, 6)]
+max |K5| on P4 after ct5: 1.3598564222538735e-13  ct5 fit res 4.263256414560601e-14
+ct6 (n_e,n_o,t_e re/im,t_o re/im,f_e re/im,f_o re/im,1): [ 342.198492  965.328808    0.         -0.         -5.327409 -498.528246
+    0.          0.          0.         -0.       -512.580721]
+one-body K6 hops (start parity, range): amp
+sites reachable from 0 by eps^6 one-body hops: [0]
+max N-changing |K6|: 0.0
+number of correlated (>=2 particles move) K6 elements: 0 []
+max deviation of 2-particle single-mover element from free one-body hop: 0.0
+a_e,b_e,a_o,b_o = 1.0 -1.0 (-0.275284-1.864078j) (2.602287-1.196944j)
+L=12 p_even=-1.0 p_odd=(-1.87757172214052-0.6671338837265395j)
+order1|P 0.0 ord2 min eig -1.4060508618451276e-14 ord3|P2 9.595197231130206e-15 ord4 min eig on P2 -2.1758574189642338e-13
+  K4 diag pair (0,3) = -0.0000000000
+  K4 diag pair (0,4) = -0.0000000000
+  K4 diag pair (0,5) = -0.0000000000
+  K4 diag pair (0,6) = -0.0000000000
+  K4 diag pair (1,4) = 10.6666666667
+  K4 diag pair (1,5) = -0.0000000000
+  K4 diag pair (1,6) = -0.0000000000
+  K4 diag pair (1,7) = -0.0000000000
+dim P2 98 dim P4 65
+two-particle P4 states (parity of left particle, short gap): [(0, 3), (0, 4), (0, 5), (0, 6), (1, 4), (1, 5), (1, 6)]
+max |K5| on P4 after ct5: 1.280613371023081e-13  ct5 fit res 2.7117860307159688e-14
+ct6 (n_e,n_o,t_e re/im,t_o re/im,f_e re/im,f_o re/im,1): [1745.293524  581.303578    0.          0.        394.929538 -879.425148
+   -0.          0.          0.         -0.       -292.031722]
+one-body K6 hops (start parity, range): amp
+sites reachable from 0 by eps^6 one-body hops: [0]
+max N-changing |K6|: 0.0
+number of correlated (>=2 particles move) K6 elements: 0 []
+max deviation of 2-particle single-mover element from free one-body hop: 0.0
+a_e,b_e,a_o,b_o = 1.0 -1.0 (1+0j) (-0.080605-1.682942j)
+L=12 p_even=-1.0 p_odd=(2.0806046117362795+1.682941969615793j)
+order1|P 0.0 ord2 min eig -7.12278340906904e-15 ord3|P2 7.539698913893217e-15 ord4 min eig on P2 -7.51584082325519e-14
+  K4 diag pair (0,3) = -0.0000000000
+  K4 diag pair (0,4) = 0.0000000000
+  K4 diag pair (0,5) = -0.0000000000
+  K4 diag pair (0,6) = 0.0000000000
+  K4 diag pair (1,4) = 10.6666666667
+  K4 diag pair (1,5) = -0.0000000000
+  K4 diag pair (1,6) = -0.0000000000
+  K4 diag pair (1,7) = -0.0000000000
+dim P2 98 dim P4 65
+two-particle P4 states (parity of left particle, short gap): [(0, 3), (0, 4), (0, 5), (0, 6), (1, 4), (1, 5), (1, 6)]
+max |K5| on P4 after ct5: 3.487514307398709e-14  ct5 fit res 1.1127228019770959e-14
+ct6 (n_e,n_o,t_e re/im,t_o re/im,f_e re/im,f_o re/im,1): [ 261.436724  158.841305    0.          0.         20.007983  171.770296
+    0.          0.          0.          0.       -176.942303]
+one-body K6 hops (start parity, range): amp
+sites reachable from 0 by eps^6 one-body hops: [0]
+max N-changing |K6|: 0.0
+number of correlated (>=2 particles move) K6 elements: 0 []
+max deviation of 2-particle single-mover element from free one-body hop: 0.0
+a_e,b_e,a_o,b_o = 1.0 -1.0 1.0 -1.0
+L=12 p_even=(1+0j) p_odd=(1+0j)
+order1|P 0.0 ord2 min eig -6.887550244182934e-15 ord3|P2 6.162975822039155e-32 ord4 min eig on P2 -1.1102230246251565e-14
+  K4 diag pair (0,3) = 2.6666666667
+  K4 diag pair (0,4) = -0.0000000000
+  K4 diag pair (0,5) = -0.0000000000
+  K4 diag pair (0,6) = -0.0000000000
+  K4 diag pair (1,4) = 2.6666666667
+  K4 diag pair (1,5) = -0.0000000000
+  K4 diag pair (1,6) = -0.0000000000
+  K4 diag pair (1,7) = -0.0000000000
+dim P2 98 dim P4 47
+two-particle P4 states (parity of left particle, short gap): [(0, 4), (0, 5), (0, 6), (1, 4), (1, 5), (1, 6)]
+max |K5| on P4 after ct5: 4.440892098500635e-16  ct5 fit res 7.888609052210118e-31
+ct6 (n_e,n_o,t_e re/im,t_o re/im,f_e re/im,f_o re/im,1): [ 50.  50. -24.   0. -24.   0.   0.   0.  -0.   0. -24.]
+one-body K6 hops (start parity, range): amp
+   (0, -4) (-1+0j)
+   (0, 4) (-1-0j)
+   (1, -4) (-1+0j)
+   (1, 4) (-1-0j)
+sites reachable from 0 by eps^6 one-body hops: [0, 4, 8]
+max N-changing |K6|: 0.0
+number of correlated (>=2 particles move) K6 elements: 0 []
+max deviation of 2-particle single-mover element from free one-body hop: 1.3322676295501878e-15
+a_e,b_e,a_o,b_o = 1.0 -1.0 1.0 -1.0
+L=12 p_even=(3+0j) p_odd=(3+0j)
+order1|P 0.0 ord2 min eig -6.887550244182934e-15 ord3|P2 6.162975822039155e-32 ord4 min eig on P2 -1.1381678871810418e-13
+  K4 diag pair (0,3) = -0.0000000000
+  K4 diag pair (0,4) = 4.0000000000
+  K4 diag pair (0,5) = -0.0000000000
+  K4 diag pair (0,6) = 0.0000000000
+  K4 diag pair (1,4) = -0.0000000000
+  K4 diag pair (1,5) = 4.0000000000
+  K4 diag pair (1,6) = -0.0000000000
+  K4 diag pair (1,7) = -0.0000000000
+dim P2 98 dim P4 58
+two-particle P4 states (parity of left particle, short gap): [(0, 3), (0, 5), (0, 6), (1, 3), (1, 5), (1, 6)]
+max |K5| on P4 after ct5: 1.332267629550188e-14  ct5 fit res 1.4416503293299993e-15
+ct6 (n_e,n_o,t_e re/im,t_o re/im,f_e re/im,f_o re/im,1): [ 110.666667  110.666667  -80.         -0.        -80.          0.
+    0.          0.          0.          0.       -216.      ]
+one-body K6 hops (start parity, range): amp
+   (0, -3) (-42.666666667+0j)
+   (0, 3) (-42.666666667+0j)
+   (1, -3) (-42.666666667-0j)
+   (1, 3) (-42.666666667-0j)
+sites reachable from 0 by eps^6 one-body hops: [0, 3, 6, 9]
+max N-changing |K6|: 0.0
+number of correlated (>=2 particles move) K6 elements: 0 []
+max deviation of 2-particle single-mover element from free one-body hop: 3.333298081997782e-10

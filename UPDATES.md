@@ -2,6 +2,15 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-11 — Order-4 loophole for mobile qubit labels: closed for uniform nearest-neighbour jets
+
+The one route left open by the mobile-labels study, detunings that enlarge the order-4 constraint space, does not
+exist on translation-invariant nearest-neighbour qubit chains. The order-4 operator on the gaps-≥3 space is exactly
+c3 D3 + c4 D4, and X3 − X4 equals the gap-2 penalty, so removing one penalty switches the other on. Three independent
+codes and an exact-diagonalisation check agree; labels first exchange at ε⁸ (−t). An adversarial review found a period-2
+enlargement, which has no residue labels and is d=4 when blocked.
+[Summary](contrib/qubit_order4_loophole_20261211/README.md) · REPORT §9.243
+
 ## 2026-12-11 — Unbounded c at d = 4 nearest neighbour: no family, class-restricted obstructions, a new requirement
 
 A five-agent attack on d = 4 nearest neighbour found no growing-c family and no general no-go. Proved: no classical

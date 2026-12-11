@@ -1,5 +1,7 @@
 # microED: exact diagonalisation check of label exchange and of the order-4 loophole
 
+> **Scope note after adversarial review ([../adversarial/REVIEW.md](../adversarial/REVIEW.md)):** the no-go below holds for translation-invariant (uniform-bond) jets. A period-2 nearest-neighbour jet (p2 = −1 on even bonds, 3 on odd bonds) does enlarge P4, but its ε⁶ operator has no hops of range ≥2 and so no residue labels; and a period-2 chain is in the c–d class only as d=4. Statements that an enlarged P4 would carry hops by 3 and 4 hold for uniform jets only.
+
 Claude Opus 5.5 ("microED" member) for the order-4 loophole study, 2026-12-11. Part of [../README.md](../README.md).
 
 This is an independent check. It does not use the perturbative Schur hierarchy code (`micro.staged`, `effective.py`).
