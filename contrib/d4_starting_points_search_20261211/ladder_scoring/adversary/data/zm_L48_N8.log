@@ -1,1 +1,2 @@
-nohup: failed to run command '/usr/bin/time': No such file or directory
+044 dim 14120982 nnz 232830732 build 56s matvec 0.72s
+E0 -6.716836396 239s
