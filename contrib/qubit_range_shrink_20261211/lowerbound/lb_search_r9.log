@@ -1,5 +1,5 @@
-{"r": 9, "l": 1, "c": "", "best": 2, "W": ["0", "1"], "tests": 2, "killed": 0, "sec": 20.9}
-{"r": 9, "l": 2, "c": "", "best": 1, "W": ["00"], "tests": 9, "killed": 6, "sec": 0.1}
-{"r": 9, "l": 3, "c": "", "best": 2, "W": ["001", "011"], "tests": 46, "killed": 32, "sec": 0.2}
-{"r": 9, "l": 4, "c": "", "best": 3, "W": ["0001", "0011", "0111"], "tests": 478, "killed": 365, "sec": 4.7}
-{"r": 9, "l": 5, "c": "0", "best": 6, "W": ["00010", "00110", "01010", "01110", "10110", "11110"], "tests": 698, "killed": 439, "sec": 38.4}
+{"r": 9, "l": 1, "c": "", "best": 2, "W": ["0", "1"], "tests": 2, "killed": 0, "span": 0, "duplicate-lhs": 0, "combination": 0, "maxcert": 0, "sec": 22.1}
+{"r": 9, "l": 2, "c": "", "best": 1, "W": ["00"], "tests": 9, "killed": 6, "span": 0, "duplicate-lhs": 4, "combination": 2, "maxcert": 12, "sec": 0.1}
+{"r": 9, "l": 3, "c": "", "best": 2, "W": ["001", "011"], "tests": 46, "killed": 32, "span": 0, "duplicate-lhs": 16, "combination": 16, "maxcert": 8, "sec": 0.2}
+{"r": 9, "l": 4, "c": "", "best": 3, "W": ["0001", "0011", "0111"], "tests": 478, "killed": 365, "span": 0, "duplicate-lhs": 357, "combination": 8, "maxcert": 4, "sec": 4.7}
+{"r": 9, "l": 5, "c": "0", "best": 6, "W": ["00010", "00110", "01010", "01110", "10110", "11110"], "tests": 698, "killed": 439, "span": 0, "duplicate-lhs": 435, "combination": 4, "maxcert": 4, "sec": 37.9}

@@ -10,6 +10,7 @@ Usage: python3 lb_search.py r dtarget    -> prints, per (l, c), the largest pass
 """
 import itertools, sys, time, json
 from lb_linear import check
+from verify_cert import verify
 
 
 def dfs_best(cand, r, dtarget, stats):
@@ -25,11 +26,20 @@ def dfs_best(cand, r, dtarget, stats):
                 return False
             W2 = W + [cand[i]]
             stats['tests'] += 1
-            if len(W2) == 1 or check(W2, r) is None:
+            res = None if len(W2) == 1 else check(W2, r, want_cert=True)
+            if res is None:
                 if dfs(W2, i + 1):
                     return True
             else:
                 stats['killed'] += 1
+                if res[0] == 'span':
+                    stats['span'] += 1
+                else:
+                    # independent verification of the infeasibility certificate (verify_cert.py)
+                    if not verify(W2, r, res[1], res[3]):
+                        raise RuntimeError('certificate failed %r' % (W2,))
+                    stats[res[2]] += 1
+                    stats['maxcert'] = max(stats['maxcert'], len(res[3]))
         return False
     dfs([], 0)
     return best
@@ -46,12 +56,12 @@ if __name__ == '__main__':
         for c in itertools.product((0, 1), repeat=l - mreg):
             cand = [tuple(x) + c for x in itertools.product((0, 1), repeat=mreg)]
             # symmetry: first word may be taken with first bit 0? (complement changes c) -- not used, keep exhaustive
-            stats = {'tests': 0, 'killed': 0}
+            stats = {'tests': 0, 'killed': 0, 'span': 0, 'duplicate-lhs': 0, 'combination': 0, 'maxcert': 0}
             t = time.time()
             best = dfs_best(cand, r, dtarget, stats)
             overall = max(overall, len(best))
             rec = dict(r=r, l=l, c=''.join(map(str, c)), best=len(best),
-                       W=[''.join(map(str, w)) for w in best], tests=stats['tests'], killed=stats['killed'],
+                       W=[''.join(map(str, w)) for w in best], **stats,
                        sec=round(time.time() - t, 1))
             print(json.dumps(rec), flush=True)
             out.append(rec)

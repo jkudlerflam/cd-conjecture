@@ -1,24 +1,24 @@
-{"r": 6, "l": 1, "c": "", "best": 2, "W": ["0", "1"], "tests": 2, "killed": 0, "sec": 0.2}
-{"r": 6, "l": 2, "c": "", "best": 1, "W": ["00"], "tests": 9, "killed": 6, "sec": 0.0}
-{"r": 6, "l": 3, "c": "", "best": 2, "W": ["001", "011"], "tests": 46, "killed": 32, "sec": 0.0}
-{"r": 6, "l": 4, "c": "00", "best": 2, "W": ["0100", "1100"], "tests": 7, "killed": 4, "sec": 0.0}
-{"r": 6, "l": 4, "c": "01", "best": 3, "W": ["0001", "1001", "1101"], "tests": 4, "killed": 1, "sec": 0.0}
-{"r": 6, "l": 4, "c": "10", "best": 3, "W": ["0010", "0110", "1110"], "tests": 4, "killed": 1, "sec": 0.0}
-{"r": 6, "l": 4, "c": "11", "best": 2, "W": ["0011", "0111"], "tests": 8, "killed": 4, "sec": 0.0}
-{"r": 6, "l": 5, "c": "0000", "best": 1, "W": ["00000"], "tests": 2, "killed": 1, "sec": 0.0}
-{"r": 6, "l": 5, "c": "0001", "best": 2, "W": ["00001", "10001"], "tests": 2, "killed": 0, "sec": 0.0}
-{"r": 6, "l": 5, "c": "0010", "best": 2, "W": ["00010", "10010"], "tests": 2, "killed": 0, "sec": 0.0}
-{"r": 6, "l": 5, "c": "0011", "best": 2, "W": ["00011", "10011"], "tests": 2, "killed": 0, "sec": 0.0}
-{"r": 6, "l": 5, "c": "0100", "best": 2, "W": ["00100", "10100"], "tests": 2, "killed": 0, "sec": 0.0}
-{"r": 6, "l": 5, "c": "0101", "best": 2, "W": ["00101", "10101"], "tests": 2, "killed": 0, "sec": 0.0}
-{"r": 6, "l": 5, "c": "0110", "best": 2, "W": ["00110", "10110"], "tests": 2, "killed": 0, "sec": 0.0}
-{"r": 6, "l": 5, "c": "0111", "best": 2, "W": ["00111", "10111"], "tests": 2, "killed": 0, "sec": 0.0}
-{"r": 6, "l": 5, "c": "1000", "best": 2, "W": ["01000", "11000"], "tests": 2, "killed": 0, "sec": 0.0}
-{"r": 6, "l": 5, "c": "1001", "best": 2, "W": ["01001", "11001"], "tests": 2, "killed": 0, "sec": 0.0}
-{"r": 6, "l": 5, "c": "1010", "best": 2, "W": ["01010", "11010"], "tests": 2, "killed": 0, "sec": 0.0}
-{"r": 6, "l": 5, "c": "1011", "best": 2, "W": ["01011", "11011"], "tests": 2, "killed": 0, "sec": 0.0}
-{"r": 6, "l": 5, "c": "1100", "best": 2, "W": ["01100", "11100"], "tests": 2, "killed": 0, "sec": 0.0}
-{"r": 6, "l": 5, "c": "1101", "best": 2, "W": ["01101", "11101"], "tests": 2, "killed": 0, "sec": 0.0}
-{"r": 6, "l": 5, "c": "1110", "best": 2, "W": ["01110", "11110"], "tests": 2, "killed": 0, "sec": 0.0}
-{"r": 6, "l": 5, "c": "1111", "best": 1, "W": ["01111"], "tests": 2, "killed": 1, "sec": 0.0}
+{"r": 6, "l": 1, "c": "", "best": 2, "W": ["0", "1"], "tests": 2, "killed": 0, "span": 0, "duplicate-lhs": 0, "combination": 0, "maxcert": 0, "sec": 0.3}
+{"r": 6, "l": 2, "c": "", "best": 1, "W": ["00"], "tests": 9, "killed": 6, "span": 0, "duplicate-lhs": 4, "combination": 2, "maxcert": 8, "sec": 0.0}
+{"r": 6, "l": 3, "c": "", "best": 2, "W": ["001", "011"], "tests": 46, "killed": 32, "span": 0, "duplicate-lhs": 30, "combination": 2, "maxcert": 4, "sec": 0.0}
+{"r": 6, "l": 4, "c": "00", "best": 2, "W": ["0100", "1100"], "tests": 7, "killed": 4, "span": 0, "duplicate-lhs": 4, "combination": 0, "maxcert": 2, "sec": 0.0}
+{"r": 6, "l": 4, "c": "01", "best": 3, "W": ["0001", "1001", "1101"], "tests": 4, "killed": 1, "span": 0, "duplicate-lhs": 1, "combination": 0, "maxcert": 2, "sec": 0.0}
+{"r": 6, "l": 4, "c": "10", "best": 3, "W": ["0010", "0110", "1110"], "tests": 4, "killed": 1, "span": 0, "duplicate-lhs": 1, "combination": 0, "maxcert": 2, "sec": 0.0}
+{"r": 6, "l": 4, "c": "11", "best": 2, "W": ["0011", "0111"], "tests": 8, "killed": 4, "span": 0, "duplicate-lhs": 4, "combination": 0, "maxcert": 2, "sec": 0.0}
+{"r": 6, "l": 5, "c": "0000", "best": 1, "W": ["00000"], "tests": 2, "killed": 1, "span": 0, "duplicate-lhs": 1, "combination": 0, "maxcert": 2, "sec": 0.0}
+{"r": 6, "l": 5, "c": "0001", "best": 2, "W": ["00001", "10001"], "tests": 2, "killed": 0, "span": 0, "duplicate-lhs": 0, "combination": 0, "maxcert": 0, "sec": 0.0}
+{"r": 6, "l": 5, "c": "0010", "best": 2, "W": ["00010", "10010"], "tests": 2, "killed": 0, "span": 0, "duplicate-lhs": 0, "combination": 0, "maxcert": 0, "sec": 0.0}
+{"r": 6, "l": 5, "c": "0011", "best": 2, "W": ["00011", "10011"], "tests": 2, "killed": 0, "span": 0, "duplicate-lhs": 0, "combination": 0, "maxcert": 0, "sec": 0.0}
+{"r": 6, "l": 5, "c": "0100", "best": 2, "W": ["00100", "10100"], "tests": 2, "killed": 0, "span": 0, "duplicate-lhs": 0, "combination": 0, "maxcert": 0, "sec": 0.0}
+{"r": 6, "l": 5, "c": "0101", "best": 2, "W": ["00101", "10101"], "tests": 2, "killed": 0, "span": 0, "duplicate-lhs": 0, "combination": 0, "maxcert": 0, "sec": 0.0}
+{"r": 6, "l": 5, "c": "0110", "best": 2, "W": ["00110", "10110"], "tests": 2, "killed": 0, "span": 0, "duplicate-lhs": 0, "combination": 0, "maxcert": 0, "sec": 0.0}
+{"r": 6, "l": 5, "c": "0111", "best": 2, "W": ["00111", "10111"], "tests": 2, "killed": 0, "span": 0, "duplicate-lhs": 0, "combination": 0, "maxcert": 0, "sec": 0.0}
+{"r": 6, "l": 5, "c": "1000", "best": 2, "W": ["01000", "11000"], "tests": 2, "killed": 0, "span": 0, "duplicate-lhs": 0, "combination": 0, "maxcert": 0, "sec": 0.0}
+{"r": 6, "l": 5, "c": "1001", "best": 2, "W": ["01001", "11001"], "tests": 2, "killed": 0, "span": 0, "duplicate-lhs": 0, "combination": 0, "maxcert": 0, "sec": 0.0}
+{"r": 6, "l": 5, "c": "1010", "best": 2, "W": ["01010", "11010"], "tests": 2, "killed": 0, "span": 0, "duplicate-lhs": 0, "combination": 0, "maxcert": 0, "sec": 0.0}
+{"r": 6, "l": 5, "c": "1011", "best": 2, "W": ["01011", "11011"], "tests": 2, "killed": 0, "span": 0, "duplicate-lhs": 0, "combination": 0, "maxcert": 0, "sec": 0.0}
+{"r": 6, "l": 5, "c": "1100", "best": 2, "W": ["01100", "11100"], "tests": 2, "killed": 0, "span": 0, "duplicate-lhs": 0, "combination": 0, "maxcert": 0, "sec": 0.0}
+{"r": 6, "l": 5, "c": "1101", "best": 2, "W": ["01101", "11101"], "tests": 2, "killed": 0, "span": 0, "duplicate-lhs": 0, "combination": 0, "maxcert": 0, "sec": 0.0}
+{"r": 6, "l": 5, "c": "1110", "best": 2, "W": ["01110", "11110"], "tests": 2, "killed": 0, "span": 0, "duplicate-lhs": 0, "combination": 0, "maxcert": 0, "sec": 0.0}
+{"r": 6, "l": 5, "c": "1111", "best": 1, "W": ["01111"], "tests": 2, "killed": 1, "span": 0, "duplicate-lhs": 1, "combination": 0, "maxcert": 2, "sec": 0.0}
 {"r": 6, "max_d_passing": 3}

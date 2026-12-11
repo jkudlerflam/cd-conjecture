@@ -1,0 +1,178 @@
+[
+ {
+  "d": 3,
+  "r": 6,
+  "l": 4,
+  "N": 2,
+  "L": 8,
+  "hermitian_Q": true,
+  "leaks": 0,
+  "max_dev": 0.0,
+  "normP": 6.500780812377235
+ },
+ {
+  "d": 3,
+  "r": 6,
+  "l": 4,
+  "N": 3,
+  "L": 12,
+  "hermitian_Q": true,
+  "leaks": 0,
+  "max_dev": 0.0,
+  "normP": 11.869294753406935
+ },
+ {
+  "d": 3,
+  "r": 6,
+  "l": 4,
+  "N": 4,
+  "L": 16,
+  "hermitian_Q": true,
+  "leaks": 0,
+  "max_dev": 0.0,
+  "normP": 7.56193178054361
+ },
+ {
+  "d": 4,
+  "r": 7,
+  "l": 5,
+  "N": 2,
+  "L": 10,
+  "hermitian_Q": true,
+  "leaks": 0,
+  "max_dev": 0.0,
+  "normP": 6.82077199791302
+ },
+ {
+  "d": 4,
+  "r": 7,
+  "l": 5,
+  "N": 3,
+  "L": 15,
+  "hermitian_Q": true,
+  "leaks": 0,
+  "max_dev": 0.0,
+  "normP": 11.173686969617531
+ },
+ {
+  "d": 4,
+  "r": 7,
+  "l": 5,
+  "N": 4,
+  "L": 20,
+  "hermitian_Q": true,
+  "leaks": 0,
+  "max_dev": 0.0,
+  "normP": 11.654544678242841
+ },
+ {
+  "d": 5,
+  "r": 8,
+  "l": 5,
+  "N": 2,
+  "L": 10,
+  "hermitian_Q": true,
+  "leaks": 0,
+  "max_dev": 0.0,
+  "normP": 10.381942357205178
+ },
+ {
+  "d": 5,
+  "r": 8,
+  "l": 5,
+  "N": 3,
+  "L": 15,
+  "hermitian_Q": true,
+  "leaks": 0,
+  "max_dev": 0.0,
+  "normP": 9.017644702957577
+ },
+ {
+  "d": 5,
+  "r": 8,
+  "l": 5,
+  "N": 4,
+  "L": 20,
+  "hermitian_Q": true,
+  "leaks": 0,
+  "max_dev": 0.0,
+  "normP": 17.57137030378099
+ },
+ {
+  "d": 6,
+  "r": 8,
+  "l": 5,
+  "N": 2,
+  "L": 10,
+  "hermitian_Q": true,
+  "leaks": 0,
+  "max_dev": 0.0,
+  "normP": 6.796658066627069
+ },
+ {
+  "d": 6,
+  "r": 8,
+  "l": 5,
+  "N": 3,
+  "L": 15,
+  "hermitian_Q": true,
+  "leaks": 0,
+  "max_dev": 0.0,
+  "normP": 8.87637446720125
+ },
+ {
+  "d": 6,
+  "r": 8,
+  "l": 5,
+  "N": 4,
+  "L": 20,
+  "hermitian_Q": true,
+  "leaks": 0,
+  "max_dev": 0.0,
+  "normP": 11.945619543889034
+ },
+ {
+  "d": 7,
+  "r": 9,
+  "l": 6,
+  "N": 2,
+  "L": 12,
+  "hermitian_Q": true,
+  "leaks": 0,
+  "max_dev": 0.0,
+  "normP": 8.233484670094098
+ },
+ {
+  "d": 7,
+  "r": 9,
+  "l": 6,
+  "N": 3,
+  "L": 18,
+  "hermitian_Q": true,
+  "leaks": 0,
+  "max_dev": 0.0,
+  "normP": 10.874687325292816
+ },
+ {
+  "d": 8,
+  "r": 10,
+  "l": 7,
+  "N": 2,
+  "L": 14,
+  "hermitian_Q": true,
+  "leaks": 0,
+  "max_dev": 0.0,
+  "normP": 9.128437044779117
+ },
+ {
+  "d": 8,
+  "r": 10,
+  "l": 7,
+  "N": 3,
+  "L": 21,
+  "hermitian_Q": true,
+  "leaks": 0,
+  "max_dev": 0.0,
+  "normP": 8.801578476353793
+ }
+]

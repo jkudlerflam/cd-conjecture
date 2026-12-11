@@ -1,13 +1,13 @@
-{"r": 5, "l": 1, "c": "", "best": 2, "W": ["0", "1"], "tests": 2, "killed": 0, "sec": 0.1}
-{"r": 5, "l": 2, "c": "", "best": 1, "W": ["00"], "tests": 9, "killed": 6, "sec": 0.0}
-{"r": 5, "l": 3, "c": "0", "best": 2, "W": ["010", "110"], "tests": 7, "killed": 4, "sec": 0.0}
-{"r": 5, "l": 3, "c": "1", "best": 2, "W": ["001", "011"], "tests": 8, "killed": 4, "sec": 0.0}
-{"r": 5, "l": 4, "c": "000", "best": 1, "W": ["0000"], "tests": 2, "killed": 1, "sec": 0.0}
-{"r": 5, "l": 4, "c": "001", "best": 2, "W": ["0001", "1001"], "tests": 2, "killed": 0, "sec": 0.0}
-{"r": 5, "l": 4, "c": "010", "best": 1, "W": ["0010"], "tests": 2, "killed": 1, "sec": 0.0}
-{"r": 5, "l": 4, "c": "011", "best": 2, "W": ["0011", "1011"], "tests": 2, "killed": 0, "sec": 0.0}
-{"r": 5, "l": 4, "c": "100", "best": 2, "W": ["0100", "1100"], "tests": 2, "killed": 0, "sec": 0.0}
-{"r": 5, "l": 4, "c": "101", "best": 1, "W": ["0101"], "tests": 2, "killed": 1, "sec": 0.0}
-{"r": 5, "l": 4, "c": "110", "best": 2, "W": ["0110", "1110"], "tests": 2, "killed": 0, "sec": 0.0}
-{"r": 5, "l": 4, "c": "111", "best": 1, "W": ["0111"], "tests": 2, "killed": 1, "sec": 0.0}
+{"r": 5, "l": 1, "c": "", "best": 2, "W": ["0", "1"], "tests": 2, "killed": 0, "span": 0, "duplicate-lhs": 0, "combination": 0, "maxcert": 0, "sec": 0.0}
+{"r": 5, "l": 2, "c": "", "best": 1, "W": ["00"], "tests": 9, "killed": 6, "span": 0, "duplicate-lhs": 5, "combination": 1, "maxcert": 4, "sec": 0.0}
+{"r": 5, "l": 3, "c": "0", "best": 2, "W": ["010", "110"], "tests": 7, "killed": 4, "span": 0, "duplicate-lhs": 4, "combination": 0, "maxcert": 2, "sec": 0.0}
+{"r": 5, "l": 3, "c": "1", "best": 2, "W": ["001", "011"], "tests": 8, "killed": 4, "span": 0, "duplicate-lhs": 4, "combination": 0, "maxcert": 2, "sec": 0.0}
+{"r": 5, "l": 4, "c": "000", "best": 1, "W": ["0000"], "tests": 2, "killed": 1, "span": 0, "duplicate-lhs": 1, "combination": 0, "maxcert": 2, "sec": 0.0}
+{"r": 5, "l": 4, "c": "001", "best": 2, "W": ["0001", "1001"], "tests": 2, "killed": 0, "span": 0, "duplicate-lhs": 0, "combination": 0, "maxcert": 0, "sec": 0.0}
+{"r": 5, "l": 4, "c": "010", "best": 1, "W": ["0010"], "tests": 2, "killed": 1, "span": 0, "duplicate-lhs": 1, "combination": 0, "maxcert": 2, "sec": 0.0}
+{"r": 5, "l": 4, "c": "011", "best": 2, "W": ["0011", "1011"], "tests": 2, "killed": 0, "span": 0, "duplicate-lhs": 0, "combination": 0, "maxcert": 0, "sec": 0.0}
+{"r": 5, "l": 4, "c": "100", "best": 2, "W": ["0100", "1100"], "tests": 2, "killed": 0, "span": 0, "duplicate-lhs": 0, "combination": 0, "maxcert": 0, "sec": 0.0}
+{"r": 5, "l": 4, "c": "101", "best": 1, "W": ["0101"], "tests": 2, "killed": 1, "span": 0, "duplicate-lhs": 1, "combination": 0, "maxcert": 2, "sec": 0.0}
+{"r": 5, "l": 4, "c": "110", "best": 2, "W": ["0110", "1110"], "tests": 2, "killed": 0, "span": 0, "duplicate-lhs": 0, "combination": 0, "maxcert": 0, "sec": 0.0}
+{"r": 5, "l": 4, "c": "111", "best": 1, "W": ["0111"], "tests": 2, "killed": 1, "span": 0, "duplicate-lhs": 1, "combination": 0, "maxcert": 2, "sec": 0.0}
 {"r": 5, "max_d_passing": 2}
