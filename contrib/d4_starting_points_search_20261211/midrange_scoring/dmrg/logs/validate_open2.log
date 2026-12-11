@@ -1,0 +1,9 @@
+final DMRG state not in canonical form up to norm_tol=1.00e-05: norm_err=8.06e-03
+final DMRG state not in canonical form up to norm_tol=1.00e-05: norm_err=1.45e-03
+{'q': 3, 'L': 36, 'compo': (2, 2, 2), 'J': 0.1, 'U': 10.0, 'E_ed_t': np.float64(0.47408578298034115), 'E_dmrg_t': 0.47408581795716026, 'diff_t': np.float64(3.497681910769046e-08), 'dim': 5342, 'chi': 256, 'Smax': 2.3595207373358513}
+{'q': 3, 'L': 36, 'compo': (0, 3, 3), 'J': 1.0, 'U': 5.0, 'E_ed_t': np.float64(-3.311196889162826), 'E_dmrg_t': -3.3111968891628285, 'diff_t': np.float64(-2.6645352591003757e-15), 'dim': 2562, 'chi': 168, 'Smax': 1.6264037311094228}
+{'q': 3, 'L': 36, 'compo': (0, 3, 3), 'J': 1.0, 'U': 10.0, 'E_ed_t': np.float64(-3.311196889162826), 'E_dmrg_t': -3.31119688916283, 'diff_t': np.float64(-3.9968028886505635e-15), 'dim': 2562, 'chi': 168, 'Smax': 1.62640373110939}
+final DMRG state not in canonical form up to norm_tol=1.00e-05: norm_err=4.81e-05
+{'q': 3, 'L': 45, 'compo': (3, 2, 2), 'J': 0.25, 'U': 5.0, 'E_ed_t': np.float64(-0.38684754941818156), 'E_dmrg_t': -0.38684643038177463, 'diff_t': np.float64(1.1190364069546543e-06), 'dim': 77877, 'chi': 256, 'Smax': 2.329420322342078}
+final DMRG state not in canonical form up to norm_tol=1.00e-05: norm_err=6.18e-05
+{'q': 3, 'L': 45, 'compo': (3, 2, 2), 'J': 0.25, 'U': 10.0, 'E_ed_t': np.float64(-0.38684754941818156), 'E_dmrg_t': -0.3868463753347356, 'diff_t': np.float64(1.1740834459650351e-06), 'dim': 77877, 'chi': 256, 'Smax': 2.3293464888771958}

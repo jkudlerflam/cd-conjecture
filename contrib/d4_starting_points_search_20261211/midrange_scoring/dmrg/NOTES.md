@@ -1,6 +1,6 @@
 # DMRG of the s=1 word model (qubit_midrange_labels Round 2 item 13)
 
-Status: WIP (final text below; runs at L=128 and the q=3 scans may still be appending data)
+Status: done (time-boxed, ~1h45). Sizes reached: q=1 L ≤ 96 (N ≤ 12), q=3 L ≤ 72 (N ≤ 12).
 
 Claude Opus 5.5 (numerics agent), 2026-12-11. Tags: [numerical] = computed here; [heuristic] = interpretation.
 
@@ -16,7 +16,7 @@ Claude Opus 5.5 (numerics agent), 2026-12-11. Tags: [numerical] = computed here;
 * `ed_open.py`: independent ED (configuration lists, amodel-style moves on consecutive pairs, full gap check).
 * `dmrgrun.py`, `prod.py`: TeNPy 1.1.1 two-site DMRG, chi schedule, residue-count correlations.
 * `ed_open.py` + `validate.py` / `validate_ring.py`: validation (table below). `calib.py`: c calibration.
-  `analyze.py` → `results_table.md`. Data: `data/*.json` (per composition: chi history with max truncation error,
+  `analyze.py` → `results_table.md`, `ccfit.py` → `ccfit_results.txt`. Run scripts: `run*.sh`. Data: `data/*.json` (per composition: chi history with max truncation error,
   full entanglement profile at block bonds, residue-count profile and same-residue block correlations).
 
 ## Validation [numerical]
@@ -36,8 +36,12 @@ Claude Opus 5.5 (numerics agent), 2026-12-11. Tags: [numerical] = computed here;
 | open: block MPO DMRG vs ed_open.py | 1 | 56 | 2211 | 0.1 | 5 | 164025 | 384 | 0.02225239 | 5.7e-09 |
 | open: block MPO DMRG vs ed_open.py | 1 | 56 | 2211 | 0.1 | 10 | 164025 | 384 | 0.02225239 | 6.0e-09 |
 | open: block MPO DMRG vs ed_open.py | 3 | 36 | 222 | 0.1 | 5 | 5342 | 384 | 0.47408578 | 2.9e-11 |
+| open: block MPO DMRG vs ed_open.py | 3 | 36 | 222 | 0.1 | 10 | 5342 | 256 | 0.47408578 | 3.5e-08 |
+| open: block MPO DMRG vs ed_open.py | 3 | 36 | 033 | 1.0 | 5 | 2562 | 168 | -3.31119689 | -2.7e-15 |
+| open: block MPO DMRG vs ed_open.py | 3 | 36 | 033 | 1.0 | 10 | 2562 | 168 | -3.31119689 | -4.0e-15 |
+| open: block MPO DMRG vs ed_open.py | 3 | 45 | 322 | 0.25 | 5 | 77877 | 256 | -0.38684755 | 1.1e-06 |
 
-Also: TeNPy `ExactDiag` of the block MPO equals `ed_open.py` spectra (lowest 2 levels, to 1e-8) for q=1 L=24
+The q=3 differences of 1e-6 and 3e-8 come from chi (256) truncation, not from the model. Also: TeNPy `ExactDiag` of the block MPO equals `ed_open.py` spectra (lowest 2 levels, to 1e-8) for q=1 L=24
 (1,1,0,1), (1,1,1,0). Couplings: J2 = J (q=1), Js = J (q=3), s=1 contacts as in ALLMIX §2; amodel conventions
 (−J·forward − J·reverse, unit amplitudes) reproduced to ≤5e-12. U = 5t vs 10t: identical to 1e-13 (block
 diagonality), so there is no O(t²/U) bias. Large U (100t at q=3, i.e. 4300 in absolute units) spoils DMRG
@@ -109,6 +113,11 @@ E − E(balanced), units t (open chains; L=48 has N=6, so its "balanced" is (1,2
   minorities)**. Different unbalanced contents lie within 0.02–0.04 t of each other, and their order depends on the
   boundary conditions. The lead over two-residue and single contents grows with L (0.06 → 0.13 t over the best
   two-residue from L=36 to 54 at J=0.25). At J=0.1 (L=54): 423 −0.039 below 333 and 0.16 below single.
+* At J=0.1, L=36 open (all 28 compositions), the lowest are two-residue majority contents 105 ≈ 501 (0.379),
+  then 204, 303, 114 (0.394), with 222 at +0.08. The ring (amodel) has 123 < 222 < 114 < 033. At L=36 the open-chain
+  boundary energy (≈ +0.8t relative to the ring) dominates the content ranking at J=0.1. **q=3 open-chain content
+  rankings at L ≤ 54 are boundary-sensitive.** The statements that hold on both boundary conditions are that
+  balanced is not the minimum and that the q=3 content landscape is flat.
 * At J=1 (L=36): two-residue 033 wins (−0.053 vs 222), as in ALLMIX.
 * A balanced 3-component liquid is therefore not what the q=3 data show. The landscape is a flat multiplet of
   unbalanced all-3 contents. Whether it flows to a definite unbalanced composition (a label-polarised liquid), or to
@@ -128,8 +137,8 @@ c_mid at identical settings (same chi, same block bonds) [numerical]:
 | q=3 balanced J=0.25 | 12.1 (36→54), 5.2 (54→72) |
 | genuine c=1 calibrator (single residue, like contact removed) | 1.25 → 1.16 → 1.12 |
 
-Calabrese–Cardy fits of the whole profile scatter from 0 to 20 (block-bond oscillations with period ≈ N/L⁻¹·2,
-few points). **No c can be assigned.** The balanced-state c_mid falls monotonically with J at fixed L (11 → 4 →
+Calabrese–Cardy fits of the whole profile (`ccfit.py`) scatter from 0 to 20: the profiles oscillate strongly
+between block bonds, and there are only 3–10 points per profile. **No c can be assigned.** The balanced-state c_mid falls monotonically with J at fixed L (11 → 4 →
 1.5 → 0.6) and changes by factors of 2–3 between neighbouring size pairs. This is the signature of near-degenerate
 label-counting entropy (J=0.1: S_mid jumps from 1.74 to 3.03 when N goes 4 → 8) plus the z=2 charge sector. It is
 not a conformal log. The crossover length t/J (10–40 sites for J = 0.25–0.1) is comparable to or larger than the
@@ -164,7 +173,8 @@ exponential cannot be told apart. No twist stiffness was computed (open chains).
 * All-residue states at L ≥ 64 are chi-limited (S_mid ≈ 2.8–3.1 with flat Schmidt spectra). Energies are
   extrapolated in the discarded weight, and gaps are stabler than energies (checked at chi 384 for L=64). L=96
   numbers carry ±0.01 t.
-* The brief's target sizes (L = 192–256) were not reached. At J ≤ 0.25 the cost grows quickly with N because of the
+* The brief's target sizes (L = 192–256) were not reached. A q=1 L=128 (N=16) balanced run at chi 128→256 did not
+  finish in 25 min (single thread), and q=3 L=72 finished only 444. At J ≤ 0.25 the cost grows quickly with N because of the
   near-degenerate label sector (chi 256 does not converge L=96 to 1e-2).
 * The q=1 J=1 point is not a pairing control when J2=J. Its two-residue state was used as an entanglement
   comparison only.
