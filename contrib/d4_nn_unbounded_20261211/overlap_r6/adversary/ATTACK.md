@@ -43,10 +43,13 @@ All scripts in this folder are my own and import nothing from teammates' code (c
   - **Rank diagnostic.** For every hit so far (A8 ×2, A9, search4 ×3) the vacuum-relative abelianised content vectors
     of the labels have rank 1–2 < |S| = 4. Abelian invariants are necessary data of any monoid class, and in every case
     a ≤ 3-object rank relation was realised as an actual Krylov merge. Recommendation to construction: compute the
-    rank first and require rank ≥ |S| (a necessary-looking filter; not proved necessary, but 6/6 empirically). For 4
-    letters with vacuum, rank ≤ 3 minus the number of independent class relations, so |S| ≥ 4 needs a monoid with
-    **no** letter-changing relation that moves content — i.e. letter-conserving moves = T1's trace monoids (≤ 3 passing
-    labels). If this holds it is the round-6 no-go in one line; it deserves a proof attempt, not just a search.
+    rank first and require rank ≥ |S| (a necessary-looking filter; not proved necessary, but 6/6 empirically). Note the
+    vacuum-relative content vectors are zero-sum, so their rank is ≤ 3 − (rank of the class relations) ≤ 3 at d = 4:
+    "rank ≥ |S|" can never hold for |S| = 4. So the conjecture **"exactly protected, pairwise-passing mobile labels
+    have independent abelianised contents"** would by itself give |S| ≤ 3 at d = 4 (the T1 ceiling) for every
+    product-basis fragmentation. It is true for trace monoids (commuting traces have commuting disjoint alphabets or a
+    common root — Duboc, recalled), and 6/6 letter-changing hits obey it empirically. It deserves a proof attempt (or a
+    targeted search for a counterexample: labels with equal content distinguished only by order), not just a search.
   - **Bookkeeping bug** in `construction/monoid_search4.py`: the `out` buffer is not reset between structures, so
     `hitS` entries beyond the hit's |S| are stale from earlier structures (the label 125 = '1331' appears in all three
     A6m6 hits). `verify_hits4.py` tests 4-subsets so the verdicts are unaffected, but reported label sets must be
