@@ -2,6 +2,15 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-11 — d = 4 nearest-neighbour starting points: nothing above c = 3
+
+A literature survey and ED/DMRG scans of symmetric d = 4 NN families (spin-3/2 SU(2), spin–orbital SU(2)×SU(2), Z4
+clock/Ashkin–Teller, XXZ ladders, anisotropic SU(4), Jordan–Wigner free fermions) found no c > 3 and no c rising with a
+parameter. Free fermions with 4 Majoranas per site have c ≤ 2. The only ring reading above 3 (c_half = 3.25 at a
+spin-3/2 edge point) is an adversarially confirmed finite-size precursor of a high-spin level crossing. The Sp(4)
+integrable spin-3/2 point reads c ≈ 3, not 2, and the zero-parameter chain 4(S·S)(T·T) is a clean c = 3 point.
+[Summary](contrib/d4_starting_points_search_20261211/README.md)
+
 ## 2026-12-11 — Order-4 loophole for mobile qubit labels: closed for uniform nearest-neighbour jets
 
 The one route left open by the mobile-labels study, detunings that enlarge the order-4 constraint space, does not
