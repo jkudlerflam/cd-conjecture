@@ -5,7 +5,7 @@ says so.** Nothing has had human review.
 
 Context. Real (reciprocal) members of the d = 8 family run to strong coupling at every t > 0 through an exactly
 resonant Cooper channel ([d8_fragility rg](../d8_fragility_20261211/rg/README.md)). Chiral members (χ ≠ 0,
-[d8_arbitrary_chirality](../d8_arbitrary_chirality_20261207/README.md)) have no exact non-forward resonance; for the
+[d8_arbitrary_chirality](../d8_arbitrary_chirality_20261207/README.md)) on the theorem's slopes have no exact non-forward resonance. Exceptional slopes with an exact resonance exist, e.g. β\* ≈ 1.4422 at n = 3 (corrected after adversary, see [adversary/ATTACK.md](adversary/ATTACK.md)); for the
 n = 2 COEFFICIENT member the one-loop flow with the induced vertex gives t_c ≈ 1.1e-4
 ([d8_lemmaE chiral_numerics](../d8_lemmaE_20261211/chiral_numerics/README.md)), and the Lemma E thread is building
 the rigorous RG. This folder is an independent check, coordinated with that thread; it takes their inputs, not their
