@@ -1,0 +1,15 @@
+{
+ "member": "chiral11",
+ "fermi_orbital": 10,
+ "Lambda": 0.01588216001606879,
+ "l_last_switch": 4.95,
+ "results": [
+  {
+   "direction": "random #2",
+   "C": 1.2755512243220748e+39,
+   "exact_nonforward": 0,
+   "lam_c": 0.49295599348462316,
+   "l_last": 4.95
+  }
+ ]
+}

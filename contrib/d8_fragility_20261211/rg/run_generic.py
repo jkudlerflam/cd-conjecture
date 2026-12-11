@@ -31,7 +31,9 @@ sw = fs.switch[fs.switch > 0]
 l_last = float(sw.max()) if len(sw) else 0.0
 exact = np.any((fs.mis == 0) & (np.abs(np.einsum('abcd->abcd', np.ones((fs.P,) * 4))) > 0))
 out = dict(member=fd["name"], fermi_orbital=f, Lambda=fs.Lambda, l_last_switch=l_last, results=[])
-for name, terms in dirs:
+sel = [int(x) for x in sys.argv[3].split(",")] if len(sys.argv) > 3 else range(len(dirs))
+tag = "" if len(sys.argv) <= 3 else "_" + sys.argv[3].replace(",", "_")
+for name, terms in [dirs[i] for i in sel]:
     G = fs.gamma_from_twobody(terms)
     G = np.where(fs.mis < fs.Lambda, G, 0.0)
     C = float(np.abs(fs.dimless(G)).max())
@@ -52,4 +54,4 @@ for name, terms in dirs:
         rec.update(lam_c=lc, l_last=l_last)
     out["results"].append(rec)
     print(json.dumps(rec), flush=True)
-json.dump(out, open(path.replace("fermi_", "generic_"), "w"), indent=1, default=float)
+json.dump(out, open(path.replace("fermi_", "generic_").replace(".json", tag + ".json"), "w"), indent=1, default=float)

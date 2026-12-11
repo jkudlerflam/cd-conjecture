@@ -51,7 +51,10 @@ which is uncontrolled beyond weak coupling.
    generic short-range density–density interactions (V₁ n_{x,f}n_{x+1,f} of both signs, plus 6 random orbital-resolved
    intra-cell and nearest-cell sets of both signs). **Every direction runs away.** For n = 6, s* = 0.643 or 0.874 (12
    exact non-forward resonances). For n = 10, s* = 0.480 or 1.195 (30 exact resonances, plus 96 exactly resonant sextic
-   terms). The dominant channel is Cooper. The proxies (`PREDICTIONS.md`) agree: both signs of V run away for every
+   terms). The dominant channel is Cooper. For n = 6 the channel is the pockets ±1.257 ↔ ±1.884 for both signs; for
+   n = 10 it is the pockets ±1.374 ↔ ±1.768 for both signs. For n = 3 with generic interactions it is the pockets
+   ±0.389 ↔ ±2.753 when V₁ > 0 (s* = 1.63), the same channel as the actual vertex, and ±0.389 ↔ ±π/2 when V₁ < 0
+   (s* = 2.14). The gap scale is Δ ~ v_F Λ exp(−s*/(C t²)). The proxies (`PREDICTIONS.md`) agree: both signs of V run away for every
    real Fermi set.
 5. **Chiral (non-reciprocal) members survive below an explicit coupling [heuristic RG].**
    * *n = 2 COEFFICIENT member (actual vertex):* there is no exact non-forward resonance. The pair tunnelling has
@@ -59,8 +62,9 @@ which is uncontrolled beyond weak coupling.
      **t < 1.12e-3**. If χ → 0 (the resonance made exact), the same vertex runs away at s* = 0.51. The stricter limits
      from Hartree–Fock and margins (t ≲ 2e-4, d8_rg_matching) still apply.
    * *n = 11 nine-mode member (generic interaction):* every non-forward quartic has mismatch ≥ 1.15e-4 and switches
-     off by ℓ = 4.95 (Λ = 0.016). The critical dimensionless coupling is λ_c ≈ 0.30 (`generic_chiral11.json`). With
-     V₁ = t²Γ (Γ in |T00| units), C = 7.4e39 Γ, so **t_c ≈ 6e-21/√Γ**. [heuristic extrapolation] The actual vertices
+     off by ℓ = 4.95 (Λ = 0.016). The critical dimensionless coupling is λ_c ≈ 0.30 for V₁ > 0, 0.50 for V₁ < 0 and
+     0.49 for a random orbital-resolved set (`generic_chiral11*.log/json`). With V₁ = t²Γ (Γ in |T00| units),
+     C = 7.4e39 Γ, so **t_c ≈ (6–8)e-21/√Γ**. [heuristic extrapolation] The actual vertices
      have Γ ≈ 54, 0.7 and 7e-3 at n = 2, 3, 4, falling by about 10² per step in n. That gives Γ(11) ~ 1e-16 and
      t_c ~ 1e-12. This must be replaced once vertices/ supplies n = 11. The sextic near-resonances (smallest
      mismatch 1.4e-5) have free dimension 3 and are irrelevant at weak coupling.
