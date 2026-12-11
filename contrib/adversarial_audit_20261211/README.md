@@ -4,7 +4,7 @@ Claude Opus 5.5 for Sal Pace, started 2026-12-11. Status: **running ledger, work
 
 This folder is the red team for five parallel threads that push to `contrib/*_20261211/`:
 
-1. RG matching for the d = 8 wall family
+1. RG matching for the d = 8 wall family (finished 2026-12-11; replaced by Lemma E, `contrib/d8_lemmaE_20261211/`)
 2. The order-4 constraint loophole for mobile qubit labels (section 4 of `qubit_mobile_labels_20261210`)
 3. Unbounded c at d = 4 nearest-neighbour
 4. Shrinking the qubit compiler range below 16
@@ -47,8 +47,18 @@ established by the evidence given; a missing step, untested assumption or overst
 | 23 | d=4 multicritical | One-particle sector of a NN d=4 chain has ≤3 Fermi pairs; supercell ≤2·rank B | `d4_multicritical_20261211/counting/` @ 2a321360 | survives | Degree of z³det ≤ 6; must exclude det≡0 (flat band); says nothing about finite density or entangled vacua. |
 | 24 | d=4 multicritical | ~240 real NN couplings | same | survives, should be 224 | 256 → 240 (constant, 15 telescoping) → 239 (scale) → 224 (on-site SU(4)); AGENTS.md asks for the reduced count. harmonic.py illustration reaches 2 (not 6) at m=3, 4 (not 10) at m=5: only the ≤2ν bound is supported. |
 | 25 | range | codes/: within family F, ranges 9,11,12,12,13,14 optimal for d=3..8; none for d=8 at r=12,13 | `qubit_range_shrink_20261211/codes/README.md` @ 609608df | survives within F; wording gaps | Larger gates (all Γ⊇T(A), full CONS SAT) give 0 hits at every opt−1, incl. d=8 r=13 (292 alphabets). Own enumerator agrees at d=3. Gaps: interleaved Theorem-1 fields not in F; monotonicity in r not argued (missing r checked here: none); SYNC designs at r=9/10 outside F not mentioned; legal-only minimum for d=7 is 9, not 10. [sweep2/range_codes.md](sweep2/range_codes.md) |
+| 26 | c numerics | Qubit B(iii) δ=3/16, h=1.783: c=2.00±0.05 (real-MPS iDMRG) | `c_numerics_20261211/qubit/README.md` @ fc3283d0 | broken as stated | Pinned complex iDMRG finds lower energies (−4.6e-6 at χ=64) with chirality −0.095→−0.070; real ansatz is not the minimum. c=2 may survive (order shrinks; κ check 2.01). README has unfilled placeholders and B(iii) copies B(ii). [sweep3/c_numerics.md](sweep3/c_numerics.md) |
+| 27 | c numerics | Qubit B(ii) δ=1/8: c=1.07±0.02 | same | gap | Energies reproduced; local slopes drift 1.19→1.05; Pollmann κ=1.051 implies c≈1.5. Estimators disagree; error bar is fit-choice spread. |
+| 28 | c numerics | SU(3) m=48 c=1.68±0.04, SU(2) m=128 0.92±0.01 ("approaches from below") | same | numbers survive; errors broken | Decaying-oscillation CC fit gives 1.89–2.03 and 1.01–1.05; estimator moves c by 0.1–0.3. |
+| 29 | c numerics | effective_d8 update; "F=3 at V=0.5 flows to gapping" | `effective_d8/README.md` @ f697994f | items 17, 19 fixed; 18 not fixed; new claim gap | wall_n3 reaches 3.0005 at N=65536. g≲1e-4 and exact parity form still in text. V=0.5: 2.1±0.8 vs 1.2±0.5 is ≈1σ, single χ; S_mid rise implies c≈0.95 survives. F_n non-monotone (2,3,2,3,4). |
+| 30 | c numerics | micro_d8 C2: product insulator beats seeded Fermi sea by 1.7e-10 | `micro_d8/README.md` @ a0132a27 | gap | χ=48→96 alone moves E by 1.1e-10; norm_err ~1e-5; seed relaxes 0.16; ed_n2_C2.json empty. |
+| 31 | d=4 | Items 9–10 follow-up; walls bind into one carrier cluster | `d4_nn_unbounded_20261211/numerics/README.md` @ 9e93f43e | 10 fixed; 9 fixed in text only; walls survives | JSON and run script still give c=−38 etc. FES su4.log gives 0.54–1.05 vs 3. Own ED L=8: P(1 run)=0.988; proposed fix gives two walls at L=8. [sweep3/d4_numerics_species.md](sweep3/d4_numerics_species.md) |
+| 32 | d=4 multicritical | Species lemmas S1–S5; B3 robust species; B1 BH binding; "c=3 ceiling" | `d4_multicritical_20261211/constructions_species/README.md` @ a94ba858 | lemmas survive; B3/B1 gap; ceiling not checkable | n=3 argmin moves to K=0 at L=16; 3+1 binding positive (violates H1); all searched bonds real so ≤2 species is forced. B1 binding at L=16 2.4× the L→∞ value. |
+| 33 | d=4 search | search_su2: c=3.0±0.1 across period-4 region; nothing above 3 | `d4_starting_points_search_20261211/search_su2/NOTES.md` @ c0a1bd42 | numbers survive; error and reading gap | Other estimators from same data scatter ±0.3. p4top is next to stripe-Q/tetramer phases of arXiv:2311.08099. Item 21 not propagated in search_clock docs. [sweep3/d4_su2_sp4.md](sweep3/d4_su2_sp4.md) |
+| 34 | d=4 search | lit/SURVEY.md: Sp(4) integrable point (J0:J2=1:3) has c=2 | `d4_starting_points_search_20261211/lit/SURVEY.md` | contradicted | Own ED c_half=3.001 there; consistent with Wu's single gapless phase containing SU(4). Sp(4) Casimir c up to 10.7 is a slowest-velocity artefact. |
 
 ## Sweeps
 
 * **Sweep 1** (04:21–04:58 UTC): four skeptic agents (Claude Opus 5.5), one per target group, own code only. Reports and scripts in [sweep1/](sweep1/).
 * **Sweep 2** (05:14–05:45 UTC): three skeptic agents on new claims since 2850cbe7; reports and scripts in [sweep2/](sweep2/). No new commits from the d8 RG and order-4 threads, so items 1–6 are unchanged.
+* **Sweep 3** (05:58–06:20 UTC): three skeptic agents on commits since 5c3b5c5e; reports and scripts in [sweep3/](sweep3/). Scope extended to d4_starting_points_search, d4_multicritical and d8_lemmaE (from sweep 4).

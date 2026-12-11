@@ -1,0 +1,12 @@
+/usr/local/lib/python3.13/site-packages/tenpy/networks/mps.py:1629: UserWarning: unit_cell_width is a new argument for MPS and similar classes. It is optional for now, but will become mandatory in a future release. The default value (unit_cell_width=len(sites)) is correct, iff the lattice is a Chain. For other lattices, it is incorrect. It is used for dipolar charges and correlation_function2.
+  super().__init__(sites, bc, unit_cell_width)
+final DMRG state not in canonical form up to norm_tol=1.00e-05: norm_err=1.06e-04
+final DMRG state not in canonical form up to norm_tol_final=1.00e-10: norm_err=9.74e-06, calling psi.canonical_form()
+/tmp/audit/sweep3/a/ft.py:35: DeprecationWarning: The method `correlation_length` is deprecated. Use `correlation_length2` instead. Note the different units of the output for higher-dimensional lattices!
+  xe=float(psi.correlation_length(charge_sector=[0])); xo=float(psi.correlation_length(charge_sector=[1]))
+{"chi": 32, "E": -1.015586155008009, "S": [1.4073311824774746, 1.4073475654449128, 1.4072554251756313, 1.4072707861752973], "k": -0.16277735226397616, "xi_e": 25.318602984465446, "xi_o": 106.05284149736471}
+final DMRG state not in canonical form up to norm_tol=1.00e-05: norm_err=4.82e-05
+final DMRG state not in canonical form up to norm_tol_final=1.00e-10: norm_err=9.16e-06, calling psi.canonical_form()
+/tmp/audit/sweep3/a/ft.py:35: DeprecationWarning: The method `correlation_length` is deprecated. Use `correlation_length2` instead. Note the different units of the output for higher-dimensional lattices!
+  xe=float(psi.correlation_length(charge_sector=[0])); xo=float(psi.correlation_length(charge_sector=[1]))
+{"chi": 64, "E": -1.0156036295537092, "S": [1.558148609312644, 1.5581511928902847, 1.5581229400533756, 1.5581276791820553], "k": -0.156243914280012, "xi_e": 49.45301675733717, "xi_o": 210.32601723314022}
