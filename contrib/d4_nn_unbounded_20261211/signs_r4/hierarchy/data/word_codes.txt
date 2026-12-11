@@ -1,0 +1,3 @@
+r=2 s=6 mode=exact: size 4: ['aaaaaa', 'aaaaab', 'aabbbb', 'bbbbbb']
+r=3 s=4 mode=greedy: size 6: ['aaaa', 'abaa', 'acca', 'accc', 'bbab', 'bcba']
+r=2 s=7 mode=greedy: size 4: ['aaaaaaa', 'aaaaaab', 'babbbbb', 'bbaabab']

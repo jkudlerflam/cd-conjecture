@@ -2,7 +2,7 @@
 content.  N odd => fermionic and bosonic rings coincide (boundary hop sign (-1)^(N-1) = +1; exchange signless).
 Outputs: E0, the low levels with momenta, ring chord entanglement fit, Casimir-type quantities.
 usage: python ed_tJ.py n L N1,N2[,N3] J [J ...]"""
-import sys, json, time
+import os, sys, json, time
 from common import *
 import itertools
 import scipy.sparse as sp, scipy.sparse.linalg as sla
@@ -95,7 +95,7 @@ if __name__ == '__main__':
     for J in [float(x) for x in sys.argv[4:]]:
         t0 = time.time()
         H, codes, D, Tidx = hamiltonian(L, counts, J)
-        nev = 12
+        nev = int(os.environ.get("NEV", 12))
         w, V = sla.eigsh(H, k=nev, which='SA', tol=1e-11)
         o = np.argsort(w); w = w[o]; V = V[:, o]
         # momenta: <v|T|v> for (near-)nondegenerate levels; report modulus/phase
