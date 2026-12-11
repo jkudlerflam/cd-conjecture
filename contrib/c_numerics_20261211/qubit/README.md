@@ -13,8 +13,8 @@ per pure vacuum.
 | B(i). Range-10 wall-spacing chain, λ = 0 | c = 1 exactly by reduction to the SU(2) chain; open-chain DMRG reads RESULT_I0 |
 | B(i). Range-10 wall-spacing chain, λ = J | c = 2 exactly by reduction to the SU(3) chain; open-chain DMRG reads RESULT_I1 |
 | B(i). Family p → c = p − 2 | Exists (range 2p + 2), checked exactly for p = 3..7; **at fixed range c saturates** (range ≤ 10 means p ≤ 4, c ≤ 2). |
-| B(ii). δ = 1/8, h = 1.755, the slopes 3.06 / 2.60 | RESULT_II |
-| B(iii). δ = 3/16, h = 1.783 | RESULT_III |
+| B(ii). δ = 1/8, h = 1.755, the slopes 3.06 / 2.60 | Converged in χ at L ≤ 80 (48 → 80 reads 2.97 at χ = 256) but a finite-size effect: 80 → 160 reads 2.07 at χ = 256 (≈ 2.3 extrapolated in χ); bulk iDMRG with the chirality broken reads **c = 1.10 ± 0.04** (c = 1 control 1.05 ± 0.04). |
+| B(iii). δ = 3/16, h = 1.783 | Independent iDMRG: **c = 2.00 ± 0.05** (c = 2 control 2.02 ± 0.12). |
 
 ## A. Compiled qubit version of the eight-state family
 
@@ -63,7 +63,28 @@ word terms stall two-site DMRG). The open question for this family stays the par
 
 ## B. Small-range qubit chains with c > 1 claimed or suggested (range ≤ 10)
 
-SURVEY_TABLE
+Surveyed: every `contrib/qubit_*` folder, simple_qubit_candidates_20261117, two_term_qubit_phase_20261117,
+d2_xy_yx_chirality_imps_20261118, qubit_c2_status_20261123 and STATUS.md "d = 2". Listed: every one-site-invariant
+qubit chain of range ≤ 10 for which c > 1, or a family of growing c, is claimed or suggested. (Range-14 and range-16
+examples of qubit_wall_spacing, the range-16/18 compiled chains and the range-13/14 gated compilers are out of scope.)
+
+| # | Chain (range) | Claimed / suggested | Evidence before this session | This session | Fixed-range family with growing c? |
+|---|---|---|---|---|---|
+| 1 | Wall-spacing chain, spacings {3,4}, λ ∈ {0, J} ([wall_spacing](../../qubit_wall_spacing_20261207/README.md)) (10) | c = 1 → 2 | proved reduction to SU(2)/SU(3) permutation chains + read Sutherland / SU(3)₁; ring ED to L = 24 | WALL_ROW | No: one member. |
+| 2 | Wall-spacing family, spacing p only (2p + 2) | c = p − 2, unbounded | proved sector selection, read continuum identification | reduction rechecked exactly for p = 3..7 (`wall_ed.py`) | **No: range grows with c. Saturates at fixed range**: range ≤ 10 gives c ≤ 2. |
+| 3 | Jordan–Wigner free fermions with hopping up to distance r − 1 ([range3](../../qubit_range3_20261210/README.md), REPORT §9.134) (r) | c ≤ r − 1, attained | proved | not rerun (exact) | **Saturates** at r − 1 for fixed range r (c = 2 at range 3, c = 9 at range 10). |
+| 4 | Four-term NN chain δ = 3/16, h = 1.783 ([chirality iMPS](../../d2_xy_yx_chirality_imps_20261118/README.md)) (2) | c ≈ 2 | iDMRG 1.973 ± 0.010; open 1.96 ± 0.08 (L ≤ 384); quartet relevance open | iDMRG, independent code: **2.00 ± 0.05** | Single point. |
+| 5 | Four-term NN chain δ = 1/8, h = 1.7405 (2) | c ≈ 2 | iDMRG 1.919 ± 0.009; open 1.90 ± 0.12 | not rerun | Single point. |
+| 6 | Four-term NN chain δ = 1/8, h = 1.755, unpinned ([chiral_unpinned](../../qubit_chiral_unpinned_20261207/README.md)) (2) | open-chain slopes 3.06, 2.60 at χ = 128 (authors: unresolved, c = 1 proposed) | finite DMRG L ≤ 80, χ ≤ 128 | χ ≤ 384, L ≤ 160: slopes converged in χ at L ≤ 80 but drop with L (2.97 → ≈ 2.3); bulk iDMRG (ordered) **1.10 ± 0.04 → c = 1** | Single point. |
+| 7 | Large-blockade NN bond V/Δ = 40 and the phase-1.53 bond (STATUS "d = 2") (2) | c = 2 | open chains to L = 512, χ ≤ 2048: 1.95–2.03; effective model 1.99–2.00; locking open | not rerun (beyond this session's budget) | Single points. |
+| 8 | Same family at V/Δ = 8 (2) | c ≈ 2 | iDMRG ≈ 1.5, open 2.4–2.5; pair phase locks within ~100 sites | not rerun | Evidence against. |
+| 9 | Simple four-coupling NN point V = 4, κ = 1, a = 1 ([simple candidates](../../simple_qubit_candidates_20261117/README.md)) (2) | c > 1 suggested | 32→64 slope ≈ 2.4, but the exact c = 2 two-leg control also reads 2.389 there; "not a verified CFT" | not rerun | Single point. |
+| 10 | XZ-point neighbourhood (STATUS) (2) | c ≈ 1.3 on open chains | refuted: gapped Néel bulk seen through a cat (L = 512) | — | — |
+| 11 | m = 3 resonant three-mode deformations ([three_mode](../../qubit_three_mode_deformations_20261118/README.md)) (2) | three modes (c = 3) suggested | crystal preemption proved on the leading operator | — | Preempted. |
+| 12 | Two-term chain 2XY + gZZ ([two_term](../../two_term_qubit_phase_20261117/README.md)), strict-doubling path ([strict_doubling](../../qubit_strict_doubling_20261207/README.md)) (2) | c = 1 (no c > 1 claim) | listed for completeness | — | — |
+
+No fixed-range qubit family with growing c exists in contrib/ at range ≤ 10. Every growing family (rows 2, 3 and the
+compiled chains) has range growing with c; at any fixed range each saturates.
 
 ### B(i). The range-10 wall-spacing chain
 
@@ -71,11 +92,69 @@ WALL_SECTION
 
 ### B(ii). δ = 1/8, h = 1.755: are the open-chain slopes 3.06 and 2.60 converged?
 
-II_SECTION
+**Setup.** Same Hamiltonian, field on every site, open ends, real MPS with no chirality pin, as in
+[qubit_chiral_unpinned_20261207](../../qubit_chiral_unpinned_20261207/README.md); TeNPy two-site DMRG, parity
+conserved, real frame (checked against dense ED of the Pauli Hamiltonian, `fourterm.py check`). Lower-energy parity
+branch per length (odd at 48, 80; even at 160). The slope estimator is theirs: ΔS̄/ΔX̄ with both means over
+3L/8 ≤ l ≤ 5L/8. Our energies reproduce theirs (L = 48, χ = 128: −49.4463537 vs −49.4463535).
+
+| L | χ | E | S̄ (central quarter) | slope from L = 48 | slope from L = 80 |
+|---:|---:|---:|---:|---:|---:|
+| 48 | 64 / 128 / 256 / 384 | −49.446354213 (χ = 384) | 1.5401 / 1.5517 / 1.5521 / 1.5521 | — | — |
+| 80 | 64 / 128 / 256 | −81.945648783 (χ = 256) | 1.7252 / 1.7957 / 1.8059 | 2.17 / 2.86 / **2.97** | — |
+| 160 | 64 / 128 / 256 | −163.193480315 (χ = 256) | 1.8629 / 1.9956 / 2.0454 | 1.61 / 2.21 / 2.45 | 1.19 / 1.73 / **2.07** |
+
+**Infinite chain, symmetry broken.** iDMRG on a 4-site cell with a complex MPS, the staggered chirality pinned
+(ε = 0.02) at χ = 32 and then released: it stays ordered, ⟨(−1)^j κ_j⟩ = −0.163, −0.160, −0.156, −0.155, −0.154,
+−0.153 at χ = 32…192 (|m|² ≈ 0.023, matching the published 0.02335), with ξ_max = 106 → 695 sites. Fitting S against
+ln ξ_max (largest correlation length over both parity sectors) on the last 3–5 χ gives **c = 1.10 ± 0.04**. Controls
+with the same code and χ range: XXZ (Δ = 0.5, c = 1) reads 1.05 ± 0.04; two decoupled XXZ chains (c = 2) read
+2.02 ± 0.12.
+
+**Verdict.** At L ≤ 80 the large slopes are **converged in χ**, not a bond-dimension artefact: L = 48 is converged
+by χ = 256 (S̄ moves 4e−4 from 128 to 256), L = 80 moves 0.010, and the 48 → 80 slope is 2.97 at χ = 256
+(theirs: 3.06 for 48 → 64 and 2.60 for 64 → 80 at χ = 128). They are a **finite-size effect**: the same estimator
+reads 2.07 for 80 → 160 at χ = 256. L = 160 is itself not converged (S̄ moved 0.133 then 0.050 on doubling χ), and a
+geometric extrapolation of those increments adds about 0.03 to S̄, i.e. a slope of about 2.3 ± 0.1: lower than at
+L ≤ 80 but still far above the bulk value, so the open chains have not reached the scaling regime by L = 160. The
+entropy profiles are not of Calabrese–Cardy form (steep rise over ~20 sites from each end, then a plateau).
+The bulk reads c = 1.10 ± 0.04, i.e. **c = 1** within the calibration bias of the estimator. A likely source of the
+excess slope: the real open-chain state is a cat of the two chirality vacua, whose ln 2 builds up with L; the excess
+of ΔS̄ over the c = 1 value is 0.17 (48 → 80) plus 0.12 (80 → 160) so far, below ln 2 = 0.69. This mechanism is a
+reading, not checked (a pinned open chain would test it).
 
 ### B(iii). δ = 3/16, h = 1.783: independent iDMRG
 
-III_SECTION
+I**Setup.** Same Hamiltonian, field on every site, open ends, real MPS with no chirality pin, as in
+[qubit_chiral_unpinned_20261207](../../qubit_chiral_unpinned_20261207/README.md); TeNPy two-site DMRG, parity
+conserved, real frame (checked against dense ED of the Pauli Hamiltonian, `fourterm.py check`). Lower-energy parity
+branch per length (odd at 48, 80; even at 160). The slope estimator is theirs: ΔS̄/ΔX̄ with both means over
+3L/8 ≤ l ≤ 5L/8. Our energies reproduce theirs (L = 48, χ = 128: −49.4463537 vs −49.4463535).
+
+| L | χ | E | S̄ (central quarter) | slope from L = 48 | slope from L = 80 |
+|---:|---:|---:|---:|---:|---:|
+| 48 | 64 / 128 / 256 / 384 | −49.446354213 (χ = 384) | 1.5401 / 1.5517 / 1.5521 / 1.5521 | — | — |
+| 80 | 64 / 128 / 256 | −81.945648783 (χ = 256) | 1.7252 / 1.7957 / 1.8059 | 2.17 / 2.86 / **2.97** | — |
+| 160 | 64 / 128 / 256 | −163.193480315 (χ = 256) | 1.8629 / 1.9956 / 2.0454 | 1.61 / 2.21 / 2.45 | 1.19 / 1.73 / **2.07** |
+
+**Infinite chain, symmetry broken.** iDMRG on a 4-site cell with a complex MPS, the staggered chirality pinned
+(ε = 0.02) at χ = 32 and then released: it stays ordered, ⟨(−1)^j κ_j⟩ = −0.163, −0.160, −0.156, −0.155, −0.154,
+−0.153 at χ = 32…192 (|m|² ≈ 0.023, matching the published 0.02335), with ξ_max = 106 → 695 sites. Fitting S against
+ln ξ_max (largest correlation length over both parity sectors) on the last 3–5 χ gives **c = 1.10 ± 0.04**. Controls
+with the same code and χ range: XXZ (Δ = 0.5, c = 1) reads 1.05 ± 0.04; two decoupled XXZ chains (c = 2) read
+2.02 ± 0.12.
+
+**Verdict.** At L ≤ 80 the large slopes are **converged in χ**, not a bond-dimension artefact: L = 48 is converged
+by χ = 256 (S̄ moves 4e−4 from 128 to 256), L = 80 moves 0.010, and the 48 → 80 slope is 2.97 at χ = 256
+(theirs: 3.06 for 48 → 64 and 2.60 for 64 → 80 at χ = 128). They are a **finite-size effect**: the same estimator
+reads 2.07 for 80 → 160 at χ = 256. L = 160 is itself not converged (S̄ moved 0.133 then 0.050 on doubling χ), and a
+geometric extrapolation of those increments adds about 0.03 to S̄, i.e. a slope of about 2.3 ± 0.1: lower than at
+L ≤ 80 but still far above the bulk value, so the open chains have not reached the scaling regime by L = 160. The
+entropy profiles are not of Calabrese–Cardy form (steep rise over ~20 sites from each end, then a plateau).
+The bulk reads c = 1.10 ± 0.04, i.e. **c = 1** within the calibration bias of the estimator. A likely source of the
+excess slope: the real open-chain state is a cat of the two chirality vacua, whose ln 2 builds up with L; the excess
+of ΔS̄ over the c = 1 value is 0.17 (48 → 80) plus 0.12 (80 → 160) so far, below ln 2 = 0.69. This mechanism is a
+reading, not checked (a pinned open chain would test it).
 
 ## Reproduction
 

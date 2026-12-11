@@ -119,7 +119,7 @@ if __name__ == '__main__':
         Sbar = float(S[sel].mean()); Xbar = float(chordX(l[sel], L).mean())
         fit = open_fits(S, L, 4)   # cuts l=1..L-1 of L sites, Le = L+1
         rec = dict(delta=dl, h=h, L=L, chi=chi, parity=par, E=E, Sbar=Sbar, Xbar=Xbar, c_profile=fit['c'], c_profile_err=fit['err'])
-        for L0 in (L - 16, L // 2, L - 80):
+        for L0 in sorted({k[2] for k in F if k[2] < L}):
             if (dl, h, L0, chi) in F:
                 S0 = F[(dl, h, L0, chi)][0]; l0 = np.arange(1, L0); s0 = (l0 >= 3 * L0 / 8) & (l0 <= 5 * L0 / 8)
                 rec['slope_from_L%d' % L0] = float((Sbar - S0[s0].mean()) / (Xbar - chordX(l0[s0], L0).mean()))
