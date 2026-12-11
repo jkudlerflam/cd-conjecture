@@ -29,7 +29,11 @@ Model M3 ("two channels", n = 2): cell states (n_a, n_b) in {00,10,01,11}
   (index n_a + 2 n_b) plus D.  Code = two-orbital spinless fermions with
   JW-correct signs, hoppings tau_a, tau_b, on-site U n_a n_b and inter-cell
   V (n_a+n_b)(n_a+n_b)'.  O: pair source eps (|DD><00,00| + h.c.) and
-  eps1 (|D><00| + h.c.).
+  eps1 (|D><00| + h.c.).  jw=False (default used in the runs): the two
+  channels are mutually bosonic (spin ladder), so N_a and N_b each carry their
+  own twist (-1)^(N_a-1) and closed shells exist at N_a = N_b = J/2 for every
+  even J; the charge label is Q = N_a + 100 N_b (both conserved).  jw=True
+  gives mutually fermionic channels (one common twist).
 
 Provenance: toy_numerics workstream, Claude Opus 5.5 subagent, 2026-12-11.
 """
@@ -84,7 +88,7 @@ def model_M2(tau=1.0, V=0.0, lam=10.0, eps=0.5, gam=0.5, mu=0.0, sigA=-1.0, sigB
                 terms=[(2, h)], edef=edef, unit_charge=2)
 
 
-def model_M3(taua=1.0, taub=1.0, U=0.0, V=0.0, lam=10.0, eps=0.5, eps1=0.0, mu=0.0):
+def model_M3(taua=1.0, taub=1.0, U=0.0, V=0.0, lam=10.0, eps=0.5, eps1=0.0, mu=0.0, jw=False):
     d = 5
     h = np.zeros((25, 25))
     I = lambda a, b: _b2(5, a, b)
@@ -94,13 +98,13 @@ def model_M3(taua=1.0, taub=1.0, U=0.0, V=0.0, lam=10.0, eps=0.5, eps1=0.0, mu=0
         for c2 in range(4):
             # a-hop from cell 1 to cell 2: c^dag_{a,2} c_{a,1}; passes b_1
             if na(c1) == 1 and na(c2) == 0:
-                s = (-1) ** nb(c1)
+                s = (-1) ** nb(c1) if jw else 1
                 n1, n2 = c1 - 1, c2 + 1
                 h[I(n1, n2), I(c1, c2)] += -taua * s
                 h[I(c1, c2), I(n1, n2)] += -taua * s
             # b-hop from cell 1 to cell 2: passes a_2
             if nb(c1) == 1 and nb(c2) == 0:
-                s = (-1) ** na(c2)
+                s = (-1) ** na(c2) if jw else 1
                 n1, n2 = c1 - 2, c2 + 2
                 h[I(n1, n2), I(c1, c2)] += -taub * s
                 h[I(c1, c2), I(n1, n2)] += -taub * s
@@ -113,7 +117,7 @@ def model_M3(taua=1.0, taub=1.0, U=0.0, V=0.0, lam=10.0, eps=0.5, eps1=0.0, mu=0
     h1[3, 3] = U
     h1[4, 0] = h1[0, 4] = eps1
     edef = np.array([0, 0, 0, 0, lam], float)
-    return dict(name='M3', d=d, q=[0, 1, 1, 2, 0], code=np.array([1, 1, 1, 1, 0], bool),
+    return dict(name='M3', d=d, q=[0, 1, 100, 101, 0], code=np.array([1, 1, 1, 1, 0], bool),
                 terms=[(2, h), (1, h1)], edef=edef, unit_charge=1)
 
 

@@ -164,3 +164,19 @@ def spectrum_sectors(J, d, q, Q, terms, kidxs, nev=4):
         sec = Sector(J, d, q, Q, kk % J)
         out[kk % J] = lowest(sec, terms, nev=nev).tolist()
     return out
+
+
+def ground_vec(sec, terms, tol=1e-11):
+    H = build_H(sec, terms)
+    w, v = eigsh(H, k=1, which='SA', tol=tol, ncv=40, maxiter=100000)
+    return w[0], v[:, 0]
+
+
+def digit_count(sec, digit):
+    """Number of sites carrying a given local state, for each representative."""
+    s = sec.reps.copy()
+    cnt = np.zeros(sec.dim, dtype=np.int64)
+    for _ in range(sec.J):
+        cnt += (s % sec.d) == digit
+        s //= sec.d
+    return cnt
