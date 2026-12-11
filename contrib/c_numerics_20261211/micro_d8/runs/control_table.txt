@@ -1,0 +1,6 @@
+theorem          n=2 a=4 D=4096 w=0.125 term=0  head gap=3.798  F=2  |H(k)|max=4.78e-35  v_min=2.69e-41  v_min/|H|=5.6e-07  sv(T)=[2.39e-35 9.30e-42]
+theorem          n=3 a=4 D=4096 w=0.125 term=0  head gap=3.783  F=3  |H(k)|max=2.84e-42  v_min=7.09e-55  v_min/|H|=2.5e-13  sv(T)=[1.42e-42 5.53e-49 2.07e-55]
+relaxed C (n=2)  n=2 a=0.75 D=2 w=0.3 term=0  head gap=0.103  F=2  |H(k)|max=9.99e-03  v_min=3.92e-05  v_min/|H|=3.9e-03  sv(T)=[5.00e-03 1.48e-05]
+relaxed C (n=3)  n=3 a=1 D=2 w=0.45 term=1  head gap=0.180  F=3  |H(k)|max=1.52e-05  v_min=2.80e-09  v_min/|H|=1.8e-04  sv(T)=[7.77e-06 1.57e-07 1.86e-09]
+a=4,D=0 (n=2)    n=2 a=4 D=0 w=0.125 term=0  head gap=2.267  F=0  |H(k)|max=2.17e-12  v_min=0.00e+00  v_min/|H|=0.0e+00  sv(T)=[1.09e-12 2.14e-19]
+a=4,D=0 (n=3)    n=3 a=4 D=0 w=0.125 term=0  head gap=2.198  F=1  |H(k)|max=5.53e-14  v_min=1.31e-25  v_min/|H|=2.4e-12  sv(T)=[2.76e-14 3.81e-21 3.82e-27]
