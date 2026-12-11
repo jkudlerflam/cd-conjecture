@@ -1,0 +1,35 @@
+[
+ {
+  "L": 4,
+  "beta": 2.0,
+  "comm_Pcode": 0.9,
+  "comm_Ptotal": 0.0,
+  "Z_spin": 255.65865862803625,
+  "Z_fermion": 255.65865862803625,
+  "rel_err": 0.0,
+  "Z_codeparity_twist": 248.5400955150384,
+  "rel_err_codeparity_twist": 0.027844013385655855
+ },
+ {
+  "L": 5,
+  "beta": 2.0,
+  "comm_Pcode": 0.9,
+  "comm_Ptotal": 0.0,
+  "Z_spin": 780.1024207150045,
+  "Z_fermion": 780.1024207150043,
+  "rel_err": 2.914664400538999e-16,
+  "Z_codeparity_twist": 754.2129349709306,
+  "rel_err_codeparity_twist": 0.03318729061287215
+ },
+ {
+  "L": 6,
+  "beta": 2.0,
+  "comm_Pcode": 0.9,
+  "comm_Ptotal": 0.0,
+  "Z_spin": 2504.786335963036,
+  "Z_fermion": 2504.7863359630355,
+  "rel_err": 1.8155135404458506e-16,
+  "Z_codeparity_twist": 2430.4566661346325,
+  "rel_err_codeparity_twist": 0.029675054020056883
+ }
+]
