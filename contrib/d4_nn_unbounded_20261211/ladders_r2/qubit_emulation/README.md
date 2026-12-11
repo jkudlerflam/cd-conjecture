@@ -1,6 +1,8 @@
+Status: FINAL
+
 # Qubit emulation of the two-leg ladders: period 2 is needed at range 3 (round 2)
 
-Status: WIP. Claude Opus 5.5 for Sal Pace, 2026-12-11. Nothing here has had human review.
+Status: FINAL (2026-12-11). Claude Opus 5.5 for Sal Pace, 2026-12-11. Nothing here has had human review.
 
 Tags: [proved] = argument given here; [numerical] = finite computation, script named; [heuristic] = not controlled.
 Every site below is one physical qubit, with no markers or vacancies. Range = number of consecutive qubits a term touches.
@@ -138,9 +140,11 @@ Vp = Vm ≈ −2.2t, X = −2t (couplings × r⁶).
   - coarse grid τ ∈ {0.3, 1, 3}, W ∈ {0, 10}, Vm ∈ [0, −12] at (L, N) = (36, 4) and (48, 3);
   - fine grid τ ∈ {0.1, 0.3, 0.6, 1}, W = 10, Vm ∈ [−1, −4] step 0.25 at (36, 4), (48, 4), (72, 3).
   A mixed sector is lowest and unbound only in narrow strips: N = 4 at τ = 0.3, Vm ∈ {−1.25, −1.5} and τ = 0.6,
-  Vm ∈ {−2.25, −2.5} (L = 36), always the two-residue 022; N = 3 at τ = 0.1, Vm = −1 and τ = 0.3, Vm = −2
-  (L = 72), always 012. The strips at N = 3 and N = 4 do not coincide (at τ = 0.3, Vm = −1.5, L = 72, N = 3 the like
-  sector 003 is lowest), and the three-residue sectors 111 / 112 are never lowest unbound. Without X, the unlike
+  Vm ∈ {−2.25, −2.5} (L = 36), shrinking to Vm = −1.5 alone at L = 48 (τ = 0.3), always the two-residue 022;
+  N = 3 at τ = 0.1, Vm = −1 and τ = 0.3, Vm = −2 (L = 72), always 012. The strips at N = 3 and N = 4 do not
+  coincide: at the N = 4 points (τ, Vm) = (0.3, −1.5) and (0.6, −2.5) the like sector 003 is lowest at N = 3 for
+  L = 36, 48 and 72. The three-residue sectors 111 / 112 are never lowest unbound. (The L = 48, N = 4 fine scan was
+  stopped by its time limit after τ = 0.3, Vm = −2.) Without X, the unlike
   attraction binds (2,2) clusters first, as the mixing team found for X = 0.
   Data: `data/r3mix_*.txt`.
 
