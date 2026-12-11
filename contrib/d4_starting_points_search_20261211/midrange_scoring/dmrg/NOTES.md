@@ -1,6 +1,19 @@
 # DMRG of the s=1 word model (qubit_midrange_labels Round 2 item 13)
 
-Status: done (time-boxed, ~1h45). Sizes reached: q=1 L ≤ 96 (N ≤ 12), q=3 L ≤ 72 (N ≤ 12).
+Status: done (time-boxed, ~1h45); audit corrections below. Sizes reached: q=1 L ≤ 96 (N ≤ 12), q=3 L ≤ 72 (N ≤ 12).
+
+
+**Corrections from the project audit (ledger item 78, contrib/adversarial_audit_20261211/sweep10/midrange_scoring_chiral_toy.md), applied 2026-12-11:**
+1. The q=1 model here conserves all four residue counts and omits the K8 route's three-body ε⁶ term (±(2/3)J, ledger 75).
+   With it, the open L=48, N=6, J=J2=0.1 ground state is no longer a single composition (weights split between
+   (2,1,2,1) and (1,2,1,2)). **The q=1 per-composition rankings and imbalance gaps below describe the phenomenological
+   J2 = J model only, not a realised range-8 chain.** q=1 with J2 = 0 is the realisable case and was not run here.
+   q=3 is realisable at range 8.
+2. On open chains, permutations of a composition differ by more than the gaps quoted (1221 is 0.0041 below the 1212
+   reference at L=48, N=6, J=0.1). Imbalance gaps quoted between single permutations carry that uncertainty.
+3. c_mid values above m (11–12) come from unconverged entanglement (E moves 1e−2 to 3e−2 between the two χ values).
+   **No c_mid in this folder is to be read as a central charge.** At equal contacts and J = 0 every residue word is
+   a graph Laplacian (z = 2, RK-type), so entanglement estimators fail here in any case.
 
 Claude Opus 5.5 (numerics agent), 2026-12-11. Tags: [numerical] = computed here; [heuristic] = interpretation.
 
