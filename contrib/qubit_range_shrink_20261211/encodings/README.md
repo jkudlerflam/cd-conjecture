@@ -137,13 +137,17 @@ Theorem 2 of PROOF.md.
 
 ## Checks
 
-* `lyndon_bound.py` → `lyndon_bound.json` (about 10 min, 1 core). It checks the transfer identity against literal
+* `lyndon_bound.py` → `lyndon_bound.json` (a few minutes with `OMP_NUM_THREADS=1`; the restart count in the
+  script is now 20 at $\ell=4$, which takes about 5 min). It checks the transfer identity against literal
   rings ($\ell=3,4$, $N\le4$; error $10^{-16}$) and the momentum-sector dimensions for $\ell\le8$; all seven
   existing designs have nilpotent transfer maps. It then minimises $\sum_i\mathrm{Tr}(E_i^n)^{1/n}$ over random codes
   (L-BFGS, restarts): $\ell=3$: $d=2$ reaches $10^{-4}$, while $d=3$ (> Lyn) stays at 0.32 (spectral radius 0.165).
   $\ell=4$ (20 restarts): $d=3$ reaches 0.005 and is still decreasing; the classical thermometer code is an exact
-  zero. $d=4$ (> Lyn) stalls at 0.059, with spectral radius 0.069. RESULT_L5 The optimiser converges slowly near
-  nilpotent points, so these numbers illustrate the theorem; they do not quantify a gap.
+  zero. $d=4$ (> Lyn) stalls at 0.059, with spectral radius 0.069. At $\ell=5$ the optimiser fails even at
+  $d=6$, where a classical exact zero exists (it stalls at 0.14, 3 restarts, 13 min), so I aborted the $d=7$ run. These
+  optimisations illustrate the theorem at $\ell\le4$ only; they do not quantify a gap. The 20-restart and partial
+  $\ell=5$ output is in `lyndon_bound_20restarts_l5partial.log`. `lyndon_bound.json` is a shorter run with 4
+  restarts at $\ell=4$ ($d=3$: 0.020, $d=4$: 0.111).
   These are sanity checks at small $d$ (3, 4); the theorem itself is proved.
 * `qmatch_check.py` → `qmatch_check.json` computes, independently of the proof, the space of **all** operators on each
   window commuting with $P_A\otimes P_B$, their logical actions, and the least $r$ at which these span
