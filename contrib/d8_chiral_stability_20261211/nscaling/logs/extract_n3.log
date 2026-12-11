@@ -1,0 +1,93 @@
+chiralrail_n3: n=3 words/cell=320 distinct blocks=16
+  g2 vectors: |x|=12800 |y|=4832 |z|=25400  0.8s
+  g0,g1,g2 checks passed  1.1s
+  g4 vectors: |zz|=9548 |R zz|=36600  4.4s
+  decomposed into 132 monomials in 0.0s
+{
+ "status": "[exact->float] complete order lambda^2 g^4 = t^14 two-cell junction H4 = -(VRVRS)^dag R (VRVRS), from the literal bond, rational arithmetic; g^0,g^1,g^2,g^3 checked against the scalar-tree formula",
+ "member": "chiralrail_n3",
+ "controls": {
+  "n": "3",
+  "a": "4",
+  "D": "16384",
+  "walk": "1/2",
+  "termination": "1"
+ },
+ "n": 3,
+ "modes": [
+  "L0",
+  "L1",
+  "L2",
+  "R0",
+  "R1",
+  "R2"
+ ],
+ "jw_order": "L0..L_{n-1} R0..R_{n-1}; basis index bits b0 most significant; c_p sign (-1)^{#occupied q<p}",
+ "monomial_convention": "[S, Sp, coef] = coef * c^dag_{S0}..c^dag_{S_{k-1}} c_{Sp_{k-1}}..c_{Sp_0}, mode p<n is cell x orbital p, p>=n is cell x+1 orbital p-n",
+ "units": "all *_over_absT00 numbers divided by |T00|; H/(t^12|T00|) = sum_x[c_x^dag T c_{x+1}+h.c.] + u N + i chi sum_x sum_j (c_{x,j}^dag c_{x,j+1} - h.c.) + t^2 sum_x H4(x,x+1)  (g=t)",
+ "abs_T00_in_lambda2g2_units": 2.3251624457522004e-47,
+ "abs_T00_str": "2.325162445752200302705596e-47",
+ "T_over_absT00": [
+  [
+   -1.0,
+   -0.020060919888482832,
+   -0.00022709406266708347
+  ],
+  [
+   -0.006111994491776446,
+   -0.0002268282989831009,
+   -4.100473535091987e-06
+  ],
+  [
+   -3.3560693773492516e-05,
+   -1.9768343495687016e-06,
+   -5.205293888036706e-08
+  ]
+ ],
+ "T_over_absT00_str": [
+  [
+   "-1.0",
+   "-0.02006091988848283321359555",
+   "-0.0002270940626670834559253583"
+  ],
+  [
+   "-0.006111994491776445734620399",
+   "-0.0002268282989831009220715097",
+   "-0.000004100473535091987263898701"
+  ],
+  [
+   "-0.00003356069377349251716890666",
+   "-0.000001976834349568701698144092",
+   "-5.205293888036706150724334e-8"
+  ]
+ ],
+ "u_over_absT00": -3.0856545745654484e-23,
+ "chi_over_absT00": 0.0,
+ "controls_note": "check_finite.py: field -e per occupied site, e=D^{-2(n+2)}10^{-(7n+6)} lambda^2g^2; h(k)=e^{ik}T+e^{-ik}T^T+uI, u=-e/|T00|",
+ "scalar_g0": -0.00012201073773954291,
+ "scalar_g2_over_absT00": -9.764519512572918e+33,
+ "H4_symmetric": true,
+ "body_counts": {
+  "0": 1,
+  "1": 36,
+  "2": 95
+ },
+ "runtime_s": 5.324124097824097,
+ "precision": "exact rationals"
+}
+   () ()  -3.634017e+25
+   (3, 4) (3, 4)  -6.762280e+16
+   (4,) (4,)   3.381140e+16
+   (3,) (3,)   3.381140e+16
+   (3, 5) (3, 5)  -6.291719e+07
+   (3, 4) (3, 5)  -6.291719e+07
+   (3, 5) (3, 4)  -6.291719e+07
+   (5,) (5,)   6.291719e+07
+   (4, 5) (4, 5)  -6.291718e+07
+   (4,) (5,)   3.145859e+07
+   (5,) (4,)   3.145859e+07
+   (0,) (3,)  -1.304722e-01
+
+real	0m5.587s
+user	0m5.243s
+sys	0m0.247s

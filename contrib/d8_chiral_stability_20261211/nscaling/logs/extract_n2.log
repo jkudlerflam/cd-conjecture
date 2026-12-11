@@ -1,0 +1,77 @@
+chiralrail_n2: n=2 words/cell=128 distinct blocks=8
+  g2 vectors: |x|=2048 |y|=736 |z|=3968  0.1s
+  g0,g1,g2 checks passed  0.1s
+  g4 vectors: |zz|=1424 |R zz|=5504  0.3s
+  decomposed into 35 monomials in 0.0s
+{
+ "status": "[exact->float] complete order lambda^2 g^4 = t^14 two-cell junction H4 = -(VRVRS)^dag R (VRVRS), from the literal bond, rational arithmetic; g^0,g^1,g^2,g^3 checked against the scalar-tree formula",
+ "member": "chiralrail_n2",
+ "controls": {
+  "n": "2",
+  "a": "4",
+  "D": "4096",
+  "walk": "1/2",
+  "termination": "1"
+ },
+ "n": 2,
+ "modes": [
+  "L0",
+  "L1",
+  "R0",
+  "R1"
+ ],
+ "jw_order": "L0..L_{n-1} R0..R_{n-1}; basis index bits b0 most significant; c_p sign (-1)^{#occupied q<p}",
+ "monomial_convention": "[S, Sp, coef] = coef * c^dag_{S0}..c^dag_{S_{k-1}} c_{Sp_{k-1}}..c_{Sp_0}, mode p<n is cell x orbital p, p>=n is cell x+1 orbital p-n",
+ "units": "all *_over_absT00 numbers divided by |T00|; H/(t^12|T00|) = sum_x[c_x^dag T c_{x+1}+h.c.] + u N + i chi sum_x sum_j (c_{x,j}^dag c_{x,j+1} - h.c.) + t^2 sum_x H4(x,x+1)  (g=t)",
+ "abs_T00_in_lambda2g2_units": 4.05721523829632e-34,
+ "abs_T00_str": "4.05721523829632016471632e-34",
+ "T_over_absT00": [
+  [
+   -1.0,
+   -0.020112815943579596
+  ],
+  [
+   -0.006106870354794352,
+   -0.00022709593388493812
+  ]
+ ],
+ "T_over_absT00_str": [
+  [
+   "-1.0",
+   "-0.02011281594357959396431182"
+  ],
+  [
+   "-0.006106870354794351866068301",
+   "-0.0002270959338849381174507323"
+  ]
+ ],
+ "u_over_absT00": -3.110945252398353e-16,
+ "chi_over_absT00": 0.0,
+ "controls_note": "check_finite.py: field -e per occupied site, e=D^{-2(n+2)}10^{-(7n+6)} lambda^2g^2; h(k)=e^{ik}T+e^{-ik}T^T+uI, u=-e/|T00|",
+ "scalar_g0": -0.0004873294853446524,
+ "scalar_g2_over_absT00": -3.5657436291508086e+22,
+ "H4_symmetric": true,
+ "body_counts": {
+  "0": 1,
+  "1": 16,
+  "2": 18
+ },
+ "runtime_s": 0.39064764976501465,
+ "precision": "exact rationals"
+}
+   () ()  -2.117072e+15
+   (2, 3) (2, 3)  -6.284798e+07
+   (3,) (3,)   3.142399e+07
+   (2,) (2,)   3.142398e+07
+   (0,) (2,)  -1.306519e-01
+   (2,) (0,)  -1.306519e-01
+   (0, 2) (0, 2)   1.217525e-01
+   (2,) (3,)  -6.188512e-02
+   (3,) (2,)  -6.188512e-02
+   (0,) (0,)  -5.783659e-02
+   (0,) (3,)  -3.688966e-03
+   (3,) (0,)  -3.688966e-03
+
+real	0m0.560s
+user	0m0.492s
+sys	0m0.060s

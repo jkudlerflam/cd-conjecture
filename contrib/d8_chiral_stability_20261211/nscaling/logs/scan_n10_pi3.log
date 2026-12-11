@@ -1,0 +1,3 @@
+{"e": 0, "F": 1, "F_left": 1, "v_min": 0.3135823024210429, "v_max": 0.3266403977847669, "chord_min_with_doubles": 1.3901641140505756, "chord_min_no_doubles": null, "dps": 380, "s": 21.741770267486572}
+{"e": 1, "F": 1, "F_left": 1, "v_min": 0.27942991002854056, "v_max": 0.43405244872778187, "chord_min_with_doubles": 0.14897331691256852, "chord_min_no_doubles": null, "dps": 392, "s": 19.85194420814514}
+{"e": 2, "F": 1, "F_left": 1, "v_min": 0.07403580891968536, "v_max": 1.3148102826746175, "chord_min_with_doubles": 0.006157806697881529, "chord_min_no_doubles": null, "dps": 404, "s": 19.028575658798218}
