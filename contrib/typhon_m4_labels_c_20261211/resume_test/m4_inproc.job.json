@@ -1,0 +1,16 @@
+{
+  "files": [
+    "contrib/typhon_m4_labels_c_20261211/resume_test/run_m4_resume_test.sh",
+    "contrib/typhon_m4_labels_c_20261211/resume_test/m4c_dmrg_nockpt_ref.py",
+    "contrib/typhon_m4_labels_c_20261211/resume_test/compare_m4.py",
+    "contrib/typhon_m4_labels_c_20261211/m4c_dmrg.py",
+    "contrib/typhon_m4_labels_c_20261211/k3model.py",
+    "contrib/typhon_m4_labels_c_20261211/cfit.py",
+    "contrib/d4_starting_points_search_20261211/midrange_scoring/dmrg/occmodel.py",
+    "contrib/d4_starting_points_search_20261211/midrange_scoring/dmrg/occblock.py",
+    "contrib/d4_starting_points_search_20261211/midrange_scoring/dmrg/dmrgrun.py"
+  ],
+  "command": ["bash", "contrib/typhon_m4_labels_c_20261211/resume_test/run_m4_resume_test.sh", "inproc"],
+  "seed": {"dmrg_numpy_seed": 20261211},
+  "resources": {"cpus-per-task": 2, "mem": "4G", "time": "00:30:00", "qos": "short"}
+}

@@ -7,8 +7,16 @@ usage (from repo src/):
 Loops chi (outer) x sector (inner), so every sector reaches the same chi.  After every (chi, sector) stage the whole
 result is rewritten to --out (Slurm time-outs lose only the stage in progress).  Before each new chi the predicted
 stage time (last stage time x (chi_new/chi_old)^3, summed over sectors) is compared with the remaining budget.
---compo forces the initial composition (used for the c3 = 0 control, where composition is conserved)."""
-import argparse, json, os, sys, time, warnings, logging
+--compo forces the initial composition (used for the c3 = 0 control, where composition is conserved).
+
+Checkpoint/resume (promoted from resume_test/ on 2026-12-11; numerics identical to the pre-checkpoint driver,
+kept as resume_test/m4c_dmrg_nockpt_ref.py): --ckpt PATH (default off).  With --ckpt, after every
+finished (chi, sector) stage the MPS of every sector, all finished stage records, the per-sector stage times and the
+NumPy RNG state are pickled atomically (PATH.tmp + os.replace).  If PATH exists at start, the run resumes from it:
+finished stages are not recomputed, the next stage starts from the saved MPS, and --out is rewritten with every
+finished stage.  The checkpoint must match the run's parameters (L, J, J2, c3, U, bs, chis, sectors, ...) or the
+run aborts.  --budget-hours counts from the (re)start, so pass the remaining budget on resume."""
+import argparse, json, os, sys, time, warnings, logging, pickle
 warnings.filterwarnings('ignore')
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import numpy as np
@@ -27,6 +35,7 @@ ap.add_argument('--start', default='mix', choices=['mix', 'product'])
 ap.add_argument('--kmix', type=int, default=8)
 ap.add_argument('--mixer-off-after', type=int, default=10)
 ap.add_argument('--out', required=True)
+ap.add_argument('--ckpt', default=None, help='checkpoint file (outside results/); default off')
 a = ap.parse_args()
 np.random.seed(a.seed)
 T0 = time.time(); budget = a.budget_hours * 3600
@@ -53,6 +62,29 @@ for z in [int(s) for s in a.sectors.split(',')]:
     psi = k3model.superposition_state(M, compos) if len(compos) > 1 else k3model.product_state(M, compos[0])[0]
     sectors[z] = dict(psi=psi, compo0=compos, stages=[])
 out = dict(info=info, sectors={})
+last = {}
+FP = dict(L=L, J=a.J, J2=J2, c3=a.c3, U=a.U, bs=a.bs, chis=chis, sectors=list(sectors), seed=a.seed, start=a.start,
+          kmix=a.kmix, compo=a.compo, max_sweeps=a.max_sweeps, min_sweeps=a.min_sweeps, E_tol=a.E_tol,
+          mixer_off_after=a.mixer_off_after)
+if a.ckpt and os.path.exists(a.ckpt):
+    with open(a.ckpt, 'rb') as f: ck = pickle.load(f)
+    if ck['fp'] != FP:
+        sys.exit(f'checkpoint {a.ckpt} does not match this run: {ck["fp"]} != {FP}')
+    for z, s in sectors.items():
+        s['psi'] = ck['psi'][z]; s['stages'] = ck['stages'][z]
+    last = ck['last']; np.random.set_state(ck['rng'])
+    print('resume', json.dumps(dict(ckpt=a.ckpt, done={str(z): [r['chi'] for r in s['stages']] for z, s in sectors.items()})), flush=True)
+
+
+def save_ckpt():
+    if not a.ckpt: return
+    d = os.path.dirname(os.path.abspath(a.ckpt)); os.makedirs(d, exist_ok=True)
+    ck = dict(fp=FP, psi={z: s['psi'] for z, s in sectors.items()}, stages={z: s['stages'] for z, s in sectors.items()},
+              last=last, rng=np.random.get_state(), wall=time.time())
+    tmp = a.ckpt + '.tmp'
+    with open(tmp, 'wb') as f:
+        pickle.dump(ck, f, protocol=pickle.HIGHEST_PROTOCOL); f.flush(); os.fsync(f.fileno())
+    os.replace(tmp, a.ckpt)
 
 
 def dump():
@@ -64,14 +96,15 @@ def dump():
     tmp = a.out + '.tmp'; json.dump(out, open(tmp, 'w'), indent=1); os.replace(tmp, a.out)
 
 
-last = {}
 for k, chi in enumerate(chis):
+    if all(len(s['stages']) > k for s in sectors.values()): continue   # finished before a restart
     if k > 0:
         pred = sum(last[z] * (chi / chis[k - 1]) ** 3 for z in sectors)
         if time.time() - T0 + pred > budget:
             print(f'stop before chi={chi}: predicted {pred / 3600:.1f} h exceeds budget', flush=True)
             out['stopped_before_chi'] = chi; break
     for z, s in sectors.items():
+        if len(s['stages']) > k: continue                                  # finished before a restart
         t0 = time.time()
         opts = dict(trunc_params=dict(chi_max=chi, svd_min=1e-12), max_E_err=a.E_tol, max_S_err=1e-5,
                     max_trunc_err=1.0, min_sweeps=a.min_sweeps, max_sweeps=a.max_sweeps, mixer=True,
@@ -90,6 +123,7 @@ for k, chi in enumerate(chis):
             p = s['stages'][-1]
             rec['dS_max'] = max(abs(x - y) for x, y in zip(S, p['S'])); rec['dE'] = rec['E'] - p['E']
         s['stages'].append(rec); last[z] = rec['sec']
+        save_ckpt()
         print(f"L={L} J={a.J} c3={a.c3:.4f} z={z} chi={chi} E={E:.10f} maxchi={rec['maxchi']} sw={rec['sweeps']} "
               f"terr={rec['terr']:.2e} Smid={rec['Smid']:.4f} c_all={rec['cc_all']['c']:.3f} "
               f"c_cen={rec['cc_central']['c']:.3f} dS={rec.get('dS_max', float('nan')):.2e} "

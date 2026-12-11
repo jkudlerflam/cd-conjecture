@@ -1,0 +1,32 @@
+{
+  "files": [
+    "contrib/typhon_m4_labels_c_20261211/run_ladder.sh",
+    "contrib/typhon_m4_labels_c_20261211/m4c_dmrg.py",
+    "contrib/typhon_m4_labels_c_20261211/k3model.py",
+    "contrib/typhon_m4_labels_c_20261211/cfit.py",
+    "contrib/typhon_m4_labels_c_20261211/analyze_c.py",
+    "contrib/d4_starting_points_search_20261211/midrange_scoring/dmrg/occmodel.py",
+    "contrib/d4_starting_points_search_20261211/midrange_scoring/dmrg/occblock.py",
+    "contrib/d4_starting_points_search_20261211/midrange_scoring/dmrg/dmrgrun.py"
+  ],
+  "command": [
+    "bash",
+    "contrib/typhon_m4_labels_c_20261211/run_ladder.sh",
+    "k3_J0.5_s0",
+    "0.5",
+    "0.6667",
+    "128,256,512,1024",
+    "0",
+    "128:29"
+  ],
+  "seed": {
+    "dmrg_numpy_seed": 20261211,
+    "note": "deterministic start: equal superposition of the 8 most balanced product states per Z6 sector"
+  },
+  "resources": {
+    "cpus-per-task": 8,
+    "mem": "180G",
+    "time": "1-08:00:00",
+    "qos": "medium"
+  }
+}
