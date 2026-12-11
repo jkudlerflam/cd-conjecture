@@ -1,0 +1,666 @@
+[
+ {
+  "phi": 0.37,
+  "q": 0.5002403799773791,
+  "V": -2.0,
+  "max_dE_dmrg_vs_direct": 0.0006753483857115938,
+  "states": [
+   [
+    32,
+    "cold",
+    "locked",
+    -0.669327569,
+    9.0,
+    29.9
+   ],
+   [
+    64,
+    "cold",
+    "locked",
+    -0.669431604,
+    10.5,
+    68.5
+   ],
+   [
+    96,
+    "cold",
+    "locked",
+    -0.669449496,
+    11.5,
+    107.5
+   ],
+   [
+    128,
+    "cold",
+    "unlocked(nonconv)",
+    -0.66884085,
+    312.2,
+    186.9
+   ]
+  ],
+  "locked": {
+   "E_inf3": -0.6694581402886465,
+   "E_inf2": -0.66946171902065,
+   "chis": [
+    32,
+    64,
+    96
+   ],
+   "E_last": -0.6694494961926862
+  },
+  "unlocked": {
+   "E_inf3": null,
+   "E_inf2": null,
+   "chis": null,
+   "E_last": null
+  },
+  "gs": "locked* (only stationary branch)",
+  "min_E_nonconverged": -0.6688408504760313,
+  "min_E_converged": -0.6694494961926862
+ },
+ {
+  "phi": 0.45,
+  "q": 0.6072708915304386,
+  "V": -2.0,
+  "max_dE_dmrg_vs_direct": 0.0014658641942691952,
+  "states": [
+   [
+    32,
+    "cold",
+    "locked",
+    -0.668497559,
+    8.9,
+    30.3
+   ],
+   [
+    64,
+    "cold",
+    "unlocked(nonconv)",
+    -0.666447045,
+    100.7,
+    51.3
+   ]
+  ],
+  "locked": {
+   "E_inf3": null,
+   "E_inf2": null,
+   "chis": [
+    32
+   ],
+   "E_last": -0.668497558510699
+  },
+  "unlocked": {
+   "E_inf3": null,
+   "E_inf2": null,
+   "chis": null,
+   "E_last": null
+  },
+  "gs": "locked* (only stationary branch)",
+  "min_E_nonconverged": -0.6664470447685357,
+  "min_E_converged": -0.668497558510699
+ },
+ {
+  "phi": 0.3,
+  "q": 0.40613625354869054,
+  "V": -1.75,
+  "max_dE_dmrg_vs_direct": 0.0008511060298750373,
+  "states": [
+   [
+    32,
+    "cold",
+    "locked",
+    -0.646159018,
+    10.3,
+    27.8
+   ],
+   [
+    64,
+    "cold",
+    "locked",
+    -0.646270377,
+    12.7,
+    61.3
+   ],
+   [
+    96,
+    "cold",
+    "locked",
+    -0.646289851,
+    14.1,
+    94.2
+   ],
+   [
+    128,
+    "cold",
+    "unlocked(nonconv)",
+    -0.645510057,
+    216.4,
+    129.9
+   ]
+  ],
+  "locked": {
+   "E_inf3": -0.6463010086407348,
+   "E_inf2": -0.6463041615412843,
+   "chis": [
+    32,
+    64,
+    96
+   ],
+   "E_last": -0.6462898511266697
+  },
+  "unlocked": {
+   "E_inf3": null,
+   "E_inf2": null,
+   "chis": null,
+   "E_last": null
+  },
+  "gs": "locked* (only stationary branch)",
+  "min_E_nonconverged": -0.6455100568487873,
+  "min_E_converged": -0.6462898511266697
+ },
+ {
+  "phi": 0.2,
+  "q": 0.27113691923663286,
+  "V": -1.5,
+  "max_dE_dmrg_vs_direct": 2.4801738440771715e-10,
+  "states": [
+   [
+    64,
+    0.0,
+    "locked",
+    -0.624328952,
+    15.8,
+    53.8
+   ],
+   [
+    96,
+    0.0,
+    "locked",
+    -0.62435216,
+    17.9,
+    83.2
+   ],
+   [
+    128,
+    0.0,
+    "locked",
+    -0.624359528,
+    18.7,
+    118.1
+   ],
+   [
+    160,
+    0.0,
+    "locked",
+    -0.624362615,
+    19.5,
+    153.0
+   ],
+   [
+    64,
+    -2.0,
+    "locked",
+    -0.624328778,
+    15.6,
+    55.6
+   ],
+   [
+    96,
+    -2.0,
+    "locked",
+    -0.624352204,
+    17.9,
+    83.9
+   ],
+   [
+    128,
+    -2.0,
+    "locked",
+    -0.624359505,
+    18.8,
+    117.4
+   ],
+   [
+    160,
+    -2.0,
+    "locked",
+    -0.624362604,
+    19.5,
+    154.2
+   ]
+  ],
+  "locked": {
+   "E_inf3": -0.6243670626144762,
+   "E_inf2": -0.6243671592373854,
+   "chis": [
+    96,
+    128,
+    160
+   ],
+   "E_last": -0.6243626150351095
+  },
+  "unlocked": {
+   "E_inf3": null,
+   "E_inf2": null,
+   "chis": null,
+   "E_last": null
+  },
+  "gs": "locked* (only stationary branch)",
+  "min_E_nonconverged": null,
+  "min_E_converged": -0.6243626150351095
+ },
+ {
+  "phi": 0.25,
+  "q": 0.33870796632137434,
+  "V": -1.5,
+  "max_dE_dmrg_vs_direct": 0.0009310315137401881,
+  "states": [
+   [
+    32,
+    "cold",
+    "locked",
+    -0.623899261,
+    12.2,
+    25.0
+   ],
+   [
+    64,
+    "cold",
+    "locked",
+    -0.62402617,
+    15.8,
+    54.4
+   ],
+   [
+    96,
+    "cold",
+    "unlocked(nonconv)",
+    -0.623326529,
+    120.3,
+    70.2
+   ],
+   [
+    128,
+    "cold",
+    "unlocked(nonconv)",
+    -0.623549754,
+    166.7,
+    103.4
+   ],
+   [
+    64,
+    0.0,
+    "unlocked(nonconv)",
+    -0.622404033,
+    71.4,
+    39.5
+   ],
+   [
+    64,
+    -2.0,
+    "locked",
+    -0.624025679,
+    15.6,
+    55.6
+   ],
+   [
+    96,
+    -2.0,
+    "unlocked(nonconv)",
+    -0.623358963,
+    121.5,
+    71.2
+   ]
+  ],
+  "locked": {
+   "E_inf3": -0.6240601137036628,
+   "E_inf2": -0.6240601137036628,
+   "chis": [
+    32,
+    64
+   ],
+   "E_last": -0.624026169832085
+  },
+  "unlocked": {
+   "E_inf3": null,
+   "E_inf2": null,
+   "chis": null,
+   "E_last": null
+  },
+  "gs": "locked* (only stationary branch)",
+  "min_E_nonconverged": -0.6235497542758593,
+  "min_E_converged": -0.624026169832085
+ },
+ {
+  "phi": 0.3,
+  "q": 0.40613625354869054,
+  "V": -1.5,
+  "max_dE_dmrg_vs_direct": 0.001425140669202185,
+  "states": [
+   [
+    32,
+    "cold",
+    "locked",
+    -0.623534934,
+    12.3,
+    25.7
+   ],
+   [
+    64,
+    "cold",
+    "unlocked(nonconv)",
+    -0.622685089,
+    82.1,
+    44.8
+   ],
+   [
+    96,
+    "cold",
+    "unlocked(nonconv)",
+    -0.620482548,
+    66.5,
+    52.8
+   ]
+  ],
+  "locked": {
+   "E_inf3": null,
+   "E_inf2": null,
+   "chis": [
+    32
+   ],
+   "E_last": -0.623534934005435
+  },
+  "unlocked": {
+   "E_inf3": null,
+   "E_inf2": null,
+   "chis": null,
+   "E_last": null
+  },
+  "gs": "locked* (only stationary branch)",
+  "min_E_nonconverged": -0.6226850887618951,
+  "min_E_converged": -0.623534934005435
+ },
+ {
+  "phi": 0.45,
+  "q": 0.6072708915304386,
+  "V": -1.5,
+  "max_dE_dmrg_vs_direct": 0.0012319080967192475,
+  "states": [
+   [
+    32,
+    "cold",
+    "unlocked(nonconv)",
+    -0.620417463,
+    31.9,
+    16.7
+   ],
+   [
+    64,
+    "cold",
+    "unlocked(nonconv)",
+    -0.612903756,
+    24.3,
+    23.5
+   ],
+   [
+    96,
+    "cold",
+    "unlocked(nonconv)",
+    -0.613356562,
+    41.7,
+    40.8
+   ]
+  ],
+  "locked": {
+   "E_inf3": null,
+   "E_inf2": null,
+   "chis": null,
+   "E_last": null
+  },
+  "unlocked": {
+   "E_inf3": null,
+   "E_inf2": null,
+   "chis": null,
+   "E_last": null
+  },
+  "gs": "no stationary state",
+  "min_E_nonconverged": -0.6204174628312363,
+  "min_E_converged": null
+ },
+ {
+  "phi": 0.15,
+  "q": 0.20345201209132568,
+  "V": -1.25,
+  "max_dE_dmrg_vs_direct": 1.1824224932510674e-08,
+  "states": [
+   [
+    64,
+    0.0,
+    "locked",
+    -0.60318784,
+    20.5,
+    44.0
+   ],
+   [
+    96,
+    0.0,
+    "locked",
+    -0.603217309,
+    23.9,
+    72.0
+   ],
+   [
+    128,
+    0.0,
+    "locked",
+    -0.603226332,
+    25.7,
+    99.4
+   ],
+   [
+    64,
+    -2.0,
+    "locked",
+    -0.603188389,
+    20.2,
+    47.1
+   ],
+   [
+    96,
+    -2.0,
+    "locked",
+    -0.603217377,
+    23.8,
+    72.7
+   ],
+   [
+    128,
+    -2.0,
+    "locked",
+    -0.603226323,
+    25.7,
+    99.0
+   ]
+  ],
+  "locked": {
+   "E_inf3": -0.6032376174853523,
+   "E_inf2": -0.603236655415281,
+   "chis": [
+    64,
+    96,
+    128
+   ],
+   "E_last": -0.603226331968914
+  },
+  "unlocked": {
+   "E_inf3": null,
+   "E_inf2": null,
+   "chis": null,
+   "E_last": null
+  },
+  "gs": "locked* (only stationary branch)",
+  "min_E_nonconverged": null,
+  "min_E_converged": -0.603226331968914
+ },
+ {
+  "phi": 0.2,
+  "q": 0.27113691923663286,
+  "V": -1.25,
+  "max_dE_dmrg_vs_direct": 0.0007971362766566736,
+  "states": [
+   [
+    32,
+    "cold",
+    "unlocked",
+    -0.602799375,
+    14.9,
+    22.4
+   ],
+   [
+    64,
+    "cold",
+    "unlocked(nonconv)",
+    -0.601506947,
+    55.2,
+    29.4
+   ],
+   [
+    64,
+    0.0,
+    "unlocked(nonconv)",
+    -0.601577655,
+    72.6,
+    38.9
+   ],
+   [
+    96,
+    0.0,
+    "unlocked(nonconv)",
+    -0.602473961,
+    100.1,
+    56.6
+   ],
+   [
+    64,
+    -2.0,
+    "unlocked(nonconv)",
+    -0.600922753,
+    60.7,
+    33.2
+   ],
+   [
+    96,
+    -2.0,
+    "unlocked(nonconv)",
+    -0.602460936,
+    103.8,
+    59.3
+   ]
+  ],
+  "locked": {
+   "E_inf3": null,
+   "E_inf2": null,
+   "chis": null,
+   "E_last": null
+  },
+  "unlocked": {
+   "E_inf3": null,
+   "E_inf2": null,
+   "chis": [
+    32
+   ],
+   "E_last": -0.6027993748429866
+  },
+  "gs": "unlocked* (only stationary branch)",
+  "min_E_nonconverged": -0.6024739613251872,
+  "min_E_converged": -0.6027993748429866
+ },
+ {
+  "phi": 0.25,
+  "q": 0.33870796632137434,
+  "V": -1.25,
+  "max_dE_dmrg_vs_direct": 0.0017855628134317847,
+  "states": [
+   [
+    32,
+    "cold",
+    "unlocked",
+    -0.602277293,
+    13.5,
+    20.5
+   ],
+   [
+    64,
+    "cold",
+    "unlocked(nonconv)",
+    -0.600195297,
+    25.6,
+    30.4
+   ],
+   [
+    96,
+    "cold",
+    "unlocked(nonconv)",
+    -0.600678534,
+    86.6,
+    60.5
+   ]
+  ],
+  "locked": {
+   "E_inf3": null,
+   "E_inf2": null,
+   "chis": null,
+   "E_last": null
+  },
+  "unlocked": {
+   "E_inf3": null,
+   "E_inf2": null,
+   "chis": [
+    32
+   ],
+   "E_last": -0.6022772931582168
+  },
+  "gs": "unlocked* (only stationary branch)",
+  "min_E_nonconverged": -0.6006785343499312,
+  "min_E_converged": -0.6022772931582168
+ },
+ {
+  "phi": 0.3,
+  "q": 0.40613625354869054,
+  "V": 0.0,
+  "max_dE_dmrg_vs_direct": 0.0008695215604858086,
+  "states": [
+   [
+    32,
+    "cold",
+    "unlocked(nonconv)",
+    -0.511661806,
+    39.1,
+    20.7
+   ],
+   [
+    64,
+    "cold",
+    "unlocked(nonconv)",
+    -0.505595269,
+    23.8,
+    21.7
+   ]
+  ],
+  "locked": {
+   "E_inf3": null,
+   "E_inf2": null,
+   "chis": null,
+   "E_last": null
+  },
+  "unlocked": {
+   "E_inf3": null,
+   "E_inf2": null,
+   "chis": null,
+   "E_last": null
+  },
+  "gs": "no stationary state",
+  "min_E_nonconverged": -0.5116618060392868,
+  "min_E_converged": null
+ }
+]
