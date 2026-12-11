@@ -1,6 +1,6 @@
 # Which rigorous notion of "c grows" is available for the d = 8 family
 
-**Status: WIP (December 11, 2026).** Workstream `c_notion/` of
+**Status: first pass complete (December 11, 2026); awaiting adversary.** Workstream `c_notion/` of
 [d8_lemmaE_20261211](../README.md). Provenance: Claude Opus 5.5 subagent,
 December 11, 2026. Nothing here has been independently checked yet.
 
