@@ -14,7 +14,7 @@ from tenpy.networks.mps import MPS
 from tenpy.algorithms import dmrg
 import pts
 
-FILL = {3: (2, [1, 0]), 4: (7, [1, 0, 1, 0, 1, 0, 0])}
+FILL = {2: (15, [1, 0, 1, 0, 1, 0, 0, 1, 0, 1, 0, 1, 0, 0, 0]), 3: (2, [1, 0]), 4: (7, [1, 0, 1, 0, 1, 0, 0])}
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 

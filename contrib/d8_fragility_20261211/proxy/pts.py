@@ -11,6 +11,7 @@ import numpy as np
 from itertools import combinations_with_replacement, combinations
 
 KR = {3: [0.388825241685, np.pi/2, 2.752767414022]}
+KR[2] = [np.pi*(1-7/15)/2, np.pi - np.pi*(1-7/15)/2]   # walk-1/8 n=2 momenta (0.8094, 2.3322) moved to filling 7/15
 _a4 = 0.587479955077
 KR[4] = [_a4, _a4 + 3*np.pi/14, np.pi - _a4 - 3*np.pi/14, np.pi - _a4]   # filling exactly 3/7
 
@@ -91,6 +92,12 @@ def eps(tt, k):
 
 
 def info(F, var):
+    """var ending in 'n': band rescaled so that the mean Fermi velocity equals that of the base band."""
+    if var.endswith("n"):
+        tt, p, nu, v = info(F, var[:-1])
+        _, _, _, v0 = info(F, "base")
+        s = np.mean(np.abs(v0))/np.mean(np.abs(v))
+        return tt*s, p, nu, [x*s for x in v]
     tt = hoppings(F, var)
     p = np.array(points(F, var))
     ks = np.linspace(-np.pi, np.pi, 1 << 16, endpoint=False)
