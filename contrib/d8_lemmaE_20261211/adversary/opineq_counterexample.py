@@ -113,3 +113,24 @@ for a, b in [(2, 10), (5, 10)]:
 out["trace_product"] = rows3
 print(json.dumps(out, indent=1))
 json.dump(out, open("opineq_counterexample.json", "w"), indent=1)
+
+# Part 4: the correct (Hoelder + Weyl) route holds on the same toy:
+# |Tr[X* e^{-sK} X e^{-(beta-s)H}]| <= ||X||^2 (Tr Pdef e^{-beta A} Pdef)^{s/beta} (Tr Z e^{-beta A} Z)^{1-s/beta}
+from scipy.linalg import eigh as _eigh
+def psd_power_trace(M, beta, P):
+    w, V = _eigh(P @ M @ P)
+    # restrict to range of P
+    Pr = V.conj().T @ P @ V
+    keep = np.real(np.diag(Pr)) > 0.5
+    return np.exp(-beta * w[keep]).sum()
+rows4 = []
+for beta, s in [(12, 2), (12, 6), (12, 10)]:
+    for targeted in (False, True):
+        Xu = X if not targeted else Xt
+        lhs = abs(np.trace(Zall @ expm(-(beta - s) * Am) @ Xu.conj().T @ Pdef @ expm(-s * Am) @ Pdef @ Xu))
+        TK = psd_power_trace(Am, beta, Pdef); TH = psd_power_trace(Am, beta, Zall)
+        rhs = np.linalg.norm(Xu, 2) ** 2 * TK ** (s / beta) * TH ** (1 - s / beta)
+        rows4.append(dict(beta=beta, s=s, targeted=targeted, lhs=float(lhs), rhs=float(rhs), holds=bool(lhs <= rhs * (1 + 1e-12))))
+out["hoelder_check"] = rows4
+print(json.dumps(rows4, indent=1))
+json.dump(out, open("opineq_counterexample.json", "w"), indent=1)
