@@ -1,0 +1,4 @@
+m 4 L 8 pars {'tau': 1, 'W': 10, 'Vp': -2, 'Vm': -1.5, 'X': -2, 'mu': 0.3} effective levels 169 kleg 13
+(a) r=0.12: leg gap ratio 2.35e-02; max|E/r^6 - eff| = 0.5388 (eff bandwidth 24.00)
+(a) r=0.06: leg gap ratio 5.53e-03; max|E/r^6 - eff| = 0.1443 (eff bandwidth 24.00)
+(a) r=0.03: leg gap ratio 1.36e-03; max|E/r^6 - eff| = 0.0367 (eff bandwidth 24.00)
