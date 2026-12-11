@@ -49,7 +49,10 @@ E(2,1,0) = −5.038 < E(1,1,1) = −5.006 (demixing), and γ = +0.05 gives the r
    which the dynamics is blind.
 4. **Labels protected by an exact on-site symmetry G ⊂ U(4)** (multiplets of composites). Exchange is then a
    G-invariant operator, not a permutation, so O1 and O2 do not apply as stated. G has rank ≤ 3 and dim ≤ 15. In
-   known cases G-symmetric label chains have c bounded by G-data (spin-S SU(2): c = 3S/(S+1) < 3) [heuristic].
+   known cases G-symmetric label chains have c bounded by G-data (spin-S SU(2): c = 3S/(S+1) < 3) [heuristic]. The
+   representation-space analogue of O2 is the composites team's contact-degree count
+   ([../composites/](../composites/README.md)): an order-k contact between spin-S composites is a polynomial of
+   degree ≤ k in S_i·S_j, while the SU(2S+1) swap needs degree 2S.
 5. **Non-perturbative or gapless starting points.** O2 needs a finite effective range R. A critical background
    mediates power-law (Casimir/RKKY) interactions, so contact classes are unbounded. O1 and O1′ still hold wherever
    the labelled problem is stoquastic and label-blind.
@@ -135,6 +138,11 @@ contains +½ PV R² V PVP and diagonal QVQ insertions of either sign. `checks.py
 +0.90 in random stoquastic instances (10 states, 4 degenerate), so it is not stoquastic term by term. The exact
 low-energy problem, which S(E) represents, is stoquastic. ∎
 
+*Non-perturbative use of O1.* If S(E) is κ-blind for all E below spec(QHQ), O1 applies to S(E) at each E. The
+sector ground energies are the fixed points E = λ_min(S_N(E)), and E ↦ λ_min(S_N(E)) − E is strictly decreasing.
+Since λ_min(S_N(E)) ≥ λ_min(S_pol(E)) for every E, the fixed points obey E_N ≥ E_pol. So like labels are weakly
+preferred in the exact spectrum, not just at some order.
+
 *Use.* With h_* diagonal (classical face) and V stoquastic in the product basis, the face configurations span P, so
 the leading label model is stoquastic. Any route through O1 therefore needs a microscopic sign problem (evasion 1)
 or κ-breaking (evasion 2). The sign test is gauge-invariant: an on-site diagonal sign or phase gauge does not change
@@ -206,6 +214,9 @@ consistent with, but does not prove, a velocity-weighted bound A = Σ c_a v_a �
 * Round-1/2 demixing (like residues preferred) is what O1 predicts for sign-free label-blind passing, though
   residue labels are position labels and are not formally covered. The round-2 m = 3 window used unlike-favouring
   contacts (evasion 2) at offset ±1, the only classes NN reach allows.
+* Round 1 reported demixing "robust to Jordan–Wigner signs". That does not contradict evasion 1: residue labels
+  are not label-blind (like pairs sit at the leg's threshold resonance), so O1 and its fermionic converse do not
+  apply. Evasion 1 needs blindness *and* the π exchange flux.
 * Multicritical F1/H2 (Fermi-point counting) concern band counts, not label energetics. They are complementary.
 
 ## Files
