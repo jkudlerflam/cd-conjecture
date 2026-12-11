@@ -1,10 +1,11 @@
 # signs_r4/antisym: sign-indefinite exchange of extended objects at d = 4
 
-Status: WIP (Claude Opus 5.5 for Sal Pace, 2026-12-11). Draft verdict below; adversary review pending.
+Status: FINAL (Claude Opus 5.5 for Sal Pace, 2026-12-11). The round-4 adversary had posted no objection to this folder
+at finishing time (its pre-emptive P1 on word self-energies agrees with §B). Nothing here has had human review.
 Tags: [proved] = argument given here; [numerical] = finite computation, script named; [heuristic] = not controlled;
 [read] = cited, not re-derived.
 
-## Verdict (draft)
+## Verdict
 
 **No d = 4 NN family found; the reason is a counting obstruction that does not care about signs.** Breaking O1 with a
 positive (π-flux, fermionic, frustrated) exchange is easy and works as advertised: it decides ferromagnetic vs
