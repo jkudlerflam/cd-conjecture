@@ -130,3 +130,57 @@ established by the evidence given; a missing step, untested assumption or overst
 * **Sweep 12** (12:43–13:10 UTC): three skeptic agents on commits since 576793d4; the qubit midrange and chiral d=8 threads finished. Reports and scripts in [sweep12/](sweep12/).
 * **Sweep 13** (13:53–14:05 UTC): one agent on commits since 0d504f7b (only the d=4 adversary FINAL changed); settled the 3 open 4-sets. Items 59, 70, 76, 87 unchanged at HEAD. Reports and scripts in [sweep13/](sweep13/).
 * **Sweep 13 recheck** (14:05 UTC): after the d=4 thread's push, items 59, 70, 76 and 88 are fixed at fe5f8ee6 (README row 8 status, O1 hypothesis "all off-diagonal moves ≤ 0", UPDATES:19 tagged heuristic, REPORT §9.246 per-clause tags, hierarchy l.209, construction README 30/30 wording). Item 87 (qubit midrange inline q=3 text) remains open.
+
+## Final summary (14:55 UTC, 2026-12-11)
+
+All research threads in scope have finished. A later thread, "Run numerics on IAS Typhon" (`contrib/typhon_n4_hf_convergence_20261211`, created 14:29 UTC), is outside the original five-thread remit and has only job recipes so far. Its n=4 HF convergence ladder is exactly what item 90 asks for.
+
+**Tally.** 91 items from 13 sweeps, about 05:00–14:05 UTC:
+- about 26 broken;
+- about 35 gaps (overclaims, missing scope or untested steps);
+- about 25 survive;
+- the rest are rechecks of fix status.
+
+All findings went straight to the affected threads, and most broken or overclaimed public statements were corrected on main within one or two sweeps.
+
+**What survived attack** (the results the project can lean on):
+- the qubit compilers, Theorem G (exact gapped compilers at range 9 for d=7 and range 10 for d=8);
+- the order-4 no-go for uniform NN jets;
+- Lemma A* (optimal Schrieffer–Wolff truncation) and Theorem R (ring sign rule);
+- real d=8 members run away;
+- d=4 free-fermion c ≤ 2 and rank-one universality;
+- d8 velocity scaling, with its n-scaling qualifiers;
+- G(l,g) code counts and label protection;
+- the d=4 staggered counterexample to period-1 counting, and the 4-object fusion proof;
+- the d=4 overlap_r6 no-go (no ≥4 protected passing labels in the searched classes), once items 88 and 91 settled all 30 surviving 4-sets.
+
+**What broke** (since withdrawn or corrected):
+- effective_d8's N=4096 plateau;
+- the d=4 Casimir calibration and SU(4) ED;
+- the anisotropic SU(4) c=3 line;
+- qubit B(iii) real MPS;
+- the Sp(4) c=2 survey;
+- Proposition 4 on rings;
+- the range-6 ε⁶ gadgets (fail at ε⁷), ALLMIX and the K8 three-body term;
+- chiral t_c 1.12e-3, which was 10× too large, and reading t_c(n) as a critical coupling;
+- "c_T = F_n";
+- the O1 cycle test and two wordings of O1's hypothesis (one of them this audit's own; item 70);
+- the q=3 realisable branch;
+- the n=2 Hubbard "exact SU(2)", which compares different chain lengths;
+- the first statement of the d=4 length-4 no-go.
+
+**Recurring failure modes:**
+1. Finite-size or single-size numerics read as converged: plateaus, n=4 HF grids, single-L gaps.
+2. Label or species counts reported as central charges without a measured c.
+3. Exhaustive searches whose filters or early-exit logic quietly narrowed the space (odd-ring kills, one label set per structure).
+4. Hypotheses stated more weakly than the proof uses (O1).
+5. Correction blocks added at the top of a file while stale claims stayed inline.
+
+**Still open at close:**
+- 87: qubit_midrange_labels README lines 39, 56–57, 66 and 74 still assert a realisable q=3 branch inline.
+- 85/86: the native "c = n" comparison is heuristic; the Hubbard object is label-polarised at fixed L.
+- 90: n=4 and n=5 chiral HF are not converged; the Typhon ladder is pending.
+- Lemma E: the c-notion and truncation caveats are not fixed.
+- J_L^a − J_R^a is missing from resonant_r5 §3.2, so its tuning count may be short by m²−1.
+- Many d=4 statements are numerical in class, not theorems: the "ceiling of 3" and the gauge-invariant rank conjecture.
+- No result claims unbounded c at fixed d with a controlled proof. The c–d conjecture stands unrefuted by anything audited here.
