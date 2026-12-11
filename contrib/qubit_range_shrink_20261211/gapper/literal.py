@@ -12,6 +12,8 @@ import scipy.sparse as sp
 import scipy.linalg
 import scipy.sparse.linalg as sla
 from designs import DESIGNS
+import os
+NOPRUNE = bool(os.environ.get("NOPRUNE"))
 
 
 def s2i(s):
@@ -173,14 +175,17 @@ def main(name, rp, L, seed, scale, kappas, verbose=True):
         return H, mem
 
     def lowest(H):
-        if H.shape[0] <= 600:
+        if H.shape[0] <= 1500:
             return np.linalg.eigvalsh(H.toarray())[0]
-        # shift-invert Lanczos below a Gershgorin lower bound: eigenvalue nearest sigma = the lowest one
+        # Lanczos for the smallest algebraic eigenvalue (two independent runs with different start vectors
+        # must agree; otherwise fall back to dense)
         Hc = H.tocsr()
-        absrow = np.asarray(abs(Hc).sum(axis=1)).ravel() - np.abs(Hc.diagonal())
-        sigma = float((Hc.diagonal().real - absrow).min()) - 1.0
-        return float(sla.eigsh(Hc - sigma * sp.identity(Hc.shape[0]), k=1, which='LM', ncv=64, tol=1e-11)[0][0].real
-                     + sigma)
+        e1 = sla.eigsh(Hc, k=2, which='SA', ncv=48, tol=1e-11, maxiter=200000)[0].min()
+        v0 = np.random.default_rng(7).normal(size=Hc.shape[0]) + 0j
+        e2 = sla.eigsh(Hc, k=2, which='SA', ncv=48, tol=1e-11, maxiter=200000, v0=v0)[0].min()
+        if abs(e1 - e2) > 1e-7 * max(1.0, abs(e1)):
+            return np.linalg.eigvalsh(Hc.toarray())[0]
+        return float(min(e1, e2))
 
     # legal spectrum
     res = []
@@ -210,6 +215,8 @@ def main(name, rp, L, seed, scale, kappas, verbose=True):
         # second valid lower bound: H >= diag(Lam P - Delta n_fire) since every gated term is >= -Delta Gamma_i
         gl2 = Lam * P[xs_s] - Delta * nfire[xs_s]
         cmin = np.maximum(np.minimum.reduceat(gl, starts), np.minimum.reduceat(gl2, starts))
+        if NOPRUNE:
+            cmin = -np.inf * np.ones(len(starts))
         oc = np.argsort(cmin)
         best = np.inf; ndiag = 0; herr = 0.0
         for c in oc:
