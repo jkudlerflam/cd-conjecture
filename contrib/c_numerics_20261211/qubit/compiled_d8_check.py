@@ -120,9 +120,9 @@ def full_low_spectrum(L, K, k=60):
     act = np.zeros(st.size, bool)
     for i in range(L):
         act |= (W[i] >= 0) & (W[(i + l) % L] >= 0)
-    del W
+    del W, st
     S = np.nonzero(act)[0]
-    pos = -np.ones(st.size, dtype=np.int64); pos[S] = np.arange(S.size)
+    pos = -np.ones(act.size, dtype=np.int64); pos[S] = np.arange(S.size)
     R = np.concatenate(r); C = np.concatenate(c); V = np.concatenate(v)
     assert act[R].all() and act[C].all()             # off-diagonal elements stay inside S
     H = sp.coo_matrix((V, (pos[R], pos[C])), shape=(S.size, S.size)).tocsr() + sp.diags(diag[S])
@@ -168,8 +168,12 @@ def legal_check(L, K):
     loc = np.searchsorted(st, R)
     inside = (loc < st.size) & (st[np.minimum(loc, st.size - 1)] == R)
     H = sp.coo_matrix((V[inside], (loc[inside], C[inside])), shape=(st.size,) * 2).tocsr() + sp.diags(diag)
-    e = np.linalg.eigvalsh(H.toarray())
-    return e, dict(L=L, legal_dim=int(st.size), leaked_amplitude=float(np.abs(V[~inside]).max() if (~inside).any() else 0.0),
+    from scipy.sparse.csgraph import connected_components
+    ncomp, lab = connected_components(abs(H) > 0, directed=False)
+    order = np.argsort(lab, kind='stable'); bounds = np.searchsorted(lab[order], np.arange(ncomp + 1))
+    e = np.sort(np.concatenate([np.linalg.eigvalsh(H[ids][:, ids].toarray())
+                                for ids in (order[bounds[c]:bounds[c + 1]] for c in range(ncomp))]))
+    return e, dict(n_blocks=int(ncomp), L=L, legal_dim=int(st.size), leaked_amplitude=float(np.abs(V[~inside]).max() if (~inside).any() else 0.0),
                    seconds=round(time.time() - t0, 1))
 
 
@@ -191,7 +195,7 @@ if __name__ == "__main__":
     eopen = {n: parent_spec(n, ring=False).min() for n in (1, 2, 3)}
     out['E0_open'] = {str(k): float(v) for k, v in eopen.items()}
     for K in Ks:
-        for L in (16, 24):
+        for L in ((16, 24) if K == 1.0 else (16,)):
             N = L // l
             ep = parent_spec(N)
             eq, eS, info = full_low_spectrum(L, K)
@@ -212,13 +216,15 @@ if __name__ == "__main__":
             res['sharp_floor_(l+1)K+E0open(N-1)'] = float((l + 1) * K + eopen[N - 1])
             res['E0_plus_K'] = float(ep.min() + K)
             print(json.dumps(res), flush=True); out['results'].append(res)
+            json.dump(out, open(os.path.join(HERE, 'compiled_d8_check.json'), 'w'), indent=1)
         e32, info = legal_check(32, K)
         ep4 = parent_spec(4)
         res = dict(kind='compatible ring L=32, legal-pattern subspace', K=K, N=4, **info,
                    full_legal_spectrum_vs_8_parent_copies=float(np.abs(np.sort(e32) - np.repeat(np.sort(ep4), l)).max()),
                    **compare_below(e32, ep4, K))
         print(json.dumps(res), flush=True); out['results'].append(res)
-        for L in (17, 18, 20, 23):
+        json.dump(out, open(os.path.join(HERE, 'compiled_d8_check.json'), 'w'), indent=1)
+        for L in ((17, 18, 20, 23) if K == 1.0 else (17, 18, 20)):
             N, r = divmod(L, l)
             eq, eS, info = full_low_spectrum(L, K, k=40)
             eo = parent_spec(N, ring=False)
@@ -229,4 +235,5 @@ if __name__ == "__main__":
                        degeneracy=deg, predicted_degeneracy=L * 2 ** r * g_open, g_open=g_open,
                        )
             print(json.dumps(res), flush=True); out['results'].append(res)
+            json.dump(out, open(os.path.join(HERE, 'compiled_d8_check.json'), 'w'), indent=1)
     json.dump(out, open(os.path.join(HERE, 'compiled_d8_check.json'), 'w'), indent=1)

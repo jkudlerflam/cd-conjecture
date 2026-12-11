@@ -10,7 +10,8 @@ Z2 parity prod Z is conserved (tenpy conserve='parity'); the gauge leaves entang
 usage:
   python3 fourterm.py check
   python3 fourterm.py finite  DELTA H L PARITY CHI1,CHI2,...     (PARITY 0 or 1: fills by product state)
-  python3 fourterm.py idmrg   DELTA H CHI1,CHI2,...
+  python3 fourterm.py idmrg   DELTA H CHI1,CHI2,... [PIN]   (PIN: complex MPS, chirality pinned at the first chi, then released)
+  python3 fourterm.py calib   xxz|xx2 CHI1,CHI2,...   (c = 1 and c = 2 controls for the iDMRG estimator)
 Results to fourterm_out/*.json.
 """
 import sys, os, json, time
@@ -38,6 +39,25 @@ class FourTerm(CouplingMPOModel):
         self.add_coupling(stag, 0, 'Sm', 0, 'Sm', 1)
         self.add_coupling(d, 0, 'Sp', 0, 'Sm', 1, plus_hc=True)
         self.add_coupling(1., 0, 'Sigmaz', 0, 'Sigmaz', 1)
+        eps = mp.get('pin', 0.)
+        if eps:   # staggered chirality pin  eps sum_j (-1)^j (X_j Y_{j+2} - Y_j X_{j+2}),  XY - YX = 2i(S+S- - S-S+)
+            nb2 = L - 2 if fin else L
+            st2 = np.array([(-1.) ** j for j in range(nb2)])
+            self.add_coupling(2j * eps * st2, 0, 'Sp', 0, 'Sm', 2, plus_hc=True)
+
+
+class Calib(CouplingMPOModel):
+    """Controls: kind='xxz' (Delta=0.5, c=1) or kind='xx2' (two decoupled XX chains on even/odd sites, c=2)."""
+    def init_sites(self, mp):
+        return SpinHalfSite(conserve='parity')
+
+    def init_terms(self, mp):
+        if mp['kind'] == 'xxz':
+            self.add_coupling(0.5, 0, 'Sp', 0, 'Sm', 1, plus_hc=True)
+            self.add_coupling(0.25 * 0.5, 0, 'Sigmaz', 0, 'Sigmaz', 1)
+        else:
+            self.add_coupling(0.5, 0, 'Sp', 0, 'Sm', 2, plus_hc=True)
+            self.add_coupling(0.1, 0, 'Sigmaz', 0, 'Sigmaz', 2)   # XXZ Delta=0.2 on each chain
 
 
 def dense_check(delta=0.125, h=1.755, L=8):
@@ -91,9 +111,31 @@ def finite(delta, h, L, parity, chis):
     return rec
 
 
-def idmrg(delta, h, chis, tag=''):
-    M = FourTerm(dict(L=4, bc_MPS='infinite', bc_x='periodic', delta=delta, h=h))
-    psi = MPS.from_product_state(M.lat.mps_sites(), ['up', 'up', 'up', 'down'], bc='infinite')
+def kappa_stag(psi):
+    """mean of (-1)^j <X_j Y_{j+2} - Y_j X_{j+2}> over the unit cell (real frame)."""
+    v = []
+    for j in range(psi.L):
+        a = psi.expectation_value_term([('Sp', j), ('Sm', j + 2)]); b = psi.expectation_value_term([('Sm', j), ('Sp', j + 2)])
+        v.append(((-1) ** j) * (2j * (a - b)).real)
+    return float(np.mean(v))
+
+
+def idmrg(delta, h, chis, tag='', calib=None, pin=0.0):
+    if pin:
+        Mp = FourTerm(dict(L=4, bc_MPS='infinite', bc_x='periodic', delta=delta, h=h, pin=pin))
+        M = FourTerm(dict(L=4, bc_MPS='infinite', bc_x='periodic', delta=delta, h=h))
+        psi = MPS.from_product_state(M.lat.mps_sites(), ['up'] * 4, bc='infinite', dtype=complex)
+        p = dict(mixer=True, mixer_params=dict(amplitude=1e-4, decay=1.5, disable_after=20), max_E_err=1e-10,
+                 min_sweeps=30, max_sweeps=80, trunc_params=dict(chi_max=chis[0], svd_min=1e-13), combine=True)
+        dmrg.TwoSiteDMRGEngine(psi, Mp, p).run()
+        print('pinned kappa_stag', kappa_stag(psi), flush=True)
+        tag = tag + '_pin%g' % pin
+    elif calib:
+        M = Calib(dict(L=4, bc_MPS='infinite', bc_x='periodic', kind=calib))
+    else:
+        M = FourTerm(dict(L=4, bc_MPS='infinite', bc_x='periodic', delta=delta, h=h))
+    if not pin:
+        psi = MPS.from_product_state(M.lat.mps_sites(), ['up'] * 4, bc='infinite')
     t0 = time.time(); rec = []
     for i, c in enumerate(chis):
         p = dict(mixer=True, mixer_params=dict(amplitude=1e-5, decay=1.5, disable_after=40),
@@ -102,15 +144,16 @@ def idmrg(delta, h, chis, tag=''):
         eng = dmrg.TwoSiteDMRGEngine(psi, M, p)
         E, _ = eng.run()
         S = psi.entanglement_entropy()
-        xi = psi.correlation_length(charge_sector=0)
+        xi = psi.correlation_length(charge_sector=[0])
         try:
-            xi_all = float(psi.correlation_length())
-        except Exception:
-            xi_all = None
-        r = dict(chi=c, E=float(E), S=list(map(float, S)), xi_parity_even=float(xi), xi_any=xi_all,
+            xi_odd = float(psi.correlation_length(charge_sector=[1]))
+        except Exception as e:
+            print('odd sector xi failed', e); xi_odd = None
+        xi_all = max(xi, xi_odd) if xi_odd is not None else None
+        r = dict(chi=c, E=float(E), S=list(map(float, S)), kappa_stag=kappa_stag(psi) if not calib else None, xi_parity_even=float(xi), xi_parity_odd=xi_odd, xi_max=xi_all,
                  chi_actual=list(map(int, psi.chi)), sweeps=len(eng.sweep_stats['E']), secs=round(time.time() - t0, 1))
         rec.append(r); print(json.dumps(r), flush=True)
-        json.dump(dict(delta=delta, h=h, runs=rec), open(os.path.join(OUT, 'idmrg_d%g_h%g%s.json' % (delta, h, tag)), 'w'))
+        json.dump(dict(delta=delta, h=h, runs=rec), open(os.path.join(OUT, ('idmrg_calib_%s.json' % calib) if calib else 'idmrg_d%g_h%g%s.json' % (delta, h, tag)), 'w'))
     return rec
 
 
@@ -121,6 +164,8 @@ if __name__ == '__main__':
     elif mode == 'finite':
         finite(float(sys.argv[2]), float(sys.argv[3]), int(sys.argv[4]), int(sys.argv[5]),
                [int(x) for x in sys.argv[6].split(',')])
+    elif mode == 'calib':
+        idmrg(0, 0, [int(x) for x in sys.argv[3].split(',')], calib=sys.argv[2])
     elif mode == 'idmrg':
         idmrg(float(sys.argv[2]), float(sys.argv[3]), [int(x) for x in sys.argv[4].split(',')],
-              sys.argv[5] if len(sys.argv) > 5 else '')
+              '', pin=float(sys.argv[5]) if len(sys.argv) > 5 else 0.0)

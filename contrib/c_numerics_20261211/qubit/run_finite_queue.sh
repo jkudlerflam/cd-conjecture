@@ -1,0 +1,8 @@
+#!/bin/bash
+# Task B(ii): open-chain chi ladder at delta=1/8, h=1.755 (real MPS, no pin, as in qubit_chiral_unpinned_20261207).
+export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1
+cd "$(dirname "$0")"
+python3 fourterm.py finite 0.125 1.755 48 1 64,128,256,384
+python3 fourterm.py finite 0.125 1.755 64 0 64,128,256,384
+python3 fourterm.py finite 0.125 1.755 80 1 64,128,256,384
+python3 fourterm.py finite 0.125 1.755 160 0 64,128,256
