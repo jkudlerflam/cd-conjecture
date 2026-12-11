@@ -403,6 +403,34 @@ a fixed sign.
 | R0⁗ | (bench) Bosonic merge ⋆ of fermion words with odd constituents; time-0 code-parity label | own formulation | BROKEN: (−1) per linked pair; straddling excursion 237 vs 402 | `single_excursion.py` |
 | R0″ | (bench) A letter-level fermionic rule exists in a Lemma C (semionic) situation | own formulation | BROKEN | Toy S: all 16 gradings fail |
 
+## G. fermionic_ring/ (Theorem R, Corollary R) — verdicts
+
+Target: [fermionic_ring/README.md](../fermionic_ring/README.md) @ 7b31040a, and the marked edits to
+construction/README.md @ 391ff6eb. Method: line-check of R0–R3, Theorem R and the transfer to 𝔚_F;
+rerun of the sibling's scripts; an independent per-family checker with **multi-bit cells**
+(`ring/multibit_families.py`, written from the README text only, not from `fring.py`); comparison
+with the section F bench.
+
+| # | Claim | File @ commit | Verdict | Evidence |
+|---|---|---|---|---|
+| FR1 | Lemma R0: JW on intervals; F_q(a) local, ‖F_q(a)‖ ≤ ‖a‖ | fermionic_ring §1 @ 7b31040a | SURVIVES (cosmetic caveat) | [line-check]. (c) needs X ≠ Λ. A term whose support is the whole ring, e.g. quasi-local tails of Lemma A at small J, only gets ‖F_q(a)‖ ≤ 2‖a‖ (from a = a⁽⁰⁾ + PB). This is a harmless constant, but should be stated |
+| FR2 | Lemma R1: string nets exist, chosen per skeleton component | §2 | SURVIVES | [line-check]. A spanning-tree path in the incidence graph stays in the footprint, and the winding arc avoids τ = 0 |
+| FR3 | Lemma R2: (i) s = p(τ)(−1)^{n(τ)} constant, gauge turns propagators into F_s(·); (ii) event signs, including the P-bookkeeping for cut-crossing slices | §3 | SURVIVES | [line-check]: R2(ii) re-derived. The output-side P equals s(−1)^{n_c(τ⁺)+ν_e}, which gives (−1)^{(π+χ)ν}. [independent] `multibit_families.py`: 2-bit cells with random complex N-conserving two-cell code terms. Scenario E: a pair event through the cut bond (χ = 1) while another component holds one strand (ν odd). Agrees to 5e-14 |
+| FR4 | Lemma R3: cross signs = Koszul signs (Φ counting) | §4 | SURVIVES | [line-check]: every ΔΦ case was rechecked, and the final sum gives Σ_{e odd} n_{c′}(τ_e). [independent] Linked pairs: `single_excursion.py` (fermion product = −spin, both spatial orders) and multibit scenario C (1.6e-14). Dropping the Koszul sign gives relative error 2.0 |
+| FR5 | Theorem R (per skeleton family) | §5 | SURVIVES | [rerun] `check_families.py`: ALL PASS, 56 s, ≤ 1.4e-15 (negative controls fail as stated). [independent] 15 multi-bit families (cut-crossing χ = 1, τ = 0 straddle, linked pair, hopping strand, pair event across the cut; 3 seeds) agree to ≤ 2.9e-13 with fit residuals ≤ 1.8e-14. Extra negative control: a strand run on a non-defect cell keeps every fitted f_e local (residual 7e-15) but is off by 36%. So the footprint condition on string nets is essential, not cosmetic |
+| FR6 | Corollary R: four convergent expansions 𝒲^F_{s,b} with Theorem 3 bounds | §5 | SURVIVES | [line-check]. ⋆_F is commutative on even words, and the norm is unchanged (signs have modulus 1). The P-sector factor (−1)^{n_γ(0⁺)} is multiplicative over polymers. ∂-re-expansion is algebra after the gauge, with ‖F_s(k_X)‖ ≤ ‖k_X‖ (FR1). Note: 𝒲^F_{s,P} is not time-translation invariant (τ = 0 sign), and 𝒲^F_{s,·} is not space-translation invariant at the cut. Both are stated |
+| FR7 | global_check: {0,1,D} ring, Σ_s Tr[Π_s e^{−βH^F_s}] exact with s = total parity; code-parity twist wrong by ≈ 3% | §8 | SURVIVES | [rerun] identical output. [independent] Section F toy D (my own model, L = 4–6, β = 3, mobile D crossing the cut): P_tot exact to 1e-14; code-parity twist off by 7e-2 to 1.3e-1; code-parity time-0 projector alone off by 3e-2 to 4.5e-2 |
+| FR8 | "No grading of the defects is used; semionic heads (Lemma C) allowed" | Summary, §0.3 | SURVIVES [line-check + assessment] | Theorem R concerns code words only; the auxiliary factor enters as scalar traces. This is consistent with section F toy S, where no *letter-level* fixed-twist rule works (16 gradings), and is not contradicted by it: Corollary R is polymer-level. No full-model numerical test with semionic defects exists, because no operator identity is available to compare against |
+| FR9 | §6: each (s, b) term is a Gaussian Grassmann integral with covariance g_{s,b}; "the RG must be run in all four spin structures … standard" | §6 [recalled] | **GAP** | For b = P the zero Matsubara frequency is present, so there is no 1/β infrared cutoff, only the finite-J level spacing. If H_{0,s} has an exact zero level, Tr[(−1)^N e^{−βH_{0,s}}] = Π_k(1 − e^{−βε_k}) = 0 and the normalized measure P_{s,P}(dψ) does not exist. Example: XX code at half filling (μ = 0), s = −1 (periodic), J ≡ 0 mod 4, levels k = ±π/2. Corollary R itself is an operator identity and is unaffected. The Grassmann/RG input needs the zero-mode (or small-denominator) caveat for the P sectors |
+| FR10 | construction/README edits: Prop. 4 retagged (open chains only; ring → fermionic_ring), slot factor ≤ 2.75 in the box ≤ 1/2, Remark 1 scale t¹²\|T00\| | construction @ 391ff6eb | SURVIVES | [line-check]: 1 + ½ + ½ + ¼ + ½ = 2.75, and (iv) maps into the box since its outputs are 4ε/Δ_min and 3η = 3/128. Wording nit: line 18 says "on open chains as in §7", but §7's proof omits the Koszul signs even there (the §7 edit says so). Read T as fermionic time ordering |
+| R0‴ (update) | Sweep 5: "correct form couples every odd excursion to the cut-bond sign non-locally" | sweep5 lemmaE_construction.md | superseded | True in the code-parity gauge. The string-net gauge (Lemma R2) confines it to the global labels (s, b). Agrees with `single_excursion.py` |
+
+**Net.** The fermionic form of Lemma E on the ring now **survives** as an exact identity, Corollary R,
+with four spin structures. Its two new ingredients, the total-parity label s = p·(−1)^n (equivalently
+P_tot when defects can be graded) and Koszul-signed merging, are exactly the two failure modes found
+independently by the section F bench before the sibling's push. The one open item is the Grassmann
+step for the periodic-time sectors (FR9).
+
 ## Reproducing
 
 From this folder (numpy, scipy):
@@ -418,6 +446,8 @@ python3 ring_parity_test.py   # ~35 s, first bench (code-parity sectors), ring_p
 python3 ring_gradings.py      # ~2 min, toys D and S, all gradings, ring_gradings.json
 python3 ring_cutdiag.py       # ~1 min, toy D ingredient-by-ingredient, ring_cutdiag.json
 python3 single_excursion.py   # ~5 s, single / straddling / linked excursions, single_excursion.out
+python3 multibit_families.py  # ~3 min, Theorem R with 2-bit cells, multibit_families.json
+python3 -c 'import multibit_families as m; m.negative_controls()'   # ~30 s
 ```
 
 ## Provenance
