@@ -1,0 +1,20 @@
+q3_S_noC6 15 {'o1': np.float64(0.0), 'o3': np.float64(0.0), 'gap2': np.float64(2.0), 'gap4': np.float64(4.0), 'F4': np.float64(0.0), 'F5': np.float64(2.6645352591003757e-14), 'dims': (1364, 309, 159), 'B0-1': np.float64(1.4210854715202004e-14), 'herm': [2.1316282072803006e-14, 8.526512829121202e-14, 1.851674369390821e-11]}
+order 6
+    diag n 75 max 117.3333 ex ((0, 5), (0, 5), 6)
+    b_onebody_residue_hop_pure n 45 max 15.0849 ex ((0,), (1,), 2)
+    a_Na_conserving_offdiag n 105 max 42.6667 ex ((0, 5), (6, 14), 8)
+    c_Na_changing_multibody n 90 max 15.0849 ex ((0, 3), (1, 6), 7)
+    b_onebody_residue_hop_assisted n 225 max 30.1699 ex ((0, 6), (1, 6), 7)
+   IRREDUCIBLE at range 8: {}
+order 7
+    d_Nchanging n 345 max 94.2809 ex ((0,), (0, 7), 8)
+   IRREDUCIBLE at range 8: {'N-changing_N2->3': {'n': 1020, 'max': 57.75161133197971, 'ex': ((0, 5), (2, 7, 14))}, 'N-changing_N3->2': {'n': 1020, 'max': 57.7516113319797, 'ex': ((0, 3, 8), (1, 6))}}
+order 8
+    d_Nchanging n 60 max 158.3919 ex ((), (4, 13), 7)
+    diag n 75 max 568.8392 ex ((1, 6), (1, 6), 6)
+    b_onebody_residue_hop_pure n 75 max 240.9783 ex ((3,), (14,), 5)
+    a_Na_conserving_offdiag n 270 max 387.0623 ex ((0, 5), (6, 14), 8)
+    c_Na_changing_multibody n 960 max 357.7991 ex ((0, 8), (4, 12), 12)
+    b_onebody_residue_hop_assisted n 300 max 479.261 ex ((1, 9), (2, 9), 9)
+   IRREDUCIBLE at range 8: {'N-changing_N1->3': {'n': 675, 'max': 222.05887450304573, 'ex': ((0,), (1, 6, 9))}, 'Na-changing-1move_N2->2': {'n': 300, 'max': 350.7880892774875, 'ex': ((1, 9), (2, 9))}, 'Na-changing-2move_N2->2': {'n': 1320, 'max': 357.79906963711187, 'ex': ((0, 8), (4, 12))}, 'Na-conserving_N2->2': {'n': 330, 'max': 273.35911464500816, 'ex': ((0, 7), (3, 10))}, 'N-changing_N3->1': {'n': 675, 'max': 222.0588745030461, 'ex': ((1, 6, 13), (7,))}, 'Na-changing-1move_N3->3': {'n': 330, 'max': 145.04038567088543, 'ex': ((1, 4, 9), (4, 9, 14))}, 'Na-changing-2move_N3->3': {'n': 2730, 'max': 340.2957188650467, 'ex': ((1, 6, 9), (2, 7, 12))}, 'Na-conserving_N3->3': {'n': 370, 'max': 732.3120178166671, 'ex': ((0, 3, 10), (1, 6, 9))}}
+time 7.69340705871582

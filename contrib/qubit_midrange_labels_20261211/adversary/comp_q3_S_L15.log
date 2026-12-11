@@ -4,7 +4,7 @@ order 6
    IRREDUCIBLE at range 8: {}
 order 7
     d_Nchanging n 345 max 83.2904 ex ((5,), (2, 5), 4)
-   IRREDUCIBLE at range 8: {}
+   IRREDUCIBLE at range 8: {'N-changing_N2->3': {'n': 330, 'max': 42.6666666666667, 'ex': ((0, 5), (2, 7, 14))}, 'N-changing_N3->2': {'n': 330, 'max': 42.6666666666667, 'ex': ((0, 3, 8), (1, 6))}}
 order 8
     d_Nchanging n 45 max 42.2917 ex ((), (0, 6), 7)
     diag n 75 max 181.3718 ex ((0, 5), (0, 5), 6)
@@ -12,5 +12,5 @@ order 8
     a_Na_conserving_offdiag n 165 max 383.2356 ex ((0, 8), (9, 14), 8)
     c_Na_changing_multibody n 825 max 128.0 ex ((5, 13), (6, 14), 9)
     b_onebody_residue_hop_assisted n 270 max 227.0817 ex ((0, 5), (0, 6), 7)
-   IRREDUCIBLE at range 8: {'Na-changing-1move': {'n': 240, 'max': 31.89388300666178, 'ex': ((1, 7), (1, 11))}, 'Na-changing-2move': {'n': 1050, 'max': 128.00000000000003, 'ex': ((5, 13), (6, 14))}, 'Na-conserving': {'n': 210, 'max': 122.56517540566836, 'ex': ((0, 5), (3, 11))}}
-time 7.966845989227295
+   IRREDUCIBLE at range 8: {'N-changing_N1->3': {'n': 450, 'max': 256.0, 'ex': ((0,), (1, 6, 9))}, 'Na-changing-1move_N2->2': {'n': 240, 'max': 31.89388300666178, 'ex': ((1, 7), (1, 11))}, 'Na-changing-2move_N2->2': {'n': 1050, 'max': 128.00000000000003, 'ex': ((5, 13), (6, 14))}, 'Na-conserving_N2->2': {'n': 210, 'max': 122.56517540566836, 'ex': ((0, 5), (3, 11))}, 'N-changing_N3->1': {'n': 450, 'max': 256.0, 'ex': ((0, 5, 8), (14,))}, 'Na-changing-1move_N3->3': {'n': 330, 'max': 136.42732527237496, 'ex': ((5, 10, 13), (4, 10, 13))}, 'Na-changing-2move_N3->3': {'n': 1650, 'max': 121.86262615955994, 'ex': ((0, 3, 6), (0, 7, 12))}, 'Na-conserving_N3->3': {'n': 280, 'max': 618.4573351002817, 'ex': ((0, 5, 8), (2, 9, 14))}}
+time 7.774167060852051

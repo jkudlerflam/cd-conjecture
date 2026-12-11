@@ -1,0 +1,15 @@
+IRR8 6 {}
+order 6
+    a_Na_conserving_offdiag n 112 max 1.0 max/t 1.0 ex ((0,), (4,), 5)
+    diag n 128 max 11.3333 max/t 11.3333 ex ((4, 9, 14), (4, 9, 14), 11)
+IRR8 7 {'N-changing_N2->3': {'n': 96, 'max': 1.0000000000000138, 'ex': ((3, 14), (3, 10, 14))}, 'N-changing_N3->2': {'n': 96, 'max': 1.0000000000000036, 'ex': ((1, 5, 12), (1, 5))}}
+order 7
+    d_Nchanging n 544 max 5.3333 max/t 5.3333 ex ((0, 4), (0, 4, 9), 10)
+IRR8 8 {'Na-conserving_N2->2': {'n': 160, 'max': 1.0000000000000187, 'ex': ((1, 9), (5, 9))}, 'Na-changing-2move_N2->2': {'n': 288, 'max': 1.5000000000000013, 'ex': ((1, 7), (4, 13))}, 'Na-changing-1move_N2->2': {'n': 192, 'max': 2.6666666666666785, 'ex': ((2, 10), (5, 10))}, 'Na-changing-1move_N3->3': {'n': 416, 'max': 5.500000000000045, 'ex': ((1, 5, 10), (5, 10, 14))}, 'Na-conserving_N3->3': {'n': 96, 'max': 1.0000000000000044, 'ex': ((2, 6, 14), (2, 6, 10))}, 'Na-changing-2move_N3->3': {'n': 128, 'max': 0.5000000000000016, 'ex': ((0, 4, 8), (1, 8, 12))}}
+order 8
+    diag n 169 max 930.0 max/t 930.0 ex ((1, 9, 13), (1, 9, 13), 9)
+    d_Nchanging n 192 max 6.6667 max/t 6.6667 ex ((), (0, 10), 7)
+    b_onebody_residue_hop_pure n 64 max 175.0 max/t 175.0 ex ((0,), (1,), 2)
+    a_Na_conserving_offdiag n 192 max 8.0 max/t 8.0 ex ((1,), (5,), 5)
+    b_onebody_residue_hop_assisted n 528 max 180.6667 max/t 180.6667 ex ((0, 5, 11), (0, 6, 11), 12)
+    c_Na_changing_multibody n 272 max 1.5 max/t 1.5 ex ((1, 7), (4, 13), 11)

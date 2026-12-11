@@ -1,0 +1,22 @@
+q3_heavy_R7 15 {'o1': np.float64(0.0), 'o3': np.float64(0.0), 'gap2': np.float64(2.0), 'gap4': np.float64(4.0), 'F4': np.float64(0.0), 'F5': np.float64(0.0), 'dims': (1364, 309, 159), 'B0-1': np.float64(0.0), 'herm': [2.1316282072803006e-14, 9.592326932761353e-14, 2.5295321393059567e-12]}
+order 6
+    diag n 75 max 0.5 ex ((0, 5), (0, 5), 6)
+    d_Nchanging n 30 max 1.0 ex ((0,), (10, 13), 6)
+    a_Na_conserving_offdiag n 15 max 0.25 ex ((0, 5), (6, 14), 8)
+   IRREDUCIBLE at range 8: {}
+order 7
+    b_onebody_residue_hop_pure n 60 max 2.6667 ex ((0,), (10,), 6)
+    a_Na_conserving_offdiag n 90 max 1.0 ex ((0,), (3,), 4)
+    d_Nchanging n 30 max 0.05 ex ((0,), (0, 9), 7)
+    c_Na_changing_multibody n 135 max 2.3333 ex ((0, 5), (1, 6), 7)
+    b_onebody_residue_hop_assisted n 255 max 5.3333 ex ((0, 5), (5, 14), 7)
+   IRREDUCIBLE at range 8: {'N-changing_N1->3': {'n': 60, 'max': 1.0, 'ex': ((0,), (0, 6, 9))}, 'Na-changing-2move_N2->2': {'n': 60, 'max': 1.0, 'ex': ((0, 3), (4, 11))}, 'N-changing_N2->3': {'n': 120, 'max': 0.25, 'ex': ((0, 5), (6, 9, 14))}, 'Na-changing-1move_N2->2': {'n': 60, 'max': 1.0, 'ex': ((0, 7), (0, 8))}, 'Na-changing-2move_N3->3': {'n': 90, 'max': 1.0, 'ex': ((0, 3, 6), (1, 6, 11))}, 'N-changing_N3->1': {'n': 60, 'max': 1.0, 'ex': ((0, 3, 8), (4,))}, 'Na-changing-1move_N3->3': {'n': 60, 'max': 1.0, 'ex': ((0, 3, 8), (0, 5, 8))}, 'N-changing_N3->2': {'n': 120, 'max': 0.25, 'ex': ((0, 3, 8), (0, 9))}}
+order 8
+    diag n 75 max 2.7917 ex ((0, 5), (0, 5), 6)
+    b_onebody_residue_hop_pure n 15 max 0.0333 ex ((0,), (1,), 2)
+    d_Nchanging n 540 max 16.5 ex ((0,), (10, 13), 6)
+    b_onebody_residue_hop_assisted n 240 max 0.5833 ex ((0, 7), (7, 14), 9)
+    c_Na_changing_multibody n 285 max 0.75 ex ((0, 7), (1, 8), 9)
+    a_Na_conserving_offdiag n 15 max 3.5833 ex ((0, 5), (6, 14), 8)
+   IRREDUCIBLE at range 8: {'N-changing_N0->3': {'n': 30, 'max': 3.0, 'ex': ((), (0, 3, 8))}, 'N-changing_N1->2': {'n': 120, 'max': 3.0, 'ex': ((0,), (1, 8))}, 'N-changing_N1->3': {'n': 105, 'max': 1.5, 'ex': ((0,), (1, 6, 9))}, 'N-changing_N2->1': {'n': 120, 'max': 3.0, 'ex': ((0, 6), (13,))}, 'N-changing_N2->3': {'n': 1395, 'max': 20.333333333333332, 'ex': ((0, 7), (4, 11, 14))}, 'Na-changing-2move_N2->2': {'n': 360, 'max': 0.75, 'ex': ((0, 7), (1, 8))}, 'Na-changing-1move_N2->2': {'n': 210, 'max': 0.5500000000000682, 'ex': ((0, 7), (7, 14))}, 'N-changing_N3->2': {'n': 1395, 'max': 20.333333333333332, 'ex': ((0, 3, 8), (4, 11))}, 'Na-changing-2move_N3->3': {'n': 270, 'max': 0.5000000000000007, 'ex': ((1, 6, 9), (0, 5, 10))}, 'Na-conserving_N3->3': {'n': 90, 'max': 2.9166666666666665, 'ex': ((0, 3, 8), (2, 9, 12))}, 'N-changing_N3->0': {'n': 30, 'max': 3.0, 'ex': ((0, 3, 8), ())}, 'Na-changing-1move_N3->3': {'n': 150, 'max': 0.125, 'ex': ((0, 3, 8), (0, 5, 8))}, 'N-changing_N3->1': {'n': 105, 'max': 1.5, 'ex': ((0, 3, 8), (9,))}}
+time 7.804264783859253

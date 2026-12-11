@@ -1,0 +1,15 @@
+q1_heavy_R8 16 {'o1': np.float64(0.0), 'o3': np.float64(0.0), 'gap2': np.float64(2.0), 'gap4': np.float64(2.666666666666666), 'F4': np.float64(0.0), 'F5': np.float64(0.0), 'dims': (2207, 453, 173), 'B0-1': np.float64(0.0), 'herm': [3.552713678800501e-15, 1.3766765505351941e-14, 1.4210854715202004e-13]}
+order 6
+    diag n 32 max 0.25 ex ((0, 5), (0, 5), 6)
+    a_Na_conserving_offdiag n 16 max 0.25 ex ((0, 5), (4, 13), 9)
+   IRREDUCIBLE at range 8: {'Na-conserving_N2->2': {'n': 32, 'max': 0.25, 'ex': ((0, 5), (4, 13))}, 'Na-conserving_N3->3': {'n': 32, 'max': 0.25, 'ex': ((0, 5, 9), (1, 5, 12))}}
+order 7
+    d_Nchanging n 64 max 0.5 ex ((0,), (2, 11), 8)
+   IRREDUCIBLE at range 8: {'N-changing_N2->3': {'n': 144, 'max': 0.33333333333333326, 'ex': ((1, 7), (1, 6, 11))}, 'N-changing_N3->2': {'n': 144, 'max': 0.33333333333333326, 'ex': ((0, 5, 11), (1, 11))}}
+order 8
+    b_onebody_residue_hop_assisted n 336 max 0.8333 ex ((4, 12), (4, 14), 9)
+    c_Na_changing_multibody n 512 max 0.7917 ex ((0, 9), (1, 11), 9)
+    diag n 56 max 1.9 ex ((0, 8), (0, 8), 9)
+    a_Na_conserving_offdiag n 32 max 2.275 ex ((7, 14), (10, 15), 9)
+   IRREDUCIBLE at range 8: {'N-changing_N1->3': {'n': 128, 'max': 0.5, 'ex': ((0,), (0, 5, 10))}, 'Na-changing-2move_N2->2': {'n': 864, 'max': 0.7916666666666669, 'ex': ((0, 9), (1, 11))}, 'Na-changing-1move_N2->2': {'n': 320, 'max': 0.8333333333333373, 'ex': ((4, 12), (4, 14))}, 'Na-conserving_N2->2': {'n': 64, 'max': 2.275000000000007, 'ex': ((10, 15), (7, 14))}, 'Na-changing-1move_N3->3': {'n': 512, 'max': 0.16666666666671404, 'ex': ((0, 4, 8), (0, 4, 9))}, 'Na-conserving_N3->3': {'n': 112, 'max': 1.7750000000000001, 'ex': ((0, 5, 9), (1, 5, 12))}, 'Na-changing-2move_N3->3': {'n': 736, 'max': 0.7916666666666669, 'ex': ((0, 6, 12), (0, 4, 11))}, 'N-changing_N3->1': {'n': 128, 'max': 0.5000000000000001, 'ex': ((0, 5, 11), (14,))}}
+time 17.855706214904785

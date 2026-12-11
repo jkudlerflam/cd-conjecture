@@ -1,0 +1,11 @@
+order 6 IRREDUCIBLE range-8: {}
+    a_Na_conserving_offdiag {'n': 54, 'max': np.float64(1.0), 'n_span_gt_R': 0, 'max_span_gt_R': 0.0, 'example': ((0, 5), (6, 17), 8), 'example_big': None}
+order 7 IRREDUCIBLE range-8: {'N-changing_N2->3': {'n': 216, 'max': 1.0, 'ex': ((0, 5), (6, 9, 17))}, 'N-changing_N3->2': {'n': 216, 'max': 1.0, 'ex': ((0, 3, 8), (0, 9))}}
+    d_Nchanging {'n': 216, 'max': np.float64(1.0), 'n_span_gt_R': 108, 'max_span_gt_R': np.float64(1.0), 'example': ((0, 5), (6, 9, 17), 11), 'example_big': (11, (0, 5), (6, 9, 17), 11)}
+order 8 IRREDUCIBLE range-8: {'N-changing_N1->3': {'n': 108, 'max': 3.0, 'ex': ((0,), (1, 6, 9))}, 'Na-changing-2move_N2->2': {'n': 324, 'max': 3.0, 'ex': ((0, 7), (1, 8))}, 'Na-changing-1move_N2->2': {'n': 72, 'max': 1.0, 'ex': ((0, 7), (0, 8))}, 'N-changing_N3->1': {'n': 108, 'max': 3.0, 'ex': ((0, 3, 8), (9,))}, 'Na-changing-2move_N3->3': {'n': 1260, 'max': 3.0, 'ex': ((0, 5, 11), (5, 10, 17))}, 'Na-conserving_N3->3': {'n': 360, 'max': 10.666666666666666, 'ex': ((0, 3, 10), (4, 9, 15))}, 'Na-changing-1move_N3->3': {'n': 252, 'max': 1.0, 'ex': ((0, 3, 10), (0, 3, 11))}}
+    d_Nchanging {'n': 108, 'max': np.float64(3.0), 'n_span_gt_R': 108, 'max_span_gt_R': np.float64(3.0), 'example': ((0,), (1, 6, 9), 10), 'example_big': (10, (0,), (1, 6, 9), 10)}
+    c_Na_changing_multibody {'n': 1044, 'max': np.float64(3.0), 'n_span_gt_R': 648, 'max_span_gt_R': np.float64(3.0), 'example': ((0, 5), (1, 6), 7), 'example_big': (9, (0, 7), (1, 8), 9)}
+    a_Na_conserving_offdiag {'n': 270, 'max': np.float64(13.0), 'n_span_gt_R': 90, 'max_span_gt_R': np.float64(10.666666666666666), 'example': ((0, 5), (6, 17), 8), 'example_big': (14, (0, 3, 10), (4, 9, 15), 14)}
+    b_onebody_residue_hop_assisted {'n': 234, 'max': np.float64(2.0), 'n_span_gt_R': 0, 'max_span_gt_R': 0.0, 'example': ((0, 3, 10), (0, 3, 11), 12), 'example_big': None}
+    diag {'n': 54, 'max': np.float64(0.5), 'n_span_gt_R': 0, 'max_span_gt_R': 0.0, 'example': ((0, 5, 10), (0, 5, 10), 11), 'example_big': None}
+time 83.10320353507996 {'o1': np.float64(0.0), 'o3': np.float64(0.0), 'gap2': np.float64(1.9999999999999791), 'gap4': np.float64(4.0), 'F4': np.float64(0.0), 'F5': np.float64(0.0), 'dims': (5695, 973, 439), 'B0-1': np.float64(0.0), 'herm': [2.1316282072803006e-14, 9.592326932761353e-14, 9.094947017729282e-13]}
