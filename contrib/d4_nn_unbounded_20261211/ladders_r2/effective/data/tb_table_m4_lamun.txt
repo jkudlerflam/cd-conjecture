@@ -1,0 +1,32 @@
+{"tau": 0.1, "W": 1000, "lam_like": 10, "lam_un": -1} a_like 1.86 d1:[-5.91,0.69] d2:[-1.55,2.81] fiterr 1e-04 MIX
+{"tau": 0.1, "W": 1000, "lam_like": 10, "lam_un": -2} a_like 1.86 d1:[-38.15,2.90] d2:[-1.99,2.59] fiterr 1e-04 MIX
+/home/user/cd-conjecture/contrib/d4_nn_unbounded_20261211/ladders_r2/effective/labelchain.py:35: RuntimeWarning: divide by zero encountered in scalar divide
+  a_e = (L - np.pi / ps[0]) / 2
+/home/user/cd-conjecture/contrib/d4_nn_unbounded_20261211/ladders_r2/effective/labelchain.py:36: RuntimeWarning: divide by zero encountered in scalar divide
+  a_o = (L - 2 * np.pi / ps[1]) / 2
+/home/user/cd-conjecture/contrib/d4_nn_unbounded_20261211/ladders_r2/effective/labelchain.py:37: RuntimeWarning: invalid value encountered in scalar subtract
+  x0 = [(a_e + a_o) / 2, (a_e + a_o) / 2, (a_e - a_o) / 2]
+{"tau": 0.1, "W": 1000, "lam_like": 10, "lam_un": -3} two-body BOUND state or fit failure (ValueError)
+{"tau": 0.1, "W": 1000, "lam_like": 1000, "lam_un": -1} a_like 2.43 d1:[-5.91,0.69] d2:[-1.55,2.81] fiterr 1e-04 MIX
+{"tau": 0.1, "W": 1000, "lam_like": 1000, "lam_un": -2} a_like 2.43 d1:[-38.15,2.90] d2:[-1.99,2.59] fiterr 1e-04 MIX
+{"tau": 0.1, "W": 1000, "lam_like": 1000, "lam_un": -3} two-body BOUND state or fit failure (ValueError)
+{"tau": 0.3, "W": 1000, "lam_like": 10, "lam_un": -1} a_like 2.03 d1:[-1.95,0.87] d2:[2.74,4.29] fiterr 2e-05 demix
+{"tau": 0.3, "W": 1000, "lam_like": 10, "lam_un": -2} a_like 2.03 d1:[-21.14,4.74] d2:[2.50,4.19] fiterr 5e-05 demix
+/usr/local/lib/python3.13/site-packages/scipy/optimize/_lsq/common.py:423: RuntimeWarning: invalid value encountered in subtract
+  lower_dist = x - lb
+/home/user/cd-conjecture/contrib/d4_nn_unbounded_20261211/ladders_r2/effective/labelchain.py:26: RuntimeWarning: invalid value encountered in scalar multiply
+  return (1 + G * p * s) * (s + G * p - Am * p * c) - (Ap * p - G * p * c) * (c + Am * p * s)
+/home/user/cd-conjecture/contrib/d4_nn_unbounded_20261211/ladders_r2/effective/labelchain.py:26: RuntimeWarning: invalid value encountered in scalar subtract
+  return (1 + G * p * s) * (s + G * p - Am * p * c) - (Ap * p - G * p * c) * (c + Am * p * s)
+/usr/local/lib/python3.13/site-packages/scipy/optimize/_numdiff.py:709: RuntimeWarning: invalid value encountered in scalar subtract
+  dx = [(x0[i] + h[i]) - x0[i] for i in range(n)]
+{"tau": 0.3, "W": 1000, "lam_like": 10, "lam_un": -3} two-body BOUND state or fit failure (ValueError)
+{"tau": 0.3, "W": 1000, "lam_like": 1000, "lam_un": -1} a_like 2.71 d1:[-1.95,0.87] d2:[2.74,4.29] fiterr 2e-05 demix
+{"tau": 0.3, "W": 1000, "lam_like": 1000, "lam_un": -2} a_like 2.71 d1:[-21.14,4.74] d2:[2.50,4.19] fiterr 5e-05 MIX
+{"tau": 0.3, "W": 1000, "lam_like": 1000, "lam_un": -3} two-body BOUND state or fit failure (ValueError)
+{"tau": 1, "W": 1000, "lam_like": 10, "lam_un": -1} a_like 2.26 d1:[0.37,1.21] d2:[3.05,3.42] fiterr 7e-06 demix
+{"tau": 1, "W": 1000, "lam_like": 10, "lam_un": -2} a_like 2.26 d1:[-12.90,6.62] d2:[2.71,3.13] fiterr 2e-05 demix
+{"tau": 1, "W": 1000, "lam_like": 10, "lam_un": -3} two-body BOUND state or fit failure (ValueError)
+{"tau": 1, "W": 1000, "lam_like": 1000, "lam_un": -1} a_like 3.14 d1:[0.37,1.21] d2:[3.05,3.42] fiterr 7e-06 MIX
+{"tau": 1, "W": 1000, "lam_like": 1000, "lam_un": -2} a_like 3.14 d1:[-12.90,6.62] d2:[2.71,3.13] fiterr 2e-05 MIX
+{"tau": 1, "W": 1000, "lam_like": 1000, "lam_un": -3} two-body BOUND state or fit failure (ValueError)

@@ -1,1 +1,5 @@
-x=-0.5 
+x=-0.5 m 3 N 48 chi 300 E -41.7274196140  c_even 1.995 c_odd 1.925 c_all 1.968  Smid 1.9633  chi_max_used 300
+x=0 m 3 N 48 chi 300 E -38.1403765933  c_even 2.201 c_odd 1.797 c_all 2.048  Smid 1.7436  chi_max_used 300
+x=0.5 m 3 N 48 chi 300 E -35.5086224347  c_even 2.330 c_odd 1.619 c_all 2.062  Smid 1.6235  chi_max_used 300
+x=0.9 m 3 N 48 chi 300 E -33.9008773824  c_even 2.348 c_odd 1.541 c_all 2.043  Smid 1.5878  chi_max_used 300
+x=1.5 m 3 N 48 chi 300 E -32.0949903206  c_even 2.357 c_odd 1.608 c_all 2.074  Smid 1.6121  chi_max_used 300

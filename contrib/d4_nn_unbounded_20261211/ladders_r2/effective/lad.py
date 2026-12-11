@@ -9,7 +9,7 @@ Model (all energies in the leading-order coefficient, i.e. units of r^6 for m=3,
   L_graph = graph Laplacian of allowed hops by +-m (degree - adjacency); hop amplitude is -t.
   For m=3,4 this equals the literal leading model of DERIVATION.md eq. (1) (checked in tests.py against leading.py);
   in K-form H_leg = K_m + 2tN.  For m=5,6: F_m = {1..8}\{m}, t_m from HIGHER_ORDER.md (19), single-residue blocks are
-  exactly the SWAP Laplacian (V_diag=0, as proved there); the unlike-gap potentials are NOT known and are a parameter.
+  exactly the SWAP Laplacian (V_diag=0, as proved there); the unlike-gap potentials: literal values from vdiag_m56.py (kappa=None), or phenomenological kappa.
 Phases: optional species twist phi[a] (flux for residue a), spread uniformly: every hop by +m of a residue-a particle
   picks up exp(i phi[a] m / L).  Conserved: residue content (N_0..N_{m-1}), T^m momentum.
 """
@@ -35,11 +35,19 @@ def params(m, kappa=None):
     else:
         t = {5: T5, 6: T6}.get(m, 1.0)
         F = [f for f in range(1, max(9, m)) if f != m]
-        k = 0.0 if kappa is None else kappa
-        # phenomenological: kappa*t on each unlike consecutive gap between m and 2m (the minimal unlike gaps)
-        for g in range(m + 1, 2 * m):
-            if g not in F:
-                U[g] = k * t
+        if kappa is None and m in (5, 6):
+            # literal order-r^8 pair potentials (units of t_m) from vdiag_m56.py (open L=15 / L=16 Schur hierarchy);
+            # gaps beyond 14 (m=5) / 15 (m=6) not computed -> truncated to zero
+            tab = {5: {9: 2.200271, 11: 2.265283, 12: 2.779508, 13: 2.350447, 14: 0.135560},
+                   6: {9: 11.384615, 10: 7.724455, 11: 2.203441, 13: 2.210989, 14: 2.474725, 15: 0.440873}}[m]
+            for g, v in tab.items():
+                U[g] = v * t
+        else:
+            k = 0.0 if kappa is None else kappa
+            # phenomenological: kappa*t on each unlike consecutive gap between m and 2m (minimal unlike gaps)
+            for g in range(m + 1, 2 * m):
+                if g not in F:
+                    U[g] = k * t
     return dict(m=m, t=t, F=F, U=U)
 
 

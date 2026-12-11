@@ -1,0 +1,1 @@
+m 3 N 48 chi 300 E -527.9408722287  c_even 2.134 c_odd 1.847 c_all 2.026  Smid 1.7980  chi_max_used 300
