@@ -1,0 +1,10 @@
+REAL  fermi_wall3.json LLLRRR True {'RR<->LL': 3, 'LR->LR': 5}
+PROXY F=3 LRLRLR True {'LR->LR': 5, 'RR<->LL': 3}
+REAL  fermi_wall6.json LLLLRRRR True {'RR<->LL': 8, 'LL<->LL': 1, 'LR->LR': 10, 'RR<->RR': 1}
+PROXY F=4 LRLRLRLR False {'LR->LR': 16, 'LL<->LL': 2, 'RR<->RR': 2}
+nesting fermi_wall2.json [(0.8094, '9.4e-09', True, '1.9e-08'), (2.3322, '9.4e-09', True, '1.9e-08')]
+nesting fermi_wall3.json [(0.3888, '2.1e-09', True, '1.0e-08'), (1.5708, '2.0e-09', True, '0.0e+00'), (2.7528, '2.1e-09', True, '1.0e-08')]
+nesting fermi_model_wall_n4.json [(1.1264, '4.4e-10', True, '9.4e-10'), (2.0151, '4.4e-10', True, '9.4e-10')]
+nesting fermi_model_wall_n5.json [(0.8216, '1.0e-10', True, '4.6e-10'), (1.5708, '1.0e-10', True, '0.0e+00'), (2.32, '1.0e-10', True, '4.6e-10')]
+nesting fermi_wall6.json [(0.5875, '2.6e-11', True, '1.9e-10'), (1.2573, '2.4e-11', True, '5.3e-11'), (1.8843, '2.4e-11', True, '5.3e-11'), (2.5541, '2.6e-11', True, '1.9e-10')]
+nesting fermi_wall10.json [(0.5055, '1.3e-13', True, '1.6e-12'), (0.9703, '8.8e-14', True, '6.2e-13'), (1.3736, '8.7e-14', True, '2.0e-13'), (1.768, '8.7e-14', True, '2.0e-13'), (2.1712, '8.8e-14', True, '6.2e-13'), (2.6361, '1.3e-13', True, '1.6e-12')]

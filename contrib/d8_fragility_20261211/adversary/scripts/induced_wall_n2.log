@@ -1,0 +1,9 @@
+/home/user/wt/adversary2/contrib/d8_fragility_20261211/adversary/scripts/induced.py:20: RuntimeWarning: divide by zero encountered in divide
+  s+=np.sum(np.where((E[:,m]<0)&(E2[:,m2]>0),ov/(E2[:,m2]-E[:,m]),0))+np.sum(np.where((E[:,m]>0)&(E2[:,m2]<0),ov/(E[:,m]-E2[:,m2]),0))
+Cooper first-order per t^2: (54.39185747240417+0j)  induced per t^4: (2554569204182009+0j)  forward g03: (-54.39185603798952+0j) (93855244919875.06+0j)
+t=1.000e-08 ratio induced/first(Cooper)=0.0047 lmax l=1e+07
+t=3.000e-08 ratio induced/first(Cooper)=0.0423 lmax l=1e+07
+t=1.000e-07 ratio induced/first(Cooper)=0.47 strong l=4.43e+06
+t=3.000e-07 ratio induced/first(Cooper)=4.23 strong l=1.385e+05
+t=1.000e-06 ratio induced/first(Cooper)=47 strong l=1358
+t=1.000e-05 ratio induced/first(Cooper)=4.7e+03 strong l=0

@@ -1,0 +1,2 @@
+final DMRG state not in canonical form up to norm_tol=1.00e-05: norm_err=9.96e-05
+{"F": 3, "var": "C0.3n", "V": 0.5, "L": 96, "chi": 192, "dn": 1, "E": -28.997867654402604, "E_free": -39.78176259572554, "trunc": 1.6364693685891512e-05, "sec": 375.33124923706055}
