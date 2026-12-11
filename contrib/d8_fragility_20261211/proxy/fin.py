@@ -78,7 +78,7 @@ def run(F, var, V, L, chi):
             occ[np.round(np.linspace(0, L-1, n)).astype(int)] = 1
         psi = MPS.from_product_state(model.lat.mps_sites(), ["full" if o else "empty" for o in occ], bc="finite")
         params = dict(mixer=True, max_E_err=1e-11, max_S_err=1e-7, min_sweeps=6, max_sweeps=30,
-                      chi_list={0: 32, 3: chi//2, 6: chi}, trunc_params=dict(chi_max=chi, svd_min=1e-11))
+                      chi_list={0: 32, 3: chi//2, 6: chi}, max_trunc_err=1.0, trunc_params=dict(chi_max=chi, svd_min=1e-11))
         t0 = time.time()
         info = dmrg.run(psi, model, params)
         out["E"][dn] = float(info["E"]); out["trunc"][dn] = float(info["sweep_statistics"]["max_trunc_err"][-1])

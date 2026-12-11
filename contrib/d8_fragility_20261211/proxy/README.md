@@ -46,6 +46,8 @@ V = 0 control at the same size or χ. The rg predictions are those in
      deficit. S_mid = 2.200, against 2.175 exact free. Base: 1.996, against 2.205 for the DMRG V = 0 control and 2.269
      exact. D₁ = 0.046 (free 0.026), against base 0.137 (free 0.091). Same result at V = 0.35.
 
+   * Keep reciprocity (Cooper) and detune the π-sums (A0.15n): no gap at L = 48.
+
    **So the F = 3 gap is a resonance (nesting/umklapp) effect, and it disappears when the resonances are detuned by more
    than 1/ξ.** A caveat: the un-normalised C0.3 band, whose Fermi velocities are as low as 0.59, is a CDW at V = 0.5.
    That is strong coupling (V/v ≈ 1), not a resonance.
@@ -54,7 +56,11 @@ V = 0 control at the same size or χ. The rg predictions are those in
    * V = −0.5: **D₁ = 0.195 and D₂ = 0.063 ≈ free**, with S_mid = 1.80. **There is a single-particle gap while pairs
      stay gapless: pairing.** In this proxy the pairs are inter-sublattice, and the relative (N_even − N_odd) mode is
      gapped.
-   * See Table 3 for L = 84 and for the detuned control.
+   * L = 84 confirms the pairing: D₁ = 0.175 against free 0.048, and D₂ = 0.053 against free 0.048. **Detuning all
+     resonances (C0.15n) removes it**: D₂ ≈ D₁ ≈ free, and the entropy deficit equals the χ-control's.
+   * V = +0.5: D₁ = 0.098 and D₂ = 0.147 (free 0.051): a CDW-like gap.
+   * **V = +1 is unresolved.** The sector energies are non-convex at L = 84 (D₁ = −0.16), so the DMRG is stuck. This
+     also casts doubt on effective_d8's "F = 4 fully gapped at V = 1".
 
 ## Table 1. F = 3, iDMRG (two-site cell, N conserved), χ = 64 / 128 / 256 / 384 [numerical]
 
@@ -92,7 +98,7 @@ pair sums: R+L sums (Cooper type) and distinct R+R versus L+L sums (umklapp, π-
 
 The iDMRG runs on the gapless generic variants (A0.3, B0.3n, C0.3n) did **not** converge: their energy was 0.04
 above the exact free value at V = 0 and was non-monotone in χ. I discarded them and used open chains for these
-variants. The A variant (reciprocal, π-sums detuned) at L = 48 is in Table 3 if it finished.
+variants. The A0.15n variant is reciprocal, keeping the Cooper resonance, with its π-sums detuned. At L = 48 and V = 0.5 it shows **no gap** (Table 3), so the Cooper resonance alone does not gap F = 3 at V = +0.5 on this scale.
 
 ## Table 3. Open-chain gaps [numerical]
 
@@ -109,10 +115,23 @@ D₁ = E(N₀+1) + E(N₀−1) − 2E(N₀) is the charge gap and D₂ = [E(N₀
 | 3 | B0.3n | 0.5 | 48 | 128 | 0.106 (0.011) | 0.161 (0.066) | 1.911 (2.328) | gapped (two pairs) |
 | 3 | C0.3n | 0.35 | 48 | 128 | 0.031 (0.026) | 0.087 (0.088) | 2.215 (2.175) | no gap |
 | 3 | C0.3n | 0.5 | 48 | 128 | 0.046 (0.026) | 0.097 (0.088) | 2.200 (2.175) | no gap |
-| 4 | base | 1 | 56 | 128 | 0.110 (0.051) | 0.196 (0.051) | 0.712 (2.850) | gapped, D₂ > D₁: CDW |
-| 4 | base | −0.5 | 56 | 128 | 0.195 (0.051) | 0.063 (0.051) | 1.796 (2.850) | **D₂ ≈ free ≪ D₁: pairing** |
+| 3 | A0.15n (reciprocal; π-sums detuned 0.15) | 0.5 | 48 | 128 | 0.035 (0.065) | 0.130 (0.109) | 2.143 (2.230) | no gap (deficit 0.09, the size of the χ-control's 0.06) |
+| 4 | base | 0 | 56 | 128 | 0.0506 (0.0509) | 0.0508 (0.0509) | 2.477 (2.850) | **DMRG control**: χ = 128 reads S 0.37 low |
+| 4 | base | −0.5 | 56 | 128 | 0.195 (0.051) | 0.063 (0.051) | 1.796 (2.850; control 2.477) | **D₂ ≈ free ≪ D₁: pairing** |
+| 4 | base | −0.5 | 84 | 160 | 0.175 (0.048) | 0.053 (0.048) | 2.391 (3.209) | pairing; single-particle gap ≈ 0.13 stable in L |
+| 4 | base | +0.5 | 56 | 128 | 0.098 (0.051) | 0.147 (0.051) | 2.182 (2.850; control 2.477) | gapped-looking, D₂ > D₁ (CDW-like) |
+| 4 | base | +1 | 56 | 128 | 0.110 (0.051) | 0.196 (0.051) | 0.712 | **unreliable**: see below |
+| 4 | base | +1 | 84 | 160 | −0.156 | −0.102 | 0.744 | **non-convex sector energies: DMRG stuck (metastable)** |
+| 4 | C0.15n (all margins ≥ 0.1 except a doubled RR 0.011; odd hoppings present) | −0.5 | 56 | 128 | −0.028 (0.022) | 0.012 (0.041) | 2.560 (2.935) | **no pairing gap** (deficit 0.38, the χ-control's 0.37) |
+| 4 | C0.15n | +1 | 56 | 128 | 0.091 (0.022) | 0.180 (0.041) | 1.344 (2.935) | still gapped (strong coupling) |
 
-PENDING_ROWS
+At F = 4, V = +1 the N₀ sector energy at L = 84 lies above the mean of its neighbours, so D₁ < 0. The truncation is
+1e-7: the DMRG sits in a low-entanglement metastable state. The L = 56 point has the same signature (trunc 1e-11 in
+N₀). So **neither my F = 4, V = +1 runs nor effective_d8's "F = 4 fully gapped at V = 1" (N = 96, same code path) are
+trustworthy** until they are redone with many random starts or with U(1) × U(1) sectors scanned. The fully
+sublattice-polarised state (one chain at filling 6/7, the other empty, so V does nothing) has exact energy 1.034 at
+L = 56 and 0.017175 per site in the bulk. Balanced DMRG at L = 56 gives 0.844, so polarisation does not win there,
+but intermediate imbalances were not scanned.
 
 ## Comparison with rg/PREDICTIONS.md
 
@@ -122,8 +141,9 @@ PENDING_ROWS
 | F=3, V<0: Cooper, ξ ≈ 270 at V = −1 | no gap visible up to ξ_χ ≈ 42 | consistent (not testable) |
 | F=3, V=−2: c ≈ 1 superfluid at ξ ≈ 20 | the proxy phase-separates first | preempted |
 | F=4, V=−0.5: Cooper, ξ ≈ 14 | L = 56: single-particle gap 0.195, pair gap ≈ free | **agrees: pairing** |
-| F=4, V=+0.5: ξ ≈ 2e3, looks gapless at N = 96 | PENDING_F4P | PENDING_F4PV |
-| F=4, V=+1: ξ ≈ 73, three combos pinned | fully gapped at L = 56 (S_mid 0.71, D₂ > D₁) | gap stronger than predicted; CDW rather than Cooper |
+| F=4, V=−0.5 with the resonances detuned (C0.15n) | no pairing gap at L = 56 | consistent with a Cooper-resonance mechanism |
+| F=4, V=+0.5: ξ ≈ 2e3, looks gapless at N = 96 | L = 56: D₁ = 0.098 against 0.051 free, D₂ = 0.147, S_mid 0.30 below the DMRG control | **disagrees**: a gap is visible at L = 56 (CDW-like), far shorter than 2e3 |
+| F=4, V=+1: ξ ≈ 73, three combos pinned | DMRG metastable; no reliable statement | open |
 | weak coupling, \|V\| ≤ 0.25: gaps invisible | F=3 V=+0.25: an entropy deficit of 0.27 and a CDW precursor are already visible at χ = 384 (ξ_χ ≈ 25) | the onset is at a shorter scale than predicted (ξ_rg(0.25) ≈ 2.6e3) |
 
 ## Reproduction
@@ -133,6 +153,7 @@ Run from this folder with `OMP_NUM_THREADS=1` (tenpy 1.1.1, numpy, scipy).
 * `pts.py`: Fermi-point bands and margins. `band.py`: the earlier single-harmonic analysis.
 * `python3 idmrg.py 3 base V 64,128,256,384`: Table 1. Each point takes 2–5 min. Output goes to `data/idmrg_*.json`,
   summarised by `summ.py` and `meas.py`.
+* `fin.py` was rerun with max_trunc_err=1 after two F = 4 runs aborted on tenpy's truncation check.
 * `python3 fin.py F VAR V L CHI`: Table 3. This takes 5–20 min per point (five sectors). Output goes to
   `data/fin_*.json`.
 * `idmrg2.py`: an even-F iDMRG with U(1) × U(1). It was not converged at χ ≤ 256 (energies non-monotone), so no
