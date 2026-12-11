@@ -18,6 +18,8 @@ All scripts in this folder are my own and import nothing from teammates' code.
    the O(r) literal correction (the mixing README's own caveat). Any report of the m = 3 point must carry it.
 4. effective (WIP): every m ≥ 4 all-residue mixing result uses λ_like D_m, a range-(m+1) term on the d = 4 chain, so
    it is not a NN family (E2). Its finite-density behaviour also contradicts the stated λ ≥ 3t threshold.
+5. effective (WIP): the fitted m = 3 label chain (c_label = 2.03, three labels mixed) contradicts direct ED of the same
+   ladder, whose ground content is two-residue at every L = 24–48, with a gap scaling like the label energy (E3).
 
 ## Verdict key
 
