@@ -1,43 +1,123 @@
 # ladder_fd: total central charge of the leading residue ladder at finite density
 
-Status: WIP (Claude Opus 5.5 for Sal Pace, 2026-12-11). Nothing here has had human review.
+Status: FINAL for this pass (Claude Opus 5.5 for Sal Pace, 2026-12-11). Nothing here has had human review.
 
 Tags: [numerical] finite computation, script and sizes named; [heuristic] not controlled.
 Model: `lad.py` of [ladders_r2/effective](../../../d4_nn_unbounded_20261211/ladders_r2/effective/README.md), imported
-read-only through `common.py`. Energies are in units of the leg hop t_m. N = total particle number, L = rungs,
-contents are written (n_0 n_1 ... n_{m-1}) by residue; "k" is the T^m momentum index (physical momentum 2πk/L).
+read-only through `common.py`. Energies are in units of the leg hop t_m. N is the total particle number and L the
+number of rungs. Contents are written (n_0 n_1 … n_{m−1}) by residue. k is the T^m momentum index, so the physical
+momentum is 2πk/L. ρ = N/L.
 
-Points: **m = 3** literal mixing point τ = t, W = 10t, X = −2t, Vp = Vm = V with V = −2.2t (controls −2.3t, −1.8t).
-**m = 4** point τ = 0.1, W = 1000, λ_like = 10, λ_un = −1 (effective README item 5). m = 5, 6 were not reached.
+Points: **m = 3** literal mixing point τ = t, W = 10t, X = −2t, Vp = Vm = V, with V = −2.2t (controls −2.3t, −1.8t).
+**m = 4** point τ = 0.1, W = 1000, λ_like = 10, λ_un = −1 (effective README item 5). **m = 5, 6 were not reached.**
 
-## Summary (provisional)
+## Summary
 
-1. **Which contents win [numerical].** m = 3, V = −2.2t and −2.3t: the two-residue balanced content (0, N/2, N/2)
-   is lowest at every size tried (N = 2…6, L = 18…54, ρ = N/L = 1/9, 1/6, 2/9); the three-residue contents are above
-   it (M1 of the adversary extended to L = 54 and ρ = 2/9). V = −1.8t: single residue lowest. **m = 4**: at N = 4 the
-   one-of-each content 1111 is lowest for L = 24…40; at N = 6 the four-residue content 1122 is lowest at L = 24, 32,
-   36 (40 running) but only by 0.009–0.014 t over the three-residue 0222.
-2. **m = 3: the label (residue) sector looks gapped at the mixing point, so c_total → 1 [numerical, small N].**
-   Bosonic Luttinger zero modes (content-change cost Δ and twist stiffness C, calibrated on hard-core bosons where
-   they return v = v_F, K = 1 exactly): for the charge mode and for the single-residue control, L·Δ and L·C are
-   size independent (gapless), but for the label mode (move one particle 1 ↔ 2; opposite species twist) L·Δ_s grows
-   and L·C_s halves from N = 4 to N = 6 at every density and at both V, and K_s falls (0.61 → 0.36 at ρ = 1/6,
-   V = −2.2t). The k = 1 spectrum of the mixed sector has a single low linear branch (the charge phonon); the second
-   branch at 2πv_s/L that a gapless label mode would need is absent. Gap per moved particle ≈ 0.38t (ρ = 1/6),
-   ≈ 0.14t (ρ = 1/9).
-3. **The direct c estimators sit between 1 and 2 at these sizes and are not decisive.** Two-size Casimir at
-   ρ = 1/6 (L = 24, 36): Σc·v = 5.18 for the mixed sector against v_c = 2.7 (charge velocity, two estimates), i.e.
-   1.9 if read as one mode; single residue: 3.20 against v = 3.2–3.4, i.e. 0.95. Half-ring entanglement growth
-   (L = 24 → 36 at ρ = 1/6): c = 1.37 mixed, 1.01 single residue. These include the crossover of a label gap that
-   is not small compared with the finite-size charge scale (0.38t vs 2πv_c/L ≈ 0.47t at L = 36).
-4. **Density window.** At ρ = 2/9 and 1/3 the charge compressibility of the mixed sector is negative (Δ_c < 0) and
-   the ground levels become nearly k independent: the two-residue mixture clusters at higher density. The mixed
-   liquid exists only at low density (ρ ≲ 1/6 tested).
-5. **m = 4**: the label exchange scale is tiny (τ = 0.1): the 1111 ground multiplet at N = 4 has width
-   0.003t (L = 24) to 0.033t (L = 40), against a charge level spacing 0.18–0.41t. ED at N ≤ 6 cannot see whether
-   the four labels form a gapless liquid; a Casimir c would read ≈ 1 + 3 v_label/v_charge ≈ 1. So **these data
-   cannot say whether total c grows from m = 3 to m = 4.** What they do say: m = 3 gives at most 2 mixing residues,
-   and its label sector is gapped at the sizes accessible, while at m = 4 all four residues are present in the
-   lowest content at N = 4 and (narrowly) N = 6.
+1. **Which contents win [numerical].**
+   * m = 3, V = −2.2t and −2.3t: the balanced two-residue content (0, N/2, N/2) is lowest at every size tried
+     (N = 2…6, L = 18…54, ρ = 1/9, 1/6, 2/9). All three-residue contents lie above it. This extends M1 to L = 54
+     (033 −5.489 < 024 −5.348) and to ρ = 2/9 (L = 27: 033 −4.521 < 123 −4.036 < 222 −3.812 < 006 −3.600).
+     At V = −1.8t a single residue wins (L = 24, N = 4 and L = 36, N = 6).
+   * m = 4: at N = 4 the content 1111 (one of each residue) is lowest for L = 24, 28, 32, 36, 40. At N = 6 the
+     four-residue content 1122 is lowest at L = 24, 32, 36 and 40, but only by 0.009–0.014t above the three-residue
+     content 0222. At L = 32, N = 8, 2222 is lowest by 1.9t among the contents computed. That density is
+     ρ = 1/m, which is commensurate: the k = 1 level is only 0.019t above k = 0, so the state looks like a crystal.
+     **So at m = 4 all four residues stay in the lowest content at finite density, unlike m = 3** (small N only).
+2. **m = 3 total c: between 1 and 2 at accessible sizes. The estimators disagree on whether the label mode stays
+   gapless [numerical, N ≤ 6].** The upper bound is c_total ≤ 2, because only two residues are present.
+   * For: entanglement growth at fixed ρ and fixed l/L gives c = 1.37–1.74 (ρ = 1/6) and 1.74–1.91 (ρ = 1/9)
+     for the mixed sector. The same estimator gives 1.01–1.12 for the single-residue control, where c = 1.
+     Level counting in the mixed sector shows a second low k = 1 level whose L·gap is stable between sizes:
+     v₂ ≈ 4.7 at ρ = 1/6 and ≈ 2.6–2.8 at ρ = 1/9, against a charge phonon at v ≈ 2.6–2.8 and 2.0–2.1. The
+     single-residue control has only one low branch, with the next level at v ≈ 8–9.
+   * Against: the bosonic Luttinger zero modes of the label mode scale like a gapped mode. These are the cost Δ_s of
+     moving one particle between residues 1 and 2, and the curvature C_s for opposite species twists. From N = 4 to
+     N = 6 at fixed ρ, L·Δ_s grows and L·C_s roughly halves, at all three densities and at V = −2.2t and −2.3t. K_s
+     falls (0.61 → 0.36 at ρ = 1/6, V = −2.2t). The charge mode and the single-residue control are size independent,
+     as a gapless mode should be. Also √(Δ_s C_s) gives v_s ≈ 1.3–1.9, which does not match v₂ (a factor of 1.5–3).
+     So the second k = 1 level is not a clean label phonon.
+   * Two-size Casimir: Σc·v = 5.18 (ρ = 1/6) and 3.60 (ρ = 1/9). These lie between the c = 1 reading (v_c ≈ 2.7,
+     2.1) and the c = 2 reading (v_c + v₂ ≈ 7.4, 4.8). The single-residue control gives c ≈ 0.93–0.98.
+   * Reading [heuristic]: the label sector has a gap scale (0.38t per moved particle at ρ = 1/6, 0.14t at ρ = 1/9)
+     that is comparable to the finite-size charge scale 2πv_c/L. Entanglement and level counting see the
+     short-distance two-component structure. The zero-mode scaling suggests that the label mode flows to a gap,
+     which would give c_total = 1 in the thermodynamic limit. N ≤ 6 cannot settle this.
+3. **Density window for m = 3 [numerical].** At ρ = 2/9 (L = 27, N = 6) and ρ = 1/3 (L = 12…30) the charge
+   compressibility of the mixed sector is negative: E(N+2) + E(N−2) − 2E(N) < 0 in the content (0, N/2±1, N/2±1).
+   At ρ = 1/3 the low levels are also almost k independent. So the mixture clusters at higher density. A positive
+   compressibility, i.e. a liquid, was found only at ρ ≤ 1/6 (L·Δ_c = 15.3, 15.1 at L = 24, 36).
+4. **m = 4: c cannot be scored by ED here [numerical].** Label exchange runs through τ = 0.1 and is tiny. The 1111
+   ground multiplet at N = 4 is nearly fourfold degenerate at every k. Its width is 0.0030, 0.0070, 0.0133,
+   0.0220, 0.0333t at L = 24, 28, 32, 36, 40, against a charge spacing (k = 1 minus k = 0) of 0.41t to 0.18t. The
+   label velocity is therefore ~1/10 to 1/100 of the charge velocity at these densities. Casimir would read about
+   1 + 3·v_label/v_charge ≈ 1, and entanglement needs N ≫ 4 per label. A fixed-density pair with balanced content
+   (N = 4, 8) is out of reach except at the commensurate ρ = 1/4, which looks crystalline.
+5. **Does total c grow from m = 3 to m = 4? Not established.** m = 3 is bounded by 2 (two residues) and probably
+   tends to 1. At m = 4 all four residues are present, which makes up to 4 possible, but the label sector is far too
+   slow for any finite-size c estimate at N ≤ 8. For that question the right tool is the label-chain DMRG
+   (effective README item 5: c_label = 3.17 at N = 48), plus a check that the fitted label chain reproduces the
+   ladder multiplets above. That was not done here.
 
-(details, tables and caveats below; being filled in)
+## Estimator calibration (`calib_ff.py`, `data/calib_ff.txt`)
+
+Hard-core bosons on a ring (exact c = 1) at the same N, L: two-size Casimir gives c = 1.003 (ρ = 1/6) and 1.001
+(ρ = 1/9). The zero modes v = L√(ΔC)/q and K = πLC/(qv) give v = v_F and K = 1.000. This normalization, q = number of
+species touched, is the one used for all `lutt` numbers. Lines in `data/lutt_*.jsonl` written before the
+normalization fix store v, K from an older formula. `analysis.py` recomputes v and K from the stored Δ and C.
+In-model control: the single-residue sector (expected c = 1) gives Casimir c = 0.93–0.98 and entanglement growth
+c = 1.01–1.12.
+
+## Key tables (m = 3, V = −2.2t unless stated) [numerical]
+
+Zero modes (`lutt.py`; L·Δ and L·C should be constant for a gapless mode):
+
+| ρ | L, N | mode | L·Δ | L·C | v | K |
+|---|---|---|---|---|---|---|
+| 1/6 | 24, 4 / 36, 6 | charge (mixed) | 15.3 / 15.1 | 2.00 / 1.95 | 2.77 / 2.71 | 1.14 / 1.13 |
+| 1/6 | 24, 4 / 36, 6 | label 1↔2 | 19.2 / 27.7 | 0.72 / 0.36 | 1.86 / 1.58 | 0.61 / 0.36 |
+| 1/6 | 24, 4 / 36, 6 | single residue | 5.34 / 5.27 | 2.01 / 1.97 | 3.27 / 3.22 | 1.93 / 1.92 |
+| 1/6, V = −2.3t | 24, 4 / 36, 6 | label 1↔2 | 22.4 / 32.7 | 0.64 / 0.29 | 1.90 / 1.54 | 0.53 / 0.30 |
+| 1/9 | 36, 4 / 54, 6 | label 1↔2 | 11.1 / 15.3 | 0.57 / – | 1.26 / – | 0.71 / – |
+| 2/9 | 18, 4 / 27, 6 | label 1↔2 | 24.7 / 31.6 | 1.35 / 0.74 | 2.88 / 2.42 | 0.73 / 0.48 |
+
+(At L = 54 the twisted, complex 1.2M-dimensional sector was too large in memory and was not run.)
+
+Low k = 1 levels above the k = 0 ground state, written as L·gap/2π (`spectra.py`):
+
+| L, N | mixed (0, N/2, N/2) | single (0, 0, N) |
+|---|---|---|
+| 24, 4 | 2.59, 4.78 | 3.62, 7.66 |
+| 36, 6 | 2.78, 4.65 | 3.40, 9.42 |
+| 36, 4 | 2.00, 2.78 | 3.05, 8.47 |
+| 54, 6 | 2.12, 2.61 | 2.92, 8.27 |
+
+The mixed sector also has a low level at k = N/2 (momentum 2π·n_species): 0.444, 0.279, 0.230t at
+(24, 4), (36, 6), (36, 4). Its energy agrees within about 10% with π²C_c/2, a π twist of all particles. That is a
+charge-current state, so it does not by itself show a label mode.
+
+Entanglement growth (`ent.py`, `ent_fit.py`, `data/ent_fit.txt`): c = 3[S(L₂, l₂) − S(L₁, l₁)]/ln(L₂/L₁) at
+equal l/L, using blocks of whole residue periods (l ≡ 0 mod 3):
+
+| ρ | sizes | mixed | single residue |
+|---|---|---|---|
+| 1/6 | (24, 4) → (36, 6) | 1.74 (l/L = 1/4), 1.37 (1/2) | 1.09, 1.01 |
+| 1/9 | (36, 4) → (54, 6) | 1.91 (1/6), 1.74 (1/3) | 1.12, 1.02 |
+
+## Caveats
+
+* N ≤ 6 particles throughout, which is 3 per residue. A label gap and a slow label mode are hard to tell apart.
+  Two-size fits only; no 1/L³ corrections were controlled.
+* Entanglement from a ground state with near-degenerate label orderings (a cat-like superposition) can add up to
+  ln 2 at small l/N. That inflates the mixed-sector growth estimates.
+* The effective model only (leading order). The literal-ladder hierarchy caveat of the mixing README and ATTACK.md
+  (r ≲ 0.01 needed at m = 3) applies to everything here.
+* m = 4, N = 8 used a restricted content list at L = 32 (0044, 0035, 0008 and others were not computed; at N = 6
+  those types were far above). The L = 48, N = 6 run was not finished (see `data/` if it was).
+
+## Files
+
+`common.py` (points, read-only import of lad.py), `spectra.py` (levels per content and k), `best.py` (content
+landscape), `lutt.py` (zero modes), `ent.py` (ring entanglement of the k = 0 ground state), `ent_fit.py`,
+`analysis.py` (Casimir, k = 1 velocities, zero modes), `calib_ff.py`, `run_dense.sh` (ρ = 1/3, 2/9; its N = 10
+content strings are mis-parsed, ignore those lines), `dims.py`. Data in `data/` (`spec_*.jsonl`, `lutt_*.jsonl`,
+`ent_*.json`).
