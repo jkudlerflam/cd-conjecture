@@ -1,0 +1,5 @@
+{'d': 4, 'r': 9, 'spacing': False, 'frames': 123, 'pair_sat_frames': 4}
+pair-SAT but minimal-gate CONS fails: (5, (0, 1), (0, 0, 1), -2, 7, ['00001', '01001', '10001', '11001'], (7, 133, 132, 4))
+pair-SAT but minimal-gate CONS fails: (5, (0, 1), (0, 1, 1), 0, 9, ['00011', '01011', '10011', '11011'], (-7, 177, 49, 12))
+pair-SAT but minimal-gate CONS fails: (5, (0, 2), (0, 0, 1), -1, 8, ['00001', '00101', '10001', '10101'], (-6, 264, 392, 33))
+pair-SAT but minimal-gate CONS fails: (5, (0, 2), (0, 1, 0), 0, 9, ['00010', '00110', '10010', '10110'], (-6, 97, 33, 4))

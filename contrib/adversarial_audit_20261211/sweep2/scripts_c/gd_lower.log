@@ -1,0 +1,5 @@
+{"d": 6, "r": 10, "spacing": false, "frames": 70, "pair_sat_frames": 2, "alphabets_tested": 2, "capped_frames": 0, "ext_gate_hits": 0, "sec": 3}
+{"d": 7, "r": 10, "spacing": false, "frames": 70, "pair_sat_frames": 0, "alphabets_tested": 0, "capped_frames": 0, "ext_gate_hits": 0, "sec": 2}
+{"d": 8, "r": 11, "spacing": false, "frames": 169, "pair_sat_frames": 0, "alphabets_tested": 0, "capped_frames": 0, "ext_gate_hits": 0, "sec": 11}
+{"d": 8, "r": 10, "spacing": false, "frames": 70, "pair_sat_frames": 0, "alphabets_tested": 0, "capped_frames": 0, "ext_gate_hits": 0, "sec": 2}
+{"d": 3, "r": 7, "spacing": false, "frames": 22, "pair_sat_frames": 0, "alphabets_tested": 0, "capped_frames": 0, "ext_gate_hits": 0, "sec": 0}

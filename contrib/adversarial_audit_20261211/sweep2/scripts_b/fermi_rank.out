@@ -1,0 +1,6 @@
+(1) L=6 ring: leakage out of one-particle sector 0.0e+00, |spec - Bloch| 2.7e-15
+(2) p=1: max #Fermi points, random 6, hill-climb 6 (bound 6);  (3) full-rank B control: 6 (bound 6)
+(2) p=2: max #Fermi points, random 6, hill-climb 6 (bound 6);  (3) full-rank B control: 8 (bound 12)
+(2) p=3: max #Fermi points, random 4, hill-climb 4 (bound 6);  (3) full-rank B control: 8 (bound 18)
+(2) p=5: max #Fermi points, random 4, hill-climb 4 (bound 6);  (3) full-rank B control: 10 (bound 30)
+(2) p=8: max #Fermi points, random 4, hill-climb 4 (bound 6);  (3) full-rank B control: 14 (bound 48)
