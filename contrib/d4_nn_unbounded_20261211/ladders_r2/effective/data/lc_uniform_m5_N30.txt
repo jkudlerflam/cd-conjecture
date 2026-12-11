@@ -1,0 +1,1 @@
+m 5 N 30 chi 400 E -26.8075448807  c_even 1.452 c_odd 1.887 c_all 1.702  Smid 2.8297  chi_max_used 400

@@ -123,3 +123,33 @@ def landscape(N, A, G, periodic=True):
         sts, H = lc_H(key, A, G, periodic)
         out[key] = lowest(H, 1)[0]
     return sorted(out.items(), key=lambda kv: kv[1])
+
+
+def kfit_wall(tb, L, delta, walls, nlev=4):
+    """Resolve A(+delta) and A(-delta) separately: Dirichlet wall at relative coordinate r_w (free lengths r_w - b on
+    the + side and L - r_w - m - b on the - side; b = common wall offset, fitted). Condition:
+    det[diag(tan(p R+)/p, tan(p R-)/p) - calA] = 0. Returns (A+, A-, G, b), max residual."""
+    data = []
+    for rw in walls:
+        w = tb.spectrum(L, delta, k=nlev, wall=rw)
+        for x in w[:nlev]:
+            data.append((rw, tb.p_of(x - 2 * tb.eps_min())))
+    m = tb.m
+
+    def res(x):
+        Ap, Am, G, b = x
+        out = []
+        for rw, p in data:
+            Rp, Rm = rw - b, L - rw - m - b
+            # multiply through by cos to avoid poles: (sin pR+ - p Ap cos pR+)(sin pR- - p Am cos pR-) - p^2 G^2 cos cos
+            cp, sp_ = np.cos(p * Rp), np.sin(p * Rp); cm, sm = np.cos(p * Rm), np.sin(p * Rm)
+            out.append((sp_ - p * Ap * cp) * (sm - p * Am * cm) - (p * G) ** 2 * cp * cm)
+        return np.array(out)
+    A0, err0, ae_ao, _ = kfit(tb, L, delta)
+    best = None
+    for da in (0, 1, -1, 3, -3):
+        for b0 in (0.0, m / 2, -m / 2):
+            r = least_squares(res, [A0[0] + da, A0[1] - da, A0[2], b0], xtol=1e-14, ftol=1e-14, gtol=1e-14)
+            if best is None or r.cost < best.cost:
+                best = r
+    return best.x, np.abs(best.fun).max(), A0

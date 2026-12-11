@@ -1,0 +1,5 @@
+m 4 tau 0.1 delta 1 A(+d)-A(-d) = 3.364 G_wall -2.915 sym fit A -0.747 G -2.651 err 1.5e-03
+m 5 tau 0.03 delta 1 A(+d)-A(-d) = 4.141 G_wall -6.696 sym fit A -3.208 G -6.657 err 3.2e-06
+m 5 tau 0.03 delta 2 A(+d)-A(-d) = 0.632 G_wall -5.595 sym fit A -0.441 G -5.552 err 2.7e-06
+m 6 tau 0.03 delta 1 A(+d)-A(-d) = 6.023 G_wall -8.302 sym fit A -4.553 G -8.257 err 3.2e-06
+m 6 tau 0.03 delta 2 A(+d)-A(-d) = 2.725 G_wall -7.327 sym fit A -2.146 G -7.277 err 3.0e-06

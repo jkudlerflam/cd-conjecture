@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "/home/user/cd-conjecture/contrib/d4_nn_unbounded_20261211/ladders_r2/effective/landscape.py", line 19, in <module>
+    e = M.levels(c, k, k=1)
+  File "/home/user/cd-conjecture/contrib/d4_nn_unbounded_20261211/ladders_r2/effective/lad.py", line 352, in levels
+    H = self.H(cont, kidx, phi)
+  File "/home/user/cd-conjecture/contrib/d4_nn_unbounded_20261211/ladders_r2/effective/lad.py", line 339, in H
+    RA, RB, per = self.basis(cont, kidx)
+                  ~~~~~~~~~~^^^^^^^^^^^^
+  File "/home/user/cd-conjecture/contrib/d4_nn_unbounded_20261211/ladders_r2/effective/lad.py", line 333, in basis
+    st, A, B = build_basis(self.L, self.m, self.F, tuple(cont))
+               ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/cd-conjecture/contrib/d4_nn_unbounded_20261211/ladders_r2/effective/lad.py", line 152, in build_basis
+    st = leg_states(L, m, F, N)
+  File "/home/user/cd-conjecture/contrib/d4_nn_unbounded_20261211/ladders_r2/effective/lad.py", line 96, in leg_states
+    arr = np.array(sorted(set(out)), dtype=np.int64)
+OverflowError: Python int too large to convert to C long
