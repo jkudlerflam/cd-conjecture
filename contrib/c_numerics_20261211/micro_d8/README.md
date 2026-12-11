@@ -1,19 +1,24 @@
 # micro_d8: direct DMRG on the literal eight-state bond
 
 2026-12-11. Sal Pace (salpace), with Claude Opus 5.5 doing the computation. This is a working note of the c-numerics
-team ([plan](../README.md)). The adversarial pass has not been done yet.
+team ([plan](../README.md)). The adversarial pass is recorded in [ATTACK.md](../adversary/ATTACK.md).
 
-**Bottom line [numerical].** We implemented and checked the literal bond. At every relaxed control point we could
-resolve in double precision, the microscopic ground state on open chains of 8 cells is **not** the logical Fermi sea.
-It is a product band insulator (S ≈ 4·10⁻⁴ at every cell cut), so the measured c is 0 at n = 2 and n = 3.
-The predicted F_n is 2 and 3, and the free logical band itself reads S_mid = 1.79 (n = 2) and 1.98 (n = 3) at N = 8.
-So there is no microscopic evidence yet that c grows from n = 2 to n = 3. Our evidence says the mechanism does not
-survive at the moderate couplings we could reach. The reasons are quantified below. They come from the
-carrier and wall hierarchy itself, not from the DMRG.
-The decisive comparisons are at the band-favourable points C2 (λ=0.01, U=2000) and C3 (λ=10⁻³, U=2·10⁴), both with
-g = 0.1 and the n=2 C carrier. There the free band predicts that the Fermi sea lies **2.4·10⁻⁸ below** any product code
-state at N = 8. Instead, the Fermi-sea-seeded DMRG state ends **above** the product insulator, by 1.7·10⁻¹⁰ at C2
-(χ = 96) and by 3.2·10⁻⁹ at C3.
+**Bottom line, after the adversarial pass ([ATTACK.md](../adversary/ATTACK.md)).** The literal bond is implemented
+and checked against bond.py (to 3.6·10⁻¹³) with an exact wall-sector restriction. **No statement about c is made at
+any control point, nor about the theorem's regime.** An earlier draft said "c = 0 at n = 2 and n = 3" because the
+lowest 8-cell states found were product band insulators. The adversary broke that: at the band-favourable points C2
+(λ=0.01, U=2000) and C3 (λ=10⁻³, U=2·10⁴), two-cell ED shows inter-cell hopping 1.5× and 1.9× the predicted λ²g²T and
+an intra-cell orbital splitting about 400× smaller than the hopping, so the predicted Fermi-sea gain (2.4·10⁻⁸ at N = 8)
+exceeds by over 100× the 1.7·10⁻¹⁰ by which our DMRG preferred the product state, and that DMRG energy was still moving
+with χ. Read the product states as a DMRG/seeding failure. What survives:
+* [numerical] At U = 20 a Q-mediated intra-cell orbital potential ≈ 0.9 λg²/U² (adversary's own ED) is a genuine
+  feature of the bond, not cancelled by its field, wall μ or termination terms. It dominates the inter-cell hopping
+  there. Every relaxed point we used violates the derivation's own condition Uλg² ≫ 1, so none probes the theorem.
+* [numerical] For n = 3 the slowest logical scale at relaxed controls (~10⁻¹⁵–10⁻¹⁷ absolute) is below double-precision
+  roundoff, so double-precision DMRG of the literal bond cannot resolve F = 3.
+* [exact] A free logical band with F = 2 or 3 cannot be told apart by a c fit below about 64 cells (320–390 sites);
+  only an equal-size comparison with the free band is meaningful.
+Open next step: a sign-checked multi-fermion seed and higher χ at C2/C3.
 
 ## 1. Model and verification [numerical, exact checks]
 
@@ -139,9 +144,9 @@ F = 2 from 3 by a c fit. Only a direct comparison of S with the free band at equ
 
 * [numerical] The tenpy model equals bond.py and the wall-sector restriction is exact.
 * [numerical] At relaxed controls the leading inter-cell coefficient of the band is reproduced microscopically (n=2, two cells).
-* [numerical] At every point tried, the lowest 8-cell state found is a product band insulator. c is 0, not F_n,
-  at n=2 and n=3. The cause is subleading terms of the microscopic Hamiltonian (Q-assisted intra-cell potential
-  ∝ λg²/U², head binding at g ≳ 0.3), which the theorem's schedule suppresses by many orders.
+* [numerical, withdrawn after adversarial pass] "The lowest 8-cell state is a product band insulator, c = 0." At U = 20
+  the Q-assisted intra-cell potential ∝ λg²/U² does dominate; at C2/C3 the product states are a DMRG/seeding failure.
+  No statement about c at any control point.
 * [heuristic] A microscopic c = F_n test would need U² λ |T_slow| ≫ 1 together with the slow scale above roundoff.
   For n ≥ 3 we found no such window in this family (section 2).
 * Not established: c growth from n=2 to n=3. Velocities and charge gaps were not measured, because the ground state

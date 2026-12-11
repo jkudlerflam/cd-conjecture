@@ -1,0 +1,16 @@
+{"tau": 0.1, "W": 0, "lam_like": 0} a_like -205.58 d1:[-1.48,3.76] d2:[0.15,7.44] fiterr 1e-04 demix
+{"tau": 0.1, "W": 1000, "lam_like": 0} a_like -13.99 d1:[-1.48,3.76] d2:[0.15,7.44] fiterr 1e-04 demix
+{"tau": 0.1, "W": 1000, "lam_like": 10} a_like 2.33 d1:[-1.48,3.76] d2:[0.15,7.44] fiterr 1e-04 MIX
+{"tau": 0.1, "W": 1000, "lam_like": 1000} a_like 3.03 d1:[-1.48,3.76] d2:[0.15,7.44] fiterr 1e-04 MIX
+{"tau": 0.3, "W": 0, "lam_like": 0} a_like -75.53 d1:[0.98,5.53] d2:[5.35,6.35] fiterr 2e-05 demix
+{"tau": 0.3, "W": 1000, "lam_like": 0} a_like -9.46 d1:[0.98,5.53] d2:[5.35,6.35] fiterr 2e-05 demix
+{"tau": 0.3, "W": 1000, "lam_like": 10} a_like 2.53 d1:[0.98,5.53] d2:[5.35,6.35] fiterr 2e-05 demix
+{"tau": 0.3, "W": 1000, "lam_like": 1000} a_like 3.39 d1:[0.98,5.53] d2:[5.35,6.35] fiterr 2e-05 demix
+{"tau": 1, "W": 0, "lam_like": 0} a_like -26.80 d1:[4.30,4.66] d2:[6.99,7.12] fiterr 4e-05 demix
+{"tau": 1, "W": 1000, "lam_like": 0} a_like -6.87 d1:[4.30,4.66] d2:[6.99,7.12] fiterr 4e-05 demix
+{"tau": 1, "W": 1000, "lam_like": 10} a_like 2.82 d1:[4.30,4.66] d2:[6.99,7.12] fiterr 4e-05 demix
+{"tau": 1, "W": 1000, "lam_like": 1000} a_like 3.93 d1:[4.30,4.66] d2:[6.99,7.12] fiterr 4e-05 demix
+{"tau": 3, "W": 0, "lam_like": 0} a_like -12.39 d1:[5.05,5.10] d2:[7.63,7.64] fiterr 5e-05 demix
+{"tau": 3, "W": 1000, "lam_like": 0} a_like -5.77 d1:[5.05,5.10] d2:[7.63,7.64] fiterr 5e-05 demix
+{"tau": 3, "W": 1000, "lam_like": 10} a_like 3.07 d1:[5.05,5.10] d2:[7.63,7.64] fiterr 5e-05 demix
+{"tau": 3, "W": 1000, "lam_like": 1000} a_like 4.42 d1:[5.05,5.10] d2:[7.63,7.64] fiterr 5e-05 demix

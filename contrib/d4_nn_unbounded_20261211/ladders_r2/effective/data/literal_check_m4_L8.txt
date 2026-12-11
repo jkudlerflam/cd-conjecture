@@ -1,0 +1,2 @@
+m 4 L 8 pars (absolute, leading-order units) {'tau': 1, 'W': 2, 'Vp': -0.5, 'Vm': -0.3, 'X': -0.7} effective lowest [-1.2915 -1.2915 -1.2915 -1.2915 -1.     -1.     -1.     -1.     -1.
+ -1.    ]

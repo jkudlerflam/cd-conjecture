@@ -1,0 +1,9 @@
+m 6 L 16 t 0.38042981252857794 V1 range -7.66053886991358e-15 -1.1102230246251565e-16
+gap  6  residue diff 0  V/t = 0.000000  (spread 1.8e-14 over 10 positions)
+gap  9  residue diff 3  V/t = 11.384615  (spread 1.1e-14 over 7 positions)
+gap 10  residue diff 4  V/t = 7.724455  (spread 1.0e-14 over 6 positions)
+gap 11  residue diff 5  V/t = 2.203441  (spread 1.4e-14 over 5 positions)
+gap 12  residue diff 0  V/t = 0.000000  (spread 1.4e-14 over 4 positions)
+gap 13  residue diff 1  V/t = 2.210989  (spread 1.2e-14 over 3 positions)
+gap 14  residue diff 2  V/t = 2.474725  (spread 1.5e-15 over 2 positions)
+gap 15  residue diff 3  V/t = 0.440873  (spread 0.0e+00 over 1 positions)

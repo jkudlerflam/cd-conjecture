@@ -122,3 +122,12 @@ B_x → A_{x+1} hop that shifts x mod m (Z1 confirms the qubit bookkeeping).
   (L = 30, N = 6) at that point; −0.99t / −0.97t at (τ, Vm) = (0.6, −2.5). Three-residue (2,2,2) stays far above
   (+2.18t / +1.33t / +1.96t / +1.10t). So the few-body "mixed unbound" strips are cluster-binding at N = 6: there is
   no range-3 mixing window, even for two labels.
+
+## E1. effective/README.md (WIP): like pair nearly resonant, unlike pairs repulsive (m = 4, no contacts)
+
+Claim: "a_like = −58, −21, −10 at τ/t = 0.3, 1, 3, m = 4, while unlike pairs have a_e ~ +2..+4".
+
+Verdict: **stands** (spot check). From my own L = 60, N = 2, W = 0 ground energies (`m4_delta2.py`) and
+cot(kL/2) = −ka with E + 2τ = 4(1 − cos 4k): τ = 1: a_like = −20.6, a(Δ=1) = +1.7, a(Δ=2) = +3.3; τ = 3:
+a_like = −9.7. L = 60 is smaller than their L = 100m–300m, so the agreement is at the 5% level, enough for the sign
+and ordering. The dilute-gas reading (like labels attract, so demix) is the round-1 conclusion with a two-body reason.
