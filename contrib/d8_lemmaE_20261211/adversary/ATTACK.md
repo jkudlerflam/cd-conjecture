@@ -52,6 +52,10 @@ The first-round audit is
 | E5 | Proposition 4 (fermionic form): "every cluster word of Theorem 3 can be rewritten exactly" as local fermion operators | construction §7 @ f4ac19d3 | GAP (fixable; wording) | §E5 [line-check] |
 | E6 | §8(b): the Araki/PGPH growth is double exponential but irrelevant | construction §8 @ f4ac19d3 | SURVIVES | Agrees with my P3 (numerics) and P2 (Hölder route) |
 
+| N1 | M1 full-model ED energies (E0, E0b, k = 2π/J and 4π/J levels, charge gap) | toy_numerics/data_M1_pert.json @ dec7dae0 | SURVIVES | [independent] `toy_m1_check.py`: own dense-basis ED from the README's model text, J = 6, 8, 10. All seven quantities agree to ≤ 3.5e-14 |
+| N2 | Casimir-c calibration (XX, XXZ): triple fit to 1e-4 at J = 16 | toy_numerics/calib_c.json @ dec7dae0 | SURVIVES | [rerun] `calibrate_c.py` reproduces the README table digits (not bitwise) |
+| N3 | "Integrating out gapped defects is a local correction, uniform in J" (SW residual gap errors ∝ 1/J; c = 1.0000) | toy_numerics/README.md @ dec7dae0 | SURVIVES as evidence; c is non-discriminating | §N [assessment] |
+
 (Further sibling claims are appended below as they are pushed.)
 
 ## P1. Lemma D, line check — SURVIVES
@@ -314,6 +318,15 @@ So "A_γ = A_γ^F" is **not** an identity in 𝔚. It holds only inside ⟨·⟩
 
 **Fix.** Define A_γ^F per polymer, by transport at the skeleton level and then re-expansion. Prove Theorem 1 with A_γ^F (each compatible family gives the same trace, by the stated commutation facts). Then rerun Theorems 2–3 with the same norms. The conclusion of Prop. 4 then follows. The Wick/Grassmann step remains [recalled].
 
+## N. toy_numerics/ assessment
+
+The numbers reproduce (N1, N2). On the reading [assessment]:
+
+1. **c = 1.0000 is not a test of Lemma E.** Any single-component Luttinger liquid gives c = 1 by the Casimir/current-mode method, with or without a non-local or retarded correction that keeps it a Luttinger liquid. The discriminating quantity is the one the README also uses: J·δg flat in J for the SW-truncated *local* model, together with the charge/current ratio, which carries K.
+2. **The ranges are short.** J ≤ 16 (eff-vs-eff to 24) and τ/λ = 1/8. Any reduction §6(c)-type effect is O(e^{−cλ/τ}) or sets in at J ≳ e^{cλ/τ}, so it is invisible here. The README states this (§4).
+3. **Not covered by construction/ either.** Corollary E's rate condition (R1) needs code-touching rates ≤ ηΔ with η = 1/128. M1's μ, μ₁ and τ at λ = 8τ violate it by about two orders. These toys therefore probe a regime *beyond* the proved one, which is consistent with Lemma E but is not a test of its proof.
+4. **M3 is a spin ladder** (mutually bosonic channels), not the d = 8 n-orbital fermion code. The README says so.
+
 ## Reproducing
 
 From this folder (numpy, scipy):
@@ -322,6 +335,7 @@ From this folder (numpy, scipy):
 python3 opineq_counterexample.py    # < 5 s, writes opineq_counterexample.json
 OMP_NUM_THREADS=4 python3 imag_time_profile.py  # ~6 min, writes imag_time_profile.json
 python3 doubling_check.py           # ~1 min, writes doubling_check.json
+python3 toy_m1_check.py             # ~2 min, writes toy_m1_check.json (needs ../toy_numerics/data_M1_pert.json)
 # imag_time_growth.py: first, noise-dominated attempt (see P3); not needed
 ```
 
