@@ -1,0 +1,66 @@
+final DMRG state not in canonical form up to norm_tol_final=1.00e-10: norm_err=3.37e-06, calling psi.canonical_form()
+ixxz 8 -0.37468232775670884 9.104576074193481 [0.78399205 0.86323161] 3.6
+final DMRG state not in canonical form up to norm_tol_final=1.00e-10: norm_err=2.89e-08, calling psi.canonical_form()
+ixxz 12 -0.374895450035865 13.618249999477591 [0.87480552 0.9307627 ] 3.7
+final DMRG state not in canonical form up to norm_tol=1.00e-05: norm_err=3.68e-05
+final DMRG state not in canonical form up to norm_tol_final=1.00e-10: norm_err=5.23e-06, calling psi.canonical_form()
+ixxz 16 -0.37494609039382 20.462949745175965 [0.942743   0.98416175] 5.1
+final DMRG state not in canonical form up to norm_tol=1.00e-05: norm_err=7.08e-05
+final DMRG state not in canonical form up to norm_tol_final=1.00e-10: norm_err=8.16e-06, calling psi.canonical_form()
+ixxz 24 -0.374982271652577 36.92492061258758 [1.04209452 1.06708842] 5.5
+final DMRG state not in canonical form up to norm_tol=1.00e-05: norm_err=1.55e-05
+final DMRG state not in canonical form up to norm_tol_final=1.00e-10: norm_err=9.25e-06, calling psi.canonical_form()
+ixxz 32 -0.3749919220687232 53.57057040033135 [1.1180857  1.13601789] 7.0
+final DMRG state not in canonical form up to norm_tol=1.00e-05: norm_err=8.08e-05
+norm_err=2.81e-05 still too high after environment_sweeps
+final DMRG state not in canonical form up to norm_tol_final=1.00e-10: norm_err=2.81e-05, calling psi.canonical_form()
+ixxz 48 -0.37499722595769214 93.64513557507922 [1.20946423 1.22024405] 6.3
+final DMRG state not in canonical form up to norm_tol=1.00e-05: norm_err=1.78e-05
+final DMRG state not in canonical form up to norm_tol_final=1.00e-10: norm_err=9.79e-06, calling psi.canonical_form()
+ixxz 64 -0.3749986609370737 132.08010830281776 [1.27087673 1.27872232] 6.8
+final DMRG state not in canonical form up to norm_tol=1.00e-05: norm_err=6.16e-05
+norm_err=2.44e-05 still too high after environment_sweeps
+final DMRG state not in canonical form up to norm_tol_final=1.00e-10: norm_err=2.44e-05, calling psi.canonical_form()
+ixxz 96 -0.37499953029394817 226.794655446641 [1.3579255  1.36302545] 9.3
+final DMRG state not in canonical form up to norm_tol=1.00e-05: norm_err=3.54e-05
+norm_err=1.89e-05 still too high after environment_sweeps
+final DMRG state not in canonical form up to norm_tol_final=1.00e-10: norm_err=1.89e-05, calling psi.canonical_form()
+ixxz 128 -0.3749997632936797 311.85131443619684 [1.41092007 1.41489751] 11.0
+xxz 0.0 16 -4.918975723729714 102 3.3
+xxz 0.0 32 -10.008193950242559 244 16.6
+xxz 0.0 64 -20.192156580609137 256 39.6
+xxz 0.0 128 -40.562990061567945 320 138.0
+xxz 0.5 16 -5.835388676280301 110 6.4
+xxz 0.5 32 -11.830927043130016 250 27.4
+xxz 0.5 64 -23.828520433339357 256 60.8
+xxz 0.5 128 -47.827263136708744 320 231.5
+xxz 1.0 16 -6.9117371455751115 107 9.4
+xxz 1.0 32 -13.997315618224366 256 36.7
+xxz 1.0 64 -28.17542485974297 256 90.2
+xxz 1.0 128 -56.535469884598314 320 233.9
+final DMRG state not in canonical form up to norm_tol=1.00e-05: norm_err=1.87e-05
+final DMRG state not in canonical form up to norm_tol_final=1.00e-10: norm_err=2.44e-07, calling psi.canonical_form()
+iuls 12 -0.6977999002848492 3.5581439819890477 [1.03279697 1.14028843 1.13281791] 15.1
+final DMRG state not in canonical form up to norm_tol_final=1.00e-10: norm_err=7.05e-06, calling psi.canonical_form()
+iuls 18 -0.7010806260365238 4.5854575289838255 [1.20766808 1.20813599 1.20712606] 20.0
+final DMRG state not in canonical form up to norm_tol_final=1.00e-10: norm_err=6.94e-06, calling psi.canonical_form()
+iuls 24 -0.701828586590589 6.226330195814382 [1.28974805 1.29028152 1.28911889] 20.0
+final DMRG state not in canonical form up to norm_tol_final=1.00e-10: norm_err=6.25e-06, calling psi.canonical_form()
+iuls 36 -0.7025206489410607 9.030193182171708 [1.40473977 1.40794159 1.40995291] 22.4
+final DMRG state not in canonical form up to norm_tol=1.00e-05: norm_err=2.94e-05
+final DMRG state not in canonical form up to norm_tol_final=1.00e-10: norm_err=7.83e-06, calling psi.canonical_form()
+iuls 48 -0.7028070803023448 11.929775733831649 [1.49859929 1.49878306 1.50742286] 28.2
+final DMRG state not in canonical form up to norm_tol=1.00e-05: norm_err=2.07e-05
+final DMRG state not in canonical form up to norm_tol_final=1.00e-10: norm_err=5.10e-06, calling psi.canonical_form()
+iuls 72 -0.7030097035136768 17.09027690558936 [1.61855863 1.61863029 1.62146946] 34.1
+final DMRG state not in canonical form up to norm_tol=1.00e-05: norm_err=2.52e-05
+final DMRG state not in canonical form up to norm_tol_final=1.00e-10: norm_err=9.33e-06, calling psi.canonical_form()
+iuls 96 -0.7030834462144545 22.411115488893504 [1.69908714 1.69995989 1.70261517] 40.1
+final DMRG state not in canonical form up to norm_tol=1.00e-05: norm_err=3.07e-05
+final DMRG state not in canonical form up to norm_tol_final=1.00e-10: norm_err=7.16e-06, calling psi.canonical_form()
+iuls 144 -0.7031481371148421 31.484683942754536 [1.81617232 1.81652794 1.81764464] 49.0
+final DMRG state not in canonical form up to norm_tol=1.00e-05: norm_err=2.56e-05
+final DMRG state not in canonical form up to norm_tol_final=1.00e-10: norm_err=6.77e-06, calling psi.canonical_form()
+iuls 192 -0.7031717509035124 39.4183911180143 [1.89527999 1.89614287 1.89699117] 67.7
+ladder 1.0 16 -9.837951429709932 1.4286444165141154 256 42.9
+ladder 1.0 32 -20.016383876980008 1.69337689551665 256 296.4

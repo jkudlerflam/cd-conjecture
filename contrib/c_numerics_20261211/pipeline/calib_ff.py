@@ -170,16 +170,23 @@ def part_resolution():
             res.append(dict(sea=name, delta=d, ell=ells.tolist(), ceff=ce.tolist()))
             print(name, d, " ".join(f"{l * d:.2g}:{c:.2f}" for l, c in zip(ells, ce)), f"({time.time() - t:.0f}s)",
                   flush=True)
-    # finite open chains of the narrow-pocket model: c_open fit versus L delta
+    return res
+
+
+def part_polyopen():
+    """Finite open chains and rings of the narrow-pocket model: c fits versus L delta."""
+    res = []
     for d in (0.3, 0.1, 0.03):
         blocks, v = cf.poly_band_blocks([0.6, 1.5, 1.5 + d])
         for L in (32, 64, 128, 256, 512, 1024):
             x, S = open_profile(blocks, L, dense_max=256)
             e = cf.c_open(S, L, x, nfreq=6)
+            xr, Sr = ring_profile(None, blocks, L + 1)
+            er = cf.c_ring(Sr, L + 1, xr, nfreq=6)
             res.append(dict(sea="poly_open", delta=d, L=L, c=e.value, stat=e.stat, sys=e.sys,
-                            vratio=float(v.max() / v.min())))
-            print(f"poly_open delta={d} L={L} L*delta={L * d:.3g} c={e.value:.3f}+-{e.stat:.3f}+-{e.sys:.3f}"
-                  f"  vmax/vmin={v.max() / v.min():.0f}", flush=True)
+                            c_ring=er.value, stat_ring=er.stat, sys_ring=er.sys, vratio=float(v.max() / v.min())))
+            print(f"poly delta={d} L={L} L*delta={L * d:.3g} open c={e.value:.3f}+-{e.stat:.3f}+-{e.sys:.3f}"
+                  f"  ring c={er.value:.3f}+-{er.stat:.3f}+-{er.sys:.3f}  vmax/vmin={v.max() / v.min():.0f}", flush=True)
     return res
 
 

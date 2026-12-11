@@ -23,6 +23,11 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 os.makedirs(os.path.join(HERE, "data"), exist_ok=True)
 
 
+def _dump(job, out):
+    with open(os.path.join(HERE, "data", f"dmrg_{job}.json"), "w") as f:
+        json.dump(out, f)
+
+
 class ULSChain(CouplingMPOModel):
     """H = sum_i P_{i,i+1} (swap of C^3 x C^3), SU(3) Uimin-Lai-Sutherland, conserve Sz of the spin-1 rep."""
 
@@ -88,23 +93,37 @@ def job_xxz(out):
 
 
 def job_uls(out):
-    for L in (12, 24, 48, 96):
+    for L in (12, 18, 24, 36, 48):
         M = ULSChain(dict(L=L))
         init = (["up", "0.0", "down"] * L)[:L]
-        psi, E, dt = run_finite(M, init, chi=200 if L < 48 else (450 if L == 48 else 500), sweeps=30)
+        psi, E, dt = run_finite(M, init, chi={12: 150, 18: 200, 24: 250, 36: 300, 48: 400, 72: 450}[L], sweeps=30)
         out.append(dict(model="uls", L=L, E0=E, S=list(psi.entanglement_entropy()), chi=max(psi.chi), time=dt))
         print("uls", L, E, max(psi.chi), round(dt, 1), flush=True)
+        _dump("uls", out)
+
+
+def job_xxzE(out):
+    """More sizes at modest chi for the open-chain Casimir fit (energies converge fast in chi)."""
+    for Delta in (0.0, 0.5, 1.0):
+        for L in range(24, 97, 8):
+            M = XXZChain(dict(L=L, Jxx=1.0, Jz=Delta, hz=0.0, bc_MPS="finite"))
+            psi, E, dt = run_finite(M, ["up", "down"] * (L // 2), chi=160)
+            out.append(dict(model="xxzE", Delta=Delta, L=L, E0=E, S=list(psi.entanglement_entropy()),
+                            chi=max(psi.chi), time=dt))
+            print("xxzE", Delta, L, E, max(psi.chi), round(dt, 1), flush=True)
+            _dump("xxzE", out)
 
 
 def job_ladder(out):
-    for JB in (1.0, 0.1, 0.01):
-        for L in (16, 32, 64):
+    for JB in (0.01, 0.1):
+        for L in (16, 24, 32):
             M = XXLadder(dict(L=L, JA=1.0, JB=JB))
             init = (["up", "down", "down", "up"] * L)[: 2 * L]
-            psi, E, dt = run_finite(M, init, chi=256, sweeps=30)
+            psi, E, dt = run_finite(M, init, chi=160, sweeps=30)
             S = psi.entanglement_entropy()
             out.append(dict(model="ladder", JB=JB, L=L, E0=E, S=list(S), chi=max(psi.chi), time=dt))
             print("ladder", JB, L, E, S[L - 1], max(psi.chi), round(dt, 1), flush=True)
+            _dump("ladder", out)
 
 
 def job_inf(out, which):
@@ -131,7 +150,9 @@ if __name__ == "__main__":
     for job in sys.argv[1:]:
         out = []
         try:
-            if job == "xxz":
+            if job == "xxzE":
+                job_xxzE(out)
+            elif job == "xxz":
                 job_xxz(out)
             elif job == "uls":
                 job_uls(out)

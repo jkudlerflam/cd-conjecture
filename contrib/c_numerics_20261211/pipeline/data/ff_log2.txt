@@ -1,0 +1,54 @@
+F=1 L=   32 open 0.885+-0.042+-0.072  dbl nan dbl_avg nan  ring 1.023+-0.002+-0.020  (0.5s)
+F=1 L=   64 open 0.953+-0.012+-0.031  dbl 0.623 dbl_avg 0.976  ring 1.003+-0.000+-0.011  (0.1s)
+F=1 L=  128 open 0.980+-0.004+-0.016  dbl 1.181 dbl_avg 0.996  ring 1.001+-0.000+-0.002  (0.2s)
+F=1 L=  256 open 0.991+-0.002+-0.012  dbl 0.955 dbl_avg 0.983  ring 1.000+-0.000+-0.001  (1.3s)
+F=1 L=  512 open 0.995+-0.001+-0.008  dbl 0.986 dbl_avg 1.000  ring 1.000+-0.000+-0.005  (8.5s)
+F=1 L= 1024 open 0.997+-0.002+-0.013  dbl nan dbl_avg 0.998  ring 1.000+-0.000+-0.001  (43.6s)
+F=2 L=   32 open 1.701+-0.208+-0.430  dbl nan dbl_avg nan  ring 2.094+-0.010+-0.112  (0.0s)
+F=2 L=   64 open 1.809+-0.088+-0.126  dbl 2.173 dbl_avg 1.943  ring 2.028+-0.004+-0.072  (0.0s)
+F=2 L=  128 open 1.917+-0.030+-0.061  dbl 1.630 dbl_avg 1.926  ring 2.004+-0.002+-0.030  (0.3s)
+F=2 L=  256 open 1.962+-0.013+-0.046  dbl 2.162 dbl_avg 1.988  ring 2.001+-0.000+-0.012  (1.6s)
+F=2 L=  512 open 1.980+-0.005+-0.030  dbl 1.822 dbl_avg 1.984  ring 2.000+-0.000+-0.008  (10.3s)
+F=2 L= 1024 open 1.987+-0.008+-0.020  dbl nan dbl_avg 1.993  ring 2.000+-0.000+-0.007  (47.1s)
+F=3 L=   32 open 2.582+-0.558+-1.712  dbl nan dbl_avg nan  ring 3.307+-0.023+-0.168  (0.0s)
+F=3 L=   64 open 2.963+-0.144+-0.118  dbl 3.815 dbl_avg 2.974  ring 3.086+-0.006+-0.157  (0.1s)
+F=3 L=  128 open 2.833+-0.047+-0.098  dbl 2.663 dbl_avg 2.837  ring 3.021+-0.001+-0.097  (0.3s)
+F=3 L=  256 open 2.895+-0.023+-0.033  dbl 3.227 dbl_avg 2.965  ring 3.005+-0.001+-0.075  (1.9s)
+F=3 L=  512 open 2.937+-0.010+-0.035  dbl 2.997 dbl_avg 2.942  ring 3.001+-0.000+-0.015  (11.8s)
+F=3 L= 1024 open 2.977+-0.012+-0.028  dbl nan dbl_avg 3.006  ring 3.000+-0.000+-0.013  (53.3s)
+F=4 L=   32 open 3.979+-0.556+-1.868  dbl nan dbl_avg nan  ring 4.632+-0.036+-0.098  (0.0s)
+F=4 L=   64 open 3.825+-0.243+-0.526  dbl 2.753 dbl_avg 4.059  ring 4.245+-0.016+-0.188  (0.1s)
+F=4 L=  128 open 3.590+-0.071+-0.230  dbl 3.957 dbl_avg 3.745  ring 4.044+-0.003+-0.155  (0.3s)
+F=4 L=  256 open 3.768+-0.035+-0.072  dbl 4.409 dbl_avg 3.947  ring 4.012+-0.001+-0.114  (1.6s)
+F=4 L=  512 open 3.922+-0.014+-0.060  dbl 4.276 dbl_avg 3.972  ring 4.002+-0.000+-0.089  (11.8s)
+F=4 L= 1024 open 3.978+-0.021+-0.098  dbl nan dbl_avg 4.032  ring 4.000+-0.000+-0.020  (59.8s)
+F=5 L=   32 open 2.911+-1.239+-2.804  dbl nan dbl_avg nan  ring 6.051+-0.076+-0.238  (0.0s)
+F=5 L=   64 open 4.450+-0.370+-1.803  dbl 0.224 dbl_avg 5.168  ring 5.442+-0.025+-0.220  (0.1s)
+F=5 L=  128 open 4.351+-0.114+-0.291  dbl 4.981 dbl_avg 4.541  ring 5.088+-0.004+-0.205  (0.4s)
+F=5 L=  256 open 4.674+-0.052+-0.100  dbl 4.562 dbl_avg 4.850  ring 5.022+-0.002+-0.144  (2.2s)
+F=5 L=  512 open 4.863+-0.021+-0.087  dbl 5.351 dbl_avg 4.965  ring 5.003+-0.000+-0.074  (14.4s)
+F=5 L= 1024 open 4.981+-0.033+-0.207  dbl nan dbl_avg 4.962  ring 5.001+-0.000+-0.028  (64.1s)
+F=6 L=   32 open 2.315+-0.712+-6.171  dbl nan dbl_avg nan  ring 7.614+-0.136+-0.334  (0.0s)
+F=6 L=   64 open 5.725+-0.547+-2.226  dbl 6.470 dbl_avg 5.274  ring 6.669+-0.025+-0.274  (0.1s)
+F=6 L=  128 open 5.780+-0.166+-0.424  dbl 5.764 dbl_avg 5.336  ring 6.157+-0.007+-0.198  (0.3s)
+F=6 L=  256 open 5.604+-0.070+-0.152  dbl 5.206 dbl_avg 5.716  ring 6.031+-0.002+-0.168  (1.9s)
+F=6 L=  512 open 5.790+-0.027+-0.066  dbl 6.490 dbl_avg 5.951  ring 6.006+-0.000+-0.070  (13.4s)
+F=6 L= 1024 open 5.866+-0.057+-0.247  dbl nan dbl_avg 5.904  ring 6.001+-0.001+-0.024  (60.7s)
+poly delta=0.3 L=32 L*delta=9.6 open c=8.194+-0.397+-2.958  ring c=3.516+-0.015+-0.060  vmax/vmin=2
+poly delta=0.3 L=64 L*delta=19.2 open c=3.392+-0.513+-3.354  ring c=3.277+-0.006+-0.051  vmax/vmin=2
+poly delta=0.3 L=128 L*delta=38.4 open c=2.822+-0.198+-0.623  ring c=3.121+-0.002+-0.046  vmax/vmin=2
+poly delta=0.3 L=256 L*delta=76.8 open c=2.902+-0.105+-0.220  ring c=3.023+-0.001+-0.039  vmax/vmin=2
+poly delta=0.3 L=512 L*delta=154 open c=2.973+-0.055+-0.093  ring c=3.005+-0.000+-0.025  vmax/vmin=2
+poly delta=0.3 L=1024 L*delta=307 open c=3.083+-0.016+-0.202  ring c=3.001+-0.000+-0.008  vmax/vmin=2
+poly delta=0.1 L=32 L*delta=3.2 open c=0.660+-0.122+-0.097  ring c=3.299+-0.024+-0.107  vmax/vmin=5
+poly delta=0.1 L=64 L*delta=6.4 open c=7.934+-0.287+-4.887  ring c=3.052+-0.019+-0.365  vmax/vmin=5
+poly delta=0.1 L=128 L*delta=12.8 open c=3.941+-0.309+-2.745  ring c=3.303+-0.006+-0.250  vmax/vmin=5
+poly delta=0.1 L=256 L*delta=25.6 open c=3.070+-0.130+-0.586  ring c=3.184+-0.004+-0.291  vmax/vmin=5
+poly delta=0.1 L=512 L*delta=51.2 open c=2.934+-0.103+-0.314  ring c=3.031+-0.002+-0.028  vmax/vmin=5
+poly delta=0.1 L=1024 L*delta=102 open c=2.942+-0.061+-0.199  ring c=3.005+-0.000+-0.008  vmax/vmin=5
+poly delta=0.03 L=32 L*delta=0.96 open c=0.672+-0.117+-0.114  ring c=3.299+-0.024+-0.107  vmax/vmin=15
+poly delta=0.03 L=64 L*delta=1.92 open c=0.779+-0.051+-0.123  ring c=1.010+-0.001+-0.024  vmax/vmin=15
+poly delta=0.03 L=128 L*delta=3.84 open c=1.478+-0.058+-0.168  ring c=2.997+-0.013+-0.432  vmax/vmin=15
+poly delta=0.03 L=256 L*delta=7.68 open c=6.254+-0.141+-6.822  ring c=2.811+-0.013+-0.505  vmax/vmin=15
+poly delta=0.03 L=512 L*delta=15.4 open c=3.284+-0.268+-3.699  ring c=3.324+-0.004+-0.371  vmax/vmin=15
+poly delta=0.03 L=1024 L*delta=30.7 open c=2.947+-0.180+-0.617  ring c=3.106+-0.004+-0.103  vmax/vmin=15

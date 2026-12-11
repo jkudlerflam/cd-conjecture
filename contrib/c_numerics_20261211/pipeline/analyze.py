@@ -66,8 +66,25 @@ if __name__ == "__main__":
         finite_rows([r for r in xxz if r["Delta"] == D], f"XXZ Δ={D}", 1, v_xxz(D))
     finite_rows(load("uls"), "ULS SU(3)", 2, 2 * np.pi / 3)
     lad = load("ladder")
-    for JB in (1.0, 0.1, 0.01):
-        finite_rows([r for r in lad if r["JB"] == JB], f"2×XX J_B={JB}", 2, 1 + JB, rung=True)
+    for JB in (0.1, 0.01):
+        rows = [r for r in lad if r["JB"] == JB]
+        if rows:
+            finite_rows(rows, f"2×XX J_B={JB}", 2, 1 + JB, rung=True)
+        for r in rows:  # exact reference: two independent open XX chains (free fermions)
+            L = r["L"]
+            C = cf.ff_ground_correlation(cf.ff_hopping_matrix(L, {1: -0.5}, "open"))
+            Sx = 2 * cf.ff_profile(C, 1, [L // 2])[0]
+            Eex = (1 + JB) * float(np.sum(np.minimum(np.linalg.eigvalsh(cf.ff_hopping_matrix(L, {1: -0.5}, "open")), 0)))
+            print(f"   ladder J_B={JB} L={L}: S_mid DMRG {r['S'][L - 1]:.5f} exact {Sx:.5f};"
+                  f" E0 DMRG {r['E0']:.8f} exact {Eex:.8f}")
+    xe = load("xxzE")
+    for D in (0.0, 0.5, 1.0):
+        rows = [r for r in xe if r["Delta"] == D]
+        if len(rows) >= 5:
+            Ls = np.array([r["L"] for r in rows], float); E0 = np.array([r["E0"] for r in rows])
+            cas = cf.casimir_fit(Ls, E0, "open", extra=(2,))
+            print(f"|   Casimir (OBC, L={int(Ls.min())}-{int(Ls.max())}, {len(Ls)} sizes) XXZ Δ={D}: A = {cas.value:.3f} ± "
+                  f"{cas.stat:.3f} ± {cas.sys:.3f}; A/v = {cas.value / v_xxz(D):.3f} ± {cas.err / v_xxz(D):.3f} |")
     if load("ixxz"):
         fes_rows(load("ixxz"), "XXZ Δ=0.5", (0, 1))
     if load("iuls"):

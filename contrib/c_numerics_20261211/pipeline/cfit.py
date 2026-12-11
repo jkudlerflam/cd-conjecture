@@ -10,6 +10,8 @@ Open chain (L sites, cut after site x = 1..L-1):
     c_open(S, L, x, ...)         battery of open fits (window x method) -> central value, stat, sys error
     c_doubling(S_L_half, S_halfL_quarter)
                                  c = 6 [S_L(L/2) - S_{L/2}(L/4)] / log 2
+    c_doubling_avg(S_L, x_L, L, S_h, x_h)   same, averaged over the central half of the cuts (recommended)
+    extrapolate_c(Ls, cs)        L -> inf of fixed-L estimates with 1/L and 1/log L drift laws
 Ring (periodic, L sites, block of x sites):
     ring_fit / c_ring            S = (c/3) log[(L/pi) sin(pi x/L)] + b
 Infinite chain / iDMRG:
@@ -120,7 +122,7 @@ def open_fit(S, L, x, window=0.0, method="all", osc_q=None, osc_power=1.0, geome
     S, x : entropies and cut positions (x = number of sites on the left / block length)
     window : discard x < window*L and x > (1-window)*L (central window); window in [0, 0.45]
     method : 'all'   plain fit of all points in the window
-             'even'  only even x;  'odd' only odd x
+             'even'  only even x;  'odd' only odd x;  'evenodd' mean of the even and odd fits
              'smooth' fit the 3-point average (S(x-1)+2S(x)+S(x+1))/4 (kills (-1)^x exactly at q=pi)
              'osc'   add terms cos(q x)/chord^p and sin(q x)/chord^p for each q in osc_q
                      (osc_q=None -> q = pi, i.e. a (-1)^x term), chord = (2L/pi) sin(pi x/L)
@@ -129,6 +131,10 @@ def open_fit(S, L, x, window=0.0, method="all", osc_q=None, osc_power=1.0, geome
     """
     S = np.asarray(S, float)
     x = np.asarray(x)
+    if method == "evenodd":  # mean of the separate even-x and odd-x fits (their parity biases cancel)
+        fe = open_fit(S, L, x, window, "even", geometry=geometry)
+        fo = open_fit(S, L, x, window, "odd", geometry=geometry)
+        return (fe[0] + fo[0]) / 2, np.hypot(fe[1], fo[1]) / 2, max(fe[2], fo[2])
     if geometry == "open":
         X, pref = chord_open(x, L), 6.0
     else:
@@ -156,16 +162,17 @@ def open_fit(S, L, x, window=0.0, method="all", osc_q=None, osc_power=1.0, geome
             cols.append(np.cos(q * x[m]) * damp)
             if abs(q - np.pi) > 1e-9:
                 cols.append(np.sin(q * x[m]) * damp)
-    if m.sum() < len(cols) + 1:
+    if m.sum() < 4 * len(cols):  # refuse ill-conditioned fits (too few cuts per parameter)
         return np.nan, np.nan, np.nan
     coef, err, rms = _lsq(np.array(cols).T, S[m])
     return coef[0], err[0], rms
 
 
-def c_open(S, L, x, windows=(0.0, 0.1, 0.2, 0.3), methods=("even", "odd", "smooth", "osc"),
+def c_open(S, L, x, windows=(0.0, 0.1, 0.2, 0.3), methods=("evenodd", "smooth", "osc"),
            osc_q="auto", nfreq=2, geometry="open", combine="median"):
     """Battery of open (or ring) fits.  Central value = median over (window, method) combos;
-    sys = half the spread (max - min)/2 over the combos; stat = median fit stderr.
+    sys = half-width of the central 68% (16th-84th percentile) of the combos, which is robust to a single
+    ill-conditioned combo; the full list is in .details; stat = median fit stderr.
     osc_q='auto' detects the oscillation wavevectors from the residual periodogram."""
     S = np.asarray(S, float)
     x = np.asarray(x)
@@ -183,7 +190,21 @@ def c_open(S, L, x, windows=(0.0, 0.1, 0.2, 0.3), methods=("even", "odd", "smoot
         return CEstimate(np.nan, np.nan, np.nan, rows)
     cs = np.array([r["c"] for r in rows])
     val = float(np.median(cs)) if combine == "median" else float(np.mean(cs))
-    return CEstimate(val, float(np.median([r["stat"] for r in rows])), float((cs.max() - cs.min()) / 2), rows)
+    sys = float((np.percentile(cs, 84) - np.percentile(cs, 16)) / 2)
+    return CEstimate(val, float(np.median([r["stat"] for r in rows])), sys, rows)
+
+
+def extrapolate_c(Ls, cs):
+    """Extrapolate fixed-L estimates c(L) to L -> inf with two drift laws, c(L) = c_inf + a/L and
+    c(L) = c_inf + a/log(L) (the latter mimics marginal log corrections).  value +- sys is the midpoint and
+    half-width of the band spanned by both extrapolations and the largest-L estimate (deliberately
+    conservative).  Needs >= 3 sizes."""
+    Ls = np.asarray(Ls, float); cs = np.asarray(cs, float)
+    a1, e1, _ = _lsq(np.c_[np.ones_like(Ls), 1 / Ls], cs)
+    a2, e2, _ = _lsq(np.c_[np.ones_like(Ls), 1 / np.log(Ls)], cs)
+    lo = min(a1[0], a2[0], cs[np.argmax(Ls)]); hi = max(a1[0], a2[0], cs[np.argmax(Ls)])
+    return CEstimate(float((lo + hi) / 2), float(max(e1[0], e2[0])), float((hi - lo) / 2),
+                     [dict(law="1/L", c=a1[0]), dict(law="1/logL", c=a2[0]), dict(law="Lmax", c=cs[np.argmax(Ls)])])
 
 
 def c_ring(S, L, x, **kw):
