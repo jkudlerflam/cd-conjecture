@@ -1,0 +1,4 @@
+{"fermi": "fermi_chiral_n2_e4_bpi_3.json", "n": 2, "N": 8192, "q4_min": 0.01936150284588024, "occ_diag": [0.49994477422323796, 0.24468413202676204], "s": 9.554431200027466}
+all {'dmu': '1088.91', 'max_dk_res_per_t2': '4.39411e+6', 'max_dk_unshifted_per_t2': '9.95983e+6', 't_HF': '3.31898e-5', 'herm_err_S0': 4.276423536147513e-50}
+tier0 {'dmu': '1088.91', 'max_dk_res_per_t2': '4.39411e+6', 'max_dk_unshifted_per_t2': '9.95979e+6', 't_HF': '3.31898e-5', 'herm_err_S0': 0.0}
+rest {'dmu': '0.00275331', 'max_dk_res_per_t2': '0.0339238', 'max_dk_unshifted_per_t2': '34.1167', 't_HF': '0.377735', 'herm_err_S0': 4.276423536147513e-50}
