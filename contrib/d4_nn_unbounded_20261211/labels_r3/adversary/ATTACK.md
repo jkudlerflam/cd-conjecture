@@ -22,7 +22,16 @@ only as data: `bond()` matrices are loaded and checked against my own rebuilds f
    rests on A1 (proved, but only for phases related by an on-site symmetry of the microscopic bond), A2 (proved only
    for one-object-per-period orders), A3 and C (heuristic). The team's own §D leaves "walls with zero modes" and
    effective-model / non-on-site symmetries open. The headline must carry "for walls between symmetry- or
-   translation-related phases without internal states" (DW1).
+   translation-related phases without internal states" (DW1). **Applied in FINAL.**
+3. **obstruction (FINAL) evasion 4 heuristic is false as worded (OB2).** "G-symmetric label chains have c bounded by
+   G-data in all known examples (spin-S SU(2): c = 3S/(S+1) < 3)". The SU(2S+1) Sutherland chain is SU(2)-invariant
+   with c = 2S (composites C2′, correct). SU(2) symmetry does not bound c; the constraint is the contact *degree* (C2,
+   verified exactly below). The same correction applies to the team brief's own "spin-S chains have c = 3S/(S+1)",
+   which holds only at the Takhtajan–Babujian points.
+4. domain_types (FINAL) B2 "on rings the spectra [of ±H] coincide in every sector computed" is false (DW3).
+   They differ by a boundary π flux unless every flavour count n_a ≡ L (mod 2), e.g. d = 3, L = 6, content (3,2,1):
+   E₀(+H) = −4.194 and E₀(−H) = −4.642. This does not affect c in the thermodynamic limit. Ring c estimates must
+   state the sign and sector.
 
 ## Verdict key
 
@@ -124,3 +133,61 @@ Own rebuild (`dw_potts_check.py`, `dw_shift_c.py`; kink variables at full densit
 * Shift kinks q = 4, frustrated sign (= 3-flavour XY-anisotropic SU(3) chain): ground state in the balanced sector
   at L = 6, 9 (all contents compared). c_half(9→12) = 2.100, c(6→12) = 1.970. **Matches 2.10.** At d = 4 this is the
   Δ = 0 anisotropic SU(4)/SU(3) family already scored by the starting-points thread, so it is not new.
+
+### DW3. B2 "sign does not matter" (FINAL)
+
+Claim: "on an open chain … (−1)^{inversions} maps −H to +H [proved]; on rings the spectra coincide in every sector
+computed (data/c_nu_lt1.txt) [numerical]".
+
+Verdict: **OBC part stands; ring part broken as stated (cosmetic for c).** Moving a letter a across the wrap bond
+changes the inversion parity by L − n_a + (even), so the gauge closes on a ring only when n_a ≡ L (mod 2) for every
+flavour. `dw_sign_ring.py` (full spectra, every content sector): mismatches at d = 3, L = 6: (3,2,1), (4,1,1);
+d = 4, L = 6: (2,2,1,1), (3,2,1,0), (4,1,1,0); L = 7 and L = 8 similarly (e.g. (6,1,0) at L = 7: −1.802 vs −2.000,
+a single hole with a π flux). The balanced sectors used for c_half(9→12) at full density, (3,3,3) and (4,4,4),
+satisfy the parity condition, so the 2.10 is unaffected (reproduced in DW2). B2's reading of the model as O3's easy-plane side at
+Γ ~ t, outside O1 because like-pair swaps are absent, is correct. It also illustrates my OB0 scope remark: in-place
+swaps (g′ = g) are the moves here.
+
+### OB2. Evasion 4 heuristic ("G-symmetric label chains have c bounded by G-data")
+
+Verdict: **broken as worded.** Counterexample (composites C2′, which I confirm): the SU(2S+1) swap P lies in
+span{Π_J} (P = Σ_J (−1)^{2S−J} Π_J), so the Sutherland chain is an SU(2)-invariant spin-S chain with c = 2S.
+The true restriction is C2's degree bound (below). The obstruction README should cite C2′ instead of the
+Takhtajan–Babujian sentence.
+
+## composites/ (WIP, README draft C1–C5, commit c6577042)
+
+### CO1. C2 contact-degree lemma
+
+Claim: "an effective two-composite operator … restricted to V_S ⊗ V_S, is a polynomial of degree ≤ min(2s₀m, 2S)
+in X = S_A·S_B. At order j in one contact bond, m ≤ j."
+
+Verdict: **stands.** The reason is tensor rank: R = (E₀ − H_A − H_B)^{−1} is invariant under SU(2)_A × SU(2)_B
+separately (Laplace transform into products of A- and B-invariant operators), so after j applications of h_c each
+side carries rank ≤ 2s₀ j. Note that the "m ≤ j constituent sites" phrasing is loose, because R spreads over the whole
+cluster, but the rank statement, which is what the proof uses, is exact. `comp_checks.py` computes the first- and
+second-order channel energies **exactly** (Rayleigh–Schrödinger with the full resolvent, not finite differences)
+for ferromagnetic Heisenberg clusters with a random SU(2)-invariant contact:
+
+| s₀, k, S | 1st order: residual at degree 2s₀−1, 2s₀ | 2nd order: residual at degree 4s₀−1, 4s₀ |
+|---|---|---|
+| 1, 3, 3 | 7.9e−2, 6e−16 | 2.5e−2, 7e−16 |
+| ½, 4, 2 | 1.0, 8e−16 | 0.41, 1e−15 |
+| 3/2, 2, 3 | 8.7e−3, 5e−16 | 7.7e−5, (degree 6 = 2S: trivially exact) |
+
+The bound is sharp at both orders.
+
+### CO2. candidates/r3_comp_spin1_channels.py = SU(3|1) supersymmetric t-J
+
+Claim (docstring): at w = 2t, stat = 'fermi' the bond equals −(graded permutation) up to one-site terms
+(Sutherland's SU(3|1) point, c = 3).
+
+Verdict: **stands.** `comp_checks.py`: bond + t·P^g = 1 − (n_x + n_{x+1}) exactly (residual 9e−16), Hermitian,
+16×16 NN. c = 3 (1 charge + 2 label modes, two different velocities) is [read]. It is a control: n = 3 fixed and c at
+the conjectured d = 4 ceiling. Casimir-type c estimates on it will read Σc·v/v_min, so use entanglement estimators only.
+
+### CO3. C3 n = 5 numerics (pending in README)
+
+Pre-emptive: the S = 2 Pauli chain (`log_pauli_S2_L10.txt`, `data_fes_S2.0_*`) lives on a **d = 5** effective site.
+By the team's own C3b there is no d = 4 realisation of its channel content, so no reading there may be reported as d = 4
+evidence. At best it is a statement about the phenomenological label chain, as with round-2 item 5.
