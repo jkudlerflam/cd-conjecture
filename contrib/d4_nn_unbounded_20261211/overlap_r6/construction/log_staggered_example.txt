@@ -1,0 +1,11 @@
+period-1 abelian rank of labels ['10', '01', '30'] : 2
+{'L': 8, 'pbc': False, 'contents': 20, 'merged': [], 'not_passing': []}
+{'L': 9, 'pbc': False, 'contents': 20, 'merged': [], 'not_passing': []}
+{'L': 10, 'pbc': False, 'contents': 20, 'merged': [], 'not_passing': []}
+{'L': 11, 'pbc': False, 'contents': 20, 'merged': [], 'not_passing': []}
+{'L': 12, 'pbc': False, 'contents': 20, 'merged': [], 'not_passing': []}
+{'L': 8, 'pbc': True, 'contents': 20, 'merged': [], 'not_passing': []}
+{'L': 9, 'pbc': True, 'contents': 20, 'merged': [[(0, 0), (0, 1), (1, 1)], [(0, 2), (1, 2)], [(0, 0, 0), (0, 0, 1), (0, 1, 1), (1, 1, 1)], [(0, 0, 2), (0, 1, 2), (1, 1, 2)], [(0, 2, 2), (1, 2, 2)]], 'not_passing': []}
+{'L': 10, 'pbc': True, 'contents': 20, 'merged': [], 'not_passing': []}
+{'L': 11, 'pbc': True, 'contents': 20, 'merged': [[(0, 0), (0, 1), (1, 1)], [(0, 2), (1, 2)], [(0, 0, 0), (0, 0, 1), (0, 1, 1), (1, 1, 1)], [(0, 0, 2), (0, 1, 2), (1, 1, 2)], [(0, 2, 2), (1, 2, 2)]], 'not_passing': []}
+{'L': 12, 'pbc': True, 'contents': 20, 'merged': [], 'not_passing': []}

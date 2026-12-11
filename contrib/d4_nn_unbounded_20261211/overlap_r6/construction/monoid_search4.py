@@ -128,6 +128,8 @@ def scan4(subs, parts, chunk, nchunks, sym, hist, hits, hitS):
             if not canonical_part(cls, sym):
                 continue
             _rep_from(cls, rep)
+            for t in range(6):
+                out[t] = 0  # reset (stale-entry bug, adversary CS3; verdicts were unaffected)
             v = evaluate4(rep, out)
             hist[v + MAXC] += 1
             if v >= 4 and nh < hits.shape[0]:
@@ -158,6 +160,8 @@ def scan4_C(chunk, nchunks, sym, item_of, hist, hits, hitS):
                     cls[p] = -1
             if canonical_part(cls, sym):
                 _rep_from(cls, rep)
+                for t in range(6):
+                    out[t] = 0
                 v = evaluate4(rep, out)
                 hist[v + MAXC] += 1
                 if v >= 4 and nh < hits.shape[0]:
