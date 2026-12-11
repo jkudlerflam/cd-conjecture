@@ -1,0 +1,27 @@
+== 2 5 2 6
+done l 2 codes 0 capped False 0.0
+done l 3 codes 18 capped False 0.3
+done l 4 codes 34 capped False 0.3
+done l 5 codes 34 capped False 0.3
+done l 6 codes 34 capped False 0.3
+none 2 5 codes tested 34 exhaustive
+== 3 7 3 7
+done l 3 codes 0 capped False 0.0
+done l 4 codes 34 capped False 0.5
+done l 5 codes 114 capped False 0.8
+done l 6 codes 114 capped False 0.8
+done l 7 codes 114 capped False 0.8
+none 3 7 codes tested 114 exhaustive
+== 4 9 3 7
+done l 3 codes 0 capped False 0.0
+done l 4 codes 0 capped False 0.1
+done l 5 codes 2174 capped False 23.5
+done l 6 codes 2896 capped False 30.1
+done l 7 codes 3052 capped False 31.3
+none 4 9 codes tested 3052 exhaustive
+== 4 10 3 7
+done l 3 codes 0 capped False 0.0
+done l 4 codes 0 capped False 0.3
+{"d": 4, "T": 10, "l": 5, "s": -2, "rd": 10, "rp": 7, "W": ["00100", "01100", "10100", "11100"]}
+== 5 10 4 7
+done l 4 codes 0 capped False 0.2

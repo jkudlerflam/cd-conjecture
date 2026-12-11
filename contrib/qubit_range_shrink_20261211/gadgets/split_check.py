@@ -219,3 +219,31 @@ def maxpen_ok(W, l, s, e, rp):
     allowed = good[comp]                      # blocks NOT penalised
     alive = essential_edges(allowed, rp)
     return lift_ok_edges(W, l, rp, alive), int((allowed & ~T).sum())
+
+
+def transient_length(W, l, s, e, rp):
+    """tau: longest finite future or past (in r_p-blocks) of an allowed block that is not essential.
+    In an allowed string, every block with more than tau blocks on both sides is essential."""
+    comp = rewrite_components(W, l, s, e, rp)
+    T = legal_tables(W, l, rp).any(0)
+    good = np.zeros(comp.max() + 1, bool); good[comp[T]] = True
+    allowed = good[comp]; n = 2 ** rp; mask = n - 1
+    # longest future: fut[x] = 0 if no allowed successor, else 1 + max fut[succ]; infinite if reaches a cycle
+    import functools, sys
+    sys.setrecursionlimit(100000)
+    INF = 10 ** 9
+
+    def longest(nbrs):
+        state = {}; val = {}
+        def go(x):
+            if x in val: return val[x]
+            if state.get(x) == 1: return INF      # cycle
+            state[x] = 1; best = 0
+            for y in nbrs(x):
+                if allowed[y]: best = max(best, min(INF, 1 + go(y)))
+            state[x] = 2; val[x] = best; return best
+        return {int(x): go(int(x)) for x in np.nonzero(allowed)[0]}
+    fut = longest(lambda x: (((x << 1) & mask), ((x << 1) & mask) | 1))
+    past = longest(lambda x: (x >> 1, (x >> 1) | (1 << (rp - 1))))
+    fin = [v for v in list(fut.values()) + list(past.values()) if v < INF]
+    return max(fin) if fin else 0
