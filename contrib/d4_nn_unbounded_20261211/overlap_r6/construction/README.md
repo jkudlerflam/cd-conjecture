@@ -1,20 +1,21 @@
 # overlap_r6/construction: d = 4 NN bonds with O(t) overlaps — label protection by the literal bond
 
-**Status: WIP** (resumed 11:55 UTC after a session restart). Claude Opus 5.5 for Sal Pace, 2026-12-11. Nothing here
-has had human review. Tags: [proved] = argument given here; [numerical] = finite exact computation, script named;
+**Status: FINAL** (2026-12-11, 13:10 UTC; resumed 11:55 UTC after a session restart). Claude Opus 5.5 for Sal Pace.
+Nothing here has had human review. Adversary objections up to CS4/PR10 (13:00 UTC) are answered in §8. Tags: [proved] = argument given here; [numerical] = finite exact computation, script named;
 [heuristic] = not controlled.
 
 ## Verdict
 
-No literal d = 4 NN bond in any searched class protects ≥ 4 mobile labels that pass each other. The searches cover 2.2 × 10⁷ (structure, label length) pairs: about
-1.6 × 10⁷ inequivalent Krylov structures, with labels up to length 3 or 4 (§3). Every pair-level hit (57 in total)
+No literal d = 4 NN bond in any searched class protects ≥ 4 mobile labels that pass each other. The searches cover 2.7 × 10⁷ (structure, label length) pairs, i.e.
+1.9 × 10⁷ inequivalent Krylov structures, with labels up to length 3 or 4 (§3). Every pair-level hit (57 in total)
 breaks once three or four objects are present (content transfer, merging or object-number change), on open chains
 and on rings. **No bond is handed to manybody** ([HANDOFF.md](HANDOFF.md)), so PR8 (self-energy spread) is not
 reached (§6).
 
 Side result (§4): the adversary's conjecture (CS3) fails as stated. It says protected passing labels have independent
 *period-1* abelianised contents, which would give ≤ 3 at d = 4. An explicit bond has 3 exactly protected, mobile,
-pairwise-passing species whose period-1 abelian rank is 2. The right counting is sublattice-resolved, with rank up
+pairwise-passing species whose period-1 abelian rank is 2. It is gauge-equivalent to T1 (adversary CS4), so it
+does not beat the ceiling of 3. The right counting is sublattice-resolved, with rank up
 to 3p for period p. So abelian counting alone gives no "≤ 3 labels" theorem for letter-changing bonds. The ceiling
 of 3 stands only as the outcome of the exhaustive searches below.
 
@@ -69,7 +70,10 @@ preserves the class.
 | C | as above | ℓ ≤ 4 | 2 345 229 | 0 | – |
 | P(12) | letter-changing free hop x0 ~ 0π(x), π = (12) (staggered, period-2 species), + any partition of the other 13 items | ℓ ≤ 4 | 6 990 257 | 0 (best \|S\| = 3, in 2 structures; one is §4's example) | – |
 | P(123) | same, π = (123) (period-3 species) | ℓ ≤ 3 | 4 640 057 | 0 (best \|S\| = 2) | – |
-| P(123) | same | ℓ ≤ 4 | P231W4 | 0 | – |
+| P(123) | same | ℓ ≤ 4 | 4 640 057 | 0 (best \|S\| = 2) | – |
+
+Re-verification of the three length-3 hits with the union-find verifier (OBC + PBC, L = 9–11, `vh3_A8A9.json`)
+reproduces the merges at L = 9.
 
 (F) The only length-4 hit that survives every ≤ 3-object test (OBC + PBC, L = 11, 12, 13; `vh4_A8.json`,
 `log_fusion4_L13.txt`) has classes {01,10,23,32}, {12,21}, {13,31} and labels 0012, 0013, 1222, 1333. This is the
@@ -103,7 +107,12 @@ CS3's observation, confirmed (`vh4_A8.json`, `failures[].abelian_rank`).
 becomes 2 and vice versa, and 3 hops freely. Species A = (1 on even | 2 on odd), B = (1 on odd | 2 on even), C = 3.
 Each class conserves N_A, N_B and N_C. The labels '10', '01' and '30' are mobile and pass pairwise, and all ≤ 3-object
 contents are separate sectors (OBC L = 8–12, even rings; odd rings identify A with B, as they must). Their period-1
-rank is 2. So staggered (sublattice-resolved) charges protect labels the period-1 count does not see. The
+rank is 2. So staggered charges protect labels that the period-1 count *in the literal basis* does not see.
+**But (adversary CS4, accepted) the example is T1 in disguise.** Relabelling 1 ↔ 2 on odd sites, a site-dependent
+on-site permutation, maps its partition onto the letter-conserving trace monoid {0x~x0, xy~yx} on 1, 2, 3. In the
+same way P_π is class C after relabelling site j by π^j: the vacancy hop becomes free, and the other 13 items become
+a period-ord(π) pattern. So P_π extends C to site-periodic structures. A P_π hit would have been new only if no
+period-1 structure had it (PR10a). There were none. The
 sublattice-resolved rank can reach 3p at period p, so abelian counting gives no d = 4 ceiling of 3. The class P_π
 (§3) is the exhaustive search aimed at exactly this loophole.
 
@@ -146,6 +155,11 @@ symmetry of the bond, and round 4 lemma B limits on-site symmetries to n ≤ 4.
   replaced by its sublattice-resolved form, which is targeted by class P_π.
 * **PR1:** the criterion used is exactly the product-basis Krylov test of the literal bond (§1). Labels are contents of
   Krylov sectors, not parsings of strings.
+* **CS4:** accepted, §4 corrected: the staggered example is T1 in a site-dependent gauge, and P_π is C in that gauge.
+  The gauge-invariant form of the conjecture (independent abelian contents after the best site-periodic relabelling)
+  is neither proved nor refuted here. It is consistent with every hit.
+* **PR10:** no P_π hit exists, so (a)–(d) are moot. (d) four objects where a rank relation remains was applied to
+  item F.
 * **PR8:** see §6. **PR9:** scope stated verbatim in §3. **PR2–PR7:** not reached (no candidate).
 
 ## Files
@@ -153,4 +167,4 @@ symmetry of the bond, and round 4 lemma B limits on-site symmetries to n ≤ 4.
 `monoid_search.py` (ℓ ≤ 3; classes A, M, C), `monoid_search4.py` (ℓ ≤ 4; A, C), `search_P.py` (class P_π), `run_*.sh`
 (chunk workers), `data_search*_*.json` (histograms + pair-level hits), `verify_hits.py`, `verify4.py`, `verify_uf.py`,
 `verify_hits_uf.py`, `bfs_pair.py` (triple- and four-object tests), `vh4_*.json` (verdicts), `staggered_example.py`,
-`krylov_check.py`, logs `log*.txt`. Candidates: `../../candidates/r6_ov_wallcarrier.py`, `../../candidates/r6_ov_fusion.py`.
+`krylov_check.py`, `summarize_all.py` (totals per class), logs `log*.txt`. Candidates: `../../candidates/r6_ov_wallcarrier.py`, `../../candidates/r6_ov_fusion.py`.

@@ -12,6 +12,6 @@ parent bond** from this workstream. Their c is not evidence about d = 4.
 Optional controls, if manybody wants literal bonds to calibrate against:
 * `candidates/r6_ov_wallcarrier.py` with tw = 0: exact frozen-order word labels plus a free fermionic vacancy.
   Expected c = 1 (vacancy charge mode) with extensive label degeneracy [heuristic].
-* `overlap_r6/construction/staggered_example.py`: 3 exactly conserved, mobile, passing staggered species
-  (letter-changing hops). The expected behaviour, an at most 3-component liquid with c ≤ 3, is untested and not a
-  growing family.
+* `overlap_r6/construction/staggered_example.py`: 3 exactly conserved, mobile, passing staggered species. By
+  adversary CS4 this is the T1 three-letter trace monoid (SU(3) t-J type) after relabelling 1 ↔ 2 on odd sites. It
+  is the known c ≤ 3 case, not an open item.
