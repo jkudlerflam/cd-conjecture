@@ -6,8 +6,8 @@ has had human review. Tags: [proved] = argument given here; [numerical] = finite
 
 ## Verdict
 
-No literal d = 4 NN bond in any searched class protects ≥ 4 mobile labels that pass each other. That is about
-1.2 × 10⁷ inequivalent Krylov structures, with labels up to length 3 or 4 (§3). Every pair-level hit (60 in total)
+No literal d = 4 NN bond in any searched class protects ≥ 4 mobile labels that pass each other. The searches cover 2.2 × 10⁷ (structure, label length) pairs: about
+1.6 × 10⁷ inequivalent Krylov structures, with labels up to length 3 or 4 (§3). Every pair-level hit (57 in total)
 breaks once three or four objects are present (content transfer, merging or object-number change), on open chains
 and on rings. **No bond is handed to manybody** ([HANDOFF.md](HANDOFF.md)), so PR8 (self-energy spread) is not
 reached (§6).
@@ -67,8 +67,9 @@ preserves the class.
 | C | free vacancy (0x ~ x0, x = 1,2,3) + any partition of the other 13 items (Bell(13)) | ℓ ≤ 3 | 2 345 229 | 0 | – |
 | A≤8 | as above | ℓ ≤ 4 | 960 139 | 54 | 0 (one survives 3 objects up to L = 13, falls at 4, item F) |
 | C | as above | ℓ ≤ 4 | 2 345 229 | 0 | – |
-| P(12) | letter-changing free hop x0 ~ 0π(x), π = (12), + any partition of the other 13 items | ℓ ≤ 4 | PENDING | | |
-| P(123) | same, π = (123) (period-3 species) | ℓ ≤ 3 | PENDING | | |
+| P(12) | letter-changing free hop x0 ~ 0π(x), π = (12) (staggered, period-2 species), + any partition of the other 13 items | ℓ ≤ 4 | 6 990 257 | 0 (best \|S\| = 3, in 2 structures; one is §4's example) | – |
+| P(123) | same, π = (123) (period-3 species) | ℓ ≤ 3 | 4 640 057 | 0 (best \|S\| = 2) | – |
+| P(123) | same | ℓ ≤ 4 | P231W4 | 0 | – |
 
 (F) The only length-4 hit that survives every ≤ 3-object test (OBC + PBC, L = 11, 12, 13; `vh4_A8.json`,
 `log_fusion4_L13.txt`) has classes {01,10,23,32}, {12,21}, {13,31} and labels 0012, 0013, 1222, 1333. This is the
