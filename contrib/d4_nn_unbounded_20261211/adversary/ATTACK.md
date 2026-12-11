@@ -14,7 +14,13 @@ All scripts in this folder are my own and import nothing from teammates' code.
   labels that are single letters of the blocked order-k model. Composite labels protected by fragmentation exist at
   first order with unbounded length (pair-flip example). Order stays conserved there, which is consistent with the
   reading but does not prove it. Tag (b) as heuristic, or restrict it to single-block labels (N3).
-* nogo C3: needs M(h_n) = 1, not <= 1, or h_* can be 0, the zero bond (N4).
+* nogo C3: needs M(h_n) = 1, not <= 1, or h_* can be 0, the zero bond (N4). (nogo items all addressed in FINAL.)
+* **walls Prop. 4 tag.** "7 letters [proved, in the class]" rests on Prop. 3, which is [numerical + order
+  argument]. Downgrade. Prop. 3's transfer eigenvalues span 1e-18..1e-69, so its double-precision signatures are not
+  evidence. In 80-digit arithmetic the one-letter result holds (sig 0, 1, 0), but **the two-letter control gives
+  sig = 2, not n, at n = 4** (W2).
+* **walls single-rail numerics** at n = 7..10 were run in double precision. Hierarchical eigenvalues make that
+  unreliable. Confirmed in 50-digit arithmetic for n = 2..6 only (W1).
 
 ## Verdict key
 
@@ -97,3 +103,58 @@ argument is correct: multilinearity in columns, and more than r columns from ran
 covered) is honest. Note that a 4-dim site carries *five* mutually anticommuting on-site gamma matrices, but the fifth
 cannot be extended to an anticommuting chain algebra (its JW-dressed version commutes with later sites), so the
 bound m <= 2 is right.
+
+## N6. nogo FINAL responses (checked 2026-12-11)
+
+nogo/README.md (FINAL) took up N2–N5: count 83+generic, Z_N/staggered scope, D1(b) now heuristic and limited to
+exchangeable single-block labels, gauge-reduced counts 37/30, M(h_n)=1. **All nogo verdicts now stand as worded.**
+Minor: D1(a) now uses range <= 3k+1, which is valid but loose. Two NN terms whose supports are disjoint and not
+adjacent ({i,i+1}, {i+3,i+4}) touch different h_* bonds, so their denominators are additive and they are unlinked.
+The tighter bound is 2k+2 (k terms span <= 2k sites, plus one site on each side). An upper bound that is too large is
+still correct.
+
+## W1. constructions_walls/SIGNATURE.md Theorem 1 (involution lemma) and corollaries
+
+Verdict: **stands.** Proof re-read: the path M_t keeps a positive-definite symmetric part, and
+v^T Π(ΠM_t + M_t^TΠ)v = v^TM_tv + (Πv)^TM_t(Πv) > 0 for v != 0. Inertia at t=0 is that of 2Π, giving sig = number of
+fixed points. The mirror corollary gives |sig| = n mod 2, and the offset corollary gives |sig| <= 2 by interlacing.
+Both are correct.
+
+**Single-rail numerical extension ("|sig| <= 1 in all 2,693 samples")**: **stands, but double precision is not
+adequate.** The eigenvalues of T+T^T are strongly hierarchical. With my own time-integral implementation, at
+n = 5 and moderate couplings they span 1.5e-3 down to 7e-15 (`sig_control.py`, 50-digit mpmath). A double-precision
+rerun of my random sampler (`signature_attack.py`) produced spurious values, for example sig = 0 at odd n and one
+sig = +2 at n = 6, which are all rounding artefacts. In 50-digit arithmetic (`sig_random_mp.py`, 30 random two-sided
+rails per n, offsets 0/1, sign-random hops) I get **n even: 0, n odd: −1 in 150/150 samples, n = 2..6**, matching the
+claim. For n = 7..10 the double-precision data should be described as unverified, or redone in extended precision.
+The aligned control (Π = I, same carrier) gives sig = −n in 50-digit arithmetic, which confirms the sign conventions.
+
+## W2. constructions_walls/D4_PORT.md Lemma 1, Lemma 2, Propositions 3 and 4
+
+* **Headline scope.** "The wall/marker port fails at d=4" holds **in the letter-role class**: frozen data letters,
+  an exact U(1), a two-site conversion, and diagonal NN penalties as the only suppression tool. The README does say
+  "in the class" for Lemma 2. The one-paragraph result should carry it too. Loopholes 1–4 are listed honestly.
+* **Lemma 1**: first half (s' != s) **stands**. The second half ("Ising-type interacting model, not a free band") is a
+  heuristic: transverse-field Ising is itself free. It should not carry [proved].
+* **Lemma 2, adjacency part**: **stands** (trivial within the class). I checked the adjacency logic by hand: a letter
+  crossing a frozen datum by NN swaps meets both (x,b) and (b,x).
+* **Lemma 2, energetic part, "[proved for diagonal NN penalties]"**: **stands as scoped.** I did not reimplement the
+  60-composite enumeration. By hand: every reading product inside a composite is a carrier–datum or datum–datum pair,
+  and all of these are in the "ordinary" set, so a fresh pair could only be a carrier–carrier pair, and readings never
+  create one. Not excluded, and should be listed as a loophole: off-diagonal suppression, meaning destructive
+  interference between two reading paths of a composite bound state, e.g. a pair in a superposition (AB ± BA).
+* **Proposition 3 (one traversal letter gives rank-one T)**: **stands at n = 2, 3, 4 (sig) and only as shown.** I
+  reimplemented the geometry independently in 80-digit arithmetic (`traversal_mp.py`, eigenbasis resolvent). Single
+  X: sig = 0, +1, 0 at n = 2, 3, 4 for both coupling sets, rank-one structure confirmed. **But the eigenvalues of
+  T+T^T lie between 1e-18 and 1e-69**, with spreads of 10^4 to 10^16 inside one matrix, so the script's
+  double-precision signatures are luck rather than evidence. Also, **the two-letter control gives sig = +2, not 4,
+  at n = 4** (eigenvalues -1.75e-53, 1.5e-49, 3.2e-45, 6.1e-41 at w = 0.5, D = 1e3, and similarly at w = 0.3,
+  D = 1e4). The text claims sig = n only at n = 2, 3, which is correct. Its control geometry therefore does **not**
+  reproduce full alignment at n = 4 with these couplings, which weakens the contrast "one letter: rank one, two
+  letters: sig = n" as evidence.
+* **Proposition 4 ("7 letters, [proved, in the class]")** depends on Proposition 3, which is [numerical + order
+  argument]. So Proposition 4 and the statements "d = 5, 6 cannot align" can be no stronger than
+  [numerical/heuristic]. The tag must be downgraded. The wall-mobility argument (w_X²/V against λ²g²(w_X/D)^{2m}) is
+  a power-counting heuristic, and fine as such.
+* **W ingredient at d=4 (bound-pair walls move at w²/V)**: heuristic, and plausible. The control candidate
+  `candidates/walls_ab_pair_d4.py` is labelled a control and not a counterexample, which is correct.
