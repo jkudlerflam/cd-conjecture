@@ -38,6 +38,10 @@ only as data: `bond()` matrices are loaded and checked against my own rebuilds f
    with c = 2S (composites C2′, correct). SU(2) symmetry does not bound c; the constraint is the contact *degree* (C2,
    verified exactly below). The same correction applies to the team brief's own "spin-S chains have c = 3S/(S+1)",
    which holds only at the Takhtajan–Babujian points.
+4. domain_types (FINAL) B2 "on rings the spectra [of ±H] coincide in every sector computed" is false (DW3).
+   They differ by a boundary π flux unless every flavour count n_a ≡ L (mod 2), e.g. d = 3, L = 6, content (3,2,1):
+   E₀(+H) = −4.194 and E₀(−H) = −4.642. This does not affect c in the thermodynamic limit. Ring c estimates must
+   state the sign and sector.
 5. composites (FINAL) n = 4 Pauli line: the c_chord = 4.29 reading at r = w₀/w₂ = 1.5 (literal d = 4 spin-3/2
    bond) comes from a near-degenerate ground state, with Sz = 0 gap 0.031 at L = 8 and 0.030 at L = 10, where c_chord
    drops to 3.46. It is a level-crossing precursor, **not a c > 3 signal**, and must not be quoted as one (CO4). The team
@@ -45,10 +49,6 @@ only as data: `bond()` matrices are loaded and checked against my own rebuilds f
 6. No workstream produced a growing-c d = 4 family. All three verdicts are negative within their stated classes. The
    only positive ingredient (Pauli-channel label chains with an SU(n)_1 basin, n = 4, 5) is a phenomenological label
    model with no d = 4 realisation for n ≥ 4 (C3b, C3c).
-4. domain_types (FINAL) B2 "on rings the spectra [of ±H] coincide in every sector computed" is false (DW3).
-   They differ by a boundary π flux unless every flavour count n_a ≡ L (mod 2), e.g. d = 3, L = 6, content (3,2,1):
-   E₀(+H) = −4.194 and E₀(−H) = −4.642. This does not affect c in the thermodynamic limit. Ring c estimates must
-   state the sign and sector.
 
 ## Verdict key
 
