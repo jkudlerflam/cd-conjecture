@@ -1,0 +1,20 @@
+Traceback (most recent call last):
+  File "/home/user/cd-conjecture/contrib/d4_starting_points_search_20261211/midrange_scoring/dmrg/prod.py", line 20, in <module>
+    r, psi, _ = run(q, L, c, J, U=U, chis=chis, model=M, E_tol=1e-8, max_sweeps=10, min_sweeps=3, word=word)
+                ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/cd-conjecture/contrib/d4_starting_points_search_20261211/midrange_scoring/dmrg/dmrgrun.py", line 52, in run
+    xs = place(word_of(compo, word, seed), L, m)
+  File "/home/user/cd-conjecture/contrib/d4_starting_points_search_20261211/midrange_scoring/dmrg/dmrgrun.py", line 44, in place
+    assert xs[-1] < L, 'does not fit'
+           ^^^^^^^^^^
+AssertionError: does not fit
+Traceback (most recent call last):
+  File "/home/user/cd-conjecture/contrib/d4_starting_points_search_20261211/midrange_scoring/dmrg/prod.py", line 20, in <module>
+    r, psi, _ = run(q, L, c, J, U=U, chis=chis, model=M, E_tol=1e-8, max_sweeps=10, min_sweeps=3, word=word)
+                ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/cd-conjecture/contrib/d4_starting_points_search_20261211/midrange_scoring/dmrg/dmrgrun.py", line 52, in run
+    xs = place(word_of(compo, word, seed), L, m)
+  File "/home/user/cd-conjecture/contrib/d4_starting_points_search_20261211/midrange_scoring/dmrg/dmrgrun.py", line 44, in place
+    assert xs[-1] < L, 'does not fit'
+           ^^^^^^^^^^
+AssertionError: does not fit
