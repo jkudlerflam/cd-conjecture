@@ -225,8 +225,10 @@ class Sector:
             import scipy.sparse as sp
             M = np.array([op.matvec(np.eye(D)[i]) for i in range(D)]).T
             return np.linalg.eigvalsh(M)[:nev] / T
-        e = eigsh(op, k=min(nev, D - 2), which='SA', tol=tol, ncv=(max(20, 2 * nev + 10) if D < 4_000_000 else 2 * nev + 9))[0]
-        return np.sort(e) / T
+        e, V = eigsh(op, k=min(nev, D - 2), which='SA', tol=tol, v0=v0,
+                     ncv=(max(20, 2 * nev + 10) if D < 4_000_000 else 2 * nev + 14))
+        o = np.argsort(e); self.vec = V[:, o[0]]
+        return e[o] / T
 
 if __name__ == '__main__':
     L = int(sys.argv[1]); cont = tuple(int(c) for c in sys.argv[2])

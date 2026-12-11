@@ -12,8 +12,9 @@ def run(lbl, **kw):
     t0 = time.time(); e = S.levels(1, tol=1e-9, **kw)[0]; print(lbl, '%.9f' % e, '%.0fs' % (time.time() - t0), flush=True); return float(e)
 rec['dim'] = S.D
 rec['E0'] = [run('E0')]
-rec['twist_s'] = {str(phi): run('twist_s', phi=(0, phi, -phi))}
-rec['twist_c'] = run('twist_c', phi=(0, phi, phi))
+psi = S.vec.astype(np.complex128)
+rec['twist_s'] = {str(phi): run('twist_s', phi=(0, phi, -phi), v0=psi)}
+rec['twist_c'] = run('twist_c', phi=(0, phi, phi), v0=psi)
 del S
 S = Sector(L, (0, h + 1, h - 1), V=V); print('move dim', S.D, 'build %.0fs' % S.tb, flush=True)
 rec['E_move'] = run('E_move'); rec['Delta_s'] = 2 * (rec['E_move'] - rec['E0'][0])
