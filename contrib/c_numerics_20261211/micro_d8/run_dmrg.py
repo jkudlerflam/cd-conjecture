@@ -9,11 +9,11 @@ from tenpy.networks.mps import MPS
 from tenpy.algorithms import dmrg
 from micro_model import MicroD8
 
-def initial_state(n, N, nf):
+def initial_state(n, N, nf, shift=0):
     # distribute nf ones over the N*n interior bits as evenly as possible
     bits = np.zeros(N*n, int)
     pos = np.round((np.arange(nf)+0.5)*N*n/nf - 0.5).astype(int) if nf else []
-    bits[pos] = 1
+    bits[(np.asarray(pos, int) + shift) % (N*n)] = 1
     st = []
     for c in range(N):
         st += ["P", "0"] + [str(b) for b in bits[c*n:(c+1)*n]] + ["0"]
@@ -24,7 +24,7 @@ def main(p, out):
     n, N = p["n"], p["N"]
     nf = p.get("nf", (n*N)//2)
     M = MicroD8(p)
-    psi = MPS.from_product_state(M.lat.mps_sites(), initial_state(n, N, nf), bc="finite")
+    psi = MPS.from_product_state(M.lat.mps_sites(), initial_state(n, N, nf, p.get("shift", 0)), bc="finite")
     res = dict(p=p, nf=nf, runs=[])
     for chi in p.get("chis", [64, 128]):
         opts = dict(mixer=True, max_E_err=1e-15, max_S_err=1e-7, min_sweeps=4, max_sweeps=p.get("sweeps", 30),

@@ -1,0 +1,4 @@
+final DMRG state not in canonical form up to norm_tol=1.00e-05: norm_err=1.08e-05
+seeded chi=48 E=0.019657878613325 Smax=1.0616 (seed E=0.180000000000000 Smax=1.2281) t=136
+final DMRG state not in canonical form up to norm_tol=1.00e-05: norm_err=1.91e-05
+seeded chi=96 E=0.019657768761436 Smax=1.0615 (seed E=0.180000000000000 Smax=1.2281) t=228

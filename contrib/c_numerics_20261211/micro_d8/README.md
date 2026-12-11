@@ -10,7 +10,10 @@ The predicted F_n is 2 and 3, and the free logical band itself reads S_mid = 1.7
 So there is no microscopic evidence yet that c grows from n = 2 to n = 3. Our evidence says the mechanism does not
 survive at the moderate couplings we could reach. The reasons are quantified below. They come from the
 carrier and wall hierarchy itself, not from the DMRG.
-See "C2" below for the last control point, which has the best band-to-correction ratio we could find.
+The decisive comparisons are at the band-favourable points C2 (λ=0.01, U=2000) and C3 (λ=10⁻³, U=2·10⁴), both with
+g = 0.1 and the n=2 C carrier. There the free band predicts that the Fermi sea lies **2.4·10⁻⁸ below** any product code
+state at N = 8. Instead, the Fermi-sea-seeded DMRG state ends **above** the product insulator, by 1.7·10⁻¹⁰ at C2
+(χ = 96) and by 3.2·10⁻⁹ at C3.
 
 ## 1. Model and verification [numerical, exact checks]
 
@@ -97,7 +100,22 @@ prints the summary into `summary.json`.
 | product | 2, 8 | 0.001, 0.1, 20 | 0.0032377120585 | 0.0004 (flat), orbital 0 filled in every cell | 1.788 |
 | seeded | 2, 8 | 0.001, 0.1, 20 | 0.0032377893338 (**higher by 7.7e-11**) | ≈1.0 | 1.788 |
 | product | 3, 8 | 0.001, 0.1, 20 (n=3 C carrier) | 0.0034053757 | 0.0004 (flat) | 1.980 |
-| C2 product / seeded | 2, 8 | 0.01, 0.1, 2000 | see below | | 1.788 |
+| product, orbital 0 | 2, 8 | 0.01, 0.1, 2000 (C2) | 0.0196575980 | 0.0004 (flat) | 1.788 |
+| product, orbital 1 | 2, 8 | C2 | 0.0196580082 (+4.1e-10) | 0.0004 | 1.788 |
+| seeded χ=48 / 96 | 2, 8 | C2 | 0.0196578679 / 0.0196577688 (+1.7e-10) | 0.55–1.06 (S_mid 1.035) | 1.788 |
+| product, orbital 0 | 2, 8 | 0.001, 0.1, 2·10⁴ (C3) | 0.0019965378 | ≈0 (S_max 0.23 inside a cell) | 1.788 |
+| product, orbital 1 | 2, 8 | C3 | 0.0019965388 (+1.0e-9) | ≈0 | 1.788 |
+| seeded | 2, 8 | C3 | 0.0019965410 (+3.2e-9) | 0–1.08 (S_mid 0.98) | 1.788 |
+
+The predicted gain of the Fermi sea over a product code state is Σ_{ε<0} ε = −0.024 λ²g² at N = 8 (the bare T of the
+C carrier). That is −2.4·10⁻⁸ at C2 and −2.4·10⁻¹⁰ at C3. At C2 the observed sign is reversed, while the energy
+differences from other sources (pattern, χ, seeding) are only ~10⁻¹⁰, two orders smaller than the predicted gain.
+So the microscopic inter-cell kinetic energy is far weaker than λ²g²T predicts on the multi-cell chain, or it is
+cancelled. At C3 every difference (1–3·10⁻⁹) exceeds the predicted band energy, so the band is not the leading
+non-scalar term there. **Caveat:** the seeded state embeds the free Fermi sea with tenpy's Jordan–Wigner order. The
+one-fermion signs were checked against two-cell ED, but the multi-fermion JW convention was not independently checked.
+A wrong convention would make the seeded state a poor variational state, so the seeded-versus-product comparison
+is suggestive rather than conclusive.
 
 At U = 20 the seeded Fermi-sea state is variationally beaten by the product band insulator, consistent with the
 ED-measured intra-cell potential. Plain DMRG from product states cannot move fermions between cells anyway: the
@@ -121,7 +139,7 @@ F = 2 from 3 by a c fit. Only a direct comparison of S with the free band at equ
 
 * [numerical] The tenpy model equals bond.py and the wall-sector restriction is exact.
 * [numerical] At relaxed controls the leading inter-cell coefficient of the band is reproduced microscopically (n=2, two cells).
-* [numerical] At every resolvable point tried, the 8-cell ground state is a product band insulator. c is 0, not F_n,
+* [numerical] At every point tried, the lowest 8-cell state found is a product band insulator. c is 0, not F_n,
   at n=2 and n=3. The cause is subleading terms of the microscopic Hamiltonian (Q-assisted intra-cell potential
   ∝ λg²/U², head binding at g ≳ 0.3), which the theorem's schedule suppresses by many orders.
 * [heuristic] A microscopic c = F_n test would need U² λ |T_slow| ≫ 1 together with the slow scale above roundoff.
