@@ -1,0 +1,2 @@
+{"bond": "d7", "r": 8, "l": 1, "n_pass": 0, "passed": [], "nodes_checked": {}, "t": 0.0}
+{"bond": "d7", "r": 8, "l": 2, "n_pass": 0, "passed": [], "nodes_checked": {"2": 12}, "t": 2.4}
