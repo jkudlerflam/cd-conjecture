@@ -7,7 +7,7 @@ applied. Nothing has had human review. Range = number of consecutive physical qu
 
 ## Outcome
 
-**Partial mechanism, no growing-c family.** Range ≤ 8 is enough to put label exchange at ε⁶, the same order as the
+**Partial mechanism, no growing-c family.** (Round 2 below: weak exchange at equal contacts mixes all m residues at m=3,4 at small sizes; phase undecided.) Range ≤ 8 is enough to put label exchange at ε⁶, the same order as the
 residue-preserving hop K_m and the label-diagonal energies, on both nearest-neighbour branches (m=3 and m=4). Range-≤8
 diagonal jets also remove the like-label preference. But what then forms is a two-residue paired state, not an m-label
 liquid, and residue content still changes one order later through ε⁷ number-changing terms that are already present in
@@ -26,10 +26,23 @@ the nearest-neighbour chain. Nothing here gives c growing with a family paramete
 | 9 | Above threshold, or with contacts tuned, the labels **pair into a balanced two-residue state**; compositions with a third residue stay gapped (≈1.1 at J=8, q=1). q=1, J≈3–4t: charge mode linear, label imbalance gap ∝1/L, a c=2 candidate using 2 of 4 residues, small gap not excluded. q=1, J ≳ 6t: labels locked (imbalance gap ≈2.4), c ≤ 1. q=3: K=π level falls like L^−1.4, possible period-2 locking, undecided. Entanglement fits give 2.3–2.7 but are dominated by label-counting entropy; **no c assigned**. | numerical, sizes L ≤ 80 | manybody, adversary item 5 |
 | 10 | m-scaling: the exchange span grows with m, so a bounded insertion of range-R jets keeps exchange at the label-diagonal order only up to m* = 2R−5 (two-jet insertions) or m with s_ex(m) ≤ R (direct). Proved for these insertion types at m=3,4; s_ex ≥ m+3 for m ≥ 5 rests on numerics (m=5,6) and an unproved doubling pattern (m ≥ 7). Shell propagation, which is how K_m itself arises at NN, is not covered, so **"no fixed-range family" is heuristic**. | proved (stated cases), heuristic in general | ordercount, adversary item 3 |
 
+## Round 2: mixing all m residues, and ranges 3–5
+
+Workers [allmix](allmix/ALLMIX.md) and [shortrange](shortrange/SHORTRANGE.md), audited in
+[adversary/round2/REVIEW2.md](adversary/round2/REVIEW2.md).
+
+| # | Claim | Status |
+|---|---|---|
+| 11 | On P4 the gap between neighbours ≡ their label difference mod m. So swapping labels a, a+k turns a gap ≡k into ≡−k. At q=3 the derived 5↔7 moves already swap every unlike pair, so the pairing is not caused by a missing exchange. At q=1 labels differing by 2 have no exchange; the 0↔2 swap spans ≥ 9 sites (three-particle moves included). | proved, adversary confirmed |
+| 12 | Every label swap with k ≠ m/2 changes the minimal word length (4(N+W) at q=1, W = winding), so label motion always costs the charge free space. Exact SU(m) label symmetry is impossible while residues are conserved; an emergent one is not excluded. | proved (formula), heuristic (effect) |
+| 13 | **Weak exchange at the equal-contact point mixes all residues.** With all contact energies equalised by range-≤8 diagonal jets (every residue word has zero energy at J=0) and J ≲ 0.25–0.5t: q=1 with the 0↔2 swap at J2 = J has all 4 residues in the ground state for N=4–8 (L=32–64), and its lead over the best two-residue state grows with N (0.113 → 0.180 at J=0.1t). Without the 0↔2 swap the lead is < 0.01 and does not grow. q=3: the winner always has all 3 residues but is usually unbalanced; at J=0.1t the lead is flat (possibly finite size), at J=0.25t it grows. Above J ≈ 1t two-residue pairing returns. The q=1 label twist stiffness is O(1) and falls only 10–15% per doubling of L. **Liquid vs near-degenerate multiplet vs slow flow to pairing: undecidable at these sizes. No c assigned.** | numerical, two independent solvers |
+| 14 | Realisability: q=3 needs only the range-8 direct exchange plus V5, V7 (range 6, 8); keeping the range-9 G8 term does not change the winner (L=36, 48). q=1: the ordercount gadget `q1_Rprime_swap02_R7` **fails** (breaks N-parity; 3.7·J2 of irreducible number-conserving residue-changing ε⁷ terms). A new parity-preserving range-8 route "K8" ({0,6}→{−1,2,5}←{−2,4}) gives the 0↔2 swap at ε⁶ (0.1875) with only N-changing ε⁷ terms, and cross terms with `q1_heavy_R8` vanish at ε⁶. One three-particle ε⁶ term (0.67·J2) seen at L=16 only is unresolved (likely wrap-around; L=20 ran out of memory). | numerical |
+| 15 | **Ranges 3–5: no clean ε⁶ exchange found.** Under two stated restrictions (anchored jets; a loop rule on low-order returns) every route has order ≥ 6 [proved], and at q=3, R=3 no route reaches an exchange [proved, exhaustive]. Hierarchy tests at L=15: q=3 R=5 (38 routes) and R=4 (2) all fail; q=1 R=5 (34 routes): the 6 parity-preserving ones give exchange ≤ 0.15 (often ~1e-4) with leftover long residue hops 2.4–1000× larger. q=1 R=4 not reached. The restrictions exclude unanchored cancellations, which is how K_m itself arises at NN, so **R = 3–5 stays open outside the searched class**. | numerical within the stated class |
+
 ## What would be needed next
 
-* A mechanism that mixes **all m residues**, not two. The two-residue pairing (item 9) is the new obstruction; it is
-  already present at m=3,4 and gets no better with m.
+* Decide item 13: is weak exchange at the equal-contact point an m-component label liquid? Needs larger sizes
+  (DMRG on the word model) and the L=20 check of the K8 route (item 14).
 * A route to exchange whose span does not grow with m at fixed range: exchange generated by propagation inside the
   order-2/order-4 shells, the way K_m itself arises (item 10, open).
 * Ranges 3–5 with three or more jets (item 5, open).
