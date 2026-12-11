@@ -1,0 +1,4 @@
+Earlier complete run (lbfam.search_all, version of commit c00e44b0 + full interior checks, stricter rejection rule:
+a residual rejects only if ALL its real coefficients have one sign), d8 bond family, r = 9, l = 3:
+  output: 0 survivors, stats {2: 168, 3: 540, 4: 208, 'cheap_reject': 146}, 1885.8 s
+(the rejection rule of that version is a special case of the current can_vanish rule, so the result stands).

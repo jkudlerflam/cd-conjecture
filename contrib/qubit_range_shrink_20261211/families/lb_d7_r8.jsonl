@@ -1,2 +1,3 @@
 {"bond": "d7", "r": 8, "l": 1, "n_survive": 0, "survivors": [], "nodes_checked": {}, "t": 0.0}
-{"bond": "d7", "r": 8, "l": 2, "n_survive": 0, "survivors": [], "nodes_checked": {"2": 12, "reject2": 12}, "t": 10.8}
+{"bond": "d7", "r": 8, "l": 2, "n_survive": 0, "survivors": [], "nodes_checked": {"2": 12, "reject2": 12}, "t": 6.6}
+{"bond": "d7", "r": 8, "l": 3, "n_survive": 0, "survivors": [], "nodes_checked": {"2": 168, "reject2": 60, "3": 540, "reject3": 384, "4": 624, "reject4": 594, "5": 90, "reject5": 72, "leaf_cheap_reject": 36}, "t": 628.1}

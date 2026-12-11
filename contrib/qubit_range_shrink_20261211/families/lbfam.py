@@ -151,11 +151,11 @@ def _val(pats, terms, point=None):
     return frozenset((k, v) for k, v in out.items() if v != 0)
 
 
-def partial_equations(Wd, U, l, r, E, pats, point=None):
+def partial_equations(Wd, U, l, r, E, pats, point=None, ctx=None):
     """Wd: dict letter -> word (assigned), U: unassigned letters.  Contexts use assigned letters only.  An equation is
     kept only if its target is determined: changed blocks equal assigned words, or every completion (block = word of an
     unassigned letter, or not a word) gives target 0."""
-    A = sorted(Wd); widx = {w: c for c, w in Wd.items()}
+    A = sorted(Wd) if ctx is None else sorted(ctx); widx = {w: c for c, w in Wd.items()}
     s = E[-1] + 1; m = r - s
     for p in range(l):
         k0 = (p - max(m, 0)) // l; k1 = (p + s - 1 + max(m, 0)) // l
@@ -259,6 +259,27 @@ def search(d, l, r, pats, order, point=None, check_from=2, stats=None):
 
 # ---------------- residual-classifying solver (all members of the family at once) -------------------------
 FULL_INTERIOR = False
+W_MAX = Fraction(1, 2)     # members: 0 < w <= 1/2 (d8_arbitrary_chirality, d7 trimer); g, s, hb, lam > 0 free
+
+
+def can_vanish(re):
+    """Can c1 + cw w + sum_free c_p p vanish for some 0 < w <= W_MAX and free positive p?"""
+    c0 = re.get('1', 0); cw = re.get('w', 0)
+    free = [c for p, c in re.items() if p not in ('1', 'w')]
+    lo_v, hi_v = sorted((c0, c0 + cw * W_MAX))     # values of c0 + cw w; endpoint c0 (w=0) is excluded
+    lo_open = (lo_v == c0 and cw != 0); hi_open = (hi_v == c0 and cw != 0)
+    has_neg = lo_v < 0; has_pos = hi_v > 0
+    if cw == 0:
+        has_neg, has_pos, zero = c0 < 0, c0 > 0, c0 == 0
+    else:
+        zero = (lo_v < 0 < hi_v) or (lo_v == 0 and not lo_open) or (hi_v == 0 and not hi_open)
+    if any(c > 0 for c in free) and any(c < 0 for c in free):
+        return True
+    if not free:
+        return zero
+    if all(c > 0 for c in free):
+        return has_neg
+    return has_pos
 POSITIVE = {'1', 'w', 'g', 's', 'hb', 'lam'}   # coefficients of the real patterns are positive for every member
 
 
@@ -269,9 +290,7 @@ def classify(res):
     condition on the couplings), 'chi' (forces chi = 0) or None."""
     re = {p: c for p, c in res.items() if p != 'chi'}
     if re:
-        if all(c > 0 for c in re.values()) or all(c < 0 for c in re.values()):
-            return 'real-definite'
-        return 'real-indefinite'
+        return 'real-indefinite' if can_vanish(re) else 'real-definite'
     if res.get('chi'):
         return 'chi'
     return None
@@ -331,9 +350,7 @@ def node_status(Wd, U, l, r, pats, ctx_letters=None):
     kinds = set(); resid = []
     Wc = Wd if ctx_letters is None else Wd
     for E in partial_shapes(Wd, l):
-        eqs = partial_equations(Wd, U, l, r, E, pats)
-        if ctx_letters is not None:
-            eqs = (e for e in eqs if all(c in ctx_letters for c in e[2][1]))
+        eqs = partial_equations(Wd, U, l, r, E, pats, ctx=ctx_letters)
         for kind, res in solve_all(eqs):
             if kind == 'real-definite':
                 return ('reject', E, res)
@@ -382,7 +399,8 @@ def search_all(d, l, r, pats, order, check_from=2, stats=None):
                 # contexts restricted to 3-letter sub-alphabets containing the new letter (subsets of the
                 # equations: rejections are rigorous); the full context set is used only at the leaves.
                 rej = False
-                for sub in itertools.combinations(order[:k], min(2, k)):
+                for sub in itertools.chain(itertools.combinations(order[:k], 1),
+                                           itertools.combinations(order[:k], min(2, k))):
                     st = node_status(Wd, order[k + 1:], l, r, pats, ctx_letters=set(sub) | {c})
                     if st[0] == 'reject':
                         rej = True; break
