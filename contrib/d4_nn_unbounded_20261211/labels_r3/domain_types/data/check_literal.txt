@@ -1,0 +1,12 @@
+n=3 Gamma=0.02 N=2: band size literal 90 eff 90  max err 4.94e-03  err*J/Gamma^2 12.35
+n=3 Gamma=0.02 N=3: band size literal 120 eff 120  max err 2.67e-03  err*J/Gamma^2 6.66
+n=3 Gamma=0.02 N=4: band size literal 270 eff 270  max err 3.60e-03  err*J/Gamma^2 9.00
+n=3 Gamma=0.01 N=2: band size literal 90 eff 90  max err 1.24e-03  err*J/Gamma^2 12.39
+n=3 Gamma=0.01 N=3: band size literal 120 eff 120  max err 6.82e-04  err*J/Gamma^2 6.82
+n=3 Gamma=0.01 N=4: band size literal 270 eff 270  max err 9.38e-04  err*J/Gamma^2 9.38
+n=4 Gamma=0.02 N=2: band size literal 180 eff 180  max err 9.02e-03  err*J/Gamma^2 22.55
+n=4 Gamma=0.02 N=3: band size literal 480 eff 480  max err 7.23e-03  err*J/Gamma^2 18.07
+n=4 Gamma=0.02 N=4: band size literal 1260 eff 1260  max err 7.38e-03  err*J/Gamma^2 18.46
+n=4 Gamma=0.01 N=2: band size literal 180 eff 180  max err 2.24e-03  err*J/Gamma^2 22.38
+n=4 Gamma=0.01 N=3: band size literal 480 eff 480  max err 1.82e-03  err*J/Gamma^2 18.17
+n=4 Gamma=0.01 N=4: band size literal 1260 eff 1260  max err 1.87e-03  err*J/Gamma^2 18.69
