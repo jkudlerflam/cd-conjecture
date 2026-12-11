@@ -1,0 +1,10 @@
+# Sweep 12: qubit_midrange_labels/overlap and commit 44255dff (skeptic agent, 12:45–12:50 UTC)
+Scripts: [scripts_overlap/](scripts_overlap/) (gcount.py, hub2.py, gprot.py).
+
+1. **G(l,g) code counts** (overlap/README.md:30, CONSTRUCTION.md:80): **survives.** Recounted, the table reproduces (R=17 → 24 against the baseline's 16; R=30 → 1490). Over the tabulated range the headline "n ≈ 2^(R/2)" is really about 2^(0.35R); it holds only asymptotically.
+2. **G(l,g) label protection**: **survives.** I checked the full 2^L space on rings: G(2,2) R=8 L=14 and G(3,2) R=10 L=16 have 0 leaks in both directions.
+3. **"Native c = n beats interleaved c = R−1 from R=17"**: **gap.** c = R−1 is proved (free fermions). The native side's n is a label count with a recalled SU(n) t–J heuristic (it needs 0<J≪t). It is also split by a Z field, because codewords have unequal weights. Read the comparison as about label counts, not central charges.
+4. **n=2 R=6 Hubbard object "exactly SU(2)", "labels not ferromagnetic"**: **broken as physics; the numbers reproduce.** spec(AA,L=10)=spec(BB,12)⊂spec(AB,11) is a correspondence between different lengths. At fixed L=20 with 4 objects, the energies are AAAA −6.886 < AAAB −6.814 < AABB −6.687 < ABBB −6.460 < BBBB −6.078. That is an effective Zeeman field of about 0.2 per object, roughly 10× the exchange scale of 0.016, so the fixed-L ground state is label-polarised. Restoring the symmetry would need a tuned A/B chemical potential.
+5. **R=3 scan "exhaustive … any amplitudes"**: **survives within scope.** I reran it and get {0:15, 1:49}, 64 graphs. But it covers only words of ≤5 qubits with no "00", two objects, number-conserving moves and generic amplitudes. The scope note that REVIEW.md:150–157 asked for has not been added to NOGO.md.
+6. **R=4 random samples**: survives as labelled. **Interleaved baseline and range counting**: survive. **NOGO §§1–3**: survive as hedged.
+7. **Commit 44255dff (q=3 correction)**: **gap.** The Outcome line and the Correction block are right; direct_summary.json shows only (5,−1,1) at ε⁶. But README:39 (item 14), :56–57 and :66/:74 still assert a realisable q=3 branch in place.
