@@ -14,6 +14,10 @@ import itertools, sys, json
 import numpy as np
 
 
+def hs_generic(hs):
+    return all(np.count_nonzero(h) == h.size for h in hs)
+
+
 def shapes_of(W, l):
     """all difference shapes of one-word and two-adjacent-word changes, with span; returns dict shape->span"""
     out = {}
@@ -31,13 +35,15 @@ def shapes_of(W, l):
     return {E: E[-1] + 1 for E in out}
 
 
-def solvable(W, r, rng, nh=2, return_detail=False):
+def solvable(W, r, rng, nh=2, return_detail=False, hs=None):
     W = [tuple(w) for w in W]; d = len(W); l = len(W[0])
     idx = {w: i for i, w in enumerate(W)}
-    hs = [rng.normal(size=(d * d, d * d)) + 1j * rng.normal(size=(d * d, d * d)) for _ in range(nh)]
+    if hs is None:
+        hs = [rng.normal(size=(d * d, d * d)) + 1j * rng.normal(size=(d * d, d * d)) for _ in range(nh)]
+    nh = len(hs)
     sh = shapes_of(W, l)
     for E, s in sh.items():
-        if s > r:
+        if s > r and hs_generic(hs) :
             return (False, 'span', E) if return_detail else False
     for E, s in sh.items():
         rows = {}   # key: tuple of column ids -> list of rhs vectors
