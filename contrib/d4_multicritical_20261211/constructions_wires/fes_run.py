@@ -2,7 +2,21 @@
 python fes_run.py MODEL PARAM CELL chi1 chi2 ...   (MODEL: sp4 | tj3 | ...)  -> json to stdout."""
 import sys, json, time
 from common import *
+import dmrg
 from dmrg import idmrg_scan, fit_fes
+
+def _split_elem(h, d, qloc, tol=1e-12):
+    # h = sum_{a',a} |a'><a| (x) B_{a'a}: each A an elementary matrix, so every term has a definite charge
+    T = np.asarray(h, complex).reshape(d, d, d, d)
+    A, B = [], []
+    for a2 in range(d):
+        for a in range(d):
+            Bm = T[a2, :, a, :]
+            if np.abs(Bm).max() > tol:
+                E = np.zeros((d, d), complex); E[a2, a] = 1
+                A.append(E); B.append(Bm.copy())
+    return A, B
+dmrg.split_bond_charged = _split_elem
 
 def model(name, p):
     if name == 'sp4':
@@ -12,6 +26,12 @@ def model(name, p):
         import sp4_ed
         P = swap(); K = 4 * PJ[0]
         return (P + p * K).astype(complex), sp4_ed.Q2, [0, 3, 1, 2]
+    if name == 'tj3':         # SU(3|1) supersymmetric t-J point (vacancy + 3 hard-core fermion flavours), density 3/4
+        import tj3
+        return tj3.bond(1.0, 1.0, 0.0), tj3.QF, [1, 2, 3, 0]
+    if name == 'tj3h':        # same, density 3/8 (cell 8: one of each flavour + 5 vacancies)
+        import tj3
+        return tj3.bond(1.0, 1.0, 0.0), tj3.QF, [1, 0, 2, 0, 3, 0, 0, 0]
     raise ValueError(name)
 
 if __name__ == '__main__':

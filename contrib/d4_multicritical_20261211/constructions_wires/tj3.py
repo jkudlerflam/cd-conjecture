@@ -1,12 +1,10 @@
 """Vacancy + three hard-core fermion flavours on a d = 4 site (blockade/constrained gas, gl(3|1)-type).
-Basis 0 = vacancy, 1,2,3 = flavour a.  Bond (one Hermitian 16x16 matrix, no Jordan-Wigner string is needed for
-NN hops of single-orbital sites; on rings the wrap bond carries (-1)^(N-1), ignored => use open chains):
-  h = -t sum_a (|a0><0a| + h.c.) + J sum_{a!=b} (|ab><ba| - |ab><ab|)/2*(-1)*(-1) ...
-We use the graded-permutation form  h = -t*Hop + J*(Ex - Diag) + V * n n  with
-  Hop = sum_a |a0><0a| + |0a><a0|,  Ex = sum_{a!=b} |ab><ba| (fermionic exchange sign absorbed: SU(3) AF exchange),
-  Diag = sum_{a!=b} |ab><ab|,  NN = sum_{a,b} |ab><ab|.
-At t = J = 1, V = 0, -t Hop + J (Ex + sum_a |aa><aa|) - ... equals -Pi_graded + const on occupied pairs
-(supersymmetric SU(3|1) t-J point, integrable).  Charges: flavour numbers (U(1)^3)."""
+Basis 0 = vacancy, 1,2,3 = flavour a.  Bond (one Hermitian 16x16 matrix): h = -t sum_a (|a0><0a| + h.c.) + J sum_{a,b} |ba><ab| + V sum_{a,b} |ab><ab|.
+At t = J = 1, V = 0 this is h = -Pi_graded on the pair (vacancy bosonic, flavours fermionic: Pi|ab> = -|ba>),
+the supersymmetric SU(3|1) t-J point (Sutherland/Schlottmann, integrable).  A nearest-neighbour hop of a hard-core
+fermion between single-orbital sites needs no Jordan-Wigner string, so on open chains / iDMRG this IS the fermion
+model; on rings the wrap bond would carry (-1)^(N-1).  The flavour part is the SU(3) AF swap.
+Charges: flavour numbers (U(1)^3)."""
 from common import *
 
 def bond(t=1.0, J=1.0, V=0.0, susy=True):
