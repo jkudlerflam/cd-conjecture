@@ -138,9 +138,10 @@ for name, h in models():
             mineps = float(np.min(np.abs(R.eps[R.hard])))
             bound = 1.0 / (1.0 - np.exp(-beta * d))
             # unsplit normalized covariance (all modes as 'hard'), when it exists
-            full = 1.0 / np.min(np.abs(1 - np.exp(-beta * R.eps)))
+            mz = np.min(np.abs(1 - np.exp(-beta * R.eps)))
+            full = (1.0 / mz) if mz > 1e-13 else None    # None: normalized P-measure does not exist
             T4.append(dict(model=name, beta=beta, delta=d, sup_norm=float(sup), bound=float(bound),
-                           ok=bool(sup <= bound * (1 + 1e-12)), unsplit_norm=float(full)))
+                           ok=bool(sup <= bound * (1 + 1e-12)), unsplit_norm=full))
 out['T4'] = dict(all_ok=all(r['ok'] for r in T4), rows=T4)
 print('T4', out['T4']['all_ok'], time.time() - t0)
 
@@ -206,7 +207,7 @@ for eta in (1.0, 0.1, 0.01, 0.001):
     wN = np.exp(1j * (np.pi - eta) * R.Nd)
     Zeta = np.sum(wN * np.exp(-beta * R.E))
     gnorm = 1 / np.min(np.abs(1 - np.exp(1j * eta) * np.exp(-beta * R.eps)))
-    rows.append(dict(eta=eta, Z_eta=[Zeta.real, Zeta.imag], abs_Z_eta_minus_ZP=float(abs(Zeta - ZP)),
+    rows.append(dict(eta=eta, Z_A=float(R.trace([(1, [])], 'A').real), Z_eta=[Zeta.real, Zeta.imag], abs_Z_eta_minus_ZP=float(abs(Zeta - ZP)),
                      normalized_cov_norm=float(gnorm), eta_times_norm=float(eta * gnorm)))
 out['T6'] = dict(ZP=[ZP.real, ZP.imag], rows=rows)
 print('T6', rows[-1])
