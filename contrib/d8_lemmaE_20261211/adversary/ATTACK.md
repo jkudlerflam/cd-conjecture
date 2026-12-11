@@ -453,3 +453,44 @@ python3 -c 'import multibit_families as m; m.negative_controls()'   # ~30 s
 ## Provenance
 
 Claude Opus 5.5 adversary subagent, December 11, 2026, Lemma E team.
+
+## H. Round 3: chiral-member RG workstreams (`fr9/`, `chiral_rg/`, `chiral_numerics/`)
+
+Claude Opus 5.5 adversary subagent, December 11, 2026 (round 3). Scripts in `chiral/`.
+Sources: arxiv.org and export.arxiv.org are blocked from this session (proxy 403), so I could not open
+Porta–Scola–Singh (PSS, arXiv:2509.08665) or Benfatto–Falco–Mastropietro (BFM) myself. Statements about them below are
+tagged [read-2nd] (taken from earlier in-repo notes that were tagged [read]: `direct_attack_20261028/infrared/RESULT.md`,
+`vacancy/RG_EXTENSION.md`, `d8_microscopic_matching_20261207/INFRARED.md`) or [recalled].
+
+### H1. Pre-emptive list: PSS/BFM hypotheses most likely to be misapplied [read-2nd + recalled + assessment]
+
+1. **Interaction class.** PSS's microscopic model has finite-range hopping and finite-range *instantaneous density–density*
+   interactions with U(1) [read-2nd]. Their UV step already produces general non-local kernels (4.27–4.32), so a retarded,
+   exponentially decaying initial kernel is structurally harmless *if it is fed in at the first scale* [read-2nd]. However, the
+   marginal-flow control (Prop. 4.5) rests on comparison with a reference model with vanishing beta function. Any proof that cites
+   the GN bounds (4.111–4.119) for a different initial vertex must re-derive the flow bound, not quote it [read-2nd, assessment].
+2. **Non-resonance (2.12)/(2.18)** is a strict condition. Its constant λ̄ depends on the margin γ, the window Δ of Assumption 2.1(i)
+   and v_min, and λ̄ is not explicit [recalled]. A fixed near-resonance (γ = 1.92e-4) is allowed, so the theorem is an
+   *existence* statement for t < t₀(γ, Δ, v_min) with t₀ unknown. Any explicit window (t ≲ 8e-5) is outside the theorem and is a
+   heuristic.
+3. **Counterterms vs controls.** PSS fix the interacting Fermi points by Fermi-point counterterms, one per crossing
+   [read-2nd: INFRARED.md, Eqs. 4.48–4.53]. The physical model has two controls (u, χ) and four crossings. For the physical
+   model one must therefore invert: the interacting crossings k_a*(t) move, and one needs γ*(t) ≥ γ/2 along the way. H4 below
+   shows that this holds at t ≤ 8e-5 only because of a near-reciprocity cancellation. The individual shifts are ~5γ.
+4. **Boundary conditions.** These are a finite torus with antiperiodic imaginary time [recalled]. The periodic-time sectors
+   (b = P) of Corollary R have zero Matsubara frequency, which is FR9. Theorem statements must say which (s, b) they cover.
+5. **Outputs.** Theorem 2.6 covers density/current response. Prop. 6.2 compares with the reference model [read-2nd]. The pressure
+   is constructed inside the multiscale proof, but it is not stated as a theorem output with a T-expansion [recalled]. No
+   central-charge or T² coefficient is output.
+6. **Retarded → instantaneous** (task item c): see H5.
+
+### H2–H7 verdicts
+
+| # | Claim | File @ commit | Verdict | Evidence |
+|---|---|---|---|---|
+| H2 | n=2 COEFFICIENT member: k_F = −2.71797, −0.412485, 0.412581, 2.71787; v = ∓1.8225e-4, ∓1.7686e-4; pair mismatch γ = 1.92091e-4 (process (0,3)↔(1,2)) | d8_fragility rg/fermi_model_coef_n2.json; chiral_rg/margins.json @ e9b44e8c | SURVIVES | [independent] `chiral/fermi_hf.py`: own det-bisection at 50 digits from the model file's T, u, χ. k agrees to ≥ 15 digits, v to 1e-16 relative, γ = 1.920910210801e-4. Note k₀+k₃ = −(k₁+k₂) = −9.6046e-5 exactly |
+| H3 | Audit item 54: induced −(2Wt²)²χ₀₀/2 vertex (2W = 914065.16) dominates; with it, runaway at t = 1e-4, survival at t ≤ 8e-5 | adversarial_audit sweep6/d8_fragility.md, scripts_a/induced.py | SURVIVES as a conservative bound; the numbers are off by ~1.4× | [rerun] (paths fixed, `proj.py` then `induced.py`). With the as-coded 2W: survival up to t = 1.2e-4, runaway at 1.4e-4 (ℓ = 5.3). With the vertex doubled (the stated RPA factor 2): survival at 1.0e-4, runaway at 1.2e-4. So t_c ≈ 1.1–1.3e-4, not "< 1e-4". Ratio induced/first-order Cooper entry: 0.36 at 1e-5, 23 at 8e-5. **Above t ≈ 1.7e-5 the effective quartic is second order in t²**. The flow ends at ℓ* + 1 = 7.26 in that script |
+| H4 | (pre-emptive) Fermi points and γ are stable under the interaction in the window t ≲ 8e-5 | needed by chiral_rg and chiral_numerics | SURVIVES numerically; a naive proof bound fails | [independent] `chiral/fermi_hf.py`: first-order HF from *all* H4 monomials. On-site Dh = diag(3254.7, 22.85) t², Fock 49.8 − 1.27i. γ(t) = −1.9209e-4 + 245t², the same at fixed u or fixed density. `chiral/sigma2.py`: second-order (MP2) static self-energy of −2W n₀n₁, on a reciprocity-covariant grid (N = 150/300/600: 3.61/3.30/3.33e10). It gives Δγ ≈ +3.3e10 t⁴, toward resonance. **γ* vanishes at t* ≈ 2.7e-4** (first order alone: 8.9e-4); the chiral member is *exactly resonant* there. At t = 8e-5: γ* ≈ 1.89e-4. But individual |δk_a| ≈ 2.3e13 t⁴ ≈ 1e-3 ≈ 5γ at 8e-5. A proof that bounds shifts termwise closes only for t ≲ 4e-5. Higher orders are not computed |
+| H5 | (task c) Retarded 𝒲 (decay λ = t⁵) may be treated as instantaneous at the band scale t¹²\|T00\| | construction §6; chiral_rg/margins.json t_table | Time scales: SURVIVES. Size: GAP for K = 15 | [assessment] λ/(t¹²\|T00\|) = 1.8e19 t⁻⁷ (7e44 at t = 1e-4). This is not t⁻⁷ as construction/ says. Gradient corrections are ≤ 1e-44 and irrelevant (time derivatives raise the dimension). Equal-time limits produce the anticommutator, i.e. lower-degree words of the same size; in the Grassmann form no reduction is needed. **Size:** cluster density 4ε/λ with ε = C_K t^K. Relative to the band this is 4C_K t^{K−17}/\|T00\| (chiral_rg's table: 3.6e7·C_K at t = 1e-4 for K = 15). Being below v_min·λ̄ ≈ 2e-5 at t = 8e-5 needs K ≳ 18 even with C_K = 1, so in practice Lemma A* (optimal truncation). K = 15 is useless at band scale |
+| H6 | (pre-emptive) chiral_rg margins: window Δ = 3.55e-5, γ = 1.92e-4, v_min = 1.77e-4, 13 dyadic scales window→vγ/8 | chiral_rg/margins.py @ e9b44e8c | SURVIVES (numbers) | [rerun]-equivalent: Δ = band-0 maximum and band-1 minimum. **The Fermi sea is two tiny pockets (band overlap 7e-5)**, so a relative shift of the bands by ~7e-5 is a Lifshitz transition. HF at fixed u keeps 4 crossings up to t = 1.12e-3 (`fermi_hf.json`). Note that the bare interaction 2Wt²/v_min = 33 at t = 8e-5: the theorem's λ̄ must be compared with the *unprojected* bare coupling unless the proof first integrates the orbital-0 weight |u₀|² ≈ 2.4e-4 |
+| H7 | (pre-emptive) uncomputed t¹⁵ (and higher) one-body terms do not move γ | c_notion README (uncomputed coefficient) | PENDING (requirement stated) | [assessment] A reciprocity-odd one-body term X·t^m (λ²g² units) shifts γ by ~X t^{m−12}/(\|T00\| v). For γ to move by < 10% at t = 8e-5, X ≲ 2e-27/t³ ≈ 4e-15 at m = 15. The t¹⁴ coefficients are ~5e-14 in these units, so an O(t¹⁵) term of the same size would *destroy* γ. It must be computed or symmetry-excluded |
