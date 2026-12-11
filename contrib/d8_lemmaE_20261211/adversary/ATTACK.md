@@ -327,6 +327,60 @@ The numbers reproduce (N1, N2). On the reading [assessment]:
 3. **Not covered by construction/ either.** Corollary E's rate condition (R1) needs code-touching rates ≤ ηΔ with η = 1/128. M1's μ, μ₁ and τ at λ = 8τ violate it: ηλ = 0.0625 against μ + μ₁ = 0.5, before the d^{4|X|}e^{x|X|} weights. These toys therefore probe a regime *beyond* the proved one, which is consistent with Lemma E but is not a test of its proof.
 4. **M3 is a spin ladder** (mutually bosonic channels), not the d = 8 n-orbital fermion code. The README says so.
 
+## F. Fermionic form on the ring (round 2): independent test bench
+
+Target: the round-2 repair of Proposition 4 by parity sectors (sibling folder
+`fermionic_ring/`, not yet pushed when this bench was built). Scripts in `ring/`, all
+[independent]. Each model is a ring of L sites with letters, every term commuting between
+sites (hard-core bosons), closing bond included, exact Tr e^{−βH} by full diagonalization.
+
+**Method.** Suppose a fermionic form is obtained by a *local rule*: each event becomes a local
+fermion operator, closing-bond terms get a fixed sign σ, and time 0 carries a sector projector.
+The Dyson/cluster expansion of the resulting fixed-twist Hamiltonian H_rule^σ is then exactly
+the claimed Σ_σ Tr_F[P_σ e^{−βH_code^σ} T exp(𝒲_F)]. So Z_rule = Σ_σ Tr[P_σ e^{−βH_rule^σ}]
+can be compared with Z directly, without building 𝒲. (`ringlib.py`; the rule for a term with
+odd-parity changes on sites K is: |K| = 0 or a non-cut pair, factor 1; a cut pair, σ·P; a single
+odd site k, string-dropped s_{<k}.) Controls: with no code-odd constituents (g = 0) every even
+rule is exact (1e-14).
+
+**Toy D** (`ring_gradings.py`, `ring_cutdiag.py`; letters 0, 1, D; D = defect that has absorbed
+one code particle, 1 ↔ D on site; D mobile over 0 and 1 and across the cut; L = 4, 5, 6). Relative
+errors at β = 3:
+
+| rule | static D | mobile D |
+|---|---|---|
+| D bosonic (frozen code copy, string carried by the code fermion only), code-parity sectors | 7e-2 to 9e-2 | 6e-2 to 1.4e-1 |
+| D fermionic (D counts in the string), sectors of P_tot = P_code·(−1)^{N_D} | **1e-14** | **1e-14** |
+| same, but time-0 projector on P_code | 4e-2 | 3e-2 |
+| same, but closing-bond sign from P_code instead of P_tot | 7e-2 to 1.3e-1 | 7e-2 to 1.2e-1 |
+
+Three lessons, all exact statements about this toy:
+1. **The sector label is the conserved total parity, not code parity.** An odd excursion
+   alive at time 0 flips P_code relative to the parity seen by the rest of the period.
+2. **Defects that hold an odd number of absorbed code fermions must be fermions themselves**
+   (Grassmann auxiliary fields). With a bosonic auxiliary factor (as in the doubling of §2), dropping
+   the string leaves a sign (−1) per pair of time-linked odd excursions that depends on their spatial
+   order relative to the cut. That sign is non-local between compatible polymers.
+3. **The closing-bond twist must be read off P_tot.** Within a single excursion, string conjugation
+   and the twist flip cancel exactly, which is why the naive argument looks right. With several
+   excursions they do not.
+
+**Toy S ("semionic", d = 8-like)** (`ring_gradings.py`; letters 0, 1 (charge 2), heads A, X
+(charge −1) and B, Y (charge +1); conversion A1 ↔ B0; pair sources 00 ↔ XB, YA, YX; all heads
+mobile; L = 4). As in Lemma C, no letter grading with p(1) = 1 makes every term even. Among all
+16 gradings of the heads, with either projector, **none is exact**: errors 2e-5 to 1e-2. The
+g = 0 control is exact for the two even gradings. So in a Lemma C situation no letter-level
+fixed-twist rule exists. A polymer-level rule is not excluded by this bench. Polymer aux charge
+is always even, so "polymer fermion parity" = (Q_aux/2) mod 2 is defined. But a polymer whose
+heads straddle the cut contributes phases i^{±1} under the conserved Z₄ string. This is the
+point to check in any polymer-level argument.
+
+| # | Claim | File @ commit | Verdict | Evidence |
+|---|---|---|---|---|
+| R0 | (bench) A parity-sector fermionic form with code-parity sectors and a bosonic auxiliary factor is exact on the ring | own formulation, `ring/` | BROKEN | Toy D: 3e-2 to 1.4e-1 relative error, L = 4–7, static and mobile |
+| R0′ | (bench) With odd-charged defects fermionic and P_tot sectors it is exact, when a consistent letter grading exists | own formulation | SURVIVES (exact to 1e-14) | Toy D |
+| R0″ | (bench) A letter-level fermionic rule exists in a Lemma C (semionic) situation | own formulation | BROKEN | Toy S: all 16 gradings fail |
+
 ## Reproducing
 
 From this folder (numpy, scipy):
@@ -337,6 +391,10 @@ OMP_NUM_THREADS=4 python3 imag_time_profile.py  # ~6 min, writes imag_time_profi
 python3 doubling_check.py           # ~1 min, writes doubling_check.json
 python3 toy_m1_check.py             # ~2 min, writes toy_m1_check.json (needs ../toy_numerics/data_M1_pert.json)
 # imag_time_growth.py: first, noise-dominated attempt (see P3); not needed
+cd ring
+python3 ring_parity_test.py   # ~35 s, first bench (code-parity sectors), ring_parity_test.json
+python3 ring_gradings.py      # ~2 min, toys D and S, all gradings, ring_gradings.json
+python3 ring_cutdiag.py       # ~1 min, toy D ingredient-by-ingredient, ring_cutdiag.json
 ```
 
 ## Provenance
