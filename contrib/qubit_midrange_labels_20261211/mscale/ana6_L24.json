@@ -1,0 +1,165 @@
+{
+ "base": {
+  "E1": -1.3253287356462806e-15,
+  "onebody_hops": {
+   "4": -1.0000000000000049
+  },
+  "V": {
+   "4": [
+    -2.0
+   ],
+   "5": [
+    3.333333333
+   ],
+   "6": [
+    4.666666667
+   ],
+   "7": [
+    0.0
+   ],
+   "8": [
+    0.0
+   ],
+   "9": [
+    0.0
+   ],
+   "10": [
+    0.0
+   ],
+   "11": [
+    0.0
+   ],
+   "12": [
+    0.0
+   ]
+  },
+  "N2_moves": {
+   "onebody_move_d4 gap10->10": [
+    -1.0
+   ],
+   "onebody_move_d4 gap10->6": [
+    -1.0
+   ],
+   "onebody_move_d4 gap11->7": [
+    -1.0
+   ],
+   "onebody_move_d4 gap11->9": [
+    -1.0
+   ],
+   "onebody_move_d4 gap12->8": [
+    -1.0
+   ],
+   "onebody_move_d4 gap4->8": [
+    -1.0
+   ],
+   "onebody_move_d4 gap5->9": [
+    -1.0
+   ],
+   "onebody_move_d4 gap6->10": [
+    -1.0
+   ],
+   "onebody_move_d4 gap7->11": [
+    -1.0
+   ],
+   "onebody_move_d4 gap8->12": [
+    -1.0
+   ],
+   "onebody_move_d4 gap8->4": [
+    -1.0
+   ],
+   "onebody_move_d4 gap9->11": [
+    -1.0
+   ],
+   "onebody_move_d4 gap9->5": [
+    -1.0
+   ]
+  },
+  "N3_diag_additivity_resid": 6.666960317147641e-10
+ },
+ "all": {
+  "E1": -1.3253287356462806e-15,
+  "onebody_hops": {
+   "4": -1.0000000000000049
+  },
+  "V": {
+   "4": [
+    -2.0
+   ],
+   "5": [
+    -2.25
+   ],
+   "6": [
+    -2.375
+   ],
+   "7": [
+    -2.25
+   ],
+   "8": [
+    0.0
+   ],
+   "9": [
+    0.0
+   ],
+   "10": [
+    0.0
+   ],
+   "11": [
+    0.0
+   ],
+   "12": [
+    0.0
+   ]
+  },
+  "N2_moves": {
+   "onebody_move_d4 gap10->10": [
+    -1.0
+   ],
+   "onebody_move_d4 gap10->6": [
+    -1.0
+   ],
+   "onebody_move_d4 gap11->7": [
+    -1.0
+   ],
+   "onebody_move_d4 gap11->9": [
+    -1.0
+   ],
+   "onebody_move_d4 gap12->8": [
+    -1.0
+   ],
+   "onebody_move_d4 gap4->8": [
+    -1.0
+   ],
+   "onebody_move_d4 gap5->9": [
+    -1.0
+   ],
+   "onebody_move_d4 gap6->10": [
+    -1.0
+   ],
+   "onebody_move_d4 gap7->11": [
+    -1.0
+   ],
+   "onebody_move_d4 gap8->12": [
+    -1.0
+   ],
+   "onebody_move_d4 gap8->4": [
+    -1.0
+   ],
+   "onebody_move_d4 gap9->11": [
+    -1.0
+   ],
+   "onebody_move_d4 gap9->5": [
+    -1.0
+   ],
+   "twobody_Na_cons gap5->7": [
+    -0.25
+   ],
+   "twobody_Na_cons gap6->6": [
+    -0.1875
+   ],
+   "twobody_Na_cons gap7->5": [
+    -0.25
+   ]
+  },
+  "N3_diag_additivity_resid": 0.06250000000002665
+ }
+}
