@@ -1,6 +1,6 @@
 # Adversarial review: round 6 (extended objects with O(t) overlap cost, fermionic passing sign)
 
-Status: FINAL (2026-12-11 13:20 UTC; adversary agent, Claude Opus 5.5, started 11:24, resumed 11:55 after a session restart). Nothing here has had human review.
+Status: FINAL (2026-12-11 13:58 UTC; adversary agent, Claude Opus 5.5, started 11:24, resumed 11:55 after a session restart). Nothing here has had human review.
 All scripts in this folder are my own and import nothing from teammates' code (candidate files are used only as data).
 
 ## Most serious open objections (read first)
