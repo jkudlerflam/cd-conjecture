@@ -7,7 +7,7 @@ applied. Nothing has had human review. Range = number of consecutive physical qu
 
 ## Outcome
 
-**Partial mechanism, no growing-c family.** (Rounds 2–3 below: weak exchange at equal contacts favours mixing all m residues at m=3, 4; no c assigned; only m=3 is cleanly realised at range ≤ 8.) Range ≤ 8 is enough to put label exchange at ε⁶, the same order as the
+**Partial mechanism, no growing-c family.** (Rounds 2–3 below: in the word model, weak exchange at equal contacts favours mixing all m residues at m=3, 4; no c assigned. **Correction (audit row 82): neither case is realised at range ≤ 8.** The q=3 range-8 jet gives only the short move, and with the short move alone two-residue pairing wins; see the correction block after Round 3.) Range ≤ 8 is enough to put label exchange at ε⁶, the same order as the
 residue-preserving hop K_m and the label-diagonal energies, on both nearest-neighbour branches (m=3 and m=4). Range-≤8
 diagonal jets also remove the like-label preference. But what then forms is a two-residue paired state, not an m-label
 liquid, and residue content still changes one order later through ε⁷ number-changing terms that are already present in
@@ -72,6 +72,19 @@ two-residue pairing wins with a shrinking lead. Imbalance gap × L ≈ 1–2.6 a
 pairing control shows the same signatures at these sizes, so N ≤ 12 cannot decide gapped vs gapless.** Correction to
 allmix: at L=54 the q=3 winner is 522, not 135 (225 was missing from that scan). **A balanced c=3 label liquid on the
 realisable branch is not supported.** No c assigned.
+
+## Correction (2026-12-11, project audit row 82, [sweep11](../adversarial_audit_20261211/sweep11/public_r5_q3.md))
+
+The q=3 range-8 direct jet b†_x b_{x+1} b_{x+6} b†_{x+7} produces only the **short** move {x,x+5}↔{x−1,x+6} (Js) at
+ε⁶ ([direct_summary.json](construction/direct_summary.json) lists only (5,−1,1) and its reverse). The long move
+{x,x+5}↔{x+2,x+9} / {x−4,x+3} spans 10 sites and appears only at ε⁸. Items 13, 14, 16, the Round-3 verdict and the
+q=3 scoring runs all used **both** moves at J and so describe a model that is not realised at range ≤ 8. The auditor's
+ring ED of K6 + Js·XS with no long move finds **two-residue pairing winning at every Js tested** (L=36: Js=0.1–1.0;
+L=48, Js=0.25: 440 at −0.3771 vs 431 at −0.3546). The same jet also gives ε⁸ residue-changing two-body terms of 0.5–3J.
+"≈0.06t" for the balanced-content offset holds at J=0.5 only (0.022–0.030 at J=0.25).
+
+**Corrected bottom line:** at range ≤ 8 there is no realised construction in which all m residues mix, on either
+branch. The all-residue preference exists only in word models whose swaps are not all realisable at range ≤ 8.
 
 ## What would be needed next
 
