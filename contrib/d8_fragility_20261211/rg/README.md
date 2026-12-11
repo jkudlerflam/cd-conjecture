@@ -37,7 +37,7 @@ which is uncontrolled beyond weak coupling.
    (first-order Δ − 2 < 0). The one-loop flow is homogeneous of degree two, so the coupling reaches O(1) at
    ℓ* = s*/(C t²), where C is the largest dimensionless vertex per t²:
 
-   | member | F | C (per t²) | s* | channel | ξ (cells) ≈ Λ⁻¹ exp(s*/Ct²) | weak coupling needs |
+   | member | F | C (per t²) | s* | channel | ξ (cells) ≈ Λ⁻¹ exp(s*/Ct²) | first-order vertex window (not the validity window; the induced vertex dominates above t ≈ 1e-7 for wall n = 2) |
    |---|---:|---:|---:|---|---|---|
    | wall n=2 | 2 | 7.68e6 | 0.500 | Cooper between pockets ±0.809 and ±2.332 | 10 exp(6.5e-8/t²) | t ≪ 3.6e-4 |
    | wall n=3 | 3 | 2.27e11 | 0.575 | Cooper between pockets ±0.389 and ±2.753 | 10 exp(2.5e-12/t²) | t ≪ 2.1e-6 |
@@ -60,20 +60,24 @@ which is uncontrolled beyond weak coupling.
    real Fermi set.
 5. **Chiral (non-reciprocal) members survive below an explicit coupling [heuristic RG].**
    * *n = 2 COEFFICIENT member (actual vertex):* there is no exact non-forward resonance. The pair tunnelling has
-     mismatch 1.92e-4 and is relevant (δΔ = −1.18e5 t²), and is cut at ℓ* = 6.25 (Λ = 0.1). No coupling reaches 1 if
-     **t < 1.12e-3**. If χ → 0 (the resonance made exact), the same vertex runs away at s* = 0.51. The stricter limits
+     mismatch 1.92e-4 and is relevant (δΔ = −1.18e5 t²), and is cut at ℓ* = 6.25 (Λ = 0.1). With the first-order vertex alone
+     no coupling reaches 1 if t < 1.12e-3. **Corrected after the adversarial pass:** the second-order vertex induced
+     through orbital 0, −(2Wt²)²χ00/2, equals the first-order one at t ≈ 1.7e-5 and dominates above it; with it
+     included, survival holds only for **t ≲ 1.3e-4** (team adversary 1.35e-4; audit thread 8e-5), and Fermi-point
+     shifts limit this further to t ≲ 4e-5 ([ATTACK.md](../adversary/ATTACK.md) §3,
+     [audit](../../adversarial_audit_20261211/sweep6/d8_fragility.md)). If χ → 0 (the resonance made exact), the same vertex runs away at s* = 0.51. The stricter limits
      from Hartree–Fock and margins (t ≲ 2e-4, d8_rg_matching) still apply.
    * *n = 11 nine-mode member (generic interaction):* every non-forward quartic has mismatch ≥ 1.15e-4 and switches
      off by ℓ = 4.95 (Λ = 0.016). The critical dimensionless coupling is λ_c ≈ 0.30 for V₁ > 0, 0.50 for V₁ < 0 and
      0.49 for a random orbital-resolved set (`generic_chiral11*.log/json`). With V₁ = t²Γ (Γ in |T00| units),
-     C = 7.4e39 Γ, so **t_c ≈ (6–8)e-21/√Γ**. [heuristic extrapolation] The actual vertices
+     C = 7.4e39 Γ, so **t_c ≈ (6–8)e-21/√Γ**. [heuristic cross-family extrapolation, unverified; leaves out the induced second-order vertex] The actual vertices
      have Γ = C·2πv_F ≈ 54, 0.7, 7e-3 and 2e-4 at n = 2, 3, 4, 5, falling by a factor of 30–100 per step in n. That
      gives Γ(11) ~ 1e-16 to 1e-13 and t_c ~ 1e-14 to 1e-12. This must be replaced once vertices/ supplies n = 11. The sextic near-resonances (smallest
      mismatch 1.4e-5) have free dimension 3 and are irrelevant at weak coupling.
 6. **Verdict [heuristic RG].** The members built to avoid gapping (separated pair sums) do survive at fixed small
    coupling at one loop. The flow is cut at ℓ* = ln(Λ/δ) ≈ 5–7, so survival is an ordinary weak-coupling condition,
    λ·ℓ*-type, and has no logarithmic accumulation. The coupling must be small in units of the tiny Fermi velocity,
-   which pushes t_c down to ~1e-3 (n = 2) and ≪ 1e-12 (n = 11, extrapolated). The real walk-1/8 members, including the
+   which pushes t_c down to ~1e-4 (n = 2, including the induced vertex) and, by cross-family extrapolation of the first-order vertex only, ≪ 1e-12 (n = 11). The real walk-1/8 members, including the
    theorem's members n = 3, 6, 10, are not robust: reciprocity makes Cooper pair transfer exactly resonant, and with
    the actual t¹⁴ vertices (n = 2, 3, 4, 5) or with any generic density interaction (n = 6, 10) it flows to strong
    coupling for every t > 0. Their c = F_n holds only below the crossover length ξ ~ exp(s*/Ct²). Above it, c drops

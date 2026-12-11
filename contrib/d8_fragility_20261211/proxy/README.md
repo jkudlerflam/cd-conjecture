@@ -4,6 +4,12 @@
 write-up. **Status: [numerical]. The team adversary has not checked it yet.** Tags: [exact] is an algebraic identity
 or a free-fermion computation to machine precision. [numerical] is DMRG data. [heuristic] is interpretation.
 
+**Adversarial correction ([ATTACK.md](../adversary/ATTACK.md) §1).** The proxies copy the real Fermi momenta but
+not their chiralities. In every real walk-1/8 member sgn v = sgn k at every Fermi point (cyclic order L…L R…R), which no
+single band can reproduce. Every real member is π-nested to 1e-8–1e-13; real n = 6 has 8 exactly resonant RR↔LL
+processes. The F = 4 proxy is not nested, has no RR↔LL resonance and has U(1) × U(1). Its results (in particular the
+V < 0 pairing) do not transfer to n = 6. The F = 3 proxy has the same resonance counts as real n = 3.
+
 Models: the band proxies of [effective_d8](../../c_numerics_20261211/effective_d8/README.md). They have one spinless
 orbital per cell, ε(k) ∝ ∏_a (cos k − cos k_a) with max|ε| = 1, and H = Σ ε + V Σ n_x n_{x+1}. The Fermi momenta are
 those of the walk-1/8 members: F = 3 (n = 3) at half filling, and F = 4 (n = 6) at filling 3/7. For F = 4 I moved
@@ -48,8 +54,9 @@ V = 0 control at the same size or χ. The rg predictions are those in
 
    * Keep reciprocity (Cooper) and detune the π-sums (A0.15n): no gap at L = 48.
 
-   **So the F = 3 gap is a resonance (nesting/umklapp) effect, and it disappears when the resonances are detuned by more
-   than 1/ξ.** A caveat: the un-normalised C0.3 band, whose Fermi velocities are as low as 0.59, is a CDW at V = 0.5.
+   **So the F = 3 gap is a resonance (nesting/umklapp) effect. Once every distinct pair sum is detuned by 0.17
+   (1/δ ≈ 6 cells), or by 0.06 (1/δ ≈ 16 ≈ ξ_base; adversary run), there is no CDW order and no comparable entropy
+   deficit up to L = 96–120. This excludes a gap with ξ ≲ 25, not a longer one.** A caveat: the un-normalised C0.3 band, whose Fermi velocities are as low as 0.59, is a CDW at V = 0.5.
    That is strong coupling (V/v ≈ 1), not a resonance.
 4. **F = 4 (open chains, L = 56, χ = 128) [numerical].** Free D₁ = D₂ = 0.051 and free S_mid = 2.85.
    * V = +1: S_mid = 0.71, D₁ = 0.110 and D₂ = 0.196. Fully gapped, CDW-like, not pairing.
@@ -57,7 +64,7 @@ V = 0 control at the same size or χ. The rg predictions are those in
      stay gapless: pairing.** In this proxy the pairs are inter-sublattice, and the relative (N_even − N_odd) mode is
      gapped.
    * L = 84 confirms the pairing: D₁ = 0.175 against free 0.048, and D₂ = 0.053 against free 0.048. **Detuning all
-     resonances (C0.15n) removes it**: D₂ ≈ D₁ ≈ free, and the entropy deficit equals the χ-control's.
+     resonances (C0.15n) removes it** within the accuracy of that run (sector energies non-convex by 0.05 at χ = 128): D₂ ≈ D₁ ≈ free, and the entropy deficit equals the χ-control's.
    * V = +0.5: D₁ = 0.098 and D₂ = 0.147 (free 0.051): a CDW-like gap.
    * **V = +1 is unresolved.** The sector energies are non-convex at L = 84 (D₁ = −0.16), so the DMRG is stuck. This
      also casts doubt on effective_d8's "F = 4 fully gapped at V = 1".
@@ -140,7 +147,7 @@ but intermediate imbalances were not scanned.
 | F=3, V>0: strong coupling via k_a+k_b=π RR↔LL plus Cooper; ξ ≈ 67 at V = 0.5, 11 at V = 1; s* = 1.8; two combos pinned (c → 1); full gap at V = 1 "beyond one loop" | ξ₁ = 18 and 4.7 (ξ₀ = 10 and 2.5), a factor 3–4 shorter. ξ(0.5)/ξ(1) ≈ 4, against e^{1.8} = 6. **Fully gapped already at V = 0.5** (π-CDW). The B variant, with only the k → π − k RR↔LL resonance, pins exactly two pairs (c → 1). The third (π/2) pair is gapped by the exact Q = π nesting of the bipartite proxy. | channel and scale agree to a factor ≈ 3. The extra full gap comes from the proxy's exact nesting (see 0). |
 | F=3, V<0: Cooper, ξ ≈ 270 at V = −1 | no gap visible up to ξ_χ ≈ 42 | consistent (not testable) |
 | F=3, V=−2: c ≈ 1 superfluid at ξ ≈ 20 | the proxy phase-separates first | preempted |
-| F=4, V=−0.5: Cooper, ξ ≈ 14 | L = 56: single-particle gap 0.195, pair gap ≈ free | **agrees: pairing** |
+| F=4, V=−0.5: Cooper, ξ ≈ 14 | L = 56: single-particle gap 0.195, pair gap ≈ free | **agrees within the proxy; not a test of n = 6** |
 | F=4, V=−0.5 with the resonances detuned (C0.15n) | no pairing gap at L = 56 | consistent with a Cooper-resonance mechanism |
 | F=4, V=+0.5: ξ ≈ 2e3, looks gapless at N = 96 | L = 56: D₁ = 0.098 against 0.051 free, D₂ = 0.147, S_mid 0.30 below the DMRG control | **disagrees**: a gap is visible at L = 56 (CDW-like), far shorter than 2e3 |
 | F=4, V=+1: ξ ≈ 73, three combos pinned | DMRG metastable; no reliable statement | open |
