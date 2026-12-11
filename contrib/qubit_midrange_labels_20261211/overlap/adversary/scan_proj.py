@@ -29,10 +29,6 @@ def toint(s):  # leftmost char = most significant bit
     return int(s, 2)
 
 
-def parse(s):
-    return tuple(sorted(o for o in s.strip('0').split('0' * G) if o)) if '1' in s else ()
-
-
 def parse_objs(s):
     # split on runs of >= G zeros
     out, cur, z = [], '', 0

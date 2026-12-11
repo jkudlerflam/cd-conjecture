@@ -1,0 +1,11 @@
+mobile words: ['1', '11', '101', '111']
+  (1,1): passing True, protected True
+  (1,11): passing True, protected True
+  (1,101): passing True, protected False
+  (1,111): passing True, protected False
+  (11,11): passing True, protected True
+  (11,101): passing True, protected False
+  (11,111): passing True, protected False
+  (101,101): passing True, protected False
+  (101,111): passing True, protected False
+  (111,111): passing True, protected False
