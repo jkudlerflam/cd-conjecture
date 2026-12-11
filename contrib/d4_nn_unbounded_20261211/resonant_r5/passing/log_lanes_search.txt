@@ -1,0 +1,2 @@
+tested 13824 orbits [[(0, 0)], [(0, 1), (0, 2), (1, 0), (2, 0)], [(0, 3), (3, 0)], [(1, 1), (2, 2)], [(1, 2), (2, 1)], [(1, 3), (2, 3), (3, 1), (3, 2)], [(3, 3)]]
+stats (mobile123, pass all, protect all): {'(False, False, False)': 11064, '(False, True, False)': 1376, '(True, True, False)': 1384}

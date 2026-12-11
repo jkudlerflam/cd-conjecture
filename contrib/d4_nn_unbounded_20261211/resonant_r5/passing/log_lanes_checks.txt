@@ -1,0 +1,15 @@
+# (1) first-order move graph (resonant moves of the classical face)
+isolated run k=2: component size 4 (= 2^k lane words: 4), contains translate: False
+isolated run k=3: component size 8 (= 2^k lane words: 8), contains translate: False
+isolated run k=4: component size 16 (= 2^k lane words: 16), contains translate: False
+runs (2,3) gap 1: component size 256, run-content sequences reachable: [(1, 4), (2, 3), (3, 2), (4, 1)]
+runs (2,3) gap 2: component size 32, run-content sequences reachable: [(2, 3)]
+runs (3,3) gap 1: component size 576, run-content sequences reachable: [(1, 5), (2, 4), (3, 3), (4, 2), (5, 1)]
+runs (2,4) gap 1: component size 576, run-content sequences reachable: [(1, 5), (2, 4), (3, 3), (4, 2), (5, 1)]
+
+# (2) literal ED vs E0 + t * eig(PVP), open chain, J = 1, U = 20, t = tperp = tdiag
+L=7 N=4: face energy E0=-2.0, manifold dim 288
+t=0.04: max |E_lit - (E0 + t eig PVP)| over the 288 face levels = 1.963e-02   err/t^2 = 12.270
+t=0.02: max |E_lit - (E0 + t eig PVP)| over the 288 face levels = 4.962e-03   err/t^2 = 12.405
+t=0.01: max |E_lit - (E0 + t eig PVP)| over the 288 face levels = 1.257e-03   err/t^2 = 12.567
+t=0.005: max |E_lit - (E0 + t eig PVP)| over the 288 face levels = 3.610e-04   err/t^2 = 14.440

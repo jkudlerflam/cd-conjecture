@@ -60,7 +60,7 @@ def moves(cfg, mv):
     return out
 
 
-def component(start, e, mv, cap=40000):
+def component(start, e, mv, cap=20000):
     E0 = energy(start, e)
     if E0 >= INF // 2: return None
     seen = {start}; q = deque([start])
