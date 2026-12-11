@@ -3,7 +3,7 @@
 Perturbation V = sum_i v_{i,i+1}, v a generic two-site operator (it contains one-site terms), optionally constrained by
 a diagonal abelian conservation law: v commutes with q(s_i)+q(s_{i+1}) for an integer charge q on the 4 colours.
 All diagonal U(1)^k laws are covered: a law is the set of allowed two-site replacements (a,b)->(a',b') with
-q(a)+q(b)=q(a')+q(b'); there are exactly 84 such sets for q in Z^4 (saturated already for |q|<=3; checked to |q|<=9),
+q(a)+q(b)=q(a')+q(b'); there are exactly 84 such sets for q in Z^4 including the trivial one, i.e. 83 non-trivial (|q|<=3; checked to |q|<=9);
 11 up to S4.  The finest law (q Sidon, e.g. (0,1,3,7)) allows only swaps (a,b)->(b,a): all colour numbers conserved.
 
 First order: P V P connects ground configurations g,h of the face (closed walks of H) differing on a pair of adjacent

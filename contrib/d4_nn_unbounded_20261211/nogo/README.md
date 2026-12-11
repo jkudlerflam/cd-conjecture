@@ -11,10 +11,10 @@ No construction lead was found; no classical d = 4 face carries a growing label 
 |---|---|---|
 | A1 | Ground manifolds of diagonal d = 4 NN bonds = closed walks in a "cycle-union" subgraph H of the looped K4: 27007 faces, 1247 up to S4, 1236 of them exponentially degenerate. Valid on rings with tr A_H^L > 0. | proved + exhaustive check (adversary reproduced counts) |
 | A2 | Run lengths carry no finite label (unlooped colour: length 1; looped: free). Elementary particle alphabet ≤ 2^{|U|}−1 ≤ 7, attained only by the increasing-word face. Every other finite datum is a colour sequence and every unbounded datum is a position or a bulk liquid. | proved |
-| A3 | Generic NN perturbations interconvert species at first order. Charge-protected species freeze their order at first order (exponential fragmentation), which partly lifts at second order. | numerical, L = 6, 8 |
+| A3 | Generic NN perturbations interconvert species at first order. Species protected by a uniform U(1)^k freeze their order at first order (exponential fragmentation), which partly lifts at second order. Z_N and staggered laws not surveyed (staggered pair-flip: unbounded protected strings with conserved order). | numerical, L = 6, 8 |
 | B | Quadratic fermions with 2m Majoranas per site, NN: c = N/4 ≤ rank(B)/2 ≤ m ≤ log2 d; at d = 4, c ≤ 2, sharp. | proved + numerical check |
 | C | Every d = 4 class with a proved velocity-weighted bound already has bounded c. The U(1) qubit proof (Bethe) does not transfer: U(1) d = 4 bonds form a 39-dim normalised family, U(1)² a 31-dim one. Precise statement of what compactness + a velocity bound imply. | proved (C1, C3) / heuristic (C2) |
-| D | At fixed perturbative order k around a classical h_*, the effective model is a range ≤ 3k+1 chain on the face, so it resolves ≤ N_H(3k+1) ~ ρ^{3k+1} label species. Growing labels need growing order, with power-law-small label velocities. Not a bound on c. | proved (elementary) / heuristic reading |
+| D | At fixed perturbative order k around a classical h_*, the effective model is a range ≤ 3k+1 chain on the face, so it resolves ≤ N_H(3k+1) ~ ρ^{3k+1} label species. Growing single-block labels need growing order, with power-law-small label velocities. Not a bound on c; composite (fragmentation) labels escape it but have frozen order. | (a) proved given linked clusters / (b),(c) heuristic |
 
 ## A. Classical (diagonal) d = 4 nearest-neighbour bonds
 
@@ -78,9 +78,14 @@ Perturbation V = Σ v_{i,i+1}, v a two-site operator (one-site terms included). 
 configurations differing on one adjacent pair; second order (generic coefficients, arbitrary intermediate state)
 connects configurations differing inside a 4-site window by a composition of two allowed pair replacements on
 linked pairs. Classes of V: generic, and every diagonal abelian conservation law v ↔ q(s_i)+q(s_{i+1}), q ∈ Z^4.
-A law is the set of allowed replacements (a,b)→(a',b'); there are **exactly 84 non-trivial laws** (stable for
-|q| ≤ 3, 6, 9; 11 up to S4), and they include every U(1)^k, since several charges act like one generic
-combination. Krylov sectors were counted for all 1246 classes (zero bond omitted) × 85 laws at L = 6, 8 (order 1)
+A law is the set of allowed replacements (a,b)→(a',b'); there are **exactly 83 non-trivial uniform laws** (stable for
+|q| ≤ 3, 6, 9; count confirmed by the adversary), and they include every uniform U(1)^k, since several charges act
+like one generic combination. **Not covered** (adversary N2): Z_N laws (175 further sets for N ≤ 12) and
+sublattice-staggered laws q(a) − q(b) (83 sets). The generic staggered law is the d = 4 pair-flip class
+(aa → cc), whose first-order Krylov sectors on the zero-bond face are exponentially many and mostly not frozen, with
+a conserved irreducible string of unbounded length: an unbounded *protected but order-conserved* composite label set
+at first order. Krylov sectors were counted for all 1246 classes (zero bond omitted) × 84 classes of V (83 laws +
+generic) at L = 6, 8 (order 1)
 and L = 6 (order 2). Findings:
 
 * Generic V: 1081 of 1246 classes are a single sector at first order (L = 6), 1185 at second order. Most
@@ -102,7 +107,8 @@ Reading [heuristic]: classical d = 4 starting points reproduce the range-3 pictu
 (≤ 7 elementary species instead of 2 domain-length values). Labels are either unprotected (generic V) or protected
 by a conserved charge, and then their order is frozen at first order and released at higher order (the U = ∞
 Hubbard situation of NN.md requirement 2). Since a d = 4 site has rank-3 Cartan, at most 3 independent species
-numbers are protected by symmetry; any further protected structure is fragmentation (frozen order).
+numbers are protected by a uniform U(1)^k; any further protected structure we found is fragmentation with conserved
+order (e.g. the staggered pair-flip class, adversary N2), i.e. labels that are protected but not exchanged.
 
 ## B. Free fermions at d = 4
 
@@ -153,12 +159,13 @@ velocity-weighted bound is one in which c could a priori grow; the bound has not
 **Observation C2 [heuristic, with a count].** The §9.207 proof does not extend to U(1) d = 4 bonds by the same method:
 every U(1) NN qubit bond is a twisted XXZ chain (Bethe integrable), while the U(1)-symmetric d = 4 bonds with charge
 q = (0,1,2,3) form a 39-dimensional normalised family (commutant of q⊗1 + 1⊗q: blocks 1,2,3,4,3,2,1, real dim 44;
-minus constant and 3 diagonal telescoping terms, minus scale), whose integrable points have measure zero. With
+minus constant and 3 diagonal telescoping terms, minus scale; 37 after also removing the on-site diagonal-phase
+gauge u⊗u, adversary N4), whose integrable points have measure zero. With
 U(1)×U(1) (two qubits per site, q = (0,1,0,1), (0,0,1,1), blocks of total charge (Q1,Q2) of sizes 1,2,1,2,4,2,1,2,1)
-the commutant has real dimension 36, normalised dimension 31. No extension was attempted.
+the commutant has real dimension 36, normalised dimension 31 (30 modulo the diagonal-phase gauge). No extension was attempted.
 
 **What a velocity bound would give (Proposition C3) [proved given the hypotheses].** Hypotheses: (H1) h_n ∈ K_4
-(normalised so M(h_n) ≤ 1) with c(h_n) → ∞; (H2) A(h_n) ≤ C for all n (the velocity-weighted bound in some class
+(normalised so M(h_n) = 1; with M ≤ 1 the limit could be the zero bond, adversary N4) with c(h_n) → ∞; (H2) A(h_n) ≤ C for all n (the velocity-weighted bound in some class
 containing the family). Then (a) a subsequence converges to some h_* ∈ K_4 (compactness, COMPACTNESS.md); (b) the
 central-charge-weighted mean velocity v̄_n = A_n/c_n ≤ C/c_n → 0, and by Markov at least half of c_n sits in sectors
 with v_a ≤ 2C/c_n. Not implied without further hypotheses: that h_* itself has a degenerate or gapless ground space,
@@ -179,11 +186,15 @@ by the linked-cluster property of Schrieffer–Wolff (Bravyi–DiVincenzo–Loss
 h_* is diagonal NN, two V-terms are connected if their supports overlap or are separated by one bond (the energy
 denominator is non-additive across that bond), so k NN terms span ≤ 3k−1 sites, and the denominators read one more
 site on each side. Blocking 3k+1 sites, it is a NN chain on an alphabet of at most N_H(3k+1) ≤ 4^{3k+1} letters
-(N_H(ℓ) = number of H-words of length ℓ). (b) Hence any "label" an order-k model resolves, i.e. a local degree of freedom it can distinguish and move,
-lives in an alphabet of size ≤ N_H(3k+1) ~ ρ_H^{3k+1}. A label mechanism needing N distinct exchangeable species
+(N_H(ℓ) = number of H-words of length ℓ). (b) [heuristic; corrected after adversary N3] Hence a label that is a *single block* of the order-k model, i.e. a
+local degree of freedom it can distinguish and move, lives in an alphabet of size ≤ N_H(3k+1) ~ ρ_H^{3k+1}. A label mechanism needing N distinct exchangeable species
 therefore needs order k ≥ (log N / log ρ_H − 1)/3 ≥ (log_4 N − 1)/3. (c) Exchange of two labels then costs amplitude
 O(ε^k), so in the label-mechanism picture the label velocities are ≤ const·ε^{(log N/log ρ_H − 1)/3}, a negative power of N, i.e. they decay as
 a power of N — consistent with (not a proof of) A = Σ c_a v_a bounded.
+
+Composite labels need not be single blocks: the first-order (k = 1) staggered pair-flip model protects irreducible
+strings of unbounded length (adversary N2/N3). Those labels have conserved order, so they are not exchangeable; (b)
+should be read as a statement about exchangeable single-block labels only.
 
 What is and is not covered. D1 is not a bound on c: the order-k model is again a NN chain at larger local dimension,
 whose c is the same open problem. It says only that (i) a family that accumulates on a classical h_* and whose
@@ -198,5 +209,17 @@ species (e.g. a single interacting sector with large c).
 * `summary.py`: prints the A3 numbers from the sector files.
 * `faces4.py` → `faces4.json`: face enumeration, labels, witnesses, brute-force checks (~1 min).
 * `sectors4.py L order [rho_max]` → `sectors4_L{L}_o{order}.json`: first/second-order Krylov sectors for every face
-  and every diagonal abelian conservation law (85 laws incl. generic).
+  and every uniform diagonal abelian conservation law (83 laws + generic).
 * `ff4.py`: free-fermion checks for section B (~20 s).
+
+## Responses to the adversary (adversary/ATTACK.md N1–N5)
+
+* N1 (frustrated rings): already stated in A1(2); all sector counts use L = 6, 8 where the faces' cycle lengths allow it
+  or report 0 ground states.
+* N2 (law count and scope): accepted; 83 non-trivial uniform laws + generic; Z_N and staggered laws declared out of
+  scope; the staggered pair-flip example is cited in A3.
+* N3 (D1(b) overclaim): accepted; (b) is now heuristic and restricted to exchangeable single-block labels. On (a) we
+  use the more conservative range 3k+1 (V-terms separated by one bond are linked through the non-additive energy
+  denominator), which only weakens the numbers.
+* N4: gauge-reduced counts 37 and 30 added; normalisation M(h_n) = 1 adopted in C3.
+* N5 (free fermions): no change needed; the adversary's hill-climb found max N = 8 (c = 2).
