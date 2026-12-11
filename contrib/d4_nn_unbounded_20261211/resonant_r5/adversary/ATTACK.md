@@ -25,7 +25,16 @@ All scripts in this folder are my own and import nothing from teammates' code (c
    without "for fine-tuned chains". Whether *symmetry-protected* (or generic-critical) chains obey c ≤ f(r) is untouched,
    and the r_× = 1 lemma suggests that question is not empty.
 2. **PC1 correction accepted (my error):** the connected OSR of a bond on C^d is ≤ d² − 1, not (d² − 1)².
-3. passing: no positive claim; verdict wording is scoped too widely for T1 (PA1).
+3. **passing: no positive claim, but the negative verdict is perturbative-face only (PA1, PA4).** T1–T4 are all
+   statements about *first-order degenerate perturbation theory around a classical face* (exactly resonant moves on
+   an exactly degenerate manifold). "Real low-energy overlap configurations" in the brief's sense include the
+   non-perturbative regime where overlap costs O(t), not 0 or ∞. The d = 4 Hubbard chain at U ~ t is the template:
+   point objects there pass with a fermionic sign, and nothing is degenerate. Neither T1 nor T3/T4 says anything about
+   extended objects in that regime. T1 also needs (i) an unconstrained manifold and (ii) letter-conserving moves at
+   *first* order. Virtual letter-changing processes at higher order give range-3 letter-conserving rewrites
+   (abc ↔ cba), which leave the trace-monoid class. The verdict sentence "in the two classes where the question can be
+   settled, it is settled negatively" must name these classes, and T3's "General reason [proved]" is a first-order
+   resonance statement (tag [proved, first order at an exactly degenerate face]).
 
 ## Verdict key
 
@@ -185,3 +194,17 @@ L = 9–11, 240 random components with 1–3 objects: the body-count sequence (c
 T3 numbers (first-order move graph; ED error ∝ t²) are consistent with the logs; not independently rerun yet. T5 is
 [heuristic + recalled]: SU(n) Hubbard/t-J at incommensurate filling has c = n (1 charge + (n − 1) SU(n)₁) [recalled,
 consistent with round 4 hierarchy]; "up to 2n with two open lanes" is speculation, tag it.
+
+### PA4. T1 proof check, and T3 "general reason"
+
+* T1 proof: **stands** in its class. Commuting words in {x, y}* are powers of a common primitive word, so the invariant
+  is the additive vector Σ e(w_i). An integer relation among the e(w) gives two different multisets with the same
+  invariant, and by the projection lemma they lie in the same trace class = the same move-graph component. So
+  protection ⇔ linear independence, and |W| ≤ D ≤ 6. The α(I) ≤ 3 refinement uses Duboc [recalled] and is checked
+  exhaustively to length 5. Fine. Class limits: see top item 3 (first-order, letter-conserving, unconstrained manifold).
+  The "caging" loophole is correctly flagged.
+* T3 "if (0,0) is inert, an object advances only by (end, empty) moves; the same pattern is resonant next to another
+  object unless a contact energy blocks it; blocking contacts also prevent touching at first order": correct as a
+  first-order statement at an exactly degenerate face. It does not cover objects whose contacts cost O(t), where
+  touching is virtual-but-cheap and passing proceeds through a band of overlap states (the Hubbard-type regime).
+  Tag accordingly.
