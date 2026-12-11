@@ -3,7 +3,7 @@
 Equal w_J  <=>  H = (w/2)(P - 1): the SU(2S+1) Sutherland chain (c = 2S).  This script scans the ratio of the
 antisymmetric-channel weights (only SU(2) symmetry left) and reports ring ED ground momentum, gap structure and the
 ring-entropy chord estimate of c.
-usage: OMP_NUM_THREADS=1 python3 effmodel_pauli_channels.py S L r1 r2 ...      (r = w_low / w_high, two channels)
+usage: [KS=0,3,6] OMP_NUM_THREADS=1 python3 effmodel_pauli_channels.py S L r1 r2 ...      (r = w_low / w_high, two channels)
        for S = 1 there is a single antisymmetric channel (J = 1), i.e. exactly the SU(3) point."""
 import os, sys, json, time
 os.environ.setdefault('NUMBA_NUM_THREADS', '1')
@@ -52,7 +52,8 @@ if __name__ == '__main__':
         else:
             w = {J: 1.0 for J in A}; w[A[0]] = r      # A[0] = lowest antisymmetric J
         h = bond_pauli(S, w)
-        d = analyse(h, S, L)
+        ks = [int(x) for x in os.environ['KS'].split(',')] if os.environ.get('KS') else None
+        d = analyse(h, S, L, ks=ks)
         d.update(S=S, L=L, r=r, w={int(k): v for k, v in w.items()}, time=time.time() - t)
         print(json.dumps({k: (np.round(v, 4).tolist() if isinstance(v, list) and k != 'low' else v) for k, v in d.items()}), flush=True)
         out.append(d)
