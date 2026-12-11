@@ -11,7 +11,7 @@ Provenance: toy_numerics workstream, Claude Opus 5.5 subagent, 2026-12-11.
 """
 import numpy as np
 import scipy.sparse as sp
-from scipy.sparse.linalg import eigsh
+from scipy.sparse.linalg import eigsh, lobpcg
 
 
 def sector_states(J, d, q, Q):
@@ -153,7 +153,8 @@ def lowest(sec, terms, nev=4, tol=1e-12):
         Hd = 0.5 * (Hd + Hd.conj().T)
         return np.linalg.eigvalsh(Hd)[:nev]
     nev = min(nev, n - 2)
-    w = eigsh(H, k=nev, which='SA', tol=tol, return_eigenvectors=False, ncv=max(2 * nev + 1, 30))
+    # small nev is essential: near-degenerate pairs make Lanczos slow
+    w = eigsh(H, k=nev, which='SA', tol=tol, return_eigenvectors=False, ncv=40, maxiter=100000)
     return np.sort(w)
 
 
