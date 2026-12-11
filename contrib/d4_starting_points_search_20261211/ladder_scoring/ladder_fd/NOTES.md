@@ -1,6 +1,6 @@
 # ladder_fd: total central charge of the leading residue ladder at finite density
 
-Status: FINAL for this pass (Claude Opus 5.5 for Sal Pace, 2026-12-11). Nothing here has had human review.
+Status: FINAL for this pass, adversarially checked (../adversary/ATTACK.md: L1 stands, L2 stands with stronger correction applied, L3 not checked and [heuristic]; the m = 4 point is not NN, λ_like D_4 is range 5) (Claude Opus 5.5 for Sal Pace, 2026-12-11). Nothing here has had human review.
 
 Tags: [numerical] finite computation, script and sizes named; [heuristic] not controlled.
 Model: `lad.py` of [ladders_r2/effective](../../../d4_nn_unbounded_20261211/ladders_r2/effective/README.md), imported
@@ -23,7 +23,19 @@ Points: **m = 3** literal mixing point τ = t, W = 10t, X = −2t, Vp = Vm = V, 
      content 0222. At L = 32, N = 8, 2222 is lowest by 1.9t among the contents computed. That density is
      ρ = 1/m, which is commensurate: the k = 1 level is only 0.019t above k = 0, so the state looks like a crystal.
      **So at m = 4 all four residues stay in the lowest content at finite density, unlike m = 3** (small N only).
-2. **m = 3 total c: between 1 and 2 at accessible sizes. The estimators disagree on whether the label mode stays
+2. **m = 3 total c = 1 at ρ ≥ 1/9 [numerical]: the two-residue label mode is gapped** (wording required by
+   [../adversary/ATTACK.md](../adversary/ATTACK.md) L2, which extended the data to L = 48, N = 8). At ρ = 1/6 the label gap
+   Δ_s = E(0,n+1,n−1) + E(0,n−1,n+1) − 2E(0,n,n) is 0.79, 0.80, 0.77, 0.76t at L = 12, 24, 36, 48 (N = 2…8). It does
+   not scale as 1/L; extrapolated it is ≈ 0.73t, i.e. ≈ 0.37t per moved particle. The label twist stiffness L·C_s
+   halves every 12 rungs (1.76 → 0.18), and K_s falls through 1 to 0.22. The charge mode is size independent.
+   ρ = 1/9 (L = 18–54) and 2/9 (L = 9–27) behave the same way. This is a relevant (Luther–Emery / Ising-like) label
+   cosine, not a marginal SU(2) one, since K_s < 1 and falling. Entanglement growth (1.4–1.9) and the second k = 1
+   branch at L ≤ 54 are a crossover on the label length scale (~17 rungs). The gap shrinks with dilution (0.14t at
+   ρ = 1/12, N = 4). Below ρ = 1/9 the sizes reachable here (N ≤ 4) do not settle it. Upper bound c_total ≤ 2 (two
+   residues). Leading-order effective model only; the literal ladder needs r ≲ 0.01 (ladders_r2 M1).
+   *The original pass's reading ("between 1 and 2, estimators disagree") is superseded; its raw evidence is kept below.*
+
+   Original item 2 (superseded): **m = 3 total c: between 1 and 2 at accessible sizes. The estimators disagree on whether the label mode stays
    gapless [numerical, N ≤ 6].** The upper bound is c_total ≤ 2, because only two residues are present.
    * For: entanglement growth at fixed ρ and fixed l/L gives c = 1.37–1.74 (ρ = 1/6) and 1.74–1.91 (ρ = 1/9)
      for the mixed sector. The same estimator gives 1.01–1.12 for the single-residue control, where c = 1.
