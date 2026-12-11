@@ -40,13 +40,13 @@ interpretation that fits the data; it is not proven.
 | model | Casimir | ring ent. (single L) | c_half(8→12) |
 |---|---|---|---|
 | SU(4) ULS swap chain [3] | (4,8) 3.62; (8,12) 3.18; v(12) = 1.561 vs π/2 | L=8: 3.48; L=12: 3.41 (ℓ≥1) / 3.51 (ℓ≥2) | **3.05** |
-| spin-3/2 Takhtajan–Babujian, λ_J = H_J (harmonic numbers) [9/5] | (6,8) 2.02; (8,10) 1.92; (6,10) 1.97 | L=8: 2.12 | see `data/confirm_p4.jsonl` tag TB (if finished) |
+| spin-3/2 Takhtajan–Babujian, λ_J = H_J (harmonic numbers) [9/5] | (6,8) 2.02; (8,10) 1.92; (8,12) 1.89 | L=8: 2.12; L=12: 2.04 / 1.93 | **1.807** |
 | spin-3/2 Heisenberg [1, with marginal crossover] | (8,10) 1.34 | L=8: 1.66 | – |
 | two decoupled spin-1/2 Heisenberg chains (S·S + T·T) [2] | (8,10) 2.13; (6,10) 2.16 | L=10: 2.20 | – |
 | two decoupled XX legs (sibling `models.two_xx`) [2] | (6,10) 2.12; (8,10) 2.09 | L=8: 2.19 / 2.11; L=10: 2.16 / 2.08 | – |
 
 Calibration errors at these sizes: Casimir is +0.1 to +0.2 (worse at SU(2)_k points: +0.3 for spin-3/2 Heisenberg,
-which has a marginal operator); single-ring entanglement is +0.1 to +0.5; c_half is +0.05 at SU(4). The iDMRG result
+which has a marginal operator); single-ring entanglement is +0.1 to +0.5; c_half is +0.05 at SU(4) and +0.01 at TB (so c_half resolves about ±0.1 at these sizes when the velocity is O(1)). The iDMRG result
 for SU(4) (2.70) has not converged.
 
 ## (A) Spin-3/2, h = Σ_J λ_J P_J
@@ -75,6 +75,15 @@ L = 8 / 12 checks in the P4 region (`data/confirm_p4.jsonl`, `data/ent_8_12.json
 | SU(4) | (−1, 1, −1, 1) | 1.561 | 3.18 | 3.41 / 3.51 | **3.05** |
 | p4top | (0, −0.382, −0.830, −0.406) | 0.097 (slow mode) | 8.3 (artefact, slow v) | 3.83 / 3.70 | **3.00** |
 | p4b | (0, −0.077, −0.945, −0.317) | 0.227 (slow mode) | 5.9 (artefact) | 3.69 / 3.63 | **2.99** |
+| p4c | (0, 0.711, −0.644, −0.283) | 0.148 (slow mode) | 5.5 (artefact) | 3.79 / 3.88 | **3.25** |
+| p2top (period 2) | (0, 0.553, −0.654, −0.517) | 0.046, falling with L (z>1?) | 3.95 (unreliable) | 3.45 / 3.21 | 2.81 |
+
+Straight-line cut in μ from SU(4) (t = 0) to p4c (t = 1), using c_half(8→12) and `data/confirm_cut.jsonl`:
+t = 0: 3.05; t = 0.5: 3.04 (Casimir (8,12) 3.68, v = 0.38); t = 1 (p4c): 3.25; t = 1.3: 2.77, where the L = 12 ground
+state moves to k = 0, i.e. the period-4 phase has been left. See the t = 0.85 and 1.15 lines in the json, if present.
+So the only c_half above 3.1 in the spin-3/2 family sits just inside the edge of the period-4 region, where the velocity
+collapses (0.15) and the low spectrum compresses. A finite-size bump at a phase boundary is the most likely reading.
+An enhanced c at a multicritical boundary is not excluded at L ≤ 12.
 
 p4top and p4b have a compressed low spectrum: many levels, with spins 0 to 4, within 0.06 to 0.19 at L = 8, against
 bond couplings of about 0.8. They also have a slowly dispersing linear mode (L·gap about 0.47 at both L = 8 and 12).
@@ -135,6 +144,8 @@ the largest to the smallest nonzero |coefficient| in the stated basis.
    This has the highest c_half here, but it is within noise of 3.
 4. p4top (spin-3/2): λ = (0, −0.382, −0.830, −0.406), i.e. h = 0.0120 S·S + 0.0773 (S·S)² + 0.0034 (S·S)³ + const.
    2 params, max/min 22.7. c_half 3.00.
+6. p4c (spin-3/2): λ = (0, 0.711, −0.644, −0.283) = −0.722 S·S + 0.2892 (S·S)² + 0.1037 (S·S)³ + const; 2 params, max/min 7.0. c_half 3.25: **the largest c_half found**, but it sits at
+   a phase boundary with v ≈ 0.15, so it is unresolved and probably a finite-size bump.
 5. p4b (spin-3/2): λ = (0, −0.077, −0.945, −0.317), i.e. h = −0.2236 S·S + 0.1803 (S·S)² + 0.0413 (S·S)³ + const.
    max/min 5.4. c_half 2.99.
 
