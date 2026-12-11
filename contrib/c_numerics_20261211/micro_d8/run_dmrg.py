@@ -29,7 +29,7 @@ def main(p, out):
     for chi in p.get("chis", [64, 128]):
         opts = dict(mixer=True, max_E_err=1e-15, max_S_err=1e-7, min_sweeps=4, max_sweeps=p.get("sweeps", 30),
                     trunc_params=dict(chi_max=chi, svd_min=1e-14),
-                    lanczos_params=dict(N_max=40, E_tol=1e-16, P_tol=1e-14), combine=True)
+                    lanczos_params=dict(N_max=40, E_tol=1e-16, P_tol=1e-14), combine=True, max_N_sites_per_ring=100000)
         t0 = time.time()
         eng = dmrg.TwoSiteDMRGEngine(psi, M, opts)
         E, psi = eng.run()
@@ -37,8 +37,10 @@ def main(p, out):
         occ = {x: psi.expectation_value("K_%s_%s" % (x, x), sites=[i for i, k in enumerate(M.kinds) if k == "B"]).sum()
                for x in ("1", "A", "B", "XA", "XB")}
         occ["Q"] = psi.expectation_value("K_Q_Q", sites=[i for i, k in enumerate(M.kinds) if k == "W"]).sum()
-        res["runs"].append(dict(chi=chi, E=E, S=S, trunc=float(np.max(psi.chi)), max_chi=int(max(psi.chi)),
-                                trunc_err=float(eng.trunc_err.eps), seconds=time.time()-t0,
+        n1 = psi.expectation_value("K_1_1", sites=[i for i, k in enumerate(M.kinds) if k == "B"]).tolist()
+        nhead = sum(psi.expectation_value("K_%s_%s" % (x, x), sites=[i for i, k in enumerate(M.kinds) if k == "B"]) for x in ("A", "B", "XA", "XB")).tolist()
+        res["runs"].append(dict(chi=chi, n1=n1, nhead=nhead, E=E, S=S, trunc=float(np.max(psi.chi)), max_chi=int(max(psi.chi)),
+                                trunc_err=float(eng.sweep_stats["max_trunc_err"][-1]), seconds=time.time()-t0,
                                 occ={k: float(v) for k, v in occ.items()},
                                 sweeps=len(eng.sweep_stats["E"])))
         print("chi=%d E=%.15f Smax=%.5f t=%.0fs occ=%s" % (chi, E, max(S), time.time()-t0, res["runs"][-1]["occ"]), flush=True)
