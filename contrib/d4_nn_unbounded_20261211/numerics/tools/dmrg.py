@@ -57,10 +57,24 @@ def split_bond_charged(h, d, qloc, tol=1e-12):
     return A, B
 
 
+def separate_onsite(h, d):
+    """h = h_conn + o1 (x) 1 + 1 (x) o2 - c (h_conn with zero partial traces).  Returns h_conn, o1, o2, c."""
+    T = np.asarray(h, complex).reshape(d, d, d, d)
+    o1 = np.einsum('abcb->ac', T) / d
+    o2 = np.einsum('abad->bd', T) / d
+    c = float(np.real(np.trace(np.asarray(h)))) / d ** 2
+    I = np.eye(d)
+    hc = np.asarray(h, complex) - np.kron(o1, I) - np.kron(I, o2) + c * np.eye(d * d)
+    return hc, o1, o2, c
+
+
 class BondModel(CouplingModel, MPOModel):
+    """MPO for sum_bonds h.  Energies from this MPO must be corrected by -const per bond (self.const)."""
     def __init__(self, h, d, L, bc='open', bc_MPS='finite', qloc=None):
-        A, B = split_bond(h, d) if qloc is None else split_bond_charged(h, d, qloc)
-        ops = {}
+        hc, o1, o2, c = separate_onsite(h, d)
+        self.const = c
+        A, B = split_bond(hc, d) if qloc is None else split_bond_charged(hc, d, qloc)
+        ops = {'O1': o1, 'O2': o2}
         for n, (a, b) in enumerate(zip(A, B)):
             ops[f'A{n}'] = a; ops[f'B{n}'] = b
         if qloc is None:
@@ -73,6 +87,13 @@ class BondModel(CouplingModel, MPOModel):
         CouplingModel.__init__(self, lat)
         for n in range(len(A)):
             self.add_coupling(1.0, 0, f'A{n}', 0, f'B{n}', 1)
+        finite_open = (bc_MPS == 'finite' and bc == 'open')
+        for i in range(L):
+            if np.abs(o1).max() > 1e-14 and (i < L - 1 or not finite_open):
+                self.add_onsite_term(1.0, i, 'O1')
+            if np.abs(o2).max() > 1e-14 and (i > 0 or not finite_open):
+                self.add_onsite_term(1.0, i, 'O2')
+        self.nbonds = (L - 1) if finite_open else L
         MPOModel.__init__(self, lat, self.calc_H_MPO())
         self.site = site
 
@@ -89,28 +110,66 @@ def _init_psi(M, d, L, bc, seed=0, init=None):
     return MPS.from_product_state(M.lat.mps_sites(), states, bc=bc, dtype=complex)
 
 
-def idmrg_scan(h, d, chis, cell=2, seed=0, max_sweeps=200, min_sweeps=20, verbose=False, psi=None, qloc=None, init=None):
+def idmrg_scan(h, d, chis, cell=2, seed=0, max_sweeps=200, min_sweeps=20, verbose=False, psi=None, qloc=None, init=None,
+               mixer_all=False, inits=None):
+    """iDMRG at increasing chi, warm-started.  Random complex product starts were found to trap TenPy's iDMRG in
+    high-energy states (calibration, README), so the default is to try basis product states (all-a for each a, plus
+    any given in `inits`) at the first chi and keep the lowest energy."""
+    if qloc is not None and init is not None:
+        # make the charge per unit cell zero: q' = cell*q - Q_cell (avoids growing virtual charges in iMPS)
+        q = np.asarray(qloc, int).reshape(d, -1)
+        Qc = q[np.asarray(init, int)].sum(axis=0)
+        qloc = cell * q - Qc[None, :]
     M = BondModel(h, d, cell, bc='periodic', bc_MPS='infinite', qloc=qloc)
-    if psi is None:
-        psi = _init_psi(M, d, cell, 'infinite', seed, init)
-    rows = []
-    for chi in chis:
-        pars = dict(trunc_params=dict(chi_max=chi, svd_min=1e-12), mixer=True, max_E_err=1e-11, max_S_err=1e-7,
-                    max_sweeps=max_sweeps, min_sweeps=min_sweeps)
+
+    def run(psi, chi, first):
+        pars = dict(trunc_params=dict(chi_max=chi, svd_min=1e-12), mixer=first or mixer_all, max_E_err=1e-11,
+                    max_S_err=1e-7, max_sweeps=max_sweeps, min_sweeps=min_sweeps)
         info = dmrg.run(psi, M, pars)
+        return float(np.real(M.H_MPO.expectation_value(psi))) - M.const, info
+
+    if psi is None:
+        starts = [init] if init is not None else ([[a] * cell for a in range(d)] + [([0, d - 1] * cell)[:cell]] + list(inits or []))
+        best = None
+        for st in starts:
+            p = _init_psi(M, d, cell, 'infinite', seed, st)
+            e, info = run(p, chis[0], True)
+            if verbose:
+                print('start', st, e, flush=True)
+            if best is None or e < best[0]:
+                best = (e, p, info)
+        psi = best[1]
+        first_done = best
+    else:
+        first_done = None
+    rows = []
+    for ic, chi in enumerate(chis):
+        if ic == 0 and first_done is not None:
+            e, info = first_done[0], first_done[2]
+        else:
+            e, info = run(psi, chi, ic == 0)
         S = psi.entanglement_entropy()
         try:
             xi = psi.correlation_length()
         except Exception:
             xi = np.nan
-        rows.append(dict(chi=chi, e=float(np.real(info['E'])), S=[float(x) for x in S], Smean=float(np.mean(S)), xi=float(xi)))
+        rows.append(dict(chi=chi, e=e, e_dmrg=float(np.real(info['E'])) - M.const, S=[float(x) for x in S],
+                         Smean=float(np.mean(S)), xi=float(xi)))
         if verbose:
             print(rows[-1]['chi'], rows[-1]['e'], rows[-1]['Smean'], rows[-1]['xi'], flush=True)
     return rows, psi
 
 
 def fit_fes(rows, last=4):
-    r = [x for x in rows if np.isfinite(x['xi']) and x['xi'] > 0]
+    """6 x slope of S vs ln xi.  Rows whose energy is above that of a smaller chi (failed convergence) are dropped."""
+    r = []
+    for x in rows:
+        if not (np.isfinite(x['xi']) and x['xi'] > 0):
+            continue
+        if r and x['e'] > min(y['e'] for y in r) + 1e-9:
+            print('fit_fes: dropping chi', x['chi'], 'energy', x['e'], 'above smaller-chi energy')
+            continue
+        r.append(x)
     lx = np.log([x['xi'] for x in r]); S = np.array([x['Smean'] for x in r])
     slopes = [6 * (S[i + 1] - S[i]) / (lx[i + 1] - lx[i]) for i in range(len(r) - 1)]
     k = min(last, len(r))
@@ -126,7 +185,7 @@ def fdmrg(h, d, L, chi, bc='open', seed=0, sweeps=30, psi=None, chi_ramp=None, q
     pars = dict(trunc_params=dict(chi_max=chi, svd_min=1e-12), chi_list=ramp, mixer=True,
                 max_E_err=1e-11, max_S_err=1e-7, max_sweeps=sweeps, min_sweeps=10)
     info = dmrg.run(psi, M, pars)
-    return float(np.real(info['E'])), psi.entanglement_entropy(), psi
+    return float(np.real(info['E'])) - M.const * M.nbonds, psi.entanglement_entropy(), psi
 
 
 def cc_fit_obc(S, L, cut=2):

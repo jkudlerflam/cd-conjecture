@@ -148,7 +148,7 @@ class Sector:
     def lowest(self, nev=4, vecs=False, tol=1e-10, v0=None):
         if self.dim == 0:
             return (np.array([]), None) if vecs else np.array([])
-        if self.dim <= 2500:
+        if self.dim <= 800:
             M = self.dense()
             w, V = np.linalg.eigh(M)
             w, V = w[:nev], V[:, :nev]

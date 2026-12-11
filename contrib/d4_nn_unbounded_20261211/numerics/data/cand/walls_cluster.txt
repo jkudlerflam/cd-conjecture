@@ -1,0 +1,6 @@
+{} L=8 (N_c,N_f)=[4, 2] E0/L=-0.26778 k=2pi*0/L  P(1 carrier run)=0.988  P(2 runs)=0.012
+{} L=10 (N_c,N_f)=[4, 3] E0/L=-0.21420 k=2pi*5/L  P(1 carrier run)=0.989  P(2 runs)=0.011
+{'V': 2.0} L=8 (N_c,N_f)=[4, 2] E0/L=0.47352 k=2pi*0/L  P(1 carrier run)=0.943  P(2 runs)=0.056
+{'V': 2.0} L=10 (N_c,N_f)=[4, 3] E0/L=0.37906 k=2pi*5/L  P(1 carrier run)=0.947  P(2 runs)=0.052
+{'w': 0.1, 'g': 0.1} L=8 (N_c,N_f)=[4, 2] E0/L=-0.26230 k=2pi*0/L  P(1 carrier run)=0.999  P(2 runs)=0.001
+{'w': 0.1, 'g': 0.1} L=10 (N_c,N_f)=[4, 3] E0/L=-0.20984 k=2pi*5/L  P(1 carrier run)=0.999  P(2 runs)=0.001
