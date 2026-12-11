@@ -1,0 +1,4 @@
+config M1_lam2_eps1 {'tau': 1.0, 'V': 0.5, 'eps': 1.0, 'eps1': 0.6, 'mu': 0.5, 'mu1': 0.5, 'lam': 2.0}
+term norms per order None
+full v=2.15641 c_triples ['10:0.9980', '12:0.9994', '14:0.9998', '16:0.9999'] gs@k0 True
+     charge/current ['0.6099', '0.5870', '0.5768', '0.5713', '0.5680', '0.5659']
