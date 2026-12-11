@@ -5,7 +5,22 @@ All scripts in this folder are my own and import nothing from teammates' code (c
 
 ## Most serious open objections (read first)
 
-*(11:50 UTC: only WIP code committed; objections on the WIP are below the pre-registered list.)*
+*(13:05 UTC.)* Round-6 state: manybody FINAL, construction WIP (P_π searches running). No claim of growing c survives;
+the open items are about how the negatives are worded.
+
+1. **Construction's negative is "exhaustive within class", not a theorem (PR9).** ~1.2·10⁷ structures, labels of
+   length ≤ 3/4, product-basis fragmentation only, classes A≤9/M10/C/P_π (not all ~8.7·10⁸ partitions). The README
+   states this verbatim (good). The final report must not say "no d = 4 bond protects ≥ 4 passing labels".
+2. **CS4: the staggered "counterexample" is T1 in an on-site gauge** (identical Krylov partitions after 1 ↔ 2 on odd
+   sites). It refutes my period-1 rank conjecture *in the literal basis* (conceded), but it is not a new structure
+   and its "c ≤ 3, untested" (HANDOFF) is the known T1 case. P_π hits must be checked against their gauge image (PR10).
+3. **PR8 stands quantitatively** (manybody FINAL, reproduced): Δε_c ≈ 16–18 J_s/n² (Heisenberg label sector) and
+   ≈ 2.25(πρ)²t/n² (free fermions); literal word labels get O(1)·(s−1) spread unless the diagonal is exactly
+   letter-blind, and exactly letter-blind bonds are frozen or leaking (T1). Minor open wording: manybody §0.1
+   "gapless … in every regime tested" is single-size + inferred; "≤ 22t/n² in every regime" is heuristic.
+4. **PR6:** even a surviving |S| = 4 would only be a finite member beating the T1 ceiling, not unbounded c.
+
+### Pre-registered decisive tests (still apply to any future construction)
 
 * **PR8 — content selection by species self-energies (the decisive many-body test for any exact-Krylov label set).**
   If label contents are exactly conserved (fragmentation), the chain's ground state is the lowest sector over all
