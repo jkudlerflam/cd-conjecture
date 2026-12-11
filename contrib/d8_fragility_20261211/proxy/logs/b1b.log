@@ -1,0 +1,34 @@
+== F=3 var=base V=-0.5
+final DMRG state not in canonical form up to norm_tol=1.00e-05: norm_err=1.80e-05
+final DMRG state not in canonical form up to norm_tol_final=1.00e-10: norm_err=2.44e-06, calling psi.canonical_form()
+{"chi": 64, "E": -0.4034888955406757, "S": 2.1448924997236185, "trunc": 0.00016342581024046663, "xi": {"0": [9.950212951159715, 9.950212951159715], "1": [24.286212733193594, 18.15763048177227], "2": [9.78873174167241, 9.78873174167241]}, "time": 9.050739049911499}
+final DMRG state not in canonical form up to norm_tol=1.00e-05: norm_err=2.75e-05
+final DMRG state not in canonical form up to norm_tol_final=1.00e-10: norm_err=6.97e-06, calling psi.canonical_form()
+{"chi": 128, "E": -0.40442056718384123, "S": 2.3818740318569387, "trunc": 6.735409814830623e-05, "xi": {"0": [16.13251125148738, 15.22785056188101], "1": [36.21099192798612, 29.974960051074333], "2": [15.2056122673287, 15.2056122673287]}, "time": 12.912726163864136}
+final DMRG state not in canonical form up to norm_tol=1.00e-05: norm_err=2.54e-05
+final DMRG state not in canonical form up to norm_tol_final=1.00e-10: norm_err=7.91e-06, calling psi.canonical_form()
+{"chi": 256, "E": -0.4047890764173161, "S": 2.6156745527419454, "trunc": 2.1611880271102243e-05, "xi": {"0": [26.438957136164174, 24.299735168410596], "1": [58.67051516328053, 48.41029982046209], "2": [25.179909379007295, 25.179909379007295]}, "time": 26.9741268157959}
+final DMRG state not in canonical form up to norm_tol=1.00e-05: norm_err=2.09e-05
+final DMRG state not in canonical form up to norm_tol_final=1.00e-10: norm_err=5.19e-06, calling psi.canonical_form()
+{"chi": 384, "E": -0.4048871494237858, "S": 2.7486639635952628, "trunc": 1.1937633799926529e-05, "xi": {"0": [34.43734804488376, 31.648078947588807], "1": [77.10578132132893, 63.44938797418556], "2": [32.79217864939091, 32.79217864939091]}, "time": 58.889474868774414}
+== F=3 var=base V=-1
+final DMRG state not in canonical form up to norm_tol=1.00e-05: norm_err=2.24e-05
+final DMRG state not in canonical form up to norm_tol_final=1.00e-10: norm_err=2.65e-06, calling psi.canonical_form()
+{"chi": 64, "E": -0.5508025142518349, "S": 2.2234434980661213, "trunc": 0.00023637615945345662, "xi": {"0": [10.982357171073353, 9.429722957958614], "1": [22.869711304544296, 19.780963323086272], "2": [10.979095497585277, 10.979095497585277]}, "time": 9.067337274551392}
+final DMRG state not in canonical form up to norm_tol_final=1.00e-10: norm_err=8.14e-06, calling psi.canonical_form()
+{"chi": 128, "E": -0.5519284931115607, "S": 2.46727588305131, "trunc": 7.083762569256667e-05, "xi": {"0": [18.286503942727304, 15.904440008138556], "1": [36.115060592770945, 33.20283769960648], "2": [17.04564357984362, 17.04564357984362]}, "time": 13.940241575241089}
+final DMRG state not in canonical form up to norm_tol=1.00e-05: norm_err=1.42e-05
+final DMRG state not in canonical form up to norm_tol_final=1.00e-10: norm_err=4.89e-06, calling psi.canonical_form()
+{"chi": 256, "E": -0.5523689637045877, "S": 2.7101946491142206, "trunc": 2.407329689925608e-05, "xi": {"0": [32.05036358106604, 25.188441278167932], "1": [59.91897192503498, 53.063624364582445], "2": [26.88622516355249, 26.88622516355249]}, "time": 26.146812915802002}
+final DMRG state not in canonical form up to norm_tol=1.00e-05: norm_err=1.03e-05
+final DMRG state not in canonical form up to norm_tol_final=1.00e-10: norm_err=3.47e-06, calling psi.canonical_form()
+{"chi": 384, "E": -0.5524878829132476, "S": 2.845593659622252, "trunc": 1.4451420335054555e-05, "xi": {"0": [42.30101445858306, 32.678224270925476], "1": [79.71321211984842, 69.35601046961857], "2": [35.354590680474494, 35.354590680474494]}, "time": 53.172922134399414}
+== F=3 var=base V=0.25
+final DMRG state not in canonical form up to norm_tol_final=1.00e-10: norm_err=7.73e-06, calling psi.canonical_form()
+{"chi": 64, "E": -0.21472212976068406, "S": 1.899292121585152, "trunc": 8.980576424335844e-05, "xi": {"0": [7.855473486297217, 7.855473486297217], "1": [17.95893991996964, 14.014191450519048], "2": [7.458750347651753, 7.458750347651753]}, "time": 9.063543319702148}
+final DMRG state not in canonical form up to norm_tol_final=1.00e-10: norm_err=6.10e-07, calling psi.canonical_form()
+{"chi": 128, "E": -0.21526467107649339, "S": 2.115342951790606, "trunc": 2.295692278370628e-05, "xi": {"0": [12.991219304245865, 12.973844031181189], "1": [27.580001311114312, 22.914409551326347], "2": [11.493949533040213, 11.493949533040213]}, "time": 14.61248254776001}
+final DMRG state not in canonical form up to norm_tol_final=1.00e-10: norm_err=3.12e-06, calling psi.canonical_form()
+{"chi": 256, "E": -0.21545225342256913, "S": 2.312011581193323, "trunc": 1.079080475500858e-05, "xi": {"0": [19.598069485511704, 19.598069485511704], "1": [42.13165889633055, 35.36130267195421], "2": [18.20960042192937, 18.20960042192937]}, "time": 71.29710364341736}
+final DMRG state not in canonical form up to norm_tol_final=1.00e-10: norm_err=2.03e-06, calling psi.canonical_form()
+{"chi": 384, "E": -0.21550384990270288, "S": 2.422448859506963, "trunc": 6.216054718765922e-06, "xi": {"0": [25.1933079984459, 25.1933079984459], "1": [55.25189770194363, 44.07204014782345], "2": [23.487530310787143, 23.487530310787143]}, "time": 111.44446992874146}
