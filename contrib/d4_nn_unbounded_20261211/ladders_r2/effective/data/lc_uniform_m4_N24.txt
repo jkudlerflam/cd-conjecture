@@ -1,0 +1,2 @@
+c_wide(N/8..7N/8) 2.571
+m 4 N 24 chi 400 E -20.4736257048  c_even 1.128 c_odd 2.329 c_all 1.500  Smid 2.1466  chi_max_used 400

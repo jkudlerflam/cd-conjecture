@@ -4,6 +4,25 @@ Status: FINAL (2026-12-11). The round-3 adversary had posted no objection to thi
 human review. Tags: [proved] = argument given here; [numerical] = finite check, script named; [heuristic] = not
 controlled; [read] = from a cited source.
 
+## Corrections from adversarial review (applied by the team lead, 2026-12-11; [../adversary/ATTACK.md](../adversary/ATTACK.md) OB0–OB3, and the project audit sweep 7 items 61–62)
+
+This folder went FINAL before the review was posted. The following override the text below.
+* **OB0 [broken]: the "gauge-invariant cycle sign test" (§1, §3 *Use*) and evasion 1 as worded.** Label-blind bonds
+  that still order antiferromagnetically pass that test on open chains (SU(n) Heisenberg J·P, SU(3) t-J, SU(4) ULS),
+  because in-place swaps make the sign gauge (−1)^{inv(a)} label-dependent. The hypothesis under which O1 holds is
+  **exchange amplitudes ≤ 0 in a label-blind gauge**. "A microscopic sign problem is needed" does not follow, and
+  "odd number of fermions / non-stoquastic in every on-site basis" is not the right criterion (n = 2 Heisenberg is
+  Marshall-stoquastic and antiferromagnetic).
+* **OB1: add an evasion.** Like labels that cannot share a site (Hubbard-type exclusion) order antiferromagnetically
+  with no sign problem: the d = 4 Hubbard bond gives E(2,2) = −4.528 < E(4,0) = −3.049. Its cost at growing n is
+  objects of size about log₄ n. Do not cite Hubbard under evasion 1.
+* **O2a(ii) [unproved]:** "label data no off-diagonal term touches is frozen" has a false proof step (a caterpillar
+  word moves by touching only its end sites). The frozen-order conclusion appears to hold but is not proved.
+* **OB2 [broken]: evasion 4's "spin-S SU(2) chains have c ≤ 3S/(S+1)".** The SU(2S+1) Sutherland chain is
+  SU(2)-invariant with c = 2S. Symmetry alone does not bound c; the bound comes from the contact degree
+  (composites C2).
+* **OB3:** the contact polynomial has degree ≤ 2s₀·k (≤ 3k at d = 4), not k.
+
 ## Summary
 
 The obstruction is a sign statement plus a visibility statement. Labels that the leading dynamics cannot tell apart

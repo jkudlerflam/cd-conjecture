@@ -1,6 +1,6 @@
 # labels_r3/domain_types: domain-wall (kink) type labels at d = 4
 
-Status: FINAL (2026-12-11). Claude Opus 5.5 for Sal Pace, 2026-12-11. Nothing here has
+Status: FINAL (adversary DW3, DW4 corrections noted by the team lead: ±H ring spectra differ by a boundary π flux unless every flavour count has the parity of L, e.g. (3,2,1) at L = 6; reported c values unaffected) (2026-12-11). Claude Opus 5.5 for Sal Pace, 2026-12-11. Nothing here has
 had human review. Tags: [proved] = argument given here; [numerical] = finite check, script named; [heuristic] = not
 controlled; [read] = cited.
 
@@ -144,7 +144,7 @@ protected, so this is a control only.
 A wall of width w carries at most 4^w internal states, and at fixed order k only R − 1 ≤ 3k sites at a contact are
 visible (obstruction O2). Protected internal multiplets need Sym(h): finitely many components (A1) and a G₀ of rank
 ≤ 3; G₀-multiplets of growing dimension give G₀-symmetric label chains, whose c is not SU(n)-like generically
-(spin-S chains: c ≤ 3S/(S+1) < 3 at the Takhtajan–Babujian point, else 0 or 1). Not pursued further.
+(*correction, adversary DW4: SU(2) symmetry does not bound c by 3S/(S+1); the SU(2S+1) Sutherland chain is SU(2)-invariant with c = 2S, see composites C2′*). Not pursued further.
 
 ## D. Requirements per construction
 

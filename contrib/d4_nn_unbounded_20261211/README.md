@@ -52,6 +52,13 @@ not grow with m. NN interleg terms reach only like pairs and residues differing 
 two adjacent residues only. The residue ladder is exactly a range-3 period-2 qubit chain; the one-site-invariant
 range-3 version loses its labels at the hop order. Lead 1 below is therefore closed in this class.
 
+## Round 3 (labels that are not positions mod m): negative, obstruction sharpened
+
+[labels_r3/](labels_r3/README.md): domain-wall types, spin-S composites, Pauli-channel passing and spin-blind
+constituents all stop at c ≤ 3 at d = 4. A lattice Eisenberg–Lieb theorem (label-blind dynamics with exchange
+amplitudes ≤ 0 in a label-blind gauge give ferromagnetic or frozen labels) and an end-contact bound (n labels force
+objects of size and perturbative order growing like log n, so label velocities fall as a power of n) explain why.
+
 ## Open leads (most promising first)
 
 1. Ladders whose leg parents have **mixed-label zero-energy words** (requirement 2′), e.g. parents that are not

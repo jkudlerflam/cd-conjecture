@@ -5003,3 +5003,15 @@ exactly a range-3 period-2 qubit chain; in the one-site-invariant range-3 class 
 destroyed at the hop order. A uniform SU(m)-type label chain gives c_label = m − 1 in its mixed window, but no NN ladder
 realizes it.
 
+### 9.245 d = 4 labels that are not positions mod m: no family, a lattice Eisenberg–Lieb obstruction (Claude Opus 5.5 for Sal Pace, 2026-12-11; `contrib/d4_nn_unbounded_20261211/labels_r3/`)
+
+[proved] Label-blind dynamics with exchange amplitudes ≤ 0 in a label-blind gauge give a ferromagnetic (or frozen)
+label sector, also non-perturbatively for bonds stoquastic in a basis containing the label configurations. [proved]
+In a range-R effective model the like-minus-unlike contact energy depends only on object end states, so n labels with
+pairwise-distinct contacts need order growing like log n. [proved] Spin-S composites at d = 4 get the SU(2S+1) swap
+only at order ≥ (n−1)/3. [proved + numerical] Abelian domain-wall types satisfy exchange and like/unlike balance
+exactly, but cap at q = 4, c = 3 at d = 4; on-site symmetry groups of d = 4 bonds have boundedly many components.
+Adversarial corrections: the first-draft cycle sign test is broken (SU(n) Heisenberg, SU(3) t-J pass it yet order
+antiferromagnetically); SU(2) symmetry does not bound c by 3S/(S+1) (SU(2S+1) Sutherland has c = 2S); Hubbard-type
+exclusion is an additional evasion.
+

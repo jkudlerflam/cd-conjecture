@@ -1,0 +1,25 @@
+Traceback (most recent call last):
+  File "/home/user/cd-conjecture/contrib/d4_nn_unbounded_20261211/ladders_r2/effective/lc_hessian.py", line 13, in <module>
+    E0 = run(m, N, chi, A, G, c0, sweeps=20)[0]
+         ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/cd-conjecture/contrib/d4_nn_unbounded_20261211/ladders_r2/effective/lc_dmrg.py", line 68, in run
+    info = dmrg.run(psi, M, pars)
+  File "/usr/local/lib/python3.13/site-packages/tenpy/algorithms/dmrg.py", line 103, in run
+    E, _ = engine.run()
+           ~~~~~~~~~~^^
+  File "/usr/local/lib/python3.13/site-packages/tenpy/algorithms/dmrg.py", line 453, in run
+    return super().run()
+           ~~~~~~~~~~~^^
+  File "/usr/local/lib/python3.13/site-packages/tenpy/algorithms/mps_common.py", line 810, in run
+    consistency_check(
+    ~~~~~~~~~~~~~~~~~^
+        np.max(self.trunc_err_list),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+        'Maximum truncation error (``max_trunc_err``) exceeded.',
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/local/lib/python3.13/site-packages/tenpy/tools/misc.py", line 1045, in consistency_check
+    raise TenpyInconsistencyError(msg)
+tenpy.tools.misc.TenpyInconsistencyError: Maximum truncation error (``max_trunc_err``) exceeded.
