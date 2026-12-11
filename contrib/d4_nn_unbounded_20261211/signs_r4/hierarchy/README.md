@@ -206,7 +206,8 @@ non-on-site or emergent symmetry. That is the open point.
 c is an infrared property. Small velocities change neither the fixed point nor the ground-state entanglement (§1, §2).
 They do change which finite-size estimators work: Casimir/energy estimators read Σ c_a v_a and are blind to slow
 sectors; entanglement is velocity-free. In entanglement there is no crossover length ξ ~ v_fast/v_slow; c = n is
-visible from a few interparticle spacings at every J/t > 0, including J → 0⁺. The real obstruction is different: any
+visible from a few interparticle spacings for 0 < J/t ≪ 1, including J → 0⁺ (not at every J/t: spin-gapped and
+phase-separated regions exist at J ~ t, audit items 76). The real obstruction is different: any
 coupling λ acting on slow modes that is not suppressed like v_slow. Dimensionless strengths λ/v_slow then grow along
 the family, and relevant terms lock on length ~ (v_slow/λ)^{1/(2−Δ)}, which shrinks as v_slow → 0. Marginal terms
 flow to strong coupling after ~ exp(O(v_slow/λ)). Slow–fast quadratic couplings g must satisfy g² < v_fast·v_slow

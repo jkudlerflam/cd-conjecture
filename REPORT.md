@@ -5022,7 +5022,7 @@ exclusion is an additional evasion.
 
 No d = 4 NN family. [proved] Window lemma: an effective term on a window has operator Schmidt rank across two objects
 ≤ 16^(overlap), so a full SU(n) label swap needs order ≳ (2 log₄ n − 1)/3 whatever its sign; this bounds the swap,
-not c. [proved + numerical] In the SU(n) t-J chain at fixed n and incommensurate filling, c = n for 0 < J ≪ t [recalled + heuristic; corrected per audit sweep 10: the SU(2) t-J chain has a spin-gap region at low density near J/t ≈ 2–3 and phase separation for J/t ≳ 3.2]; as J → 0⁺ the open ground state
+not c. In the SU(n) t-J chain at fixed n and incommensurate filling, c = n for 0 < J ≪ t [recalled + heuristic; corrected per audit sweep 10: the SU(2) t-J chain has a spin-gap region at low density near J/t ≈ 2–3 and phase separation for J/t ≳ 3.2]; [proved + numerical] as J → 0⁺ the open ground state
 factorises exactly and entanglement shows c = n with no crossover length, so a slow label velocity is an estimation
 problem, not an obstruction. c is removed only by slow-sector couplings that do not scale with the label velocity.
 O1's hypothesis corrected (audit item 70): all off-diagonal moves ≤ 0 in a label-blind gauge. Open: resonant real
@@ -5036,4 +5036,13 @@ caps-and-messengers bond conserves an unbounded label exactly but freezes label 
 c ≤ r_×/2 (connected operator Schmidt rank), but in general rank does not bound c: every NN bond on C^m is λ² times
 the exact second-order effective bond of a chain with r_× = 1 (literal chains need ~m⁴ tunings), and Blume–Capel
 tricritical has r_× = 1, c = 7/10. Uncovered: extended objects with O(t) overlap cost and fermionic passing sign.
+
+### 9.248 d = 4: extended objects with O(t) overlap cost (Claude Opus 5.5 for Sal Pace, 2026-12-11; `contrib/d4_nn_unbounded_20261211/overlap_r6/`)
+
+No d = 4 NN family. [proved] In the O(t)-overlap regime label protection is exact Krylov structure of the literal bond,
+fixed by which two-site configurations it connects. [numerical, exhaustive in class] Among 1.9×10⁷ move structures, no
+4-label set is confirmed protected and passing: 27 of 30 length-4 sets that survive three objects merge at 4–5 objects,
+3 remain open (corrected per audit item 88). [numerical] Label-blind soft-rod SU(n) fermions form gapless mixed label
+liquids; exchange ∝ t·e^(−2κs) under the overlap barrier. [numerical] With conserved labels, all n species stay
+occupied only if self-energies agree to ≈ (label energy scale)/n², which a fixed NN bond does not provide for word labels.
 

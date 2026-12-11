@@ -20,7 +20,7 @@ blocked single-leg qubit chains, and fails on a new one: like labels attract and
 | 5 | **Wall/marker port fails.** Growth proofs count crossings through the signature of T+Tᵀ; a mirror-reflected two-carrier readout forces at most one pair at every n (involution lemma). Alignment needs a traversal letter that crosses both data values without reading, which d=4 cannot supply in the letter-role class (all 60 composites of ≤4 carrier letters checked). In this class the port needs about 7 letters, which the d=7 trimer already uses. | involution lemma and Lemma 2 proved; "7 letters" numerical + heuristic (downgraded by adversary) | [constructions_walls/](constructions_walls/README.md) |
 | 6 | **Two-leg residue ladder.** One period-4 rank-one qubit parent per leg plus a rung hop at order r⁶: the leading model is exact to O(r⁷) (all 169 levels, 8 rungs), and particles of different residue **pass each other at the same order as the hop**, so label exchange (requirement 2 of [NN.md](../qubit_fixed_range_compiler_20261210/NN.md)) is met. But mixed-residue sectors lie well above single-residue ones (L=32, N=4: −6.79 vs −11.06), robust to repulsion, Jordan–Wigner signs and inter-leg contacts: **the labels demix**. A qubit rank-one parent with definite parity has period ≤ 2, so the fermionic fix is not local. | exactness proved; demixing numerical, reproduced by adversary; reason heuristic | [constructions_quantum/](constructions_quantum/README.md) |
 | 7 | Temperley–Lieb points (O(4) pair flip, Sp(4) singlet) have (2+√3)^L ground degeneracy, but any bond in the algebra of 1 and e conserves a reduced word over a fixed 4-letter alphabet in fixed order: no growing protected alphabet. First-order dynamics on this space not computed. | numerical / proved (standard) | constructions_quantum |
-| 8 | **c > 3 at d = 4** only as a corollary: two decoupled copies of the project's d=2 phase-1.53 bond give c = 4 given the d=2 claim (physics level, not exact; a fine-tuned point because inter-copy pair tunnelling is relevant, audit item 40). A single fixed c, not a family, and not independent d=4 evidence. | exact, conditional on REPORT §9.224 | [numerics/](numerics/README.md) |
+| 8 | **c > 3 at d = 4** only as a corollary: two decoupled copies of the project's d=2 phase-1.53 bond give c = 4 given the d=2 claim (physics level, not exact; a fine-tuned point because inter-copy pair tunnelling is relevant, audit item 40). A single fixed c, not a family, and not independent d=4 evidence. | physics level, conditional on REPORT §9.224; fine-tuned point | [numerics/](numerics/README.md) |
 
 **New requirement (2′).** A label mechanism needs like labels not to be energetically preferred. Labels inherited
 from frustration-free parents fail this structurally, because each parent's ground space contains only single-label
@@ -55,8 +55,8 @@ range-3 version loses its labels at the hop order. Lead 1 below is therefore clo
 ## Round 3 (labels that are not positions mod m): negative, obstruction sharpened
 
 [labels_r3/](labels_r3/README.md): domain-wall types, spin-S composites, Pauli-channel passing and spin-blind
-constituents all stop at c ≤ 3 at d = 4. A lattice Eisenberg–Lieb theorem (label-blind dynamics with exchange
-moves ≤ 0 in a label-blind gauge, i.e. a stoquastic polarised problem, give ferromagnetic or frozen labels) and an end-contact bound (n labels force
+constituents all stop at c ≤ 3 at d = 4. A lattice Eisenberg–Lieb theorem (label-blind dynamics with all
+off-diagonal moves ≤ 0 in a label-blind gauge, i.e. a stoquastic polarised problem, give ferromagnetic or frozen labels) and an end-contact bound (n labels force
 objects of size and perturbative order growing like log n, so label velocities fall as a power of n) explain why.
 
 ## Round 4 (breaking the sign hypothesis): negative; slow labels are not the obstruction
@@ -73,6 +73,13 @@ labels (trace-monoid theorem); conserved word labels exist but freeze in order. 
 NN bond is the second-order effective bond of a rank-one chain (proved for effective models; tuned for literal ones),
 and the Blume–Capel tricritical point has r_× = 1, c = 7/10. Uncovered regime: extended objects with O(t) overlap
 cost and a fermionic passing sign.
+
+## Round 6 (extended objects with O(t) overlaps): negative within searched classes
+
+[overlap_r6/](overlap_r6/README.md): in the O(t)-overlap regime label protection is exact Krylov structure of the
+literal bond. An exhaustive search over 1.9×10⁷ move structures found no confirmed set of 4 protected passing labels
+(3 length-4 sets remain open). Species self-energy selection (PR8) keeps only O(1) labels occupied unless word energies
+agree to (label energy scale)/n².
 
 ## Open leads (most promising first)
 

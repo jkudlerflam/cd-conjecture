@@ -1,6 +1,14 @@
 # overlap_r6/construction: d = 4 NN bonds with O(t) overlaps — label protection by the literal bond
 
 **Status: FINAL** (2026-12-11, 13:10 UTC; resumed 11:55 UTC after a session restart). Claude Opus 5.5 for Sal Pace.
+
+**Correction (team lead, from adversary CS5 and audit sweep 12, item 88).** The table's "0 survive ≥ 3 objects" for
+A≤8, ℓ ≤ 4 is false as stated. `verify_hits_uf.py` stopped at the first failure, and 23 hits failed only on odd rings,
+which merge sublattice partners (the merge excused for the staggered example). Enumerating all 11,130 pair-level 4-sets
+in the 54 structures gives **30 atomic 4-sets that survive every ≤ 3-object test at L = 12 (OBC and PBC)**. All have
+period-2 abelian rank 2. For 27 of them the rank relation gives an actual merge at 4–5 objects (L = 16, OBC). Three are
+**open** (smallest relation needs L = 20): {0122,0133,1222,1333}, {0113,0231,0323,1131}, {0123,0132,1232,1323}. Even
+a surviving 4-set is a finite member, not a growing family. The mobility and passing filters use only L = 6 and 9.
 Nothing here has had human review. Adversary objections up to CS4/PR10 (13:00 UTC) are answered in §8. Tags: [proved] = argument given here; [numerical] = finite exact computation, script named;
 [heuristic] = not controlled.
 

@@ -137,7 +137,7 @@ E(content) + ε·content. Δε_c = largest spread for which every species is pre
 * **Rods** [heuristic, combining the above]: J_s = ρ(1 − sin 2πρ/(2πρ))·J_label with J_label ≈ J_equiv (§1b), so
   Δε_c(n, s, ρ) ≈ (16/n²)·ρ(1 − sin 2πρ/2πρ)·J_label ≈ (16/n²)·0.69·(1–3.4)·tδ(s,U)/2 at ρ = 0.6, ∝ e^{−2κs}/n²
   under the barrier, and ≈ 2.25(πρ)²t/n² over it. Last column of the §1b table: n = 2 value 2.78·J_equiv
-  (e.g. s = 3, U = 4: 0.022 t; s = 2, U = 16: 0.006 t). Overall Δε_c ≤ 2.25 π² ρ² t/n² ≤ 22 t/n² in every regime.
+  (e.g. s = 3, U = 4: 0.022 t; s = 2, U = 16: 0.006 t). Overall Δε_c ≤ 2.25 π² ρ² t/n² ≤ 22 t/n² in every regime [heuristic; audit item 89].
 * The attack's "mixing gain ~ ρ³/n² per length" is confirmed in form: tolerance per particle ~ (energy scale of label
   motion)/n², energy per length ~ ρ × that.
 

@@ -36,7 +36,7 @@ argument. It is the c-boundedness question again, posed for the effective label 
 | 1 | OSR bookkeeping (r_full, r_×, r_min) for 14 standard chains; c ≤ r_×/2 in all of them, with equality for free fermions and Hubbard metals | [numerical] OSR + [recalled] c | §1, `osr.py` |
 | 2 | Quadratic Majorana chains: r_× = rank M and c = N_cross/4 ≤ rank M/2 = r_×/2, sharp for every r_× | [proved] + [numerical] check | §2, `ff_osr.py` |
 | 3 | Rank-one second-order universality: any NN bond on C^m is λ² × the second-order effective bond of a chain with r_× = 1 | [proved] + [numerical] exact 2- and 3-site H_eff for m = 2, 3 | §3.1, `rank1_universal.py` |
-| 4 | Hence c ≤ f(r) fails for every f at r_× = 1 for **tuned** literal chains (codimension ~(m² − 1)² + m² − 1, matched by the free parameters) | [heuristic, tuned] | §3.2 |
+| 4 | Hence c ≤ f(r) fails for every f at r_× = 1 for **tuned** literal chains (codimension ~(m² − 1)² + m² − 1, matched by the free parameters) | [heuristic, tuned]; audit sweep 10: the count omits the translation-invariant dimension-1 operators J_L^a − J_R^a (uniform field, DM/spin-current terms) generated at O(λ²), so it may be short by m² − 1 | §3.2 |
 | 4′ | An r_× = 1 bond has no global symmetry beyond local ones and one Z₂ (adversary CB3) | [proved] | §3.2 |
 | 5 | Literal ring ED of the m = 2 rank-one chain reproduces λ² × Heisenberg, deviations ∝ ε² (L = 5, 6); the untuned chain is XYZ + DM + chirality at O(ε²) | [numerical] | §3.3, `ed_rank1.py`, `tune_rank1.py` |
 | 6 | Any f with c ≤ f(r) for all chains would bound c at every fixed d (r_× ≤ d² − 1) | [proved, trivial] | §3.4 (= adversary PC1) |
