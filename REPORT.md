@@ -5025,3 +5025,12 @@ problem, not an obstruction. c is removed only by slow-sector couplings that do 
 O1's hypothesis corrected (audit item 70): all off-diagonal moves ≤ 0 in a label-blind gauge. Open: resonant real
 passing of extended objects; IR of the fragmented strong-contact label chain.
 
+### 9.247 d = 4: resonant passing, and operator rank versus c (Claude Opus 5.5 for Sal Pace, 2026-12-11; `contrib/d4_nn_unbounded_20261211/resonant_r5/`)
+
+No d = 4 NN family. [proved] Caterpillar motion with conserved letters (any signs) has a trace-monoid conserved
+structure: at most 3 labels can pass and stay protected; word labels freeze or leak. [proved + numerical] A
+caps-and-messengers bond conserves an unbounded label exactly but freezes label order. [proved] Free fermions obey
+c ≤ r_×/2 (connected operator Schmidt rank), but in general rank does not bound c: every NN bond on C^m is λ² times
+the exact second-order effective bond of a chain with r_× = 1 (literal chains need ~m⁴ tunings), and Blume–Capel
+tricritical has r_× = 1, c = 7/10. Uncovered: extended objects with O(t) overlap cost and fermionic passing sign.
+

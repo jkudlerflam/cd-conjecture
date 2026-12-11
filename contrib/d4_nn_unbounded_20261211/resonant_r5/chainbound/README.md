@@ -57,7 +57,7 @@ in ATTACK.md PC1 (R(h) is d² × d²).
 | XX | 2 | 2 | 2 | 2 | 1 |
 | Heisenberg S = ½ | 2 | 3 | 3 | 3 | 1 |
 | critical TFIM (XX + Z⊗1) | 2 | 2 | 1 | 2 | ½ |
-| Σ X_j Z_{j+1} (Majorana chain with one bond per site) | 2 | 1 | 1 | 1 | ½ |
+| Σ X_j Z_{j+1} (Majorana chain with one bond per site) | 2 | 1 | 1 | 1 | ½ — **corrected (adversary CB5, audit item 77): a degenerate point, not a CFT (2^{L/2}-fold degenerate open ground state); the transverse-field Ising chain already gives r_× = 1, c = ½** |
 | m decoupled XX, m = 2, 3 | 2^m | 2m | 2m | 2m | m |
 | SU(n) swap, n = 3, 4, 5 | n | n² | n² − 1 | n² − 1 | n − 1 |
 | Z₆ clock, (S⊗S† + h.c.) + g(Z + Z†) | 6 | 3 | 2 | 3 | 1 (BKT phase) |

@@ -66,6 +66,14 @@ lemma (operator Schmidt rank) forces the full SU(n) swap to order ≳ log n. Sep
 labels keep c = n at fixed n; only energy-based estimators fail. What removes c is a slow-sector coupling that does
 not scale with the label velocity, which is the test the d = 7/8 families need.
 
+## Round 5 (resonant passing; does operator rank bound c?): negative
+
+[resonant_r5/](resonant_r5/README.md): caterpillar motion with conserved letters gives at most 3 passing protected
+labels (trace-monoid theorem); conserved word labels exist but freeze in order. Operator rank does not bound c: every
+NN bond is the second-order effective bond of a rank-one chain (proved for effective models; tuned for literal ones),
+and the Blume–Capel tricritical point has r_× = 1, c = 7/10. Uncovered regime: extended objects with O(t) overlap
+cost and a fermionic passing sign.
+
 ## Open leads (most promising first)
 
 1. Ladders whose leg parents have **mixed-label zero-energy words** (requirement 2′), e.g. parents that are not
