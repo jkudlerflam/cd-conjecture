@@ -1,6 +1,6 @@
 # q = 3 (m = 3, range 8), equal contacts (s=1), Js = J, ν = 1/6: ring energetics and stiffness
 
-Status: done (time-boxed, ~1h45). Claude Opus 5.5 (numerics agent), 2026-12-11. Not adversarially reviewed.
+Status: done (time-boxed, ~1h50). Claude Opus 5.5 (numerics agent), 2026-12-11. Not adversarially reviewed.
 Tags: [numerical] = computed here; [heuristic] = interpretation. Energies are in units of t (t = 128/3) and include 2tN.
 Model: allmix/amodel.py, q=3, dV = (−2t, −2t, −8) on gaps (5, 7, 8), so V3 = V5 = V7 = −2t and V8 = 0; XL and XS
 both at J. This is the realisable range-8 branch (README item 14).
@@ -30,7 +30,7 @@ both at J. This is the realisable range-8 branch (README item 14).
 * Sizes, all exact ED:
   * ν = 1/6: L = 36, 42, 48, 54, 60 (N = 6–10, all partitions, J = 0.25, 0.5, 1.0).
   * N ± 1 and N ± 2 at fixed L: L = 36 (N = 4–8), 48 (6–10), 60 (8–12), plus 42 and 54 (N ± 1).
-  * **L = 72 (N = 12): only 633 at J = 0.5 (dim 8 685 366), and 444 if listed below.** Periodic DMRG at L = 72/90 was
+  * **L = 72 (N = 12): only 633 and 444 at J = 0.5 (dims 8.7M, 11.2M).** Periodic DMRG at L = 72/90 was
     not run. ED at L = 72 costs about 5 min of build plus 3–10 min of Lanczos per composition, and the budget ran out.
 
 ## 1. Which composition wins (rings) [numerical]
@@ -144,15 +144,20 @@ systematically lower.
 
 ## 6. L = 72 (N = 12), J = 0.5 [numerical, partial]
 * 633: E = −4.388229 (k=0 gap to the next level 0.1895), dim 8 685 366.
-* 444: see the addendum below if present. Otherwise not reached in the budget. The other partitions and J = 1 were not
-  run.
+* 444: E = −4.324664 (k=0 gap 0.2280), dim 11 237 427. **E(444) − E(633) = +0.0636** (×L = 4.6).
+* The (N/2, N/4, N/4)-type content stays below balanced at N = 12. The even-N series E(bal) − E(maj-type) at J = 0.5 is
+  0.072 (321 vs 222), 0.062 (422 vs 332), 0.053 (532 vs 433) and **0.064** (633 vs 444) for L = 36, 48, 60, 72.
+  * It is flat at ≈ 0.06t: not shrinking towards 0 and not growing ∝ L. [heuristic] That fits an O(1) (domain-wall-like)
+    cost of the balanced content relative to a weakly polarised bulk better than a flow to a balanced minimum. Four
+    sizes with a changing integer structure cannot exclude a slow (1/L or log) approach.
+* Not run at L = 72: the other partitions, J = 1 and the twists.
 
 ## Self-adversarial checks
 | conclusion | strongest alternative | test | outcome |
 |---|---|---|---|
 | Winner unbalanced (≈ N/2 majority) at J ≤ 0.5 | open-chain boundary artefact (previous pass) | rings, all partitions, S3 exact | survives on rings, at L = 36–60 |
 | … | level crossing with a permutation, or a different momentum | S3 exact on rings; stoquastic ⇒ k=0 | no permutation or momentum ambiguity |
-| … | finite-size composition effect of short label walks (would flow to balanced) | height range, E(bal)−E(win) vs L | range grows like √N (not locked); E(bal)−E(win) falls at J=0.5 (0.072 → 0.053), flat at 0.25: **this alternative is not excluded and is favoured by the walk data** |
+| … | finite-size composition effect of short label walks (would flow to balanced) | height range, E(bal)−E(win) vs L | range grows like √N (not locked). E(bal)−E(maj-type) at J=0.5 is 0.072/0.062/0.053/0.064 for L = 36/48/60/72: flat, not flowing to 0 by N = 12. **Not excluded, but not supported by L = 72 either** |
 | "Label sector gapless" (Δ·L ≈ const, L·C ≈ const) | gap/stiffness length > 60 sites | J = 1 pairing control | **the control is also flat or slowly decaying**, so the test has no resolving power at N ≤ 10 |
 | No phase separation | concave E(N) at odd N | even-N differences | even-N curvature positive; odd-N concavity is the odd-N frustration |
 | allmix "135 wins at L=54" | missing composition | full partition scan | 225 wins; allmix omitted it |
@@ -176,7 +181,8 @@ systematically lower.
   * label stiffness O(1/L) with no sign of exponential decay;
   * a label walk that is not confined.
   The finite-size data are compatible with (i) a gapless label liquid whose balanced minimum appears only beyond
-  N ~ 10–20, or (ii) a weakly polarised liquid. They do not support a gapped label state with ξ ≲ 30 sites. **Phase
+  N ~ 12, or (ii) a weakly polarised liquid with gapless label fluctuations. The flat ≈ 0.06t balanced penalty out to
+  L = 72 mildly favours (ii). They do not support a gapped label state with ξ ≲ 30 sites. **Phase
   undecided; no c assigned.**
 
 ## Caveats
