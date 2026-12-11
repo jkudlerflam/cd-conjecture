@@ -160,6 +160,10 @@ the sign mechanism fixes.
   terms is not excluded.
 * Lemma B's disconnected case and the "pairwise letter passing" step in §B are heuristic.
 * Gapless starting points (power-law contacts) are outside lemma A's finite-window setting.
+* Lemma A bounds the connected OSR of the effective label bond at fixed order by r(R) ≤ (R − 1)·16^{R/2}. It does not
+  by itself bound c of a label chain with bounded-OSR bonds: m decoupled XX chains on n = 2^m labels have OSR 2m + 1
+  and c = m. What A rules out at fixed order is the SU(n) swap (and anything needing OSR > r(R)); whether c ≤ O(r)
+  for every bounded-OSR label chain is open [heuristic: yes].
 
 ## Files
 
