@@ -2,6 +2,7 @@
 import sys, os, time, json
 import numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__))
+OUT = os.environ.get('LFD_OUT', os.path.join(HERE, 'data'))  # scratch output dir (copied to data/ before sync)
 LAD = os.path.abspath(os.path.join(HERE, '../../../d4_nn_unbounded_20261211/ladders_r2/effective'))
 sys.path.insert(0, LAD)
 from lad import Model, params, cyc_reps  # noqa

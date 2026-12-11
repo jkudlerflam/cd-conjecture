@@ -1,5 +1,5 @@
 """Ring entanglement of the k=0 ground state of one residue-content sector (lad.py basis expanded to real space).
-usage: python3 ent.py POINT L CONT [kidx=0]
+usage: python3 ent.py POINT L CONT [sparse]   (sparse: only l = 3,6,..,L/2)
 Block = rungs [0, l), l = 1..L/2.  Reduced density matrix is block diagonal in the block's (leg-resolved) particle
 content; each block handled densely.  Writes data/ent_POINT_L_CONT.json."""
 import sys
@@ -34,10 +34,10 @@ def entropies(A, B, P, L, m, ls):
     for l in ls:
         mask = (1 << l) - 1
         ka = (A & mask) * (1 << l) + (B & mask)        # block key (< 2^(2l))
-        kr = (A >> l) * (1 << (L - l)) + (B >> l)       # rest key; L-l <= 31 for L <= 62? use unique
         # block content code: residues of block particles, separated by leg (both conserved overall only jointly)
         ur, ir = np.unique(ka, return_inverse=True)
-        uc, ic = np.unique(kr, return_inverse=True)
+        uc, ic = np.unique(np.stack([A >> l, B >> l], axis=1), axis=0, return_inverse=True)  # rest key, no overflow
+        ic = ic.ravel()
         Psi = sparse.csr_matrix((P, (ir, ic)), shape=(len(ur), len(uc)))
         # sector label of each block row: residue content (legs merged) of the block
         lab = np.zeros(len(ur), np.int64)
@@ -74,6 +74,7 @@ if __name__ == '__main__':
     v = np.real(v)
     A, B, P = expand(RA, RB, per, v, L, M.m)
     print('E0/t', e0 / t, 'dim real space', len(A), 'norm', np.sum(P * P), flush=True)
-    res = entropies(A, B, P, L, M.m, range(1, L // 2 + 1))
+    ls = range(1, L // 2 + 1) if len(sys.argv) < 5 else sorted(set(range(3, L // 2 + 1, 3)) | {L // 2})
+    res = entropies(A, B, P, L, M.m, ls)
     json.dump(dict(point=name, L=L, cont=sys.argv[3], E0=e0 / t, S=res),
-              open(os.path.join(HERE, 'data', 'ent_%s_L%d_%s.json' % (name, L, sys.argv[3])), 'w'))
+              open(os.path.join(OUT, 'ent_%s_L%d_%s.json' % (name, L, sys.argv[3])), 'w'))

@@ -9,7 +9,7 @@ ks = [int(x) for x in sys.argv[5].split(',')] if ',' in sys.argv[5] else list(ra
 maxdim = int(sys.argv[7]) if len(sys.argv) > 7 else 3_000_000
 M, t = model(name, L)
 conts = cyc_reps(N, M.m) if cs == 'all' else [tuple(int(ch) for ch in w) for w in cs.split(',')]
-out = open(os.path.join(HERE, 'data', 'spec_%s.jsonl' % name), 'a')
+out = open(os.path.join(OUT, 'spec_%s.jsonl' % name), 'a')
 for c in conts:
     for k in ks:
         t0 = time.time()

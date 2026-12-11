@@ -1,5 +1,5 @@
 """Luttinger zero-mode estimates of velocities in a content sector (k = 0 ground energies only).
-usage: python3 lutt.py POINT L CONT PAIRS [phi=0.25]
+usage: python3 lutt.py POINT L CONT PAIRS [phi=0.25] [nocharge]
   CONT  e.g. 033 (reference content);  PAIRS e.g. 12 or 01,02 : residue pairs (a,b) for label modes.
 For each pair: Delta_s = E(n_a+1,n_b-1)+E(n_a-1,n_b+1)-2E,  C_s = d2E/dphi2 with species twist (+phi on a, -phi on b).
 Charge (occupied residues R): Delta_c = E(n_R+1)+E(n_R-1)-2E, C_c with +phi on all of R.
@@ -31,12 +31,13 @@ def est(name_, plus, minus, phvec, q):
     return dict(mode=name_, Delta=D, C=C, v=v, K=K)
 res = []
 e = np.zeros(m); e[R] = 1
-res.append(est('charge', c0 + e.astype(int), c0 - e.astype(int), np.where(e > 0, phi, 0.0), len(R)))
+if 'nocharge' not in sys.argv:
+    res.append(est('charge', c0 + e.astype(int), c0 - e.astype(int), np.where(e > 0, phi, 0.0), len(R)))
 for p in pairs:
     a, b = int(p[0]), int(p[1])
     d = np.zeros(m, int); d[a] = 1; d[b] = -1
     ph = np.zeros(m); ph[a] = phi; ph[b] = -phi
     res.append(est('label%d%d' % (a, b), c0 + d, c0 - d, ph, 2))
 for r in res: print(r, flush=True)
-with open(os.path.join(HERE, 'data', 'lutt_%s.jsonl' % name), 'a') as f:
+with open(os.path.join(OUT, 'lutt_%s.jsonl' % name), 'a') as f:
     f.write(json.dumps(dict(point=name, L=L, cont=cs, phi=phi, E0=E(c0), modes=res)) + '\n')
