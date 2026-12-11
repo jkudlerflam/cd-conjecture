@@ -297,7 +297,7 @@ def c_open_battery(S, L):
 
 
 # ----------------------------------------------------------------------------------------------- DMRG ladder
-def dmrg_ladder(P, L, lams, chis, out, hf_mode="sub", max_sweeps=30, tag=None, budget_h=None):
+def dmrg_ladder(P, L, lams, chis, out, hf_mode="sub", max_sweeps=30, tag=None, budget_h=None, ckpt=None):
     from tenpy.networks.mps import MPS
     from tenpy.algorithms import dmrg
     import logging
@@ -311,8 +311,35 @@ def dmrg_ladder(P, L, lams, chis, out, hf_mode="sub", max_sweeps=30, tag=None, b
     # chi is the outer loop: every lam is done at the smallest chi first, so a time-out still leaves a full lam
     # ladder at the largest completed chi.  Each lam keeps its own MPS (warm start in chi, cold start in lam).
     models, states, oneloops, ts = {}, {}, {}, {}
+    # checkpoint/resume: after every stage the MPS of every lam, the finished (lam, chi) stages and their records
+    # are pickled to ckpt (outside results/).  A resubmitted job replays finished records and warm-starts the rest.
+    done, recs = set(), []
+    if ckpt:
+        import pickle
+        ckpt = os.path.expanduser(ckpt)
+        os.makedirs(os.path.dirname(ckpt) or ".", exist_ok=True)
+        if os.path.exists(ckpt):
+            with open(ckpt, "rb") as fh:
+                ck = pickle.load(fh)
+            states_ck, done, recs = ck["states"], set(map(tuple, ck["done"])), ck["recs"]
+            with open(out, "a") as fh:
+                for r in recs:
+                    fh.write(json.dumps(r) + "\n")
+            print(json.dumps(dict(resumed=sorted(done), from_ckpt=ckpt)), flush=True)
+        else:
+            states_ck = {}
+    else:
+        states_ck = {}
     for ichi, chi in enumerate(chis):
         for lam in lams:
+            if (lam, chi) in done:
+                if lam not in models:  # rebuild deterministic pieces; keep the checkpointed MPS
+                    t, one, two = scaled_terms(P, lam, hf_mode)
+                    ts[lam] = t
+                    models[lam] = tenpy_model(F, L, one, two)
+                    oneloops[lam] = next((r.get("oneloop", {}) for r in recs if r.get("lam") == lam), {})
+                    states[lam] = states_ck[lam]
+                continue
             if budget_h and (time.time() - start) / 3600 > budget_h:
                 print(json.dumps(dict(skipped_lam=lam, chi=chi, reason="budget")), flush=True)
                 continue
@@ -333,8 +360,12 @@ def dmrg_ladder(P, L, lams, chis, out, hf_mode="sub", max_sweeps=30, tag=None, b
                     assert len(occ) == Nl[l]
                     st.append(occ)
                 prod = ["full" if x in st[l] else "empty" for x in range(L) for l in range(F)]
-                states[lam] = MPS.from_product_state(models[lam].lat.mps_sites(), prod, bc="finite", dtype=complex)
-                first = True
+                if lam in states_ck:
+                    states[lam] = states_ck[lam]
+                    first = False
+                else:
+                    states[lam] = MPS.from_product_state(models[lam].lat.mps_sites(), prod, bc="finite", dtype=complex)
+                    first = True
             else:
                 first = False
             Mod, psi, t = models[lam], states[lam], ts[lam]
@@ -366,6 +397,11 @@ def dmrg_ladder(P, L, lams, chis, out, hf_mode="sub", max_sweeps=30, tag=None, b
             print(json.dumps({k_: v_ for k_, v_ in rec.items() if k_ not in ("S_cells", "dc_windows")}), flush=True)
             with open(out, "a") as fh:
                 fh.write(json.dumps(rec) + "\n")
+            if ckpt:
+                done.add((lam, chi)); recs.append(rec)
+                with open(ckpt + ".tmp", "wb") as fh:
+                    pickle.dump(dict(states=states, done=sorted(done), recs=recs), fh)
+                os.replace(ckpt + ".tmp", ckpt)
 
 
 # ----------------------------------------------------------------------------------------------- smoke checks
@@ -483,6 +519,7 @@ if __name__ == "__main__":
     b.add_argument("--max-sweeps", type=int, default=30)
     b.add_argument("--budget-h", type=float, default=None)
     b.add_argument("--out", required=True)
+    b.add_argument("--ckpt", default=None, help="pickle path for MPS checkpoint/resume (keep outside results/)")
     A = ap.parse_args()
     np.set_printoptions(precision=6)
     if A.cmd == "check":
@@ -495,4 +532,5 @@ if __name__ == "__main__":
             fh.write(json.dumps(meta, default=float) + "\n")
         print(json.dumps(meta, default=float), flush=True)
         dmrg_ladder(P, A.L, [float(x) for x in A.lams.split(",")], [int(x) for x in A.chis.split(",")], A.out,
-                    hf_mode=A.hf, max_sweeps=A.max_sweeps, tag=A.member, budget_h=A.budget_h)
+                    hf_mode=A.hf, max_sweeps=A.max_sweeps, tag=A.member, budget_h=A.budget_h,
+                    ckpt=A.ckpt)

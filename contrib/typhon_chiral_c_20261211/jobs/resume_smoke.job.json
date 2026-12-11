@@ -1,0 +1,22 @@
+{
+  "files": [
+    "contrib/typhon_chiral_c_20261211/chiralc.py",
+    "contrib/d8_fragility_20261211/rg/apply.py",
+    "contrib/d8_fragility_20261211/rg/fragility.py",
+    "contrib/c_numerics_20261211/pipeline/cfit.py",
+    "contrib/d8_chiral_stability_20261211/nscaling/data/fermi_chiral_n2_e4_bpi_3.json",
+    "contrib/d8_chiral_stability_20261211/nscaling/data/model_chiralrail_n2.json",
+    "contrib/typhon_chiral_c_20261211/resume_smoke.sh"
+  ],
+  "command": [
+    "bash",
+    "contrib/typhon_chiral_c_20261211/resume_smoke.sh"
+  ],
+  "seed": null,
+  "resources": {
+    "cpus-per-task": 4,
+    "mem": "4G",
+    "time": "01:00:00",
+    "qos": "short"
+  }
+}
