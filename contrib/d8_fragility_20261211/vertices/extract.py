@@ -35,7 +35,7 @@ def qs(q, digits=25):
     return r
 
 
-def main(name, check=True, prec=None):
+def main(name, check=True, prec=None, sectors=False):
     p = MEMBERS[name]
     t0 = time.time()
     mem = Member(**p, prec=prec)
@@ -43,15 +43,39 @@ def main(name, check=True, prec=None):
         check = False
     n = mem.N
     print(f"{name}: n={n} words/cell={len(mem.lookup)} distinct blocks={len(mem.block)}", flush=True)
-    r = mem.run(check=check, log=lambda s: print(s, flush=True))
-    h4 = r["h4"]
+    if sectors:
+        import mpmath
+        r = {}
+        h4 = None
+    else:
+        r = mem.run(check=check, log=lambda s: print(s, flush=True))
+        h4 = r["h4"]
     if "T" not in r:
         r["T"], r["k0"], r["k2"] = mem.tree_prediction()
     T, k0, k2 = r["T"], r["k0"], r["k2"]
     D = mem.DIM
     m = 2 * n
     ent = {}
-    if prec:
+    if sectors:
+        import mpmath
+        mpmath.mp.dps = int(prec * 0.30103) + 10
+        maxrad = mpmath.mpf(0)
+        for f in sorted((HERE / f"sectors_{name}").glob("N*.json")):
+            dd = json.loads(f.read_text())
+            for key, v in dd["entries"].items():
+                i, j = map(int, key.split(","))
+                ent[i, j] = mpmath.mpf(v)
+            mr = dd["max_radius"]
+            if mr not in ("None", "0"):
+                maxrad = max(maxrad, mpmath.mpf(mr.split("+/-")[0].strip("[] ")) * 2)
+        assert len(list((HERE / f"sectors_{name}").glob("N*.json"))) == m + 1, "missing sectors"
+        big = max(abs(v) for v in ent.values())
+        sym = all(abs(ent.get((i, j), 0) - ent.get((j, i), 0)) <= big * mpmath.mpf(10) ** (-mpmath.mp.dps + 20) + maxrad
+                  for (i, j) in ent)
+        t1 = time.time()
+        co = decompose(ent, m, mpmath.mpf(0), tol=(4 ** n) * (maxrad + big * mpmath.mpf(10) ** (-mpmath.mp.dps + 20)))
+        rad_note = f"arb ball arithmetic at {prec} bits, sector by sector (sector_run.py); max entry radius bound {mpmath.nstr(maxrad, 3)}"
+    elif prec:
         import mpmath
         mpmath.mp.dps = int(prec * 0.30103) + 10
         maxrad = mpmath.mpf(0)
@@ -92,7 +116,7 @@ def main(name, check=True, prec=None):
     else:
         e = fmpq(1, mem.D**(2*(n+2)) * 10**(7*n+6))
         u, chi, note = -e / s, fmpq(0), "check_finite.py: field -e per occupied site, e=D^{-2(n+2)}10^{-(7n+6)} lambda^2g^2; h(k)=e^{ik}T+e^{-ik}T^T+uI, u=-e/|T00|"
-    if prec:
+    if prec or sectors:
         sm = mpmath.mpf(int(s.numerator)) / int(s.denominator)
         co = {k: v / sm for k, v in co.items()}
     else:
@@ -124,6 +148,8 @@ def main(name, check=True, prec=None):
     if D <= 64 and not prec:
         out["H4_over_absT00"] = [[qf(h4[i, j] / s) for j in range(D)] for i in range(D)]
     path = HERE / (f"model_{name}.json" if not prec else f"model_{name}_arb.json")
+    if sectors:
+        path = HERE / f"model_{name}.json"
     path.write_text(json.dumps(out, indent=1) + "\n")
     print(json.dumps({k: v for k, v in out.items() if not k.startswith("H4_n") and k != "H4_over_absT00"}, indent=1))
     big = sorted(mono, key=lambda kv: -abs(qf(kv[1])))[:12]
@@ -134,4 +160,4 @@ def main(name, check=True, prec=None):
 
 if __name__ == "__main__":
     prec = next((int(a.split("=")[1]) for a in sys.argv if a.startswith("--prec=")), None)
-    main(sys.argv[1], check="--nocheck" not in sys.argv, prec=prec)
+    main(sys.argv[1], check="--nocheck" not in sys.argv, prec=prec, sectors="--sectors" in sys.argv)

@@ -1,1 +1,12 @@
-wall_n6: n=6 words/cell=4096 distinct blocks=128
+N=0   g2 vectors: |x|=512 |y|=224 |z|=3584  0.0s
+N=0   g4 vectors: |zz|=224 |R zz|=512  0.1s
+N=0 done 1s, 1 entries
+N=1   g2 vectors: |x|=6144 |y|=2616 |z|=23296  0.9s
+N=1   g4 vectors: |zz|=3008 |R zz|=7168  1.9s
+N=1 done 3s, 144 entries
+N=2   g2 vectors: |x|=33792 |y|=14064 |z|=93184  4.1s
+N=2   g4 vectors: |zz|=18408 |R zz|=46080  13.9s
+N=2 done 16s, 3906 entries
+N=3   g2 vectors: |x|=112640 |y|=46040 |z|=256256  12.8s
+N=3   g4 vectors: |zz|=67952 |R zz|=180224  56.6s
+N=3 done 61s, 26320 entries

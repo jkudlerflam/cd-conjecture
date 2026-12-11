@@ -189,7 +189,7 @@ class Member:
                     out[left, nxt][c] += coeff * value
         return out
 
-    def sources(self):
+    def sources(self, cols=None):
         N = self.N
         pairs = list(product(LETTERS, repeat=2))
         flanks = list(product(BULK, repeat=2))
@@ -212,6 +212,8 @@ class Member:
         assert channels == {("0", "0"): -2, ("XA", "B"): -1, ("XB", "A"): 1}
         result = defaultdict(dict)
         for col, bits in enumerate(self.BITS):
+            if cols is not None and col not in cols:
+                continue
             bitword = tuple(map(str, bits))
             for (s, r), coeff in channels.items():
                 if s in HEADS:
@@ -286,10 +288,10 @@ class Member:
         return matrix
 
     # ---------------- full chain -----------------
-    def run(self, check=True, log=print):
+    def run(self, check=True, log=print, cols=None):
         import time
         t0 = time.time()
-        s = self.sources()
+        s = self.sources(cols)
         x = self.apply_inverse(s)
         y = self.convert(x)
         z = self.apply_inverse(y)
