@@ -106,4 +106,22 @@ if __name__ == '__main__':
         fit = idmrg_fit(d['runs'])
         rec = dict(file=os.path.basename(f), **fit); res['idmrg'].append(rec)
         print(os.path.basename(f), 'c =', fit['c'], '+-', fit['err'], fit['estimates'])
+    # B(ii): open chains of the four-term chain; the original estimator (central-quarter means, slope across L)
+    # and a per-L Calabrese-Cardy fit across cuts (period-2 and period-4 oscillations removed as in open_fits).
+    F = {}
+    for f in sorted(glob.glob(os.path.join(HERE, 'fourterm_out', 'finite_*.json'))):
+        d = json.load(open(f))
+        for r in d['runs']:
+            F[(d['delta'], d['h'], d['L'], r['chi'])] = (np.array(r['S']), r['E'], d['parity'])
+    res['finite'] = []
+    for (dl, h, L, chi), (S, E, par) in sorted(F.items()):
+        l = np.arange(1, L); sel = (l >= 3 * L / 8) & (l <= 5 * L / 8)
+        Sbar = float(S[sel].mean()); Xbar = float(chordX(l[sel], L).mean())
+        fit = open_fits(S, L, 4)   # cuts l=1..L-1 of L sites, Le = L+1
+        rec = dict(delta=dl, h=h, L=L, chi=chi, parity=par, E=E, Sbar=Sbar, Xbar=Xbar, c_profile=fit['c'], c_profile_err=fit['err'])
+        for L0 in (L - 16, L // 2, L - 80):
+            if (dl, h, L0, chi) in F:
+                S0 = F[(dl, h, L0, chi)][0]; l0 = np.arange(1, L0); s0 = (l0 >= 3 * L0 / 8) & (l0 <= 5 * L0 / 8)
+                rec['slope_from_L%d' % L0] = float((Sbar - S0[s0].mean()) / (Xbar - chordX(l0[s0], L0).mean()))
+        res['finite'].append(rec); print(json.dumps(rec))
     json.dump(res, open(os.path.join(HERE, 'fits.json'), 'w'), indent=1)

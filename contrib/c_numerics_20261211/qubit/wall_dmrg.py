@@ -128,7 +128,7 @@ def run_embed(p, m, chi_log, chi_q, lam, PS=(3, 4), J=1.0, sweeps=4):
     psi = embed(lo['psi'], p, m, M)
     E_emb = float(M.H_MPO.expectation_value(psi))
     S_emb = psi.entanglement_entropy()
-    params = dict(mixer=True, mixer_params=dict(amplitude=1e-5, decay=1.0, disable_after=sweeps - 1),
+    params = dict(mixer=True, mixer_params=dict(amplitude=1e-5, decay=1.0, disable_after=sweeps - 1), max_trunc_err=1.0,
                   max_E_err=1e-12, min_sweeps=sweeps, max_sweeps=sweeps,
                   trunc_params=dict(chi_max=chi_q, svd_min=1e-12), combine=True)
     eng = dmrg.TwoSiteDMRGEngine(psi, M, params)
@@ -166,7 +166,7 @@ def run(mode, p, m, chi_max, lam=0.0, PS=(3, 4), J=1.0, seed=1, return_psi=False
     chis = [c for c in (32, 64, 128, 256, 384, 512, 768) if c < chi_max] + [chi_max]
     hist = []
     for c in chis:
-        params = dict(mixer=True if c == chis[0] else False, max_E_err=1e-10, max_S_err=1e-7,
+        params = dict(mixer=True if c == chis[0] else False, max_E_err=1e-10, max_S_err=1e-7, max_trunc_err=1.0,
                       max_sweeps=30 if c == chis[0] else 12, min_sweeps=3,
                       trunc_params=dict(chi_max=c, svd_min=1e-12), combine=True)
         if c == chis[0]:

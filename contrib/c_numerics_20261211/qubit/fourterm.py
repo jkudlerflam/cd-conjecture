@@ -94,7 +94,7 @@ def finite(delta, h, L, parity, chis):
     psi = MPS.from_product_state(M.lat.mps_sites(), init, bc='finite')
     t0 = time.time(); rec = []
     for i, c in enumerate(chis):
-        p = dict(mixer=(i == 0), max_E_err=1e-10, max_S_err=1e-6, min_sweeps=4, max_sweeps=24 if i == 0 else 10,
+        p = dict(mixer=(i == 0), max_E_err=1e-10, max_S_err=1e-6, max_trunc_err=1.0, min_sweeps=4, max_sweeps=24 if i == 0 else 10,
                  trunc_params=dict(chi_max=c, svd_min=1e-12), combine=True)
         if i == 0:
             p['mixer_params'] = dict(amplitude=1e-3, decay=1.5, disable_after=10)
@@ -125,7 +125,7 @@ def idmrg(delta, h, chis, tag='', calib=None, pin=0.0):
         Mp = FourTerm(dict(L=4, bc_MPS='infinite', bc_x='periodic', delta=delta, h=h, pin=pin))
         M = FourTerm(dict(L=4, bc_MPS='infinite', bc_x='periodic', delta=delta, h=h))
         psi = MPS.from_product_state(M.lat.mps_sites(), ['up'] * 4, bc='infinite', dtype=complex)
-        p = dict(mixer=True, mixer_params=dict(amplitude=1e-4, decay=1.5, disable_after=20), max_E_err=1e-10,
+        p = dict(mixer=True, mixer_params=dict(amplitude=1e-4, decay=1.5, disable_after=20), max_E_err=1e-10, max_trunc_err=1.0,
                  min_sweeps=30, max_sweeps=80, trunc_params=dict(chi_max=chis[0], svd_min=1e-13), combine=True)
         dmrg.TwoSiteDMRGEngine(psi, Mp, p).run()
         print('pinned kappa_stag', kappa_stag(psi), flush=True)
@@ -139,7 +139,7 @@ def idmrg(delta, h, chis, tag='', calib=None, pin=0.0):
     t0 = time.time(); rec = []
     for i, c in enumerate(chis):
         p = dict(mixer=True, mixer_params=dict(amplitude=1e-5, decay=1.5, disable_after=40),
-                 max_E_err=1e-11, max_S_err=1e-6, min_sweeps=30, max_sweeps=200 if i == 0 else 120,
+                 max_E_err=1e-11, max_S_err=1e-6, max_trunc_err=1.0, min_sweeps=30, max_sweeps=200 if i == 0 else 120,
                  trunc_params=dict(chi_max=c, svd_min=1e-13), combine=True)
         eng = dmrg.TwoSiteDMRGEngine(psi, M, p)
         E, _ = eng.run()
