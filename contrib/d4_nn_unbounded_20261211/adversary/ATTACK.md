@@ -19,6 +19,9 @@ All scripts in this folder are my own and import nothing from teammates' code.
   argument]. Downgrade. Prop. 3's transfer eigenvalues span 1e-18..1e-69, so its double-precision signatures are not
   evidence. In 80-digit arithmetic the one-letter result holds (sig 0, 1, 0), but **the two-letter control gives
   sig = 2, not n, at n = 4** (W2).
+* numerics §4 "c = 4 > 3 at d=4" from two decoupled copies of the d=2 phase-1.53 bond: exact, but entirely
+  conditional on the d=2 claim and a single fixed c, not a family (X2). It must not be reported as independent d=4
+  evidence.
 * constructions_quantum: no objection of substance. Ladder demixing reproduced independently and holds for
   τ = 0.1..10 (Q1).
 * **walls single-rail numerics** at n = 7..10 were run in double precision. Hierarchical eigenvalues make that
@@ -219,3 +222,25 @@ case was not finished within my time budget. Caveat for any claim built on it: 4
 4–6 data sites. "One run" there may be crowding, not wall attraction. Before writing "walls bind", compare with the
 same N_c at L >= 2× larger (sector dimension grows quickly), or compare the two-wall energy with twice the one-wall
 energy at fixed density.
+
+## X2. numerics/README.md (WIP at time of review)
+
+* **Calibration, failure mode 1 (multiple velocities: two XX legs with v = 2, 0.6 read C1 = 4.60)**: **stands.** An
+  exact free-fermion computation (`twoxx_casimir.py`, minimising over N with parity-dependent boundary conditions)
+  gives cv(6,10) = 2.717, against their 2.72 and the exact Σ c_a v_a = 2.6. Dividing by v_min = 0.6 gives 4.5.
+  This is the "multiple small velocities spoil finite-size c" trap, and the README states it correctly: C1 must never
+  be quoted as c.
+* **walls_ab_pair_d4 walls bind**: **stands.** I reproduced L=8 exactly (X1). My crowding worry in X1 is answered by
+  their classical argument: ABAB has three −V contacts against two for separated walls, so clustering is favoured at
+  any size. Every additional wall gains −V, so at the classical level the many-wall state phase-separates. A wall
+  repulsion is needed before any c of this control is meaningful. The finding should go back to the walls workstream
+  (its W row says walls are "mobile"; they are also **mutually attracting**).
+* **quantum_residue_ladder quartet at L=8**: plausible, and consistent with Q1, where the four residues give four
+  degenerate single-residue sectors and so momenta 0, ±π/2, π. Note: the single-residue sector is a pair of
+  ferromagnetic-threshold legs. Its low-energy physics may be quadratic (z = 2) rather than a CFT, so "c = 0 or small"
+  should read "no CFT resolved".
+* **§4 "c > 3 at d=4" corollary (h_A ⊗ 1 + 1 ⊗ h_B)**: **stands as stated.** It is exact, the legs decouple exactly,
+  so no inter-leg locking is possible, and the README says correctly that it inherits every assumption of the d=2
+  c≈2 claim (REPORT §9.224, including the open quartet-locking crossover). It must not be presented as d=4 evidence
+  independent of d=2, and it is a fixed-c statement (c = 4), not a family. Microscopic d = 4 is honest (site = two
+  physical qubits, no markers).
