@@ -23,7 +23,7 @@ concrete c = 3 neighbourhoods I checked all stay at c = 3:
 | W3 | **Sp(4) line** h(φ) = −(cos φ P_0 + sin φ P_2), with J_0 < J_2. Equivalently h ∝ P + λK, λ = (sin φ − cos φ)/(2 sin φ). The line reads **c = 3, not 2**, from SU(4) (λ = 0) through the integrable sp(4) point λ = 1/3 (tan φ = 3) to at least λ = 1. The SURVEY §1.1 tension is resolved in favour of c = 3: Martins' c = 2 is not reproduced. | [numerical]: iDMRG finite-entanglement scaling (FES), χ ≤ 192 |
 | W4 | On the Sp(4) line, the naive Casimir c rises from 3.2 to 10.7 as φ goes from π/4 to 0.8π. This is an artefact. Its velocity comes from the lowest k = 2π/L level, and that velocity falls from 0.55 to 0.10 while the entanglement c stays at 3. Do not use single-velocity Casimir c on this line. | [numerical] |
 | W5 | Past about φ ≈ 0.85π the ring ground state is no longer a singlet (L = 8, φ = 0.9π: S(S+1) = 41). The FES reading c ≈ 4.3 there (χ ≤ 128, charge-neutral sector) is not a CFT reading. This matches the ferromagnetic/Dicke artefact region of `contrib/tci_target_d4`. | [numerical] |
-| W6 | **Blockade/hard-core gas**: vacancy plus three hard-core fermion flavours at the SU(3\|1) supersymmetric t-J point, density 3/4. It reads **c ≈ 3** (FES slopes 3.3, 2.9, 3.2), i.e. charge (1) + SU(3)_1 (2). Counting [heuristic]: a hard-core gas of n_f ≤ d − 1 flavours with one Fermi pair per flavour has c ≤ 1 + (n_f − 1) = d − 1. Blockade gases therefore saturate the bound but do not exceed it. | [numerical] / [heuristic] |
+| W6 | **Blockade/hard-core gas**: vacancy plus three hard-core fermion flavours at the SU(3\|1) supersymmetric t-J point, density 3/4. It reads **c ≈ 3** (FES slopes 3.3, 2.9, 3.2, 3.4), i.e. charge (1) + SU(3)_1 (2). Counting [heuristic]: a hard-core gas of n_f ≤ d − 1 flavours with one Fermi pair per flavour has c ≤ 1 + (n_f − 1) = d − 1. Blockade gases therefore saturate the bound but do not exceed it. | [numerical] / [heuristic] |
 | W7 | RSOS/anyon (A-series) chains and Rydberg blockade chains give c < 1 per constrained chain. With a NN bond, the d = 2 Rydberg chain Ω X − Δ n + V n n is the Ising chain in a longitudinal field, critical only with c = 1/2. A d = 4 site holds one constrained 4-letter chain or two constrained qubit legs. Coupling constrained chains inside one site therefore cannot exceed c = 3 unless a single leg already has c > 3/2, which brings us back to W1. | Rydberg mapping [proved]; the rest [heuristic] |
 
 Not done (honest negatives): no numerics at the Kugel–Khomskii II/IV/V tricritical point. The survey's source
@@ -101,7 +101,7 @@ README, with label velocities that are power-law small; I found nothing that eva
 h = −t Σ_a(|a0⟩⟨0a| + h.c.) + J Σ_{a,b}|ba⟩⟨ab| + V Σ_{a,b} n_a n_b. At t = J = 1, V = 0 this is −Π_graded, the
 SU(3|1) supersymmetric t-J point (integrable [recalled]). A NN hop of a single-orbital fermion needs no
 Jordan–Wigner string, so on open or infinite chains the bond is the fermion model. iDMRG with U(1)^3 flavour
-charges at density 3/4 (cell 1,2,3,0) gives S vs ln ξ slopes 3.28, 2.87, 3.23 (χ = 32→64→128→192), so c ≈ 3,
+charges at density 3/4 (cell 1,2,3,0) gives S vs ln ξ slopes 3.28, 2.87, 3.23, 3.39 (χ = 32→64→128→192→256), so c ≈ 3 within the ±0.3 FES scatter of the SU(4) calibration (a slight upward drift, not resolved),
 the expected 1 + 2. This is a second c = 3 realisation outside the SU(4)_1 basin at generic filling (U(1) × SU(3)_1)
 and is again exactly d − 1.
 
