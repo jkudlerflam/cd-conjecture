@@ -1,0 +1,21 @@
+{
+  "files": [
+    "contrib/typhon_species_selection_20261211/run.sh",
+    "contrib/typhon_species_selection_20261211/pr8_big.py",
+    "contrib/d4_nn_unbounded_20261211/overlap_r6/manybody/data/heis_pr8.jsonl"
+  ],
+  "command": [
+    "bash",
+    "contrib/typhon_species_selection_20261211/run.sh",
+    "5:11,5:12,5:13,5:14"
+  ],
+  "seed": {
+    "eigsh_v0": "20261211 + 1000003*n + 1009*N + index of content in partitions(N, n)"
+  },
+  "resources": {
+    "cpus-per-task": 1,
+    "mem": "16G",
+    "time": "16:00:00",
+    "qos": "short"
+  }
+}
