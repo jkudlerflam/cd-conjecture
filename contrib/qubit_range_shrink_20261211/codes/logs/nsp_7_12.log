@@ -1,0 +1,2 @@
+slow frame 6 (0, 1, 2, 3, 4, 5) () 0 unsat 41
+{"d": 7, "r": 12, "spacing": false, "legalonly": false, "frames": 411, "stats": {"unsat": 411}, "hits": 0, "sec": 125}

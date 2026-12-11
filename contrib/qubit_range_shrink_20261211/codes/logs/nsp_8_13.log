@@ -1,0 +1,4 @@
+slow frame 5 (0, 1, 2, 3, 4) () -3 unsat 35
+slow frame 5 (0, 1, 2, 3, 4) () -2 unsat 38
+slow frame 5 (0, 1, 2, 3, 4) () -1 unsat 40
+slow frame 5 (0, 1, 2, 3, 4) () 0 unsat 36

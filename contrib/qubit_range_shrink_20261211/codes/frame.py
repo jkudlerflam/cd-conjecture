@@ -101,7 +101,7 @@ class Frame:
         return any(a & b and a != b for a in F0 for b in Fd)
 
 
-def check(fr, A, spacing=True):
+def check(fr, A, spacing=True, nwit=1):
     """independent-style full check of CONS, EXCL, FIELD, SPACING on the minimal gate (numpy, all extensions).
     Returns dict with flags and first witness per failed condition."""
     r, l = fr.r, fr.l; T = fr.T(A); act = np.nonzero(T)[0].astype(np.int64)
@@ -118,11 +118,13 @@ def check(fr, A, spacing=True):
         bad = np.argwhere(mn != mx)
         if len(bad):
             res['CONS'] = False
-            if 'CONS' not in res['wit']:
-                gi, oi = bad[0]; st = starts[gi]; en = starts[gi + 1] if gi + 1 < len(starts) else len(ks)
+            lst = res['wit'].setdefault('CONSall', [])
+            for gi, oi in bad[:max(0, nwit - len(lst))]:
+                st = starts[gi]; en = starts[gi + 1] if gi + 1 < len(starts) else len(ks)
                 rows = order[st:en]; col = g[rows, oi]
                 t_on = int(act[rows[np.argmax(col)]]); t_off = int(act[rows[np.argmin(col)]])
-                res['wit']['CONS'] = (delta, t_on, t_off, int(oi))
+                lst.append((delta, t_on, t_off, int(oi)))
+            res['wit'].setdefault('CONS', lst[0])
         if delta > 0 and g.any():
             i, oi = np.argwhere(g)[0]; w = (delta, int(act[i]), int(oi))
             if delta < l: res['EXCL'] = False; res['wit'].setdefault('EXCL', w)

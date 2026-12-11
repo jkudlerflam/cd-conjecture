@@ -82,20 +82,20 @@ def solve_frame(fr, d, spacing, find_all=False, max_iter=2000):
         it += 1
         if it > max_iter: return sols, 'iteration-limit'
         mod = S.get_model(); A = [a for a in range(P) if mod[a] > 0]
-        res = check(fr, A, spacing)
+        res = check(fr, A, spacing, nwit=400)
         if not (res['EXCL'] and res['FIELD'] and (res['SPACING'] or not spacing)):
             raise RuntimeError('encoding bug: pair condition violated %s %s' % (A, res))
         if res['CONS']:
             sols.append(A)
             if not find_all: return sols, 'found'
             S.add_clause([-X(a) for a in A]); continue
-        delta, ton, toff, o = res['wit']['CONS']
-        L_on = fr.lits_of(ton); L_off = fr.lits_of(toff)
-        L_w = fr.lits_of(window_delta(fr, ton, delta, o)); L_w2 = fr.lits_of(window_delta(fr, toff, delta, o))
-        base = [-Y(i) for i in set(L_on) | set(L_off) | set(L_w)]
-        if L_w2 is None: S.add_clause(base)
-        else:
-            for i in L_w2: S.add_clause(base + [Y(i)])
+        for delta, ton, toff, o in res['wit']['CONSall']:
+            L_on = fr.lits_of(ton); L_off = fr.lits_of(toff)
+            L_w = fr.lits_of(window_delta(fr, ton, delta, o)); L_w2 = fr.lits_of(window_delta(fr, toff, delta, o))
+            base = [-Y(i) for i in set(L_on) | set(L_off) | set(L_w)]
+            if L_w2 is None: S.add_clause(base)
+            else:
+                for i in L_w2: S.add_clause(base + [Y(i)])
     return sols, 'unsat' if not sols else 'all'
 
 
@@ -118,9 +118,10 @@ if __name__ == '__main__':
     lmax = int(sys.argv[sys.argv.index('--lmax') + 1]) if '--lmax' in sys.argv else None
     t0 = time.time(); n = 0; stats = {}; hits = []
     for fr in frames(d, r, lmax):
-        n += 1
+        n += 1; tf = time.time()
         sols, st = solve_legal(fr, d) if legal else solve_frame(fr, d, spacing)
         stats[st] = stats.get(st, 0) + 1
+        if time.time() - tf > 20: print('slow frame', fr.l, fr.D, fr.c, fr.s, st, round(time.time() - tf), flush=True)
         if sols:
             A = sols[0]
             rec = dict(d=d, r=r, l=fr.l, D=fr.D, c=fr.c, s=fr.s, e=fr.e, A=A, words=fr.words(A), spacing=spacing, legalonly=legal)
