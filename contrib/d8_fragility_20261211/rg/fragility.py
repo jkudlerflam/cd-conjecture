@@ -23,7 +23,7 @@ def wrap(x):
 
 
 class FermiSet:
-    def __init__(self, k, v, u=None, Lambda=None):
+    def __init__(self, k, v, u=None, Lambda=None, snap=1e-10):
         self.k = np.asarray(k, float)
         self.v = np.asarray(v, float)
         self.P = len(self.k)
@@ -38,6 +38,7 @@ class FermiSet:
         # mismatch tensor for psi^dag_a psi^dag_b psi_d psi_c : q = k_a + k_b - k_c - k_d (mod 2pi)
         self.mis = np.abs(wrap(k[:, None, None, None] + k[None, :, None, None]
                                - k[None, None, :, None] - k[None, None, None, :]))
+        self.mis[self.mis < snap] = 0.0  # 'exact within input precision'
         S = self.s
         opp = (S[:, None] != S[None, :])
         B = 1.0 / (np.pi * (self.av[:, None] + self.av[None, :]))
