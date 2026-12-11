@@ -1,0 +1,15 @@
+classes [['01', '10', '22'], ['12', '21'], ['13', '31'], ['23', '32']]
+labels 1,12,123,133
+abelian invariants dim 3  label-content rank (vacuum-relative): 2 of 4
+  OBC L=6: contents 23 nonpass [] merged [[(0, 0, 0), (1, 1)], [(0, 0, 3), (2, 2)]] big []
+  OBC L=7: contents 28 nonpass [] merged [[(0, 0, 0), (1, 1)], [(0, 0, 3), (2, 2)], [(0, 2, 2), (1, 1, 3)]] big []
+  OBC L=8: contents 31 nonpass [] merged [[(0, 0, 0), (1, 1)], [(0, 0, 3), (2, 2)], [(0, 2, 2), (1, 1, 3)]] big []
+  OBC L=9: contents 35 nonpass [] merged [[(0, 0, 0), (1, 1)], [(0, 0, 3), (2, 2)], [(0, 2, 2), (1, 1, 3)]] big []
+  OBC L=10: contents 35 nonpass [] merged [[(0, 0, 0), (1, 1)], [(0, 0, 3), (2, 2)], [(0, 2, 2), (1, 1, 3)]] big []
+  OBC L=11: contents 35 nonpass [] merged [[(0, 0, 0), (1, 1)], [(0, 0, 3), (2, 2)], [(0, 2, 2), (1, 1, 3)]] big []
+  PBC L=6: contents 23 nonpass [] merged [[(0, 0, 0), (1, 1)], [(0, 0, 3), (2, 2)]] big []
+  PBC L=7: contents 28 nonpass [] merged [[(0, 0, 0), (1, 1)], [(0, 0, 3), (2, 2)], [(0, 2, 2), (1, 1, 3)]] big []
+  PBC L=8: contents 31 nonpass [] merged [[(0, 0, 0), (1, 1)], [(0, 0, 3), (2, 2)], [(0, 2, 2), (1, 1, 3)]] big []
+  PBC L=9: contents 35 nonpass [] merged [[(0, 0, 0), (1, 1)], [(0, 0, 3), (2, 2)], [(0, 2, 2), (1, 1, 3)]] big []
+  PBC L=10: contents 35 nonpass [] merged [[(0, 0, 0), (1, 1)], [(0, 0, 3), (2, 2)], [(0, 2, 2), (1, 1, 3)]] big []
+  PBC L=11: contents 35 nonpass [] merged [[(0, 0, 0), (1, 1)], [(0, 0, 3), (2, 2)], [(0, 2, 2), (1, 1, 3)]] big []

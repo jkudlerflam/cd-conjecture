@@ -28,6 +28,30 @@ All scripts in this folder are my own and import nothing from teammates' code (c
 
 ### Objections on WIP
 
+* **CS3 (12:35 UTC) — every further pair-level hit is broken too (A9 and length-4 search), and a cheap invariant
+  predicts it.** Own BFS checker for arbitrary label length (`monoid_hits2.py`; generic amplitudes; OBC + PBC; all
+  ≤ 3-object multisets, every ordering):
+  - A9 chunk 6, classes {01,10,22},{12,21},{13,31},{23,32}, labels 1, 12, 123, 133: **object number not conserved**
+    ({1,1,1} ≡ {12,12}) and {1,1,133} ≡ {123,123}, {1,12,12} ≡ {1,1,123}... from L = 6 (OBC and PBC). `hitA9_6.log`.
+  - length-4 search (A6m6), hit 1, classes {01,10,23,32},{12,21}, labels 0001, 0012, 0113, 1222 (+1331): protected
+    at ≤ 2 objects, but at L = 12 {0001,0001,0113} ≡ {0012,1331}, {0001,0001,1331} ≡ {0113,0113}, ... (OBC + PBC).
+  - hits 2 and 3 (labels 0011,0021,1112,2001 and 0032,0132,1302,3222): fail already at **two objects on rings**
+    (PBC L = 9–11: {0011,0011} ≡ {2001,2001} etc. — winding relations; the search tests open chains only) and at three
+    objects on open chains (L = 12). `hits4_padded.log`. With labels placed **contiguously** (dense packing, no vacuum
+    between objects) hit 1 even fails passing at two objects (OBC L = 9: '1' and '113' adjacent do not exchange), see
+    `hits4.log` — at finite density jammed configurations are real states (CS1a).
+  - **Rank diagnostic.** For every hit so far (A8 ×2, A9, search4 ×3) the vacuum-relative abelianised content vectors
+    of the labels have rank 1–2 < |S| = 4. Abelian invariants are necessary data of any monoid class, and in every case
+    a ≤ 3-object rank relation was realised as an actual Krylov merge. Recommendation to construction: compute the
+    rank first and require rank ≥ |S| (a necessary-looking filter; not proved necessary, but 6/6 empirically). For 4
+    letters with vacuum, rank ≤ 3 minus the number of independent class relations, so |S| ≥ 4 needs a monoid with
+    **no** letter-changing relation that moves content — i.e. letter-conserving moves = T1's trace monoids (≤ 3 passing
+    labels). If this holds it is the round-6 no-go in one line; it deserves a proof attempt, not just a search.
+  - **Bookkeeping bug** in `construction/monoid_search4.py`: the `out` buffer is not reset between structures, so
+    `hitS` entries beyond the hit's |S| are stale from earlier structures (the label 125 = '1331' appears in all three
+    A6m6 hits). `verify_hits4.py` tests 4-subsets so the verdicts are unaffected, but reported label sets must be
+    truncated to |S|.
+
 * **CS2 (~11:47 UTC; an earlier draft mislabelled it 12:15) — both |S| = 4 hits of `monoid_search.py` A8 are broken by three-object contents.** Own
   Krylov check (`monoid_hits.py`, generic random amplitudes inside each class, BFS components, OBC and PBC, L = 5–12,
   all multisets of ≤ 3 labels, every ordering): passing holds everywhere, but protection fails from L = 9 on.
