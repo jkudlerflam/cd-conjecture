@@ -1,0 +1,145 @@
+[
+ {
+  "I": [],
+  "lemma_ok": true,
+  "ntraces": 363,
+  "dep": 6,
+  "max": 1,
+  "W": [
+   "a"
+  ]
+ },
+ {
+  "I": [
+   [
+    "a",
+    "b"
+   ]
+  ],
+  "lemma_ok": true,
+  "ntraces": 231,
+  "dep": 5,
+  "max": 2,
+  "W": [
+   "a",
+   "b"
+  ]
+ },
+ {
+  "I": [
+   [
+    "a",
+    "c"
+   ]
+  ],
+  "lemma_ok": true,
+  "ntraces": 231,
+  "dep": 5,
+  "max": 2,
+  "W": [
+   "a",
+   "c"
+  ]
+ },
+ {
+  "I": [
+   [
+    "b",
+    "c"
+   ]
+  ],
+  "lemma_ok": true,
+  "ntraces": 231,
+  "dep": 5,
+  "max": 2,
+  "W": [
+   "b",
+   "c"
+  ]
+ },
+ {
+  "I": [
+   [
+    "a",
+    "b"
+   ],
+   [
+    "a",
+    "c"
+   ]
+  ],
+  "lemma_ok": true,
+  "ntraces": 119,
+  "dep": 4,
+  "max": 2,
+  "W": [
+   "a",
+   "b"
+  ]
+ },
+ {
+  "I": [
+   [
+    "a",
+    "b"
+   ],
+   [
+    "b",
+    "c"
+   ]
+  ],
+  "lemma_ok": true,
+  "ntraces": 119,
+  "dep": 4,
+  "max": 2,
+  "W": [
+   "a",
+   "b"
+  ]
+ },
+ {
+  "I": [
+   [
+    "a",
+    "c"
+   ],
+   [
+    "b",
+    "c"
+   ]
+  ],
+  "lemma_ok": true,
+  "ntraces": 119,
+  "dep": 4,
+  "max": 2,
+  "W": [
+   "a",
+   "c"
+  ]
+ },
+ {
+  "I": [
+   [
+    "a",
+    "b"
+   ],
+   [
+    "a",
+    "c"
+   ],
+   [
+    "b",
+    "c"
+   ]
+  ],
+  "lemma_ok": true,
+  "ntraces": 55,
+  "dep": 3,
+  "max": 3,
+  "W": [
+   "a",
+   "b",
+   "c"
+  ]
+ }
+]

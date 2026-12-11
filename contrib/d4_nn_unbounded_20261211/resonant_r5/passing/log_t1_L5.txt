@@ -1,0 +1,8 @@
+I=(): projection lemma BFS check True; #traces<=5: 363; dep pairs 6; max protected passing set 1: ['a']
+I=(('a', 'b'),): projection lemma BFS check True; #traces<=5: 231; dep pairs 5; max protected passing set 2: ['a', 'b']
+I=(('a', 'c'),): projection lemma BFS check True; #traces<=5: 231; dep pairs 5; max protected passing set 2: ['a', 'c']
+I=(('b', 'c'),): projection lemma BFS check True; #traces<=5: 231; dep pairs 5; max protected passing set 2: ['b', 'c']
+I=(('a', 'b'), ('a', 'c')): projection lemma BFS check True; #traces<=5: 119; dep pairs 4; max protected passing set 2: ['a', 'b']
+I=(('a', 'b'), ('b', 'c')): projection lemma BFS check True; #traces<=5: 119; dep pairs 4; max protected passing set 2: ['a', 'b']
+I=(('a', 'c'), ('b', 'c')): projection lemma BFS check True; #traces<=5: 119; dep pairs 4; max protected passing set 2: ['a', 'c']
+I=(('a', 'b'), ('a', 'c'), ('b', 'c')): projection lemma BFS check True; #traces<=5: 55; dep pairs 3; max protected passing set 3: ['a', 'b', 'c']
