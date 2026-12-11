@@ -1,0 +1,14 @@
+U                tAB=0.1875 tBA=0.1875 tAA=0.1250 tBB=0.1250 eA=0.7500 eB=0.7500 D=0.0e+00 |band 0.430..1.375| h(empty)=1.7852 h(full)=1.3125
+    c_free=2 h-intervals: ['1.6875-1.7846 (w=0.0970)']  frac(lower60%)=0.34
+U150             tAB=0.1500 tBA=0.1500 tAA=0.1250 tBB=0.1250 eA=0.7500 eB=0.7500 D=0.0e+00 |band 0.455..1.300| h(empty)=1.7725 h(full)=1.3500
+    c_free=2 h-intervals: ['1.6504-1.7720 (w=0.1216)']  frac(lower60%)=0.48
+U125             tAB=0.1250 tBA=0.1250 tAA=0.1250 tBB=0.1250 eA=0.7500 eB=0.7500 D=0.0e+00 |band 0.469..1.250| h(empty)=1.7656 h(full)=1.3750
+    c_free=2 h-intervals: ['1.6253-1.7651 (w=0.1398)']  frac(lower60%)=0.60
+U100             tAB=0.1000 tBA=0.1000 tAA=0.1250 tBB=0.1250 eA=0.7500 eB=0.7500 D=0.0e+00 |band 0.480..1.200| h(empty)=1.7600 h(full)=1.4000
+    c_free=2 h-intervals: ['1.6001-1.7595 (w=0.1595)']  frac(lower60%)=0.74
+A_Je1.2          tAB=0.1875 tBA=0.1562 tAA=0.1136 tBB=0.1136 eA=0.6894 eB=0.6894 D=0.0e+00 |band 0.394..1.260| h(empty)=2.0031 h(full)=1.5698
+    c_free=2 h-intervals: ['1.9136-1.9532 (w=0.0396)', '1.9846-2.0025 (w=0.0179)']  frac(lower60%)=0.23
+B_Je1.5_pe-1.6   tAB=0.1875 tBA=0.2000 tAA=0.1600 tBB=0.1600 eA=0.9973 eB=0.9973 D=0.0e+00 |band 0.618..1.705| h(empty)=2.1910 h(full)=1.6476
+    c_free=2 h-intervals: ['2.0352-2.1549 (w=0.1197)', '2.1678-2.1903 (w=0.0224)']  frac(lower60%)=0.44
+C_Je2_pe-2       tAB=0.1875 tBA=0.1875 tAA=0.1667 tBB=0.1667 eA=1.0833 eB=1.0833 D=0.0e+00 |band 0.697..1.792| h(empty)=2.6514 h(full)=2.1042
+    c_free=2 h-intervals: ['2.4795-2.6507 (w=0.1712)']  frac(lower60%)=0.52
