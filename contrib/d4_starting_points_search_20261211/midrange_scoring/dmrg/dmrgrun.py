@@ -18,31 +18,25 @@ def word_of(compo, kind='rr', seed=0):
         if kind == 'rand': np.random.default_rng(seed).shuffle(w)
     return w
 
+def gmin(d, m):
+    if m == 4: return 4 + d
+    return {0: 3, 1: 7, 2: 5}[d]
+
 def place(word, L, m):
-    """Positions realising the word, spread roughly uniformly over [0, L)."""
-    N = len(word)
-    for slack in range(0, 4 * m):
-        xs = []; target = (L - 1) / N
-        x = None
-        for i, a in enumerate(word):
-            lo = 0 if x is None else x + 1
-            want = int(round(i * target + target / 2)) - slack * 0
-            y = max(lo, want - 2 * m)
-            while True:
-                if y % m == a and (x is None or ok(y - x, m)) and y >= min(want, y): break
-                y += 1
-            # prefer >= want - m
-            while y + m <= want and (x is None or ok(y + m - x, m)): y += m
-            xs.append(y); x = y
-        if xs[-1] < L: return xs
-    # fallback: compact
-    xs = []; x = None
-    for a in word:
-        y = 0 if x is None else x + 1
-        while not (y % m == a and (x is None or ok(y - x, m))): y += 1
-        xs.append(y); x = y
-    assert xs[-1] < L, 'does not fit'
-    return xs
+    """Positions realising the word with minimal gaps, then extra free volume (multiples of m) spread evenly.
+    If the word does not fit, its reverse (gaps d -> m-d) is tried."""
+    for w in (word, word[::-1], sorted(word)):
+        gs = [gmin((w[i + 1] - w[i]) % m, m) for i in range(len(w) - 1)]
+        x0 = w[0]; span = x0 + sum(gs)
+        if span >= L: continue
+        extra = (L - 1 - span) // m
+        k = len(gs) + 1          # distribute among the gaps and the two ends
+        add = [extra // k + (1 if i < extra % k else 0) for i in range(k)]
+        xs = [x0 + m * add[0]]
+        for i, g in enumerate(gs): xs.append(xs[-1] + g + m * add[i + 1])
+        assert xs[-1] < L
+        return xs
+    raise ValueError('does not fit')
 
 def run(q, L, compo, J, Js=None, J2=None, U=5.0, periodic=False, chis=(32, 64, 128), max_sweeps=30,
         word='rr', seed=0, E_tol=1e-9, psi0=None, model=None, verbose=0, mixer=True, block=True, min_sweeps=4):

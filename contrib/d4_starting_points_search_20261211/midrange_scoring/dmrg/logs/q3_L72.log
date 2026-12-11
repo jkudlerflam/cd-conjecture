@@ -18,3 +18,4 @@ Traceback (most recent call last):
     assert xs[-1] < L, 'does not fit'
            ^^^^^^^^^^
 AssertionError: does not fit
+final DMRG state not in canonical form up to norm_tol=1.00e-05: norm_err=2.45e-03

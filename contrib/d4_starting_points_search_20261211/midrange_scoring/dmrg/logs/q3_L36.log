@@ -1,0 +1,22 @@
+final DMRG state not in canonical form up to norm_tol=1.00e-05: norm_err=1.15e-05
+3 36 0.25 (2, 2, 2) E/t=0.01463408 [(96, 0.01463438, 96, 11, 6.1), (192, 0.01463408, 192, 11, 14.3)] Smax=1.686
+final DMRG state not in canonical form up to norm_tol=1.00e-05: norm_err=4.94e-05
+3 36 0.25 (3, 1, 2) E/t=0.00807727 [(96, 0.00807786, 96, 11, 5.3), (192, 0.00807727, 192, 11, 13.1)] Smax=1.980
+3 36 0.25 (0, 3, 3) E/t=0.14466745 [(96, 0.14466749, 96, 11, 3.1), (192, 0.14466745, 169, 11, 9.6)] Smax=1.980
+3 36 0.25 (0, 0, 6) E/t=0.43247903 [(96, 0.43247903, 36, 10, 2.2), (192, 0.43247903, 36, 10, 4.7)] Smax=0.999
+final DMRG state not in canonical form up to norm_tol=1.00e-05: norm_err=3.33e-02
+final DMRG state not in canonical form up to norm_tol=1.00e-05: norm_err=1.18e-03
+3 36 0.1 (2, 2, 2) E/t=0.47408589 [(96, 0.47411634, 96, 11, 6.0), (192, 0.47408589, 192, 11, 15.1)] Smax=2.359
+final DMRG state not in canonical form up to norm_tol=1.00e-05: norm_err=1.41e-04
+3 36 0.1 (3, 1, 2) E/t=0.40616854 [(96, 0.40616857, 96, 11, 5.9), (192, 0.40616854, 192, 11, 14.6)] Smax=1.988
+final DMRG state not in canonical form up to norm_tol=1.00e-05: norm_err=9.61e-03
+final DMRG state not in canonical form up to norm_tol=1.00e-05: norm_err=2.46e-03
+3 36 0.1 (0, 3, 3) E/t=0.50103997 [(96, 0.50104301, 96, 11, 3.8), (192, 0.50103997, 192, 11, 10.1)] Smax=2.014
+3 36 0.1 (0, 0, 6) E/t=0.43247903 [(96, 0.43247903, 36, 10, 2.7), (192, 0.43247903, 36, 10, 5.8)] Smax=0.999
+final DMRG state not in canonical form up to norm_tol=1.00e-05: norm_err=1.43e-04
+3 36 1.0 (2, 2, 2) E/t=-3.25854861 [(96, -3.25850647, 96, 11, 4.8), (192, -3.25854861, 192, 11, 13.3)] Smax=2.002
+final DMRG state not in canonical form up to norm_tol=1.00e-05: norm_err=6.13e-05
+3 36 1.0 (3, 1, 2) E/t=-3.24635100 [(96, -3.24633837, 96, 11, 4.5), (192, -3.246351, 192, 11, 11.3)] Smax=1.789
+final DMRG state not in canonical form up to norm_tol=1.00e-05: norm_err=1.47e-05
+3 36 1.0 (0, 3, 3) E/t=-3.31119689 [(96, -3.31119679, 96, 11, 2.7), (192, -3.31119689, 168, 11, 7.7)] Smax=1.626
+3 36 1.0 (0, 0, 6) E/t=0.43247903 [(96, 0.43247903, 36, 10, 2.1), (192, 0.43247903, 36, 10, 4.5)] Smax=0.999
