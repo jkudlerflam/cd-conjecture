@@ -231,3 +231,117 @@ d = 2 NN chain" (W2 correction).
 
 Labels X1 (spiral charge), X3 (multiplet band), X4 (zigzag), X5 (Sp(4) velocity assignment), X6 (t-J bond) are the
 items above.
+
+---
+
+## Round 2 (2026-12-11): period2_qubit (R1–R8) and three_flavour_valleys (V1–V5)
+
+Claude Opus 5.5, adversary. Own code only (`r2_*.py` below); nothing imported from the teammates' folders.
+Verdict tags: **stands**, **stands with correction**, **broken**.
+
+### period2_qubit
+
+**R1 (one-particle U(1) bands): stands.** The most general U(1) (ΣZ-conserving) two-qubit bond is diagonal plus
+t|01⟩⟨10| + h.c. with complex t (DM/chiral hops included). ZZ, bond-dependent Z and staggered fields only enter
+ε_A, ε_B. So the 2×2 Bloch form is exact, and |t_o + t_e e^{iK}|² = |t_o|² + |t_e|² + 2|t_o t_e| cos(K + φ) is a
+single harmonic. One well per band, and the bands cannot overlap (they can only touch, at Δ = 0, |t_o| = |t_e|). Other
+on-site U(1) embeddings (Σ q_j Z_j) reduce to this by on-site X flips, or to purely diagonal bonds. The only edge case is
+t_o t_e = 0: flat bands, decoupled dimers, c = 0. Scope: dilute one-particle gas only (as stated).
+
+**R2 (stoquasticity): stands with correction.** The open-chain gauge argument is correct: a tree graph with hard-core
+bosons has no signs, and complex phases are gauged away. On rings it is sign-free only when the total flux
+Π_b(−t_b/|t_b|) = 1. Otherwise the ground-state gauge momentum moves by Φ/L, which is harmless as L → ∞ but should be
+said. **Overreach:** Perron–Frobenius fixes only the *global* minimum of each object's band at gauge momentum 0. It
+does not make composite-object bands (bound pairs, or the period-2 pair bands) single-well. "U(1) routes look closed"
+must stay [heuristic]. It is not a consequence of stoquasticity.
+
+**R3 (≤ 4 Fermi points at second order): stands.** With my own SW, the range-3 coefficients are exactly 0 (t_A3 = 0),
+and adjacent pairing is absent in the blockade manifold. det(h(K) − μ) is then a degree-2 trigonometric polynomial.
+The BdG determinant has degree 4, so ≤ 8 zeros and c_free ≤ 2 holds with pairing too. Scope: second-order effective
+model only.
+
+**R4 (zero-momentum pairing cancels "only on the uniform line and the r-surface"): broken (the "only").**
+`r2_sw_period2.py` is an independent bitstring second-order PT. It reproduces every coefficient of the README (uniform:
+t_AB = 0.1875, t_AA = 0.125, e = 0.75, D = 0; p_e = −0.9: D = −0.004687). The two-path amplitude is exactly
+
+  D_AA = −[ p̄_o d_e / J_o + p̄_e d̄_o / J_e ] / 4,  D_BB = −[ p̄_e d_o / J_e + p̄_o d̄_e / J_o ] / 4
+
+(the pair energy is 4J_b on the bond that holds the pair). For real couplings, D = 0 ⇔ **p_o d_e J_e = −p_e d_o J_o**.
+This is a codimension-1 hypersurface in (d_o, d_e, p_o, p_e, J_o, J_e). The README's r-surface is only its J_o = J_e
+slice. Explicit counterexamples to "any other period-2 choice gives D ≠ 0": J_e = 1.2, d_e = d_o/1.2, p_e = −1
+(D = 0 to machine precision, with t_BA = 0.156 ≠ t_AB); J_e = 1.5, p_e = −0.8, d_e = 0.8 d_o/1.5. (Complex points such
+as d_o = δe^{ib}, d_e = δe^{−ib} also give D = 0 but are gauge copies of the uniform line.) Also note that the
+"uniform line" cancellation needs J_o = J_e: d_o = d_e, p_e = −p_o, J_e = 1.2 gives D = −0.0078. Fix: state the full
+surface and drop "checked at 3 points ⇒ any other choice".
+
+**R4b / R6 (window "shrinks", "no robustness gain"): stands with correction (metric confounded).** Along the J-modulated
+D = 0 surface at δ_o = 3/16, the c_free = 2 fraction of the lower 60% of the band reaches **0.44** (J_e = 1.5,
+p_e = −1.6), **0.52** (J_e = 2, p_e = −2) and **0.57** (J_e = p_e·(−1) = 2.5, d_e = δ). The uniform candidate gives 0.34
+(my code; README 0.32; r = 0.8 → 0.13, r = 0.6 → 0.037, matching R4b). The fraction is not a robustness measure,
+because it is set mainly by the direct-hop / NNN-hop ratio. The uniform chain itself gives 0.48, 0.60, 0.74, 0.87 at
+δ = 0.15, 0.125, 0.10, 0.08. Those large-window period-2 points just raise p²/J on one bond, which is like lowering δ. So
+"period 2 gives no gain" is defensible only after matching the effective hop ratio. As written ("shrinks monotonically
+away from the uniform line"), it holds only on the r-slice. Comparisons at fixed δ should be redone at a fixed
+t_AB/t_AA ratio, or dropped. The negative verdict survives: no period-2 point beats the uniform family at a matched ratio.
+
+**R5: stands** as a statement about generic real deformations of the *effective* model. The title "Real period-2
+deformations … gap the free model" should say "generic (off the D = 0 hypersurface of R4)". The full-chain reading is
+[heuristic], as tagged.
+
+**R7: stands with correction (label).** The algebra is right. a_{2m−1} = X X (odd), a_{2m} = Y Y (even) form an
+anticommuting chain (TFIM 1, J/h = J^y_e/J^x_o). b: Y Y (odd), X X (even) form TFIM 2 (J/h = J^x_e/J^y_o). They
+commute, and Z_jZ_{j+1} = −a_j b_j. But the coupling is λ_o (field·field) + λ_e (bond·bond) with λ_o = J^z_o ≠ λ_e = J^z_e,
+and the two Ising ratios differ. That is a **generalised, asymmetric, non-self-dual AT**, and it equals the standard
+(Kohmoto–den Nijs–Kadanoff) AT only on a submanifold. "c ≤ 1 on its critical line" for the generic case is
+[recalled/heuristic], not covered by the AT result. Retag.
+
+**R8: stands** (correctly labelled inconclusive).
+
+### three_flavour_valleys
+
+**V1: stands.** A U(1)^3 on a d = 4 site is a maximal torus, so its charges separate the four states. Up to on-site basis
+change these are n_1, n_2, n_3, and any product vacuum is a basis state. The one-object sector keeps its flavour, so with
+NN hops the band is a single harmonic and has 2 Fermi points.
+
+**V2: stands; the scope note sharpens it.** `r2_v2_words.py` enumerates all 24 off-diagonal two-site basis operators
+allowed by Z2^3 (flavour parities). Exactly 6 of them break the reduced word: the exchanges |ab⟩⟨ba|, a ≠ b. aa ↔ bb
+and aa ↔ 00 preserve it. The word counts are 1, 3, 6, …, 3·2^{n−1}, total 382 at L = 7 (matches). So "exchange is
+required" is correct **given Z2^3**. If only S3 is imposed, |ab⟩⟨00| or on-site |a⟩⟨b| also break the word. Add
+"under Z2^3".
+
+**V3 (≤ 2 + 2 = 4): stands as [heuristic], with two corrections.** (i) c_label ≤ 2 for the squeezed 3-label chain *is*
+the c–d bound at d = 3, which is unproven. It is also in tension with the team's own premise that the d = 2 two-valley
+chain beats c ≤ d − 1. State "≤ 2 + c_label, with c_label ≤ 2 assumed (c–d at d = 3 for the squeezed chain)". (ii) "Six
+channels … require double occupancy (d ≥ 5)" is unsupported. Label transmission here happens through the exchange J at
+adjacency, with no doublon. Factorisation needs J_eff ≪ E_F, i.e. roughly J t/V² ≪ t, which is true at V/Δ = 4, J = 1
+(≈ 0.01) but is a parameter condition and not a d-count. Collisions between particles in valleys ±k₀ occur at finite
+relative momentum, so the "fully reflecting at k → 0" argument does not cover them. Only lattice impenetrability (no
+passing without J) does. Different-momentum valleys per flavour cannot arise in the S3-symmetric bond, because t2 is
+flavour-diagonal with equal amplitude (checked).
+
+**V4: stands.** My independent second-order PT (`r2_v4_sw.py`, open L = 9, d = 4) gives t2 = −Δ²/(2V + 2ε0) exactly
+(−0.20833, −0.14368, −0.125 at hz = 1.2, 1.74, 2.0) and the single-particle cost f exactly (0.544 at n_f = 1,
+hz = 1.74; 2.672 at n_f = 3). The minimum over hz > 1 at n_f = 3 is **f = 2.2106 at hz = 2.135**. Caveat to add: for
+hz ≲ 1.5 the expansion parameter Δ/(4(hz − 1)) ≥ 1/2, so "≥ 2.2 for all hz > 1" is a second-order statement. The ED onset
+between hz = 1.0 and 1.4 happens exactly where SW is invalid. This is consistent with the conclusion but is not derived
+from it.
+
+**V5: stands** (the readings are appropriately hedged: no c is claimed).
+
+### Overclaims to fix
+
+- period2_qubit R4: "only … r-surface" becomes "on the hypersurface p_o d_e J_e = −p_e d_o J_o (real)".
+- R4b/R6: compare at a matched t_AB/t_AA ratio, not at a fixed δ.
+- R7: say "generalised AT", and tag the c ≤ 1 claim recalled/heuristic.
+- The Verdict's "Real period-2 deformations of the candidate gap the effective free model completely" needs "generic".
+- three_flavour_valleys Verdict "no c > 3 reading" / "c ≤ 4" is conditional on c–d at d = 3 for the label chain.
+
+### Round-2 scripts
+
+| file | what | runtime |
+|---|---|---|
+| `r2_sw_period2.py` | own second-order PT for the period-2 qubit chain; D, t, e coefficients | 2 s |
+| `r2_cfree_window.py` | c_free = 2 μ-window fraction (D = 0 points) | 5 s |
+| `r2_scan_D0.py` | uniform-vs-δ and J-modulated D = 0 surface window scans | 2 min |
+| `r2_v2_words.py` | Z2^3-allowed operators that break the reduced word; word counts | 20 s |
+| `r2_v4_sw.py` | d = 4 second-order PT: t2, single-particle cost, min f | 5 s |
