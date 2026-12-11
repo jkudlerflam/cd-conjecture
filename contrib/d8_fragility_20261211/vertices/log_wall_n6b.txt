@@ -1,0 +1,13 @@
+N=12   g2 vectors: |x|=512 |y|=224 |z|=3584  0.0s
+N=12   g4 vectors: |zz|=968 |R zz|=9728  0.2s
+N=12 done 1s, 1 entries
+N=11   g2 vectors: |x|=6144 |y|=2616 |z|=23296  1.0s
+N=11   g4 vectors: |zz|=8688 |R zz|=66048  4.3s
+N=11 done 6s, 144 entries
+N=10   g2 vectors: |x|=33792 |y|=14064 |z|=93184  5.2s
+N=10   g4 vectors: |zz|=40904 |R zz|=248832  28.1s
+N=10 done 31s, 3906 entries
+N=9   g2 vectors: |x|=112640 |y|=46040 |z|=256256  19.0s
+N=9   g4 vectors: |zz|=121280 |R zz|=611840  105.9s
+N=9 done 112s, 26320 entries
+N=8   g2 vectors: |x|=253440 |y|=102240 |z|=512512  43.0s

@@ -16,8 +16,8 @@ interaction for n ≥ 3?
 1. **Computed** [exact]: the complete two-cell junction H4 = −(VRVRS)†R(VRVRS) on all 4ⁿ pinned payload
    states, decomposed into normal-ordered fermion monomials. It was computed for the COEFFICIENT.md member
    (n = 2: a=4, w=1/2, D=64, termination 1) and for the check_finite.py walk-1/8 members (a=4, w=1/8,
-   D=4096, termination 0) at n = 2, 3, 4 and 5. n = 6 was computed in the same way if
-   `model_wall_n6.json` is present (see §6).
+   D=4096, termination 0) at n = 2, 3, 4 and 5. **n = 6 was not completed:** 9 of its 13
+   payload-number sectors finished, and the run was stopped for time and memory (see §6).
 2. **Body count** [exact for n ≤ 4, enclosure for n = 5]. Only scalar, one-body and two-body terms appear:
    1/16/18 monomials at n = 2, 1/36/95 at n = 3, 1/64/308 at n = 4 and 1/100/765 at n = 5. There are **no
    three-body or higher terms**, even though walk signs (−1)^{n_j} could in principle generate them.
@@ -131,7 +131,7 @@ because every block is diag(s)·H0·diag(s), the walk gauge on a tree, and this 
 | 3 | 320 | 9 s | 2 s | – |
 | 4 | 768 | 81 s | 23 s | 1.5 GB (exact) |
 | 5 | 1792 | (old per-pair code reached 4.4 GB in stage 1; aborted) | 206 s | not measured |
-| 6 | 4096 | – | full run reached 3.3 GB in stage 1 and was aborted; rerun by particle-number sector (§6) | – |
+| 6 | 4096 | – | not completed: the full run reached 3.3 GB in stage 1; by sector: N=3 took 61 s, N=4 244 s and N=9 112 s, at 4.2–4.4 GB RSS each; sectors 5–8 were not run (§6) | – |
 
 Cost grows by about ×5–9 per bit. The limiting resource is the sparse word vectors (about 1.2M words at
 n = 5).
@@ -139,9 +139,12 @@ n = 5).
 ## 6. n = 6
 
 `sector_run.py wall_n6 1024` computes H4 one payload-number sector at a time and writes
-`sectors_wall_n6/N*.json`. Then `extract.py wall_n6 --prec=1024 --sectors` assembles and decomposes. The
-status is reported in the commit that adds `model_n6.json`. If that file is absent, the run did not
-finish in the time budget.
+`sectors_wall_n6/N*.json`, which is git-ignored and regenerable. Then
+`extract.py wall_n6 --prec=1024 --sectors` assembles and decomposes. **Status: not finished.** Sectors
+N = 0–4 and 9–12 finished. Sector 4 took 244 s and sector 9 took 112 s, at 4.2–4.4 GB RSS, on a shared
+and loaded box. Sectors 5–8 (792, 924, 792 and 495 payload states) were not run. Extrapolated from the
+sector timings, they need about 30 CPU-minutes and about 5–6 GB peak each. A machine with more memory, or a Typhon job with 8 GB, would finish it. [heuristic] From the
+n = 3–5 laws, n = 6 should give E_0/|T00| ≈ 2.7e36 and E_4/|T00| ≈ 10, with v_F ≈ 4.5e-32.
 
 ## Reproduction
 
