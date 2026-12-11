@@ -31,8 +31,9 @@ enlargement, which has no residue labels and is d=4 when blocked.
 
 ## 2026-12-11 — Unbounded c at d = 4 nearest neighbour: no family, class-restricted obstructions, a new requirement
 
-A five-agent attack on d = 4 nearest neighbour found no growing-c family and no general no-go. Proved: no classical
-d = 4 face carries a growing label set (27007 faces classified, at most 7 particle species); quadratic fermions have
+A five-agent attack on d = 4 nearest neighbour found no growing-c family and no general no-go. Proved: classical d = 4
+faces (27007 classified) have at most 7 particle species, though word payloads between walls can carry growing label sets
+(audit item 8); quadratic fermions have
 c ≤ 2 at d = 4; the d = 7/8 wall mechanism cannot be ported to d = 4 within its letter-role class, because aligned
 readout needs a traversal letter that d = 4 cannot supply. A two-leg qubit ladder of period-4 rank-one parents makes
 residue labels pass each other at the order of the hop, meeting the exchange requirement that single-leg qubit chains
