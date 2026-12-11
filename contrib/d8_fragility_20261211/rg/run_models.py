@@ -6,7 +6,7 @@ from apply import load_fermi, model_terms, summary
 from fragility import FermiSet
 
 V = "../vertices/"
-cases = [("coef_n2", "fermi_model_coef_n2.json", V + "model_coef_n2.json"),
+cases = [] if len(sys.argv) > 1 else [("coef_n2", "fermi_model_coef_n2.json", V + "model_coef_n2.json"),
          ("wall_n2", "fermi_model_wall_n2.json", V + "model_wall_n2.json"),
          ("wall_n3", "fermi_model_wall_n3.json", V + "model_wall_n3.json")]
 extra = sys.argv[1:]
@@ -46,4 +46,4 @@ for name, ff, mf in cases:
     print(name, "C=%.4g fwd=%.4g" % (C, s["forward_dimless_max"]), "exact nonfwd", len(exact_nonfwd), "Lambda", fs.Lambda, "l_last", l_last)
     for p in res["processes"][:12]:
         print("   ", p["chiral"], "q=%.3g" % p["mismatch"], "amp~=%.4g" % p["amp_dimless_per_unit"], "dDelta/unit=%.4g" % p["dim_shift_per_unit"])
-json.dump(out, open("models.json" if not extra else "models_extra.json", "w"), indent=1, default=float)
+json.dump(out, open("models.json" if not extra else "models_" + "_".join(a.split(",")[0] for a in extra) + ".json", "w"), indent=1, default=float)

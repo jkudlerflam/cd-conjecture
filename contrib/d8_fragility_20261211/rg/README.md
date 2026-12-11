@@ -32,7 +32,7 @@ which is uncontrolled beyond weak coupling.
    * The n = 2 numbers of d8_rg_matching: the forward dimensionless maximum is 5.994e4 t² (theirs 6.0e4), and
      δΔ_J = −1.181e5 t² (theirs −1.18e5).
 3. **Real (reciprocal) members flow to strong coupling at every t > 0 [heuristic RG, on exact vertices].** I used the
-   actual order-t¹⁴ junctions from `../vertices/` (n = 2, 3, 4 walk-1/8 members). In each case Cooper pair transfer
+   actual order-t¹⁴ junctions from `../vertices/` (n = 2, 3, 4, 5 walk-1/8 members). In each case Cooper pair transfer
    ψ†_{Ra}ψ†_{La}ψ_{Lb}ψ_{Rb} is exactly resonant (the mismatch is ≤ 1e-90, i.e. zero by reciprocity) and relevant
    (first-order Δ − 2 < 0). The one-loop flow is homogeneous of degree two, so the coupling reaches O(1) at
    ℓ* = s*/(C t²), where C is the largest dimensionless vertex per t²:
@@ -42,9 +42,11 @@ which is uncontrolled beyond weak coupling.
    | wall n=2 | 2 | 7.68e6 | 0.500 | Cooper between pockets ±0.809 and ±2.332 | 10 exp(6.5e-8/t²) | t ≪ 3.6e-4 |
    | wall n=3 | 3 | 2.27e11 | 0.575 | Cooper between pockets ±0.389 and ±2.753 | 10 exp(2.5e-12/t²) | t ≪ 2.1e-6 |
    | wall n=4 | 2 | 4.72e15 | 0.500 | Cooper between pockets ±1.126 and ±2.015 | 10 exp(1.1e-16/t²) | t ≪ 1.5e-8 |
+   | wall n=5 | 3 | 3.17e20 | 0.500 | Cooper between pockets ±0.822 and ±2.320 | 10 exp(1.6e-21/t²) | t ≪ 5.6e-11 |
 
-   The near-resonant k → π − k umklapp terms (mismatch 1.9e-8, 9.5e-11 and 8.8e-10) switch off at ℓ ≈ 15–21 and do
-   not change s* for small t. **So at any fixed t > 0 the thermodynamic ground state of these members is not the
+   The near-resonant k → π − k umklapp terms (mismatch 1.9e-8, 9.5e-11, 8.8e-10 and 1.0e-12) switch off at ℓ ≈ 15–21 and do
+   not change s* for small t. The value s* = 1/2 has a simple origin. The dominant Cooper channel starts with
+   D = Δ − 2 = −2P, so dP/ds = 2P² and P has a pole at s = 1/2. **So at any fixed t > 0 the thermodynamic ground state of these members is not the
    F-mode Luttinger liquid: at least one relative pair phase is pinned. This is exponentially far out in length, but
    finite.**
 4. **n = 6, 10 (no vertices yet) [heuristic RG].** The Fermi points carry ≥ 99.99% weight on the last orbital. I took
@@ -65,15 +67,15 @@ which is uncontrolled beyond weak coupling.
      off by ℓ = 4.95 (Λ = 0.016). The critical dimensionless coupling is λ_c ≈ 0.30 for V₁ > 0, 0.50 for V₁ < 0 and
      0.49 for a random orbital-resolved set (`generic_chiral11*.log/json`). With V₁ = t²Γ (Γ in |T00| units),
      C = 7.4e39 Γ, so **t_c ≈ (6–8)e-21/√Γ**. [heuristic extrapolation] The actual vertices
-     have Γ ≈ 54, 0.7 and 7e-3 at n = 2, 3, 4, falling by about 10² per step in n. That gives Γ(11) ~ 1e-16 and
-     t_c ~ 1e-12. This must be replaced once vertices/ supplies n = 11. The sextic near-resonances (smallest
+     have Γ = C·2πv_F ≈ 54, 0.7, 7e-3 and 2e-4 at n = 2, 3, 4, 5, falling by a factor of 30–100 per step in n. That
+     gives Γ(11) ~ 1e-16 to 1e-13 and t_c ~ 1e-14 to 1e-12. This must be replaced once vertices/ supplies n = 11. The sextic near-resonances (smallest
      mismatch 1.4e-5) have free dimension 3 and are irrelevant at weak coupling.
 6. **Verdict [heuristic RG].** The members built to avoid gapping (separated pair sums) do survive at fixed small
    coupling at one loop. The flow is cut at ℓ* = ln(Λ/δ) ≈ 5–7, so survival is an ordinary weak-coupling condition,
    λ·ℓ*-type, and has no logarithmic accumulation. The coupling must be small in units of the tiny Fermi velocity,
    which pushes t_c down to ~1e-3 (n = 2) and ≪ 1e-12 (n = 11, extrapolated). The real walk-1/8 members, including the
    theorem's members n = 3, 6, 10, are not robust: reciprocity makes Cooper pair transfer exactly resonant, and with
-   the actual t¹⁴ vertices (n = 2, 3, 4) or with any generic density interaction (n = 6, 10) it flows to strong
+   the actual t¹⁴ vertices (n = 2, 3, 4, 5) or with any generic density interaction (n = 6, 10) it flows to strong
    coupling for every t > 0. Their c = F_n holds only below the crossover length ξ ~ exp(s*/Ct²). Above it, c drops
    by at least one per pinned relative phase; how many pin is beyond one loop.
 
@@ -84,7 +86,7 @@ which is uncontrolled beyond weak coupling.
 | `fragility.py` | the tool: FermiSet (kinematics, vertices, Luttinger and dimensions, one-loop flow, critical scale) |
 | `validate.py`, `validate.json` | validation suite (item 2) |
 | `fermi.py`, `fermi_*.json` | Fermi points (40 digits), velocities and Bloch vectors from exact members (`effective_d8/members.py`) or `vertices/model_*.json` |
-| `apply.py`, `run_models.py`, `models.json`, `models_extra.json`, `models.log`, `models_n4.log` | actual t¹⁴ vertices (item 3) |
+| `apply.py`, `run_models.py`, `models.json`, `models_extra.json` (n=4), `models_wall_n5.json`, `models*.log` | actual t¹⁴ vertices (item 3) |
 | `run_generic.py`, `generic_*.json/log` | generic interaction directions (items 4, 5) |
 | `extras.py`, `extras.json` | sextic resonances; the n=2 COEFFICIENT member with an exact resonance |
 | `proxy.py`, `proxy2.py`, `proxy2.json/log`, `PREDICTIONS.md` | one-orbital band proxies, predictions for the DMRG team member |
