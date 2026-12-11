@@ -19,6 +19,8 @@ All scripts in this folder are my own and import nothing from teammates' code.
   argument]. Downgrade. Prop. 3's transfer eigenvalues span 1e-18..1e-69, so its double-precision signatures are not
   evidence. In 80-digit arithmetic the one-letter result holds (sig 0, 1, 0), but **the two-letter control gives
   sig = 2, not n, at n = 4** (W2).
+* constructions_quantum: no objection of substance. Ladder demixing reproduced independently and holds for
+  τ = 0.1..10 (Q1).
 * **walls single-rail numerics** at n = 7..10 were run in double precision. Hierarchical eigenvalues make that
   unreliable. Confirmed in 50-digit arithmetic for n = 2..6 only (W1).
 
@@ -158,3 +160,31 @@ The aligned control (Π = I, same carrier) gives sig = −n in 50-digit arithmet
   a power-counting heuristic, and fine as such.
 * **W ingredient at d=4 (bound-pair walls move at w²/V)**: heuristic, and plausible. The control candidate
   `candidates/walls_ab_pair_d4.py` is labelled a control and not a counterexample, which is correct.
+
+## Q1. constructions_quantum §1: two-leg ladder of resonant rank-one parents
+
+* **Literal bond** (candidates/quantum_residue_ladder.py): I rebuilt it from the README formula with my own qubit
+  embedding (`quantum_checks.py`). It agrees to 0.0 at default and at non-default (m=3, r=0.2, tau=0.7, mu=-0.3,
+  W=1.1) parameters and is Hermitian. It is NN on d=4 (rung = site, legs couple only through the on-site rung term),
+  with no hidden markers. **Stands.** Hierarchy: blockade scale 1 against dynamics r^6, so r = 0.3 gives a ratio of
+  about 1.4e3. The candidate docstring states this.
+* **1a (leading model, O(r^7) error)**: the error ratios 0.53 : 0.27 : 0.135 are linear in r, so they are consistent
+  with O(r^7). **Stands** as [numerical].
+* **1b (exchange at leading order via the other leg)**: **stands.** The legs interact only through the on-site rung
+  term, so leg-B constraints do not see leg-A particles, and the detour τ · hops · τ is all at order r^6.
+* **1c (demixing)**: **stands; reproduced and extended.** My own implementation of the leading ladder model from its
+  definition (`ladder_mine.py`, no import from their code) reproduces their numbers to all printed digits (L=32,
+  N=4, τ=3: −11.0646 single residue, −6.7938 one of each). A τ scan over 0.1, 0.5, 1, 3, 10 (L=32 with N=2, and
+  L=24 with N=4, contents 4000/2200/2020/1111/3100) **always** puts the single-residue sector lowest and 1111 highest.
+  At τ=0.1 the gap between 4000 and 1111 is 2.3, so the gap does not close at small τ either. Mechanism, as I read
+  it: like residues sit exactly at the ferromagnetic-Heisenberg threshold, so their interaction energy is zero, while
+  unlike residues are impenetrable on a leg and pay confinement. That is structural, as the README says.
+* **"Statistics cannot be changed [proved]"**: the parity dichotomy is fine. The conclusion is moot anyway, because
+  `scan_ferm.py` imposes the fermionic signs directly and the order does not change.
+
+## Q2. constructions_quantum §2: Temperley–Lieb points
+
+Kernel dimensions 15, 56, 209, 780, 2911 (L=2..6, open) **reproduced** for both O(4) ψ = Σ|aa⟩ and the Sp(4) singlet by
+full diagonalisation (`quantum_checks.py`). The recurrence a_L = 4a_{L−1} − a_{L−2} matches. The conservation of the
+irreducible word under span{1,e} is correct: e annihilates |ab⟩ for a != b and maps aa to Σ bb. **Stands.** This is the
+same class as my N2 staggered/pair-flip example, and both workstreams now state it consistently.
