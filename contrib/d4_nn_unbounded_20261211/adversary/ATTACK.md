@@ -51,6 +51,13 @@ Caveat to state in the README: "ground states = closed walks of length L in H" h
 for other L (e.g. H a single 2-cycle and L odd) the ring is frustrated and its ground manifold is not described by
 H. Any no-go built on faces must therefore restrict to compatible L or handle frustrated rings separately.
 
+## N1b. nogo A2 (species on acyclic-U faces)
+
+**Stands.** `species_check.py` recomputes the histogram over the 738 acyclic-U classes from scratch, counting DAG
+paths entered from and left into looped colours: 0:101, 1:324, 2:149, 3:140, 4:13, 5:7, 6:3, 7:1, identical to
+nogo. The unique 7-species class is H_inc = {00, 0<->x, 1->2, 1->3, 2->3}. Realisability of each path inside a closed
+walk follows because consecutive edges share vertices and therefore lie in one strongly connected component.
+
 ## N2. nogo/README.md A3: Krylov sectors on faces under "every diagonal abelian conservation law"
 
 Claim: "there are **exactly 84 non-trivial laws** ... and they include every U(1)^k"; counted for "1246 classes x 85 laws".
