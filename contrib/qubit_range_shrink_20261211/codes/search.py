@@ -63,7 +63,8 @@ def solve_frame(fr, d, spacing, find_all=False, max_iter=2000):
     l, r = fr.l, fr.r
     if spacing and 2 * l > r: return [], 'spacing-impossible'
     deltas = [x for x in range(1, r) if x < l or fr.field_bad(x) or (spacing and l < x < 2 * l)]
-    cls = pair_clauses(fr, deltas)
+    lazy = False   # lazy pair clauses converge too slowly (tested); static encoding always
+    cls = set() if lazy else pair_clauses(fr, deltas)
     m = fr.m; P = 2 ** m; X = lambda a: a + 1
     nl = len(fr.lit_info); Y = lambda i: P + 1 + i
     S = Cadical153()
@@ -82,8 +83,13 @@ def solve_frame(fr, d, spacing, find_all=False, max_iter=2000):
         it += 1
         if it > max_iter: return sols, 'iteration-limit'
         mod = S.get_model(); A = [a for a in range(P) if mod[a] > 0]
-        res = check(fr, A, spacing, nwit=400)
-        if not (res['EXCL'] and res['FIELD'] and (res['SPACING'] or not spacing)):
+        res = check(fr, A, spacing, nwit=1000)
+        pairbad = not (res['EXCL'] and res['FIELD'] and (res['SPACING'] or not spacing))
+        if pairbad and lazy:
+            for delta, t, o in res['wit']['PAIRall']:
+                S.add_clause([-Y(i) for i in set(fr.lits_of(t)) | set(fr.lits_of(window_delta(fr, t, delta, o)))])
+            continue
+        if pairbad:
             raise RuntimeError('encoding bug: pair condition violated %s %s' % (A, res))
         if res['CONS']:
             sols.append(A)
@@ -114,6 +120,7 @@ def frames(d, r, lmax=None):
 
 
 if __name__ == '__main__':
+    import resource; resource.setrlimit(resource.RLIMIT_AS, (3 * 2 ** 30, 3 * 2 ** 30))   # 3 GB: fail loudly
     d, r = int(sys.argv[1]), int(sys.argv[2]); spacing = '--nospacing' not in sys.argv; legal = '--legalonly' in sys.argv
     lmax = int(sys.argv[sys.argv.index('--lmax') + 1]) if '--lmax' in sys.argv else None
     t0 = time.time(); n = 0; stats = {}; hits = []

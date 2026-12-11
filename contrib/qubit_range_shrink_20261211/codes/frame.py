@@ -126,7 +126,11 @@ def check(fr, A, spacing=True, nwit=1):
                 lst.append((delta, t_on, t_off, int(oi)))
             res['wit'].setdefault('CONS', lst[0])
         if delta > 0 and g.any():
-            i, oi = np.argwhere(g)[0]; w = (delta, int(act[i]), int(oi))
+            allw = np.argwhere(g); i, oi = allw[0]; w = (delta, int(act[i]), int(oi))
+            if delta < l or fr.field_bad(delta) or (spacing and l < delta < 2 * l):
+                lst = res['wit'].setdefault('PAIRall', [])
+                step = max(1, len(allw) // max(1, nwit))
+                for i2, o2 in allw[::step][:max(0, nwit - len(lst))]: lst.append((delta, int(act[i2]), int(o2)))
             if delta < l: res['EXCL'] = False; res['wit'].setdefault('EXCL', w)
             if fr.field_bad(delta): res['FIELD'] = False; res['wit'].setdefault('FIELD', w)
             if l < delta < 2 * l: res['SPACING'] = False; res['wit'].setdefault('SPACING', w)

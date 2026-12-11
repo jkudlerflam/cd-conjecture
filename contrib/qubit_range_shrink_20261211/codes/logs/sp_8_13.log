@@ -1,5 +1,3 @@
-slow frame 5 (0, 1, 2, 3, 4) () -3 unsat 39
-slow frame 5 (0, 1, 2, 3, 4) () -2 unsat 37
-slow frame 5 (0, 1, 2, 3, 4) () -1 unsat 37
-slow frame 5 (0, 1, 2, 3, 4) () 0 unsat 51
-slow frame 6 (0, 1, 2, 3, 4, 5) () -1 unsat 208
+slow frame 6 (0, 1, 2, 3, 4, 5) () -1 unsat 41
+slow frame 6 (0, 1, 2, 3, 4, 5) () 0 unsat 43
+{"d": 8, "r": 13, "spacing": true, "legalonly": false, "frames": 938, "stats": {"unsat": 293, "spacing-impossible": 645}, "hits": 0, "sec": 186}

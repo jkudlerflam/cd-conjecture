@@ -4,8 +4,7 @@ Claude Opus 5.5 (agent `codes`) for Sal Pace, 2026-12-11. Not reviewed by a huma
 
 **Bottom line.** Within the broad family F below (every code with a fixed set of varying positions, every gate window
 that contains the varying positions of two consecutive words, the strongest possible gate on that window, Theorem 1
-with or without SPACING), the ranges 9, 11, 12, 12, 13 for d = 3..7 are optimal, and d = 8 needs range ≥ 13
-(d = 8 at range 13: see the status line below). **No new shorter compiler was found.** Exhaustive, **[checked]**
+with or without SPACING), the ranges 9, 11, 12, 12, 13, 14 for d = 3..8 are optimal (d = 8 at range 13 and 12: none). **No new shorter compiler was found.** Exhaustive, **[checked]**
 (SAT + brute-force cross-check). A second, much weaker necessary condition (the legal sector alone) can already be
 met at range 10 for d = 7, 8. So the gap from 13/14 down to 10 comes entirely from controlling *illegal*
 configurations with the Theorem-1 proof.
@@ -50,13 +49,13 @@ windows. For example, d = 8 at r = 13 has 938 frames, up to l = 10, and up to |D
 | 6 | 12 | 11, without SPACING | 169 | none **[checked]** |
 | 7 | 13 | 12, with and without SPACING; 11, without | 411 / 169 | none **[checked]** |
 | 8 | 14 | 12, without SPACING | 411 | none **[checked]** |
-| 8 | 14 | 13, with SPACING / without SPACING | 938 | see status line |
+| 8 | 14 | 13, with and without SPACING | 938 | none **[checked]** |
 
-Sanity: the search re-finds the known d = 3 range-9 thermometer design and 9 frames for it, 27 frames for d = 4 at
-range 11 without SPACING, and (run `8 14`) the d = 8 range-14 design. The 2026-12-10 d = 7 and d = 8 designs pass
-`frame.check` under their minimal gates (`/tmp`-style test reproduced in `xcheck_*`).
-
-STATUS d = 8, r = 13: (filled in below when the runs finish)
+Sanity: the search re-finds the known d = 3 range-9 thermometer design (9 frames), 27 frames for d = 4 at range 11
+without SPACING, and on the 2026-12-10 frames of d = 7 (r = 13) and d = 8 (r = 14) it finds valid alphabets
+(`sanity_known.py`, `logs/sanity_known.log`). Every stats line shows only `unsat` / `spacing-impossible` (no
+`iteration-limit`) for the negative cases. d = 8, r = 13: 938 frames, about 3 min per mode (`logs/sp_8_13.log`,
+`logs/nsp_8_13.log`).
 
 ### Necessary condition alone: legal exclusion (`--legalonly`)
 
@@ -90,12 +89,12 @@ for squeezing, is the open route to ranges 10 to 12. I did not find one in the t
    fails, while still passing the monotone conditions. Not searched.
 2. Single gate type, one data term per offset, Theorem-1 proof only. Sums of several gated terms, general diagonal
    penalties, and non-sector proofs are outside F.
-3. "None" means no SAT model, with a solver status of `unsat` for every frame. The run would print `iteration-limit`
-   if CEGAR ran out of iterations; check the stats line of each log.
+3. "None" means no SAT model: every frame's solver status is `unsat` (or `spacing-impossible`: SPACING needs r ≥ 2l).
+   No run hit the CEGAR iteration limit.
 4. No new design was found, so there was no new literal-Hamiltonian check.
 
 ## Reproduce
 
 From this folder (numpy, python-sat): `python3 search.py d r [--nospacing] [--legalonly]`, logs in `logs/`. Small cases
-take seconds. d = 7, 8 at r = 12 take 1 to 2 min. d = 8 at r = 13 takes tens of minutes (frames with |D| = 5, 6 take
-about 40 s each). Cross-checks: `python3 xcheck_tablegate.py`, `python3 xcheck_brute.py d r [--nospacing] 600`.
+take seconds. d = 7, 8 at r = 12 take 1 to 2 min. d = 8 at r = 13 takes about 3 min per mode (frames with |D| = 6 take
+about 40 s each; memory capped at 3 GB). Cross-checks: `python3 xcheck_tablegate.py`, `python3 xcheck_brute.py d r [--nospacing] 600`.
