@@ -163,6 +163,18 @@ profile, chord fit. `selftest6.py`: XX ring L = 12/14 chord 1.034/1.028; SU(4) s
   every letter; "0 1 → 2 3" deletes a separator 0 and merges the adjacent {2,3}-blocks; both words reduce to
   [] 0 [] 0 [2⁷3⁷]; relations are symmetric and length-preserving, so OBC Krylov sectors = monoid classes).
   Consistent with the rank count (rank 2 < 4).
+* **CS4 (13:00 UTC) — construction README §4 / HANDOFF: the staggered example is not a new structure; it is T1
+  exactly.** Relabelling 1 ↔ 2 on odd sites (a product of on-site permutations) maps the Krylov partition of
+  `staggered_example.py` **onto** that of the period-1 letter-conserving trace monoid {0x~x0, xy~yx} on letters
+  1, 2, 3 (identical partitions, OBC L = 8, 9 and PBC L = 8, 10: 165/220/165/286 components = number of letter
+  contents; `stag_equiv.py`, `stag_equiv.log`). So: (i) the §4 sentence "staggered (sublattice-resolved) charges
+  protect labels the period-1 count does not see" should say "…that the period-1 count *in the literal basis* does
+  not see; after the on-site gauge they are period-1 letter counts"; (ii) HANDOFF's "expected c ≤ 3, untested" is
+  the known T1/SU(3) t-J-type case, not an open item. The class P_π is likewise a gauge image: relabelling site j by
+  π^j turns the vacancy hop x0 ~ 0π(x) into x0 ~ 0x and the other 13 items into a period-ord(π) pattern. A P_π hit is
+  therefore new only if no period-1 structure has it — PR10(a) must be checked for each hit. The gauge-invariant form
+  of my conjecture ("independent abelian contents after the best site-periodic on-site relabelling") is untouched
+  by this example; I do not claim it is true.
 * **PR10 (pre-registered for construction's P-class / staggered search, 12:45 UTC).** Any hit with sublattice-
   resolved species must report (a) whether a site-dependent relabelling (π on odd sites) maps it to a period-1
   structure — if so it is bounded by the period-1 result (the staggered example is T1 in disguise); (b) whether

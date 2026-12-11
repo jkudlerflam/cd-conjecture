@@ -1,0 +1,4 @@
+L=8 pbc=False: comps stag 165, T1 165, joint 165 -> identical partition: True
+L=9 pbc=False: comps stag 220, T1 220, joint 220 -> identical partition: True
+L=8 pbc=True: comps stag 165, T1 165, joint 165 -> identical partition: True
+L=10 pbc=True: comps stag 286, T1 286, joint 286 -> identical partition: True
