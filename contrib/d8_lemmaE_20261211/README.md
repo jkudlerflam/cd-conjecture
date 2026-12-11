@@ -39,9 +39,15 @@ locality bound is used (those grow double-exponentially for interacting chains: 
 Caveats: size is first order ε/λ (the t^{2K} improvement is heuristic); κ ≈ 8.3(n+3) so t₀ shrinks
 fast with n; compare 𝒲 with the band scale t^12|T00| (|T00| ≈ 5.5e-20 at n = 2), not with t^14.
 
-**2. Lemma E, fermionic (Grassmann) form: not established.** Proposition 4 is broken on the ring
-(closing-bond hops do not commute with the half string; counterexample on an XX ring of 5 sites),
-and holds on open chains. Fix in progress (round 2: parity-sector decomposition).
+**2. Lemma E, fermionic form on the ring: proved as an operator identity** [fermionic_ring/
+Corollary R; adversary §G: FR1–FR8, FR10 survive, 51 + 15 independent families agree to ≤ 3e-13].
+Tr e^{−βH} = e^{−βJs₀}·½ Σ_{s=±}(⟨T_F e^{𝒲^F_{s,A}}⟩_{s,A} + s⟨T_F e^{𝒲^F_{s,P}}⟩_{s,P}), with H_s
+the twisted local fermion code and every word a local even fermion polynomial, bounds as in
+Theorem 3. The cut-sign non-locality found in audit item 47 survives only as the four global spin
+structures (string-net gauge, Koszul signs; Lemma C's semionic heads are covered). The original
+Proposition 4 is retagged (it also missed Koszul signs on open chains).
+**Gap FR9:** the Grassmann representation of the periodic-time sectors ⟨·⟩_{s,P} needs care with
+exact zero single-particle levels (no 1/β infrared cutoff); the operator identity is unaffected.
 
 **3. Optimal truncation: proved** [truncation/ Lemma A*, Theorem F*; survives]. Remainder
 ‖O‖ ≤ e C₀ t^15 exp(−c t^-5), no logarithm, one t₀ for all orders. Free-energy density transfers for
@@ -67,3 +73,15 @@ members run to strong coupling at every t > 0 (exactly resonant relevant Cooper 
 the F_n-mode Luttinger liquid is not their thermodynamic ground state [heuristic RG]; chiral members
 survive below an explicit t. The promising direction is therefore chiral members, where the remaining
 RG has no exact non-forward resonance.
+
+## Status at end of session (December 11)
+
+- Lemma E is proved in operator form and in local-fermion form on the ring, for β ≥ β₀ and all J,
+  with first-order size ε/λ. Remaining before the infrared theorem: (a) the Grassmann step in the
+  periodic-time spin structures (FR9); (b) the multiscale fermionic RG for H_code^{(K)} − 𝒲 with
+  retarded, exponentially time-decaying even vertices, n orbitals, 2F Fermi points, run in all four
+  spin structures (an extension of Porta–Scola–Singh / Benfatto–Falco–Mastropietro, not attempted);
+  (c) the independent gaps: no theorem outputs c (best rigorous proxies: Lemma K, Theorem W),
+  wall-sector entropy at T > 0, t^15 coefficients.
+- Recommended next direction: run (b) for a chiral member (no exact non-forward resonance per
+  d8_fragility rg), since real members are heuristically unstable at every t > 0.
