@@ -159,3 +159,25 @@ Verdict: **outside the problem's class; the "λ ≥ 3t" threshold is broken at f
   exchange is very slow there, so these points are close to frozen label order.
 * So within the phenomenological model, all-residue mixing at m = 4 needs λ ≈ 10t ≫ t, W → ∞, τ ≤ 0.1t: three
   tuned non-literal knobs, on top of the r⁶ hierarchy.
+
+## E3. effective/README.md §3, §5: label chains with c_label = m − 1; m = 3 literal point c_label = 2.03
+
+Claim: "a_like > a_e is a mixed label liquid with c_label = m − 1"; "For the m = 3 literal mixing point
+(Vp = Vm = −2.25t), c_label = 2.03 (N = 48, χ = 300)".
+
+Verdict: **the uniform-chain statement stands as a statement about the chain; the m = 3 application is contradicted
+by direct ED of the ladder.**
+* c_label = 2.03 means all three residues mix. Direct ED of the leading ladder model at the same point
+  (`m3_dilution.py`, N = 6, units of t, +Nτ): L = 24: 033 1.589 < 123 2.365 < 006 2.803 ≈ 222 2.805; L = 30:
+  033 1.153 < 123 1.464 < 222 1.576 < 006 2.081. The effective team's own §6 (L = 36, 48) gives the same order.
+  The gap Δ = E(123) − E(033) is 0.776, 0.311 (L = 24, 30, V = −2.25), 0.142 (L = 36, V = −2.3), 0.049
+  (L = 48, V = −2.2). Δ·L³ = 10700, 8400, 6600, 5400: the gap falls like the label energy scale (ρ³ per particle,
+  so ∝ L⁻³ at fixed N), with a positive coefficient that extrapolates linearly in 1/L to about +100, not to a sign
+  change. So the two-residue preference is a label-scale effect, not a high-density correction, and the fitted
+  label chain (whose ground state mixes three labels) does not describe the microscopic model at these densities.
+  The "dilute limit ρ|a| ≪ 1" is also not reached: a_like ≈ −6 rungs and ρ = N/(2L) gives ρ|a| ≈ 0.4–0.75 here.
+* Until the label chain reproduces the content ordering of the direct ED, c_label values from fitted chains should
+  be reported as properties of the chain, not of the ladder.
+* Even taken at face value, c_label is the label-sector c at a velocity ∝ ρ³|G|, far below the charge velocity, so any
+  Casimir/finite-size c of the full ladder would read Σ c v / v_min (round-1 failure mode). DMRG of the label chain
+  alone avoids this, which is the right tool, but c_even/c_odd = 3.41/2.31 (m = 4) shows the N = 48 fit is ±0.5.
