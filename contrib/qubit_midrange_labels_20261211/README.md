@@ -100,3 +100,4 @@ branch. The all-residue preference exists only in word models whose swaps are no
 * [construction/CONSTRUCTION.md](construction/CONSTRUCTION.md): range-R hierarchy (`rmicro.py`), direct and composite jets.
 * [manybody/MANYBODY.md](manybody/MANYBODY.md): thresholds, mixed-regime ED, detunings.
 * [adversary/REVIEW.md](adversary/REVIEW.md): independent hierarchy (`advhier.py`) and per-claim verdicts.
+* [overlap/README.md](overlap/README.md): qubit side of the overlapping-objects (Hubbard-type) lead: protected SU(n) words with n ≈ 2^(R/2), bounded at fixed R.
