@@ -60,22 +60,125 @@ perturbative question, examined next. Proof of 1–3: a run of colour a uses the
 leaves the boundary edges unchanged when its length changes; the DAG statement is elementary; the bound 7 and the
 counts are from `faces4.py` (field `n_species`). ∎
 
-PLACEHOLDER_A3
+**A3. First- and second-order dynamics on the faces [numerical, small rings; `sectors4.py`, `summary.py`].**
+Perturbation V = Σ v_{i,i+1}, v a two-site operator (one-site terms included). First order P V P connects ground
+configurations differing on one adjacent pair; second order (generic coefficients, arbitrary intermediate state)
+connects configurations differing inside a 4-site window by a composition of two allowed pair replacements on
+linked pairs. Classes of V: generic, and every diagonal abelian conservation law v ↔ q(s_i)+q(s_{i+1}), q ∈ Z^4.
+A law is the set of allowed replacements (a,b)→(a',b'); there are **exactly 84 non-trivial laws** (stable for
+|q| ≤ 3, 6, 9; 11 up to S4), and they include every U(1)^k, since several charges act like one generic
+combination. Krylov sectors were counted for all 1246 classes (zero bond omitted) × 85 laws at L = 6, 8 (order 1)
+and L = 6 (order 2). Findings:
+
+* Generic V: 1081 of 1246 classes are a single sector at first order (L = 6), 1185 at second order. Most
+  multi-sector cases at order 2 are faces whose graph has several strongly connected components (distinct phases,
+  e.g. an isolated uniform state 3333…, which no local move reaches); 22 classes have more sectors than SCCs at
+  L = 6, order 2, all rigid loopless faces with ρ small. **Without a symmetry, no species label survives first
+  order**: on every face with particles, a one-site term converts 0x0 ↔ 0y0 whenever both are ground.
+* With a conservation law, species can be protected, but then the label *order* fragments the dynamics. On the
+  increasing-word face H_inc (7 species) and on the 3-species blockade {00, 0↔1, 0↔2, 0↔3} (ρ = 2.30), the laws that
+  give the three nonzero colours distinct charges produce exponentially many first-order sectors, mostly frozen
+  (H_inc, q = (−3,−2,−1,1): 69 sectors / 52 frozen at L = 6, 271 / 227 at L = 8; blockade, q = (−3,−2,−1,0): 64/55
+  and 183/163). Second order merges a large part (H_inc: 24/12; blockade 13/3 at L = 6), as on the range-3 ANNNI
+  face. Over all (face, law) pairs with ≥ 10 first-order sectors at L = 6 (92846 pairs), 42948 lose at least half of
+  their sectors at second order and 11681 are unchanged.
+
+Reading [heuristic]: classical d = 4 starting points reproduce the range-3 picture with a slightly larger alphabet
+(≤ 7 elementary species instead of 2 domain-length values). Labels are either unprotected (generic V) or protected
+by a conserved charge, and then their order is frozen at first order and released at higher order (the U = ∞
+Hubbard situation of NN.md requirement 2). Since a d = 4 site has rank-3 Cartan, at most 3 independent species
+numbers are protected by symmetry; any further protected structure is fragmentation (frozen order).
 
 ## B. Free fermions at d = 4
 
-PLACEHOLDER_B
+**Theorem B (quadratic fermions, any d = 2^m, in particular d = 4) [proved; numerical check].** Let a
+translation-invariant chain carry 2m Majorana operators per site and a nearest-neighbour quadratic Hamiltonian
+H = (i/4) Σ_j [γ_j^T A γ_j + 2 γ_j^T B γ_{j+1}], A real antisymmetric, B real, both 2m×2m (pairing allowed; no
+number conservation assumed). Hypothesis (IR): the ground state is critical with finitely many Fermi points and
+every band crossing zero does so with nonzero slope; c is the Virasoro central charge of the resulting free
+Majorana theory. Then
+
+  **c = N/4 ≤ rank(B)/2 ≤ m**,   N = number of zero crossings of the Bloch eigenvalue branches on (−π, π].
+
+At d = 4 (m = 2): **c ≤ 2**, attained by two decoupled XX chains (c = 2 from the entanglement slope in `ff4.py`).
+
+Proof. Bloch matrix h(k) = i(A + Be^{ik} − B^T e^{−ik}) is Hermitian, analytic in k, with spec h(−k) = −spec h(k). By
+Rellich's theorem its eigenvalues are analytic branches λ_j(k) and det h(k) = Π_j λ_j(k); a branch crossing zero with
+nonzero slope contributes a simple zero, so N ≤ (number of zeros of det h on the circle, with multiplicity). Each
+crossing is one chiral Majorana–Weyl fermion (c = 1/2 of one chirality), and lattice doubling (Nielsen–Ninomiya)
+balances the chiralities, so c_L = c_R = N/4. Put z = e^{ik}: det(A + zB − z^{−1}B^T) is multilinear in columns;
+a term taking p columns from zB and q from −z^{−1}B^T carries z^{p−q} and vanishes unless p, q ≤ r = rank B
+(more than r columns from a rank-r matrix are dependent). So P(z) = z^r det(…) is a polynomial of degree ≤ 2r. If
+P ≡ 0 there is a flat zero band (excluded by the IR hypothesis); otherwise it has ≤ 2r roots on |z| = 1. Hence
+N ≤ 2r. Finally, 2m Majoranas per site need local dimension ≥ 2^m (the CAR algebra of mL modes acts faithfully only
+on dimension ≥ 2^{mL} ≤ d^L), so m ≤ log2 d. ∎
+
+So at nearest neighbour **every quasi-free chain obeys c ≤ log2 d**; this generalises §9.134 (m = 1, c ≤ 1) and is
+the free-fermion counterpart of A ≤ 2M (§9.71). Covered spin chains: any d = 4 bond that becomes such a quadratic
+form under a Jordan–Wigner map ordering the two modes of each site (bond acts on two sites, so the JW strings stay
+inside the bond), and its conjugates by on-site unitaries u⊗u. Not covered: hidden free fermions (non-local maps
+other than JW), parafermions, interacting perturbations.
+Check (`ff4.py`): for 900 random bonds (m = 1, 2, 3, random rank of B) the Laurent exponents of det lie in
+[−rank B, rank B] and N ≤ (zeros of P) ≤ 2 rank B; random m = 2 bonds give N ∈ {0, 4} (c ∈ {0, 1}), entanglement
+slope of a random gapless one 1.004 vs N/4 = 1; two XX chains N = 8, entanglement c = 2.000. [numerical]
 
 ## C. Velocity-weighted bound at d = 4
 
-PLACEHOLDER_C
+What is proved at d = 4 [read from REPORT §9.71, §9.207 (C201)]: A = Σ_a c_a v_a ≤ C·M holds on (i) the quasi-free
+class with 2 modes per site (A ≤ 2M); (ii) the C201 exchange class with site space H0 ⊕ H1 of dimensions (1,3),
+(2,2), (3,1) (A ≤ 2M at V = 0, constant 1682 for 0 ≤ V/2t ≤ 1); (iii) decoupled stacks of two U(1) qubit chains
+(constant ≤ K_max log2 d); (iv) the critical Q = 4 ferromagnetic Potts chain (L(Le0 − E_L) ≤ 560.7 M).
+
+**Observation C1 [proved, elementary].** In each of (i)–(iv) c is already bounded directly (c ≤ 2 by Theorem B;
+one fast sector plus a twist-only register in (ii), so c ≤ 1; c ≤ 2 for two stacked qubit chains, each c ≤ 1 in the
+U(1) qubit class by the §9.207 theorem plus the XXZ IR; c = 1 for Q = 4 Potts). So no d = 4 class with a proved
+velocity-weighted bound is one in which c could a priori grow; the bound has not been tested where it would matter.
+
+**Observation C2 [heuristic, with a count].** The §9.207 proof does not extend to U(1) d = 4 bonds by the same method:
+every U(1) NN qubit bond is a twisted XXZ chain (Bethe integrable), while the U(1)-symmetric d = 4 bonds with charge
+q = (0,1,2,3) form a 39-dimensional normalised family (commutant of q⊗1 + 1⊗q: blocks 1,2,3,4,3,2,1, real dim 44;
+minus constant and 3 diagonal telescoping terms, minus scale), whose integrable points have measure zero. With
+U(1)×U(1) (two qubits per site, q = (0,1,0,1), (0,0,1,1), blocks of total charge (Q1,Q2) of sizes 1,2,1,2,4,2,1,2,1)
+the commutant has real dimension 36, normalised dimension 31. No extension was attempted.
+
+**What a velocity bound would give (Proposition C3) [proved given the hypotheses].** Hypotheses: (H1) h_n ∈ K_4
+(normalised so M(h_n) ≤ 1) with c(h_n) → ∞; (H2) A(h_n) ≤ C for all n (the velocity-weighted bound in some class
+containing the family). Then (a) a subsequence converges to some h_* ∈ K_4 (compactness, COMPACTNESS.md); (b) the
+central-charge-weighted mean velocity v̄_n = A_n/c_n ≤ C/c_n → 0, and by Markov at least half of c_n sits in sectors
+with v_a ≤ 2C/c_n. Not implied without further hypotheses: that h_* itself has a degenerate or gapless ground space,
+or that its low-energy physics controls that of h_n. That step needs (H3) a continuity statement, e.g. that a
+bond with a unique gapped ground state (or with a stable CFT and nonzero velocities) has a neighbourhood with
+bounded c; under (H3), h_* must be "singular" (degenerate ground space, possibly extensive, or zero velocity) and
+the family is described by degenerate perturbation theory on h_*'s ground space. If h_* is diagonal, that ground
+space is one of the faces of Theorem A1, and section D applies.
 
 ## D. Fixed-order perturbation theory about a classical face
 
-PLACEHOLDER_D
+Setting. h_n = h_* + ε_n V_n with h_* diagonal (face H), V_n NN in a compact set, ε_n → 0, on rings with
+tr A_H^L > 0. Order-k Schrieffer–Wolff / Kato effective Hamiltonian on the ground space P = span X_H(L):
+H_eff^{(k)} = Σ_{ℓ≤k} ε^ℓ (P V R V … R V P + lower corrections), R the reduced resolvent of the diagonal h_*.
+
+**Proposition D1 [proved, elementary].** (a) H_eff^{(k)} is a translation-invariant operator on span X_H whose terms
+act on at most k+1 consecutive sites and whose coefficients depend on the configuration within distance 1 of them
+(h_* diagonal NN: energy denominators only see bonds touching changed sites); so it has range ≤ k+3. Blocking k+3
+sites, it is a NN chain on an alphabet of at most N_H(k+3) ≤ 4^{k+3} letters (N_H(ℓ) = number of H-words of length
+ℓ). (b) Hence any "label" an order-k model resolves, i.e. a local degree of freedom it can distinguish and move,
+lives in an alphabet of size ≤ N_H(k+3) ~ ρ_H^{k+3}. A label mechanism needing N distinct exchangeable species
+therefore needs order k ≥ log N / log ρ_H − 3 ≥ log_4 N − 3. (c) Exchange of two labels then costs amplitude
+O(ε^k), so in the label-mechanism picture the label velocities are ≤ N^{−log(1/ε)/log ρ_H}·const, i.e. they decay as
+a power of N — consistent with (not a proof of) A = Σ c_a v_a bounded.
+
+What is and is not covered. D1 is not a bound on c: the order-k model is again a NN chain at larger local dimension,
+whose c is the same open problem. It says only that (i) a family that accumulates on a classical h_* and whose
+growth of c is produced at a fixed perturbative order k uses at most ~ρ^k label species, so growing c by labels at
+fixed k is impossible *unless* the order-k model itself has unbounded c (recursion); (ii) a growing label set forces
+the relevant order to grow with n, with power-law small label velocities. Not covered: families accumulating on
+non-diagonal h_*; non-perturbative regimes; families where c comes from something other than independent label
+species (e.g. a single interacting sector with large c).
 
 ## Files
 
+* `summary.py`: prints the A3 numbers from the sector files.
 * `faces4.py` → `faces4.json`: face enumeration, labels, witnesses, brute-force checks (~1 min).
 * `sectors4.py L order [rho_max]` → `sectors4_L{L}_o{order}.json`: first/second-order Krylov sectors for every face
   and every diagonal abelian conservation law (85 laws incl. generic).
