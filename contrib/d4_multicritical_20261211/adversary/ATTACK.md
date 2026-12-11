@@ -345,3 +345,75 @@ from it.
 | `r2_scan_D0.py` | uniform-vs-δ and J-modulated D = 0 surface window scans | 2 min |
 | `r2_v2_words.py` | Z2^3-allowed operators that break the reduced word; word counts | 20 s |
 | `r2_v4_sw.py` | d = 4 second-order PT: t2, single-particle cost, min f | 5 s |
+
+## Round 3 (2026-12-11): period2_qubit/DMRG.md (iDMRG on the J-modulated D = 0 surface)
+
+Method: I read DMRG.md, the committed `dmrg/logs`, `ladders.txt`, and the author's scratch directory `/tmp/p2run`, which
+holds the full outputs. I re-ran the author's `an2.py` on `/tmp/p2run/out3` and ran no new DMRG. I applied the required
+edits to DMRG.md directly, each marked "(corrected after adversary round 3)".
+
+### Incomplete work found (session cut-off)
+
+- **The committed data were stale.** `collect.sh` had last run at 08:24. `logs/B_21835.log` and `logs/B_2184.log` were
+  empty. The repo had no files for h = 2.1815 or 2.183, nothing at χ ≥ 96 for 2.1825, and no point-C scan. Yet the table
+  quoted these rows. The full runs had finished in `/tmp/p2run`, and C finished during this audit. **Fixed:** I re-ran
+  `collect.sh` (96 npz, 21 logs), which regenerated `ladders.txt`.
+- §(4) Point C was the placeholder "(filled below if the scan finished)". **Fixed:** filled from `scanC32.log`, χ = 32
+  only. Result: κ ≤ 7e−4 everywhere and ξ collapses at h ≈ 2.65. No c is claimed.
+
+### Spot-checks
+
+- A, h = 2.000: fit 1.020 ± 0.002 and local c 1.12, 1.03, 1.01, 1.02 **reproduce**. The pair amplitude −0.29 also
+  reproduces.
+- B, h = 2.1825: the table's "1.886 (χ ≤ 96)" was the author's interim value. With the χ = 128 run it is **1.958 ±
+  0.046** (local 1.79, 1.92, 1.87, 2.20). Every step from χ = 64 up has conv=False (320-sweep cap).
+- B, h = 2.1815: listed as part of the "c ≈ 1.9 sliver". **Wrong.** The local c reads 2.17 → 2.98 → 3.40 while κ
+  collapses 0.157 → 0.025 (dlnκ/dlnξ = −4.5 at 64→96), with conv=False. This is a crossover in which the state is
+  still changing, not a c ≈ 2 reading.
+- B, h = 2.183: 1.65, 1.50, 1.66, fit 1.59. This reproduces, and I added the missing values.
+
+### (1) Fairness of the comparison: **partly stands, needs scoping**
+
+- The hop ratio is matched at A (1.51 against 1.50). It is not matched at B (1.21, δ ≈ 0.15). The author compares B
+  with both δ = 3/16 and δ = 1/8 and with the width in units of t_AA, which is acceptable.
+- The protocols are **not** the same. The uniform width 0.0075 (1.780 to h_I = 1.7875; d2 README) comes from χ ≤ 256
+  iDMRG plus open chains to L = 256, where c reads 1.7 to 2.7 across the wedge. At B, only one point reaches χ = 128,
+  sweeps are capped, and most χ ≥ 48 runs did not converge. The calibration at U was done at χ ≤ 64 with converged runs.
+  So the B criterion (c ≈ 2 at χ ≤ 128) is stricter than the uniform one, and that **biases the B width low**. Under
+  the uniform's structural definition (the κ-ordered, slowly decaying region between κ → 0 and κ locking), the B wedge
+  is at most ≈ 2.1805 to 2.183. The width is then 0.001 to 0.003, and the 0.0015 gap between 2.180 and 2.1815 limits it.
+  That is still ≲ 0.02 t_AA against 0.06 t_AA. **The qualitative verdict at B survives** with a factor of 2 to 3 of
+  slack, but "c ≈ 1.9 at 2.1815 to 2.1825, width ≲ 0.002" is incorrect as written.
+- The uniform width is not obviously overestimated. Its lower edge is fixed by open-chain c stepping from 1 to 2 at
+  1.778 to 1.780. The uniform wedge may itself be a long crossover (d2 README), which affects both sides the same way.
+- At A the grid is Δh = 0.002, which is coarser than B's sliver. A B-sized c ≈ 2 window could fall between grid points.
+  The A claim stands only through κ = 0 at every χ = 48 scan point and the flat c = 1 ladder. Wording was fixed.
+
+### (2) "Large NNN pair amplitude ⇒ D = 0 not a property of the ground state": **unsound as stated**
+
+On a period-2 chain the one-site translation that makes ⟨σ⁺_iσ⁺_{i+2}⟩ odd at U is broken explicitly. A nonzero local
+amplitude is therefore symmetry-allowed and generic. It is a UV expectation value and does not measure a coupling in
+the IR effective theory, let alone a relevant one. The data also do not show the amplitude tracking c: it is about
+−0.10 at the c ≈ 2 point 2.1825 and about −0.20 at c ≈ 1.1 (2.175). The defensible statement is weaker: no symmetry
+protects the cancellation D = 0, so higher orders can generate D_AA. The claim was retagged from [numerical] to
+[heuristic] and reworded in the Verdict and the Density section. A real test would use the long-distance q = 0 pair
+correlator, or check whether the B window moves or widens when a higher-order D is tuned.
+
+### (3) Tagging and scope: **mostly stands, scope line added**
+
+The header tags every c as finite-χ, χ ≤ 128. I added an explicit scope paragraph covering four points, one D = 0
+parametrisation each, iDMRG only, χ = 32 only at C, the conv=False runs, and the cross-protocol comparison. The local-c
+column header was mislabelled: the first value is 32→48, not "χ 48→" as the A table implies. It is now labelled.
+
+### Required edits (applied in DMRG.md)
+
+1. Verdict B bullet: c ≈ 2 at the single point 2.1825 (1.96 ± 0.05, χ ≤ 128, capped sweeps). 2.1815 is a crossover.
+   Width 0.001 to 0.003 (grid-limited) against a uniform width from a stronger protocol.
+2. NNN-amplitude bullet: tagged [heuristic], stated as "not symmetry-protected", not "not a property of the ground state".
+3. Table B: 2.1815, 2.1825 and 2.183 rows corrected and completed. Column header fixed.
+4. §(4) C filled (χ = 32 only, no c).
+5. Main objection: convergence flags, the Δh limits at A and B, and the protocol mismatch.
+6. Files: data refreshed from `/tmp/p2run`.
+
+Still open (not fixable without new runs): χ = 128 at 2.1815 and 2.183, a finer grid in 2.180 to 2.1815, a C ladder,
+and an open-chain check at B.

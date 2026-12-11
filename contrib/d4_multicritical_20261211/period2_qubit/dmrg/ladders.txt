@@ -67,6 +67,22 @@
   chi=  32 E=-1.037810456646 S=1.56613 Sc=nan xi=    83.0 xi0=    19.4 xi1=    83.0 cat=0 m=+0.09459 B=+0.00097 Z=0.3330 c_xi=       c_xi0=       c_conf=       dlnm/dlnxi=      
   chi=  48 E=-1.037857252380 S=1.66783 Sc=nan xi=   107.8 xi0=    25.2 xi1=   107.8 cat=0 m=+0.07724 B=-0.00142 Z=0.3325 c_xi= 2.333 c_xi0= 2.337 c_conf=   nan dlnm/dlnxi=-0.775
   chi=  64 E=-1.037875196509 S=1.75088 Sc=nan xi=   140.0 xi0=    32.9 xi1=   140.0 cat=0 m=+0.06897 B=+0.00169 Z=0.3315 c_xi= 1.907 c_xi0= 1.876 c_conf=   nan dlnm/dlnxi=-0.433
+== p2_do0.1875_de0.1875_po1.00_pe-2.00_Jo1.00_Je2.00_h2.62000 _s32
+  chi=  32 E=-1.520886491480 S=1.62309 Sc=nan xi=    95.0 xi0=    22.5 xi1=    95.0 cat=0 m=+0.00000 B=-0.24684 Z=0.2732 c_xi=       c_xi0=       c_conf=       dlnm/dlnxi=      
+== p2_do0.1875_de0.1875_po1.00_pe-2.00_Jo1.00_Je2.00_h2.63000 _s32
+  chi=  32 E=-1.524164620554 S=1.56827 Sc=nan xi=    91.5 xi0=    21.8 xi1=    91.5 cat=0 m=+0.00001 B=-0.32740 Z=0.3860 c_xi=       c_xi0=       c_conf=       dlnm/dlnxi=      
+== p2_do0.1875_de0.1875_po1.00_pe-2.00_Jo1.00_Je2.00_h2.63500 _s32
+  chi=  32 E=-1.526259718226 S=1.51440 Sc=nan xi=    82.8 xi0=    20.0 xi1=    82.8 cat=0 m=-0.00069 B=-0.34476 Z=0.4522 c_xi=       c_xi0=       c_conf=       dlnm/dlnxi=      
+== p2_do0.1875_de0.1875_po1.00_pe-2.00_Jo1.00_Je2.00_h2.64000 _s32
+  chi=  32 E=-1.528709163122 S=1.43219 Sc=nan xi=    77.7 xi0=    19.0 xi1=    77.7 cat=0 m=-0.00000 B=-0.34331 Z=0.5293 c_xi=       c_xi0=       c_conf=       dlnm/dlnxi=      
+== p2_do0.1875_de0.1875_po1.00_pe-2.00_Jo1.00_Je2.00_h2.64500 _s32
+  chi=  32 E=-1.531576349733 S=1.24134 Sc=nan xi=    55.5 xi0=    14.5 xi1=    55.5 cat=0 m=+0.00049 B=-0.30149 Z=0.6223 c_xi=       c_xi0=       c_conf=       dlnm/dlnxi=      
+== p2_do0.1875_de0.1875_po1.00_pe-2.00_Jo1.00_Je2.00_h2.65000 _s32
+  chi=  32 E=-1.534983986007 S=0.55134 Sc=nan xi=    10.1 xi0=     4.2 xi1=    10.1 cat=0 m=+0.00000 B=-0.16090 Z=0.7232 c_xi=       c_xi0=       c_conf=       dlnm/dlnxi=      
+== p2_do0.1875_de0.1875_po1.00_pe-2.00_Jo1.00_Je2.00_h2.65500 _s32
+  chi=  32 E=-1.538649781571 S=0.44453 Sc=nan xi=     8.6 xi0=     4.0 xi1=     8.6 cat=0 m=+0.00000 B=-0.10851 Z=0.7398 c_xi=       c_xi0=       c_conf=       dlnm/dlnxi=      
+== p2_do0.1875_de0.1875_po1.00_pe-2.00_Jo1.00_Je2.00_h2.66000 _s32
+  chi=  32 E=-1.542370623640 S=0.40690 Sc=nan xi=     8.1 xi0=     3.8 xi1=     8.1 cat=0 m=-0.00000 B=-0.08710 Z=0.7480 c_xi=       c_xi0=       c_conf=       dlnm/dlnxi=      
 == p2_do0.1875_de0.2000_po1.00_pe-1.60_Jo1.00_Je1.50_h2.15000 _scan
   chi=  32 E=-1.232930690360 S=1.45896 Sc=nan xi=    15.4 xi0=     6.5 xi1=    15.4 cat=0 m=+0.04283 B=+0.01215 Z=0.1802 c_xi=       c_xi0=       c_conf=       dlnm/dlnxi=      
 == p2_do0.1875_de0.2000_po1.00_pe-1.60_Jo1.00_Je1.50_h2.16000 _scan
@@ -88,14 +104,43 @@
   chi=  32 E=-1.280653249817 S=1.46695 Sc=nan xi=    79.4 xi0=    19.1 xi1=    79.4 cat=0 m=+0.14083 B=-0.12774 Z=0.4714 c_xi=       c_xi0=       c_conf=       dlnm/dlnxi=      
   chi=  48 E=-1.280689601911 S=1.67248 Sc=nan xi=    99.1 xi0=    23.7 xi1=    99.1 cat=0 m=+0.02957 B=-0.18590 Z=0.4642 c_xi= 5.568 c_xi0= 5.688 c_conf=   nan dlnm/dlnxi=-7.047
   chi=  64 E=-1.280702179670 S=1.74462 Sc=nan xi=   134.5 xi0=    31.8 xi1=   134.5 cat=0 m=-0.00008 B=-0.18221 Z=0.4636 c_xi= 1.417 c_xi0= 1.465 c_conf=   nan dlnm/dlnxi=-19.517
+  chi=  96 E=-1.280710927258 S=1.83254 Sc=nan xi=   210.2 xi0=    49.2 xi1=   210.2 cat=0 m=-0.00009 B=-0.17681 Z=0.4634 c_xi= 1.182 c_xi0= 1.211 c_conf=   nan dlnm/dlnxi= 0.371
+  fit chi>=48: c=1.270 +- nan   (n=3)
 == p2_do0.1875_de0.2000_po1.00_pe-1.60_Jo1.00_Je1.50_h2.18000 _s48
   chi=  48 E=-1.280689396919 S=1.66850 Sc=nan xi=    98.8 xi0=    23.6 xi1=    98.8 cat=0 m=+0.03460 B=-0.18526 Z=0.4643 c_xi=       c_xi0=       c_conf=       dlnm/dlnxi=      
 == p2_do0.1875_de0.2000_po1.00_pe-1.60_Jo1.00_Je1.50_h2.18000 _scan
   chi=  32 E=-1.280653249817 S=1.46695 Sc=nan xi=    79.4 xi0=    19.1 xi1=    79.4 cat=0 m=-0.14083 B=-0.12774 Z=0.4714 c_xi=       c_xi0=       c_conf=       dlnm/dlnxi=      
+== p2_do0.1875_de0.2000_po1.00_pe-1.60_Jo1.00_Je1.50_h2.18150 _pin
+  chi=  32 E=-1.281379866569 S=1.41974 Sc=nan xi=    80.3 xi0=    19.2 xi1=    80.3 cat=0 m=+0.15658 B=-0.09115 Z=0.4969 c_xi=       c_xi0=       c_conf=       dlnm/dlnxi=      
+  chi=  48 E=-1.281407438614 S=1.52621 Sc=nan xi=   107.8 xi0=    25.7 xi1=   107.8 cat=0 m=+0.13635 B=-0.11102 Z=0.4938 c_xi= 2.174 c_xi0= 2.186 c_conf=   nan dlnm/dlnxi=-0.471
+  chi=  64 E=-1.281417019871 S=1.64180 Sc=nan xi=   136.1 xi0=    32.3 xi1=   136.1 cat=0 m=+0.10761 B=-0.13344 Z=0.4912 c_xi= 2.976 c_xi0= 2.992 c_conf=   nan dlnm/dlnxi=-1.016
+  chi=  96 E=-1.281424641621 S=1.82583 Sc=nan xi=   188.3 xi0=    44.3 xi1=   188.3 cat=0 m=+0.02500 B=-0.15571 Z=0.4888 c_xi= 3.398 c_xi0= 3.523 c_conf=   nan dlnm/dlnxi=-4.491
+  fit chi>=48: c=3.233 +- nan   (n=3)
 == p2_do0.1875_de0.2000_po1.00_pe-1.60_Jo1.00_Je1.50_h2.18250 _pin
   chi=  32 E=-1.281886821731 S=1.38055 Sc=nan xi=    78.7 xi0=    19.0 xi1=    78.7 cat=0 m=+0.16371 B=-0.06390 Z=0.5151 c_xi=       c_xi0=       c_conf=       dlnm/dlnxi=      
   chi=  48 E=-1.281910410320 S=1.47538 Sc=nan xi=   108.1 xi0=    25.9 xi1=   108.1 cat=0 m=+0.15147 B=-0.07596 Z=0.5128 c_xi= 1.792 c_xi0= 1.817 c_conf=   nan dlnm/dlnxi=-0.245
   chi=  64 E=-1.281918189910 S=1.55460 Sc=nan xi=   138.4 xi0=    33.1 xi1=   138.4 cat=0 m=+0.14063 B=-0.08833 Z=0.5111 c_xi= 1.924 c_xi0= 1.942 c_conf=   nan dlnm/dlnxi=-0.301
+  chi=  96 E=-1.281924191646 S=1.67311 Sc=nan xi=   202.7 xi0=    48.0 xi1=   202.7 cat=0 m=+0.12563 B=-0.09930 Z=0.5097 c_xi= 1.865 c_xi0= 1.912 c_conf=   nan dlnm/dlnxi=-0.296
+  chi= 128 E=-1.281926385659 S=1.76127 Sc=nan xi=   257.6 xi0=    60.6 xi1=   257.6 cat=0 m=+0.11201 B=-0.10638 Z=0.5089 c_xi= 2.204 c_xi0= 2.278 c_conf=   nan dlnm/dlnxi=-0.478
+  fit chi>=48: c=1.958 +- 0.046   (n=4)
+== p2_do0.1875_de0.2000_po1.00_pe-1.60_Jo1.00_Je1.50_h2.18300 _pin
+  chi=  32 E=-1.282147222892 S=1.35682 Sc=nan xi=    73.7 xi0=    18.0 xi1=    73.7 cat=0 m=+0.16433 B=-0.05067 Z=0.5247 c_xi=       c_xi0=       c_conf=       dlnm/dlnxi=      
+  chi=  48 E=-1.282169283161 S=1.45505 Sc=nan xi=   105.5 xi0=    25.4 xi1=   105.5 cat=0 m=+0.15450 B=-0.06054 Z=0.5223 c_xi= 1.645 c_xi0= 1.699 c_conf=   nan dlnm/dlnxi=-0.172
+  chi=  64 E=-1.282176364946 S=1.52594 Sc=nan xi=   140.1 xi0=    33.6 xi1=   140.1 cat=0 m=+0.14829 B=-0.06853 Z=0.5210 c_xi= 1.502 c_xi0= 1.535 c_conf=   nan dlnm/dlnxi=-0.145
+  chi=  96 E=-1.282181595748 S=1.62848 Sc=nan xi=   203.0 xi0=    48.3 xi1=   203.0 cat=0 m=+0.13848 B=-0.07742 Z=0.5198 c_xi= 1.659 c_xi0= 1.689 c_conf=   nan dlnm/dlnxi=-0.184
+  fit chi>=48: c=1.594 +- nan   (n=3)
+== p2_do0.1875_de0.2000_po1.00_pe-1.60_Jo1.00_Je1.50_h2.18350 _pin
+  chi=  32 E=-1.282411913472 S=1.33029 Sc=nan xi=    69.7 xi0=    17.4 xi1=    69.7 cat=0 m=+0.16532 B=-0.03343 Z=0.5349 c_xi=       c_xi0=       c_conf=       dlnm/dlnxi=      
+  chi=  48 E=-1.282432980924 S=1.43229 Sc=nan xi=   102.3 xi0=    25.1 xi1=   102.3 cat=0 m=+0.15691 B=-0.04263 Z=0.5322 c_xi= 1.598 c_xi0= 1.682 c_conf=   nan dlnm/dlnxi=-0.136
+  chi=  64 E=-1.282439488978 S=1.50062 Sc=nan xi=   138.0 xi0=    33.3 xi1=   138.0 cat=0 m=+0.15240 B=-0.04984 Z=0.5311 c_xi= 1.367 c_xi0= 1.436 c_conf=   nan dlnm/dlnxi=-0.097
+  chi=  96 E=-1.282444138343 S=1.59009 Sc=nan xi=   198.3 xi0=    47.6 xi1=   198.3 cat=0 m=+0.14611 B=-0.05616 Z=0.5301 c_xi= 1.481 c_xi0= 1.509 c_conf=   nan dlnm/dlnxi=-0.116
+  fit chi>=48: c=1.431 +- nan   (n=3)
+== p2_do0.1875_de0.2000_po1.00_pe-1.60_Jo1.00_Je1.50_h2.18400 _pin
+  chi=  32 E=-1.282681951109 S=1.31181 Sc=nan xi=    67.3 xi0=    17.0 xi1=    67.3 cat=0 m=+0.16497 B=-0.02043 Z=0.5444 c_xi=       c_xi0=       c_conf=       dlnm/dlnxi=      
+  chi=  48 E=-1.282701100045 S=1.40425 Sc=nan xi=    96.7 xi0=    24.1 xi1=    96.7 cat=0 m=+0.15826 B=-0.02323 Z=0.5426 c_xi= 1.529 c_xi0= 1.602 c_conf=   nan dlnm/dlnxi=-0.115
+  chi=  64 E=-1.282707592551 S=1.47588 Sc=nan xi=   133.2 xi0=    32.5 xi1=   133.2 cat=0 m=+0.15426 B=-0.03110 Z=0.5413 c_xi= 1.342 c_xi0= 1.431 c_conf=   nan dlnm/dlnxi=-0.080
+  chi=  96 E=-1.282711825081 S=1.55635 Sc=nan xi=   191.3 xi0=    46.3 xi1=   191.3 cat=0 m=+0.15015 B=-0.03499 Z=0.5406 c_xi= 1.334 c_xi0= 1.363 c_conf=   nan dlnm/dlnxi=-0.075
+  fit chi>=48: c=1.338 +- nan   (n=3)
 == p2_do0.1875_de0.2000_po1.00_pe-1.60_Jo1.00_Je1.50_h2.18500 _pin
   chi=  32 E=-1.283236578934 S=1.26682 Sc=nan xi=    59.7 xi0=    15.7 xi1=    59.7 cat=0 m=+0.16098 B=+0.01264 Z=0.5653 c_xi=       c_xi0=       c_conf=       dlnm/dlnxi=      
   chi=  48 E=-1.283253915907 S=1.35718 Sc=nan xi=    84.0 xi0=    21.7 xi1=    84.0 cat=0 m=+0.15431 B=+0.01420 Z=0.5642 c_xi= 1.582 c_xi0= 1.666 c_conf=   nan dlnm/dlnxi=-0.124

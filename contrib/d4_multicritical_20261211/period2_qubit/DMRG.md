@@ -5,6 +5,12 @@ assistant run; nothing here has had human review). Tags as in CONTRIBUTING.md. c
 assumed IR CFT, read from iDMRG entanglement scaling S = (c/6) ln ξ along a χ ladder. All c values are [numerical]
 finite-χ estimates (χ ≤ 128) and **not** asymptotic.
 
+Scope (corrected after adversary round 3): four period-2 points (A, B, C, plus the U calibration), one D = 0
+parametrisation each, iDMRG only, χ ≤ 128 (χ = 32 only at C). Many χ ≥ 48 runs stopped at the sweep cap with
+conv=False (listed in the logs). The uniform width it is compared against came from a stronger protocol (χ ≤ 256 plus
+open chains to L = 256), so the comparison is across protocols. The negative verdict covers these points only, not the
+whole D = 0 surface.
+
 ## Verdict
 
 The J-modulated D = 0 surface is **not** a more robust c ≈ 2 region than the uniform candidate. It is less robust.
@@ -12,13 +18,22 @@ The J-modulated D = 0 surface is **not** a more robust c ≈ 2 region than the u
 * Point A (J_e = 1.2, matched direct/NNN hop ratio to the uniform δ = 3/16 candidate): no c ≈ 2 reading anywhere.
   The whole intermediate region between the c = 1 liquid and the gapped phase reads c = 1.02 to 1.05, and the staggered
   chirality κ never orders. [numerical]
-* Point B (J_e = 1.5, p_e = −1.6, the adversary's 0.44 point): c ≈ 1.9 only in a sliver h ≈ 2.1815 to 2.1825
-  (width ≲ 0.002 in h), against ≈ 0.0075 for the uniform candidate. [numerical]
-* In both period-2 points the next-nearest-neighbour pair amplitude ⟨σ⁺_iσ⁺_{i+2} + h.c.⟩, which is the
-  microscopic order parameter of the zero-momentum pairing D_AA, is large (0.03 to 0.44 in magnitude). In the uniform
-  chain it is odd under translation by one site of the original frame, so it can only appear by spontaneous breaking: the stored
-  uniform ladders give ≤ 0.01 at χ ≥ 96 (up to 0.08 at χ ≤ 48 near h = 1.781, decaying with χ), my U runs ≤ 2e−3. The second-order cancellation D = 0 is therefore not a
-  property of the microscopic ground state. [numerical]
+* Point B (J_e = 1.5, p_e = −1.6, the adversary's 0.44 point): a c ≈ 2 reading at one grid point only, h = 2.1825
+  (fit χ 48–128: c = 1.96 ± 0.05; local 1.79, 1.92, 1.87, 2.20; χ ≥ 64 runs hit the sweep cap). The neighbours read
+  c_xi = 2.2 → 3.0 → 3.4 with κ collapsing at 2.1815 (an unconverged crossover, not c ≈ 2) and 1.5 to 1.7 at 2.183.
+  The κ-ordered, slowly decaying wedge (the uniform chain's structural definition) spans at most ≈ 2.1805 to 2.183.
+  Width ≈ 0.001 to 0.003 in h, limited by the grid, against ≈ 0.0075 for the uniform candidate (different protocol).
+  In units of t_AA: ≲ 0.02 against 0.06. (corrected after adversary round 3) [numerical, finite χ]
+* At both period-2 points the next-nearest-neighbour pair amplitude ⟨σ⁺_iσ⁺_{i+2} + h.c.⟩ is large (0.03 to 0.44 in
+  magnitude) [numerical]. In the uniform chain it is odd under translation by one site of the original frame, so it
+  appears there only by spontaneous breaking: the stored uniform ladders give ≤ 0.01 at χ ≥ 96 (up to 0.08 at χ ≤ 48
+  near h = 1.781, decaying with χ), and my U runs give ≤ 2e−3. On the period-2 chains that symmetry is broken
+  explicitly, so a nonzero local amplitude is symmetry-allowed and generic. It is a short-distance expectation value. It
+  does **not** by itself show a nonzero, let alone relevant, zero-momentum pairing coupling in the IR. It shows only that
+  no symmetry protects the second-order cancellation D = 0, so higher orders can generate D_AA. The amplitude also does
+  not track c: it is about −0.1 at the c ≈ 2 point 2.1825 and about −0.2 at the c ≈ 1.1 point 2.175. A real test would
+  use the long-distance q = 0 pair correlator, or the dependence of the window on a tuned higher-order D. (corrected
+  after adversary round 3) [heuristic]
 * The free-model c_free = 2 window of the second-order SW model is not where the microscopic c ≈ 2 lies, in either the
   uniform chain or the period-2 chains. The microscopic intermediate region sits at the free model's band-empty edge
   h_empty, inside an interval that is 5 to 10 times narrower than the free-model window. [numerical] The free-model
@@ -85,38 +100,42 @@ at Δh = 0.002 resolution).** The uniform chain at the same direct/NNN ratio has
 
 ## (3) Point B: J_e = 1.5, p_e = −1.6, d_e = 0.2 [numerical]
 
-| h | local c (χ 32→48→64→96→128) | fit χ ≥ 48 | κ_stag (χ = 32, 48, 64, 96) | dln κ / dln ξ | B | ⟨Z⟩ |
+| h | local c (χ 32→48, 48→64, 64→96, 96→128; corrected after adversary round 3: the first value is 32→48) | fit χ ≥ 48 | κ_stag (χ = 32, 48, 64, 96) | dln κ / dln ξ | B | ⟨Z⟩ |
 |---|---|---|---|---|---|---|
 | 2.175 | 1.50, 1.16, 1.15, 1.08 | 1.137 ± 0.012 | → 0 | — | −0.20 | 0.388 |
-| 2.180 | 5.6, 1.42, 1.18 | 1.27 | 0.14, 0.03, 0, 0 | — | −0.18 | 0.463 |
-| 2.1815 | 2.17, 2.98, … | | 0.157, 0.136, 0.108, … | −0.4 to −1.0 | −0.13 | 0.491 |
-| 2.1825 | 1.79, 1.92, 1.87, … | 1.886 (χ ≤ 96) | 0.164, 0.151, 0.141, 0.126 | −0.2 to −0.3 | −0.10 | 0.510 |
-| 2.183 | 1.65, 1.50, … | | 0.164, 0.155, 0.148 | −0.1 | −0.07 | 0.521 |
+| 2.180 | 5.6, 1.42, 1.18 (χ 48→64→96) | 1.27 (n = 3) | 0.14, 0.03, 0, 0 | — | −0.18 | 0.463 |
+| 2.1815 | 2.17, 2.98, 3.40 (χ 48→64→96; κ collapses, not c ≈ 2) | 3.2 (unphysical; conv=False) | 0.157, 0.136, 0.108, … | −0.4 to −1.0 | −0.13 | 0.491 |
+| 2.1825 | 1.79, 1.92, 1.87, 2.20 (χ 48→…→128) | **1.958 ± 0.046** (χ 48–128; χ ≥ 64 conv=False) | 0.164, 0.151, 0.141, 0.126 | −0.2 to −0.3 | −0.10 | 0.510 |
+| 2.183 | 1.65, 1.50, 1.66 | 1.59 | 0.164, 0.155, 0.148 | −0.1 | −0.07 | 0.521 |
 | 2.1835 | 1.60, 1.37, 1.48 | 1.43 | 0.165, 0.157, 0.152, 0.146 | −0.1 | −0.06 | 0.530 |
 | 2.184 | 1.53, 1.34, 1.33 | 1.34 | 0.165, 0.158, 0.154, 0.150 | −0.05 | −0.03 | 0.541 |
 | 2.185 | 1.58, 1.29, 1.26 | 1.27 | 0.161, 0.154, 0.152, 0.148 | −0.05 | +0.01 | 0.563 |
 | 2.1875 | (χ = 48 only: ξ = 31) | | 0 | | +0.17 | 0.643 |
 
 So B shows the uniform pattern (c = 1, then a κ-ordered c ≈ 2 wedge in which κ decays slowly with χ, then a κ-locked
-strip, then a gap), but the c ≈ 2 wedge is only about h = 2.1815 to 2.1825. **c ≈ 2 window width at B ≈ 0.001 to
-0.002**, i.e. 0.006 to 0.012 in units of t_AA, against 0.0075 (0.06 t_AA) for the uniform chain at δ = 3/16 and about
+strip, then a gap). The c ≈ 2 reading, however, is at the single grid point 2.1825, and the κ-ordered wedge is at most
+≈ 2.1805 to 2.183 (corrected after adversary round 3). **c ≈ 2 window width at B ≈ 0.001 to 0.003, limited by the
+grid** (Δh = 0.0005 inside 2.1815 to 2.1835, but 0.0015 between 2.180 and 2.1815), i.e. ≲ 0.02 in units of t_AA, against 0.0075 (0.06 t_AA) for the uniform chain at δ = 3/16 and about
 0.008 at δ = 1/8 (the d2 contrib's table; the matched-ratio δ ≈ 0.15 lies between). The κ decay exponent in the B wedge
 (dln κ/dln ξ ≈ −0.2 to −0.3) is smaller than the uniform wedge's (−0.43), i.e. B is closer to locking.
 
 The pair amplitude B changes sign near h = 2.1845, but the c ≈ 2 sliver (2.1825) is not at that zero, so the
 sliver is not simply "where the microscopic pairing vanishes". [numerical]
 
-## (4) Point C
+## (4) Point C (added in adversary round 3 from the author's finished `logs/scanC32.log`) [numerical, χ = 32 only]
 
-(filled below if the scan finished)
+χ = 32, chirality-seeded scan, h = 2.62 to 2.66: κ_stag ≤ 7e−4 everywhere (no κ order). ξ = 95, 92, 83, 78, 55 at
+h = 2.62 to 2.645, collapsing to 10 at 2.65 and 8 at 2.655 to 2.66. Pair amplitude −0.25 to −0.34. No ladder was run,
+so c is not measured at C. At χ = 32 C looks like A (no κ-ordered wedge). This is a single-χ reading, and no width is
+claimed.
 
 ## Density and locking signs
 
 * ⟨Z⟩ in the intermediate regions is comparable to the uniform wedge (U: 0.30 to 0.41 across 1.782 to 1.786; A: 0.30
   to 0.55; B wedge: 0.49 to 0.51). So the period-2 points are compared at similar density, unlike R8.
 * Zero-momentum pairing: the NNN pair amplitude is 0.2 to 0.44 at A and 0.03 to 0.2 at B, against ≤ 0.01 at U for χ ≥ 96 (symmetry-forbidden there).
-  This is the microscopic face of D_AA: the D = 0 cancellation holds only at second order (README R4) and is not
-  protected. A natural reading is that the induced pairing gaps the second mode at A (c = 1 throughout) and leaves only a
+  This is consistent with the D = 0 cancellation holding only at second order (README R4) and not being protected by
+  symmetry. It is not evidence that D_AA is relevant (see the Verdict; corrected after adversary round 3). A natural reading is that the induced pairing gaps the second mode at A (c = 1 throughout) and leaves only a
   sliver at B. [heuristic]
 * κ locking: at B the chirality saturates (dln κ/dln ξ → −0.05) already at h = 2.183, only ≈ 0.001 above the
   sliver.
@@ -127,7 +146,10 @@ All c values are iDMRG at χ ≤ 128 with capped sweep counts, without open-chai
 needed χ up to 256 (iDMRG) and open chains to L = 384 for its c ≈ 1.97, and even there a slow crossover to c = 1 is not
 excluded. A c ≈ 2 phase whose ξ(χ) only develops at larger χ could hide at A; but at A the χ = 48 to 128 ladder is
 flat at c = 1.01 to 1.03 and κ is zero, which is the c = 1 signature and is not what the uniform wedge shows at the same χ.
-The B sliver width is resolved only to Δh = 0.0005 to 0.001 and only at χ ≤ 96.
+The B sliver width is resolved only to Δh = 0.0005 to 0.0015. Only h = 2.1825 reaches χ = 128, and its χ ≥ 64 steps
+and most χ ≥ 48 B runs stopped at the 320-sweep cap (conv=False), while the U calibration converged. At A the c ≈ 2
+search grid is Δh = 0.002 (χ = 48, 0.0005 only above 2.0065), which is coarser than B's sliver. The A conclusion rests
+on κ = 0 at every scan point and the flat c = 1 ladder, not on the grid. (corrected after adversary round 3)
 
 ## Files and runtimes (4 shared cores, 1 thread per run)
 
@@ -137,6 +159,7 @@ The B sliver width is resolved only to Δh = 0.0005 to 0.001 and only at χ ≤ 
 | `dmrg/an2.py` | d2 table script (unchanged); `dmrg/ladders.txt` is its output for all runs (`python an2.py chimin=48`) |
 | `dmrg/hwin.py` | free-model c_free = 2 interval in h; output `dmrg/logs/hwin.log` |
 | `dmrg/logs/` | run logs (RESULT lines, transfer-matrix spectra, sweep counts, wall times) |
+| `dmrg/logs/`, `dmrg/npz/`, `dmrg/ladders.txt` | refreshed in adversary round 3 by re-running the author's `/tmp/p2run/collect.sh`. The committed copy had been taken at 08:24, before the 2.1815/2.183/2.1835/2.184 ladders, the χ = 128 run at 2.1825 and the C scan finished, so those table rows had no files behind them |
 | `dmrg/npz/` | per-(h, χ) measurements (E, S, ξ, κ, pair amplitudes, TM spectra); states (.h5) not committed |
 
 Runtimes: χ = 32 stage 1 to 1.5 min; χ = 48 2 to 4 min; χ = 64 3 to 6 min; χ = 96 6 to 12 min; χ = 128 ≈ 15 min (4

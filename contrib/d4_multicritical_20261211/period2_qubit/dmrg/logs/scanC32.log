@@ -1,0 +1,98 @@
+WARNING : final DMRG state not in canonical form up to norm_tol=1.00e-03: norm_err=5.64e-03
+WARNING : final DMRG state not in canonical form up to norm_tol_final=1.00e-10: norm_err=2.10e-04, calling psi.canonical_form()
+RESULT p2_do0.1875_de0.1875_po1.00_pe-2.00_Jo1.00_Je2.00_h2.62000 cat=0 chi=16 chiact=16 E=-1.5232959898199 S=1.38851204,1.35806539 xi=51.225 xi0=12.135 xi1=51.225 kstag=+0.20203819 Z=0.3871527,0.3944814 kuni=+1.6e-04 nxs=-3.38e-04 nxu=-0.09872 dzz=+3.33e-03 dpp=+1.60e-02 | eps0=0.02 t=15
+   TM0 (0.082407,+0.3019) (0.082407,-0.3019) (0.180131,-0.0000) (0.342144,+0.3015) (0.342144,-0.3015) (0.413620,-0.0000) (0.433117,-0.5824) (0.433117,+0.5824) (0.489315,-0.8368) (0.489315,+0.8368) (0.583181,+0.0000) (0.587161,-0.2796) (0.587161,+0.2796) (0.691855,-0.0000) (0.732258,-0.4809)
+   TM1 (0.019522,+0.8488) (0.019522,-0.8488) (0.206430,-0.5504) (0.206430,+0.5504) (0.217599,-0.8477) (0.217599,+0.8477) (0.462472,-0.8502) (0.462472,+0.8502) (0.464308,+0.0000) (0.570633,-0.3323) (0.570633,+0.3323) (0.592837,-0.5732)
+WARNING : final DMRG state not in canonical form up to norm_tol=1.00e-03: norm_err=3.22e-03
+WARNING : final DMRG state not in canonical form up to norm_tol_final=1.00e-10: norm_err=7.47e-04, calling psi.canonical_form()
+WARNING : final DMRG state not in canonical form up to norm_tol=1.00e-03: norm_err=5.23e-02
+WARNING : final DMRG state not in canonical form up to norm_tol_final=1.00e-10: norm_err=6.55e-04, calling psi.canonical_form()
+WARNING : final DMRG state not in canonical form up to norm_tol_final=1.00e-10: norm_err=7.58e-04, calling psi.canonical_form()
+WARNING : final DMRG state not in canonical form up to norm_tol_final=1.00e-10: norm_err=7.55e-05, calling psi.canonical_form()
+WARNING : final DMRG state not in canonical form up to norm_tol_final=1.00e-10: norm_err=9.04e-05, calling psi.canonical_form()
+WARNING : final DMRG state not in canonical form up to norm_tol_final=1.00e-10: norm_err=6.35e-05, calling psi.canonical_form()
+WARNING : final DMRG state not in canonical form up to norm_tol_final=1.00e-10: norm_err=9.14e-05, calling psi.canonical_form()
+WARNING : final DMRG state not in canonical form up to norm_tol_final=1.00e-10: norm_err=9.07e-05, calling psi.canonical_form()
+WARNING : final DMRG state not in canonical form up to norm_tol_final=1.00e-10: norm_err=9.15e-05, calling psi.canonical_form()
+WARNING : final DMRG state not in canonical form up to norm_tol_final=1.00e-10: norm_err=9.23e-05, calling psi.canonical_form()
+RESULT p2_do0.1875_de0.1875_po1.00_pe-2.00_Jo1.00_Je2.00_h2.62000 cat=0 chi=32 chiact=32 E=-1.5208864914798 S=1.65436687,1.59180749 xi=95.023 xi0=22.547 xi1=95.023 kstag=+0.00000095 Z=0.2732357,0.2732357 kuni=+2.1e-13 nxs=-8.38e-12 nxu=-0.24684 dzz=+3.99e-03 dpp=+2.28e-02 | idmrg sweeps=180 conv=False dE=6.2e-10 dS=0.0e+00 eps=0 dtype=complex128 t=85
+   TM0 (0.044351,+0.2798) (0.044351,-0.2798) (0.100667,-0.0000) (0.190113,-0.2793) (0.190113,+0.2793) (0.223247,+0.5523) (0.223247,-0.5523) (0.246573,+0.0000) (0.284102,-0.0000) (0.293706,+0.8124) (0.293706,-0.8124) (0.310514,+0.2761) (0.310514,-0.2761) (0.345856,+0.5254) (0.345856,-0.5254)
+   TM1 (0.010524,-0.8599) (0.010524,+0.8599) (0.109779,+0.5819) (0.109779,-0.5819) (0.122188,+0.8598) (0.122188,-0.8598) (0.251050,+0.8619) (0.251050,-0.8619) (0.299351,+0.3309) (0.299351,-0.3309) (0.320825,+0.5824) (0.320825,-0.5824)
+WARNING : final DMRG state not in canonical form up to norm_tol=1.00e-03: norm_err=1.22e-01
+WARNING : norm_err=4.07e-03 still too high after environment_sweeps
+WARNING : final DMRG state not in canonical form up to norm_tol_final=1.00e-10: norm_err=4.07e-03, calling psi.canonical_form()
+WARNING : final DMRG state not in canonical form up to norm_tol=1.00e-03: norm_err=9.31e-03
+WARNING : final DMRG state not in canonical form up to norm_tol_final=1.00e-10: norm_err=5.83e-04, calling psi.canonical_form()
+WARNING : final DMRG state not in canonical form up to norm_tol_final=1.00e-10: norm_err=6.29e-05, calling psi.canonical_form()
+WARNING : final DMRG state not in canonical form up to norm_tol_final=1.00e-10: norm_err=2.43e-05, calling psi.canonical_form()
+WARNING : final DMRG state not in canonical form up to norm_tol_final=1.00e-10: norm_err=2.49e-05, calling psi.canonical_form()
+WARNING : final DMRG state not in canonical form up to norm_tol_final=1.00e-10: norm_err=2.49e-05, calling psi.canonical_form()
+WARNING : final DMRG state not in canonical form up to norm_tol_final=1.00e-10: norm_err=2.49e-05, calling psi.canonical_form()
+WARNING : final DMRG state not in canonical form up to norm_tol_final=1.00e-10: norm_err=2.49e-05, calling psi.canonical_form()
+WARNING : final DMRG state not in canonical form up to norm_tol_final=1.00e-10: norm_err=2.49e-05, calling psi.canonical_form()
+WARNING : final DMRG state not in canonical form up to norm_tol_final=1.00e-10: norm_err=2.49e-05, calling psi.canonical_form()
+RESULT p2_do0.1875_de0.1875_po1.00_pe-2.00_Jo1.00_Je2.00_h2.63000 cat=0 chi=32 chiact=32 E=-1.5241646205536 S=1.60486087,1.53167182 xi=91.525 xi0=21.832 xi1=91.525 kstag=+0.00001224 Z=0.3860016,0.3860016 kuni=-5.9e-14 nxs=-8.67e-13 nxu=-0.32740 dzz=-5.02e-03 dpp=+2.59e-02 | idmrg sweeps=180 conv=False dE=4.3e-11 dS=0.0e+00 eps=0 dtype=complex128 t=154
+   TM0 (0.045804,-0.2842) (0.045804,+0.2842) (0.095823,+0.0000) (0.180064,+0.2821) (0.180064,-0.2821) (0.224460,-0.0000) (0.230405,-0.5624) (0.230405,+0.5624) (0.274025,+0.0000) (0.276944,+0.0000) (0.304278,-0.2819) (0.304278,+0.2819) (0.334160,-0.2965) (0.334160,+0.2965) (0.400114,-0.0000)
+   TM1 (0.010926,-0.8578) (0.010926,+0.8578) (0.112678,+0.5747) (0.112678,-0.5747) (0.115632,-0.8584) (0.115632,+0.8584) (0.241818,+0.8560) (0.241818,-0.8560) (0.287511,+0.8502) (0.287511,-0.8502) (0.315157,-0.5810) (0.315157,+0.5810)
+WARNING : final DMRG state not in canonical form up to norm_tol=1.00e-03: norm_err=1.16e-01
+WARNING : norm_err=4.44e-03 still too high after environment_sweeps
+WARNING : final DMRG state not in canonical form up to norm_tol_final=1.00e-10: norm_err=4.44e-03, calling psi.canonical_form()
+WARNING : final DMRG state not in canonical form up to norm_tol=1.00e-03: norm_err=1.75e-02
+WARNING : final DMRG state not in canonical form up to norm_tol_final=1.00e-10: norm_err=8.36e-04, calling psi.canonical_form()
+WARNING : final DMRG state not in canonical form up to norm_tol_final=1.00e-10: norm_err=7.06e-05, calling psi.canonical_form()
+WARNING : final DMRG state not in canonical form up to norm_tol_final=1.00e-10: norm_err=2.97e-05, calling psi.canonical_form()
+WARNING : final DMRG state not in canonical form up to norm_tol_final=1.00e-10: norm_err=3.95e-05, calling psi.canonical_form()
+WARNING : final DMRG state not in canonical form up to norm_tol_final=1.00e-10: norm_err=1.29e-05, calling psi.canonical_form()
+WARNING : final DMRG state not in canonical form up to norm_tol_final=1.00e-10: norm_err=3.38e-06, calling psi.canonical_form()
+WARNING : final DMRG state not in canonical form up to norm_tol_final=1.00e-10: norm_err=3.29e-06, calling psi.canonical_form()
+WARNING : final DMRG state not in canonical form up to norm_tol_final=1.00e-10: norm_err=4.27e-06, calling psi.canonical_form()
+WARNING : final DMRG state not in canonical form up to norm_tol_final=1.00e-10: norm_err=4.82e-06, calling psi.canonical_form()
+RESULT p2_do0.1875_de0.1875_po1.00_pe-2.00_Jo1.00_Je2.00_h2.63500 cat=0 chi=32 chiact=32 E=-1.5262597182257 S=1.54968773,1.47910455 xi=82.806 xi0=19.993 xi1=82.806 kstag=-0.00069449 Z=0.4521508,0.4521508 kuni=-5.5e-14 nxs=-1.51e-12 nxu=-0.34476 dzz=-1.04e-02 dpp=+2.76e-02 | idmrg sweeps=180 conv=False dE=3.4e-12 dS=0.0e+00 eps=0 dtype=complex128 t=221
+   TM0 (0.050018,+0.2839) (0.050018,-0.2839) (0.097555,-0.0000) (0.179980,+0.2828) (0.179980,-0.2828) (0.212651,-0.0000) (0.216237,-0.0000) (0.244717,-0.5649) (0.244717,+0.5649) (0.262814,-0.2854) (0.262814,+0.2854) (0.290246,+0.0273) (0.290246,-0.0273) (0.303061,-0.2847) (0.303061,+0.2847)
+   TM1 (0.012076,+0.8581) (0.012076,-0.8581) (0.116458,+0.8584) (0.116458,-0.8584) (0.120977,-0.5747) (0.120977,+0.5747) (0.224659,-0.8547) (0.224659,+0.8547) (0.239335,-0.8569) (0.239335,+0.8569) (0.306208,-0.5614) (0.306208,+0.5614)
+WARNING : final DMRG state not in canonical form up to norm_tol=1.00e-03: norm_err=9.76e-02
+WARNING : norm_err=3.31e-03 still too high after environment_sweeps
+WARNING : final DMRG state not in canonical form up to norm_tol_final=1.00e-10: norm_err=3.31e-03, calling psi.canonical_form()
+WARNING : final DMRG state not in canonical form up to norm_tol=1.00e-03: norm_err=7.67e-03
+WARNING : final DMRG state not in canonical form up to norm_tol_final=1.00e-10: norm_err=9.48e-04, calling psi.canonical_form()
+WARNING : final DMRG state not in canonical form up to norm_tol_final=1.00e-10: norm_err=2.70e-05, calling psi.canonical_form()
+WARNING : final DMRG state not in canonical form up to norm_tol_final=1.00e-10: norm_err=2.33e-05, calling psi.canonical_form()
+WARNING : final DMRG state not in canonical form up to norm_tol_final=1.00e-10: norm_err=2.33e-05, calling psi.canonical_form()
+WARNING : final DMRG state not in canonical form up to norm_tol_final=1.00e-10: norm_err=2.33e-05, calling psi.canonical_form()
+WARNING : final DMRG state not in canonical form up to norm_tol_final=1.00e-10: norm_err=2.33e-05, calling psi.canonical_form()
+RESULT p2_do0.1875_de0.1875_po1.00_pe-2.00_Jo1.00_Je2.00_h2.64000 cat=0 chi=32 chiact=32 E=-1.5287091631224 S=1.46276687,1.40161769 xi=77.706 xi0=19.035 xi1=77.706 kstag=-0.00000013 Z=0.5293321,0.5293321 kuni=-1.2e-15 nxs=+1.11e-13 nxu=-0.34331 dzz=-1.57e-02 dpp=+2.88e-02 | idmrg sweeps=120 conv=True dE=2.1e-11 dS=2.6e-09 eps=0 dtype=complex128 t=270
+   TM0 (0.052534,-0.2800) (0.052534,+0.2800) (0.088476,+0.0000) (0.171657,+0.2776) (0.171657,-0.2776) (0.173941,+0.0000) (0.176413,+0.0000) (0.229607,+0.2656) (0.229607,-0.2656) (0.242151,-0.0200) (0.242151,+0.0200) (0.268198,-0.2767) (0.268198,+0.2767) (0.269073,-0.5538) (0.269073,+0.5538)
+   TM1 (0.012869,+0.8599) (0.012869,-0.8599) (0.103893,-0.8603) (0.103893,+0.8603) (0.129755,-0.5817) (0.129755,+0.5817) (0.184947,+0.8630) (0.184947,-0.8630) (0.224149,+0.8628) (0.224149,-0.8628) (0.259785,+0.8479) (0.259785,-0.8479)
+WARNING : final DMRG state not in canonical form up to norm_tol=1.00e-03: norm_err=7.97e-02
+WARNING : norm_err=2.24e-03 still too high after environment_sweeps
+WARNING : final DMRG state not in canonical form up to norm_tol_final=1.00e-10: norm_err=2.24e-03, calling psi.canonical_form()
+WARNING : final DMRG state not in canonical form up to norm_tol_final=1.00e-10: norm_err=8.01e-04, calling psi.canonical_form()
+WARNING : final DMRG state not in canonical form up to norm_tol_final=1.00e-10: norm_err=2.27e-06, calling psi.canonical_form()
+WARNING : final DMRG state not in canonical form up to norm_tol_final=1.00e-10: norm_err=2.17e-06, calling psi.canonical_form()
+WARNING : final DMRG state not in canonical form up to norm_tol_final=1.00e-10: norm_err=2.17e-06, calling psi.canonical_form()
+WARNING : final DMRG state not in canonical form up to norm_tol_final=1.00e-10: norm_err=2.17e-06, calling psi.canonical_form()
+RESULT p2_do0.1875_de0.1875_po1.00_pe-2.00_Jo1.00_Je2.00_h2.64500 cat=0 chi=32 chiact=32 E=-1.5315763497327 S=1.26074467,1.22193450 xi=55.469 xi0=14.516 xi1=55.469 kstag=+0.00049067 Z=0.6222621,0.6222621 kuni=+1.7e-14 nxs=-1.39e-12 nxu=-0.30149 dzz=-1.94e-02 dpp=+2.80e-02 | idmrg sweeps=100 conv=True dE=2.2e-12 dS=2.8e-08 eps=0 dtype=complex128 t=312
+   TM0 (0.068888,+0.2652) (0.068888,-0.2652) (0.097429,+0.0000) (0.165399,+0.0000) (0.170851,+0.2415) (0.170851,-0.2415) (0.223489,-0.0020) (0.223489,+0.0020) (0.245635,+0.0000) (0.270565,-0.0000) (0.275818,+0.2366) (0.275818,-0.2366) (0.279787,-0.2181) (0.279787,+0.2181) (0.295883,-0.2273)
+   TM1 (0.018028,+0.8658) (0.018028,-0.8658) (0.106283,+0.8774) (0.106283,-0.8774) (0.164076,-0.6091) (0.164076,+0.6091) (0.202740,-0.8915) (0.202740,+0.8915) (0.216105,-0.9019) (0.216105,+0.9019) (0.255496,-0.8662) (0.255496,+0.8662)
+WARNING : final DMRG state not in canonical form up to norm_tol=1.00e-03: norm_err=4.29e-02
+WARNING : final DMRG state not in canonical form up to norm_tol_final=1.00e-10: norm_err=8.65e-04, calling psi.canonical_form()
+WARNING : final DMRG state not in canonical form up to norm_tol_final=1.00e-10: norm_err=2.04e-07, calling psi.canonical_form()
+WARNING : final DMRG state not in canonical form up to norm_tol_final=1.00e-10: norm_err=2.53e-09, calling psi.canonical_form()
+WARNING : final DMRG state not in canonical form up to norm_tol_final=1.00e-10: norm_err=2.53e-09, calling psi.canonical_form()
+WARNING : final DMRG state not in canonical form up to norm_tol_final=1.00e-10: norm_err=2.53e-09, calling psi.canonical_form()
+WARNING : final DMRG state not in canonical form up to norm_tol_final=1.00e-10: norm_err=2.53e-09, calling psi.canonical_form()
+RESULT p2_do0.1875_de0.1875_po1.00_pe-2.00_Jo1.00_Je2.00_h2.65000 cat=0 chi=32 chiact=32 E=-1.5349839860075 S=0.55150273,0.55116905 xi=10.122 xi0=4.249 xi1=10.122 kstag=+0.00000000 Z=0.7232191,0.7232194 kuni=+7.7e-13 nxs=-2.85e-06 nxu=-0.16090 dzz=-1.89e-02 dpp=+2.35e-02 | idmrg sweeps=100 conv=True dE=3.1e-13 dS=2.8e-11 eps=0 dtype=complex128 t=353
+   TM0 (0.235362,+0.2278) (0.235362,-0.2278) (0.239594,-0.0000) (0.247898,-0.1667) (0.247898,+0.1667) (0.262781,+0.1023) (0.262781,-0.1023) (0.278171,-0.0052) (0.278171,+0.0052) (0.286544,-0.0000) (0.310769,-0.0000) (0.311364,-0.1578) (0.311364,+0.1578) (0.335698,-0.1202) (0.335698,+0.1202)
+   TM1 (0.098792,+0.8753) (0.098792,-0.8753) (0.126691,-1.0000) (0.136196,-1.0000) (0.188590,-0.8702) (0.188590,+0.8702) (0.235334,-1.0000) (0.268607,-1.0000) (0.347279,+1.0000) (0.350027,-0.8575) (0.350027,+0.8575) (0.367070,-0.6935)
+WARNING : final DMRG state not in canonical form up to norm_tol=1.00e-03: norm_err=2.45e-03
+WARNING : final DMRG state not in canonical form up to norm_tol_final=1.00e-10: norm_err=9.52e-04, calling psi.canonical_form()
+WARNING : final DMRG state not in canonical form up to norm_tol_final=1.00e-10: norm_err=3.88e-08, calling psi.canonical_form()
+RESULT p2_do0.1875_de0.1875_po1.00_pe-2.00_Jo1.00_Je2.00_h2.65500 cat=0 chi=32 chiact=32 E=-1.5386497815706 S=0.44895021,0.44011561 xi=8.630 xi0=4.022 xi1=8.630 kstag=+0.00000000 Z=0.7398253,0.7398253 kuni=+1.0e-15 nxs=+8.44e-14 nxu=-0.10851 dzz=-1.83e-02 dpp=+2.27e-02 | idmrg sweeps=100 conv=True dE=1.7e-13 dS=1.7e-13 eps=0 dtype=complex128 t=393
+   TM0 (0.248648,-0.0000) (0.306725,+0.0000) (0.309203,-0.0000) (0.345407,-0.0000) (0.351132,+0.0000) (0.354996,-0.1777) (0.354996,+0.1777) (0.356073,-0.1584) (0.356073,+0.1584) (0.406231,+0.0828) (0.406231,-0.0828) (0.410233,+0.1432) (0.410233,-0.1432) (0.417679,+0.0000) (0.446131,+0.1305)
+   TM1 (0.115878,+1.0000) (0.123156,-1.0000) (0.165871,-1.0000) (0.205744,+0.8872) (0.205744,-0.8872) (0.238281,-1.0000) (0.288737,-0.8436) (0.288737,+0.8436) (0.393101,-1.0000) (0.441106,+1.0000) (0.475502,-0.8618) (0.475502,+0.8618)
+WARNING : final DMRG state not in canonical form up to norm_tol_final=1.00e-10: norm_err=1.56e-05, calling psi.canonical_form()
+WARNING : final DMRG state not in canonical form up to norm_tol_final=1.00e-10: norm_err=1.01e-08, calling psi.canonical_form()
+RESULT p2_do0.1875_de0.1875_po1.00_pe-2.00_Jo1.00_Je2.00_h2.66000 cat=0 chi=32 chiact=32 E=-1.5423706236405 S=0.41264079,0.40115107 xi=8.087 xi0=3.766 xi1=8.087 kstag=-0.00000000 Z=0.7480105,0.7480105 kuni=-1.2e-15 nxs=+1.55e-13 nxu=-0.08710 dzz=-1.85e-02 dpp=+2.31e-02 | idmrg sweeps=100 conv=True dE=1.1e-13 dS=3.8e-12 eps=0 dtype=complex128 t=434
+   TM0 (0.265521,+0.0000) (0.311047,+0.0000) (0.311932,-0.0000) (0.331988,-0.0000) (0.349361,-0.0000) (0.401727,+0.0000) (0.420244,+0.1657) (0.420244,-0.1657) (0.442398,-0.0000) (0.455716,-0.0000) (0.459179,+0.1527) (0.459179,-0.1527) (0.493560,-0.0000) (0.502048,+0.0000) (0.503413,+0.1276)
+   TM1 (0.123653,+1.0000) (0.131419,+1.0000) (0.165044,-1.0000) (0.227424,+1.0000) (0.290589,-0.9084) (0.290589,+0.9084) (0.347598,+1.0000) (0.363343,-0.8358) (0.363343,+0.8358) (0.456007,-1.0000) (0.502475,+1.0000) (0.524015,-1.0000)
+# done 434s

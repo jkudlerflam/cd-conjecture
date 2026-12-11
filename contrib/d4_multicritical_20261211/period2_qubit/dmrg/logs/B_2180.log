@@ -60,3 +60,14 @@ WARNING : final DMRG state not in canonical form up to norm_tol_final=1.00e-10: 
 WARNING : final DMRG state not in canonical form up to norm_tol_final=1.00e-10: norm_err=9.18e-06, calling psi.canonical_form()
 WARNING : final DMRG state not in canonical form up to norm_tol_final=1.00e-10: norm_err=9.18e-06, calling psi.canonical_form()
 WARNING : final DMRG state not in canonical form up to norm_tol_final=1.00e-10: norm_err=9.19e-06, calling psi.canonical_form()
+WARNING : final DMRG state not in canonical form up to norm_tol_final=1.00e-10: norm_err=9.19e-06, calling psi.canonical_form()
+WARNING : final DMRG state not in canonical form up to norm_tol_final=1.00e-10: norm_err=9.20e-06, calling psi.canonical_form()
+WARNING : final DMRG state not in canonical form up to norm_tol_final=1.00e-10: norm_err=9.21e-06, calling psi.canonical_form()
+WARNING : final DMRG state not in canonical form up to norm_tol_final=1.00e-10: norm_err=9.22e-06, calling psi.canonical_form()
+WARNING : final DMRG state not in canonical form up to norm_tol_final=1.00e-10: norm_err=9.23e-06, calling psi.canonical_form()
+WARNING : final DMRG state not in canonical form up to norm_tol_final=1.00e-10: norm_err=9.25e-06, calling psi.canonical_form()
+WARNING : final DMRG state not in canonical form up to norm_tol_final=1.00e-10: norm_err=9.27e-06, calling psi.canonical_form()
+RESULT p2_do0.1875_de0.2000_po1.00_pe-1.60_Jo1.00_Je1.50_h2.18000 cat=0 chi=96 chiact=96 E=-1.2807109272579 S=1.86062088,1.80445244 xi=210.187 xi0=49.161 xi1=210.187 kstag=-0.00008978 Z=0.4634124,0.4634124 kuni=+2.1e-14 nxs=-9.09e-13 nxu=-0.17681 dzz=-1.59e-02 dpp=+2.87e-02 | idmrg sweeps=320 conv=False dE=8.8e-13 dS=0.0e+00 eps=0 dtype=complex128 t=736
+   TM0 (0.020341,+0.3040) (0.020341,-0.3040) (0.033772,+0.0000) (0.066086,-0.0000) (0.073344,+0.3065) (0.073344,-0.3065) (0.080822,-0.0000) (0.091878,+0.2988) (0.091878,-0.2988) (0.101759,-0.0025) (0.101759,+0.0025) (0.107683,-0.6110) (0.107683,+0.6110) (0.114440,+0.3067) (0.114440,-0.3067)
+   TM1 (0.004758,-0.8482) (0.004758,+0.8482) (0.042977,-0.8472) (0.042977,+0.8472) (0.051675,+0.5430) (0.051675,-0.5430) (0.072116,+0.8505) (0.072116,-0.8505) (0.088146,-0.8475) (0.088146,+0.8475) (0.116139,-0.8405) (0.116139,+0.8405)
+# done 736s

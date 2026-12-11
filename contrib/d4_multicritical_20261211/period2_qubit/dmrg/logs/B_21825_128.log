@@ -1,0 +1,22 @@
+# resume: 4 stages done, continuing from out3/p2_do0.1875_de0.2000_po1.00_pe-1.60_Jo1.00_Je1.50_h2.18250_chi96_pin.h5
+# loaded out3/p2_do0.1875_de0.2000_po1.00_pe-1.60_Jo1.00_Je1.50_h2.18250_chi96_pin.h5 [96, 96] complex128
+WARNING : final DMRG state not in canonical form up to norm_tol_final=1.00e-10: norm_err=3.81e-05, calling psi.canonical_form()
+WARNING : final DMRG state not in canonical form up to norm_tol_final=1.00e-10: norm_err=7.92e-06, calling psi.canonical_form()
+WARNING : final DMRG state not in canonical form up to norm_tol_final=1.00e-10: norm_err=6.95e-06, calling psi.canonical_form()
+WARNING : final DMRG state not in canonical form up to norm_tol_final=1.00e-10: norm_err=5.82e-06, calling psi.canonical_form()
+WARNING : final DMRG state not in canonical form up to norm_tol_final=1.00e-10: norm_err=4.79e-06, calling psi.canonical_form()
+WARNING : final DMRG state not in canonical form up to norm_tol_final=1.00e-10: norm_err=3.89e-06, calling psi.canonical_form()
+WARNING : final DMRG state not in canonical form up to norm_tol_final=1.00e-10: norm_err=3.12e-06, calling psi.canonical_form()
+WARNING : final DMRG state not in canonical form up to norm_tol_final=1.00e-10: norm_err=2.49e-06, calling psi.canonical_form()
+WARNING : final DMRG state not in canonical form up to norm_tol_final=1.00e-10: norm_err=1.98e-06, calling psi.canonical_form()
+WARNING : final DMRG state not in canonical form up to norm_tol_final=1.00e-10: norm_err=1.60e-06, calling psi.canonical_form()
+WARNING : final DMRG state not in canonical form up to norm_tol_final=1.00e-10: norm_err=1.34e-06, calling psi.canonical_form()
+WARNING : final DMRG state not in canonical form up to norm_tol_final=1.00e-10: norm_err=1.20e-06, calling psi.canonical_form()
+WARNING : final DMRG state not in canonical form up to norm_tol_final=1.00e-10: norm_err=1.17e-06, calling psi.canonical_form()
+WARNING : final DMRG state not in canonical form up to norm_tol_final=1.00e-10: norm_err=1.28e-06, calling psi.canonical_form()
+WARNING : final DMRG state not in canonical form up to norm_tol_final=1.00e-10: norm_err=1.70e-06, calling psi.canonical_form()
+WARNING : final DMRG state not in canonical form up to norm_tol_final=1.00e-10: norm_err=2.23e-06, calling psi.canonical_form()
+RESULT p2_do0.1875_de0.2000_po1.00_pe-1.60_Jo1.00_Je1.50_h2.18250 cat=0 chi=128 chiact=128 E=-1.2819263856594 S=1.78197306,1.74056541 xi=257.649 xi0=60.575 xi1=257.649 kstag=+0.11201191 Z=0.5088996,0.5088996 kuni=-3.1e-15 nxs=+1.81e-13 nxu=-0.10638 dzz=-1.70e-02 dpp=+2.73e-02 | idmrg sweeps=320 conv=False dE=2.1e-12 dS=0.0e+00 eps=0 dtype=complex128 t=543
+   TM0 (0.016508,+0.2972) (0.016508,-0.2972) (0.024085,-0.0000) (0.053353,-0.2987) (0.053353,+0.2987) (0.054220,+0.0000) (0.059551,+0.0000) (0.068583,+0.0000) (0.081973,+0.2993) (0.081973,-0.2993) (0.083398,+0.2965) (0.083398,-0.2965) (0.088195,+0.5965) (0.088195,-0.5965) (0.092476,-0.0000)
+   TM1 (0.003881,+0.8515) (0.003881,-0.8515) (0.030633,-0.8509) (0.030633,+0.8509) (0.041972,-0.5535) (0.041972,+0.5535) (0.063197,-0.8509) (0.063197,+0.8509) (0.064397,-0.8519) (0.064397,+0.8519) (0.079979,-0.8473) (0.079979,+0.8473)
+# done 543s
