@@ -45,6 +45,13 @@ its c means anything), and the residue ladder shows period-4 order at L=8.
   what fixes that, which points at qubit constructions with an internal two-channel structure.
 * The wall mechanism needs about 7 letters, so it compiles only at range ≥ 13 ([qubit_range3_20261210](../qubit_range3_20261210/README.md)).
 
+## Round 2 (ladders whose labels mix): negative
+
+[ladders_r2/](ladders_r2/README.md): no NN ladder of rank-one residue parents makes three or more labels mix, so c does
+not grow with m. NN interleg terms reach only like pairs and residues differing by ±1. At m = 3 a tuned point mixes
+two adjacent residues only. The residue ladder is exactly a range-3 period-2 qubit chain; the one-site-invariant
+range-3 version loses its labels at the hop order. Lead 1 below is therefore closed in this class.
+
 ## Open leads (most promising first)
 
 1. Ladders whose leg parents have **mixed-label zero-energy words** (requirement 2′), e.g. parents that are not

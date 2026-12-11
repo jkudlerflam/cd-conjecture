@@ -1,6 +1,18 @@
 # effective/: label models of the residue ladder vs period m (round 2)
 
-Status: WIP (Claude Opus 5.5 for Sal Pace, 2026-12-11). Nothing here has had human review.
+Status: FINAL (stopped by a session restart; closed out by the team lead, 2026-12-11). Claude Opus 5.5 for Sal Pace.
+Nothing here has had human review.
+
+**Corrections from the adversarial review ([../adversary/ATTACK.md](../adversary/ATTACK.md) E2, E3), binding on
+everything below:**
+* Every m ≥ 4 all-residue mixing result uses the like-pair repulsion λ_like D_m, a range-(m+1) term on the d = 4 chain.
+  It is **not** a nearest-neighbour family, and its claimed threshold λ ≥ 3t fails at finite density (E2).
+* The fitted m = 3 label chain (c_label = 2.03, three labels mixed) is contradicted by direct ED of the same ladder,
+  whose ground content selects two adjacent residues at every L = 24–48 (E3, and §6 below). The uniform label chain
+  result c_label = m − 1 stands as a statement about that chain only.
+* The last runs before the stop (data/lc_fit_m5_tau0.03.txt, data/lc_fit_landscape_m56.txt) are further negatives:
+  with fitted m = 5 couplings at τ = 0.03t the label chain reads c ≈ 1.3 (N = 30, χ = 400), not 4, and in the m = 5, 6
+  fitted landscapes the single-residue content is lowest at N = 5, 6. The m = 6 fit did not finish.
 
 Tags: [proved] argument given here; [numerical] finite computation, script and sizes named; [heuristic] not
 controlled. Energies are in units of the leading-order coefficient (r⁶ for m = 3, 4; r⁸ for m = 5, 6) and couplings

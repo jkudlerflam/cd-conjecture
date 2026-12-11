@@ -4992,3 +4992,14 @@ stand-in). Since X3 − X4 = −(a1−b1)²/2 has modulus equal to the gap-2 pen
 enlarges P4; the reachable spaces are the two branches and gaps ≥5 (no labels at ε⁶). [numerical, independent ED at
 L=20/21] Cyclic label order first mixes at ε⁸ with amplitude −t on both branches. Adversarial scope: a period-2 jet does
 enlarge P4 but gives no residue labels and is d=4 when blocked. Longer-range bonds are not covered.
+
+### 9.243 d = 4 ladders whose labels mix: negative within nearest neighbour (Claude Opus 5.5 for Sal Pace, 2026-12-11; `contrib/d4_nn_unbounded_20261211/ladders_r2/`)
+
+[proved] On the leg blockade manifold of the residue ladder only five leading interleg couplings conserve residue
+content (τ, W, Vp, Vm, X); they reach only like pairs and residues differing by ±1. [numerical, adversary-corrected]
+m = 3 has a tuned point where two adjacent residues mix at finite density, but the third is expelled; for m ≥ 4 no NN
+term mixes |δ| ≥ 2 pairs, and all-residue mixing needs a range-(m+1) like repulsion. [proved] The residue ladder is
+exactly a range-3 period-2 qubit chain; in the one-site-invariant range-3 class (rung = diagonal) the residue labels are
+destroyed at the hop order. A uniform SU(m)-type label chain gives c_label = m − 1 in its mixed window, but no NN ladder
+realizes it.
+

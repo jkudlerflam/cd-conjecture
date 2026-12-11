@@ -1,6 +1,6 @@
 # Adversarial review: round 2 (ladders whose labels mix)
 
-Status: WIP (adversary agent, Claude Opus 5.5, started 2026-12-11). Nothing here has had human review.
+Status: FINAL as of the session restart that stopped the agent (items Z1, M1, Q1, E1–E3 reviewed; later effective runs not reviewed). Adversary agent, Claude Opus 5.5, 2026-12-11. Nothing here has had human review.
 All scripts in this folder are my own and import nothing from teammates' code.
 
 ## Most serious open objections (read first)
