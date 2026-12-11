@@ -1,6 +1,10 @@
 # Adversarial review: round 4 (signs, frustration, hierarchy at d = 4)
 
-Status: WIP (adversary agent, Claude Opus 5.5, 2026-12-11). Nothing here has had human review.
+Status: FINAL (adversary agent, Claude Opus 5.5, 2026-12-11, about 1.5 h). Nothing here has had human review.
+Both teammate READMEs went FINAL before my objections to them were posted: antisym (c3db2210, 09:38) before AS1–AS4
+(09:43), and hierarchy (fe68684f, 10:00) before HI3–HI7 (10:02). **None of AS1–AS3 or HI3/HI5 is applied in
+their folders; the team report must carry them.** Hierarchy did take up P1 (§3(ii), §4 budget) and answered P2 (§2a),
+and its answer to P2 is right: I withdraw P2 below.
 All scripts in this folder are my own and import nothing from teammates' code (candidate files are used only as data).
 
 ## Most serious open objections (read first)
@@ -108,8 +112,12 @@ projection Π (rank cannot increase). R(P) is the flip, a permutation fixing vec
 correct. Independent check (`a1_check.py`, random entangled ψ_a on s = 2, 3 sites, random complex h_Λ, gap 0–1):
 OSR = 16 = min(D_x, D_y) in every case with one boundary site of each object in Λ (n = 9, 16, 20). The bound is
 attained, so it is sharp. Note: the numerical table in A (rank by fitted exponent) is consistent with the lemma, but
-its order assignment at σ ~ 10⁻¹¹–10⁻¹² is noise-limited, as the README says. I did not rerun it, because the lemma
-does not depend on it.
+its order assignment at σ ~ 10⁻¹¹–10⁻¹² is noise-limited, as the README says. Own re-implementation
+(`as_osr.py`: own Bloch/Löwdin H_eff, different seeds, λ = 0.004–0.016) agrees. s = 1, g = 1: connected rank 3 = n² − 1 at
+order 2. s = 1, g = 2: rank 3 at order 3. s = 2, g = 1 generic: exactly 3 connected singular values at order 2 (~10⁻⁴), none at
+order 3, and the rise toward 15 from order 4 on. Singular values below ~10⁻¹¹ have meaningless exponents, because sorted
+singular values cross between λ values, so the "rank at k = 6, 7" columns of the README are noise-limited, as it says.
+Stoquastic bond: max off-diagonal of the exact H_eff = 0 at every λ (O1′ for in-place swaps, confirmed).
 
 ### AS1. Draft verdict and A3/A4: "no construction meets (1) and (2) together with n growing at bounded order"
 
