@@ -1,12 +1,14 @@
 # labels_r3/domain_types: domain-wall (kink) type labels at d = 4
 
-Status: WIP (draft of results; numerics still running). Claude Opus 5.5 for Sal Pace, 2026-12-11. Nothing here has
+Status: FINAL (2026-12-11). Claude Opus 5.5 for Sal Pace, 2026-12-11. Nothing here has
 had human review. Tags: [proved] = argument given here; [numerical] = finite check, script named; [heuristic] = not
 controlled; [read] = cited.
 
 ## Verdict
 
-**Wall-type labels give no growing label set at fixed d = 4 NN.** A label carried by the *type* of a wall needs
+**Walls between phases related by an on-site symmetry or by translation, without internal states, give no growing
+mixing label set at fixed d = 4 NN** (scope per adversary DW1; walls with internal states, emergent symmetries of
+higher-order effective models and non-on-site (MPO) symmetries are not covered). A label carried by the *type* of a wall needs
 q(n) → ∞ degenerate phases. At d = 4 these phases are either related by an on-site symmetry, and then there are at
 most a bounded number of them for every bond (A1), or they are translates of a period-q order, and then the wall type
 is a phase shift, i.e. a residue, and the round-2 obstruction applies (A2), or they are accidental, and coexistence
@@ -22,7 +24,7 @@ are not conserved; at full kink density their label sector is degenerate or orde
 | A1′ | Concretely: a diagonal Z_q acts on two sites through one of finitely many pair-charge laws, so for large q the bond is also invariant under a torus containing Z_q, and the q "phases" either coincide or break a continuous symmetry. | proved |
 | A1″ | Frustration-free bonds: uniform product phases α^⊗L that are isolated zero-energy states number at most 8. | proved |
 | A2 | Translation-related phases (period-q orders): the wall type is a shift s ∈ Z_q. Two walls pass by moving the middle domain by s₂ − s₁ sites; for one-object-per-period orders this is one object moving min(|s₂ − s₁|, q − |s₂ − s₁|) sites, which needs effective range > ⌊q/2⌋ for all pairs, order k ≳ q/6 around a classical face. Same structure as round 2 (residue labels). | proved for one-object-per-period orders; heuristic in general |
-| A3 | Accidental coexistence of q unrelated phases costs q − 1 tunings in a normalised bond space of real dimension 254: generically q ≤ 255, and any growing family needs ever-higher codimension. | heuristic |
+| A3 | Accidental coexistence of q unrelated phases costs q − 1 tunings in a normalised bond space of real dimension 239: generically q ≤ 240, and any growing family needs ever-higher codimension. | heuristic |
 | B1 | Domain-variable (3-site) wall models are exactly NN chains in kink variables s_j = φ_{j+1} − φ_j (up to a Z_q flux sector). | proved + numerical (1e-14) |
 | B2 | Abelian (Z_q) walls: the passing rule φ_j → φ_{j−1} + φ_{j+1} − φ_j is the swap of kink types, and hopping is the same rule. Like pairs have no move, so the chain is the swap minus its diagonal: unlike neighbours favoured at the hop scale (O3's easy-plane side), sign gauge-irrelevant, c = q − 1 (reads 2.0–2.1 at q = 3, 4 and 3.80 vs SU(4) calibration 3.74 at L = 8). All requirements met, but an internal Z_q needs d ≥ q: at d = 4 this is n = 4, c = 3. | proved (mapping, sign) / numerical (c) |
 | B3 | Potts (S_q) walls, q ≥ 4: types not conserved (only kink number and Z_q). Frustrated sign: frustration-free with degenerate ground space (q = 4: E₀ = −L exactly; q = 5: degeneracy 14, 51, 119, 326 at L = 3..6). Stoquastic sign, full kink density: c reading falls with L and with q (q = 4: 1.0 → 0.68 with gap ∝ 1/L²; q = 5: c_half → 0.13; q = 6: 0.08). At kink density 1/2 readings are 2.0 (q = 3), 2.6 (q = 4), unresolved for q = 5. Irrelevant at d = 4 (q ≤ 4 by A1). | numerical |
@@ -38,9 +40,9 @@ equations of degree ≤ 2. By Milnor's bound (Milnor 1964: a real algebraic set 
 ≤ D has at most D(2D − 1)^{m−1} connected components), Sym(h) has at most 2·3³¹ components. Let ψ be a ground state
 (or a symmetry-broken phase, as a state on the quasi-local algebra) invariant under the identity component G₀; then
 its orbit is G/Stab(ψ) with G₀ ⊂ Stab(ψ), so it has at most |G/G₀| ≤ 2·3³¹ elements. Antiunitary symmetries at most
-double this. If ψ is not G₀-invariant, a continuous symmetry is broken: in a 1D quantum ground state this requires a
-conserved order parameter (ferromagnet-like), the ground states form a continuum and walls between them are not
-topologically protected. ∎ The constant is useless numerically; the point is that it does not depend on h, so no
+double this. ∎ [heuristic addendum] If ψ is not G₀-invariant, a continuous symmetry is broken: in a 1D quantum ground
+state this needs a conserved order parameter (ferromagnet-like), the ground states form a continuum, and walls
+between them are not topologically protected. The constant is useless numerically; the point is that it does not depend on h, so no
 family h_n can have q(n) → ∞ symmetry-related discrete phases.
 
 **A1′ [proved].** Why, concretely: a diagonal u = diag(ω^{a_1}, …, ω^{a_4}) enters the bond only through which of the
@@ -64,7 +66,9 @@ density wave with one object per period, wall = a gap of q + s). Two walls pass 
 with the walls adjacent, this is one object moving by s₂ − s₁ sites: an effective Hamiltonian of range R moves objects
 by at most R − 1 sites, and the cheapest representative of a shift difference in Z_q is up to ⌊q/2⌋ sites, so all
 pairs pass at the same order only if R − 1 ≥ ⌊q/2⌋, i.e. order k ≥ ⌊q/2⌋/3 around a classical face (nogo D1: R ≤ 3k + 1). The passing amplitudes then differ by powers of the small parameter between
-near and far shifts: label-dependent exchange, which is the round-2 situation (labels are positions mod q).
+near and far shifts: label-dependent exchange, which is the round-2 situation (labels are positions mod q). The alternative, passing by
+single-site steps, goes through intermediate wall types (s₁ + δ, s₂ − δ) (B1): if those are degenerate the types are
+not conserved, so the multi-step route destroys the label rather than exchanging it (adversary DW1).
 General period-q patterns whose translates are locally distinguishable in a short window (de Bruijn-type crystals,
 window ~log₄ q) would evade the linear bound, but selecting such a crystal as an isolated ground state of an order-k
 effective model needs 4^{3k+1} ≳ q (an isolated periodic ground state of a range-R classical model has period ≤ its
@@ -73,8 +77,8 @@ obstruction O2 and nogo D1(b)]. Classical d = 4 NN faces themselves have isolate
 (nogo A1: disjoint cycles of K4°) [proved].
 
 **A3 [heuristic].** Phases not related by any symmetry are degenerate only on a codimension-(q − 1) set (Gibbs phase
-rule). The normalised d = 4 NN bond space has real dimension 254 (256 minus constant and scale), so q is generically
-≤ 255, and a family with q(n)
+rule). The normalised d = 4 NN bond space has real dimension 239 (256 minus constant, scale and the 15 telescoping
+directions a⊗1 − 1⊗a), so q is generically ≤ 240, and a family with q(n)
 → ∞ needs an emergent or non-on-site symmetry (not covered by A1: MPO/non-invertible symmetries, e.g. self-dual
 points, and symmetries of an effective model at order k; the latter fall under A1 applied to the order-k effective
 model, whose site dimension grows with k).
@@ -122,7 +126,8 @@ SU(q − 1)-type structure.
   q = 5: c_half 0.35, 0.13 (L = 6→8→10), gap 0.135, 0.048, 0.018 (exponential: ordering).
 * At kink density 1/2 (stoquastic sign, k = 0, even N only) the readings are larger and unresolved: q = 3 (= the Z_3
   shift model) c_half(8→12) = 2.01; q = 4 c_chord 3.19 / 2.97 at L = 8 / 12, c_half(8→12) = 2.56 (L = 10, odd N:
-  degenerate, discarded); q = 5 c_chord 4.17 at L = 8 (chord fits at L = 8 read ~25 % high at c = 3).
+  degenerate, discarded); q = 5 c_chord 4.17 at L = 8 (chord fits at L = 8 read ~25 % high at c = 3; the L = 12 run did not finish in the
+  10-minute budget).
   The Potts model is the shift model plus label-changing recolourings that break U(1)^{q−1} to kink number × Z_q, so
   c ≤ q − 1 is the natural expectation; whether c grows with q at finite kink density was not settled. It does not
   matter for d = 4: Potts walls with q phases need an on-site S_q, i.e. q ≤ 4 states (A1).
@@ -157,3 +162,12 @@ visible (obstruction O2). Protected internal multiplets need Sym(h): finitely ma
 * `c_scan.py` — ring ED (numerics/tools SectorQ) in kink variables, entanglement c estimates → `data/c_*.txt`.
 * `check_literal.py` — literal d = 4 Potts-wall bond vs first-order kink model → `data/check_literal.txt`.
 * `../../candidates/r3_dw_potts_kinks.py` (control), `../../candidates/r3_dw_kinkvars4.py` (d = 4 ceiling, n = 4).
+
+## Responses to the adversary (labels_r3/adversary/ATTACK.md)
+
+* DW1 (scope): accepted. Headline now names the class; the continuous-breaking sentence of A1 is marked heuristic;
+  A2 states that the multi-step passing route destroys the wall type; A3 dimension corrected to 239.
+* DW2 (reproduction of B2/B3 numerics, including the warning that eigsh under-counts the q = 4 multiplets): noted;
+  the degeneracies quoted here come from full diagonalisation (s_hamiltonian_full). Agreed that the q = 4 shift chain
+  is the Δ = 0 anisotropic SU(4)/SU(3) family already scored by the starting-points thread: B2's content is the
+  identification of wall passing with that chain and of (2′) with the missing like-pair move, not a new c.
