@@ -7,7 +7,7 @@ one-site translation invariant (TI) on the qubit ring; every qubit is counted.
 **Bottom line.** No exact compiler below the codeword bound was found. For d=3 the search covered l=2, 3, 4 at
 r=4, 5, and in every case the residual stays bounded away from 0, or reaches small values only while ||Q|| diverges.
 Two exact reformulations come out of this. One of them, Lemma O, is a range-independent obstruction that rules out
-all short-word (l < l_min) codes tested. No gapped analysis was attempted (part (b)) because there is no ungapped
+every short-word (l < l_min) code tested. No gapped analysis was attempted (part (b)) because there is no ungapped
 candidate to gap.
 
 ## Setting
@@ -48,11 +48,11 @@ V -> Vg turns h into g h g^{-1}, and that conjugation runs over all bonds.
 | 2 | 5 | same, 2 seeds | f_min = 0.05327 (both identical) |
 | 2, 3 | any | Lemma O: random codes, optimised codes | relative commutator 0.14 to 0.28 (N=3,4) |
 | 2 | any | minimise the Lemma O commutator over Gr(3,4), BFGS, 6 restarts | c_min = 0.063 (> 0 in every restart) |
-| 3 | any | same over Gr(3,8), restarts in `logs/overlap_min_d3_l3.log` | c_min >= 0.16 |
+| 3 | any | same over Gr(3,8), 2 restarts (third killed for time) | c_min = 0.16 |
 | 3 | 5 | gradient, 1 seed (killed after 10 iterations, unregularised, V not saved) | f = 6.6e-4, still decreasing; see the caveat on norms below |
 | 4 | 5 | random codes | 72 of 81 bond directions not achievable (only the 9 trivial one-site/identity ones work) |
 | 4 | 5 | gradient, 1 seed, 200 iterations | f 0.53 -> 0.0136, but max ||(Q,B)|| grows to 858; exact rank deficiency stays 72; with Tikhonov weight 1e-6 the same V gives f_lam = 0.029 |
-| 4 | 5 | product-state codes (classical words dressed by position-dependent one-qubit unitaries), all 560 word sets | see `logs/lu_dressed_d3_l4_r5.log` |
+| 4 | 5 | product-state codes (classical words dressed by position-dependent one-qubit unitaries), 80 random word sets with one Haar dressing each | 36 to 44 of 81 directions not achievable; none feasible |
 
 f is the relative squared residual summed over the 81 matrix-unit bonds (0 means exact for all bonds).
 
@@ -82,5 +82,5 @@ So one-site TI is essential, and no lower bound for dressed codes can be obtaine
 
 `feas.py` (solver and literal ring check `ring_check`), `sanity.py` (seconds), `scan_random.py d l r`,
 `optimize.py d l r seed iters [--lam=x]` (about 1 to 3 s per iteration at l=4), `overlap.py rand d l seed`,
-`overlap_min.py d l restarts` (minutes), `scan_cls.py d l r [indep]`, `lu_dressed.py 3 4 5 1` (about 20 min).
+`overlap_min.py d l restarts` (minutes), `scan_cls.py d l r [indep]`, `lu_dressed.py 3 4 5 1 80` (about 4 min).
 Logs are in `logs/`.
