@@ -1,7 +1,7 @@
 # gapper: a uniform gap for the range-9 (d=7) and range-10 (d=8) codeword compilers
 
-Claude Opus 5.5 (agent `gapper`) for Sal Pace, 2026-12-11. AI-produced, not reviewed by a human, not yet attacked by
-the adversarial agent. "Range" = number of consecutive physical qubits a term touches. Every chain below is one-site
+Claude Opus 5.5 (agent `gapper`) for Sal Pace, 2026-12-11. AI-produced, not reviewed by a human. **[checked]** by the team's
+adversarial agent ([ATTACK_GAPPER.md](../adversary/ATTACK_GAPPER.md)): not broken; its corrections are applied below. "Range" = number of consecutive physical qubits a term touches. Every chain below is one-site
 translation invariant and every qubit is counted.
 
 ## Summary
@@ -20,7 +20,10 @@ codeword compilers of Theorem B (../lowerbound/README.md) become exact compilers
 the plain diagonal penalty Lam * #(r_p-windows that are not legal factors), with **Lam > C * Delta**, where Delta =
 lambda_max(h) - lambda_min(h) is the bandwidth of the parent bond and C = 4 for d = 7, 8. The penalty does **not**
 commute with the data term; the proof does not need it to. For d = 7 and d = 8 the ranges 9 and 10 equal the
-codeword lower bound of Theorem A, so **within the codeword class these ranges are optimal, with or without gap.**
+codeword lower bound of Theorem A, so **among codeword compilers that work for a positive-measure (generic) set of
+bonds these ranges are optimal, with or without gap.** Specific bonds can do better (SWAP at d=3 compiles at range 5,
+below the generic 6; see ../adversary/ATTACK.md), and Theorem A has not been rerun on the sparse d=8 wall or d=7
+trimer bonds. The compiler itself works for every bond, so those families do compile at range 10 and 9.
 
 Literal Hamiltonian checks (all 2^L basis states, random complex bonds): d=7 on L=12,13, d=8 on L=14, plus d=3, 4
 calibrations, see "Literal checks" [checked]. The theorem itself is stated for L >= L0 = 23 (d=7) / 26 (d=8), beyond
@@ -95,7 +98,8 @@ window is a legal factor with one phase, and the rewrite replaces words by words
 
 (d) X on a block. Fix pi != empty. An active gate (F_i = 1 and Gamma_i = 1) is aligned with the (unique, conserved)
 phase of its stretch, and conversely an aligned window in a good stretch always fires; so the set A of active gates is
-the same for all strings of the block. Two active gates whose windows overlap lie in one good stretch and are aligned
+the same for all strings of a class (bad-window pattern together with the phases of the good stretches), not of a
+whole block *(corrected after adversarial review)*. Two active gates whose windows overlap lie in one good stretch and are aligned
 to it, so their offsets differ by 0 or l: active gates form chains of consecutive aligned gates, and two gates of
 different chains have word territories [i, i+2l) that are disjoint (if j - i < 2l, every penalty window between them
 meets one of the two gate windows because 2l <= r_d + r_p - 1, so the whole stretch is good with one phase, forcing
@@ -152,7 +156,8 @@ more than 600 states; it was caught by this cross-check and fixed; all results a
 
 Reading: for l | L the non-legal states are already >= 1.2 Delta above E0 at kappa = 0.5 on these rings. For l not
 dividing L (no legal state; a defect is forced) the margin is about (kappa - 0.5 .. 1.5) Delta, so numerically
-Lam ~ 1-2 Delta is needed and sufficient on these rings, against the proof's sufficient Lam > 4 Delta. Rings larger than
+Lam ~ 1-2 Delta is needed and sufficient on these rings *(adversary: a bond with one excited level needs Lam >= 2 Delta
+exactly at d=7, L=16, 17; with l | L, Lam of 0.33-0.7 Delta suffices)*, against the proof's sufficient Lam > 4 Delta. Rings larger than
 d=7 L=13, d=8 L=14 were started (L = 14..16 / 15..17) but did not finish within the session budget on the shared machine
 (components of > 10^4 states need shift-invert Lanczos at several minutes each). Weak bonds: H is linear in (h, Lam),
 so scale 1e-3 with Lam = kappa Delta gives identical margins/Delta; with Lam fixed and h -> 1e-3 h, kappa grows and
