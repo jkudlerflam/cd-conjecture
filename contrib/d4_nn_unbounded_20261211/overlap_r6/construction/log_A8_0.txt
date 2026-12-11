@@ -1,0 +1,8 @@
+m 2 done 1s hits so far 0
+m 3 done 1s hits so far 0
+m 4 done 1s hits so far 0
+m 5 done 1s hits so far 0
+m 6 done 4s hits so far 0
+m 7 done 28s hits so far 0
+m 8 done 138s hits so far 1
+A 8 0 4 hist {-3: 26410, -2: 24552, -1: 22958, 0: 161732, 1: 4487, 2: 203, 3: 5, 4: 1} hits 1 138s
