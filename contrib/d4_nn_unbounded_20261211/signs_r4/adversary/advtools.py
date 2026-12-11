@@ -92,3 +92,19 @@ def fit_c(S, L, pbc=True, lmin=2):
     A = np.vstack([x[m], np.ones(m.sum())]).T
     k = np.linalg.lstsq(A, S[m], rcond=None)[0][0]
     return 3 * k if pbc else 6 * k
+
+
+def multiset_basis(d, L, counts):
+    """All configurations with exactly counts[s] sites in local state s (sum counts = L); codes base d, site 0 MSB."""
+    assert sum(counts) == L
+    out = []
+    cur = []
+    c = list(counts)
+    def rec(pos, code):
+        if pos == L:
+            out.append(code); return
+        for s in range(d):
+            if c[s]:
+                c[s] -= 1; rec(pos + 1, code * d + s); c[s] += 1
+    rec(0, 0)
+    return np.array(sorted(out), dtype=np.int64)
