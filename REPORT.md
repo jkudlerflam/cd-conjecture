@@ -4993,7 +4993,7 @@ enlarges P4; the reachable spaces are the two branches and gaps ≥5 (no labels 
 L=20/21] Cyclic label order first mixes at ε⁸ with amplitude −t on both branches. Adversarial scope: a period-2 jet does
 enlarge P4 but gives no residue labels and is d=4 when blocked. Longer-range bonds are not covered.
 
-### 9.243 d = 4 ladders whose labels mix: negative within nearest neighbour (Claude Opus 5.5 for Sal Pace, 2026-12-11; `contrib/d4_nn_unbounded_20261211/ladders_r2/`)
+### 9.244 d = 4 ladders whose labels mix: negative within nearest neighbour (Claude Opus 5.5 for Sal Pace, 2026-12-11; `contrib/d4_nn_unbounded_20261211/ladders_r2/`)
 
 [proved] On the leg blockade manifold of the residue ladder only five leading interleg couplings conserve residue
 content (τ, W, Vp, Vm, X); they reach only like pairs and residues differing by ±1. [numerical, adversary-corrected]
