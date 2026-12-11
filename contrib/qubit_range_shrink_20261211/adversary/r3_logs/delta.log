@@ -1,0 +1,15 @@
+d8 t=0.50 n=2 D=4.1e+03  Delta/U=1.000000  maxdiag/U=1.000000 mindiag=0  lmin=-0.0312
+d8 t=0.50 n=18 D=1.76e+13  Delta/U=16384.000000  maxdiag/U=16384.000000 mindiag=0  lmin=-0.0312
+d8 t=0.50 n=2 D=4.1e+03  Delta/U=1.000000  maxdiag/U=1.000000 mindiag=0  lmin=-0.0312
+d7 t=0.50 n=2 D=24  Delta/U=1.006836  (Delta-U)=28  a+D=28  maxdiag-U=28
+d7 t=0.50 n=8 D=72  Delta/U=1.018555  (Delta-U)=76  a+D=76  maxdiag-U=76
+d8 t=0.30 n=2 D=4.1e+03  Delta/U=1.000000  maxdiag/U=1.000000 mindiag=0  lmin=-0.101
+d8 t=0.30 n=18 D=1.76e+13  Delta/U=1.000000  maxdiag/U=1.000000 mindiag=0  lmin=-1.82
+d8 t=0.30 n=2 D=4.1e+03  Delta/U=1.000000  maxdiag/U=1.000000 mindiag=0  lmin=-0.101
+d7 t=0.30 n=2 D=24  Delta/U=1.000015  (Delta-U)=28  a+D=28  maxdiag-U=28
+d7 t=0.30 n=8 D=72  Delta/U=1.000040  (Delta-U)=76  a+D=76  maxdiag-U=76
+d8 t=0.10 n=2 D=4.1e+03  Delta/U=1.000000  maxdiag/U=1.000000 mindiag=0  lmin=-0.118
+d8 t=0.10 n=18 D=1.76e+13  Delta/U=1.000000  maxdiag/U=1.000000 mindiag=0  lmin=-0.118
+d8 t=0.10 n=2 D=4.1e+03  Delta/U=1.000000  maxdiag/U=1.000000 mindiag=0  lmin=-0.118
+d7 t=0.10 n=2 D=24  Delta/U=1.000000  (Delta-U)=28  a+D=28  maxdiag-U=28
+d7 t=0.10 n=8 D=72  Delta/U=1.000000  (Delta-U)=76  a+D=76  maxdiag-U=76

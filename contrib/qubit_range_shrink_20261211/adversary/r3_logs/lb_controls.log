@@ -1,0 +1,22 @@
+d7 r=9 labelling 0 full: open residuals 0 | partial(4 letters): open
+d7 r=9 labelling 1 full: open residuals 0 | partial(4 letters): open
+d7 r=9 labelling 2 full: open residuals 0 | partial(4 letters): open
+d7 swap A0->0A {'w': -1}  reverse {'w': -1}
+d7 swap A1->1A {'w': 1}  reverse {'w': 1}
+d7 swap B0->0B {'w': -1}  reverse {'w': -1}
+d7 swap B1->1B {'w': -1}  reverse {'w': -1}
+d7 swap XA0->0XA {'1': -1}  reverse {'1': -1}
+d7 swap XA1->1XA {'1': 1}  reverse {'1': 1}
+d7 swap XB0->0XB {'1': -1}  reverse {'1': -1}
+d7 swap XB1->1XB {'1': -1}  reverse {'1': -1}
+d8 r=10 labelling 0 full: open residuals 0 | partial(4 letters): open
+d8 r=10 labelling 1 full: open residuals 0 | partial(4 letters): open
+d8 r=10 labelling 2 full: open residuals 0 | partial(4 letters): open
+d8 swap A0->0A {'w': -1}  reverse {'w': -1}
+d8 swap A1->1A {'w': 1}  reverse {'w': 1}
+d8 swap B0->0B {'w': -1}  reverse {'w': -1}
+d8 swap B1->1B {'w': -1}  reverse {'w': -1}
+d8 swap XA0->0XA {'1': -1}  reverse {'1': -1}
+d8 swap XA1->1XA {'1': 1}  reverse {'1': 1}
+d8 swap XB0->0XB {'1': -1}  reverse {'1': -1}
+d8 swap XB1->1XB {'1': -1}  reverse {'1': -1}
