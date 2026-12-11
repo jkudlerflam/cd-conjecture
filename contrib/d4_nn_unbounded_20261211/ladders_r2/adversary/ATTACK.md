@@ -7,8 +7,9 @@ All scripts in this folder are my own and import nothing from teammates' code.
 
 1. **mixing (FINAL) m = 3 "requirement (2′) is met in a window": stands only for two of the three residues (M1).**
    At finite density the ground state of the m = 3 mixing point selects a pair of adjacent residues and expels the
-   third. Three-residue sectors lie above the two-residue ones at every V in the window, and at N = 6, 8 on L = 24
-   the balanced three-residue sector (2,2,2) is even above the single-residue one. The teammates' own N = 4 data
+   third. Three-residue sectors lie above the two-residue ones at every V in the window and every (L, N) tested
+   (N = 6, 8; L = 24, 30, 36; the effective team's L = 36, 48 landscapes agree); at L = 24 the balanced
+   three-residue sector (2,2,2) is even above the single-residue one. The teammates' own N = 4 data
    already show 022 < 112. So the m = 3 point gives at most a two-label mixture, not three miscible labels. The
    summary sentence must say so.
 2. qubit_emulation (FINAL): the range-3 period-2 "mixed unbound" strips bind at finite density ((0,3,3) at −0.3t to
@@ -70,8 +71,11 @@ Verdict: **stands with correction (only two residues mix).**
 | −2.3 | 30, 6 | 2.081 | **1.044** | 222: 1.460, 123: 1.351 |
 | −2.1/−2.3 | 24, 8 | 5.280 | **2.277 / 1.585** | 233: 5.17 / 4.51 |
 
-  The two-residue balanced sector wins by a wide margin everywhere; adding the third residue costs energy, and at
-  L = 24 the (2,2,2) sector lies above the single-residue sector. Their own N = 4 table already has 022 < 112 at every
+  The two-residue balanced sector wins everywhere; adding the third residue costs energy, and at L = 24 the (2,2,2)
+  sector lies above the single-residue sector (at L = 36, 48 it lies between: effective/data/land_m3_*, e.g. L = 48,
+  N = 6, V = −2.2: 033 −5.399 < 123 −5.350 < 222 −5.334 < 006 −4.929, unshifted). The third-species cost per
+  configuration falls with dilution (L = 24 → 48 at N = 6: about 1.2t → 0.065t), as expected for density-cubed
+  energies, but it never changes sign in the data. Their own N = 4 table already has 022 < 112 at every
   V. Reading: in m = 3 every unlike pair is Δ = ±1, but the contacts Vp, Vm and X are chiral in the leg index
   (Vp needs res(B) = res(A)+1), and a liquid using all three residues cannot satisfy all its contacts; the gas picks
   one adjacent pair. **(2′) is met for two labels, not three.** Since m = 3 was already a single member, the
