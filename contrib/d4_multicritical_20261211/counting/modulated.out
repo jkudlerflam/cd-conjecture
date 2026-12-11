@@ -1,0 +1,18 @@
+q = generic Hermitian: dim C(q) = 16, dim C(q)+Tel+const = 28
+   ring L=3, w=(-0.5+0.866j): solution dim = 28
+   ring L=4, w=1j: solution dim = 28
+   control ring L=4, w=+1: solution dim = 40
+   control ring L=4, w=-1: solution dim = 40
+   open L=4, charge + dipole: solution dim = 16  (charge only: 28)
+q = diag(0,0,1,1): dim C(q) = 64, dim C(q)+Tel+const = 72
+   ring L=3, w=(-0.5+0.866j): solution dim = 72
+   ring L=4, w=1j: solution dim = 72
+   control ring L=4, w=+1: solution dim = 104
+   control ring L=4, w=-1: solution dim = 104
+   open L=4, charge + dipole: solution dim = 64  (charge only: 96)
+q = diag(0,1,2,3): dim C(q) = 16, dim C(q)+Tel+const = 28
+   ring L=3, w=(-0.5+0.866j): solution dim = 28
+   ring L=4, w=1j: solution dim = 28
+   control ring L=4, w=+1: solution dim = 56
+   control ring L=4, w=-1: solution dim = 56
+   open L=4, charge + dipole: solution dim = 16  (charge only: 44)

@@ -8,7 +8,7 @@ Tel = telescoping terms x(x)1 - 1(x)x (H = 0 on a ring).
 Cases: ring L=3, w = e^{2 pi i/3}; ring L=4, w = i; controls w = 1 (uniform) and w = -1 (staggered) at L=4;
 open chain L=4 with charge and dipole sum_j j q_j both conserved.
 q: generic Hermitian (non-diagonal), diag(0,0,1,1), diag(0,1,2,3).
-Runtime: ~1-2 min.
+Runtime: ~6 min (dense 256 x 256 operators for each of 256 basis bonds at L=4).
 """
 import numpy as np
 from numpy.linalg import matrix_rank
@@ -17,23 +17,6 @@ rng = np.random.default_rng(5)
 d = 4
 I4 = np.eye(4)
 HB = herm_basis(16)
-
-
-def embed(op2, i, j, L):
-    """two-site operator on sites i, j (j = i+1 mod L) of an L-site chain, dense."""
-    T = op2.reshape(d, d, d, d)
-    full = np.zeros([d] * (2 * L), complex)
-    # build via einsum on identity
-    eye = np.eye(d ** L).reshape([d] * (2 * L))
-    letters = 'abcdefghijklmnopqrstuvwx'
-    out = list(letters[:L]); inn = list(letters[L:2 * L])
-    newi, newj = 'y', 'z'
-    sub_in = inn.copy(); sub_in[i] = newi; sub_in[j] = newj
-    expr = f"{out[i]}{out[j]}{newi}{newj},{''.join(out[:])}{''.join(sub_in)}->{''.join(out)}{''.join(inn)}"
-    # T[o_i o_j, n_i n_j] * delta(out_rest, in_rest) with the active legs contracted with identity
-    expr = f"{out[i]}{out[j]}{newi}{newj},{''.join(sub_in)}{''.join(inn)}->{''.join(out)}{''.join(inn)}"
-    # identity with first index set = sub_in (other legs equal to out) : use eye on remaining
-    return None
 
 
 def site_op(o, j, L):
