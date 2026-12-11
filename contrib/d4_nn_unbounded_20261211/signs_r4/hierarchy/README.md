@@ -6,6 +6,16 @@ Adversary items P1 and P2 ([../adversary/ATTACK.md](../adversary/ATTACK.md)) are
 Tags: [proved] argument given here; [numerical] finite computation, script named; [heuristic] not controlled;
 [read]/[recalled] from the literature (recalled = from memory, not re-checked against the paper).
 
+## Corrections from adversarial review (applied by the team lead; [../adversary/ATTACK.md](../adversary/ATTACK.md) HI3, HI5)
+
+This folder went FINAL before these were posted; they override the text below.
+* **HI3 [broken].** §3's "unlike-favouring contacts Γ ≫ J only lower the label velocity ~2×" does not hold. The Γ = 100J
+  data sit at the Γ = ∞ limit, which is exactly fragmented (only move +++ ↔ −−− on steps; a Z₃∗Z₃ word is conserved
+  on every Krylov component). Adversary ED to L = 24: chord c falls 2.13 → 1.91, mid-chain slope gives c ≈ 1.7, and
+  L·gap drifts down (gap ∝ L^−1.26), against a flat L·gap at Γ = 0. The infrared is unresolved; the sentence "the
+  danger list is specific" is withdrawn.
+* **HI5.** W1 is correct, but what it proves is "at most a bounded number of degenerate words per end class".
+
 ## Verdict
 
 1. **A velocity hierarchy by itself does not remove central charge at fixed n.** It makes energy-based

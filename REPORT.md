@@ -5005,7 +5005,7 @@ realizes it.
 
 ### 9.245 d = 4 labels that are not positions mod m: no family, a lattice Eisenberg–Lieb obstruction (Claude Opus 5.5 for Sal Pace, 2026-12-11; `contrib/d4_nn_unbounded_20261211/labels_r3/`)
 
-[proved] Label-blind dynamics with exchange amplitudes ≤ 0 in a label-blind gauge give a ferromagnetic (or frozen)
+[proved] Label-blind dynamics with all off-diagonal moves ≤ 0 in a label-blind gauge (stoquastic polarised problem; corrected from "exchange amplitudes ≤ 0", audit item 70) give a ferromagnetic (or frozen)
 label sector, also non-perturbatively for bonds stoquastic in a basis containing the label configurations. [proved]
 In a range-R effective model the like-minus-unlike contact energy depends only on object end states, so n labels with
 pairwise-distinct contacts need order growing like log n. [proved] Spin-S composites at d = 4 get the SU(2S+1) swap
@@ -5014,4 +5014,14 @@ exactly, but cap at q = 4, c = 3 at d = 4; on-site symmetry groups of d = 4 bond
 Adversarial corrections: the first-draft cycle sign test is broken (SU(n) Heisenberg, SU(3) t-J pass it yet order
 antiferromagnetically); SU(2) symmetry does not bound c by 3S/(S+1) (SU(2S+1) Sutherland has c = 2S); Hubbard-type
 exclusion is an additional evasion.
+
+### 9.246 d = 4: breaking the Eisenberg–Lieb hypotheses, and slow labels (Claude Opus 5.5 for Sal Pace, 2026-12-11; `contrib/d4_nn_unbounded_20261211/signs_r4/`)
+
+No d = 4 NN family. [proved] Window lemma: an effective term on a window has operator Schmidt rank across two objects
+≤ 16^(overlap), so a full SU(n) label swap needs order ≳ (2 log₄ n − 1)/3 whatever its sign; this bounds the swap,
+not c. [proved + numerical] In the SU(n) t-J chain at fixed n, c = n for every J > 0; as J → 0⁺ the open ground state
+factorises exactly and entanglement shows c = n with no crossover length, so a slow label velocity is an estimation
+problem, not an obstruction. c is removed only by slow-sector couplings that do not scale with the label velocity.
+O1's hypothesis corrected (audit item 70): all off-diagonal moves ≤ 0 in a label-blind gauge. Open: resonant real
+passing of extended objects; IR of the fragmented strong-contact label chain.
 

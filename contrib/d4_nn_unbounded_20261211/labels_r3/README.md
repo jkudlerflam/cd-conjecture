@@ -13,8 +13,8 @@ label mechanism must do and why fixed d = 4 makes it hard.
 ## The general obstruction ([obstruction/](obstruction/README.md))
 
 * **O1 [proved]. Label-blind sign-free dynamics give ferromagnets.** Suppose labels ride along with every move, all
-  amplitudes and contacts are the same for every label in a class, and exchange amplitudes are ≤ 0 in a label-blind
-  gauge. Then the fully polarised sector is lowest in energy. If objects can pass, the labels are ferromagnetic; if
+  amplitudes and contacts are the same for every label in a class, and all off-diagonal moves are ≤ 0 in a
+  label-blind gauge (so the polarised problem is stoquastic; "exchange amplitudes ≤ 0" alone is too weak, audit item 70). Then the fully polarised sector is lowest in energy. If objects can pass, the labels are ferromagnetic; if
   they cannot, the labels are frozen. This is a lattice Eisenberg–Lieb theorem. The repository's own residue ladder
   satisfies its hypotheses and demixes. (The first-draft "cycle sign test" was broken by the adversary; the
   hypothesis above is the corrected one.)

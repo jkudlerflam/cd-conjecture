@@ -5,6 +5,18 @@ at finishing time (its pre-emptive P1 on word self-energies agrees with §B). No
 Tags: [proved] = argument given here; [numerical] = finite computation, script named; [heuristic] = not controlled;
 [read] = cited, not re-derived.
 
+## Corrections from adversarial review (applied by the team lead; [../adversary/ATTACK.md](../adversary/ATTACK.md) AS1–AS3)
+
+This folder went FINAL before these were posted; they override the text below.
+* **AS1.** Lemma A obstructs one virtual process that realises the **full SU(n) swap** at low order. It does not bound
+  c: m channels with small operator rank give c = m (decoupled XX chains). "Requirement (2) fails" means the label
+  chain is not SU(n), not that c is bounded.
+* **AS2 [broken as worded].** Lemma A does not cover passing through *real* low-energy overlap configurations
+  (resonant passing): there is then no swap term to bound. This is excluded only for point objects (§C) and,
+  heuristically, for spin-blind letters. It remains open.
+* **AS3 [broken as tagged].** §D "degenerate growing multiplets need a non-abelian G" is false: translation gives
+  degenerate residue labels, and leg U(1)² with the leg swap is already non-abelian.
+
 ## Verdict
 
 **No d = 4 NN family found; the reason is a counting obstruction that does not care about signs.** Breaking O1 with a

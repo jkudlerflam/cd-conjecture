@@ -56,8 +56,15 @@ range-3 version loses its labels at the hop order. Lead 1 below is therefore clo
 
 [labels_r3/](labels_r3/README.md): domain-wall types, spin-S composites, Pauli-channel passing and spin-blind
 constituents all stop at c ≤ 3 at d = 4. A lattice Eisenberg–Lieb theorem (label-blind dynamics with exchange
-amplitudes ≤ 0 in a label-blind gauge give ferromagnetic or frozen labels) and an end-contact bound (n labels force
+moves ≤ 0 in a label-blind gauge, i.e. a stoquastic polarised problem, give ferromagnetic or frozen labels) and an end-contact bound (n labels force
 objects of size and perturbative order growing like log n, so label velocities fall as a power of n) explain why.
+
+## Round 4 (breaking the sign hypothesis): negative; slow labels are not the obstruction
+
+[signs_r4/](signs_r4/README.md): sign-indefinite exchange fixes like/unlike energetics but not visibility. A window
+lemma (operator Schmidt rank) forces the full SU(n) swap to order ≳ log n. Separately, in the SU(n) t-J chain slow
+labels keep c = n at fixed n; only energy-based estimators fail. What removes c is a slow-sector coupling that does
+not scale with the label velocity, which is the test the d = 7/8 families need.
 
 ## Open leads (most promising first)
 

@@ -10,7 +10,7 @@ This folder went FINAL before the review was posted. The following override the 
 * **OB0 [broken]: the "gauge-invariant cycle sign test" (§1, §3 *Use*) and evasion 1 as worded.** Label-blind bonds
   that still order antiferromagnetically pass that test on open chains (SU(n) Heisenberg J·P, SU(3) t-J, SU(4) ULS),
   because in-place swaps make the sign gauge (−1)^{inv(a)} label-dependent. The hypothesis under which O1 holds is
-  **exchange amplitudes ≤ 0 in a label-blind gauge**. "A microscopic sign problem is needed" does not follow, and
+  **all off-diagonal moves ≤ 0 in a label-blind gauge** (the polarised problem is stoquastic). *(Second correction, audit ledger item 70: "exchange amplitudes ≤ 0" alone is too weak. A two-leg ladder with leg hops −t and rung hops −t(−1)^x, π flux on non-exchange loops, gives E(1,1,1) < E(2,1,0) < E(3,0,0). Frustrated non-exchange cycles are an evasion.)* "A microscopic sign problem is needed" does not follow, and
   "odd number of fermions / non-stoquastic in every on-site basis" is not the right criterion (n = 2 Heisenberg is
   Marshall-stoquastic and antiferromagnetic).
 * **OB1: add an evasion.** Like labels that cannot share a site (Hubbard-type exclusion) order antiferromagnetically
