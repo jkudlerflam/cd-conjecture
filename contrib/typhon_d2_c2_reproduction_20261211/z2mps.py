@@ -250,6 +250,7 @@ class MPS:
                     if (q, s) in self.A[i - 1]:
                         self.A[i - 1][(q, s)] = self.A[i - 1][(q, s)] @ Rh
                 self.D[i][p] = k
+            _rescale(self.A[i - 1])          # one common factor per site: avoids overflow at large L
         nrm = np.sqrt(sum(np.vdot(v, v).real for v in self.A[0].values()))
         for k in self.A[0]:
             self.A[0][k] = self.A[0][k] / nrm
@@ -273,6 +274,7 @@ class MPS:
                     if (p, s) in self.A[i + 1]:
                         self.A[i + 1][(p, s)] = R @ self.A[i + 1][(p, s)]
                 self.D[i + 1][p] = Q.shape[1]
+            _rescale(self.A[i + 1])
         nrm = np.sqrt(sum(np.vdot(v, v).real for v in self.A[L - 1].values()))
         for k in self.A[L - 1]:
             self.A[L - 1][k] = self.A[L - 1][k] / nrm
@@ -352,6 +354,13 @@ class MPS:
                 m.A[int(i)][(int(p), int(s))] = z[key]
         extra = str(z['extra']) if 'extra' in z.files else None
         return m, extra
+
+
+def _rescale(site):
+    t = np.sqrt(sum(np.vdot(v, v).real for v in site.values()))
+    if t > 0:
+        for k in site:
+            site[k] = site[k] / t
 
 
 def _svd(M):
@@ -519,44 +528,50 @@ def lanczos(Aop, v0, tol, max_krylov=40, max_mv=400):
 
 def davidson(Aop, v0, prec, tol, mmax=28, keep=3, max_mv=500):
     """Lowest eigenpair by Davidson; prec(r, theta) approximates (H0 - theta)^-1 r.
-    Returns (E, v, residual, n_matvec)."""
-    v = v0 / np.linalg.norm(v0)
-    V = [v]
-    AV = [Aop(v)]
+    Preallocated basis, projected matrix updated incrementally.  Returns (E, v, residual, n_matvec)."""
+    n = v0.size
+    mmax = min(mmax, n)
+    V = np.empty((mmax, n), dtype=complex)
+    AV = np.empty((mmax, n), dtype=complex)
+    Hs = np.zeros((mmax, mmax), dtype=complex)
+    V[0] = v0 / np.linalg.norm(v0)
+    AV[0] = Aop(V[0])
+    Hs[0, 0] = np.vdot(V[0], AV[0]).real
+    k = 1
     nmv = 1
     while True:
-        Vm = np.array(V)
-        AVm = np.array(AV)
-        Hs = Vm.conj() @ AVm.T
-        Hs = (Hs + Hs.conj().T) / 2
-        w, Y = np.linalg.eigh(Hs)
+        w, Y = np.linalg.eigh(Hs[:k, :k])
         theta, y = w[0], Y[:, 0]
-        x = y @ Vm
-        Ax = y @ AVm
-        r = Ax - theta * x
+        x = y @ V[:k]
+        r = y @ AV[:k] - theta * x
         rn = np.linalg.norm(r)
-        if rn < tol or nmv >= max_mv or len(V) >= x.size:
-            nx = np.linalg.norm(x)
-            return float(theta), x / nx, float(rn), nmv
-        if len(V) >= mmax:
-            Yk = Y[:, :keep]
-            V = list(Yk.T @ Vm)
-            AV = list(Yk.T @ AVm)
-            Vm = np.array(V)
+        if rn < tol or nmv >= max_mv or k >= n:
+            return float(theta), x / np.linalg.norm(x), float(rn), nmv
+        if k >= mmax:
+            kk = min(keep, k)
+            Yk = Y[:, :kk]
+            V[:kk] = Yk.T @ V[:k]
+            AV[:kk] = Yk.T @ AV[:k]
+            Hs[:] = 0
+            Hs[np.arange(kk), np.arange(kk)] = w[:kk]
+            k = kk
         t = prec(r, theta)
         for _ in range(2):
-            t = t - Vm.T @ (Vm.conj() @ t)
+            t = t - V[:k].T @ (V[:k].conj() @ t)
         nt = np.linalg.norm(t)
         if nt < 1e-12:
-            t = r - Vm.T @ (Vm.conj() @ r)
+            t = r - V[:k].T @ (V[:k].conj() @ r)
             nt = np.linalg.norm(t)
             if nt < 1e-14:
                 return float(theta), x / np.linalg.norm(x), float(rn), nmv
-        t = t / nt
-        V.append(t)
-        AV.append(Aop(t))
+        V[k] = t / nt
+        AV[k] = Aop(V[k])
         nmv += 1
-
+        col = V[:k + 1].conj() @ AV[k]
+        Hs[:k + 1, k] = col
+        Hs[k, :k] = col[:k].conj()
+        Hs[k, k] = col[k].real
+        k += 1
 
 # ----------------------------------------------------------------------------------------------------------
 # two-site DMRG

@@ -1,0 +1,6 @@
+{
+ "files": ["contrib/typhon_d2_c2_reproduction_20261211/z2mps.py", "contrib/typhon_d2_c2_reproduction_20261211/run.py", "contrib/typhon_d2_c2_reproduction_20261211/resume_test.py"],
+ "command": ["python", "contrib/typhon_d2_c2_reproduction_20261211/resume_test.py", "../results"],
+ "seed": {"rt": 77},
+ "resources": {"cpus-per-task": 4, "mem": "4G", "time": "01:00:00", "qos": "short"}
+}

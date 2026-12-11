@@ -23,7 +23,7 @@ NPROD = {('p153c', 128, 0): 30, ('p153c', 128, 1): 29, ('p153c', 256, 0): 58, ('
 def run(m, L, P, init, lad, seed, measure=True):
     kind = init.split(':')[0]
     tag = '%s_L%d_P%d_%s%s' % (m, L, P, kind, seed if kind == 'rand' else init.split(':')[1])
-    return dict(tag=tag, model=MODELS[m], L=L, P=P, init=init, seed=seed, ladder=LAD[lad], measure=measure,
+    return dict(tag=tag, model=MODELS[m], L=L, P=P, init=init, seed=seed, ladder=LAD[lad], measure=measure, stop=[max(1e-9, 1e-11 * L), 2e-4],
                 var_chi=256 if L <= 256 else 768)
 
 
@@ -33,25 +33,25 @@ for m, s0 in (('p153c', 1530), ('sym40', 4000)):
         JOBS['%s_L128_P%d' % (m, P)] = (
             [run(m, 128, P, 'rand:%d:16' % (s0 + 10 + P), 'to1024', s0 + 10 + P),
              run(m, 128, P, 'prod:%d' % NPROD[(m, 128, P)], 'to1024', s0 + 20 + P)],
-            dict(cpus=16, mem='48G', time='3-00:00:00', qos='medium'))
+            dict(cpus=16, mem='28G', time='3-00:00:00', qos='medium'))
         JOBS['%s_L256_P%d' % (m, P)] = (
             [run(m, 256, P, 'rand:%d:16' % (s0 + 30 + P), 'to1536', s0 + 30 + P)],
-            dict(cpus=16, mem='120G', time='7-00:00:00', qos='long'))
+            dict(cpus=16, mem='100G', time='3-00:00:00', qos='medium'))
     JOBS['%s_L256_seeds' % m] = (
         [run(m, 256, P, 'prod:%d' % NPROD[(m, 256, P)], 'to768', s0 + 40 + P, measure=False) for P in (0, 1)],
-        dict(cpus=16, mem='64G', time='3-00:00:00', qos='medium'))
+        dict(cpus=16, mem='28G', time='3-00:00:00', qos='medium'))
 # L = 512: the repository's ground branch (p153c even, sym40_n316 odd at L = 512)
-JOBS['p153c_L512_P0'] = ([run('p153c', 512, 0, 'rand:1650:16', 'to2048', 1650)],
-                         dict(cpus=16, mem='240G', time='7-00:00:00', qos='long'))
-JOBS['sym40_L512_P1'] = ([run('sym40', 512, 1, 'rand:4151:16', 'to2048', 4151)],
-                         dict(cpus=16, mem='240G', time='7-00:00:00', qos='long'))
+JOBS['p153c_L512_P0'] = ([run('p153c', 512, 0, 'rand:1650:16', 'to1536', 1650)],
+                         dict(cpus=16, mem='190G', time='3-00:00:00', qos='medium'))
+JOBS['sym40_L512_P1'] = ([run('sym40', 512, 1, 'rand:4151:16', 'to1536', 4151)],
+                         dict(cpus=16, mem='190G', time='3-00:00:00', qos='medium'))
 # four-term chain
 JOBS['four_L128'] = ([run('four', 128, P, 'rand:%d:16' % (7000 + 10 * k + P), 'to1024', 7000 + 10 * k + P)
                       for P in (0, 1) for k in (0, 1)],
-                     dict(cpus=16, mem='48G', time='3-00:00:00', qos='medium'))
+                     dict(cpus=16, mem='28G', time='3-00:00:00', qos='medium'))
 for P in (0, 1):
     JOBS['four_L256_P%d' % P] = ([run('four', 256, P, 'rand:%d:16' % (7100 + P), 'to1536', 7100 + P)],
-                                 dict(cpus=16, mem='120G', time='7-00:00:00', qos='long'))
+                                 dict(cpus=16, mem='100G', time='3-00:00:00', qos='medium'))
 
 os.makedirs(os.path.join(HERE, 'plans'), exist_ok=True)
 os.makedirs(os.path.join(HERE, 'jobs'), exist_ok=True)
@@ -65,8 +65,8 @@ for name, (runs, res) in JOBS.items():
            'resources': {'cpus-per-task': res['cpus'], 'mem': res['mem'], 'time': res['time'], 'qos': res['qos']}}
     with open(os.path.join(HERE, 'jobs/%s.job.json' % name), 'w') as f:
         json.dump(job, f, indent=1)
-smoke = {'files': [REL + '/z2mps.py', REL + '/run.py', REL + '/smoke.py'],
-         'command': ['python', REL + '/smoke.py', '../results'],
+smoke = {'files': [REL + '/z2mps.py', REL + '/run.py', REL + '/smoke.py', REL + '/bench.py'],
+         'command': ['bash', '-c', 'python %s/bench.py 512 1024 1536 && python %s/smoke.py ../results' % (REL, REL)],
          'seed': {'ed': 7, 'smoke_p153c_L64_P0': 11, 'smoke_p153c_L64_P1': 12, 'smoke_p153c_L64_P0_prod': 13,
                   'smoke_four_L32_P0': 14, 'smoke_four_L64_P0': 15},
          'resources': {'cpus-per-task': 16, 'mem': '32G', 'time': '04:00:00', 'qos': 'short'}}

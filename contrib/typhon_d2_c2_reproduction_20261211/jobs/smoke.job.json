@@ -2,12 +2,13 @@
  "files": [
   "contrib/typhon_d2_c2_reproduction_20261211/z2mps.py",
   "contrib/typhon_d2_c2_reproduction_20261211/run.py",
-  "contrib/typhon_d2_c2_reproduction_20261211/smoke.py"
+  "contrib/typhon_d2_c2_reproduction_20261211/smoke.py",
+  "contrib/typhon_d2_c2_reproduction_20261211/bench.py"
  ],
  "command": [
-  "python",
-  "contrib/typhon_d2_c2_reproduction_20261211/smoke.py",
-  "../results"
+  "bash",
+  "-c",
+  "python contrib/typhon_d2_c2_reproduction_20261211/bench.py 512 1024 1536 && python contrib/typhon_d2_c2_reproduction_20261211/smoke.py ../results"
  ],
  "seed": {
   "ed": 7,

@@ -17,8 +17,8 @@
  },
  "resources": {
   "cpus-per-task": 16,
-  "mem": "120G",
-  "time": "7-00:00:00",
-  "qos": "long"
+  "mem": "100G",
+  "time": "3-00:00:00",
+  "qos": "medium"
  }
 }
