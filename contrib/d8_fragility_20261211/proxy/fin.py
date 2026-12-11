@@ -44,16 +44,38 @@ def free_levels(tt, L):
     return np.linalg.eigvalsh(h)
 
 
+def free_S_mid(tt, L, N0):
+    h = np.zeros((L, L), complex)
+    for x in range(L):
+        h[x, x] = tt[0].real
+        for r in range(1, len(tt)):
+            if x + r < L:
+                h[x, x+r] += tt[r]; h[x+r, x] += np.conj(tt[r])
+    w, U = np.linalg.eigh(h)
+    C = U[:, :N0] @ U[:, :N0].conj().T
+    nu = np.clip(np.linalg.eigvalsh(C[:L//2, :L//2]), 1e-14, 1-1e-14)
+    return float(-np.sum(nu*np.log(nu) + (1-nu)*np.log(1-nu)))
+
+
 def run(F, var, V, L, chi):
     tt, d = band(F, var)
     N0 = int(round(d["nu"]*L)) if F != 3 else L//2
     e = free_levels(tt, L)
     Ef = {dn: float(np.sum(e[:N0+dn])) for dn in (-2, -1, 0, 1, 2)}
+    S_free_mid = free_S_mid(tt, L, N0)
     model = M(dict(L=L, tt=tt, V=V))
-    out = dict(F=F, var=var, V=V, L=L, chi=chi, N0=N0, E_free=Ef, E={}, trunc={}, S_mid={})
+    out = dict(F=F, var=var, V=V, L=L, chi=chi, N0=N0, E_free=Ef, S_free_mid=S_free_mid, E={}, trunc={}, S_mid={})
     for dn in (0, -1, 1, -2, 2):
         n = N0 + dn
-        occ = np.zeros(L, int); occ[np.round(np.linspace(0, L-1, n)).astype(int)] = 1
+        occ = np.zeros(L, int)
+        if F % 2 == 0:   # N_even, N_odd separately conserved: balanced start (even sublattice gets the extra one)
+            ne, no = (n+1)//2, n//2
+            ev, od = np.arange(0, L, 2), np.arange(1, L, 2)
+            occ[ev[np.round(np.linspace(0, len(ev)-1, ne)).astype(int)]] = 1
+            if no:
+                occ[od[np.round(np.linspace(0, len(od)-1, no)).astype(int)]] = 1
+        else:
+            occ[np.round(np.linspace(0, L-1, n)).astype(int)] = 1
         psi = MPS.from_product_state(model.lat.mps_sites(), ["full" if o else "empty" for o in occ], bc="finite")
         params = dict(mixer=True, max_E_err=1e-11, max_S_err=1e-7, min_sweeps=6, max_sweeps=30,
                       chi_list={0: 32, 3: chi//2, 6: chi}, trunc_params=dict(chi_max=chi, svd_min=1e-11))
@@ -66,7 +88,7 @@ def run(F, var, V, L, chi):
     out["D1"] = E[1]+E[-1]-2*E[0]; out["D2"] = (E[2]+E[-2]-2*E[0])/2
     out["D1_free"] = Efr[1]+Efr[-1]-2*Efr[0]; out["D2_free"] = (Efr[2]+Efr[-2]-2*Efr[0])/2
     json.dump(out, open(os.path.join(HERE, "data", f"fin_F{F}_{var}_V{V:g}_L{L}.json"), "w"))
-    print(json.dumps({k: out[k] for k in ("F", "var", "V", "L", "D1", "D2", "D1_free", "D2_free")}))
+    print(json.dumps({k: out[k] for k in ("F", "var", "V", "L", "D1", "D2", "D1_free", "D2_free", "S_free_mid")}))
 
 
 if __name__ == "__main__":
