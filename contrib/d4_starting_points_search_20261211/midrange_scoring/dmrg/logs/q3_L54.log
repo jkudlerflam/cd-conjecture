@@ -1,0 +1,9 @@
+final DMRG state not in canonical form up to norm_tol=1.00e-05: norm_err=4.90e-04
+final DMRG state not in canonical form up to norm_tol=1.00e-05: norm_err=9.26e-05
+3 54 0.25 (3, 3, 3) E/t=-0.55163669 [(96, -0.55114864, 96, 11, 58.8), (192, -0.55163669, 192, 11, 296.1)] Smax=2.257
+final DMRG state not in canonical form up to norm_tol=1.00e-05: norm_err=6.43e-04
+final DMRG state not in canonical form up to norm_tol=1.00e-05: norm_err=3.26e-05
+3 54 0.25 (4, 2, 3) E/t=-0.58502706 [(96, -0.58458523, 96, 11, 59.5), (192, -0.58502706, 192, 11, 302.7)] Smax=2.028
+final DMRG state not in canonical form up to norm_tol=1.00e-05: norm_err=3.51e-04
+3 54 0.25 (0, 4, 5) E/t=-0.46235773 [(96, -0.46224927, 96, 11, 34.0), (192, -0.46235773, 192, 11, 129.7)] Smax=1.976
+3 54 0.25 (0, 0, 9) E/t=0.31649088 [(96, 0.31649088, 96, 10, 11.7), (192, 0.31649088, 62, 10, 26.3)] Smax=1.148

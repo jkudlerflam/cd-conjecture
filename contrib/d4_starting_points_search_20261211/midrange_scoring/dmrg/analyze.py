@@ -2,19 +2,23 @@
 import json, glob, re, math, sys
 import numpy as np
 rows = {}
-for f in sorted(glob.glob('data/q*_L*_J*.json')):
+for f in sorted([f for f in glob.glob('data/q*_L*_J*.json') if 'chi' not in f]):
     q, L, J = re.match(r'data/q(\d)_L(\d+)_J([\d.]+)\.json', f).groups()
     for r in json.load(open(f)):
         key = (int(q), float(J), int(L), ''.join(map(str, r['compo'])))
         h = r['hist']
         S = r['S']; smid = S[len(S) // 2] if len(S) % 2 else S[len(S) // 2 - 1]
-        rows[key] = dict(E=h[-1]['E_t'], dE=(h[-1]['E_t'] - h[-2]['E_t']) if len(h) > 1 else float('nan'),
+        E2 = h[-1]['E_t']; Eext = E2
+        if len(h) > 1 and h[-2]['terr'] > h[-1]['terr'] > 1e-12:
+            Eext = E2 + (E2 - h[-2]['E_t']) * h[-1]['terr'] / (h[-2]['terr'] - h[-1]['terr'])
+        rows[key] = dict(E=Eext, Eraw=E2, dE=(h[-1]['E_t'] - h[-2]['E_t']) if len(h) > 1 else float('nan'),
                          chi=h[-1]['maxchi'], Smid=smid, Smax=max(S), N=sum(r['compo']), Rcorr=r.get('Rcorr'))
 out = []
 def p(*a):
     s = ' '.join(str(x) for x in a); print(s); out.append(s)
-p('| q | J | L | N | composition | E/t | E(chi_max)-E(chi_prev) | chi | S_mid | E-E(balanced) | (E-E_bal)*L |')
-p('|---|---|---|---|---|---|---|---|---|---|---|')
+p('E/t = truncation-extrapolated (linear in max truncation error between the last two chi); E_raw = last chi.')
+p('| q | J | L | N | composition | E/t (extrap.) | E_raw/t | E(chi_max)-E(chi_prev) | chi | S_mid | E-E(balanced) | (E-E_bal)*L |')
+p('|---|---|---|---|---|---|---|---|---|---|---|---|')
 for q in (1, 3):
     for J in sorted({k[1] for k in rows if k[0] == q}):
         for L in sorted({k[2] for k in rows if k[0] == q and k[1] == J}):
@@ -24,7 +28,7 @@ for q in (1, 3):
             Eb = rows[bal[0]]['E'] if bal else float('nan')
             for k in ks:
                 r = rows[k]
-                p(f'| {q} | {J} | {L} | {r["N"]} | {k[3]} | {r["E"]:.6f} | {r["dE"]:.1e} | {r["chi"]} | {r["Smid"]:.3f} | '
+                p(f'| {q} | {J} | {L} | {r["N"]} | {k[3]} | {r["E"]:.6f} | {r["Eraw"]:.6f} | {r["dE"]:.1e} | {r["chi"]} | {r["Smid"]:.3f} | '
                   f'{r["E"] - Eb:+.5f} | {(r["E"] - Eb) * L:+.3f} |')
 p('')
 p('c_mid = 6 [S_mid(L2) - S_mid(L1)] / ln(L2/L1), same composition type (balanced / two-residue / single)')
