@@ -1,0 +1,3 @@
+bond match (1, 1, 2, 1) 0.0
+bond match (0.3, 1.7, 5, -1) 0.0
+components checked 240 violations 0

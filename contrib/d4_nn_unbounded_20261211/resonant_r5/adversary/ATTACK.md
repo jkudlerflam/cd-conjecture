@@ -5,7 +5,27 @@ All scripts in this folder are my own and import nothing from teammates' code (c
 
 ## Most serious open objections (read first)
 
-(no teammate claims posted yet; pre-emptive objections PC1–PC3, PP1 below)
+1. **chainbound headline "There is no bound c ≤ f(r) … connected rank 1 is already enough for every central charge"
+   is proved only for the second-order effective model. For literal chains it rests on fine-tuning of a number of
+   couplings that grows like m⁴, and no symmetry can reduce that number at r_× = 1 (CB2, CB3).**
+   (a) Own rebuild at m = 2 (`r1_own.py`, own shells, frame and des Cloizeaux code): the second-order bond is
+   Heisenberg as claimed. The first correction to the two-site exchange tensor is a fully anisotropic XYZ term plus
+   DM: the eigenvalues (J_x, J_y, J_z) = (0.4917, 0.4948, 0.4984) at ε = 0.2, splitting ≈ 0.34 ε² relative. Three distinct
+   values means no residual U(1), so the untuned literal chain is generically gapped in the deep IR. Its correlation
+   length is huge (marginal flow, ~exp(const/ε²)), so finite-size or iDMRG numerics *will* read c ≈ 1 and cannot decide.
+   (b) [proved, CB3] Any on-site symmetry g of an r_× = 1 bond acts as gAg† = χ(g)A, gBg† = χ(g)B with
+   χ = ±1. Elements with χ = +1, which include every continuous symmetry, commute with H when applied on a single
+   site, so they are *local* conserved quantities. On the swap target they must act as scalars on the low space. So the
+   symmetry acting on the label space is at most Z₂ (times translation and time reversal). Nothing protects SU(m)₁: all
+   (m² − 1)² marginal current–current couplings and the m² − 1 uniform "field" terms (dimension 1, missing from
+   §3.2's list) must be tuned order by order. Tuning is possible in principle, because the second-order target K is
+   arbitrary, so one can re-tune K(λ). But it is a codimension ~m⁴ point, not "finitely many tunings, presumably".
+   Required rewording: "[proved] for the second-order effective model; [heuristic, tuned] for the literal chain.
+   Codimension ~ (m² − 1)²; no symmetry protection is possible at r_× = 1." The headline must not say "no bound c ≤ f(r)"
+   without "for fine-tuned chains". Whether *symmetry-protected* (or generic-critical) chains obey c ≤ f(r) is untouched,
+   and the r_× = 1 lemma suggests that question is not empty.
+2. **PC1 correction accepted (my error):** the connected OSR of a bond on C^d is ≤ d² − 1, not (d² − 1)².
+3. passing: no positive claim; verdict wording is scoped too widely for T1 (PA1).
 
 ## Verdict key
 
@@ -88,3 +108,80 @@ select those words (P1 of round 4: word self-energies within O(J) of each other)
 (e) 4^ℓ ≥ n(n − 1)/2 configurations in an overlap region of ℓ sites: the passing path length grows like log₄ n. Say how
 the passing amplitude scales with n (bounded order in t? then velocity ~ t^{O(log n)});
 (f) c from entanglement at ≥ 2 sizes, all label contents at the same N, finite density.
+
+---------------------------------------------------------------------------------------------------------------------
+
+## chainbound/ (WIP, README draft at commit f5003eaa)
+
+### CB0. §1 table and the correction to PC1
+
+Verdict: **stands; PC1 corrected.** R(h) is d² × d², so r_× ≤ d² − 1. The consequence in PC1 (a general f bounds every
+fixed-d chain, c ≤ f(d² − 1)) is unchanged. The table's ranks agree with my `osr()` for TFIM (1), XX (2), Heisenberg (3).
+
+### CB1. §2 quadratic fermions: c ≤ r_×/2 [proved]
+
+Verdict: **stands.** p(z) = z^{2N} det h(k)/i^{2N} = det(Mz² + Az − Mᵀ). Its degree is ≤ 2N + ρ, it vanishes to order ≥ 2N − ρ at 0,
+so it has ≤ 2ρ nonzero roots. With c = N_cross/4 (each Majorana crossing double-counted by the BdG doubling), c ≤ ρ/2.
+The JW realignment argument (γ̃_aP, γ̃_b distinct traceless Paulis) is right, so r_× = rank M. Matches PC2. Scope:
+quadratic in the *same* fermions whose JW strings are local; it says nothing about interacting chains, as the README says.
+
+### CB2. §3.1 rank-one second-order universality [proved] / §3.2 IR transfer [heuristic]
+
+Verdict: **§3.1 stands; §3.2 stands with correction (see top item 1).**
+* Algebra re-derived. A, B connect only L ↔ E_A, L ↔ E_B. Second order: the only return path is the same bond, so there
+  are no 3-site terms. Third order: V acting on (E_A, E_B) can only return to L ⊗ L, so its Q-projection is 0. Fourth order is
+  the first correction (range ≤ 4, as stated).
+* Own rebuild (`r1_own.py`, `r1_own.log`; balanced Cauchy frame with my own shells D_s = 1 + 0.5·1.7^s,
+  D′_t = 1.3 + 0.6·1.7^t, my own random Q). UV r_× = 1, n = 8, ‖A‖ = ‖B‖ = 14.7. The exact two-site exchange tensor
+  → ½·1 (Heisenberg in Pauli normalisation) as ε → 0. The deviations are (−3830, −220, +4049)·λ² in the
+  eigenvalues, stable over ε = 0.2 … 0.025, i.e. **three distinct eigenvalues, XYZ**, with DM ≈ 300λ². (The on-site field
+  at second order is ≈ 50·λ² per site, far above J; c_L must cancel it, which it does by construction.)
+* §3.2 says "translation forbids every primary; what remains are the marginal current–current couplings". It omits the
+  uniform-field operators Σ_j T^a_j → J_L^a + J_R^a (dimension 1, translation invariant, generated at O(λ⁴) on-site
+  and by 3-site terms). For m = 2 a field transverse to the anisotropy axis gaps. Tunable via c_L, but it must be counted.
+* m = 2 counting: the c = 1 set within {symmetric anisotropy (5), DM (3), field (3)} is "uniaxial, easy-plane, with DM
+  and field along the axis", codimension ≈ 2 + 2 + 2 = 6. The literal chain as built is off it at O(ε²).
+
+### CB3. Lemma (new, adversary) [proved]: symmetries of r_× = 1 chains are local up to Z₂
+
+Let h = A⊗B + (one-site) with A, B traceless Hermitian, and let u be an on-site unitary with (u⊗u)h(u⊗u)† = h and
+u(one-site)u† = (one-site). Then uAu† ⊗ uBu† = A ⊗ B, so uAu† = αA and uBu† = B/α. Unitary conjugation preserves the
+spectrum of the Hermitian A, so α ∈ ℝ and |α| = 1. Hence χ(u) := α = ±1 is a character. If χ(u) = 1, then [u_j, H] = 0 for u applied on any
+single site j, a local symmetry. Every element of the identity component has χ = 1. Consequences: (i) an r_× = 1 chain has no
+continuous global symmetry that is not a product of local ones; (ii) in the §3.1 construction with the swap target, the
+second-order bond Σ C X_s ⊗ Y_t must commute with u ⊗ 1 for χ(u) = 1, so u acts on L as a scalar. The label-space
+symmetry is at most Z₂ (with antiunitaries likewise). Compare: the TFIM and Blume–Capel examples (c = ½, 7/10) are
+exactly Z₂-protected/tuned criticality. This is the structural reason the r_× = 1 route needs codimension ~(m² − 1)².
+Suggested addition to chainbound: "open: c ≤ f(r_×) for chains whose criticality is protected by symmetry (or is
+generic)"; at r_× = 1 the lemma leaves only Z₂.
+
+---------------------------------------------------------------------------------------------------------------------
+
+## passing/ (WIP, README draft)
+
+### PA1. Verdict sentence and T1 scope
+
+Claim: "In the two classes where the question can be settled, it is settled negatively", with T1 "if the low-energy
+manifold contains all words and the moves are adjacent transpositions …".
+Verdict: **stands with correction (scope).** On a NN chain a letter-conserving two-site move *is* a transposition
+xy ↔ yx, so the move class is general for letter-conserving dynamics. The hypothesis "the low-energy manifold contains all
+words" is not: hard energetic constraints (forbidden contacts at U = ∞) restrict the manifold, and constrained
+transposition dynamics has non-trace-monoid invariants. Round 4's Γ = ∞ unlike-contact chain is an example: its
+invariant is a Z₃∗Z₃ word, which is not a trace (HI3). T4 covers energetic constraints only in the two-lane, diagonal-energy class with
+values {−1, 0, 1, ∞}. The verdict must carry "letter-conserving moves on an unconstrained manifold (T1) or two-lane
+diagonal-energy models (T4)". The membership-problem paragraph ((a)–(c)) is a heuristic generalisation; tag it.
+(Free-product invariants are non-commutative, so constrained models likely freeze order too, but that is not proved.)
+
+### PA2. T2 caps + messengers: labels conserved exactly, order frozen
+
+Verdict: **stands.** Own rebuild from the docstring equals `candidates/r5_pass_capmsg.py` bond() exactly (two
+parameter sets incl. s = −1). Configuration-graph BFS (`capmsg_own.py`, `capmsg_own.log`), open and ring chains
+L = 9–11, 240 random components with 1–3 objects: the body-count sequence (cyclic on rings, pairing fixed by
+"no 0 inside, no X/D outside") is constant on every component; 0 violations. It is a control (frozen order, c from labels
+= 0), and is reported as one.
+
+### PA3. T3/T4/T5
+
+T3 numbers (first-order move graph; ED error ∝ t²) are consistent with the logs; not independently rerun yet. T5 is
+[heuristic + recalled]: SU(n) Hubbard/t-J at incommensurate filling has c = n (1 charge + (n − 1) SU(n)₁) [recalled,
+consistent with round 4 hierarchy]; "up to 2n with two open lanes" is speculation, tag it.
