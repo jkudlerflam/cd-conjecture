@@ -65,7 +65,13 @@ omitted): the balanced 4-residue content wins at L ≤ 96 for J=0.1–1, its lea
 imbalance gap × L stays flat (≈1.0 at J=0.1, ≈2.6 at J=0.25, ≈4.9 at J=0.5), so labels look gapless with stiffness ∝ J;
 a gap below ~0.03t is not excluded. **q=3 (the realisable branch, Js=J): the balanced content never wins**; at J=0.25 the
 winners are unbalanced all-3 contents (a label-polarised multiplet, not a balanced c=3 liquid). No c assigned.
-J=0.5 at q=3 is running there.
+Follow-up at q=3 ([midrange_scoring/q3](../d4_starting_points_search_20261211/midrange_scoring/q3/NOTES.md), exact ring
+ED, every partition at L=36–60, ν=1/6, Js=J): at J=0.25 and 0.5 the winners always hold all three residues but are
+unbalanced (321, 421, 422, 522, 532); the balanced content sits ≈0.06t above and the offset stays flat to L=72. At J=1
+two-residue pairing wins with a shrinking lead. Imbalance gap × L ≈ 1–2.6 and label twist stiffness O(1), **but the J=1
+pairing control shows the same signatures at these sizes, so N ≤ 12 cannot decide gapped vs gapless.** Correction to
+allmix: at L=54 the q=3 winner is 522, not 135 (225 was missing from that scan). **A balanced c=3 label liquid on the
+realisable branch is not supported.** No c assigned.
 
 ## What would be needed next
 
