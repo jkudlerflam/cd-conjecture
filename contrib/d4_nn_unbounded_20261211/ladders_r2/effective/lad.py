@@ -217,11 +217,12 @@ def reps(A, B, L, m, kidx):
 
 
 @njit(cache=True)
-def build_k(RA, RB, per, L, m, t, Farr, U, tau, Ctab, lam_like, lam_un, Uun_maxg, mu, kidx, phi, W0):
+def build_k(RA, RB, per, L, m, t, Farr, U, tau, Ctab, lam_like, lam_un, Uun_maxg, mu, kidx, phi, X):
     """Momentum-k Hamiltonian among representatives. Returns COO arrays (complex)."""
     M = L // m
     n = RA.shape[0]
-    cap = n * (4 * L + 8)
+    Nmax = popcount(RA[0]) + popcount(RB[0]) if n > 0 else 0
+    cap = n * (7 * Nmax + 2)
     rows = np.empty(cap, np.int64); cols = np.empty(cap, np.int64); vals = np.empty(cap, np.complex128)
     nz = 0
     for c in range(n):
@@ -234,10 +235,12 @@ def build_k(RA, RB, per, L, m, t, Farr, U, tau, Ctab, lam_like, lam_un, Uun_maxg
             if (a >> x) & 1:
                 for y in range(L):
                     if (b >> y) & 1:
-                        dd = abs(x - y)
-                        dd = min(dd, L - dd)
-                        if dd < Ctab.shape[0]:
-                            d += Ctab[dd]
+                        dd = (y - x) % L
+                        if dd > L // 2:
+                            dd -= L
+                        D = (Ctab.shape[0] - 1) // 2
+                        if -D <= dd <= D:
+                            d += Ctab[dd + D]
         rows[nz] = c; cols[nz] = c; vals[nz] = d; nz += 1
         # off-diagonal: generate (a2,b2,amp)
         for leg in range(2):
@@ -271,19 +274,47 @@ def build_k(RA, RB, per, L, m, t, Farr, U, tau, Ctab, lam_like, lam_un, Uun_maxg
                             ph = np.exp(-2j * np.pi * kidx * kk / M)
                             rows[nz] = r; cols[nz] = c
                             vals[nz] = tau * ph * np.sqrt(per[c] / per[r]); nz += 1
+        if X != 0.0:
+            for x in range(L):
+                x1 = (x + 1) % L
+                for o in range(2):
+                    # o=0: A_x B_x1 -> B_x A_x1 ; o=1: reverse
+                    p, q = (a, b) if o == 0 else (b, a)   # p holds the particle at x, q at x1
+                    if ((p >> x) & 1) and ((q >> x1) & 1) and not ((q >> x) & 1) and not ((p >> x1) & 1):
+                        p2 = p ^ (np.int64(1) << x) ^ (np.int64(1) << x1)
+                        q2 = q ^ (np.int64(1) << x1) ^ (np.int64(1) << x)
+                        if valid(p2, L, Farr) and valid(q2, L, Farr):
+                            a2, b2 = (p2, q2) if o == 0 else (q2, p2)
+                            ra, rb, kk, pp = canon(a2, b2, L, m)
+                            r = find(RA, RB, ra, rb)
+                            if r >= 0:
+                                ph = np.exp(-2j * np.pi * kidx * kk / M)
+                                rows[nz] = r; cols[nz] = c
+                                vals[nz] = X * ph * np.sqrt(per[c] / per[r]); nz += 1
     return rows[:nz], cols[:nz], vals[:nz]
 
 
 class Model:
     def __init__(self, m, L, kappa=None, tau=1.0, C=None, lam_like=0.0, lam_un=0.0, un_maxg=None, mu=0.0, U=None,
-                 F=None, t=None):
+                 F=None, t=None, W=0.0, Vp=0.0, Vm=0.0, X=0.0, Cdir=None):
+        """C: symmetric cross-leg contact table C[|y-x|]; Cdir: dict {y-x: value} (A at x, B at y), added to C;
+        W, Vp, Vm, X: the mixing workstream's literal NN inter-leg couplings (W=C[0], Vp: y-x=+1, Vm: y-x=-1)."""
         p = params(m, kappa)
         self.m, self.L = m, L
         self.t = p['t'] if t is None else t
         self.F = p['F'] if F is None else F
         self.U = p['U'] if U is None else np.asarray(U, float)
         self.tau, self.mu = tau, mu
-        self.C = np.zeros(1) if C is None else np.asarray(C, float)
+        D = 4 * m
+        Ct = np.zeros(2 * D + 1)
+        if C is not None:
+            for d, v in enumerate(C):
+                Ct[D + d] += v
+                if d: Ct[D - d] += v
+        for d, v in (Cdir or {}).items():
+            Ct[D + d] += v
+        Ct[D] += W; Ct[D + 1] += Vp; Ct[D - 1] += Vm
+        self.C = Ct; self.X = X
         self.lam_like, self.lam_un = lam_like, lam_un
         self.un_maxg = 2 * m if un_maxg is None else un_maxg
         self._cache = {}
@@ -302,7 +333,7 @@ class Model:
             return None
         phi = np.zeros(self.m) if phi is None else np.asarray(phi, float)
         r, c, v = build_k(RA, RB, per, self.L, self.m, self.t, np.array(self.F, np.int64), self.U, self.tau,
-                          self.C, self.lam_like, self.lam_un, self.un_maxg, self.mu, kidx, phi, 0.0)
+                          self.C, self.lam_like, self.lam_un, self.un_maxg, self.mu, kidx, phi, self.X)
         n = len(RA)
         H = sparse.coo_matrix((v, (r, c)), shape=(n, n)).tocsr()
         if not np.any(phi) and (kidx == 0 or 2 * kidx == self.L // self.m):

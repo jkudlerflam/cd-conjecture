@@ -24,3 +24,25 @@ t0 = time.time()
 M = Model(4, 32, tau=3.0)
 print('L=32 N=4 tau=3: single', min(M.levels((4, 0, 0, 0), k) [0] for k in range(8)),
       'one-of-each', min(M.levels((1, 1, 1, 1), k)[0] for k in range(8)), time.time() - t0, 's')
+
+# contacts model (mixing workstream) vs effmodel_contacts.py
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'mixing'))
+import effmodel_contacts as EC
+from twobody import TwoBody
+for q, m, L, N in [(3, 3, 12, 3), (1, 4, 16, 3), (3, 3, 18, 2)]:
+    t = 128 / 3 if q == 3 else 1.0
+    pars = dict(tau=1.0 * t, W=10 * t, Vp=-2.2 * t, Vm=-1.7 * t, X=-2 * t)
+    legs = EC.legdata(L, q, N)
+    M = Model(m, L, tau=pars['tau'], W=pars['W'], Vp=pars['Vp'], Vm=pars['Vm'], X=pars['X'])
+    tb = TwoBody(m, tau=pars['tau'], W=pars['W'], Vp=pars['Vp'], Vm=pars['Vm'], X=pars['X'])
+    for c in LE.compositions(N, m):
+        Bx, H = EC.build(L, q, c, pars, legs=legs)
+        if not Bx: continue
+        ref = np.sort(np.linalg.eigvalsh(H.toarray()))
+        mine = np.sort(np.concatenate([np.linalg.eigvalsh(M.H(c, k).toarray()) for k in range(L // m) if M.H(c, k) is not None]))
+        assert len(mine) == len(ref) and np.abs(mine - ref).max() < 1e-8 * t, (m, c)
+        if N == 2:
+            d = [a for a in range(m) if c[a]]; delta = 0 if len(d) == 1 else (d[1] - d[0])
+            w = tb.spectrum(L, delta, k=3)
+            assert np.abs(w - M.levels(c, 0, 3)).max() < 1e-8 * t
+    print('contacts model m', m, 'L', L, 'N', N, ': lad.py (and twobody.py for N=2) agree with effmodel_contacts.py')

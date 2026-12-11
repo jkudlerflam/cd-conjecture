@@ -27,14 +27,20 @@ from lad import params
 
 class TwoBody:
     def __init__(self, m, kappa=None, tau=1.0, C=None, lam_like=0.0, lam_un=0.0, un_maxg=None, U=None, F=None, t=None,
-                 Crung_like=None):
+                 W=0.0, Vp=0.0, Vm=0.0, X=0.0, Cdir=None):
         p = params(m, kappa)
         self.m = m
         self.t = p['t'] if t is None else t
         self.F = set(p['F'] if F is None else F)
         self.U = p['U'] if U is None else np.asarray(U, float)
         self.tau = tau
-        self.C = np.zeros(1) if C is None else np.asarray(C, float)
+        self.Cd = {}
+        for d, v in enumerate(C if C is not None else []):
+            self.Cd[d] = self.Cd.get(d, 0) + v
+            if d: self.Cd[-d] = self.Cd.get(-d, 0) + v
+        for d, v in list((Cdir or {}).items()) + [(0, W), (1, Vp), (-1, Vm)]:
+            self.Cd[d] = self.Cd.get(d, 0) + v
+        self.X = X
         self.lam_like, self.lam_un = lam_like, lam_un
         self.un_maxg = 2 * m if un_maxg is None else un_maxg
 
@@ -62,8 +68,10 @@ class TwoBody:
         if l1 == l2:
             e += self.legpair((x2 - x1) % L, L)
         else:
-            d = abs(x1 - x2); d = min(d, L - d)
-            if d < len(self.C): e += self.C[d]
+            xa, xb = (x1, x2) if l1 == 0 else (x2, x1)
+            d = (xb - xa) % L
+            if d > L // 2: d -= L
+            e += self.Cd.get(d, 0.0)
         # Laplacian degree: allowed hops by +-m
         for i in range(2):
             for s in (1, -1):
@@ -125,6 +133,16 @@ class TwoBody:
                     if self.ok(c2, L):
                         r = idx[self.canon(c2, L, identical)]
                         R.append(r); Cc.append(ci); V.append(self.tau * np.sqrt(per[ci] / per[r]))
+            if self.X:
+                (x1, l1), (x2, l2) = s
+                if l1 != l2:
+                    xa, xb = (x1, x2) if l1 == 0 else (x2, x1)
+                    if (xb - xa) % L in (1, L - 1):
+                        # (A_x,B_x+1) <-> (B_x,A_x+1): both particles switch legs in place
+                        c2 = ((x1, 1 - l1), (x2, 1 - l2))
+                        if self.ok(c2, L):
+                            r = idx[self.canon(c2, L, identical)]
+                            R.append(r); Cc.append(ci); V.append(self.X * np.sqrt(per[ci] / per[r]))
         n = len(states)
         H = sparse.coo_matrix((V, (R, Cc)), shape=(n, n)).tocsr()
         if n < 2000:
