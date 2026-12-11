@@ -85,3 +85,38 @@ RG has no exact non-forward resonance.
   wall-sector entropy at T > 0, t^15 coefficients.
 - Recommended next direction: run (b) for a chiral member (no exact non-forward resonance per
   d8_fragility rg), since real members are heuristically unstable at every t > 0.
+
+## Round 3: infrared RG for the n = 2 chiral member (December 11, ~09:20 UTC)
+
+Redirected (coordinator, following Sal's instruction to move effort to the most promising direction):
+real members are heuristically unstable at every t > 0 (d8_fragility rg), so the RG is aimed at the n = 2
+COEFFICIENT chiral member. Verdicts from [adversary/ATTACK.md §H](adversary/ATTACK.md).
+
+**FR9 closed** [fr9/ Theorem S, Corollary S: proved; own rebuild agrees to 2.3e-14 over 288 cases].
+Exact soft/hard factorization of the periodic-time sectors at any J, β: levels with |ε| < δ are kept as a
+finite operator problem, the rest is a normalized Gaussian with covariance ≤ 1/(1 − e^{−βδ}). The RG gets
+cutoff π/β in the A sectors and stops at scale δ ≍ v/J in the P sectors. Proposition T (free energy without
+P sectors via an open chain) has a GAP: open-chain Lemma E is asserted, not written.
+
+**Conditional infrared theorem** [chiral_rg/ Theorem C; survives as a conditional]. For 0 < t < t_*: four
+dressed Fermi points and velocities within O(t²) of bare, and 4-chirality Luttinger Schwinger functions,
+uniformly in J ≥ 3, β ≥ β₀, for the physical chain's code sector. Proved here: margins fixed as t → 0
+(γ = 1.92091e-4 exactly ∝ χ, v_min = 1.77e-4); Lemma E words lie in a weighted kernel class; retarded vertices
+equal instantaneous ones plus an irrelevant remainder; for infrared scales below γ/8 every non-forward quartic
+vanishes (Mastropietro–Porta 2022 §6.3 mechanism), so no resonant-sector analysis is needed at a fixed member.
+Named hypotheses: H_K (PSS / Mastropietro–Porta extended to general even, many-body, exponentially decaying,
+retarded kernels; method-level, not in print — this is the one real gap), H_G (standard Grassmann
+identification), H_UV (Pedra–Salmhofer), H_P (periodic sectors), H_S (time-local sources; static correlations
+do not need it). Fixable gaps: Lemma 3 must use twisted covariance (CR4), a 4^{n|X|} constant (CR5).
+
+**Quantitative window** [chiral_numerics/; reproduced]. Physical consistency (margins survive Hartree–Fock and
+induced Fock shifts) holds for t ≲ 4e-5 with μ as the only control, about 1e-4 if the proof tracks the dressed
+mismatch. γ closes at t ≈ 2.7e-4. One-loop t_c = 1.13e-4 (audit item 54 corrected by a factor 2). The
+constants of Corollary E as written give t ≲ 1.4e-9 (an 8^{20} per-cell matrix-unit count, not physics). The
+t^15 payload terms remain uncomputed; a reciprocity-odd t^15 one-body coefficient above ~4e-16 would move γ by 10%
+at t = 8e-5.
+
+**What it means for c.** For n = 2 this is a mode count (4 chiral modes, 2 per direction), not a central
+charge. A growing family needs, at every n, a chiral member with γ_n > 0, Lemmas 1–5 with its margins and H_K
+with 2F_n points; t_*(n) → 0 superexponentially. Independent stability tests across n are running in
+[d8_chiral_stability_20261211](../d8_chiral_stability_20261211/).
