@@ -24,3 +24,16 @@ stands / stands with correction / broken / not yet checkable.
    like-label preference.
 8. Coefficients: hierarchies such as r^6 hidden in notation; count real parameters; report max/min ratio.
 9. Precision: eigenvalues spanning many orders need mpmath.
+
+## Z1. candidates/r2_qubit_residue_zigzag.py: literal qubit Hamiltonian = blocked d=4 bond
+
+Claim (docstring): `bond(variant='onesite')` is the blocked d=4 NN bond of the one-site-invariant range-3 qubit chain
+H = Σ_j [P(j,j+2) + r⁶(τ hop(j,j+1) − μ n_j + W n_j n_{j+1})], and `variant='period2'` is the round-1 residue ladder.
+
+Verdict: **stands.** `zz_literal.py` builds the qubit ring of n = 2L qubits directly from the docstring formula (my own
+embedding; P(j,j+2) as a 3-qubit term with identity in the middle) and compares the full spectrum with the d=4 ring of
+L = 5 sites built from `bond()` (used as data only). Max spectral difference 2e-14 to 6e-14 for both variants at
+(m,r,τ,μ,W) = (4,0.3,1.3,0.5,0) and (3,0.2,0.7,−0.3,1.1). Microscopic d: the one-site variant is a genuine
+translation-invariant qubit chain of range 3 (d=2); the period-2 variant is range 3 with a two-site unit cell, which is
+d=4 only after blocking. Label claim for 'onesite' (diagonal hop shifts the qubit index by one, so j mod 2m is not
+conserved) is correct at the level of the move set; it is a control, not a candidate.
