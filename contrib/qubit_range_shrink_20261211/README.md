@@ -45,6 +45,29 @@ physical qubits a term touches. Every chain is one-site translation invariant an
   Theorem S) is a weaker variant of that penalty. Perturbative gadgets cannot give uniform-in-L exactness, and
   two-step compilation through intermediate d' gives no gain.
 
+## Round 3 (2026-12-11): chiral members, specific bonds, the non-codeword loophole
+
+* **Chiral members are covered** ([families/](families/README.md)) **[checked]**. The literal d=8 wall/chiral bond
+  and the d=7 trimer bond are each a single Hermitian nearest-neighbour matrix at every site, with no twist, hidden
+  period or site-dependent term. So Theorem G compiles them at **range 10 (d=8)** and **range 9 (d=7)**.
+  * Wall selection transfers on qubit rings with 7(n+3) | L for d=8. For d=7 the source leaves period-p marker
+    selection open, so only rings L = 6Jp are stated.
+  * The penalty needs Lam > 4 Delta, where Delta = max(U, D) is the bond's bandwidth. For example, Delta = 16384 U at
+    t=0.5, n=18, and Delta ~ U ~ t^-30 only when t^-30 >> 4^(n+4). This adds one coupling a few times the parent's
+    largest. It adds no new small scale, but it sits on top of the parent's existing hierarchy.
+  * The literal compiled chains with the chiral term on (relaxed couplings) were checked independently by the author
+    and the adversary. Up to L=18 there was no leakage, and the legal spectrum matched to 6e-13.
+* **Fixed-bond lower bound: incomplete.** It is [proved] that word length l = r-1 is impossible for these bonds. With
+  chi != 0, there is no compiler at d=7 r=8 with l <= 3, for every w > 0 [checked]. The d=8 r=9 l<=3 case is a single
+  unreproduced run, and l >= 4 was not finished (estimated hours to days of CPU). So whether these sparse bonds compile
+  below 10 / 9 is **open**. No design below was found.
+* **Non-codeword loophole** ([loophole/](loophole/README.md)). For a fixed code, exactness on all rings reduces to one
+  finite linear system (Lemma T, [checked]). Lemma O is a necessary condition that depends only on the code: G_i, the
+  overlap of the code space at alignment 0 with its copy shifted by i, must commute with the parent ring Hamiltonian.
+  * d=3 searches found nothing below the codeword bound, but they are not exhaustive. They cover only r <= 5 (l=2) and
+    r <= 7 (l=3), and they found local minima only.
+  * One l=3, r=5 run is **inconclusive**: its residual was 6.6e-4 and still falling. The loophole remains open.
+
 ## Open
 
 * The gap between the codeword bound (9/10) and the generic bound for any exact compiler (6/7). It could be closed by
@@ -56,5 +79,6 @@ physical qubits a term touches. Every chain is one-site translation invariant an
 ## Audit trail
 
 [adversary/ATTACK.md](adversary/ATTACK.md) covers the four workstreams, and
-[adversary/ATTACK_GAPPER.md](adversary/ATTACK_GAPPER.md) covers Theorem G. Their corrections are applied in each
+[adversary/ATTACK_GAPPER.md](adversary/ATTACK_GAPPER.md) covers Theorem G, and
+[adversary/ATTACK_ROUND3.md](adversary/ATTACK_ROUND3.md) covers families/ and loophole/. Their corrections are applied in each
 workstream README.
