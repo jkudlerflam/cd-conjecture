@@ -1,6 +1,9 @@
 # Adversarial review: round 3 (labels that are not positions mod m)
 
-Status: WIP. Adversary agent, Claude Opus 5.5, 2026-12-11. Nothing here has had human review.
+Status: FINAL (adversary agent, Claude Opus 5.5, 2026-12-11, about 2.3 h). Nothing here has had human review.
+At finishing time all three teammate READMEs were FINAL. composites applied CO1–CO3. domain_types applied DW1, but
+predates DW3/DW4. obstruction went FINAL before any objection was posted, and **none of OB0–OB3 is applied there**: the
+team report must carry them.
 All scripts in this folder are my own and import nothing from teammates' code (their candidate files are used
 only as data: `bond()` matrices are loaded and checked against my own rebuilds from the stated definitions).
 
@@ -35,6 +38,13 @@ only as data: `bond()` matrices are loaded and checked against my own rebuilds f
    with c = 2S (composites C2′, correct). SU(2) symmetry does not bound c; the constraint is the contact *degree* (C2,
    verified exactly below). The same correction applies to the team brief's own "spin-S chains have c = 3S/(S+1)",
    which holds only at the Takhtajan–Babujian points.
+5. composites (FINAL) n = 4 Pauli line: the c_chord = 4.29 reading at r = w₀/w₂ = 1.5 (literal d = 4 spin-3/2
+   bond) comes from a near-degenerate ground state, with Sz = 0 gap 0.031 at L = 8 and 0.030 at L = 10, where c_chord
+   drops to 3.46. It is a level-crossing precursor, **not a c > 3 signal**, and must not be quoted as one (CO4). The team
+   does not claim c > 3; their reading ("drop to a low-c phase") is consistent.
+6. No workstream produced a growing-c d = 4 family. All three verdicts are negative within their stated classes. The
+   only positive ingredient (Pauli-channel label chains with an SU(n)_1 basin, n = 4, 5) is a phenomenological label
+   model with no d = 4 realisation for n ≥ 4 (C3b, C3c).
 4. domain_types (FINAL) B2 "on rings the spectra [of ±H] coincide in every sector computed" is false (DW3).
    They differ by a boundary π flux unless every flavour count n_a ≡ L (mod 2), e.g. d = 3, L = 6, content (3,2,1):
    E₀(+H) = −4.194 and E₀(−H) = −4.642. This does not affect c in the thermodynamic limit. Ring c estimates must
@@ -124,6 +134,12 @@ pair of labels, dimension ≥ n(n−1)/2, so its size grows like log₄ n (evasi
 (c) the necessary-condition reading "by O1′ the bond must be non-stoquastic in every product basis" is not
 necessary for SU(n)_1-type labels (SU(n) Hubbard in 1D is sign-free on OBC for every n, with the species-ordered JW
 gauge).
+
+### OB3. Evasion 4: "an order-k contact between spin-S composites is a polynomial of degree ≤ k in S_i·S_j"
+
+Verdict: **stands with correction.** The correct bound (composites C2, verified exactly in CO1) is degree ≤ 2s₀·k,
+with s₀ ≤ 3/2 the on-site spin. At d = 4 that is ≤ 3k, not k. The qualitative conclusion (order ≥ (n − 1)/3 for an
+SU(n) swap) is unchanged.
 
 ## domain_types/ (WIP, draft verdict, commit 34de3760)
 
@@ -216,3 +232,33 @@ the conjectured d = 4 ceiling. Casimir-type c estimates on it will read Σc·v/v
 Pre-emptive: the S = 2 Pauli chain (`log_pauli_S2_L10.txt`, `data_fes_S2.0_*`) lives on a **d = 5** effective site.
 By the team's own C3b there is no d = 4 realisation of its channel content, so no reading there may be reported as d = 4
 evidence. At best it is a statement about the phenomenological label chain, as with round-2 item 5.
+
+### CO4. C3 numerics, n = 4 (literal d = 4 bond −(r Π₀ + Π₂), spin-3/2)
+
+Claim: "ring ED at L = 8 gives c_chord = 3.86, 3.83, 3.76, 3.74 for r = 0, ¼, ¾, 1 …, then 4.29 at r = 1.5 and 1.92,
+1.85, 1.85 at r = 2, 4, 10 … consistent with dimerisation".
+
+Verdict: **stands; the r = 1.5 value is an artefact.** `sp4_line.py` (own projectors, ring ED in Sz = 0, chord fit
+l ≥ 2):
+
+| L | r | lowest Sz = 0 gaps | c_chord |
+|---|---|---|---|
+| 8 | 1 | 0.4625 (×3) | 3.74 (matches calibration) |
+| 8 | 1.5 | **0.031**, 0.318 | 4.29 (reproduced) |
+| 8 | 2 | 0.184, 0.669 | 1.92 |
+| 10 | 1 | 0 (degenerate: L ≢ 0 mod 4) | 4.18 (meaningless) |
+| 10 | 1.5 | **0.030**, 0.216 | 3.46 |
+| 10 | 2 / 4 | 0.105 / 0.628 | 1.75 / 1.76 |
+
+The 4.29 comes from a nearly degenerate ground state at a level crossing toward the dimerised side, and falls with L.
+The SU(4) calibration is usable only at L ≡ 0 (mod 4).
+
+### CO5. C4c/C5 literal check
+
+Claim: "ground state has maximal spin for N = 1..4 at V/t = 0.5, 2, 4"; "e_N = −1.88, −2.47, −2.88, −3.14 for
+N = 1..4 at V = 4t (collapse)".
+
+Verdict: **stands.** `comp_c5.py` (own open-chain ED, candidate bond used as data, L = 8): V = 4: e_N = −1.879,
+−2.471, −2.879, −3.138, maximal spin for every N. V = 2: e_N = −1.879, −1.873, −1.866, −1.857 (unbound, a weak
+effective repulsion), still maximal spin. So (2′) fails whether or not clusters bind; at V = 2 there is no cluster to
+carry a growing label at all.
