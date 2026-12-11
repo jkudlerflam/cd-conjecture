@@ -1,0 +1,122 @@
+{
+ "name": "q1_light_R6",
+ "L": 16,
+ "R": 6,
+ "nbasis": 441,
+ "order3_violation": 0.0,
+ "order3_fit_residual": 0.0,
+ "order4_violation": 1.0,
+ "order4_fit_residual": 2.609024107869118e-15,
+ "order5_violation": 1.5,
+ "order5_fit_residual": 5.051514762044462e-15,
+ "check_K3": 0.0,
+ "check_K4_change": 2.6645352591003757e-15,
+ "check_F5": 5.10702591327572e-15,
+ "gap4": 2.666666666666654,
+ "order6_change_classes": {
+  "N2->N0": 32,
+  "N1_diag": 16,
+  "N1_Na_changing": 64,
+  "N1_residue_conserving": 32,
+  "N3->N1": 144,
+  "N0->N2": 32,
+  "N2_diag": 72,
+  "N2_Na_changing": 512,
+  "N2_residue_conserving": 144,
+  "N4->N2": 16,
+  "N2_word_change": 48,
+  "N1->N3": 144,
+  "N3_diag": 80,
+  "N3_Na_changing": 576,
+  "N3_residue_conserving": 64,
+  "N2->N4": 16
+ },
+ "order6_nonlocal_residual": 1.1580847165962567,
+ "order6_residual_two_body": {
+  "(4, 0, 0)": [
+   "diagonal",
+   -0.15120143272846603,
+   1.509903313490213e-14
+  ],
+  "(5, 0, 0)": [
+   "diagonal",
+   -0.24411851429344456,
+   1.4210854715202004e-14
+  ],
+  "(5, 3, 3)": [
+   "two_body_residue_change",
+   0.11111111111111088,
+   0.0
+  ],
+  "(5, -3, -3)": [
+   "two_body_residue_change",
+   0.11111111111111088,
+   0.0
+  ],
+  "(5, -3, -1)": [
+   "two_body_exchange",
+   -1.000000000000002,
+   0.0
+  ],
+  "(6, 0, 0)": [
+   "diagonal",
+   0.360687216620423,
+   7.105427357601002e-15
+  ],
+  "(7, 0, 0)": [
+   "diagonal",
+   -0.530894416032648,
+   7.105427357601002e-15
+  ],
+  "(7, 3, 1)": [
+   "two_body_exchange",
+   -1.000000000000002,
+   0.0
+  ]
+ },
+ "order6_residual_classes": {
+  "N0_diag": 1,
+  "N1_diag": 16,
+  "N2_diag": 72,
+  "N2_Na_changing": 32,
+  "N2_residue_conserving": 8,
+  "N2_word_change": 24,
+  "N3_diag": 80,
+  "N3_Na_changing": 32,
+  "N3_residue_conserving": 32,
+  "N4_diag": 4
+ },
+ "exchange_ops": {
+  "(5, -3, -1)": [
+   -1.000000000000002,
+   0.0,
+   9
+  ]
+ },
+ "D6_minus_exchange_nonlocal_residual": 1.1580847165962567,
+ "D6_minus_exchange_residual_classes": {
+  "N0_diag": 1,
+  "N1_diag": 16,
+  "N2_diag": 72,
+  "N2_Na_changing": 32,
+  "N3_diag": 80,
+  "N3_Na_changing": 32,
+  "N4_diag": 4
+ },
+ "offdiag_nonlocal_residual": 0.11111111111111088,
+ "offdiag_residual_classes": {
+  "N2_Na_changing": 32,
+  "N3_Na_changing": 32
+ },
+ "offdiag_residual_two_body": {
+  "(5, 3, 3)": [
+   "two_body_residue_change",
+   0.11111111111111088
+  ],
+  "(5, -3, -3)": [
+   "two_body_residue_change",
+   0.11111111111111088
+  ]
+ },
+ "time_s": 26.397008657455444
+}

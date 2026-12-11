@@ -1,0 +1,269 @@
+order 3 violation 0.0 residual after range-5 fit 0.0
+order 4 violation 1.0 residual after range-5 fit 1.1102230246251565e-15
+order 5 violation 7.000000000000001 residual 1.7763568394002505e-15
+D6 - X: residual after range-R fit 1.5533898305084763 {'N0_diag': 1, 'N1->N0': 16, 'N0->N1': 16, 'N1_diag': 16, 'N1_Na_changing': 32, 'N2->N1': 144, 'N1->N2': 144, 'N2_diag': 72, 'N2_Na_changing': 250, 'N3->N2': 288, 'N2->N3': 288, 'N3_diag': 96, 'N3_Na_changing': 340, 'N4->N3': 160, 'N3->N4': 160, 'N4_diag': 40, 'N4_Na_changing': 128, 'N2_word_change': 6, 'N3_residue_conserving': 12}
+offdiag(D6 - X): residual 1.5533898305084775 {'N1->N0': 16, 'N0->N1': 16, 'N1_Na_changing': 32, 'N2->N1': 144, 'N1->N2': 144, 'N2_Na_changing': 250, 'N3->N2': 288, 'N2->N3': 288, 'N3_Na_changing': 340, 'N4->N3': 160, 'N3->N4': 160, 'N4_Na_changing': 128, 'N2_word_change': 6, 'N3_residue_conserving': 12}
+{
+ "name": "q3_light_R5",
+ "L": 16,
+ "R": 5,
+ "nbasis": 169,
+ "order3_violation": 0.0,
+ "order3_fit_residual": 0.0,
+ "order4_violation": 1.0,
+ "order4_fit_residual": 1.1102230246251565e-15,
+ "order5_violation": 7.000000000000001,
+ "order5_fit_residual": 1.7763568394002505e-15,
+ "check_K3": 0.0,
+ "check_K4_change": 1.1102230246251565e-15,
+ "check_F5": 1.9984014443252818e-15,
+ "gap4": 3.9999999999999827,
+ "order6_change_classes": {
+  "N1->N0": 16,
+  "N0->N1": 16,
+  "N1_diag": 16,
+  "N2->N1": 208,
+  "N1->N2": 208,
+  "N2_diag": 72,
+  "N2_Na_changing": 104,
+  "N3->N2": 576,
+  "N2_word_change": 24,
+  "N2->N3": 576,
+  "N3_diag": 96,
+  "N3_Na_changing": 276,
+  "N4->N3": 288,
+  "N3->N4": 288,
+  "N4_diag": 40,
+  "N4_Na_changing": 96,
+  "N3_residue_conserving": 12
+ },
+ "order6_nonlocal_residual": 1.5533898305084763,
+ "order6_residual_two_body": {
+  "(3, 0, 0)": [
+   "diagonal",
+   -0.8945949654956089,
+   0.0
+  ],
+  "(3, 0, 2)": [
+   "one_body_residue_change",
+   -0.6970108695652188,
+   2.220446049250313e-16
+  ],
+  "(3, -2, 0)": [
+   "one_body_residue_change",
+   0.42798913043478276,
+   0.0
+  ],
+  "(3, -1, 1)": [
+   "two_body_residue_change",
+   -0.8750000000000029,
+   0.0
+  ],
+  "(5, 0, -2)": [
+   "one_body_residue_change",
+   -0.6970108695652191,
+   2.220446049250313e-16
+  ],
+  "(5, 1, -1)": [
+   "two_body_residue_change",
+   -0.8750000000000029,
+   0.0
+  ],
+  "(5, 0, 0)": [
+   "diagonal",
+   0.34171110414052386,
+   0.0
+  ],
+  "(5, 2, 0)": [
+   "one_body_residue_change",
+   0.42798913043478276,
+   0.0
+  ],
+  "(5, 0, 2)": [
+   "one_body_residue_change",
+   0.42798913043478326,
+   0.0
+  ],
+  "(5, -2, 0)": [
+   "one_body_residue_change",
+   0.42798913043478337,
+   0.0
+  ],
+  "(5, -1, 1)": [
+   "two_body_exchange",
+   -0.9999999999999999,
+   0.0
+  ],
+  "(6, 0, 0)": [
+   "diagonal",
+   0.3417111041405274,
+   0.0
+  ],
+  "(6, 0, 2)": [
+   "one_body_residue_change",
+   0.42798913043478337,
+   0.0
+  ],
+  "(6, -2, 0)": [
+   "one_body_residue_change",
+   0.42798913043478337,
+   0.0
+  ],
+  "(7, 0, -2)": [
+   "one_body_residue_change",
+   0.42798913043478326,
+   0.0
+  ],
+  "(7, 1, -1)": [
+   "two_body_exchange",
+   -0.9999999999999999,
+   0.0
+  ],
+  "(7, 0, 0)": [
+   "diagonal",
+   0.3417111041405274,
+   0.0
+  ],
+  "(7, 2, 0)": [
+   "one_body_residue_change",
+   0.42798913043478337,
+   0.0
+  ],
+  "(7, 0, 2)": [
+   "one_body_residue_change",
+   0.42798913043478337,
+   0.0
+  ],
+  "(7, -2, 0)": [
+   "one_body_residue_change",
+   0.42798913043478337,
+   0.0
+  ]
+ },
+ "order6_residual_classes": {
+  "N0_diag": 1,
+  "N1->N0": 16,
+  "N0->N1": 16,
+  "N1_diag": 16,
+  "N1_Na_changing": 32,
+  "N2->N1": 144,
+  "N1->N2": 144,
+  "N2_diag": 72,
+  "N2_Na_changing": 264,
+  "N3->N2": 288,
+  "N2_word_change": 24,
+  "N2->N3": 288,
+  "N3_diag": 96,
+  "N3_Na_changing": 340,
+  "N4->N3": 160,
+  "N3->N4": 160,
+  "N4_diag": 40,
+  "N4_Na_changing": 128,
+  "N3_residue_conserving": 12
+ },
+ "exchange_ops": {
+  "(5, -1, 1)": [
+   -0.9999999999999999,
+   0.0,
+   8
+  ]
+ },
+ "D6_minus_exchange_nonlocal_residual": 1.5533898305084763,
+ "D6_minus_exchange_residual_classes": {
+  "N0_diag": 1,
+  "N1->N0": 16,
+  "N0->N1": 16,
+  "N1_diag": 16,
+  "N1_Na_changing": 32,
+  "N2->N1": 144,
+  "N1->N2": 144,
+  "N2_diag": 72,
+  "N2_Na_changing": 250,
+  "N3->N2": 288,
+  "N2->N3": 288,
+  "N3_diag": 96,
+  "N3_Na_changing": 340,
+  "N4->N3": 160,
+  "N3->N4": 160,
+  "N4_diag": 40,
+  "N4_Na_changing": 128,
+  "N2_word_change": 6,
+  "N3_residue_conserving": 12
+ },
+ "offdiag_nonlocal_residual": 1.5533898305084775,
+ "offdiag_residual_classes": {
+  "N1->N0": 16,
+  "N0->N1": 16,
+  "N1_Na_changing": 32,
+  "N2->N1": 144,
+  "N1->N2": 144,
+  "N2_Na_changing": 250,
+  "N3->N2": 288,
+  "N2->N3": 288,
+  "N3_Na_changing": 340,
+  "N4->N3": 160,
+  "N3->N4": 160,
+  "N4_Na_changing": 128,
+  "N2_word_change": 6,
+  "N3_residue_conserving": 12
+ },
+ "offdiag_residual_two_body": {
+  "(3, 0, 2)": [
+   "one_body_residue_change",
+   -0.6970108695652186
+  ],
+  "(3, -2, 0)": [
+   "one_body_residue_change",
+   0.4279891304347831
+  ],
+  "(3, -1, 1)": [
+   "two_body_residue_change",
+   -0.8750000000000029
+  ],
+  "(5, 0, -2)": [
+   "one_body_residue_change",
+   -0.6970108695652188
+  ],
+  "(5, 1, -1)": [
+   "two_body_residue_change",
+   -0.8750000000000029
+  ],
+  "(5, 2, 0)": [
+   "one_body_residue_change",
+   0.4279891304347831
+  ],
+  "(5, 0, 2)": [
+   "one_body_residue_change",
+   0.4279891304347836
+  ],
+  "(5, -2, 0)": [
+   "one_body_residue_change",
+   0.4279891304347837
+  ],
+  "(6, 0, 2)": [
+   "one_body_residue_change",
+   0.4279891304347837
+  ],
+  "(6, -2, 0)": [
+   "one_body_residue_change",
+   0.4279891304347837
+  ],
+  "(7, 0, -2)": [
+   "one_body_residue_change",
+   0.4279891304347836
+  ],
+  "(7, 2, 0)": [
+   "one_body_residue_change",
+   0.4279891304347837
+  ],
+  "(7, 0, 2)": [
+   "one_body_residue_change",
+   0.4279891304347837
+  ],
+  "(7, -2, 0)": [
+   "one_body_residue_change",
+   0.4279891304347837
+  ]
+ },
+ "time_s": 28.719372510910034
+}
