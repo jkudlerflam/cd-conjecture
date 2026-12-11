@@ -1,0 +1,15 @@
+X3 L 13 alpha (1.3+0.2j) beta (-0.8+0.1j) p (3.34+0.39j)
+  K3|P2 max 1.1e-16  K4|P4 max 3.0e-14  K4|rest min eig 4.8841  longer-range K4 hop 6.3e-16
+  K5|P4 after ct max 1.7e-14
+  K6 N=1 hops: {1: np.complex128(113.81802+31.61882j), 2: np.complex128(-0j), 3: np.complex128(-57.56726-0j), 4: np.complex128(0j), 5: np.complex128(-0+0j), 6: np.complex128(-0+0j)}
+  K6 two-body hop deviation 7.14e-14 at ('0b1000000010', '0b100000010') ; correlated 0.0e+00 ; N-changing (beyond 1-body) 4.2e+00
+X4 L 13 alpha (1.3+0.2j) beta (-0.8+0.1j) p (1.14+0.18j)
+  K3|P2 max 1.1e-16  K4|P4 max 7.6e-15  K4|rest min eig 3.2561  longer-range K4 hop 1.1e-16
+  K5|P4 after ct max 7.0e-15
+  K6 N=1 hops: {1: np.complex128(37.16812+10.17694j), 2: np.complex128(-0+0j), 3: np.complex128(-0+0j), 4: np.complex128(-1.34923+0j), 5: np.complex128(-0+0j), 6: np.complex128(-0+0j)}
+  K6 two-body hop deviation 3.71e-14 at ('0b1000100001000', '0b1000010001000') ; correlated 0.0e+00 ; N-changing (beyond 1-body) 3.4e-01
+gen L 13 alpha (1.3+0.2j) beta (-0.8+0.1j) p (1.84+0.58j)
+  K3|P2 max 1.1e-16  K4|P4 max 1.0e-14  K4|rest min eig 0.6500  longer-range K4 hop 5.0e-16
+  K5|P4 after ct max 8.4e-15
+  K6 N=1 hops: {1: np.complex128(58.96804+14.38646j), 2: np.complex128(-0j), 3: np.complex128(0j), 4: np.complex128(0j), 5: np.complex128(-0j), 6: np.complex128(-0-0j)}
+  K6 two-body hop deviation 7.89e-14 at ('0b1000010000000', '0b10000001') ; correlated 0.0e+00 ; N-changing (beyond 1-body) 7.7e-15

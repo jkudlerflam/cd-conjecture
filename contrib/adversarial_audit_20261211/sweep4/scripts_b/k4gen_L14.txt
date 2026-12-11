@@ -1,0 +1,16 @@
+trial 0: alpha=1.000 beta=-1.000 p=1.000
+  checks S1 0.0e+00 S2(P2 rows) 0.0e+00 S2|R min 2.000 S3|P2 0.0e+00 K4herm 0.0e+00
+  V: {3: np.float64(2.6666666667), 4: np.float64(0.0), 5: np.float64(0.0), 6: np.float64(0.0), 7: np.float64(0.0)}  formula c3=2.6666666667 c4=0.0000000000  gap2pen=2.000000
+  dev hop2body 0.0e+00 corr 0.0e+00 create 0.0e+00 3body 7.1e-15
+trial 1: alpha=1.000 beta=-1.000 p=3.000
+  checks S1 0.0e+00 S2(P2 rows) 0.0e+00 S2|R min 2.000 S3|P2 0.0e+00 K4herm 0.0e+00
+  V: {3: np.float64(0.0), 4: np.float64(4.0), 5: np.float64(0.0), 6: np.float64(0.0), 7: np.float64(0.0)}  formula c3=0.0000000000 c4=4.0000000000  gap2pen=2.000000
+  dev hop2body 0.0e+00 corr 0.0e+00 create 0.0e+00 3body 0.0e+00
+trial 2: alpha=0.679+1.000j beta=-0.619-0.600j p=0.149+0.577j
+  checks S1 0.0e+00 S2(P2 rows) 0.0e+00 S2|R min 2.122 S3|P2 5.6e-17 K4herm 5.4e-15
+  V: {3: np.float64(4.8120947481), 4: np.float64(0.3900124242), 5: np.float64(0.0), 6: np.float64(0.0), 7: np.float64(0.0)}  formula c3=4.8120947481 c4=0.3900124242  gap2pen=2.122342
+  dev hop2body 1.9e-15 corr 1.1e-16 create 0.0e+00 3body 7.1e-15
+trial 3: alpha=0.768-0.049j beta=-0.371+0.345j p=-0.654-0.369j
+  checks S1 0.0e+00 S2(P2 rows) 4.4e-16 S2|R min 0.727 S3|P2 5.6e-17 K4herm 6.7e-16
+  V: {3: np.float64(1.6015145184), 4: np.float64(0.9591619481), 5: np.float64(-0.0), 6: np.float64(-0.0), 7: np.float64(-0.0)}  formula c3=1.6015145184 c4=0.9591619481  gap2pen=0.727055
+  dev hop2body 5.6e-16 corr 5.3e-18 create 0.0e+00 3body 2.7e-15
