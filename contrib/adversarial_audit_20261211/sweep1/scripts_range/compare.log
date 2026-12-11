@@ -1,0 +1,13 @@
+6 ['0001', '1001', '1101'] N=6 lb_linear: pass brute(gen): True brute(real): True   2.0
+6 ['0001', '1001', '1101', '0101'] N=6 lb_linear: fail brute(gen): False brute(real): False   19.9
+6 ['0010', '0110', '1110', '1010'] N=6 lb_linear: fail brute(gen): False brute(real): False   15.7
+7 ['00001', '01001', '10001', '11001'] N=6 lb_linear: pass brute(gen): True brute(real): True   31.8
+7 ['00001', '01001', '10001', '11001', '00101'] N=4 lb_linear: fail brute(gen): False brute(real): False   148.8
+7 ['0001', '0011', '0111'] N=7 lb_linear: pass brute(gen): True brute(real): True   22.9
+7 ['0001', '0011', '0111', '1111'] N=5 lb_linear: fail brute(gen): False brute(real): False   59.3
+6 ['001', '011'] N=7 lb_linear: pass brute(gen): True brute(real): True   0.0
+6 ['001', '011', '101'] N=7 lb_linear: fail brute(gen): False brute(real): False   9.8
+6 ['1000', '1111'] N=6 lb_linear: fail brute(gen): False brute(real): False   0.0
+6 ['1111', '0101', '1001'] N=6 lb_linear: fail brute(gen): False brute(real): False   2.1
+6 ['100', '111'] N=7 lb_linear: fail brute(gen): False brute(real): False   0.0
+7 ['10011', '00110'] N=6 lb_linear: fail brute(gen): False brute(real): False   0.0

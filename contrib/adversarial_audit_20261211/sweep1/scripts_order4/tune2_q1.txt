@@ -1,0 +1,11 @@
+default {'S1': np.float64(0.0), 'S2P2': np.float64(0.0), 'S2gap': np.float64(2.0), 'K3': np.float64(0.0), 'K4': np.float64(5.333333333333334), 'V': {3: np.float64(2.66667), 4: np.float64(0.0), 5: np.float64(0.0)}}
+trial 0 cost 0.000142 {'S1': np.float64(1.223194151173116e-17), 'S2P2': np.float64(9.686083388982247e-05), 'S2gap': np.float64(0.1523), 'K3': np.float64(7.932785744754746e-06), 'K4': np.float64(0.006840050859915098), 'V': {3: np.float64(-0.00187), 4: np.float64(-0.00051), 5: np.float64(-0.00597)}}
+   x: {'1a': np.float64(-0.7239), '1b': np.float64(0.7238), '2v': np.float64(2.8639), '2u': np.float64(-1.8475), '2t': np.float64(0.9237), '2p': np.float64(-0.8498), '3a': np.float64(-4.689), '3b': np.float64(4.9046), '4u': np.float64(4.1439), '4t': np.float64(-1.0976), '4s': np.float64(-0.9767)}
+Traceback (most recent call last):
+  File "/tmp/audit/order4/tune2.py", line 38, in <module>
+    print('trial',trial,'cost',round(sol.cost,6),report(sol.x),flush=True)
+                                                 ~~~~~~^^^^^^^
+  File "/tmp/audit/order4/tune2.py", line 27, in report
+    S,idx,gap,K=full(x); d=np.diag(K[2]).real; V={}
+                                   ~^^^
+TypeError: 'NoneType' object is not subscriptable

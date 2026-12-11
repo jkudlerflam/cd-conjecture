@@ -1,0 +1,10 @@
+W ['000001', '010001', '011001', '100001', '101001', '110001', '111001'] r 9 o 0 l 6 d 7
+ 1. SYNC disjoint: True  #aligned 49
+ 2. N=4: leak=0.00e+00  max|H|V0 - P|=0.00e+00
+ 3. locally-legal cyclic strings != legal (L, #locally legal, #legal), first few: []
+ 4. max aligned-gate density on any string = 0.2500  (1/l = 0.1667)
+W ['0000001', '0010001', '0100001', '0110001', '1000001', '1010001', '1100001', '1110001'] r 10 o 0 l 7 d 8
+ 1. SYNC disjoint: True  #aligned 64
+ 2. N=4: leak=0.00e+00  max|H|V0 - P|=0.00e+00
+ 3. locally-legal cyclic strings != legal (L, #locally legal, #legal), first few: []
+ 4. max aligned-gate density on any string = 0.2500  (1/l = 0.1429)

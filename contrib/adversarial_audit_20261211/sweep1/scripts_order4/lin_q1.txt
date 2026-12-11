@@ -1,0 +1,53 @@
+q=1 L=10 |P2|=46
+(1, 'v', 0)      dS1=0.00e+00 dS2[P2]=0.00e+00 dK3=6.00e+00 dK4off=0.00e+00 dK4diag=const +0.000 N +0.000 pair3 +0.0000 other 0.0e+00
+(1, 'u', 0)      dS1=5.00e+00 dS2[P2]=0.00e+00 dK3=2.40e+01 dK4off=3.39e-16 dK4diag=const +0.000 N +0.000 pair3 +0.0000 other 0.0e+00
+(1, 't', 0)      dS1=1.00e+00 dS2[P2]=1.00e+00 dK3=4.00e+00 dK4off=1.00e+00 dK4diag=const +0.000 N +0.000 pair3 +0.0000 other 0.0e+00
+(1, 't', 1)      dS1=1.00e+00 dS2[P2]=2.00e+00 dK3=4.00e+00 dK4off=3.33e+00 dK4diag=const +0.000 N +0.000 pair3 +0.0000 other 0.0e+00
+(1, 'p', 0)      dS1=0.00e+00 dS2[P2]=1.00e+00 dK3=2.00e+01 dK4off=3.67e+00 dK4diag=const +0.000 N +0.000 pair3 +0.0000 other 0.0e+00
+(1, 'p', 1)      dS1=0.00e+00 dS2[P2]=1.00e+00 dK3=1.00e-10 dK4off=5.33e+00 dK4diag=const +0.000 N +0.000 pair3 +0.0000 other 0.0e+00
+(1, 'f', 0)      dS1=1.00e+00 dS2[P2]=0.00e+00 dK3=2.00e+00 dK4off=1.67e-10 dK4diag=const -0.000 N +0.000 pair3 -0.0000 other 8.6e-11
+(1, 'f', 1)      dS1=1.00e+00 dS2[P2]=2.00e+00 dK3=6.00e+00 dK4off=4.00e+00 dK4diag=const +0.000 N +0.000 pair3 +0.0000 other 0.0e+00
+(1, 'a', 0)      dS1=0.00e+00 dS2[P2]=6.00e+00 dK3=1.00e+00 dK4off=6.00e+00 dK4diag=const +7.619 N -3.556 pair3 +6.3175 other 7.6e+00
+(1, 'a', 1)      dS1=0.00e+00 dS2[P2]=1.00e+00 dK3=1.00e+00 dK4off=2.00e+00 dK4diag=const +0.000 N +0.000 pair3 +0.0000 other 0.0e+00
+(1, 'b', 0)      dS1=0.00e+00 dS2[P2]=6.00e+00 dK3=1.00e+00 dK4off=6.00e+00 dK4diag=const -7.619 N +3.556 pair3 -6.3175 other 7.6e+00
+(1, 'b', 1)      dS1=0.00e+00 dS2[P2]=1.00e+00 dK3=1.00e+00 dK4off=2.00e+00 dK4diag=const +0.000 N +0.000 pair3 +0.0000 other 0.0e+00
+(2, 'v', 0)      dS1=0.00e+00 dS2[P2]=0.00e+00 dK3=0.00e+00 dK4off=1.00e+00 dK4diag=const +0.000 N +2.000 pair3 +0.0000 other 5.3e-11
+(2, 'u', 0)      dS1=0.00e+00 dS2[P2]=3.00e+00 dK3=0.00e+00 dK4off=4.00e+00 dK4diag=const -3.810 N +7.778 pair3 +1.8413 other 3.8e+00
+(2, 't', 0)      dS1=0.00e+00 dS2[P2]=1.00e+00 dK3=5.00e-11 dK4off=4.00e+00 dK4diag=const -0.000 N +0.000 pair3 +2.0000 other 9.1e-11
+(2, 't', 1)      dS1=0.00e+00 dS2[P2]=1.00e+00 dK3=2.50e-10 dK4off=4.00e+00 dK4diag=const +0.000 N +0.000 pair3 +0.0000 other 0.0e+00
+(2, 'p', 0)      dS1=0.00e+00 dS2[P2]=0.00e+00 dK3=0.00e+00 dK4off=2.00e+00 dK4diag=const -20.000 N +8.000 pair3 -2.6667 other 7.5e-11
+(2, 'p', 1)      dS1=0.00e+00 dS2[P2]=0.00e+00 dK3=0.00e+00 dK4off=0.00e+00 dK4diag=const +0.000 N +0.000 pair3 +0.0000 other 0.0e+00
+(2, 'f', 0)      dS1=0.00e+00 dS2[P2]=1.00e+00 dK3=0.00e+00 dK4off=4.00e+00 dK4diag=const +0.000 N +0.000 pair3 +0.0000 other 0.0e+00
+(2, 'f', 1)      dS1=0.00e+00 dS2[P2]=1.00e+00 dK3=2.00e+00 dK4off=8.00e+00 dK4diag=const +0.000 N +0.000 pair3 +0.0000 other 0.0e+00
+(2, 'a', 0)      dS1=0.00e+00 dS2[P2]=0.00e+00 dK3=6.00e+00 dK4off=1.00e+00 dK4diag=const +0.000 N +0.000 pair3 +0.0000 other 0.0e+00
+(2, 'a', 1)      dS1=0.00e+00 dS2[P2]=0.00e+00 dK3=1.00e+00 dK4off=1.00e+00 dK4diag=const +0.000 N +0.000 pair3 +0.0000 other 0.0e+00
+(2, 'b', 0)      dS1=0.00e+00 dS2[P2]=0.00e+00 dK3=6.00e+00 dK4off=1.00e+00 dK4diag=const +0.000 N +0.000 pair3 +0.0000 other 0.0e+00
+(2, 'b', 1)      dS1=0.00e+00 dS2[P2]=0.00e+00 dK3=1.00e+00 dK4off=1.00e+00 dK4diag=const +0.000 N +0.000 pair3 +0.0000 other 0.0e+00
+(3, 'v', 0)      dS1=0.00e+00 dS2[P2]=0.00e+00 dK3=0.00e+00 dK4off=0.00e+00 dK4diag=const +0.000 N +0.000 pair3 +0.0000 other 0.0e+00
+(3, 'u', 0)      dS1=0.00e+00 dS2[P2]=0.00e+00 dK3=3.00e+00 dK4off=0.00e+00 dK4diag=const +0.000 N +0.000 pair3 +0.0000 other 0.0e+00
+(3, 't', 0)      dS1=0.00e+00 dS2[P2]=0.00e+00 dK3=1.00e+00 dK4off=0.00e+00 dK4diag=const +0.000 N +0.000 pair3 +0.0000 other 0.0e+00
+(3, 't', 1)      dS1=0.00e+00 dS2[P2]=0.00e+00 dK3=1.00e+00 dK4off=0.00e+00 dK4diag=const +0.000 N +0.000 pair3 +0.0000 other 0.0e+00
+(3, 'p', 0)      dS1=0.00e+00 dS2[P2]=0.00e+00 dK3=0.00e+00 dK4off=0.00e+00 dK4diag=const +0.000 N +0.000 pair3 +0.0000 other 0.0e+00
+(3, 'p', 1)      dS1=0.00e+00 dS2[P2]=0.00e+00 dK3=0.00e+00 dK4off=0.00e+00 dK4diag=const +0.000 N +0.000 pair3 +0.0000 other 0.0e+00
+(3, 'f', 0)      dS1=0.00e+00 dS2[P2]=0.00e+00 dK3=1.00e+00 dK4off=1.57e-11 dK4diag=const +0.000 N -0.000 pair3 +0.0000 other 1.5e-21
+(3, 'f', 1)      dS1=0.00e+00 dS2[P2]=0.00e+00 dK3=1.00e+00 dK4off=2.00e+00 dK4diag=const +0.000 N +0.000 pair3 +0.0000 other 0.0e+00
+(3, 'a', 0)      dS1=0.00e+00 dS2[P2]=0.00e+00 dK3=0.00e+00 dK4off=1.00e+00 dK4diag=const -0.000 N -2.000 pair3 +0.0000 other 1.8e-11
+(3, 'a', 1)      dS1=0.00e+00 dS2[P2]=0.00e+00 dK3=0.00e+00 dK4off=1.00e+00 dK4diag=const +0.000 N +0.000 pair3 +0.0000 other 0.0e+00
+(3, 'b', 0)      dS1=0.00e+00 dS2[P2]=0.00e+00 dK3=0.00e+00 dK4off=1.00e+00 dK4diag=const +0.000 N +2.000 pair3 -0.0000 other 1.8e-11
+(3, 'b', 1)      dS1=0.00e+00 dS2[P2]=0.00e+00 dK3=0.00e+00 dK4off=1.00e+00 dK4diag=const +0.000 N +0.000 pair3 +0.0000 other 0.0e+00
+(4, 'v', 0)      dS1=0.00e+00 dS2[P2]=0.00e+00 dK3=0.00e+00 dK4off=0.00e+00 dK4diag=const +0.000 N +0.000 pair3 +0.0000 other 0.0e+00
+(4, 'u', 0)      dS1=0.00e+00 dS2[P2]=0.00e+00 dK3=0.00e+00 dK4off=0.00e+00 dK4diag=const -0.000 N +1.000 pair3 +0.0000 other 1.2e-10
+(4, 't', 0)      dS1=0.00e+00 dS2[P2]=0.00e+00 dK3=0.00e+00 dK4off=1.00e+00 dK4diag=const +0.000 N +0.000 pair3 +0.0000 other 0.0e+00
+(4, 't', 1)      dS1=0.00e+00 dS2[P2]=0.00e+00 dK3=0.00e+00 dK4off=1.00e+00 dK4diag=const +0.000 N +0.000 pair3 +0.0000 other 0.0e+00
+(4, 'p', 0)      dS1=0.00e+00 dS2[P2]=0.00e+00 dK3=0.00e+00 dK4off=0.00e+00 dK4diag=const +0.000 N +0.000 pair3 +0.0000 other 0.0e+00
+(4, 'p', 1)      dS1=0.00e+00 dS2[P2]=0.00e+00 dK3=0.00e+00 dK4off=0.00e+00 dK4diag=const +0.000 N +0.000 pair3 +0.0000 other 0.0e+00
+(4, 'f', 0)      dS1=0.00e+00 dS2[P2]=0.00e+00 dK3=0.00e+00 dK4off=1.00e+00 dK4diag=const +0.000 N +0.000 pair3 +0.0000 other 0.0e+00
+(4, 'f', 1)      dS1=0.00e+00 dS2[P2]=0.00e+00 dK3=0.00e+00 dK4off=1.00e+00 dK4diag=const +0.000 N +0.000 pair3 +0.0000 other 0.0e+00
+(4, 'a', 0)      dS1=0.00e+00 dS2[P2]=0.00e+00 dK3=0.00e+00 dK4off=0.00e+00 dK4diag=const +0.000 N +0.000 pair3 +0.0000 other 0.0e+00
+(4, 'a', 1)      dS1=0.00e+00 dS2[P2]=0.00e+00 dK3=0.00e+00 dK4off=0.00e+00 dK4diag=const +0.000 N +0.000 pair3 +0.0000 other 0.0e+00
+(4, 'b', 0)      dS1=0.00e+00 dS2[P2]=0.00e+00 dK3=0.00e+00 dK4off=0.00e+00 dK4diag=const +0.000 N +0.000 pair3 +0.0000 other 0.0e+00
+(4, 'b', 1)      dS1=0.00e+00 dS2[P2]=0.00e+00 dK3=0.00e+00 dK4off=0.00e+00 dK4diag=const +0.000 N +0.000 pair3 +0.0000 other 0.0e+00
+singular values tail [0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0.]
+constraint rank 23 of 48 params; null dim 25
+max |d(pair value)| along admissible tangent (unit norm): 13.819337028687173
+best direction components: [((1, 'a', 0), np.float64(0.1222)), ((1, 'b', 0), np.float64(-0.1222)), ((2, 'v', 0), np.float64(-0.4581)), ((2, 'u', 0), np.float64(0.4887)), ((2, 't', 0), np.float64(-0.2443)), ((3, 'a', 0), np.float64(0.4581)), ((3, 'b', 0), np.float64(-0.4581)), ((4, 'u', 0), np.float64(-0.1833)), ((4, 't', 0), np.float64(0.0916))]

@@ -1,0 +1,5 @@
+hermitian err 0.0
+legal dim 2058 expected 2058
+legal spectrum == 6 copies of parent: 3.481659405224491e-13
+leak legal->illegal: 0.0
+K=  0.5  E0(parent)=-23.8032  lowest illegal=-20.8960  margin(illegal-E0-K)=2.4072  min pen=6
