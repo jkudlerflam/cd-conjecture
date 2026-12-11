@@ -9,9 +9,6 @@ import scipy.sparse.linalg as sla
 import rank1_universal as R
 from osr import swap
 
-L = int(sys.argv[1]); epss = [float(x) for x in sys.argv[2:]] or [0.3, 0.15]
-M = R.build(2)
-n = M['n']
 
 
 def ring(hb, h1, d, L):
@@ -34,17 +31,21 @@ def ring(hb, h1, d, L):
     return (H + W).tocsr()
 
 
-P, _ = swap(2)
-Hh = ring(P, np.zeros((2, 2)), 2, L)
-eh = np.sort(np.linalg.eigvalsh(Hh.toarray()))
-gh = eh - eh[0]
-print(f"Heisenberg (swap) ring L={L}: (E-E0) = {np.round(gh[:8], 4)}")
-for eps in epss:
-    lam = eps / (np.linalg.norm(M['A'], 2) * np.linalg.norm(M['B'], 2))
-    H0 = M['H0'].copy(); H0[:2, :2] -= lam ** 2 * M['onsite2']
-    H = ring(lam * np.kron(M['A'], M['B']), H0, n, L) / lam ** 2
-    t0 = time.time()
-    w = sla.eigsh(H, k=8, which='SA', tol=1e-12, ncv=60, maxiter=100000, return_eigenvectors=False)
-    w = np.sort(w)
-    print(f"UV rank-one ring L={L}, eps={eps}: (E-E0)/lam^2 = {np.round(w - w[0], 4)}  ({time.time() - t0:.0f}s)",
-          flush=True)
+if __name__ == '__main__':
+    L = int(sys.argv[1]); epss = [float(x) for x in sys.argv[2:]] or [0.3, 0.15]
+    M = R.build(2)
+    n = M['n']
+    P, _ = swap(2)
+    Hh = ring(P, np.zeros((2, 2)), 2, L)
+    eh = np.sort(np.linalg.eigvalsh(Hh.toarray()))
+    gh = eh - eh[0]
+    print(f"Heisenberg (swap) ring L={L}: (E-E0) = {np.round(gh[:8], 4)}")
+    for eps in epss:
+        lam = eps / (np.linalg.norm(M['A'], 2) * np.linalg.norm(M['B'], 2))
+        H0 = M['H0'].copy(); H0[:2, :2] -= lam ** 2 * M['onsite2']
+        H = ring(lam * np.kron(M['A'], M['B']), H0, n, L) / lam ** 2
+        t0 = time.time()
+        w = sla.eigsh(H, k=8, which='SA', tol=1e-12, ncv=60, maxiter=100000, return_eigenvectors=False)
+        w = np.sort(w)
+        print(f"UV rank-one ring L={L}, eps={eps}: (E-E0)/lam^2 = {np.round(w - w[0], 4)}  ({time.time() - t0:.0f}s)",
+              flush=True)

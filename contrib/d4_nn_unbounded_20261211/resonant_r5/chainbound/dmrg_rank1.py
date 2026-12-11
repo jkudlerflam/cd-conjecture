@@ -22,9 +22,6 @@ out = dict(m=m, n=n, eps=eps, lam=lam, chis=chis)
 t0 = time.time()
 rows, psi = idmrg_scan(h, n, chis, cell=m, verbose=True, inits=[[0] * m, list(range(m))])
 c, slopes = fit_fes(rows)
-# low-space weight: probability that a site is in the low block (should be 1 - O(eps^2))
-P = np.zeros(n); P[:m] = 1
-w = [float(np.real(psi.expectation_value(np.diag(P).astype(complex), [i])[0])) for i in range(m)] if False else None
 out.update(uv=dict(rows=rows, c_fes=c, slopes=slopes, time=time.time() - t0))
 print('UV chain: c_fes =', c, 'slopes', slopes, flush=True)
 P, _ = swap(m)

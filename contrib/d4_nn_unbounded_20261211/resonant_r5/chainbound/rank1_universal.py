@@ -66,8 +66,6 @@ def build(m, K=None, seed=1, q=2.0):
     D = q ** np.arange(S)
     Dp = q ** (np.arange(S) + 0.5)
     C = 1.0 / (D[:, None] + Dp[None, :])
-    w, V = np.linalg.eigh((C + C.T) / 2) if False else (None, None)
-    # C is not symmetric; use C = L R with L = C^{1/2}-like via SVD: C = U s Vt -> Xh^T = (U s^{1/2})^{-T}... 
     U_, s_, Vt_ = np.linalg.svd(C)
     Q, _ = np.linalg.qr(rs.normal(size=(S, S)))
     # need Xh^T C Yh = -K.  Take Xh = U s^{-1/2} Q  (so Xh^T = Q^T s^{-1/2} U^T), Yh = -Vt^T s^{-1/2} Q K
