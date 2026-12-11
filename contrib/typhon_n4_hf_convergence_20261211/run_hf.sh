@@ -4,6 +4,6 @@
 set -euo pipefail
 A=contrib/d8_chiral_stability_20261211
 python "$A/adversary/adv_hf_check.py" \
-  "$A/adversary/adv_fermi_n4_e14_bpi_3.json" \
+  "$A/nscaling/data/fermi_chiral_n4_e14_bpi_3.json" \
   "$A/nscaling/data/model_chiralrail_n4_arb.json" "$1" "$2" \
   > "$TYPHON_RESULTS/advhf_n4_e14_${1}_${2}.json"

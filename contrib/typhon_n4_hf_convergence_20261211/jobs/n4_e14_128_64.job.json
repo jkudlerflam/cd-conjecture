@@ -2,7 +2,7 @@
   "files": [
     "contrib/typhon_n4_hf_convergence_20261211/run_hf.sh",
     "contrib/d8_chiral_stability_20261211/adversary/adv_hf_check.py",
-    "contrib/d8_chiral_stability_20261211/adversary/adv_fermi_n4_e14_bpi_3.json",
+    "contrib/d8_chiral_stability_20261211/nscaling/data/fermi_chiral_n4_e14_bpi_3.json",
     "contrib/d8_chiral_stability_20261211/nscaling/data/model_chiralrail_n4_arb.json"
   ],
   "command": ["bash", "contrib/typhon_n4_hf_convergence_20261211/run_hf.sh", "128", "64"],
