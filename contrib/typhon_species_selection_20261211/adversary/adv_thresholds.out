@@ -1,0 +1,38 @@
+n=3 N= 6  n2*Dc: lin= 12.00 one_up=  9.00 one_down= 17.72  | worst(all dirs)=  9.00 [one_up]  reentrant={} rand_reent=0
+n=3 N= 9  n2*Dc: lin= 19.62 one_up= 16.40 one_down= 34.91  | worst(all dirs)= 16.40 [random]  reentrant={} rand_reent=0
+n=3 N=12  n2*Dc: lin= 16.24 one_up= 11.16 one_down= 34.54  | worst(all dirs)= 11.16 [one_up]  reentrant={} rand_reent=0
+n=3 N=15  n2*Dc: lin= 20.17 one_up= 15.46 one_down= 35.61  | worst(all dirs)= 15.46 [random]  reentrant={} rand_reent=0
+n=3 N=16  n2*Dc: lin= 16.44 one_up= 11.74 one_down= 33.46  | worst(all dirs)= 11.74 [one_up]  reentrant={} rand_reent=0
+n=3 N=17  n2*Dc: lin= 19.62 one_up= 14.82 one_down= 35.69  | worst(all dirs)= 14.82 [random]  reentrant={} rand_reent=0
+n=3 N=18  n2*Dc: lin= 16.16 one_up= 12.15 one_down= 32.90  | worst(all dirs)= 12.15 [one_up]  reentrant={'one_down': [3.65548, 3.79051, 3.83949, 3.86082, 3.87449, 3.88051, 3.90949, 3.91551, 3.92918]} rand_reent=0
+n=4 N= 8  n2*Dc: lin= 20.73 one_up= 12.12 one_down= 18.41 2_up= 20.29 word_s2= 20.29 | worst(all dirs)= 12.12 [one_up]  reentrant={'one_down': [1.15067, 2.01685, 3.22455]} rand_reent=0
+n=4 N=12  n2*Dc: lin= 18.02 one_up=  7.93 one_down= 58.02 2_up= 21.25 word_s2= 21.25 | worst(all dirs)=  7.93 [one_up]  reentrant={} rand_reent=0
+n=4 N=13  n2*Dc: lin= 15.75 one_up= 16.30 one_down= 52.33 2_up= 18.86 word_s2= 18.86 | worst(all dirs)= 12.55 [random]  reentrant={} rand_reent=0
+n=4 N=14  n2*Dc: lin= 19.49 one_up= 12.83 one_down= 47.10 2_up= 21.20 word_s2= 21.20 | worst(all dirs)= 12.83 [one_up]  reentrant={'one_down': [2.9439, 3.34988, 3.72011]} rand_reent=1
+n=4 N=15  n2*Dc: lin= 16.87 one_up=  8.66 one_down= 59.05 2_up= 19.62 word_s2= 19.62 | worst(all dirs)=  8.66 [one_up]  reentrant={} rand_reent=0
+n=4 N=16  n2*Dc: lin= 16.02 one_up= 16.06 one_down= 51.03 2_up= 21.63 word_s2= 21.63 | worst(all dirs)= 12.50 [random]  reentrant={'one_down': [3.18912, 3.50434, 3.78293]} rand_reent=0
+n=5 N= 5  n2*Dc: lin= 29.40 one_up= 34.55 one_down= 34.55 2_up= 22.05 3_up= 22.05 | worst(all dirs)= 22.05 [2_up]  reentrant={} rand_reent=0
+n=5 N=10  n2*Dc: lin= 14.59 one_up= 13.93 one_down= 18.77 2_up=  9.73 3_up= 20.92 | worst(all dirs)=  9.73 [2_up]  reentrant={'one_down': [0.75084, 1.5551, 2.21438]} rand_reent=0
+n=5 N=11  n2*Dc: lin= 24.27 one_up=  7.52 one_down= 80.27 2_up= 21.17 3_up= 16.65 | worst(all dirs)=  7.52 [one_up]  reentrant={} rand_reent=0
+n=5 N=12  n2*Dc: lin= 17.61 one_up=  4.40 one_down= 36.37 2_up= 13.85 3_up= 13.04 | worst(all dirs)=  4.40 [one_up]  reentrant={'one_down': [1.45491, 2.1948, 2.69736]} rand_reent=1
+n=5 N=13  n2*Dc: lin= 17.07 one_up= 18.88 one_down= 58.68 2_up= 11.69 3_up= 31.48 | worst(all dirs)= 11.69 [2_up]  reentrant={'one_down': [2.34739, 2.77232, 3.4108]} rand_reent=0
+n=5 N=14  n2*Dc: lin= 15.39 one_up= 12.69 one_down= 49.87 2_up= 20.04 3_up= 26.74 | worst(all dirs)= 10.23 [random]  reentrant={'one_down': [1.99469, 2.62624, 3.03, 3.06, 3.07, 3.1, 3.11, 3.14, 3.15, 3.18, 3.19, 3.22, 3.23, 3.27, 3.28, 3.31, 3.32]} rand_reent=0
+n=5 N=15  n2*Dc: lin= 19.78 one_up=  9.41 one_down= 68.23 2_up= 15.52 3_up= 30.65 | worst(all dirs)=  9.41 [one_up]  reentrant={'one_down': [2.72901, 3.07277, 3.54514]} rand_reent=0
+n=6 N= 6  n2*Dc: lin= 27.89 one_up= 36.00 one_down= 36.00 2_up= 25.10 3_up= 16.73 4_up= 25.10 | worst(all dirs)= 16.73 [3_up]  reentrant={} rand_reent=0
+n=6 N= 7  n2*Dc: lin= 15.50 one_up= 14.77 one_down= 27.11 2_up=  9.30 3_up=  9.30 4_up= 14.77 | worst(all dirs)=  9.30 [3_up]  reentrant={} rand_reent=0
+n=6 N= 8  n2*Dc: lin=  5.87 one_up=  4.69 one_down= 71.39 2_up=  2.35 3_up=  4.69 4_up= 21.84 | worst(all dirs)=  2.35 [2_up]  reentrant={} rand_reent=2
+n=6 N= 9  n2*Dc: lin=  3.69 one_up=  1.48 one_down= 59.50 2_up=  1.48 3_up= 17.56 4_up= 14.44 | worst(all dirs)=  1.48 [one_up]  reentrant={} rand_reent=2
+n=6 N=10  n2*Dc: lin=  0.00 one_up=  0.00 one_down=  0.00 2_up=  0.00 3_up=  0.00 4_up=  0.00 | worst(all dirs)=  0.00 [lin]  reentrant={} rand_reent=0
+n=6 N=11  n2*Dc: lin= 18.37 one_up= 20.15 one_down= 83.06 2_up= 13.93 3_up= 11.02 4_up= 27.61 | worst(all dirs)= 11.02 [3_up]  reentrant={} rand_reent=0
+n=6 N=12  n2*Dc: lin= 19.57 one_up= 15.10 one_down= 57.22 2_up= 10.28 3_up= 22.56 4_up= 21.08 | worst(all dirs)= 10.28 [2_up]  reentrant={'one_down': [1.58935, 2.00422, 2.88793]} rand_reent=0
+n=7 N= 7  n2*Dc: lin= 31.11 one_up= 36.90 one_down= 36.90 2_up= 28.50 3_up= 20.74 4_up= 20.74 5_up= 28.50 | worst(all dirs)= 20.74 [3_up]  reentrant={} rand_reent=0
+n=7 N= 8  n2*Dc: lin= 16.11 one_up= 17.78 one_down= 28.70 2_up= 12.08 3_up=  8.06 4_up= 12.08 5_up= 17.78 | worst(all dirs)=  8.06 [3_up]  reentrant={} rand_reent=0
+n=7 N= 9  n2*Dc: lin= 10.54 one_up=  8.53 one_down= 80.98 2_up=  5.27 3_up=  5.27 4_up=  8.53 5_up= 23.91 | worst(all dirs)=  5.27 [2_up]  reentrant={} rand_reent=0
+n=7 N=10  n2*Dc: lin=  4.08 one_up=  2.72 one_down= 67.72 2_up=  1.36 3_up=  2.72 4_up= 19.97 5_up= 16.52 | worst(all dirs)=  1.36 [2_up]  reentrant={} rand_reent=0
+n=7 N=11  n2*Dc: lin=  2.81 one_up=  0.94 one_down=110.83 2_up=  0.94 3_up= 19.28 4_up= 15.31 5_up= 44.32 | worst(all dirs)=  0.94 [one_up]  reentrant={} rand_reent=4
+n=7 N=12  n2*Dc: lin=  0.00 one_up=  0.00 one_down=  0.00 2_up=  0.00 3_up=  0.00 4_up=  0.00 5_up=  0.00 | worst(all dirs)=  0.00 [lin]  reentrant={} rand_reent=0
+n=8 N= 8  n2*Dc: lin= 30.21 one_up= 37.49 one_down= 37.49 2_up= 30.36 3_up= 23.02 4_up= 17.26 5_up= 23.02 6_up= 30.36 word_s3= 30.36 | worst(all dirs)= 17.26 [4_up]  reentrant={} rand_reent=0
+n=8 N= 9  n2*Dc: lin= 19.80 one_up= 20.19 one_down= 29.95 2_up= 15.66 3_up= 11.32 4_up= 11.32 5_up= 15.66 6_up= 20.19 word_s3= 20.19 | worst(all dirs)= 11.32 [3_up]  reentrant={} rand_reent=0
+n=8 N=10  n2*Dc: lin= 11.29 one_up= 10.96 one_down= 88.45 2_up=  7.26 3_up=  4.84 4_up=  7.26 5_up= 10.96 6_up= 25.58 word_s3= 14.52 | worst(all dirs)=  4.84 [3_up]  reentrant={} rand_reent=0
+n=8 N=11  n2*Dc: lin=  8.09 one_up=  5.71 one_down= 74.83 2_up=  3.47 3_up=  3.47 4_up=  5.71 5_up= 21.90 6_up= 18.38 word_s3=  6.93 | worst(all dirs)=  3.47 [3_up]  reentrant={} rand_reent=0
+n=8 N=12  n2*Dc: lin=  3.10 one_up=  1.77 one_down=127.73 2_up=  0.88 3_up=  1.77 4_up= 18.72 5_up= 16.56 6_up= 50.93 word_s3=  1.77 | worst(all dirs)=  0.88 [2_up]  reentrant={} rand_reent=1

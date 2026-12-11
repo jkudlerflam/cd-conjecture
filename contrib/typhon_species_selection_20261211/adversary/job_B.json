@@ -1,0 +1,6 @@
+{"files": ["contrib/typhon_species_selection_20261211/adversary/adv_run.sh",
+           "contrib/typhon_species_selection_20261211/adversary/adv_ed.py",
+           "contrib/typhon_species_selection_20261211/adversary/energies_table.json"],
+ "command": ["bash", "contrib/typhon_species_selection_20261211/adversary/adv_run.sh", "B"],
+ "seed": {"eigsh_v0": "numpy default_rng(1|2|3) per call"},
+ "resources": {"cpus-per-task": 1, "mem": "8G", "time": "02:00:00", "qos": "short"}}

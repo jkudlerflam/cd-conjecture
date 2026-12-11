@@ -11,8 +11,10 @@ ground state is the minimum over all species contents of E(content) + Σ_a ε_a 
 while the spread of the species self-energies ε_a stays below a tolerance Δε_c. The round-6 claim is
 Δε_c ≈ (16–18) J_s / n² in the label (squeezed) sector, from SU(n) Heisenberg ring ED at N ≤ 20 (n = 2), 15 (n = 3),
 12 (n = 4), 10 (n = 5), 6 (n = 6). manybody §4 itself flags that this is "an approximate fit at small N, not an
-asymptotic result": n = 3 is non-monotone in N and n = 5 halves from N = 5 to N = 10. Any family with n growing
-labels (the d = 7/8 payload families included) must hold its species self-energies equal to this tolerance. That
+asymptotic result": n = 3 is non-monotone in N and n = 5 halves from N = 5 to N = 10. Any family whose growing c
+relies on n separately conserved label species with SU(n)-like exchange must hold its species self-energies equal to
+this tolerance. Whether the d = 7/8 payload families are of this type is not established here: their c comes from
+Fermi points of a conserved payload band (corrected after adversary, see adversary/ATTACK.md A2(e)). The requirement
 holds only if the tolerance law is right in the first place. These runs test that law at larger N and up to n = 8.
 
 ## What is computed
@@ -154,10 +156,13 @@ At (6, 10), E(2,2,2,2,2,0) = E(2,2,2,2,1,1) = −9.1178364540433 (difference 2e-
 E(2,2,2,2,2,2,0) = E(2,2,2,2,2,1,1) = −11.2531466986455. The all-species content *is* a ground content at ε = 0,
 but only as a lower weight of an SU(n) multiplet whose highest weight leaves one species empty.
 
-[proved, short argument here; not reviewed] Let the ground multiplet's highest weight λ have λ_n = 0. Every
+[numerical identification of the ground multiplet + proved implication; not reviewed] Let the ground multiplet's highest weight λ have λ_n = 0. Every
 content p it contains satisfies p ≼ λ in dominance, so ε·λ < ε·p for any increasing spread. For Dc_one,
 ε·λ = 0 < D·p_n. The depleted content therefore wins for every D > 0, and Dc = 0 exactly. This is not a numerical
 failure. It is the SU(n) multiplet structure at a filling where the ground irrep has fewer than n rows.
+This is specific to the untwisted periodic ring. On the open chain the (6, 10) ground content is (2,2,2,2,1,1)
+alone, with n²Dc_lin = 13.65 and n²Dc_one = 5.48. In the ring's K = π momentum sector both are 21.41
+(corrected after adversary, see adversary/ATTACK.md A4).
 
 The other incommensurate points with N < 2n show the same effect weakly. The ground highest weight has all species,
 but an irrep with a depleted highest weight lies just above it. This gives n²Dc between 0.9 and 6 at
@@ -168,9 +173,13 @@ multiplets. They set the finite-ring tolerance at that N. They do not measure a 
 
 **1. Does n²·Dc settle near 16–18 as N grows at fixed n?** Not cleanly. [numerical]
 
-* n = 2: Dc_lin = Dc_one = 4 exactly at every N. Here n²Dc = 16, and the takeover is the fully polarised content,
-  so Dc is the saturation field. H = Σ P = Σ (1/2 + 2 S·S), so J_SS = 2 and h_sat = 2J_SS = 4
+* n = 2: Dc_lin = Dc_one = 4 exactly at every even N. Here n²Dc = 16, and the takeover is the fully polarised
+  content, so Dc is the saturation field. H = Σ P = Σ (1/2 + 2 S·S), so J_SS = 2 and h_sat = 2J_SS = 4
   [recalled: spin-1/2 Heisenberg saturation field]. This is the one point with a known thermodynamic value.
+  (Corrected after adversary, see adversary/ATTACK.md A3.) On the ring, N − E_k ≤ 4k for every k because the bond
+  singlet projector satisfies Π_s ≤ n↓_i + n↓_{i+1}. Equality needs a one-magnon momentum π, so Dc = 4 holds exactly
+  only for even N [proved]. For odd N the ring gives 2 + 2cos(π/N) < 4, for example 3.879 at N = 9. The open chain
+  at N = 12 gives 3.93 [numerical].
 * n = 3, commensurate N = 6, 9, 12, 15, 18 (m = N/n = 2…6):
   * n²Dc_lin = 12.0, 19.6, 16.2, 20.2, 16.2. The even and odd values of m form two branches: even m stays at ≈ 16.2
     for m = 4 and 6, while odd m rises from 19.6 to 20.2.
@@ -189,9 +198,12 @@ Summary of the commensurate data, n = 3–6 [numerical]. At N/n ≥ 2, n²·Dc_l
 lies in [7.9, 16.4]. The low value 12.0 is the 6-site ring at n = 3. At N/n ≥ 3, n²·Dc_lin lies in [16.0, 20.2] and
 n²·Dc_one still lies in [7.9, 16.4]. The quoted (16–18)/n² fits Dc_lin roughly, with an even/odd-in-m spread of about ±2.5,
 and does not drift away from it up to N = 18 (n = 3), 16 (n = 4) and 15 (n = 5). It overstates Dc_one by up to a
-factor of 2: n = 4, N = 12 gives 7.9, and n = 5, N = 15 gives 9.4. Dc_one, a single mis-tuned species, is the
-more relevant tolerance for a payload family. None of the sequences is converged. Parity in m is still a 20–40 %
-effect at the largest N, so a limiting value cannot be read off [extrapolation would be needed and is not made].
+factor of 2: n = 4, N = 12 gives 7.9, and n = 5, N = 15 gives 9.4. Dc_one is not the worst case over spreads
+(corrected after adversary, see adversary/ATTACK.md A2). Over all ε ∈ [0, D]^n, an exact LP gives the following
+commensurate worst cases. At N/n ≥ 3 the minimum is 7.9 (n = 4, N = 12, one raised) and the range is 7.9–16.4. The
+worst case is 12.25 at n = 4, N = 16, below Dc_one there. At N/n = 2 it is 9.0–12.1, lower than Dc_one when two
+species are raised at n = 5 and 6. None of the sequences is converged. Parity in m is still a 20–40 % effect for
+Dc_lin and a factor of 2 for Dc_one at n = 4 at the largest N, so a limiting value cannot be read off [extrapolation would be needed and is not made].
 
 **2. Scaling with n at comparable sites per species.** These are log-log least-squares effective exponents p in
 Dc ∝ n^−p, all [numerical, 3–5 points each]:
@@ -211,38 +223,52 @@ dominated by the multiplet crossings described above and cannot be used for n-sc
 **3. Takeover content.** At the commensurate thresholds the content that takes over always empties exactly one
 species, the top one (raised or highest ε). Under Dc_lin its particles go mostly to the lowest-ε species (e.g.
 n = 3: (6,6,6) → (10,8,0); n = 4: (4,4,4,4) → (6,6,4,0); n = 5: (3,3,3,3,3) → (5,4,3,3,0)). Under Dc_one they
-spread almost evenly over the remaining n − 1 species ((9,9,0), (6,5,5,0), (4,4,4,3,0)). The species-selection
-transition is first order on a finite ring: one species drops from N/n to 0 in a single step at all sizes
-studied [numerical].
+spread almost evenly over the remaining n − 1 species ((9,9,0), (6,5,5,0), (4,4,4,3,0)). (Corrected after
+adversary, see adversary/ATTACK.md A5.) Below the threshold the raised species usually empties in a staircase, not
+in one step. Examples: n = 3, N = 15, lin: (5,5,5) → (6,5,4) → (7,5,3) → (8,6,1) → (9,6,0); n = 4, N = 16, lin:
+(4,4,4,4) → (5,5,3,3) → (6,4,4,2) → (6,6,4,0). Single-step drops occur only for Dc_one at (4,12), (5,10) and (5,15),
+and at small N [numerical]. The data do not determine whether depletion is first order or continuous in the
+thermodynamic limit. The n = 2 analogue, saturation, is continuous.
 
 ### Defensible statement of the tolerance
 
-> [numerical; SU(n) Heisenberg ring H = J_s Σ P_{i,i+1}, exact diagonalisation of every content sector at
-> n = 2–8 and N ≤ 18/16/15/12/12/12 for n = 3/4/5/6/7/8; no Bethe ansatz, no thermodynamic extrapolation.]
+> [numerical; SU(n) Heisenberg ring H = J_s Σ P_{i,i+1} with untwisted periodic boundary conditions, exact
+> diagonalisation of every content sector at n = 2–8 and N ≤ 18/16/15/12/12/12 for n = 3/4/5/6/7/8; no Bethe ansatz,
+> no thermodynamic extrapolation.]
 > At commensurate filling with at least three sites per species (n = 3–5), all n species remain in the ground
-> content while the spread of the species self-energies stays below
-> Δε_c ≈ (16–20)·J_s/n² for a linear spread, and below (8–16)·J_s/n² when a single species is raised.
-> With two sites per species (n = 3–6), the ranges are (12–21) and (9–15).
-> The sequences in N oscillate with the parity of N/n and are not converged. At n = 2 the value 16·J_s/n²
-> (= the saturation field) is exact for all N. On finite rings with N not divisible by n, the tolerance can be
-> much smaller and is exactly zero at (n, N) = (6, 10) and (7, 12), where the ground SU(n) multiplet's highest
-> weight already has an empty species [proved, argument above].
+> content of this ring while the spread of the species self-energies stays below
+> Δε_c ≈ (16–20)·J_s/n² for a linear spread, and below (8–16)·J_s/n² when a single species is raised. For the worst
+> spread (exact LP over all ε ∈ [0, Δε]^n) the range is (8–16).
+> With two sites per species (n = 3–6), the ranges are (12–21), (9–15) and (9–12) for the worst spread.
+> The sequences in N oscillate with the parity of N/n and are not converged. At the same (n, N) the open chain, or a
+> ring restricted to label momentum 0 or π (a proxy for the omitted charge twist), changes these thresholds by
+> factors of 0.75–3.5 and can make them vanish (n = 5, N = 10, K = π). At n = 2 the value 16·J_s/n²
+> (= the saturation field) is exact for every even N on the ring [proved]. On finite untwisted rings with N not
+> divisible by n, the tolerance can be much smaller. It is exactly zero at (n, N) = (6, 10) and (7, 12), where the
+> ground SU(n) multiplet's highest weight already has an empty species [numerical identification + proved
+> implication]. The open chain at (6, 10) gives 13.65/5.48. (Statement corrected after adversary, see
+> adversary/ATTACK.md.)
 
-Consequences for PR8 and any family with n growing labels:
+Consequences for PR8 and for any family whose c relies on n separately conserved label species:
 
-* The safe design target is the lower envelope Δε ≲ 8·J_s/n² for a single detuned species, not 16–18.
+* (Corrected after adversary, see adversary/ATTACK.md A2.) About 8·J_s/n² is the finite-size lower envelope over all
+  spreads at commensurate N/n ≥ 3 on the untwisted ring. It is not 16–18. It is also not a safe design value: in
+  the K = 0 sector n = 4, N = 12 gives 6.0, and the envelope is not converged in N. Any family should be checked
+  against the worst spread, not only against a single detuned species.
 * The filling should be commensurate (N a multiple of n). Otherwise, finite-size multiplet structure can remove
-  the tolerance entirely.
+  the tolerance entirely on the untwisted ring.
 * The 1/n² exponent itself is only supported at the level of effective exponents 1.25–3.2 over n ≤ 6.
 
 Limits: finite N, with at most 6 sites per species at n = 3 and 3 at n = 5. These are PBC rings with no flux or
 momentum resolution. The model is the squeezed label Hamiltonian only, with the charge-twist coupling omitted as in
-manybody §4. A thermodynamic value needs the nested Bethe ansatz of the SU(n) Sutherland model. That would give
-the zero-density chemical potential of the n-th species in the SU(n−1) background. It has not been done.
+manybody §4. The adversary's momentum-sector and open-chain runs show that this omission changes the finite-N
+numbers at O(1) (corrected after adversary, see adversary/ATTACK.md A2(d)). A thermodynamic value needs the nested
+Bethe ansatz of the SU(n) Sutherland model. That would give the zero-density chemical potential of the n-th species
+in the SU(n−1) background. It has not been done.
 
 Reproduce: `python3 contrib/typhon_species_selection_20261211/analyze_results.py --perm` from the repository root,
 after fetching the runs listed above.
 
 ## Files
 
-`pr8_big.py` (solver, combine, bench) · `analyze_results.py` (checks and table, pure Python) · `run.sh` (Typhon wrapper: `smoke`, or `n:N[,…] [i/k] [ncv]`) · `jobs/*.job.json`.
+`pr8_big.py` (solver, combine, bench) · `analyze_results.py` (checks and table, pure Python) · `run.sh` (Typhon wrapper: `smoke`, or `n:N[,…] [i/k] [ncv]`) · `jobs/*.job.json` · `adversary/` (independent checks and verdicts, [ATTACK.md](adversary/ATTACK.md)).
