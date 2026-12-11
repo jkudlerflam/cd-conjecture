@@ -127,9 +127,9 @@ Reported: largest label set W with all pairs good.
 |---|---|---|---|
 | R = 3, number-conserving, all 64 move graphs, words ≤ 5 (12 words) | 64 (exhaustive) | {0: 15, 1: 49} | 16 s |
 | R = 4, number-conserving, random (p = 0.5), words ≤ 4 | 200 | {0: 20, 1: 180} | 137 s |
-| R = 4, number-conserving, random sparse (p = 0.2), words ≤ 4 | 400 | RESULT_R4_SPARSE | RT_R4_SPARSE |
+| R = 4, number-conserving, random sparse (p = 0.2), words ≤ 4 | 400 | {0: 182, 1: 218} | 126 s |
 | R = 3, all 28 moves (no U(1)), random (p = 0.5), words ≤ 4 | 300 | {0: 300} | 256 s |
-| R = 3, all 28 moves, random sparse (p = 0.12), words ≤ 4 | 600 | RESULT_R3_SPARSE | RT_R3_SPARSE |
+| R = 3, all 28 moves, random sparse (p = 0.12), words ≤ 4 | 300 | {0: 291, 1: 9} | 53 s |
 
 No model has two labels that pass and stay protected [numerical; exhaustive only in the first row]. Caveats: words
 are short (≤ 5 qubits, so no redundancy beyond m ≈ 1–2, which by I2 permits overlap depth ≤ 3–5); protection only up
