@@ -8,9 +8,10 @@ Schemes (all one-body symbols in band units t^12|T00|; couplings per t^2 or t^4)
      approximation of the 2nd-order self-energy, valid because orbital-0 scales >> narrow band]
 For every t and scheme: number of Fermi points, k_a, max|dk_a|, the pair-sum mismatch Delta_ps(t)
 =|k0+k3-k1-k2| (mod 2pi), the k<->pi-k (2k_L-2k_R) mismatches, nearest separation, and the ratio of the
-mismatch change to Delta_ps(0) = 1.92e-4. Writes margins_hf.json. ~3-5 min.
+mismatch change to Delta_ps(0) = 1.92e-4. Writes margins_hf.json. Full scan ~18 min on one core
+(1.5-2.5 min per t); pass a comma-separated t list to split it into runs < 10 min.
 """
-import json, time
+import json, sys, time
 import numpy as np
 from scipy.optimize import brentq
 from common import M, HERE, crossings, filling, mismatches, corr_fft, wrap
@@ -80,6 +81,10 @@ def record(h, mu, label, tt):
 
 
 ts = [3e-6, 1e-5, 2e-5, 3e-5, 5e-5, 8e-5, 1e-4, 1.5e-4, 2e-4]
+OUT = "margins_hf.json"
+if len(sys.argv) > 1:  # split the scan (each t takes 1.5-2.5 min): python3 margins_hf.py 8e-5,1e-4
+    ts = [float(z) for z in sys.argv[1].split(",")]
+    OUT = "margins_hf_%s.json" % sys.argv[1].replace(",", "_")
 G0f, _, _ = corr_fft(M.h_free, 0.0, NK)
 res = []
 for tt in ts:
@@ -110,13 +115,13 @@ for tt in ts:
     rD = record(hD, muD, "D_C_plus_induced_fock", tt)
     res.append(rD)
     for r in res[-4:]:
-        print("%.0e %-28s nF=%d maxdk=%s Dps=%s rel=%s" % (tt, r["scheme"], r["nF"], r.get("max_abs_dk"),
+        print("%.2g %-28s nF=%d maxdk=%s Dps=%s rel=%s" % (tt, r["scheme"], r["nF"], r.get("max_abs_dk"),
               r.get("Delta_ps"), r.get("dDelta_ps_over_Delta0")), flush=True)
-    print("   t=%.0e done %.0fs" % (tt, time.time() - T0), flush=True)
+    print("   t=%.2g done %.0fs" % (tt, time.time() - T0), flush=True)
 
 out = dict(status="[numerical] HF margins scan, NK=2^20 for correlations, root-refined Fermi points",
            free=dict(filling=free_fill, k=k_free.tolist(), v=[p["v"] for p in free_pts],
                      weight_orb1=[float(abs(p["vec"][1]) ** 2) for p in free_pts],
                      smallest_nonforward=[[q, list(a), list(b)] for q, a, b in mis_free[:8]], Delta_ps0=D0),
            scan=res, runtime_s=time.time() - T0)
-json.dump(out, open(HERE / "margins_hf.json", "w"), indent=1)
+json.dump(out, open(HERE / OUT, "w"), indent=1)

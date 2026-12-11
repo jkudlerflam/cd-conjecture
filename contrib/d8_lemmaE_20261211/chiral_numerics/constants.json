@@ -1,0 +1,84 @@
+{
+ "n": 2,
+ "d": 32768,
+ "x": 3.409731861119891,
+ "kappa_star": 47.07373748338472,
+ "kappa_star_over_n_plus_3": 9.414747496676943,
+ "Y1_kappa_norm_per_lambda": 7.721983391274353e+41,
+ "lambda_max_R1_deep": 5.0586096888190204e-45,
+ "t1_as_written_R1_deep": 1.3829492218953987e-09,
+ "t1_direct_count": 2.0438664570806086e-09,
+ "t1_as_written_R1_pin_C1": 2.5177478479855344e-09,
+ "LemmaA_gain_per_step_at_t": {
+  "1e-09": 0.0007721983391274355,
+  "1e-08": 77.21983391274354,
+  "1e-05": 7.721983391274355e+16,
+  "8e-05": 2.5303395176527807e+21
+ },
+ "t1_as_written_vs_n": {
+  "2": 1.3829492218953987e-09,
+  "3": 4.9643484257364786e-11,
+  "5": 6.396969745695565e-14,
+  "6": 2.2963089449519598e-15,
+  "10": 3.812891093311028e-21,
+  "11": 1.3687067895841356e-22
+ },
+ "uncomputed_coefficient_thresholds": {
+  "p15_c1e-06": {
+   "t_max_interaction": 1.8273824674969183e-06,
+   "t_max_onebody_shift": 7.755060193418957e-08
+  },
+  "p15_c1e-10": {
+   "t_max_interaction": 3.936976179931422e-05,
+   "t_max_onebody_shift": 1.6707770703987166e-06
+  },
+  "p15_c1e-14": {
+   "t_max_interaction": 0.000848195805587346,
+   "t_max_onebody_shift": 3.599580079776837e-05
+  },
+  "p15_c1e-18": {
+   "t_max_interaction": 0.018273824674969175,
+   "t_max_onebody_shift": 0.0007755060193418952
+  },
+  "p16_c1e-06": {
+   "t_max_interaction": 4.9701796904438526e-05,
+   "t_max_onebody_shift": 4.647173423512596e-06
+  },
+  "p16_c1e-10": {
+   "t_max_interaction": 0.0004970179690443853,
+   "t_max_onebody_shift": 4.6471734235125955e-05
+  },
+  "p16_c1e-14": {
+   "t_max_interaction": 0.004970179690443853,
+   "t_max_onebody_shift": 0.0004647173423512596
+  },
+  "p16_c1e-18": {
+   "t_max_interaction": 0.04970179690443853,
+   "t_max_onebody_shift": 0.004647173423512596
+  },
+  "p17_c1e-06": {
+   "t_max_interaction": 0.0003606597458386743,
+   "t_max_onebody_shift": 5.416903562078591e-05
+  },
+  "p17_c1e-10": {
+   "t_max_interaction": 0.002275609154952714,
+   "t_max_onebody_shift": 0.00034178350868344076
+  },
+  "p17_c1e-14": {
+   "t_max_interaction": 0.014358123094837812,
+   "t_max_onebody_shift": 0.0021565081502602688
+  },
+  "p17_c1e-18": {
+   "t_max_interaction": 0.090593632196386,
+   "t_max_onebody_shift": 0.01360664655838113
+  }
+ },
+ "known_t14_parity_coefficient_absolute": 2.507560539213934e-14,
+ "known_t16_parity_coefficient_absolute": 9.711995961506921e-18,
+ "chi_control": {
+  "chi": 1.0099999999999999e-06,
+  "Delta_ps": 0.0001920910210841953,
+  "dlnDps_dlnchi": 0.9999999991074557,
+  "dfilling_dlnchi": -8.3347640559202e-12
+ }
+}
