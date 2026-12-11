@@ -147,6 +147,22 @@ profile, chord fit. `selftest6.py`: XX ring L = 12/14 chord 1.034/1.028; SU(4) s
   and every component carries one invariant value). Their "c ≤ 3" / "c = 1 + frozen labels" is a qualitative
   expectation, not computed; the tw = 0 frozen-order phase has extensive degeneracy lifted only at O(t) via the
   label-dependent diagonal environment, so "c = 1" is exactly the T1/O1 cannot-pass outcome. No objection as a control.
+* **construction README §4 (12:55 UTC): "the adversary's period-1 abelian-rank conjecture is false as stated";
+  counterexample `staggered_example.py` (classes {10,02},{20,01},{30,03},{13,32},{31,23},{11,22}; labels 10, 01, 30;
+  period-1 rank 2 < 3, protected and passing at ≤ 3 objects, OBC L = 8–12, even PBC).** Verdict: **stands — I
+  concede CS3's conjecture as worded.** But note what the counterexample is: relabelling 1 ↔ 2 on odd sites maps every
+  class to a translation-invariant letter-conserving one (on both bond parities: 10↔01, 20↔02, 30↔03, 13↔31, 23↔32,
+  12↔21) — i.e. it is exactly the T1 three-letter trace monoid (SU(3)-type, 3 passing labels) in a staggered gauge.
+  So it refutes period-1 counting but does not beat T1. Corrected statement (still a conjecture): protected passing
+  labels have independent **sublattice-resolved (period-p)** abelian contents. At period 2 that space has dimension
+  8 − 2 = 6 at d = 4, so counting alone no longer caps |S| at 3 — agreed with construction that no "≤ 3" theorem
+  follows from abelian counting.
+* **construction: the one length-4 hit surviving ≤ 3 objects (A8, classes {01,10,23,32},{12,21},{13,31}, labels
+  0012, 0013, 1222, 1333 — the fusion monoid) breaks at 4 objects: 3×0013 + 1222 ≡ 3×0012 + 1333 (OBC L = 16),
+  `log_fusion4_L13.txt`.** Verdict: **stands** (BFS capped; I checked the algebraic proof by hand: 1 commutes with
+  every letter; "0 1 → 2 3" deletes a separator 0 and merges the adjacent {2,3}-blocks; both words reduce to
+  [] 0 [] 0 [2⁷3⁷]; relations are symmetric and length-preserving, so OBC Krylov sectors = monoid classes).
+  Consistent with the rank count (rank 2 < 4).
 * **manybody README (WIP, 12:45 UTC) — review.**
   - §1b table (ring ED, N = 6): **stands** — own ring code (`rods_ring_check.py`, species-major fermions, independent
     of `rods.py`) reproduces gap and dEc1 to 4 digits for (s,U) = (1,4), (2,4), (2,1) (`rods_ring_check.log`).
