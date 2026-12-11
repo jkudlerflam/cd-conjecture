@@ -77,8 +77,8 @@ cost and a fermionic passing sign.
 ## Round 6 (extended objects with O(t) overlaps): negative within searched classes
 
 [overlap_r6/](overlap_r6/README.md): in the O(t)-overlap regime label protection is exact Krylov structure of the
-literal bond. An exhaustive search over 1.9×10⁷ move structures found no confirmed set of 4 protected passing labels
-(3 length-4 sets remain open). Species self-energy selection (PR8) keeps only O(1) labels occupied unless word energies
+literal bond. An exhaustive search over 1.9×10⁷ move structures found no set of 4 protected passing labels (every
+candidate merges at 4–5 objects). Species self-energy selection (PR8) keeps only O(1) labels occupied unless word energies
 agree to (label energy scale)/n².
 
 ## Open leads (most promising first)

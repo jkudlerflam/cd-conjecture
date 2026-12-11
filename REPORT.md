@@ -5041,8 +5041,8 @@ tricritical has r_× = 1, c = 7/10. Uncovered: extended objects with O(t) overla
 
 No d = 4 NN family. [proved] In the O(t)-overlap regime label protection is exact Krylov structure of the literal bond,
 fixed by which two-site configurations it connects. [numerical, exhaustive in class] Among 1.9×10⁷ move structures, no
-4-label set is confirmed protected and passing: 27 of 30 length-4 sets that survive three objects merge at 4–5 objects,
-3 remain open (corrected per audit item 88). [numerical] Label-blind soft-rod SU(n) fermions form gapless mixed label
+4-label set is confirmed protected and passing: all 30 length-4 sets that survive three objects merge at 4–5 objects
+(27 by BFS, 3 by rewrite paths at L = 20; audit items 88, 91). [numerical] Label-blind soft-rod SU(n) fermions form gapless mixed label
 liquids; exchange ∝ t·e^(−2κs) under the overlap barrier. [numerical] With conserved labels, all n species stay
 occupied only if self-energies agree to ≈ (label energy scale)/n², which a fixed NN bond does not provide for word labels.
 

@@ -6,8 +6,11 @@
 A≤8, ℓ ≤ 4 is false as stated. `verify_hits_uf.py` stopped at the first failure, and 23 hits failed only on odd rings,
 which merge sublattice partners (the merge excused for the staggered example). Enumerating all 11,130 pair-level 4-sets
 in the 54 structures gives **30 atomic 4-sets that survive every ≤ 3-object test at L = 12 (OBC and PBC)**. All have
-period-2 abelian rank 2. For 27 of them the rank relation gives an actual merge at 4–5 objects (L = 16, OBC). Three are
-**open** (smallest relation needs L = 20): {0122,0133,1222,1333}, {0113,0231,0323,1131}, {0123,0132,1232,1323}. Even
+period-2 abelian rank 2. For 27 of them the rank relation gives an actual merge at 4–5 objects (L = 16, OBC). The other
+three merge at OBC L = 20 by explicit rewrite paths (153, 2935 and 222 single-bond moves for {0122,0133,1222,1333},
+{0113,0231,0323,1131}, {0123,0132,1232,1323}; audit sweep 13, item 91, Knuth–Bendix normal forms checked step by step).
+So **every hit breaks at ≤ 3 objects, or its period-2 relation is realised as a merge at 4–5 objects** (27 by BFS at
+L = 16, 3 by rewrite paths at L = 20). Odd-ring kills are not used as a criterion for sublattice-paired species. Even
 a surviving 4-set is a finite member, not a growing family. The mobility and passing filters use only L = 6 and 9.
 Nothing here has had human review. Adversary objections up to CS4/PR10 (13:00 UTC) are answered in §8. Tags: [proved] = argument given here; [numerical] = finite exact computation, script named;
 [heuristic] = not controlled.
