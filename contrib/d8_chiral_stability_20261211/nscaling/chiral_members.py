@@ -76,7 +76,10 @@ def fermi(n, e, beta="pi/3", dps=None):
     nodes = [mp.expj(2 * mp.pi * j / (deg + 1)) for j in range(deg + 1)]
     vals = [mp.det(z * z * T + z * M + T.T) for z in nodes]
     coeffs = [sum(vals[j] * nodes[j] ** (-p) for j in range(deg + 1)) / (deg + 1) for p in range(deg + 1)]
-    roots = mp.polyroots(coeffs[::-1], maxsteps=6000, extraprec=2 * dps)
+    try:
+        roots = mp.polyroots(coeffs[::-1], maxsteps=800, extraprec=dps)
+    except mp.libmp.NoConvergence:
+        roots = mp.polyroots(coeffs[::-1], maxsteps=3000, extraprec=3 * dps)
     pts = []
     tol = mp.mpf(10) ** (-dps // 3)
     for r in roots:

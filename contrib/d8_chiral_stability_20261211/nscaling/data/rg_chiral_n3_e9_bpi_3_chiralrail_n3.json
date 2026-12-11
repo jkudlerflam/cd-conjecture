@@ -1,0 +1,95 @@
+{
+ "fermi": "fermi_chiral_n3_e9_bpi_3.json",
+ "model": "model_chiralrail_n3.json",
+ "n": 3,
+ "P": 6,
+ "fermi_orbital": 2,
+ "Lambda": 0.1,
+ "l_last_switch": 5.2,
+ "q_min_active": 0.0005790243521467697,
+ "exact_nonforward": 0,
+ "v_min": 3.2400861879062346e-08,
+ "results": [
+  {
+   "direction": "actual H4 (per t^2)",
+   "C": 4781047803597.056,
+   "lam_c": 0.1170652614896786,
+   "l_runaway": 4.035156282281879,
+   "reason": "strong",
+   "top": "L0R5<-L2R3",
+   "top_mismatch": 0.0014684545673799509,
+   "s": 1.2849314212799072,
+   "t_c_first_order": 1.5647770820717564e-07
+  },
+  {
+   "direction": "V1>0 NN Fermi orbital",
+   "C": 17177459.102592908,
+   "lam_c": 0.1368046215573073,
+   "l_runaway": 4.850000000001,
+   "reason": "strong",
+   "top": "R3L1<-L0R4",
+   "top_mismatch": 0.0005790243521467697,
+   "s": 1.6095001697540283
+  },
+  {
+   "direction": "V1<0 NN Fermi orbital",
+   "C": 17177459.102592908,
+   "lam_c": 0.2935447080082843,
+   "l_runaway": 4.891422491911001,
+   "reason": "strong",
+   "top": "L1R3<-R4L0",
+   "top_mismatch": 0.0005790243521467697,
+   "s": 1.8008296489715576
+  },
+  {
+   "direction": "V>0 NN total density",
+   "C": 17202077.599744994,
+   "lam_c": 0.13685269584114737,
+   "l_runaway": 4.850000000001,
+   "reason": "strong",
+   "top": "L0R4<-L1R3",
+   "top_mismatch": 0.0005790243521467697,
+   "s": 1.836501121520996
+  },
+  {
+   "direction": "V<0 NN total density",
+   "C": 17202077.599744994,
+   "lam_c": 0.2936994526851485,
+   "l_runaway": 4.891490853047934,
+   "reason": "strong",
+   "top": "R3L1<-L0R4",
+   "top_mismatch": 0.0005790243521467697,
+   "s": 2.1654155254364014
+  },
+  {
+   "direction": "random #0",
+   "C": 6152935.214529376,
+   "lam_c": 0.1369488950958757,
+   "l_runaway": 4.850000000001,
+   "reason": "strong",
+   "top": "L0R4<-L1R3",
+   "top_mismatch": 0.0005790243521467697,
+   "s": 1.9303653240203857
+  },
+  {
+   "direction": "random #1",
+   "C": 4628136.6271970635,
+   "lam_c": 0.136420634748224,
+   "l_runaway": 4.850000000001,
+   "reason": "strong",
+   "top": "L0R4<-L1R3",
+   "top_mismatch": 0.0005790243521467697,
+   "s": 1.5827784538269043
+  },
+  {
+   "direction": "random #2",
+   "C": 13864264.625257602,
+   "lam_c": 0.2934931445696821,
+   "l_runaway": 4.8914206148380845,
+   "reason": "strong",
+   "top": "L0R4<-L1R3",
+   "top_mismatch": 0.0005790243521467697,
+   "s": 1.9064204692840576
+  }
+ ]
+}

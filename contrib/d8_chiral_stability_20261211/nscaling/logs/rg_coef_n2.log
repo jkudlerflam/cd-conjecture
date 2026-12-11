@@ -1,0 +1,7 @@
+{"direction": "actual H4 (per t^2)", "C": 59940.06967509229, "lam_c": 0.07474347807504257, "l_runaway": 5.987798457725734, "reason": "strong", "top": "L0R3<-L1R2", "top_mismatch": 0.00019209102108010335, "s": 1.2070927619934082, "t_c_first_order": 0.0011166781795552043}
+{"direction": "V1>0 NN Fermi orbital", "C": 3544.009477807583, "lam_c": 0.2073061774329583, "l_runaway": 5.980954014241644, "reason": "strong", "top": "L0R3<-L1R2", "top_mismatch": 0.00019209102108010335, "s": 2.267777442932129}
+{"direction": "V1<0 NN Fermi orbital", "C": 3544.009477807583, "lam_c": 0.9999472993983769, "l_runaway": 0.0, "reason": "strong", "top": "L0R2<-R2L0", "top_mismatch": 0.0, "s": 2.1766791343688965}
+{"direction": "V>0 NN total density", "C": 3545.820992460678, "lam_c": 0.20726976247107923, "l_runaway": 5.982108857479297, "reason": "strong", "top": "R2L1<-L0R3", "top_mismatch": 0.00019209102108010335, "s": 2.197111129760742}
+{"direction": "V<0 NN total density", "C": 3545.820992460678, "lam_c": 0.9999472993983769, "l_runaway": 0.0, "reason": "strong", "top": "L0R2<-R2L0", "top_mismatch": 0.0, "s": 2.315380334854126}
+{"direction": "random #0", "C": 1611.8935303192086, "lam_c": 0.9999472993983769, "l_runaway": 0.0, "reason": "strong", "top": "L0R2<-R2L0", "top_mismatch": 0.0, "s": 2.2565884590148926}
+{"direction": "random #1", "C": 2199.3604085109555, "lam_c": 0.9999472993983769, "l_runaway": 0.0, "reason": "strong", "top": "R2L0<-R2L0", "top_mismatch": 0.0, "s": 2.302053689956665}
