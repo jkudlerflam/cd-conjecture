@@ -190,3 +190,84 @@ on Lemma 5 was added.
 | toy | 7 (factor 3.1) | stands in window; scope corrected |
 | toy | 10 (t_c 0.95e-4) | corrected: extrapolation; kinematic restatement via Lemma 5 |
 | top README | "chiral members have no exact non-forward resonance" | corrected |
+
+## C. Round 2 (2026-12-11): velocity_scaling/README.md, toy withdrawal, top README
+
+Same rules as above: my own code (`adv_hf_check.py`, new), no teammate scripts imported. Edits applied are marked
+"(corrected after adversary round 2)".
+
+| script | what | runtime |
+|---|---|---|
+| `adv_hf_check.py FERMI MODEL [nodes panels]` | first-order HF of the full t¹⁴ H4, independent of `hf_shift.py`: own Fermi points (findroot), own eigenvectors and Hellmann–Feynman velocities, correlators by Gauss–Legendre on panels with breakpoints at the Fermi points and geometric refinement at \|k\| = π/2 (where all bands −2T_jj cos k meet in nested avoided crossings), quasiparticle energy as the directional derivative of the one-junction Wick energy ⟨H4⟩(Γ) (central difference, exact for a quadratic). Also reports the shift of the minimal quartic mismatch and t_res where first-order HF closes it. Outputs `logs/advhf_*.json` | 1 s (n = 2) … 1 min (n = 3, 48×8) … 15–30 min (n = 4, 5) |
+
+### C1. t-power bookkeeping (claim 9, table 3, verdict bullet 1) — **stands**
+
+* Nothing payload-dependent below t¹² and no extra one-body term at t¹²: the whole t¹² one-body operator *is* the
+  band h(k) (with u, χ scheduled ∝ τ = t¹²), so Fermi-point splittings and margins q at order t¹² are part of the
+  definition of v and q, not a perturbation of them. In band units q is t-independent.
+* HF of the t¹⁴ vertices gives one-body terms at t¹⁴, i.e. t² relative to the band, at fixed n. I checked the units
+  directly: dE_a ≈ 13–16 t² (n = 2 e = 6) in units t¹²\|T00\|, against v ≈ 3e-4. The second-order (induced) terms are
+  t⁴, t¹⁵ is t³ whatever its coefficient. So "every dimensionless coupling → 0 as t → 0 at fixed n" holds; the
+  open t¹⁵ coefficient only moves t_*(n).
+* "μ absorbs the common part": legitimate. Payload number is conserved, so μ is fixed by the filling,
+  δμ = Σ_a dE_a/\|v_a\| / Σ_a 1/\|v_a\| over all 2F points (what `hf_shift.py` does). Only one combination is removed; the
+  2F − 1 relative shifts are kept and reported. Moreover the minimal quartic mismatch is nearly μ-independent
+  (Σ s_a/v_a ≈ 0 over its four points), so the conclusion does not depend on this step.
+* Deeper orbitals: t_pert uses orbitals 0, 1 only. The proxy \|c_{jj'}\|/\|T_jj\| (coupling × inverse bandwidth) from
+  the n = 4, 5 model files is 8e31 (orbital 1) vs 2e25 (orbital 2) at n = 4, and 6e45 vs 9e37, 1e30 (orbitals 2, 3)
+  at n = 5. Orbitals 0, 1 bind. [numerical, proxy]
+
+### C2. HF numbers (claim 7, table 4) — **stand for n = 2, 3 (one small correction); n = 4 agrees at my finest grid (2 %); n = 5 not reproduced**
+
+δk_res/q per t² (max over Fermi points):
+
+| member | hf_shift.py (N = 8192 midpoint) | adv_hf_check.py (finest grid) | t_HF (mine) | t_res/t_HF |
+|---|---:|---:|---:|---:|
+| n2 e4 | 2.27e8 | 2.27e8 (converged) | 3.32e-5 | 3.2 |
+| n2 e6 | 2.03e7 (N = 4096: 4.8e7) | **2.38e7** (converged) | 1.02e-4 | 1.03 |
+| n3 e9 | 2.17e14 | 2.18e14 (converged) | 3.38e-8 | 1.10 |
+| n3 e10 | 4.44e14 | 4.55e14 (converged) | 2.34e-8 | 1.09 |
+| n4 e14 | 1.42e20 | 1.39e20 (64×16; 48×8 gave 1.1e23, so not shown converged) | 4.2e-11 | 1.01 |
+| n5 e18 | 1.71e31 | not converged (48×8: 3.9e36); see note | – | – |
+
+* n = 2 e = 6 is the member the README itself flagged (N = 4096 vs 8192 differ by 2.4×); the converged value is 2.4e7,
+  t_HF = 1.0e-4 (not 1.1e-4). Edited in claim 7 and table 4. No ordering in table 4 changes.
+* The per-point criterion \|δk\| < q/4 is not a safety factor: the four shifts add coherently, and first-order HF closes
+  the minimal margin at t_res ≈ 1.01–1.10 t_HF (all but n = 2 e = 4). Stated in claim 7.
+* n ≥ 4: the occupations of orbitals j ≥ 2 vary on scales ~ \|T_jj\| near \|k\| = π/2 and the HF residual is a
+  cancellation to 1e-3 (n = 4) … 1e-8 (n = 5) between tier 0 and the rest (claim 8, confirmed from their json).
+  Quadrature errors in deep-orbital occupations, multiplied by c01 ~ 1e28–1e42, dominate unless those features are
+  resolved. My n = 4 value approaches theirs from far above as the grid is refined; for n = 5 my grids are not yet
+  fine enough. The README's own N = 4096/8192 agreement (≤ 8 %) does not exclude a common unresolved feature narrower
+  than both spacings (widths down to \|T_33/T_22\| ~ 2e-4 rad at n = 5, and smaller). So the n = 5 HF entries
+  (4e36, 2e31 per t²; t_HF 2.4e-19, 1.2e-16) are [numerical, not independently reproduced]. Nothing in the verdict
+  depends on them: for n ≥ 3 t_pert binds first by orders of magnitude.
+
+### C3. "Fails in n at fixed t" — **corrected (wording)**
+
+Verdict bullet 2 and "What this means" 2 could be read as an instability of the family. They are statements about
+a single t across members; the coupling of each member can be chosen per n, and at t ≤ t_*(n) every member passes the
+test. A clarifying sentence was added to both places. The cross-junction claim (0.06–0.43 per t², no trend) and the
+vertex magnitudes were not recomputed (they rest on nscaling claim 7, already stood).
+
+### C4. toy_calibration withdrawal — **clean after two edits**
+
+Claims 5, 7, 10, the g_c table and the caveats state the withdrawal. Two places still asserted withdrawn numbers: the
+end of claim 8 ("true V_c is −1.5 against −2.05 … factor 1.3–1.4 in V, 1.6–1.9 in q") and the "Branch selection"
+examples ("this point is the transition", ΔE∞ values). Both are now struck/marked withdrawn, and the status line lists
+what stands (q = 0 claims 1–3, 4, 6, 8 HF numbers, 9) and what is withdrawn.
+
+### C5. Top README — **clean**
+
+It never cited the ≈ 3× ratio (grep for 3×, 3.1, ratio). velocity_scaling was missing from the workstream list;
+added, with a "Verdict so far" table.
+
+| file | claim | verdict |
+|---|---|---|
+| velocity_scaling | 9 / table 3 / verdict 1 (t powers) | stands [checked bookkeeping] |
+| velocity_scaling | μ step | stands (filling-fixed; mismatch nearly μ-independent) |
+| velocity_scaling | 7 (HF) | n = 2, 3 reproduced, n = 4 agrees at finest grid (≤ 3 %; n2 e6 corrected 2.0e7 → 2.4e7); n = 5 not reproduced; q/4 criterion ≈ closing |
+| velocity_scaling | 8 (tier 0 fails n ≥ 3) | stands (from their data) |
+| velocity_scaling | verdict 2 (fails in n) | corrected (not a family instability) |
+| toy | withdrawal | corrected (claim 8 tail, branch-selection examples) |
+| top README | ≈ 3× | absent; verdict table added |
