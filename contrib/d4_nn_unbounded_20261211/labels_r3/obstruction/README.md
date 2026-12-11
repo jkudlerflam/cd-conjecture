@@ -1,6 +1,6 @@
 # labels_r3/obstruction: what any d = 4 label mechanism must evade
 
-Status: WIP (v3: proofs written, O2a/O3 corrected for mobility; awaiting adversary). Claude Opus 5.5 for Sal Pace, 2026-12-11. Nothing here has had
+Status: FINAL (2026-12-11). The round-3 adversary had posted no objection to this folder at finishing time. Claude Opus 5.5 for Sal Pace, 2026-12-11. Nothing here has had
 human review. Tags: [proved] = argument given here; [numerical] = finite check, script named; [heuristic] = not
 controlled; [read] = from a cited source.
 
@@ -15,7 +15,7 @@ number by the range of the leading model.
 | O1 | **Sign obstruction (lattice Eisenberg–Lieb).** In a labelled-configuration basis, suppose that within a class of labels every amplitude and contact energy is label-blind, labels ride along with every move, and all off-diagonal amplitudes are ≤ 0 (up to a label-blind sign gauge). Then in every content sector the ground energy is ≥ the energy with that class polarised (one label only). The Hamiltonian has an exact U(n_c) symmetry. If objects can pass each other (the distinguishable-object problem is irreducible), the unique ground multiplet is fully symmetric, i.e. a **ferromagnet**, and other irreps lie strictly higher. If they cannot pass, all label orders are exactly degenerate (frozen labels). | proved; checked (`checks.py`) |
 | O1′ | **Stoquasticity is inherited.** If the microscopic Hamiltonian is stoquastic in an orthonormal basis that contains a basis of the low-energy space, the exact (Feshbach) effective Hamiltonian S(E) is stoquastic for every E below spec(QHQ). So is every truncation of its Brillouin–Wigner series, and Schrieffer–Wolff through order 2. Order-3 Schrieffer–Wolff need not be stoquastic term by term. | proved; checked |
 | O2a | **Visibility, word objects (trichotomy).** Let the leading dynamics be a range-R operator on a product basis (R ≤ 3k+1 at order k around a classical face, nogo D1), with objects that are words. (i) A word moved rigidly by one term has length ≤ R−1, so its whole label is visible: ≤ N_H(R−1) such labels (this is nogo D1(b)). (ii) Label data that no off-diagonal term touches (an inert core) is immobile at that order, so those labels are frozen. (iii) Contact energies see only the (R−1)-prefix/suffix, so labels with equal boundary words have Γ = 0 exactly: at most N_H(R−1)² ≤ 4^{2(R−1)} contact classes per length. Words that move by multi-step (caterpillar) processes carry labels as sectors of internal dynamics and are covered only by (iii) and O2b. | proved |
-| O2b | **Visibility, general objects (rank/packing).** For any objects that are unentangled with each other at leading order, the like-minus-unlike contact energy is Γ_ab = u_aa + u_bb − u_ab − u_ba = tr[(ρ^s_a − ρ^s_b) ⊗ (ρ^p_a − ρ^p_b) h_c] (ρ^s, ρ^p: reduced states on the last/first R−1 sites). So among n labels, min_{a≠b} \|Γ_ab\| ≤ 9‖h_c‖ n^{−1/d^{2(R−1)}}. | proved; identity checked |
+| O2b | **Visibility, general objects (rank/packing).** For any objects that are unentangled with each other at leading order, the like-minus-unlike contact energy is Γ_ab = u_aa + u_bb − u_ab − u_ba = tr[(ρ^s_a − ρ^s_b) ⊗ (ρ^p_a − ρ^p_b) h_c] (ρ^s, ρ^p: reduced states on the last/first R−1 sites). So among n ≥ 3^{2d^{2(R−1)}} labels, min_{a≠b} \|Γ_ab\| ≤ 9‖h_c‖ n^{−1/d^{2(R−1)}} (qualitative: astronomically large n). | proved; identity checked |
 | O3 | **Combination: blind dynamics plus contact splitting.** H = H_blind + U_contact, with H_blind stoquastic and label-blind (O1) and U_contact given by boundary data. At first order in U the ferromagnetic multiplet acquires a Cartan anisotropy ∝ Γ_ab. Γ_ab < 0 (like favoured) demixes. Γ_ab > 0 gives an easy-plane ferromagnet, a Luttinger liquid in the label sector with velocity ∼ (J·Γ)^{1/2}, J the blind exchange scale. So the worst label velocity is ≲ (J·9‖h_c‖)^{1/2} n^{−1/(2d^{2(R−1)})}, and it is exactly 0 for word objects beyond the pigeonhole count. Not an exclusion of growing c: a power-law-small-velocity statement. | proved (O1, O2 parts) / heuristic (anisotropy reading; for n = 2 it is the ferro XXZ chain) |
 
 Numerical sanity check of O1 (`checks.py`; two-leg ladder, 4 rungs, 3 objects, 3 labels, 4 random draws of
@@ -70,6 +70,8 @@ E(2,1,0) = −5.038 < E(1,1,1) = −5.006 (demixing), and γ = +0.05 gives the r
 9. **Object number not conserved** (objects created or annihilated in label-blind pairs, e.g. ℓ ℓ̄). The setting of
    §1 fixes N. Content-changing processes are outside O1. They also break label protection unless the created pair
    is label-neutral.
+10. **Complex amplitudes / general exchange flux θ.** O1 is for real stoquastic H. A passing flux θ ∉ {0, π}
+    (anyonic exchange, broken time reversal) is outside O1. Its fermionic end θ = π is evasion 1.
 
 ## 1. Setting and definitions
 
@@ -180,7 +182,7 @@ u_ℓℓ′ = tr[(ρ^s_ℓ ⊗ ρ^p_ℓ′) h_c], and expanding gives Γ_ab = tr
 unit balls, each of real dimension D² (D = d^{R−1}). A δ-separated set in the max-norm product has at most
 (3/δ)^{2D²} points (volume bound, δ ≤ 1). So n > (3/δ)^{2D²} forces a pair with both distances ≤ δ, and
 
- min_{a≠b} |Γ_ab| ≤ 9 ‖h_c‖ n^{−1/D²} = 9‖h_c‖ n^{−1/d^{2(R−1)}}. ∎
+ min_{a≠b} |Γ_ab| ≤ 9 ‖h_c‖ n^{−1/D²} = 9‖h_c‖ n^{−1/d^{2(R−1)}}  (for n ≥ 3^{2D²}, so that δ ≤ 1). ∎
 
 The exponent is tiny (d = 4, R = 4: n^{−1/4096}), so O2b is qualitative. It shows that the like/unlike balance cannot
 stay uniform as n → ∞ at fixed order, for any object type. The word version O2a is sharp: Γ = 0 beyond the
