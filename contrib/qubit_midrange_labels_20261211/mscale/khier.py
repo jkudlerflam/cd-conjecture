@@ -136,9 +136,8 @@ class Reduced:
         ro, co, l, w = pre
         idx = self.comp(n); pos = -np.ones(len(self.reps), int); pos[idx] = np.arange(len(idx))
         ok = (pos[ro] >= 0) & (pos[co] >= 0)
-        B = np.zeros((len(idx), len(idx)), complex)
-        np.add.at(B, (pos[ro[ok]], pos[co[ok]]), w[ok] * np.exp(2j * np.pi * n * l[ok] / self.L))
-        return B
+        ph = np.exp(2j * np.pi * n * np.arange(self.L) / self.L)
+        return sparse.coo_matrix((w[ok] * ph[l[ok]], (pos[ro[ok]], pos[co[ok]])), shape=(len(idx),) * 2).toarray()
 
 
 def schur_dense(S, keep):

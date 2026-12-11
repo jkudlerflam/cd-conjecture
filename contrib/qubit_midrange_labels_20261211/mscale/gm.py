@@ -200,4 +200,5 @@ def low_rs(H, k=1):
     n = H.shape[0]
     if n == 0: return np.full(k, np.inf)
     if n <= 1500: return np.linalg.eigvalsh(H.toarray())[:k]
-    return np.sort(eigsh(H, k=k, which='SA', tol=1e-9)[0])
+    kk = min(max(k, 4), n - 2)   # k=1 Lanczos misconverges on the degenerate J=0 zero modes
+    return np.sort(eigsh(H, k=kk, which='SA', tol=1e-10, ncv=max(40, 3 * kk))[0])[:k]

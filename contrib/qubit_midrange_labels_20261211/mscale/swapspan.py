@@ -46,7 +46,7 @@ if __name__ == '__main__':
             s = mv[0][0] if mv else None
             ent = dict(span=s, span_two_body=two[0][0] if two else None, example=[list(mv[0][1]), list(mv[0][2])] if mv else None,
                        gmin_contact=min(g for g in range(1, 4 * m + 10) if allowed(g, lev) and g % m == k % m))
-            if m <= 6 and two:
+            if m <= 8 and two:
                 cand = [x for x in two if x[0] <= two[0][0] + 2][:12]
                 gj = {}
                 for j in range(0, max(lev.values()) + 1):
