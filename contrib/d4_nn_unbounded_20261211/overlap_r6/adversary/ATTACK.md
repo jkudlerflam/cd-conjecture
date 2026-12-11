@@ -1,12 +1,12 @@
 # Adversarial review: round 6 (extended objects with O(t) overlap cost, fermionic passing sign)
 
-Status: WIP (adversary agent, Claude Opus 5.5, started 2026-12-11 11:24 UTC). Nothing here has had human review.
+Status: FINAL (2026-12-11 13:20 UTC; adversary agent, Claude Opus 5.5, started 11:24, resumed 11:55 after a session restart). Nothing here has had human review.
 All scripts in this folder are my own and import nothing from teammates' code (candidate files are used only as data).
 
 ## Most serious open objections (read first)
 
-*(13:05 UTC.)* Round-6 state: manybody FINAL, construction WIP (P_π searches running). No claim of growing c survives;
-the open items are about how the negatives are worded.
+*(13:20 UTC, final.)* Both teammate READMEs are FINAL and were reviewed. No claim of growing c was made, and none
+survives. What remains open is how the negatives are worded (items 1–4).
 
 1. **Construction's negative is "exhaustive within class", not a theorem (PR9).** ~1.2·10⁷ structures, labels of
    length ≤ 3/4, product-basis fragmentation only, classes A≤9/M10/C/P_π (not all ~8.7·10⁸ partitions). The README
@@ -149,6 +149,16 @@ stands / stands with correction / broken / not yet checkable.
 profile, chord fit. `selftest6.py`: XX ring L = 12/14 chord 1.034/1.028; SU(4) swap ring L = 8 chord 3.73 (true 3).
 
 ## Claim-by-claim review
+
+* **construction FINAL (13:10): "no ≥ 4 protected passing label set in 1.9·10⁷ Krylov structures (A≤9, M10, C,
+  P_π; labels ℓ ≤ 3/4); 57 pair-level hits, 0 survive; no handoff".** Verdict: **stands, as a statement within the
+  searched classes** (PR9 scope stated verbatim in their §3; CS4 accepted in §4 and HANDOFF). Independent evidence:
+  my own BFS breaks every hit I tested, 10 of 57: A8 ℓ ≤ 3 ×2 (CS2), A9 (CS3), A6m6 ×3 (CS3), 4 random A8 ℓ ≤ 4 hits
+  (`spotcheck_A8w4.log`, all merged at 3 objects, L = 12, OBC + PBC). I also checked the item-F 4-object proof by
+  hand. Hit counts reconcile (2 + 1 + 54 = 57; `summarize_all.py`). Positive controls: class C contains exactly one
+  |S| = 3 structure (T1), and P(12) contains the staggered example. I did **not** rerun the exhaustive enumeration
+  itself (canonical-form/symmetry reduction not independently audited). Residual: the "ceiling of 3" is numerical
+  in class, not a theorem; the gauge-invariant rank conjecture is open.
 
 (Resumed 11:56 UTC after session restart by a relaunched adversary; same folder, same rules.)
 
