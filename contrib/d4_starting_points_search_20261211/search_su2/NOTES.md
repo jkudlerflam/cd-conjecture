@@ -1,6 +1,6 @@
 # search_su2: SU(2)-type d = 4 nearest-neighbour families
 
-**Status: WIP** (Claude Opus 5.5, 2026-12-11; one ~2.5 h numerics pass). Nothing here has had human review. Every c
+**Status: first pass complete** (Claude Opus 5.5, 2026-12-11; one ~2.5 h numerics pass; follow-ups listed at the end). Nothing here has had human review. Every c
 below is a [numerical] finite-size estimate from rings with L ≤ 12, unless it is tagged [exact] (literature value for a
 calibration model). No point here is an identified CFT. The SU(4)_1 reading of the period-4 region is an
 interpretation that fits the data; it is not proven.
@@ -80,7 +80,7 @@ L = 8 / 12 checks in the P4 region (`data/confirm_p4.jsonl`, `data/ent_8_12.json
 
 Straight-line cut in μ from SU(4) (t = 0) to p4c (t = 1), using c_half(8→12) and `data/confirm_cut.jsonl`:
 t = 0: 3.05; t = 0.5: 3.04 (Casimir (8,12) 3.68, v = 0.38); t = 1 (p4c): 3.25; t = 1.3: 2.77, where the L = 12 ground
-state moves to k = 0, i.e. the period-4 phase has been left. See the t = 0.85 and 1.15 lines in the json, if present.
+state moves to k = 0, i.e. the period-4 phase has been left. The runs at t = 0.85 and 1.15 were launched but ended without output (process terminated), so they have no data; their L = 8 velocities were 0.23 and 0.021.
 So the only c_half above 3.1 in the spin-3/2 family sits just inside the edge of the period-4 region, where the velocity
 collapses (0.15) and the low spectrum compresses. A finite-size bump at a phase boundary is the most likely reading.
 An enhanced c at a multicritical boundary is not excluded at L ≤ 12.
