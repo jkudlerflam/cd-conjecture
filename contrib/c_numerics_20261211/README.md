@@ -28,4 +28,4 @@ candidates elsewhere in contrib/. Every number carries an error bar; any candida
 * At the theorem's controls (g = t, λ = t⁵, U = t⁻³⁰, D = 4096, band scale t¹²) the hierarchy is far beyond double
   precision. Microscopic runs use relaxed controls and say so; they test whether the mechanism survives at fixed,
   moderate couplings, which is the open infrared question, not the theorem's regime.
-* Casimir energy measures Σ c_a/v_a-type combinations when velocities differ; entanglement entropy measures c directly.
+* With unequal velocities the Casimir ground-energy term measures Σ_a c_a v_a / 2 per chirality, not c; entanglement entropy measures c directly.
