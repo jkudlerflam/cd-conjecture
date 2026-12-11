@@ -1,0 +1,2 @@
+E=0 (gaps of 2 zeros), words<= 5 (12): hist max|W| {0: 15, 1: 49}; 0 models with |W|>=2; t=6s
+E=1 (gaps of 3 zeros), words<= 5 (12): hist max|W| {0: 15, 1: 49}; 0 models with |W|>=2; t=52s

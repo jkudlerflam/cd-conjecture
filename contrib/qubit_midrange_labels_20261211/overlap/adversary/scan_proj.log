@@ -1,0 +1,9 @@
+  F-mask 0: hist so far {0: 15, 1: 49}; t=7s
+  F-mask 32: hist so far {0: 923, 1: 165}; t=10s
+  F-mask 64: hist so far {0: 1835, 1: 277}; t=12s
+  F-mask 96: hist so far {0: 2763, 1: 373}; t=13s
+  F-mask 128: hist so far {0: 3690, 1: 470}; t=16s
+  F-mask 160: hist so far {0: 4582, 1: 602}; t=18s
+  F-mask 192: hist so far {0: 5478, 1: 730}; t=19s
+  F-mask 224: hist so far {0: 6406, 1: 826}; t=21s
+projected scan, words<=4, gaps 3: hist max|W| {0: 7318, 1: 874}; 0 examples with |W|>=2; t=22s

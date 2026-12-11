@@ -1,0 +1,30 @@
+(1) full-space checks (open)
+  L=10 s=-1: |H-H^dag|=0.0e+00; legal->illegal or content change: 0
+  L=10 s=+1: |H-H^dag|=0.0e+00; legal->illegal or content change: 0
+  L=12 s=-1: |H-H^dag|=0.0e+00; legal->illegal or content change: 0
+  L=12 s=+1: |H-H^dag|=0.0e+00; legal->illegal or content change: 0
+(2) open-chain SU(2), U=1, s=-1
+  L_AA=10: |spec AA - spec BB| = 0.0e+00; AA in AB 4.4e-15; E0 AA=-3.26197 AB=-3.30993
+  L_AA=13: |spec AA - spec BB| = 0.0e+00; AA in AB 8.9e-15; E0 AA=-3.60149 AB=-3.61983
+  3 objects: AAA in AAB 1.5e-14; AAB vs ABB max diff 1.7e-14
+(3) gauge (-1)^inversions maps s=-1 to s=+1 (open), as a matrix identity on sectors
+  AB L=12: dim 63; |G H(-) G - H(+)| = 0.0e+00
+  AABB L=16: dim 1215; |G H(-) G - H(+)| = 0.0e+00
+  ABAB L=16: dim 1215; |G H(-) G - H(+)| = 0.0e+00
+(4) rings: SU(2) defects
+  s=-1 L_AA=11: dims AA,BB 44,52; low-6 |AA-BB| 2.87e-01; AA in AB 2.17e-02
+  s=-1 L_AA=14: dims AA,BB 77,88; low-6 |AA-BB| 8.85e-02; AA in AB 2.61e-02
+  s=+1 L_AA=11: dims AA,BB 44,52; low-6 |AA-BB| 2.87e-01; AA in AB 1.21e-01
+  s=+1 L_AA=14: dims AA,BB 77,88; low-6 |AA-BB| 8.85e-02; AA in AB 5.48e-02
+(5) 4 objects, open, t = tD = 1
+  U=1.0: E0 AAAA=-6.56244  AAAB=-6.65400  AABB=-6.68688  ordering AAAA>AAAB>AABB: True
+  U=2.0: E0 AAAA=-6.56244  AAAB=-6.63415  AABB=-6.66038  ordering AAAA>AAAB>AABB: True
+  U=4.0: E0 AAAA=-6.56244  AAAB=-6.61233  AABB=-6.63093  ordering AAAA>AAAB>AABB: True
+(6) two objects, open L_AA=14: singlet-triplet splitting E(AA)-E0(AB) vs U (label exchange scale)
+  U=  0.5: E(AA)-E0(AB) = 0.01620
+  U=  1.0: E(AA)-E0(AB) = 0.01412
+  U=  2.0: E(AA)-E0(AB) = 0.01122
+  U=  4.0: E(AA)-E0(AB) = 0.00795
+  U=  8.0: E(AA)-E0(AB) = 0.00502
+  U= 16.0: E(AA)-E0(AB) = 0.00289
+runtime 5.4s
