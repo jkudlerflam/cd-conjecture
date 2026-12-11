@@ -15,7 +15,7 @@ Tags: [exact], [numerical] and [heuristic] as in proxy/README.md. [rerun] means 
 | P0b | proxy: "The Fermi momenta are those of the walk-1/8 members", so the F = 4 proxy stands in for n = 6 | **broken as a stand-in** (§1) |
 | P1 | F = 3, V > 0: a π-CDW gaps all three pairs from V ≈ 0.5; D₂ > D₁, not pairing | **survives** |
 | P2 | F = 3, V < 0: no gap at −0.5 and −1 | **survives** as "no gap visible at ξ_χ ≲ 42" (already worded that way) |
-| P3 | detuning every pair sum by ≥ 0.17 removes the F = 3 gap (L = 48) | **survives, now at L = 96**; the generalisation "detuned by more than 1/ξ" needs a wording change (§2) |
+| P3 | detuning every pair sum by ≥ 0.17 removes the F = 3 gap (L = 48) | **survives at L = 96 and 120** (no CDW order; S deficit 0.05 against the DMRG control; D₁ falls to 0.020 at L = 120). A smaller detuning, 0.06 ≈ 1/ξ_base, also shows no gap. Wording change: D₁ − D₁free at one L is shell-dominated, and only ξ ≲ 25 is excluded (§2) |
 | P3' | Cooper resonance alone (A0.15n) gives no gap at L = 48 | survives as stated (L = 48 only; not rerun) |
 | P4 | F = 4, V = −0.5: pairing, D₁ ≫ D₂ ≈ free | **survives inside the proxy** (χ-converged, not a boundary state); **does not transfer to n = 6** (§1) |
 | P4' | F = 4 C0.15n "removes" the pairing | survives weakly: the C0.15n data are not converged (D₁ = −0.028 < 0) |
@@ -94,20 +94,33 @@ mean anything?
 * **Margins.** The minimum chord between *distinct* pair sums is 0.17 (RL) and 0.19 (RR–LL). The doubled-point
   margin RR_LL (2k_R against k_L + k_L′) is 0.039. That process is Pauli-suppressed (ψ_aψ_a = 0, so it needs a
   derivative and has dimension +1), so "every pair sum" should read "every distinct pair sum".
-* **L = 96, χ = 192, V = 0.5 (mine) [numerical].** E(N₀), E(N₀ ± 1) give **D₁ = 0.0401** against free 0.0285. The
-  DMRG V = 0 control at the same L and χ gives D₁ = 0.0287, so the DMRG error on D₁ is 2e-4. The excess is
-  **0.0117 at L = 96 against 0.020 at L = 48**: it halves when L doubles, as a Luttinger renormalisation should. A
-  fit a + b/L gives a ≈ 0.003. For the base band, the same quantity is 0.046 → 0.056, so a ≈ 0.066. S_mid = 2.396
-  against 2.447 for the DMRG V = 0 control (a deficit of 0.05; the base deficit at L = 96 is ≈ 0.5). The staggered
-  density in the central half is 3e-9. **So C0.3n is gapless at L = 96 ≈ 5–10 ξ_base, and any residual gap is ≤ 1/20
-  of the base gap.** P3 survives at twice the length.
+* **D₁ on open chains is dominated by shell effects, so it cannot decide this alone.** For F = 3 with incommensurate
+  Fermi points, the free D₁ jumps around with L. For C0.3n it is 0.0256, 0.0209, 0.0352, 0.0318, 0.0285 and 0.0079 at
+  L = 48, 60, 72, 84, 96 and 120. For the base band it runs from 0.0907 down to 0.0074. Proxy's D₁ − D₁free at a
+  single L (0.020 against 0.046 for the base) is therefore weak evidence either way. The decisive diagnostics are the
+  entropy deficit against a **DMRG** V = 0 control at the same L and χ, and the CDW order parameter.
+* **L = 96, χ = 192, V = 0.5 (mine) [numerical].** For C0.3n, D₁ = 0.0401 against free 0.0285. The DMRG V = 0
+  control at the same L and χ gives D₁ = 0.0287, so the DMRG error on D₁ is 2e-4. S_mid = 2.396 against **2.447 for
+  the DMRG V = 0 control**: a deficit of 0.05, while the base band at L = 96 has S_mid = 2.006, 0.44 below this
+  control level. The staggered density in the central half is 3e-9; the base has ⟨n_A − n_B⟩/2 = 0.17. At **L = 120, χ = 160: D₁ = 0.0196** (free 0.0079). The staggered density is 8e-4. So D₁ has fallen
+  to half its L = 96 value, well below the base band's D₁ (0.137 at L = 48 and 0.096 at L = 96, with D₁ − D₁free ≈
+  0.05–0.06 at both). No χ = 160 V = 0 control was run at L = 120, so S_mid = 2.196 there is not used.
+* **A smaller detuning, C0.1n** (distinct-sum margins 0.062 and 0.065, so 1/δ ≈ 16 ≈ ξ_base; velocities 1.89–3.31,
+  mean matched), V = 0.5. Results by length:
+  * L = 48, χ = 128: D₁ = 0.0387 (free 0.0402).
+  * L = 72, χ = 160: D₁ = 0.0488 (free 0.0357).
+  * L = 96, χ = 192: D₁ = 0.0354 (free 0.0133), and S_mid = 2.367 against 2.440 for the DMRG V = 0 control (a
+    deficit of 0.07).
+  The staggered density stays ≤ 8e-6. At L = 120, χ = 160: **D₁ = 0.0166 against free 0.0156**. So even at 1/δ ≈ ξ_base there is no π-CDW and no large entropy
+  deficit at L = 96.
 * **The 1/δ argument.** With δ = 0.17 and the rg cutoff Λ = 0.1 < δ, the detuned processes are never resonant inside
-  the patch, and 1/δ ≈ 6 is only 2–3 × below ξ_base. The test is "far from resonance", not "just past 1/ξ". The
-  sentence "it disappears when the resonances are detuned by more than 1/ξ" generalises from one detuning.
-  [C0.1n: margins 0.062/0.065, 1/δ ≈ 16 ≈ ξ_base, L = 96, V = 0.5: RESULT_C01]
-  **Wording change, proxy/README.md item 3, bold sentence:** "So the F = 3 gap is a resonance (nesting/umklapp)
-  effect. It disappears when every distinct pair sum is detuned by 0.17 (1/δ ≈ 6 cells, below ξ_base ≈ 10–18),
-  checked at L = 48 and, by the adversary, at L = 96. SMALLER_DETUNING_SENTENCE"
+  the patch, and 1/δ ≈ 6 is only 2–3 × below ξ_base. The C0.3n test is "far from resonance", not "just past 1/ξ".
+  C0.1n shows that detuning by δ ≈ 1/ξ_base already removes the CDW at L ≤ 96. That supports proxy's sentence
+  qualitatively, but it is still a statement at L ≤ 120 about a gap that, if present, has ξ ≳ L/4.
+  **Wording change, proxy/README.md item 3, bold sentence:** "So the F = 3 π-CDW is a resonance (nesting/umklapp)
+  effect. Once every distinct pair sum is detuned by 0.17 (1/δ ≈ 6 cells), or by 0.06 (1/δ ≈ 16 ≈ ξ_base; adversary
+  run), there is no CDW order and no comparable entropy deficit up to L = 96–120. This excludes a gap with ξ ≲ 25, not
+  a longer one."
 
 ## 3. rg chiral threshold (R1, R2, R3, R4)
 
@@ -169,3 +182,8 @@ From `scripts/`, with OMP_NUM_THREADS=1:
 * `python3 sector.py F VAR V L CHI DN` runs one sector of proxy/fin.py and writes `../data/sec_*.json`, with
   densities and the entropy profile. L = 96, χ = 192 takes about 6 min per sector; L = 56, χ = 256 about 2 min.
   It does not write to proxy/data.
+* The runs behind §1–2 (all with V = 0.5 unless noted, sectors N₀ and N₀ ± 1; F = 4 also N₀ ± 2):
+  * C0.3n: L = 96, χ = 192, including V = 0 controls; L = 120, χ = 160.
+  * C0.1n: L = 48/128, 72/160, 96/192 and 120/160, plus a V = 0 control at L = 96.
+  * F = 4 base, V = −0.5: L = 56, χ = 256.
+  The outputs are in `data/sec_*.json`.
