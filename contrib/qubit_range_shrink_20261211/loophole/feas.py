@@ -19,7 +19,8 @@ def kronpow(V, m):
     return reduce(np.kron, [V] * m)
 
 
-def build(V, l, r):
+def build(V, l, r, indep=False):
+    """indep=True: a separate Q_p for each phase p mod l (relaxation: block-periodic H)."""
     D, d = V.shape
     assert D == 2 ** l
     m = max(2, -(-(l - 1 + r) // l))
@@ -43,7 +44,10 @@ def build(V, l, r):
         cc = (a[:, None] * 2 ** r + br[None, :]).ravel()
         vv = np.broadcast_to(vals[None, :], (2 ** r, vals.size)).ravel()
         M = sp.csr_matrix((vv, (rr, cc)), shape=(rows, 4 ** r))
-        qblocks = M if qblocks is None else qblocks + M
+        if indep:
+            qblocks = M if qblocks is None else sp.hstack([qblocks, M])
+        else:
+            qblocks = M if qblocks is None else qblocks + M
     # B part: unknown B[x', s'] , x' in 2^{l(m-1)}, s' in d^{m-1}
     nb = (2 ** (l * (m - 1))) * d ** (m - 1)
     Bid = sp.identity(nb, format='csr')
@@ -133,9 +137,9 @@ def ring_check(V, l, r, Q, hb, Ns, beta_free=True):
     return out
 
 
-def deficiency(V, l, r, tol=1e-8):
+def deficiency(V, l, r, tol=1e-8, indep=False):
     """(Frobenius rel. residual^2, number of bond directions NOT achievable = rank of residual matrix)."""
-    A, T, m = build(V, l, r)
+    A, T, m = build(V, l, r, indep)
     G = (A.conj().T @ A).toarray()
     w, U = np.linalg.eigh(G)
     keep = w > 1e-11 * w.max()
