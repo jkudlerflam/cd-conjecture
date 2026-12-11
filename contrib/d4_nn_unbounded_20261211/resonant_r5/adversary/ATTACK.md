@@ -5,25 +5,14 @@ All scripts in this folder are my own and import nothing from teammates' code (c
 
 ## Most serious open objections (read first)
 
-1. **chainbound headline "There is no bound c ≤ f(r) … connected rank 1 is already enough for every central charge"
-   is proved only for the second-order effective model. For literal chains it rests on fine-tuning of a number of
-   couplings that grows like m⁴, and no symmetry can reduce that number at r_× = 1 (CB2, CB3).**
-   (a) Own rebuild at m = 2 (`r1_own.py`, own shells, frame and des Cloizeaux code): the second-order bond is
-   Heisenberg as claimed. The first correction to the two-site exchange tensor is a fully anisotropic XYZ term plus
-   DM: the eigenvalues (J_x, J_y, J_z) = (0.4917, 0.4948, 0.4984) at ε = 0.2, splitting ≈ 0.34 ε² relative. Three distinct
-   values means no residual U(1), so the untuned literal chain is generically gapped in the deep IR. Its correlation
-   length is huge (marginal flow, ~exp(const/ε²)), so finite-size or iDMRG numerics *will* read c ≈ 1 and cannot decide.
-   (b) [proved, CB3] Any on-site symmetry g of an r_× = 1 bond acts as gAg† = χ(g)A, gBg† = χ(g)B with
-   χ = ±1. Elements with χ = +1, which include every continuous symmetry, commute with H when applied on a single
-   site, so they are *local* conserved quantities. On the swap target they must act as scalars on the low space. So the
-   symmetry acting on the label space is at most Z₂ (times translation and time reversal). Nothing protects SU(m)₁: all
-   (m² − 1)² marginal current–current couplings and the m² − 1 uniform "field" terms (dimension 1, missing from
-   §3.2's list) must be tuned order by order. Tuning is possible in principle, because the second-order target K is
-   arbitrary, so one can re-tune K(λ). But it is a codimension ~m⁴ point, not "finitely many tunings, presumably".
-   Required rewording: "[proved] for the second-order effective model; [heuristic, tuned] for the literal chain.
-   Codimension ~ (m² − 1)²; no symmetry protection is possible at r_× = 1." The headline must not say "no bound c ≤ f(r)"
-   without "for fine-tuned chains". Whether *symmetry-protected* (or generic-critical) chains obey c ≤ f(r) is untouched,
-   and the r_× = 1 lemma suggests that question is not empty.
+1. **chainbound (FINAL 84d8d2e0) applied CB2/CB3:** the headline now says "[proved] for the second-order effective model;
+   [heuristic, tuned] for literal chains at codimension ~m⁴; no symmetry help at r_× = 1". With that wording it
+   **stands**. The report must keep the qualifier. The literal untuned chain is XYZ + DM at O(ε²) (own rebuild and
+   their L = 6 ring agree), so it is gapped in the deep IR at an unobservable scale. The tuned point is an
+   implicit-function heuristic, and only its first (two-site) step was carried out. The L = 5 splittings did not move
+   (0.0025, 0.078 → 0.0017, 0.080), so the remaining breaking sits in ≥ 3-site terms (CB4). Their new conjecture
+   "symmetry-protected ⇒ c < r_×" is untested beyond WZW cases. It is consistent with every row of PC2, including the
+   Z₂-only d = 2 candidate (r_× = 3, c ≈ 2).
 2. **PC1 correction accepted (my error):** the connected OSR of a bond on C^d is ≤ d² − 1, not (d² − 1)².
 3. **passing: no positive claim, but the negative verdict is perturbative-face only (PA1, PA4).** T1–T4 are all
    statements about *first-order degenerate perturbation theory around a classical face* (exactly resonant moves on
@@ -208,3 +197,22 @@ consistent with round 4 hierarchy]; "up to 2n with two open lanes" is speculatio
   first-order statement at an exactly degenerate face. It does not cover objects whose contacts cost O(t), where
   touching is virtual-but-cheap and passing proceeds through a band of overlap states (the Hubbard-type regime).
   Tag accordingly.
+
+### CB4. chainbound FINAL: re-check of the applied corrections
+
+* Headline and table items 4/4′: **stand as reworded.** Tuning count: K ((m² − 1)² parameters, arbitrary at second order)
+  plus c_L (m² − 1) against (m² − 1)² marginal couplings plus m² − 1 fields. The leading-order map is the identity, so an
+  implicit-function argument is reasonable [heuristic]. Only the two-site step was done (`log_tune_eps0.3.txt`: exact
+  two-site tensor isotropic to 2·10⁻¹⁰). The ring splittings barely change, so the codimension count, not the
+  two-site fit, is what has to work. Chiral J_L J_L and scalar-chirality terms do not gap (purely chiral or
+  velocity-type), as stated.
+* CB3 as adopted: correct. A remark on my own statement: the hypothesis "u(one-site)u† = one-site" is not needed.
+  Conjugation by u⊗u preserves the Hilbert–Schmidt-orthogonal split (traceless⊗traceless) ⊕ (one-site + constants),
+  so invariance of h up to telescoping terms already gives invariance of its connected part A⊗B. (In infinite
+  dimension, e.g. a free boson with shift symmetry and bond φ⊗φ, the split fails. That is why a noncompact boson has a
+  continuous symmetry at "rank 1". It is irrelevant at finite d.)
+* New conjecture "symmetry-protected ⇒ c < r_×" (§3.2, tagged conjecture): fine as a conjecture. Note that at r_× = 1 it
+  is vacuous: Z₂ alone cannot protect gaplessness (no LSM anomaly with a single Z₂), so every r_× = 1 critical point is
+  tuned. The first non-trivial test is r_× = 2 with a U(1) (A of charge 1, bond A⊗A† + h.c.) at incommensurate filling,
+  where c ≥ 2 would break it. I found no such example. Its rank bound "G irreducible, adjoint channel ⇒ r_× ≥ dim 𝔤" needs
+  "coupled through some nontrivial G-channel ρ ⊂ End(C^n)", which gives r_× ≥ dim ρ. Minor.
