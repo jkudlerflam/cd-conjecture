@@ -97,7 +97,8 @@ Results so far:
   alone also gives 0 assignments for d7 r=8 l=7, d8 r=8 l=7.)
 * l = 1, 2: no assignment (d=7, 8 need >= 7 distinct words; rejected) [checked].
 * d=8, r=9, l=3: **no survivor** (complete DFS, 1886 s; `lb_d8_r9_l3_firstrun.txt`) [checked, single code].
-* d=8, r=9, l = 4..7 and d=7, r=8, l = 3..6: **not completed**. The DFS has ~10^4 two-letter roots per l with
+* d=7, r=8, l=3: **no survivor** (complete DFS, 628 s; `lb_d7_r8.jsonl`) [checked, single code].
+* d=8, r=9, l = 4..7 and d=7, r=8, l = 4..6: **not completed**. The DFS has ~10^4 two-letter roots per l with
   subtrees of ~20 s each (rejection rate of the partial checks is low because the residuals of a multi-parameter
   family often can vanish), i.e. hours to days of CPU; runs were stopped at the end of the session budget.
 
