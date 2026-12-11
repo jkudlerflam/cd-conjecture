@@ -1,0 +1,9 @@
+{"kappa": 0.16953311202570298, "c01_coef_n2": -914065.1562444477}
+/home/user/cd-conjecture/contrib/d8_fragility_20261211/rg/fragility.py:79: RuntimeWarning: invalid value encountered in multiply
+  X += W * np.einsum('a,b,c,d->abcd', A[:, idx[p]].conj(), A[:, idx[q]].conj(), A[:, idx[s]], A[:, idx[r]])
+/home/user/cd-conjecture/contrib/d8_fragility_20261211/rg/fragility.py:80: RuntimeWarning: invalid value encountered in subtract
+  G = X - X.transpose(1, 0, 2, 3) - X.transpose(0, 1, 3, 2) + X.transpose(1, 0, 3, 2)
+/home/user/cd-conjecture/contrib/d8_fragility_20261211/rg/fragility.py:80: RuntimeWarning: invalid value encountered in add
+  G = X - X.transpose(1, 0, 2, 3) - X.transpose(0, 1, 3, 2) + X.transpose(1, 0, 3, 2)
+/home/user/cd-conjecture/contrib/d8_fragility_20261211/rg/fragility.py:171: RuntimeWarning: invalid value encountered in divide
+  return G / den

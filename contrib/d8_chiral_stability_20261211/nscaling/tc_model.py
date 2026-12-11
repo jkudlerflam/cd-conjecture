@@ -32,7 +32,7 @@ def c01_over_absT00(n, absT00):
     if n in C01:
         return C01[n][0], "actual"
     c5, a5 = C01[5]
-    return c5 * a5 * 4.0 ** (-7 * (n - 5)) / absT00, "extrapolated 4^-7 per bit"
+    return mp.mpf(c5) * a5 * mp.mpf(4) ** (-7 * (n - 5)) / absT00, "extrapolated 4^-7 per bit"
 
 
 def Cmax(fs, terms):
@@ -53,17 +53,22 @@ def run(n, e, K):
     t0 = time.time()
     name = f"chiral_n{n}_e{e}_bpi_3"
     fs, fd = load_fermi(str(HERE / "data" / f"fermi_{name}.json"))
-    absT00 = float(mp.mpf(fd["abs_T00"]))
+    absT00 = mp.mpf(fd["abs_T00"])
     c01, how = c01_over_absT00(n, absT00)
-    G1, C1 = Cmax(fs, [(c01, (0, 0), (0, 1), (0, 1), (0, 0))])
-    _, C2 = Cmax(fs, [(K * c01 * c01, (0, 1), (1, 1), (1, 1), (0, 1))])
+    # unit-coefficient projections, scaled in mpmath (c01 overflows float64 beyond n ~ 10)
+    G1, C1u = Cmax(fs, [(float(np.sign(c01)), (0, 0), (0, 1), (0, 1), (0, 0))])
+    _, C2u = Cmax(fs, [(1.0, (0, 1), (1, 1), (1, 1), (0, 1))])
+    C1 = mp.mpf(abs(c01)) * C1u
+    C2 = mp.mpf(K) * mp.mpf(c01) ** 2 * C2u
     sw = fs.switch[fs.switch > 0]
     l_last = float(sw.max()) if len(sw) else 0.0
-    lam = fs.critical_scale(G1 / C1, l_last + 1.0, 1.0, lo=1e-4, hi=10.0, iters=14)
-    tc1 = float(np.sqrt(lam / C1))
-    x = (-C1 + np.sqrt(C1 * C1 + 4 * C2 * lam)) / (2 * C2)   # x = t^2
-    tc2 = float(np.sqrt(x))
-    tpert = float(np.sqrt(0.1 / (0.851 * abs(c01))))
+    lam = fs.critical_scale(G1 / C1u, l_last + 1.0, 1.0, lo=1e-4, hi=10.0, iters=14)
+    mp.mp.dps = 30
+    tc1 = mp.sqrt(lam / C1)
+    x = 2 * lam / (C1 + mp.sqrt(C1 * C1 + 4 * C2 * lam))   # x = t^2 solving C1 x + C2 x^2 = lam
+    tc2 = mp.sqrt(x)
+    tpert = mp.sqrt(mp.mpf(0.1) / (mp.mpf(0.851) * abs(mp.mpf(c01))))
+    c01 = mp.mpf(c01)
     gen = {}
     w = np.array([[a * a + b * b for a, b in p] for p in fd["psi"]])
     f = int(np.bincount(w.argmax(1)).argmax())
@@ -83,10 +88,10 @@ def run(n, e, K):
     nonfwd = [fs.mis[a, b, c, d] for a in range(fs.P) for b in range(a + 1, fs.P) for c in range(fs.P) for d in range(c + 1, fs.P)
               if {a, b} != {c, d}]
     rec = dict(member=name, n=n, e=e, F=int((fs.v > 0).sum()), v_min=float(fs.av.min()), Lambda=fs.Lambda,
-               q4_min=float(min(nonfwd)), l_last=l_last, abs_T00=absT00, c01_over_absT00=c01, c01_source=how,
-               C1_per_t2=C1, C2_per_t4=C2, lam_c_tier0=lam, t_c_first_order=tc1, t_c_with_induced=tc2, t_pert=tpert,
-               t_c_estimate=min(tc2, tpert), lam_c_generic=gen, s=time.time() - t0)
-    print(json.dumps(rec), flush=True)
+               q4_min=float(min(nonfwd)), l_last=l_last, abs_T00=mp.nstr(absT00, 6), c01_over_absT00=mp.nstr(c01, 6), c01_source=how,
+               C1_per_t2=mp.nstr(C1, 6), C2_per_t4=mp.nstr(C2, 6), lam_c_tier0=lam, t_c_first_order=mp.nstr(tc1, 6),
+               t_c_with_induced=mp.nstr(tc2, 6), t_pert=mp.nstr(tpert, 6), t_c_estimate=mp.nstr(min(tc2, tpert), 6), lam_c_generic=gen, s=time.time() - t0)
+    print(json.dumps(rec, default=str), flush=True)
     return rec
 
 
@@ -95,4 +100,4 @@ if __name__ == "__main__":
     print(json.dumps(dict(kappa=K, c01_coef_n2=ccoef)), flush=True)
     out = [run(int(a.split(":")[0]), int(a.split(":")[1]), K) for a in sys.argv[1:]]
     tag = "_".join(a.replace(":", "e") for a in sys.argv[1:])
-    json.dump(dict(kappa=K, results=out), open(HERE / "data" / f"tc_{tag}.json", "w"), indent=1)
+    json.dump(dict(kappa=K, results=out), open(HERE / "data" / f"tc_{tag}.json", "w"), indent=1, default=str)
