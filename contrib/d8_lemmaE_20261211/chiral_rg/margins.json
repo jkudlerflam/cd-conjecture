@@ -1,0 +1,112 @@
+{
+ "kF": [
+  "-2.7179691357842282291",
+  "-0.41248460990305611369",
+  "0.41258065541359616535",
+  "2.7178730902736881774"
+ ],
+ "vF": [
+  "-0.000182250474428",
+  "-0.000176860774531",
+  "0.000176860756144",
+  "0.000182250493954"
+ ],
+ "band_of_point": [
+  0,
+  1,
+  1,
+  0
+ ],
+ "v_min": 0.00017686075614352316,
+ "chirality_signs": [
+  -1,
+  -1,
+  1,
+  1
+ ],
+ "band0_range": [
+  -2.0004736296649805,
+  3.745892846352772e-05
+ ],
+ "band1_range": [
+  -3.545892846352756e-05,
+  2.0004756296649804
+ ],
+ "critical_values": [
+  -3.5458928e-05,
+  3.7458928e-05,
+  -2.000473629665
+ ],
+ "window_Delta": 3.545892846352756e-05,
+ "min_band_separation": 0.03843725038725736,
+ "gamma_nonres": "0.000192091021080103",
+ "gamma_attained_at": [
+  0,
+  1,
+  2,
+  3
+ ],
+ "next_gammas": [
+  0.000192091,
+  0.022085725,
+  0.022277816,
+  0.022469907,
+  0.824873174,
+  0.825065265
+ ],
+ "min_fermi_separation": 0.8250652653166526,
+ "mismatch_energy_v_gamma": 3.397336323660852e-08,
+ "r0_choice_gamma_over_8": 2.4011377635012915e-05,
+ "IR_entry_energy_v_r0": 4.246670404576065e-09,
+ "dyadic_scales_bandwidth_to_v_r0": 29.811020712368467,
+ "dyadic_scales_window_to_v_r0": 13.027529177898868,
+ "crosscheck_kF_maxdiff_vs_fermi_coef2": 4.440892098500626e-16,
+ "crosscheck_v_maxreldiff": 4.461725242676133e-16,
+ "H4_max_onebody_coef": 457054.60053483694,
+ "H4_max_twobody_coef": 914065.1562444476,
+ "H4_sum_abs_twobody": 914065.3001761134,
+ "t_table": [
+  {
+   "t": 0.001,
+   "coupling_t2_times_maxH4": 0.9140651562444475,
+   "coupling_over_vmin": 5168.275745144278,
+   "W_decay_rate_band_units": 7.119095320265359e+37,
+   "W_density_band_units_per_CK": 36449768039.758644
+  },
+  {
+   "t": 0.0003,
+   "coupling_t2_times_maxH4": 0.08226586406200027,
+   "coupling_over_vmin": 465.14481706298494,
+   "W_decay_rate_band_units": 3.2551876178625353e+41,
+   "W_density_band_units_per_CK": 984143737.0734831
+  },
+  {
+   "t": 0.0001,
+   "coupling_t2_times_maxH4": 0.009140651562444476,
+   "coupling_over_vmin": 51.68275745144278,
+   "W_decay_rate_band_units": 7.119095320265358e+44,
+   "W_density_band_units_per_CK": 36449768.039758645
+  },
+  {
+   "t": 8e-05,
+   "coupling_t2_times_maxH4": 0.005850016999964466,
+   "coupling_over_vmin": 33.07696476892339,
+   "W_decay_rate_band_units": 3.394649181492499e+45,
+   "W_density_band_units_per_CK": 18662281.23635643
+  },
+  {
+   "t": 3e-05,
+   "coupling_t2_times_maxH4": 0.0008226586406200028,
+   "coupling_over_vmin": 4.65144817062985,
+   "W_decay_rate_band_units": 3.255187617862533e+48,
+   "W_density_band_units_per_CK": 984143.7370734835
+  },
+  {
+   "t": 1e-05,
+   "coupling_t2_times_maxH4": 9.140651562444478e-05,
+   "coupling_over_vmin": 0.516827574514428,
+   "W_decay_rate_band_units": 7.119095320265357e+51,
+   "W_density_band_units_per_CK": 36449.76803975865
+  }
+ ]
+}

@@ -1,0 +1,155 @@
+{
+ "status": "[heuristic RG] one-loop patch flow, fragility.py unchanged; Lambda=0.1, l_max=7.2550",
+ "per_t2_first_order": {
+  "max_dimless_all": 59940.06967509229,
+  "max_dimless_active": 59940.06967509229,
+  "pair_tunnel_0312": 66.60838135822789
+ },
+ "per_t4_induced": {
+  "max_dimless_all": 502394441035548.94,
+  "max_dimless_active": 502394441035548.94,
+  "pair_tunnel_0312": 473522011311.4585,
+  "ratio_induced_over_first_at_t": null
+ },
+ "ratio_pair_tunnel_induced_over_first_per_t2": 7109045463.284869,
+ "t_c": {
+  "first_order_only": 0.0011166860003143672,
+  "with_induced": 0.00011315590522661139,
+  "with_induced_audit_half": 0.0001344245073153226
+ },
+ "runs": [
+  {
+   "t": 1e-05,
+   "vertex": "first_order_only",
+   "reason": "lmax",
+   "l_end": 7.254956137151701,
+   "max_dimless_over_scales_active": 5.994172572209256e-06,
+   "l_at_max": 6.300000000001,
+   "max_dimless_bare_active": 5.9940069675092295e-06,
+   "max_dimless_bare_all_entries": 5.9940069675092295e-06,
+   "growth_factor": 1.0000276283796339
+  },
+  {
+   "t": 1e-05,
+   "vertex": "with_induced",
+   "reason": "lmax",
+   "l_end": 7.254956137151701,
+   "max_dimless_over_scales_active": 1.0850915259834408e-05,
+   "l_at_max": 0.0,
+   "max_dimless_bare_active": 1.0850915259834408e-05,
+   "max_dimless_bare_all_entries": 1.0850915259834408e-05,
+   "growth_factor": 1.0
+  },
+  {
+   "t": 1e-05,
+   "vertex": "with_induced_audit_half",
+   "reason": "lmax",
+   "l_end": 7.254956137151701,
+   "max_dimless_over_scales_active": 8.378385370420328e-06,
+   "l_at_max": 0.0,
+   "max_dimless_bare_active": 8.378385370420328e-06,
+   "max_dimless_bare_all_entries": 8.378385370420328e-06,
+   "growth_factor": 1.0
+  },
+  {
+   "t": 3e-05,
+   "vertex": "first_order_only",
+   "reason": "lmax",
+   "l_end": 7.254956137151701,
+   "max_dimless_over_scales_active": 5.395948792606719e-05,
+   "l_at_max": 6.300000000001,
+   "max_dimless_bare_active": 5.394606270758306e-05,
+   "max_dimless_bare_all_entries": 5.394606270758306e-05,
+   "growth_factor": 1.000248863731852
+  },
+  {
+   "t": 3e-05,
+   "vertex": "with_induced",
+   "reason": "lmax",
+   "l_end": 7.254956137151701,
+   "max_dimless_over_scales_active": 0.00045422130576355243,
+   "l_at_max": 1.500000000001,
+   "max_dimless_bare_active": 0.00045373081630222276,
+   "max_dimless_bare_all_entries": 0.00045373081630222276,
+   "growth_factor": 1.001081014213068
+  },
+  {
+   "t": 3e-05,
+   "vertex": "with_induced_audit_half",
+   "reason": "lmax",
+   "l_end": 7.254956137151701,
+   "max_dimless_over_scales_active": 0.0002535547266360283,
+   "l_at_max": 1.500000000001,
+   "max_dimless_bare_active": 0.00025343804215124927,
+   "max_dimless_bare_all_entries": 0.00025343804215124927,
+   "growth_factor": 1.0004604063533185
+  },
+  {
+   "t": 5e-05,
+   "vertex": "first_order_only",
+   "reason": "lmax",
+   "l_end": 7.254956137151701,
+   "max_dimless_over_scales_active": 0.00014995393754724481,
+   "l_at_max": 6.300000000001,
+   "max_dimless_bare_active": 0.0001498501741877307,
+   "max_dimless_bare_all_entries": 0.0001498501741877307,
+   "growth_factor": 1.0006924473733618
+  },
+  {
+   "t": 5e-05,
+   "vertex": "with_induced",
+   "reason": "lmax",
+   "l_end": 7.254956137151701,
+   "max_dimless_over_scales_active": 0.0032683895039855027,
+   "l_at_max": 1.500000000001,
+   "max_dimless_bare_active": 0.003238573058476244,
+   "max_dimless_bare_all_entries": 0.003238573058476244,
+   "growth_factor": 1.0092066613816912
+  },
+  {
+   "t": 5e-05,
+   "vertex": "with_induced_audit_half",
+   "reason": "lmax",
+   "l_end": 7.254956137151701,
+   "max_dimless_over_scales_active": 0.0017004771718393543,
+   "l_at_max": 1.500000000001,
+   "max_dimless_bare_active": 0.0016930962224568113,
+   "max_dimless_bare_all_entries": 0.0016930962224568113,
+   "growth_factor": 1.0043594388107682
+  },
+  {
+   "t": 8e-05,
+   "vertex": "first_order_only",
+   "reason": "lmax",
+   "l_end": 7.254956137151701,
+   "max_dimless_over_scales_active": 0.0003842992549973851,
+   "l_at_max": 6.300000000001,
+   "max_dimless_bare_active": 0.0003836164459205907,
+   "max_dimless_bare_all_entries": 0.0003836164459205907,
+   "growth_factor": 1.00177992649704
+  },
+  {
+   "t": 8e-05,
+   "vertex": "with_induced",
+   "reason": "lmax",
+   "l_end": 7.254956137151701,
+   "max_dimless_over_scales_active": 0.023889177827437113,
+   "l_at_max": 6.300000000001,
+   "max_dimless_bare_active": 0.020634789236980346,
+   "max_dimless_bare_all_entries": 0.020634789236980346,
+   "growth_factor": 1.1577136821259342
+  },
+  {
+   "t": 8e-05,
+   "vertex": "with_induced_audit_half",
+   "reason": "lmax",
+   "l_end": 7.254956137151701,
+   "max_dimless_over_scales_active": 0.01104927305793049,
+   "l_at_max": 6.300000000001,
+   "max_dimless_bare_active": 0.010506343906224068,
+   "max_dimless_bare_all_entries": 0.010506343906224068,
+   "growth_factor": 1.0516763163810758
+  }
+ ],
+ "runtime_s": 2.9347071647644043
+}

@@ -1,6 +1,6 @@
 # Uniform m-label chain: does c_label = m − 1 hold, and over what x window? (ladder_scoring/labelchain_m)
 
-Status: WIP (Claude Opus 5.5 for Sal Pace, 2026-12-11). Independent check of effective/README.md item 3.
+Status: stopped unfinished (agent ended by a session restart after ~53 min; partial raw data in data/runs.jsonl, not analysed). Not continued: the main d = 4 thread reports that no NN ladder realizes the uniform label chain. (Claude Opus 5.5 for Sal Pace, 2026-12-11). Independent check of effective/README.md item 3.
 
 Model (open chain, units |G| = 1, constant dropped): h = sG Σ_{a≠b} |ba⟩⟨ab| + x Σ_a |aa⟩⟨aa|, x = (A0 − A)/|G|.
 x = 1, sG = +1 is SU(m) ULS (h = P). x = −1 is the ferromagnetic SU(m) point (h ≅ −P after the gauge below).

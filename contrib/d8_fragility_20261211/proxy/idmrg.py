@@ -14,7 +14,10 @@ from tenpy.networks.mps import MPS
 from tenpy.algorithms import dmrg
 import pts
 
-FILL = {2: (15, [1, 0, 1, 0, 1, 0, 0, 1, 0, 1, 0, 1, 0, 0, 0]), 3: (2, [1, 0]), 4: (7, [1, 0, 1, 0, 1, 0, 0])}
+# Even F: the proxy has only even-range hoppings (eps(k+pi) = eps(k)), so N_even and N_odd are separately conserved
+# (two chains coupled only by V).  Unit cells are even and the initial state is sublattice-balanced.
+FILL = {2: (30, [1 if i in (0, 4, 8, 12, 16, 20, 24, 1, 5, 9, 13, 17, 21, 25) else 0 for i in range(30)]), 3: (2, [1, 0]),
+        4: (14, [1 if i in (0, 4, 8, 3, 7, 11) else 0 for i in range(14)])}
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 

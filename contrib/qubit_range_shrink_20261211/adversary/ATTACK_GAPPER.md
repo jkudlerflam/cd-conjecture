@@ -10,7 +10,7 @@ Claude Opus 5.5 (agent `adversary`) for Sal Pace, 2026-12-11. AI-produced, not h
 |---|---|
 | Finite conditions PHASE, LOCAL, C (d=7 r_p=7, d=8 r_p=8; also d=7 r_p=8,9, d=8 r_p=9, d=3 r_p=5, d=4 r_p=6, d=5,6 r_p=10) and the failures at smaller r_p | **survives** (reproduced exactly by independent enumeration, incl. C = 4, 4, 6) |
 | Theorem G proof, steps (a)-(e) | **survives with (wording) corrections** (no gap in the logic found; two imprecise sentences, see below) |
-| Theorem G part 1: invariant legal sector = l copies of the parent ring, zero penalty <=> legal | **survives** (literal, 10 bond families, d=7 L=12,18, d=8 L=14, d=3,4 many L: leakage 0, spectrum error <= 3e-13) |
+| Theorem G part 1: invariant legal sector = l copies of the parent ring, zero penalty <=> legal | **survives** (literal, 10 bond families, d=7 L=12,18, d=8 L=14, d=3,4 many L: leakage 0, spectrum error <= 7e-13) |
 | Theorem G part 2/3: every non-legal state >= E0 + (Lam - 4 Delta) | **survives** (no counterexample on any ring/bond tried; proof's inequality holds on every ring, even below L0) |
 | Range 9 / 10 "optimal ... with or without gap" | **survives with correction**: optimal only among codeword compilers that work for a positive-measure (generic) set of bonds; false for specific bonds |
 | README numerical remark "Lam ~ 1-2 Delta is needed and sufficient on these rings" | **survives with correction**: for l not dividing L the bond h = |v><v| (one excited level) needs Lam >= 2 Delta exactly at d=7 L=16,17 (margin = kappa - 2 to 1e-12), so "1-2 Delta" is the edge, not typical; irrelevant for the theorem |
@@ -98,17 +98,50 @@ scale invariant; no separate run needed (I agree with the README here).
 Entries: (lowest illegal energy - ref)/Delta, ref = E0_par(N) if l | L, else E_open(floor(L/l)); the proof predicts
 >= kappa - 4. Logs: `logs/gapper_lit_d{3,4,7,8}.jsonl`.
 
-RESULTS_TABLE_PLACEHOLDER
+Worst bond per ring (bond in parentheses); last-but-two column = worst margin at kappa = 4, where the proof guarantees >= 0. Full per-bond table: `logs/gapper_table.md` (`python3 gapper_table.py`).
+
+| design (range) | L | l divides L | #bonds | worst margin/Delta at kappa=0.5 | 1 | 2 | 4 | 5 | worst - (kappa-4) at kappa=4 | max legal spec err | leakage |
+|---|---:|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| d3 (6) | 8 | yes | 10 | 0.830 (diagrand) | 1.830 (diagrand) | 3.830 (diagrand) | 7.830 (diagrand) | 9.830 (diagrand) | 7.830 | 3e-14 | 0.0 |
+| d3 (6) | 9 | no | 10 | -0.500 (antiproj) | -0.000 (antiproj) | 1.000 (antiproj) | 3.000 (antiproj) | 4.000 (antiproj) | 3.000 | 0e+00 | - |
+| d3 (6) | 10 | no | 10 | -1.000 (antiproj) | -0.000 (antiproj) | 2.000 (antiproj) | 6.000 (antiproj) | 8.000 (antiproj) | 6.000 | 0e+00 | - |
+| d3 (6) | 11 | no | 10 | -1.500 (antiproj) | -1.000 (antiproj) | -0.000 (antiproj) | 2.000 (antiproj) | 3.000 (antiproj) | 2.000 | 0e+00 | - |
+| d3 (6) | 12 | yes | 10 | -0.593 (diagrand) | 1.147 (diagrand) | 3.147 (diagrand) | 7.147 (diagrand) | 9.147 (diagrand) | 7.147 | 6e-14 | 0.0 |
+| d3 (6) | 13 | no | 10 | -0.500 (antiproj) | -0.000 (antiproj) | 1.000 (antiproj) | 3.000 (antiproj) | 4.000 (antiproj) | 3.000 | 0e+00 | - |
+| d3 (6) | 14 | no | 10 | -1.000 (antiproj) | -0.000 (antiproj) | 2.000 (antiproj) | 6.000 (antiproj) | 8.000 (antiproj) | 6.000 | 0e+00 | - |
+| d3 (6) | 15 | no | 10 | -1.500 (antiproj) | -1.000 (antiproj) | -0.000 (antiproj) | 2.000 (antiproj) | 3.000 (antiproj) | 2.000 | 0e+00 | - |
+| d3 (6) | 16 | yes | 10 | -0.178 (diagrand) | 1.562 (diagrand) | 3.562 (diagrand) | 7.562 (diagrand) | 9.562 (diagrand) | 7.562 | 1e-13 | 0.0 |
+| d4 (7) | 10 | yes | 10 | 0.565 (antiproj) | 2.000 (antiproj) | 4.000 (antiproj) | 8.000 (antiproj) | 10.000 (antiproj) | 8.000 | 5e-14 | 0.0 |
+| d4 (7) | 11 | no | 10 | -0.980 (antiproj) | -0.000 (antiproj) | 1.000 (antiproj) | 3.000 (antiproj) | 4.000 (antiproj) | 3.000 | 0e+00 | - |
+| d4 (7) | 12 | no | 10 | -1.000 (antiproj) | 0.000 (antiproj) | 1.000 (antiproj) | 3.000 (antiproj) | 4.000 (antiproj) | 3.000 | 0e+00 | - |
+| d4 (7) | 13 | no | 10 | -1.500 (antiproj) | -1.000 (antiproj) | -0.000 (antiproj) | 2.000 (antiproj) | 3.000 (antiproj) | 2.000 | 0e+00 | - |
+| d4 (7) | 14 | no | 10 | -1.500 (antiproj) | -1.000 (antiproj) | 0.000 (antiproj) | 2.000 (antiproj) | 3.000 (antiproj) | 2.000 | 0e+00 | - |
+| d4 (7) | 15 | yes | 10 | 0.522 (antiproj) | 1.740 (diagrand) | 3.740 (diagrand) | 7.740 (diagrand) | 9.740 (diagrand) | 7.740 | 1e-13 | 0.0 |
+| d7 (9) | 13 | no | 7 | -0.500 (antiproj) | -0.000 (antiproj) | 1.000 (antiproj) | 3.000 (antiproj) | 4.000 (antiproj) | 3.000 | 0e+00 | - |
+| d7 (9) | 14 | no | 7 | -1.000 (antiproj) | 0.000 (antiproj) | 1.143 (antiproj) | 3.000 (antiproj) | 4.000 (antiproj) | 3.000 | 0e+00 | - |
+| d7 (9) | 15 | no | 7 | -1.000 (antiproj) | 0.000 (antiproj) | 2.000 (antiproj) | 6.000 (antiproj) | 8.000 (antiproj) | 6.000 | 0e+00 | - |
+| d7 (9) | 16 | no | 7 | -1.500 (antiproj) | -1.000 (antiproj) | 0.000 (antiproj) | 2.000 (antiproj) | 3.000 (antiproj) | 2.000 | 0e+00 | - |
+| d7 (9) | 17 | no | 7 | -1.500 (antiproj) | -1.000 (antiproj) | 0.000 (antiproj) | 2.000 (antiproj) | 3.000 (antiproj) | 2.000 | 0e+00 | - |
+| d7 (9) | 18 | yes | 7 | 0.500 (antiproj) | 2.000 (mswap) | 4.000 (antiproj) | 8.000 (mswap) | 10.000 (antiproj) | 8.000 | 7e-13 | 0.0 |
+| d8 (10) | 14 | yes | 7 | 0.500 (antiproj) | 2.000 (mswap) | 4.000 (mswap) | 8.000 (antiproj) | 10.000 (mswap) | 8.000 | 3e-13 | 0.0 |
+| d8 (10) | 15 | no | 7 | -0.995 (antiproj) | 0.000 (antiproj) | 1.089 (mswap) | 3.000 (antiproj) | 4.000 (antiproj) | 3.000 | 0e+00 | - |
+| d8 (10) | 16 | no | 7 | -1.000 (antiproj) | 0.000 (antiproj) | 1.000 (antiproj) | 3.000 (antiproj) | 4.000 (antiproj) | 3.000 | 0e+00 | - |
+| d8 (10) | 17 | no | 3 | -1.000 (antiproj) | -0.000 (antiproj) | 1.000 (antiproj) | 3.000 (antiproj) | 4.000 (antiproj) | 3.000 | 0e+00 | - |
 
 In **every** run: H Hermitian (error 0), zero leakage legal -> illegal, zero penalty <=> legal, legal spectrum = l
-copies of the parent ring (max error <= 3e-13), and margin >= kappa - 4 at all kappa (`proof_ok`). No ring, no bond
+copies of the parent ring (max error 7e-13, d=7 L=18 rand), and margin >= kappa - 4 at all kappa (`proof_ok`). No ring, no bond
 with Lam = 4 Delta + K and margin < K.
+
+Agreement with gapper's own table (same seed-1 random bond): d=7 L=12 kappa=1: 2.415 vs 2.42; d=7 L=13: 0.453 vs 0.45;
+d=8 L=14: 2.271 vs 2.27. New beyond gapper: d=7 L=14..18 (L=18 = N=3, l | L) and d=8 L=15..17, 10 bond families.
 
 **Minimal Lam.** By concavity of the lowest illegal eigenvalue in Lam with slope <P> >= 1, margin(Lam) - Lam is
 non-decreasing, so one point with margin >= 0 at Lam0 gives margin >= Lam - Lam0 for all Lam >= Lam0. Observed
 thresholds (margin crosses 0):
 * l | L (the physical case): kappa* < 1 for every bond tried (largest: d=3 L=12 `diagrand` kappa* ~ 0.7,
-  d=4 L=10 `antiproj` ~ 0.3); margins ~ 2 kappa (two bad windows are forced).
+  d=4 L=10 `antiproj` ~ 0.3; d=7 L=18 and d=8 L=14 `antiproj`: margin = 3 kappa - 1 for kappa <= 1/2, so
+  kappa* = 1/3, equal to the relaxed threshold below for d=7); for kappa >= 1 margins ~ 2 kappa (two bad windows
+  are forced on a ring with l | L).
 * l not dividing L (reference E_open(floor(L/l)), no legal state): kappa* up to **exactly 2** (`antiproj`, d=7 L=16, 17;
   d=3 L=11, 15; d=4 L=13, 14; margin = kappa - 2 to 1e-12). Random bonds: kappa* ~ 1.3.
 
@@ -142,5 +175,6 @@ generic any-encoding bound (Thm 2) is 6 / 7.
 
 * `python3 gapper_finite.py d7 7` (~1 min), `d8 8` (~3 min); others seconds to minutes.
 * `./gapper_suite.sh d7 7 "13 14 15 16 17 18" "rand antiproj mswap allneg projmax ferro0 swap" logs/gapper_lit_d7.jsonl`
-  (L <= 17: seconds to 3 min per run; L = 18: ~3 GB peak).
+  (L <= 17: seconds to 3 min per run; L = 18 rand: 13 min, ~2 GB). Not finished: d=8 L=17 bonds
+  allneg, projmax, ferro0, swap (stopped at the end of the budget; L=17 has rand, antiproj, mswap).
 * `python3 gapper_mcm.py d7 7` (seconds).

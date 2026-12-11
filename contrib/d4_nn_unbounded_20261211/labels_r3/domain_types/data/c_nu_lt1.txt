@@ -1,0 +1,11 @@
+shift sign=+1 q=4 nu=3/4 L=8 N=6 E0=-7.242001 e=-0.905250 k=0 gap_k=1.6841 S_half=2.5201 c_chord=3.800 dim=318 t=1s
+potts sign=-1 q=4 nu=1/2 L=8 N=4 E0=-7.349716 e=-0.918715 k=0 gap_k=0.2692 S_half=2.2146 c_chord=3.192 dim=717 t=1s
+potts sign=-1 q=4 nu=1/2 L=10 N=5 E0=-9.007466 e=-0.900747 k=0 gap_k=0.0000 S_half=2.0494 c_chord=2.416 c_half(8->10)=-2.220 dim=6126 t=4s
+potts sign=-1 q=4 nu=1/2 L=12 N=6 E0=-10.858631 e=-0.904886 k=0 gap_k=0.1671 S_half=2.5611 c_chord=2.973 c_half(10->12)=8.420 dim=56188 t=112s
+potts sign=-1 q=3 nu=1/2 L=8 N=4 E0=-6.168015 e=-0.771002 k=0 gap_k=0.2576 S_half=1.7871 c_chord=2.422 dim=144 t=0s
+potts sign=-1 q=3 nu=1/2 L=12 N=6 E0=-9.103615 e=-0.758635 k=0 gap_k=0.1702 S_half=2.0584 c_chord=2.285 c_half(8->12)=2.007 dim=4946 t=2s
+potts sign=-1 q=5 nu=1/2 L=8 N=4 E0=-8.823715 e=-1.102964 k=0 gap_k=0.2593 S_half=2.5995 c_chord=4.167 dim=2254 t=1s
+shift sign=-1 q=4 nu=3/4 L=8 N=6 E0=-7.242001 e=-0.905250 k=0 gap_k=1.6841 S_half=2.5201 c_chord=3.800 dim=318 t=1s
+shift sign=-1 q=4 nu=1 L=6 N=6 E0=-5.089629 e=-0.848272 k=0 gap_k=2.8323 S_half=1.6677 c_chord=2.581 dim=16 t=0s
+shift sign=-1 q=4 nu=1 L=9 N=9 E0=-7.413751 e=-0.823750 k=0 gap_k=1.9418 S_half=1.9215 c_chord=2.329 c_half(6->9)=1.878 dim=188 t=0s
+shift sign=-1 q=4 nu=1 L=12 N=12 E0=-9.784899 e=-0.815408 k=0 gap_k=1.4756 S_half=2.1229 c_chord=2.237 c_half(9->12)=2.100 dim=2896 t=2s

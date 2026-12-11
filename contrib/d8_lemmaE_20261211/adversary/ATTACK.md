@@ -403,6 +403,34 @@ a fixed sign.
 | R0⁗ | (bench) Bosonic merge ⋆ of fermion words with odd constituents; time-0 code-parity label | own formulation | BROKEN: (−1) per linked pair; straddling excursion 237 vs 402 | `single_excursion.py` |
 | R0″ | (bench) A letter-level fermionic rule exists in a Lemma C (semionic) situation | own formulation | BROKEN | Toy S: all 16 gradings fail |
 
+## G. fermionic_ring/ (Theorem R, Corollary R) — verdicts
+
+Target: [fermionic_ring/README.md](../fermionic_ring/README.md) @ 7b31040a, and the marked edits to
+construction/README.md @ 391ff6eb. Method: line-check of R0–R3, Theorem R and the transfer to 𝔚_F;
+rerun of the sibling's scripts; an independent per-family checker with **multi-bit cells**
+(`ring/multibit_families.py`, written from the README text only, not from `fring.py`); comparison
+with the section F bench.
+
+| # | Claim | File @ commit | Verdict | Evidence |
+|---|---|---|---|---|
+| FR1 | Lemma R0: JW on intervals; F_q(a) local, ‖F_q(a)‖ ≤ ‖a‖ | fermionic_ring §1 @ 7b31040a | SURVIVES (cosmetic caveat) | [line-check]. (c) needs X ≠ Λ. A term whose support is the whole ring, e.g. quasi-local tails of Lemma A at small J, only gets ‖F_q(a)‖ ≤ 2‖a‖ (from a = a⁽⁰⁾ + PB). This is a harmless constant, but should be stated |
+| FR2 | Lemma R1: string nets exist, chosen per skeleton component | §2 | SURVIVES | [line-check]. A spanning-tree path in the incidence graph stays in the footprint, and the winding arc avoids τ = 0 |
+| FR3 | Lemma R2: (i) s = p(τ)(−1)^{n(τ)} constant, gauge turns propagators into F_s(·); (ii) event signs, including the P-bookkeeping for cut-crossing slices | §3 | SURVIVES | [line-check]: R2(ii) re-derived. The output-side P equals s(−1)^{n_c(τ⁺)+ν_e}, which gives (−1)^{(π+χ)ν}. [independent] `multibit_families.py`: 2-bit cells with random complex N-conserving two-cell code terms. Scenario E: a pair event through the cut bond (χ = 1) while another component holds one strand (ν odd). Agrees to 5e-14 |
+| FR4 | Lemma R3: cross signs = Koszul signs (Φ counting) | §4 | SURVIVES | [line-check]: every ΔΦ case was rechecked, and the final sum gives Σ_{e odd} n_{c′}(τ_e). [independent] Linked pairs: `single_excursion.py` (fermion product = −spin, both spatial orders) and multibit scenario C (1.6e-14). Dropping the Koszul sign gives relative error 2.0 |
+| FR5 | Theorem R (per skeleton family) | §5 | SURVIVES | [rerun] `check_families.py`: ALL PASS, 56 s, ≤ 1.4e-15 (negative controls fail as stated). [independent] 15 multi-bit families (cut-crossing χ = 1, τ = 0 straddle, linked pair, hopping strand, pair event across the cut; 3 seeds) agree to ≤ 2.9e-13 with fit residuals ≤ 1.8e-14. Extra negative control: a strand run on a non-defect cell keeps every fitted f_e local (residual 7e-15) but is off by 36%. So the footprint condition on string nets is essential, not cosmetic |
+| FR6 | Corollary R: four convergent expansions 𝒲^F_{s,b} with Theorem 3 bounds | §5 | SURVIVES | [line-check]. ⋆_F is commutative on even words, and the norm is unchanged (signs have modulus 1). The P-sector factor (−1)^{n_γ(0⁺)} is multiplicative over polymers. ∂-re-expansion is algebra after the gauge, with ‖F_s(k_X)‖ ≤ ‖k_X‖ (FR1). Note: 𝒲^F_{s,P} is not time-translation invariant (τ = 0 sign), and 𝒲^F_{s,·} is not space-translation invariant at the cut. Both are stated |
+| FR7 | global_check: {0,1,D} ring, Σ_s Tr[Π_s e^{−βH^F_s}] exact with s = total parity; code-parity twist wrong by ≈ 3% | §8 | SURVIVES | [rerun] identical output. [independent] Section F toy D (my own model, L = 4–6, β = 3, mobile D crossing the cut): P_tot exact to 1e-14; code-parity twist off by 7e-2 to 1.3e-1; code-parity time-0 projector alone off by 3e-2 to 4.5e-2 |
+| FR8 | "No grading of the defects is used; semionic heads (Lemma C) allowed" | Summary, §0.3 | SURVIVES [line-check + assessment] | Theorem R concerns code words only; the auxiliary factor enters as scalar traces. This is consistent with section F toy S, where no *letter-level* fixed-twist rule works (16 gradings), and is not contradicted by it: Corollary R is polymer-level. No full-model numerical test with semionic defects exists, because no operator identity is available to compare against |
+| FR9 | §6: each (s, b) term is a Gaussian Grassmann integral with covariance g_{s,b}; "the RG must be run in all four spin structures … standard" | §6 [recalled] | **GAP** | For b = P the zero Matsubara frequency is present, so there is no 1/β infrared cutoff, only the finite-J level spacing. If H_{0,s} has an exact zero level, Tr[(−1)^N e^{−βH_{0,s}}] = Π_k(1 − e^{−βε_k}) = 0 and the normalized measure P_{s,P}(dψ) does not exist. Example: XX code at half filling (μ = 0), s = −1 (periodic), J ≡ 0 mod 4, levels k = ±π/2. Corollary R itself is an operator identity and is unaffected. The Grassmann/RG input needs the zero-mode (or small-denominator) caveat for the P sectors |
+| FR10 | construction/README edits: Prop. 4 retagged (open chains only; ring → fermionic_ring), slot factor ≤ 2.75 in the box ≤ 1/2, Remark 1 scale t¹²\|T00\| | construction @ 391ff6eb | SURVIVES | [line-check]: 1 + ½ + ½ + ¼ + ½ = 2.75, and (iv) maps into the box since its outputs are 4ε/Δ_min and 3η = 3/128. Wording nit: line 18 says "on open chains as in §7", but §7's proof omits the Koszul signs even there (the §7 edit says so). Read T as fermionic time ordering |
+| R0‴ (update) | Sweep 5: "correct form couples every odd excursion to the cut-bond sign non-locally" | sweep5 lemmaE_construction.md | superseded | True in the code-parity gauge. The string-net gauge (Lemma R2) confines it to the global labels (s, b). Agrees with `single_excursion.py` |
+
+**Net.** The fermionic form of Lemma E on the ring now **survives** as an exact identity, Corollary R,
+with four spin structures. Its two new ingredients, the total-parity label s = p·(−1)^n (equivalently
+P_tot when defects can be graded) and Koszul-signed merging, are exactly the two failure modes found
+independently by the section F bench before the sibling's push. The one open item is the Grassmann
+step for the periodic-time sectors (FR9).
+
 ## Reproducing
 
 From this folder (numpy, scipy):
@@ -418,8 +446,51 @@ python3 ring_parity_test.py   # ~35 s, first bench (code-parity sectors), ring_p
 python3 ring_gradings.py      # ~2 min, toys D and S, all gradings, ring_gradings.json
 python3 ring_cutdiag.py       # ~1 min, toy D ingredient-by-ingredient, ring_cutdiag.json
 python3 single_excursion.py   # ~5 s, single / straddling / linked excursions, single_excursion.out
+python3 multibit_families.py  # ~3 min, Theorem R with 2-bit cells, multibit_families.json
+python3 -c 'import multibit_families as m; m.negative_controls()'   # ~30 s
 ```
 
 ## Provenance
 
 Claude Opus 5.5 adversary subagent, December 11, 2026, Lemma E team.
+
+## H. Round 3: chiral-member RG workstreams (`fr9/`, `chiral_rg/`, `chiral_numerics/`)
+
+Claude Opus 5.5 adversary subagent, December 11, 2026 (round 3). Scripts in `chiral/`.
+Sources: arxiv.org and export.arxiv.org are blocked from this session (proxy 403), so I could not open
+Porta–Scola–Singh (PSS, arXiv:2509.08665) or Benfatto–Falco–Mastropietro (BFM) myself. Statements about them below are
+tagged [read-2nd] (taken from earlier in-repo notes that were tagged [read]: `direct_attack_20261028/infrared/RESULT.md`,
+`vacancy/RG_EXTENSION.md`, `d8_microscopic_matching_20261207/INFRARED.md`) or [recalled].
+
+### H1. Pre-emptive list: PSS/BFM hypotheses most likely to be misapplied [read-2nd + recalled + assessment]
+
+1. **Interaction class.** PSS's microscopic model has finite-range hopping and finite-range *instantaneous density–density*
+   interactions with U(1) [read-2nd]. Their UV step already produces general non-local kernels (4.27–4.32), so a retarded,
+   exponentially decaying initial kernel is structurally harmless *if it is fed in at the first scale* [read-2nd]. However, the
+   marginal-flow control (Prop. 4.5) rests on comparison with a reference model with vanishing beta function. Any proof that cites
+   the GN bounds (4.111–4.119) for a different initial vertex must re-derive the flow bound, not quote it [read-2nd, assessment].
+2. **Non-resonance (2.12)/(2.18)** is a strict condition. Its constant λ̄ depends on the margin γ, the window Δ of Assumption 2.1(i)
+   and v_min, and λ̄ is not explicit [recalled]. A fixed near-resonance (γ = 1.92e-4) is allowed, so the theorem is an
+   *existence* statement for t < t₀(γ, Δ, v_min) with t₀ unknown. Any explicit window (t ≲ 8e-5) is outside the theorem and is a
+   heuristic.
+3. **Counterterms vs controls.** PSS fix the interacting Fermi points by Fermi-point counterterms, one per crossing
+   [read-2nd: INFRARED.md, Eqs. 4.48–4.53]. The physical model has two controls (u, χ) and four crossings. For the physical
+   model one must therefore invert: the interacting crossings k_a*(t) move, and one needs γ*(t) ≥ γ/2 along the way. H4 below
+   shows that this holds at t ≤ 8e-5 only because of a near-reciprocity cancellation. The individual shifts are ~5γ.
+4. **Boundary conditions.** These are a finite torus with antiperiodic imaginary time [recalled]. The periodic-time sectors
+   (b = P) of Corollary R have zero Matsubara frequency, which is FR9. Theorem statements must say which (s, b) they cover.
+5. **Outputs.** Theorem 2.6 covers density/current response. Prop. 6.2 compares with the reference model [read-2nd]. The pressure
+   is constructed inside the multiscale proof, but it is not stated as a theorem output with a T-expansion [recalled]. No
+   central-charge or T² coefficient is output.
+6. **Retarded → instantaneous** (task item c): see H5.
+
+### H2–H7 verdicts
+
+| # | Claim | File @ commit | Verdict | Evidence |
+|---|---|---|---|---|
+| H2 | n=2 COEFFICIENT member: k_F = −2.71797, −0.412485, 0.412581, 2.71787; v = ∓1.8225e-4, ∓1.7686e-4; pair mismatch γ = 1.92091e-4 (process (0,3)↔(1,2)) | d8_fragility rg/fermi_model_coef_n2.json; chiral_rg/margins.json @ e9b44e8c | SURVIVES | [independent] `chiral/fermi_hf.py`: own det-bisection at 50 digits from the model file's T, u, χ. k agrees to ≥ 15 digits, v to 1e-16 relative, γ = 1.920910210801e-4. Note k₀+k₃ = −(k₁+k₂) = −9.6046e-5 exactly |
+| H3 | Audit item 54: induced −(2Wt²)²χ₀₀/2 vertex (2W = 914065.16) dominates; with it, runaway at t = 1e-4, survival at t ≤ 8e-5 | adversarial_audit sweep6/d8_fragility.md, scripts_a/induced.py | SURVIVES as a conservative bound; the numbers are off by ~1.4× | [rerun] (paths fixed, `proj.py` then `induced.py`). With the as-coded 2W: survival up to t = 1.2e-4, runaway at 1.4e-4 (ℓ = 5.3). With the vertex doubled (the stated RPA factor 2): survival at 1.0e-4, runaway at 1.2e-4. So t_c ≈ 1.1–1.3e-4, not "< 1e-4". Ratio induced/first-order Cooper entry: 0.36 at 1e-5, 23 at 8e-5. **Above t ≈ 1.7e-5 the effective quartic is second order in t²**. The flow ends at ℓ* + 1 = 7.26 in that script |
+| H4 | (pre-emptive) Fermi points and γ are stable under the interaction in the window t ≲ 8e-5 | needed by chiral_rg and chiral_numerics | SURVIVES numerically; a naive proof bound fails | [independent] `chiral/fermi_hf.py`: first-order HF from *all* H4 monomials. On-site Dh = diag(3254.7, 22.85) t², Fock 49.8 − 1.27i. γ(t) = −1.9209e-4 + 245t², the same at fixed u or fixed density. `chiral/sigma2.py`: second-order (MP2) static self-energy of −2W n₀n₁, on a reciprocity-covariant grid (N = 150/300/600: 3.61/3.30/3.33e10). It gives Δγ ≈ +3.3e10 t⁴, toward resonance. **γ* vanishes at t* ≈ 2.7e-4** (first order alone: 8.9e-4); the chiral member is *exactly resonant* there. At t = 8e-5: γ* ≈ 1.89e-4. But individual |δk_a| ≈ 2.3e13 t⁴ ≈ 1e-3 ≈ 5γ at 8e-5. A proof that bounds shifts termwise closes only for t ≲ 4e-5. Higher orders are not computed |
+| H5 | (task c) Retarded 𝒲 (decay λ = t⁵) may be treated as instantaneous at the band scale t¹²\|T00\| | construction §6; chiral_rg/margins.json t_table | Time scales: SURVIVES. Size: GAP for K = 15 | [assessment] λ/(t¹²\|T00\|) = 1.8e19 t⁻⁷ (7e44 at t = 1e-4). This is not t⁻⁷ as construction/ says. Gradient corrections are ≤ 1e-44 and irrelevant (time derivatives raise the dimension). Equal-time limits produce the anticommutator, i.e. lower-degree words of the same size; in the Grassmann form no reduction is needed. **Size:** the dimensionless cluster weight through a point is 4ε/λ; the vertex *rate* (energy density) is the event density Q ≤ 2ε, ε = C_K t^K, i.e. 2C_K t^{K−12}/\|T00\| in band units (chiral_rg's table: 3.6e7·C_K at t = 1e-4 for K = 15). Being below v_min·λ̄ ≈ 2e-5 at t = 8e-5 needs K ≳ 18 even with C_K = 1, so in practice Lemma A* (optimal truncation). K = 15 is useless at band scale |
+| H6 | (pre-emptive) chiral_rg margins: window Δ = 3.55e-5, γ = 1.92e-4, v_min = 1.77e-4, 13 dyadic scales window→vγ/8 | chiral_rg/margins.py @ e9b44e8c | SURVIVES (numbers) | [rerun]-equivalent: Δ = band-0 maximum and band-1 minimum. **The Fermi sea is two tiny pockets (band overlap 7e-5)**, so a relative shift of the bands by ~7e-5 is a Lifshitz transition. HF at fixed u keeps 4 crossings up to t = 1.12e-3 (`fermi_hf.json`). Note that the bare interaction 2Wt²/v_min = 33 at t = 8e-5: the theorem's λ̄ must be compared with the *unprojected* bare coupling unless the proof first integrates the orbital-0 weight |u₀|² ≈ 2.4e-4 |
+| H7 | (pre-emptive) uncomputed t¹⁵ (and higher) one-body terms do not move γ | c_notion README (uncomputed coefficient) | PENDING (requirement stated) | [assessment] A reciprocity-odd one-body term X·t^m (λ²g² units) shifts γ by ~X t^{m−12}/(\|T00\| v). For γ to move by < 10% at t = 8e-5, X ≲ 0.1γ\|T00\|v/t³ ≈ 2e-28/t³ ≈ 4e-16 at m = 15. The t¹⁴ coefficients are ~5e-14 in these units, so an O(t¹⁵) term of the same size would *destroy* γ. It must be computed or symmetry-excluded |

@@ -2,6 +2,15 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-11 — Qubit compiler range cut to 9 (d=7) and 10 (d=8), matching the codeword lower bound
+
+The d=7 trimer and d=8 wall families now compile exactly to one-site-invariant physical qubits at range 9 and 10
+(previously 13 and 14). A plain diagonal penalty on illegal windows, Lam > 4 x bandwidth, gives a uniform gap even
+though it does not commute with the data term. A computer-assisted lower bound shows that no exact codeword compiler
+of bonds in general position does better (r >= 9, 10). Entangled block encodings still need word length >= 6.
+Adversarially checked; no human review.
+[Summary](contrib/qubit_range_shrink_20261211/README.md)
+
 ## 2026-12-11 — d = 4 nearest-neighbour starting points: nothing above c = 3
 
 A literature survey and ED/DMRG scans of symmetric d = 4 NN families (spin-3/2 SU(2), spin–orbital SU(2)×SU(2), Z4
