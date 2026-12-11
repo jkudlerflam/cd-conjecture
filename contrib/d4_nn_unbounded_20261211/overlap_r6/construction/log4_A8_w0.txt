@@ -4,3 +4,24 @@ m 4 1s hits 0
 m 5 3s hits 0
 m 6 15s hits 0
 m 7 72s hits 2
+m 2 0s hits 0
+m 3 0s hits 0
+m 4 1s hits 0
+m 5 2s hits 0
+m 6 12s hits 0
+m 7 43s hits 3
+m 8 150s hits 7
+A8 2 8 hist {-3: 3883, -2: 11189, -1: 55352, 0: 45022, 1: 4548, 2: 133, 3: 27, 4: 7} hits 7 150s
+m 2 0s hits 0
+m 3 0s hits 0
+m 4 1s hits 0
+m 5 2s hits 0
+m 6 8s hits 1
+m 7 35s hits 3
+m 8 147s hits 6
+A8 4 8 hist {-3: 3918, -2: 11188, -1: 55452, 0: 45008, 1: 4569, 2: 138, 3: 25, 4: 6} hits 6 147s
+m 2 0s hits 0
+m 3 0s hits 0
+m 4 0s hits 0
+m 5 1s hits 0
+m 6 7s hits 0
