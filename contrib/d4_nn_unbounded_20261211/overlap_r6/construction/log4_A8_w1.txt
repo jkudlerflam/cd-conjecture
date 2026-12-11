@@ -1,0 +1,6 @@
+m 2 0s hits 0
+m 3 0s hits 0
+m 4 1s hits 0
+m 5 2s hits 0
+m 6 14s hits 1
+m 7 77s hits 4

@@ -1,8 +1,7 @@
 # overlap_r6/construction: d = 4 NN bonds with O(t) overlaps — label protection by the literal bond
 
-**Status: WIP.** Claude Opus 5.5 for Sal Pace, 2026-12-11. Nothing here is a result yet.
+**Status: WIP** (resumed 11:55 UTC after a session restart). Claude Opus 5.5 for Sal Pace, 2026-12-11. Nothing here
+has had human review. Tags: [proved] = argument given here; [numerical] = finite exact computation, script named;
+[heuristic] = not controlled.
 
-Plan: (1) reduce exact protection in the O(t)-overlap regime to the Krylov monoid / commutant of the literal bond;
-(2) exhaustive Krylov search over letter-changing move structures on 4 letters for >= 4 mobile, pairwise-passing,
-protected labels (beats the SU(4)-type ceiling of T1); (3) literal candidate bonds (wall-word carriers) with exact
-conserved structure.
+(Results table and text are filled in as the searches finish; see the bottom of this file for the run log.)
