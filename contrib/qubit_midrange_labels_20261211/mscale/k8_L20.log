@@ -1,0 +1,47 @@
+L 20 NCAP 6 basis 60460
+base {'o1': 0.0, 'S0_Nchange': 0.0, 'P': 11560, 'P_orbits': 585, 'o3': 0, 'K0_Nchange': 0.0, 'F4': 0, 'F5': 0, 'gap2': np.float64(2.0), 'gap4': np.float64(2.666667), 'B0-1': 0.0} 7.0
+heavy {'o1': 0.0, 'S0_Nchange': 0.0, 'P': 11560, 'P_orbits': 585, 'o3': 0, 'K0_Nchange': 0.0, 'F4': 0, 'F5': 0, 'gap2': np.float64(2.0), 'gap4': np.float64(2.666667), 'B0-1': 0.0} 13.9
+swap {'o1': 0.0, 'S0_Nchange': 0.0, 'P': 11560, 'P_orbits': 585, 'o3': 0, 'K0_Nchange': 0.0, 'F4': 0, 'F5': 0, 'gap2': np.float64(2.0), 'gap4': np.float64(2.666667), 'B0-1': 0.0} 20.9
+diag {'o1': 0.0, 'S0_Nchange': 0.0, 'P': 11560, 'P_orbits': 585, 'o3': 0, 'K0_Nchange': 0.0, 'F4': 0, 'F5': 0, 'gap2': np.float64(2.0), 'gap4': np.float64(2.666667), 'B0-1': 0.0} 27.8
+all {'o1': 0.0, 'S0_Nchange': 0.0, 'P': 11560, 'P_orbits': 585, 'o3': 0, 'K0_Nchange': 0.0, 'F4': 0, 'F5': 0, 'gap2': np.float64(2.0), 'gap4': np.float64(2.666667), 'B0-1': 0.0} 35.0
+=== order 6
+  [heavy]
+     diag n 240 max 0.5 ex ((0, 5, 10), (0, 5, 10), 11)
+     a_Na_conserving_offdiag n 120 max 0.25 ex ((0, 5, 9), (4, 9, 17), 13)
+     IRR8: {'Na-conserving_N2->2': (40, 0.25, ((0, 7), (3, 8))), 'Na-conserving_N3->3': (200, 0.25, ((0, 5, 9), (4, 9, 17)))}
+  [swap]
+     diag n 140 max 0.75 ex ((0, 6, 12), (0, 6, 12), 13)
+     a_Na_conserving_offdiag n 120 max 0.1875 ex ((0, 6, 12), (0, 8, 14), 15)
+     c_Na_changing_multibody n 20 max 0.125 ex ((0, 4, 10), (5, 9, 19), 12)
+     IRR8: {'Na-conserving_N2->2': (40, 0.1875, ((0, 6), (2, 8))), 'Na-conserving_N3->3': (200, 0.1875, ((0, 6, 12), (0, 8, 14))), 'Na-changing-2move_N3->3': (40, 0.125, ((0, 4, 10), (5, 9, 19)))}
+  [diag]
+     diag n 320 max 13.3333 ex ((0, 6, 12), (0, 6, 12), 13)
+     IRR8: {}
+  [all]
+     diag n 320 max 14.0833 ex ((0, 6, 12), (0, 6, 12), 13)
+     a_Na_conserving_offdiag n 240 max 0.25 ex ((0, 5, 12), (0, 8, 13), 14)
+     c_Na_changing_multibody n 20 max 0.125 ex ((0, 4, 10), (5, 9, 19), 12)
+     IRR8: {'Na-conserving_N2->2': (80, 0.25, ((0, 7), (3, 8))), 'Na-conserving_N3->3': (400, 0.25, ((0, 5, 12), (0, 8, 13))), 'Na-changing-2move_N3->3': (40, 0.125, ((0, 4, 10), (5, 9, 19)))}
+  [cross]
+    cross max 3.552713678800501e-15
+     IRR8: {}
+=== order 7
+  [heavy]
+     d_Nchanging n 760 max 0.5 ex ((0,), (6, 19), 8)
+     IRR8: {'N-changing_N2->3': (180, 0.3333, ((0, 6), (0, 5, 10))), 'N-changing_N3->2': (180, 0.3333, ((0, 5, 10), (0, 6)))}
+  [swap]
+     d_Nchanging n 520 max 1.1875 ex ((0, 9), (0, 5, 11), 12)
+     IRR8: {'N-changing_N2->3': (280, 0.3333, ((0, 9), (0, 4, 10))), 'N-changing_N3->2': (280, 0.3333, ((0, 4, 10), (0, 9)))}
+  [diag]
+     IRR8: {}
+  [all]
+     d_Nchanging n 1360 max 1.1875 ex ((0, 9), (0, 5, 11), 12)
+     IRR8: {'N-changing_N2->3': (540, 0.3333, ((0, 6), (0, 5, 10))), 'N-changing_N3->2': (540, 0.3333, ((0, 4, 10), (0, 9)))}
+  [cross]
+    cross max 0.06249999999999999
+     IRR8: {'N-changing_N2->3': (80, 0.0625, ((0, 6), (1, 5, 10))), 'N-changing_N3->2': (80, 0.0625, ((0, 4, 9), (1, 7)))}
+time 35.21398115158081
+
+real	0m35.423s
+user	0m48.616s
+sys	0m2.391s
