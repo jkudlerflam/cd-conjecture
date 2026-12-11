@@ -147,6 +147,24 @@ profile, chord fit. `selftest6.py`: XX ring L = 12/14 chord 1.034/1.028; SU(4) s
   and every component carries one invariant value). Their "c ≤ 3" / "c = 1 + frozen labels" is a qualitative
   expectation, not computed; the tw = 0 frozen-order phase has extensive degeneracy lifted only at O(t) via the
   label-dependent diagonal environment, so "c = 1" is exactly the T1/O1 cannot-pass outcome. No objection as a control.
+* **manybody README (WIP, 12:45 UTC) — review.**
+  - §1b table (ring ED, N = 6): **stands** — own ring code (`rods_ring_check.py`, species-major fermions, independent
+    of `rods.py`) reproduces gap and dEc1 to 4 digits for (s,U) = (1,4), (2,4), (2,1) (`rods_ring_check.log`).
+  - §0.1 "gapless mixed label liquid in every regime tested": **not established as worded** — one size per point
+    (they say so in §1b), and chord readings 2.22–2.51 at a true c = 2 calibrate only to ±25 %. Required wording:
+    "consistent with the SU(2) t-J liquid at the same size; gaplessness inferred from the SU(n) strong-coupling map,
+    not from size scaling". At L·gap = 0.07 (s = 2, U = 16) the finite-size label gap is far below any O(t) scale:
+    any label-dependent perturbation ≳ J decides the phase (PR2/PR8), so "robust to velocity ratio" holds only for the
+    exactly SU(n) model.
+  - §2 free-fermion asymptote Δε_c → 2.25(πρ)² t/n²: **stands** (checked: Σ_j √(j/(n−1)) ≈ 2n/3; ρ = 0.1, n = 64
+    gives 5.42·10⁻⁵ vs their exact 5.47·10⁻⁵). "Δε_c ≤ 22 t/n² in every regime" is **heuristic** (no proof that
+    interactions cannot raise the tolerance above the free value; plausible since stronger repulsion only lowers the
+    label scale) — tag it so.
+  - §2a word self-energy spread (diagonal part vanishes for all s iff e_00 = e_01 = e_10 = e_11): **stands** (words
+    0^k1^{s−k}, 1^k0^{s−k} force e_01 = e_10 = e_00 = e_11; boundary terms with delimiters depend only on end letters
+    and cannot cancel the k-dependence). The "letter-blind ⇒ frozen or leaking" dichotomy is T1 (recalled from round
+    5), not re-proved here.
+  - §3 candidate scoring: **stands** (agrees with my Krylov checks); L ≤ 8 only.
 * **`manybody/heis_pr8.py` (data/heis_pr8.jsonl): SU(n) swap-ring label sector, all contents; D_c (all n species
   in the global ground state) — n = 2: 4; n = 3, N = 9: 2.18 / 1.82 (lin / one); n = 4, N = 8: 1.30 / 0.757;
   n = 5, N = 10: 0.584 / 0.557.** Verdict: **stands** (own independent code `heis_own.py`, all contents, bisection;
