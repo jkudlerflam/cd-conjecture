@@ -59,7 +59,7 @@ def low_levels(h, L, q, Q, nev=4, ks=None, d=4):
             sec = Sector(h, d, L, n, None, None, cache=cache)
         else:
             sec = SectorQ(h, d, L, n, q, Q, reps_cache=cache)
-        w = sec.lowest(nev)
+        w = sec.lowest(nev, tol=1e-8)
         out += [(float(e), n) for e in w]
     return out
 

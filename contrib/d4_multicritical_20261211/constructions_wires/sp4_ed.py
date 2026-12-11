@@ -17,12 +17,13 @@ if __name__ == '__main__':
     res = dict(phi_over_pi=float(sys.argv[1]), L={})
     for L in Ls:
         t = time.time()
-        lv = low_levels(h, L, Q2, [0, 0], nev=3)
+        ks = None if L <= 8 else [0, 1, 2, 3, L // 2 - 1, L // 2]
+        lv = low_levels(h, L, Q2, [0, 0], nev=3, ks=ks)
         lv.sort()
         E0, k0 = lv[0]
-        dk = [min(e for e, n in lv if n == (k0 + s) % L) - E0 for s in (1, -1)]
+        dk = [min(e for e, n in lv if n == (k0 + s) % L) - E0 for s in (1, -1) if any(n == (k0 + s) % L for e, n in lv)]
         v = L * min(dk) / (2 * np.pi)
-        perk = {n: sorted(e for e, m in lv if m == n) for n in range(L)}
+        perk = {n: sorted(e for e, m in lv if m == n) for n in sorted(set(m for e, m in lv))}
         res['L'][L] = dict(E0=E0, k0=k0, v=v, levels={n: [round(x - E0, 6) for x in perk[n]] for n in perk}, t=time.time() - t)
         print(L, E0, k0, v, f'{time.time()-t:.1f}s', file=sys.stderr, flush=True)
     for a in Ls:
