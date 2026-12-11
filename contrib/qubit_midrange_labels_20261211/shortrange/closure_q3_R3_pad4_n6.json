@@ -1,0 +1,36 @@
+[
+ {
+  "c": [
+   0,
+   5
+  ],
+  "cp": [
+   -1,
+   6
+  ],
+  "reachable": 159,
+  "connects": false,
+  "examples": [],
+  "levels": {
+   "1": 44,
+   "0": 115
+  }
+ },
+ {
+  "c": [
+   0,
+   7
+  ],
+  "cp": [
+   1,
+   6
+  ],
+  "reachable": 195,
+  "connects": false,
+  "examples": [],
+  "levels": {
+   "1": 54,
+   "0": 141
+  }
+ }
+]
