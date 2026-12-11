@@ -1,0 +1,4 @@
+order 6: max change 1 {'N2_Na_changing': 14, 'N2_residue_conserving_offdiag': 12} one-body {}
+order 7: max change 1 {'N3->N2': 26, 'N2->N3': 26} one-body {}
+order 8: max change 11 {'N3->N1': 91, 'N2_Na_changing': 268, 'N2_residue_conserving_offdiag': 44, 'N1->N3': 91, 'N3_diag': 13} one-body {}
+time 2.2567014694213867 order6 - PWP 0.0

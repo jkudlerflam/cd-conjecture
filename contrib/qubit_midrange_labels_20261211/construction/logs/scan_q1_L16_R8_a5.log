@@ -1,0 +1,2 @@
+seed 0 elements 1768 ct residuals {} info {'P4_dim': 173, 'order3_on_P2': 0.0, 'min_gap4': 2.666666666666666} o4/o5 change 0.0 0.0 | span>R by kind (/lam): {'Na_changing': 4.2001110981867535, 'residue_conserving': 2.6063181690332047} 37.9s
+seed 1 elements 1768 ct residuals {} info {'P4_dim': 173, 'order3_on_P2': 0.0, 'min_gap4': 2.666666666666666} o4/o5 change 0.0 0.0 | span>R by kind (/lam): {'Na_changing': 2.0523390220259463, 'residue_conserving': 1.4085941085847222, 'diagonal': 0.04014291509721739} 39.7s

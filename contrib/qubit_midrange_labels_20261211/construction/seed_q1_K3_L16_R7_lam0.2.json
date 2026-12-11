@@ -1,0 +1,187 @@
+{
+ "order3_on_P2_change_before_ct": 0.0,
+ "order3_on_P2_seed": 0.0,
+ "order4_on_P2_change_before_ct": 0.0,
+ "info_before_ct4": {
+  "order1_on_P": 0.0,
+  "order3_on_P2": 0.0,
+  "min_gap2": 2.0,
+  "min_gap4": 2.666666666666666,
+  "P2_dim": 453,
+  "P4_dim": 173,
+  "order4_on_P4": 0.0,
+  "order5_on_P4": 0.0
+ },
+ "order4_change_before_ct": 0.0,
+ "info_before_ct5": {
+  "order1_on_P": 0.0,
+  "order3_on_P2": 0.0,
+  "min_gap2": 2.0,
+  "min_gap4": 2.666666666666666,
+  "P2_dim": 453,
+  "P4_dim": 173,
+  "order4_on_P4": 0.0,
+  "order5_on_P4": 0.0
+ },
+ "order5_change_before_ct": 0.0,
+ "info_final": {
+  "order1_on_P": 0.0,
+  "order3_on_P2": 0.0,
+  "min_gap2": 2.0,
+  "min_gap4": 2.666666666666666,
+  "P2_dim": 453,
+  "P4_dim": 173,
+  "order4_on_P4": 0.0,
+  "order5_on_P4": 0.0
+ },
+ "order4_change": 0.0,
+ "order5_change": 0.0,
+ "onebody6": {
+  "0": [
+   -0.014999999999998792,
+   0.0
+  ]
+ },
+ "span_gt_R": [
+  {
+   "inp": [
+    0,
+    5
+   ],
+   "out": [
+    0,
+    7
+   ],
+   "kind": "Na_changing",
+   "amp": [
+    -0.06666666666666667,
+    0.0
+   ],
+   "spread": 0.0,
+   "count": 16
+  },
+  {
+   "inp": [
+    0,
+    5
+   ],
+   "out": [
+    1,
+    8
+   ],
+   "kind": "EXCHANGE",
+   "amp": [
+    -0.013333333333333334,
+    0.0
+   ],
+   "spread": 0.0,
+   "count": 16
+  },
+  {
+   "inp": [
+    0,
+    6
+   ],
+   "out": [
+    0,
+    8
+   ],
+   "kind": "Na_changing",
+   "amp": [
+    -0.06666666666666667,
+    0.0
+   ],
+   "spread": 0.0,
+   "count": 16
+  },
+  {
+   "inp": [
+    0,
+    7
+   ],
+   "out": [
+    0,
+    5
+   ],
+   "kind": "Na_changing",
+   "amp": [
+    -0.06666666666666687,
+    0.0
+   ],
+   "spread": 0.0,
+   "count": 16
+  },
+  {
+   "inp": [
+    0,
+    7
+   ],
+   "out": [
+    0,
+    7
+   ],
+   "kind": "diagonal",
+   "amp": [
+    0.0016666666666633745,
+    0.0
+   ],
+   "spread": 3.552713678800501e-15,
+   "count": 16
+  },
+  {
+   "inp": [
+    0,
+    8
+   ],
+   "out": [
+    0,
+    6
+   ],
+   "kind": "Na_changing",
+   "amp": [
+    -0.06666666666666687,
+    0.0
+   ],
+   "spread": 0.0,
+   "count": 16
+  },
+  {
+   "inp": [
+    0,
+    8
+   ],
+   "out": [
+    0,
+    8
+   ],
+   "kind": "diagonal",
+   "amp": [
+    0.0016666666666644847,
+    0.0
+   ],
+   "spread": 1.7763568394002505e-15,
+   "count": 8
+  },
+  {
+   "inp": [
+    1,
+    8
+   ],
+   "out": [
+    0,
+    5
+   ],
+   "kind": "EXCHANGE",
+   "amp": [
+    -0.013333333333333334,
+    0.0
+   ],
+   "spread": 0.0,
+   "count": 16
+  }
+ ],
+ "n_elements_span_le_R": 96,
+ "time_s": 31.291813135147095,
+ "seed": "q1_K3",
+ "lam": 0.2
+}

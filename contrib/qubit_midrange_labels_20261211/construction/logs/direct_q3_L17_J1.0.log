@@ -1,0 +1,4 @@
+order 6: max change 1 {'N2_Na_changing': 14, 'N2_residue_conserving_offdiag': 20, 'N3_Na_changing': 14, 'N3_residue_conserving_offdiag': 20} one-body {}
+order 7: max change 1 {'N3->N2': 204, 'N2->N3': 204, 'N4->N3': 68, 'N3->N4': 68} one-body {}
+order 8: max change 20.3 {'N3->N1': 102, 'N2_Na_changing': 690, 'N2_residue_conserving_offdiag': 58, 'N4->N2': 102, 'N3_residue_conserving_offdiag': 240, 'N3_Na_changing': 1380, 'N1->N3': 102, 'N4_residue_conserving_offdiag': 66, 'N4_Na_changing': 104, 'N3_diag': 34, 'N3_word_exchange': 12, 'N2->N4': 102} one-body {}
+time 46.60971474647522 order6 - PWP 0.0

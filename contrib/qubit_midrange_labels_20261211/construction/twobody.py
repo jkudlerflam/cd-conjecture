@@ -131,13 +131,30 @@ for Jx in (0.0, 0.5 * t, t, 2 * t, 3 * t):
     for name, rs in sectors.items():
         best = None
         for P in np.linspace(0, np.pi, 13):
-            H, tau = H_sector(rs, P, Jx, nn=1500)
-            from scipy.sparse.linalg import eigsh
-            from scipy import sparse as sp
-            e = eigsh(sp.csr_matrix(H), k=1, which='SA')[0][0]
+            H, tau = H_sector(rs, P, Jx, nn=700)
+            import scipy.linalg as sl
+            e = sl.eigvalsh(H, subset_by_index=[0, 0])[0]
             if best is None or e < best[0]:
                 best = (float(e), float(P), 0.)
         en[f'J={Jx:.4g}|{name}'] = dict(E_min=best[0], P=best[1], threshold=-4 * t, bound=best[0] < -4 * t - 1e-6)
         print('J', round(Jx, 4), name, en[f'J={Jx:.4g}|{name}'])
 out['lowest'] = en
+json.dump(out, open(f'twobody_q{q}_L{L}.json', 'w'), indent=1, default=str)
+
+# critical |J| for a mixed-residue two-particle bound state at P=0 (bisection; like-residue sector is J-independent)
+import scipy.linalg as sl
+rsmix = [5 % m, (-5) % m]
+def binding(Jx, P=0.0):
+    H, tau = H_sector(rsmix, P, Jx, nn=1500)
+    return sl.eigvalsh(H, subset_by_index=[0, 0])[0] + 2 * tau
+lo, hi = 0.0, 4 * t
+for _ in range(40):
+    mid = (lo + hi) / 2
+    if binding(mid) < -1e-7: hi = mid
+    else: lo = mid
+out['Jc_over_t_mixed_bound_state_P0'] = hi / t
+out['binding_at_J_eq_t'] = float(binding(t)); out['binding_at_J_eq_2t'] = float(binding(2 * t))
+Hs, tau = H_sector([0], 0.0, 0.0, nn=1500)
+out['same_sector_binding_P0'] = float(sl.eigvalsh(Hs, subset_by_index=[0, 0])[0] + 2 * tau)
+print('J_c/t (mixed bound state at P=0):', hi / t, ' same-residue binding', out['same_sector_binding_P0'])
 json.dump(out, open(f'twobody_q{q}_L{L}.json', 'w'), indent=1, default=str)

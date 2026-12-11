@@ -20,6 +20,17 @@ def run(q, L, seeds, R, verbose=True, fit_orders=(4, 5)):
     w0, F0, i0 = hier(build(L, Jd, {}, 6))
     extra = {k: list(v) for k, v in seeds.items()}
     rep = {}
+    if min(seeds) <= 3:
+        # P2-level order-3 counter-jet (gaps >= 3 patterns): the hierarchy needs the order-3 operator on P2 to vanish
+        o0 = staged_H(build(L, Jd, {}, 4), stop2=True)
+        o = staged_H(build(L, Jd, extra, 4), stop2=True)
+        assert (o['P2'] == o0['P2']).all(), 'P2 changed'
+        T = o['K'][1] - o0['K'][1]
+        rep['order3_on_P2_change_before_ct'] = maxabs(T)
+        if maxabs(T) > 1e-10:
+            c, res = fit_counter(L, q, o['P2'], T, R, parity=1, ok=lambda g: g >= 3)
+            rep['ct3_P2_residual'] = res
+            extra.setdefault(3, []).append(c)
     if min(seeds) <= 4:
         # P2-level order-4 counter-jet (gaps >= 3 patterns): keeps the order-4 operator on P2, hence P4, unchanged
         o0 = staged_H(build(L, Jd, {}, 4), stop2=True)

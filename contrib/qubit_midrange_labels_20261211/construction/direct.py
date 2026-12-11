@@ -33,6 +33,22 @@ if __name__ == '__main__':
         out[f'order{6+j}_change'] = dict(classes=cls, onebody=ob, max=maxabs(D),
                                          two_body={k: v for k, v in two_body(w0, D, L, m).items()})
         print(f'order {6+j}: max change {maxabs(D):.3g}', cls, 'one-body', ob, flush=True)
+    # translation-reduced list of order-7 elements out of two-particle states (N-changing by parity)
+    from analyze import occ
+    nn = np.array([bin(int(s)).count('1') for s in w0])
+    D7 = h1[1] - h0[1]; red = {}
+    for i in np.flatnonzero(nn == 2):
+        I = occ(w0[i], L)
+        for f in np.flatnonzero(np.abs(D7[:, i]) > 1e-8):
+            Fo = occ(w0[f], L); pts = sorted(set(I) | set(Fo)); best = None
+            for p in pts:
+                rel = sorted((y - p) % L for y in pts)
+                if best is None or rel[-1] < best[0]:
+                    best = (rel[-1], p)
+            p = best[1]
+            key = str((tuple(sorted((y - p) % L for y in I)), tuple(sorted((y - p) % L for y in Fo))))
+            red.setdefault(key, []).append(complex(D7[f, i]))
+    out['order7_from_N2'] = {k: [float(np.mean(v).real), float(np.mean(v).imag), len(v)] for k, v in sorted(red.items())}
     out['time_s'] = time.time() - t0
     json.dump(out, open(f'direct_q{q}_L{L}_J{J}.json', 'w'), indent=1)
     print('time', out['time_s'], 'order6 - PWP', out['order6_change_minus_PWP'])

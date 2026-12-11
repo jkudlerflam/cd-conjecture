@@ -36,17 +36,19 @@ def allowed(a, c1, c2):
         return False
     if a == 3 and 'Q' not in (c1, c2):
         return False
+    if a <= 2 and not (c1 == 'Q' and c2 == 'Q'):
+        return False
     return True
 
 
-def random_seed(q, R, a, rng, lam):
+def random_seed(q, R, a, rng, lam, anyparity=False):
     pats = [p for p in range(1 << R) if bin(p).count('1') <= NMAX]
     cls = {p: pclass(q, R, p) for p in pats}
     w = np.zeros((1 << R, 1 << R), complex)
     n = 0
     for r, c in itertools.combinations_with_replacement(pats, 2):
         dN = bin(r).count('1') - bin(c).count('1')
-        if dN % 2 != a % 2 or not allowed(a, cls[r], cls[c]):
+        if (not anyparity and dN % 2 != a % 2) or not allowed(a, cls[r], cls[c]):
             continue
         if r == c:
             w[r, r] += lam * rng.normal()
@@ -58,14 +60,18 @@ def random_seed(q, R, a, rng, lam):
 
 
 if __name__ == '__main__':
-    q, L, R, a = map(int, sys.argv[1:5]); lam = float(sys.argv[5]); nseed = int(sys.argv[6])
-    rng = np.random.default_rng(1000 * q + 100 * R + a)
+    q, L, R = map(int, sys.argv[1:4]); orders = [int(x) for x in sys.argv[4].split(',')]
+    lam = float(sys.argv[5]); nseed = int(sys.argv[6]); anyp = len(sys.argv) > 7 and sys.argv[7] == 'anyparity'
+    a = orders[0]
+    rng = np.random.default_rng(1000 * q + 100 * R + sum(orders) + (7 if anyp else 0))
     out = []
     for s in range(nseed):
         t0 = time.time()
-        w, n = random_seed(q, R, a, rng, lam)
+        seeds = {}; n = 0
+        for o in orders:
+            w, n_ = random_seed(q, R, o, rng, lam, anyp); seeds[o] = [w]; n += n_
         try:
-            rep, extra = run(q, L, {a: [w]}, R, verbose=False)
+            rep, extra = run(q, L, seeds, R, verbose=False)
         except AssertionError as e:
             out.append(dict(seed=s, error=str(e))); print('seed', s, 'error', e, flush=True); continue
         rep['n_elements'] = n; rep['time_s'] = time.time() - t0
@@ -80,4 +86,5 @@ if __name__ == '__main__':
               'info', {k: rep['info_final'][k] for k in ('P4_dim', 'order3_on_P2', 'min_gap4')},
               'o4/o5 change', rep['order4_change'], rep['order5_change'],
               '| span>R by kind (/lam):', kinds, f'{rep["time_s"]:.1f}s', flush=True)
-    json.dump(out, open(f'scan_q{q}_L{L}_R{R}_a{a}_lam{lam}.json', 'w'), indent=1, default=str)
+    tag = '-'.join(map(str, orders)) + ('_anyparity' if anyp else '')
+    json.dump(out, open(f'scan_q{q}_L{L}_R{R}_a{tag}_lam{lam}.json', 'w'), indent=1, default=str)

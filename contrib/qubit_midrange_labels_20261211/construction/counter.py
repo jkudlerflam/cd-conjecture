@@ -35,7 +35,20 @@ def unit_maps(L, words, R, pats):
     return idx, table
 
 
-def fit_counter(L, q, words, target, R, parity=None, ok=None):
+def union_span(words, L):
+    """S[f, i] = span (smallest arc) of occ(i) u occ(f)."""
+    n = len(words); S = np.zeros((n, n), int)
+    occs = [occ(s, L) for s in words]
+    for i in range(n):
+        for f in range(n):
+            pts = sorted(set(occs[i]) | set(occs[f]))
+            if not pts:
+                continue
+            S[f, i] = min(sorted((y - p) % L for y in pts)[-1] + 1 for p in pts)
+    return S
+
+
+def fit_counter(L, q, words, target, R, parity=None, ok=None, mask=None):
     """Least-squares Hermitian local operator w (2^R x 2^R, supported on P4-compatible patterns) whose ring sum,
     restricted to P4, equals -target.  parity: required parity of (N_out - N_in) (None = any).
     Returns w, residual (max abs over the fitted P4 matrix elements)."""
@@ -66,6 +79,10 @@ def fit_counter(L, q, words, target, R, parity=None, ok=None):
             cols.append(('re', r, c, M))
     A = np.array([C[3].ravel() for C in cols]).T
     b = -np.asarray(target).ravel()
+    if mask is not None:
+        keep = np.asarray(mask).ravel()
+        Afull, bfull = A, b
+        A, b = A[keep], b[keep]
     Ar = np.vstack([A.real, A.imag]); br = np.concatenate([b.real, b.imag])
     coef, *_ = np.linalg.lstsq(Ar, br, rcond=None)
     res = float(np.abs(A @ coef - b).max(initial=0))
@@ -96,14 +113,13 @@ def span_report(words, D, L, m, tol=1e-8):
     src = {}
     i0 = [i for i in range(len(words)) if nn[i] == 0]
     out = []
-    for i in range(len(words)):
-        for f in range(len(words)):
-            if nn[i] > 2 or nn[f] > 2 or abs(D[f, i]) < tol:
-                continue
+    i2 = [i for i in range(len(words)) if nn[i] <= 2]
+    for i in i2:
+        for f in i2:
             I = occ(words[i], L); F = occ(words[f], L)
             amp = D[f, i]
             if nn[i] == 2 and nn[f] == 2:
-                # subtract one-body: particles common to both stay; the moving one hops
+                # subtract the one-body part: the common particle stays, the other hops (even if D[f,i] = 0: blocking)
                 common = set(I) & set(F)
                 if len(common) == 1:
                     (a,) = set(I) - common; (b,) = set(F) - common
@@ -113,11 +129,9 @@ def span_report(words, D, L, m, tol=1e-8):
             if abs(amp) < tol:
                 continue
             pts = sorted(set(I) | set(F))
-            # span on the ring: smallest arc containing all points
             best = L
             for p in pts:
                 rel = sorted((y - p) % L for y in pts)
                 best = min(best, rel[-1] + 1)
-            NA = len(I); NB = len(F)
-            out.append(dict(inp=I, out=F, amp=complex(amp), span=best, N=(NA, NB)))
+            out.append(dict(inp=I, out=F, amp=complex(amp), span=best, N=(len(I), len(F))))
     return out, one
