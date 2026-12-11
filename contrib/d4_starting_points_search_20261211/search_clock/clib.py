@@ -17,7 +17,59 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 TOOLS = os.path.abspath(os.path.join(HERE, '../../d4_nn_unbounded_20261211/numerics/tools'))
 sys.path.insert(0, TOOLS)
 import numpy as np
-from ed import Sector, entropies  # noqa: E402
+from ed import Sector as _Sector, entropies  # noqa: E402
+import numba as nb
+
+
+@nb.njit(cache=True)
+def _matvec_csr(x, out, reps, rep_index, repof, shift, period, L, d, colptr, bout, bval, kphase, pw):
+    """Same as ed._matvec but bond entries grouped by input index ab (CSR over columns): O(nnz per column)."""
+    nr = reps.shape[0]
+    for i in range(nr):
+        out[i] = 0.0
+    for i in range(nr):
+        r = reps[i]
+        Pr = period[r]
+        xi = x[i]
+        if xi == 0:
+            continue
+        for j in range(L):
+            j2 = j + 1
+            if j2 == L:
+                j2 = 0
+            a = (r // pw[j]) % d
+            b = (r // pw[j2]) % d
+            ab = a * d + b
+            base = r - a * pw[j] - b * pw[j2]
+            for e in range(colptr[ab], colptr[ab + 1]):
+                o = bout[e]
+                a2 = o // d
+                b2 = o - a2 * d
+                s2 = base + a2 * pw[j] + b2 * pw[j2]
+                r2 = repof[s2]
+                if r2 < 0:
+                    continue
+                i2 = rep_index[r2]
+                if i2 < 0:
+                    continue
+                out[i2] += bval[e] * kphase[shift[s2]] * np.sqrt(Pr / period[s2]) * xi
+    return out
+
+
+class Sector(_Sector):
+    """ed.Sector with a column-grouped matvec (identical results; faster for dense bonds)."""
+    def __init__(self, *a, **k):
+        super().__init__(*a, **k)
+        o = np.argsort(self.bin, kind='stable')
+        self.bin, self.bout, self.bval = self.bin[o], self.bout[o], self.bval[o]
+        dd = self.d * self.d
+        self.colptr = np.searchsorted(self.bin, np.arange(dd + 1)).astype(np.int64)
+
+    def matvec(self, x):
+        x = np.ascontiguousarray(x, complex).ravel()
+        out = np.empty(self.dim, complex)
+        return _matvec_csr(x, out, self.reps, self.rep_index, self.repof, self.shift, self.period, self.L, self.d,
+                           self.colptr, self.bout, self.bval, self.kphase, self.pw)
 
 I2 = np.eye(2, dtype=complex)
 X = np.array([[0, 1], [1, 0]], complex); Y = np.array([[0, -1j], [1j, 0]]); Z = np.diag([1., -1.]).astype(complex)
@@ -148,7 +200,7 @@ def lowspec(h, L, nev=3, charges=None, Qs=None, ks=None, cache=None):
     for Q in ([None] if charges is None else Qs):
         for n in (range(L) if ks is None else ks):
             sec = Sector(h, 4, L, n % L, charges if Q is not None else None, Q, cache=cache)
-            w = sec.lowest(nev)
+            w = sec.lowest(nev, tol=1e-9)
             out += [(float(e), n % L, Q) for e in w]
     return sorted(out)
 
@@ -170,13 +222,14 @@ def ent_c(psi, L, alt=True):
     return float(p[0]), S
 
 
-def analyse(h, Ls, nev=3, charges=None, Qfun=None, ent=True, ks=None, log=False):
+def analyse(h, Ls, nev=3, charges=None, Qfun=None, ent=True, ks=None, log=False, entmax=10):
     """Ground state, velocity, Casimir c for consecutive pairs in Ls, ring-entanglement c at each L (L<=10).
     Qfun(L) -> list of U(1) sectors to scan (if charges given)."""
     res = {}
     for L in Ls:
         Qs = Qfun(L) if (charges is not None and Qfun is not None) else None
-        sp = lowspec(h, L, nev, charges if Qs else None, Qs, ks=ks)
+        kL = ks(L) if callable(ks) else ks
+        sp = lowspec(h, L, nev, charges if Qs else None, Qs, ks=kL)
         E0, n0, Q0 = sp[0]
         tol = 1e-8 * max(1, abs(E0))
         deg = sum(1 for e, n, Q in sp if e - E0 < tol)
@@ -187,7 +240,7 @@ def analyse(h, Ls, nev=3, charges=None, Qfun=None, ent=True, ks=None, log=False)
         r = dict(L=L, E0=E0, e0=E0 / L, k0=n0, Q0=Q0, deg=deg, v=v, Lgap=L * gap,
                  x=[round((e - E0) * L / (2 * np.pi * v), 3) if v > 0 else None for e, n, Q in sp[:10]],
                  xk=[(n if n <= L // 2 else n - L) for e, n, Q in sp[:10]])
-        if ent and L <= 10:
+        if ent and L <= entmax:
             psi, _ = gs_vector(h, L, n0, charges if Q0 is not None else None, Q0)
             r['c_ent'], S = ent_c(psi, L)
             r['c_ent_noalt'], _ = ent_c(psi, L, alt=False)
