@@ -1,0 +1,1579 @@
+{
+ "beta": 3.0,
+ "all_pass": true,
+ "runtime_s": 49.035775661468506,
+ "results": [
+  {
+   "seed": 1,
+   "name": "S1 auditor XX L=5",
+   "L": 5,
+   "model": {
+    "t": 1.0,
+    "V": 0.0,
+    "mu": 0.3,
+    "t2": 0.0
+   },
+   "valid": true,
+   "validate_msgs": [],
+   "spin": [
+    481.7504526345478,
+    0.0
+   ],
+   "fermion": [
+    481.75045263454757,
+    0.0
+   ],
+   "rel_err": 4.719739736616625e-16,
+   "max_fit_residual": 2.220446049250313e-16,
+   "negative_control": "False",
+   "koszul": 1,
+   "n_strings_at_0": 0
+  },
+  {
+   "seed": 1,
+   "name": "S2 excursion across tau=0",
+   "L": 5,
+   "model": {
+    "t": 1.0,
+    "V": 0.0,
+    "mu": 0.3,
+    "t2": 0.0
+   },
+   "valid": true,
+   "validate_msgs": [],
+   "spin": [
+    481.7504526345482,
+    0.0
+   ],
+   "fermion": [
+    481.7504526345479,
+    0.0
+   ],
+   "rel_err": 5.899674670770776e-16,
+   "max_fit_residual": 2.220446049250313e-16,
+   "negative_control": "False",
+   "koszul": 1,
+   "n_strings_at_0": 1
+  },
+  {
+   "seed": 1,
+   "name": "S3 cut-adjacent defects L=4",
+   "L": 4,
+   "model": {
+    "t": 1.0,
+    "V": 0.7,
+    "mu": 0.3,
+    "t2": 0.4
+   },
+   "valid": true,
+   "validate_msgs": [],
+   "spin": [
+    -37.18398260171307,
+    -32.71573318958092
+   ],
+   "fermion": [
+    -37.18398260171306,
+    -32.71573318958092
+   ],
+   "rel_err": 1.4346444536115194e-16,
+   "max_fit_residual": 0.0,
+   "negative_control": "False",
+   "koszul": -1,
+   "n_strings_at_0": 0
+  },
+  {
+   "seed": 1,
+   "name": "S3 cut-adjacent defects L=6",
+   "L": 6,
+   "model": {
+    "t": 1.0,
+    "V": 0.7,
+    "mu": 0.3,
+    "t2": 0.4
+   },
+   "valid": true,
+   "validate_msgs": [],
+   "spin": [
+    492.8385722739739,
+    11.56893263075663
+   ],
+   "fermion": [
+    492.838572273974,
+    11.5689326307566
+   ],
+   "rel_err": 2.3861113047659386e-16,
+   "max_fit_residual": 4.225369266804417e-17,
+   "negative_control": "False",
+   "koszul": -1,
+   "n_strings_at_0": 0
+  },
+  {
+   "seed": 1,
+   "name": "S4 hopping defect L=6",
+   "L": 6,
+   "model": {
+    "t": 1.0,
+    "V": 0.7,
+    "mu": 0.3,
+    "t2": 0.4
+   },
+   "valid": true,
+   "validate_msgs": [],
+   "spin": [
+    -1259.4400590268458,
+    -75.14694600297037
+   ],
+   "fermion": [
+    -1259.4400590268474,
+    -75.1469460029695
+   ],
+   "rel_err": 1.4364748533403015e-15,
+   "max_fit_residual": 1.2887864173965973e-15,
+   "negative_control": "False",
+   "koszul": 1,
+   "n_strings_at_0": 0
+  },
+  {
+   "seed": 1,
+   "name": "S5 cut-crossing event + string across cut L=6",
+   "L": 6,
+   "model": {
+    "t": 1.0,
+    "V": 0.7,
+    "mu": 0.3,
+    "t2": 0.4
+   },
+   "valid": true,
+   "validate_msgs": [],
+   "spin": [
+    23.763628604644907,
+    -216.16273668729895
+   ],
+   "fermion": [
+    23.763628604646897,
+    -216.16273668729792
+   ],
+   "rel_err": 1.0287656923973276e-14,
+   "max_fit_residual": 6.376339831112536e-16,
+   "negative_control": "False",
+   "koszul": 1,
+   "n_strings_at_0": 0
+  },
+  {
+   "seed": 1,
+   "name": "S6 interleaved y<y' L=6",
+   "L": 6,
+   "model": {
+    "t": 1.0,
+    "V": 0.7,
+    "mu": 0.3,
+    "t2": 0.4
+   },
+   "valid": true,
+   "validate_msgs": [],
+   "spin": [
+    -792.6670236244915,
+    1334.0685714687343
+   ],
+   "fermion": [
+    -792.6670236244915,
+    1334.0685714687343
+   ],
+   "rel_err": 0.0,
+   "max_fit_residual": 1.351668501265563e-16,
+   "negative_control": "False",
+   "koszul": -1,
+   "n_strings_at_0": 0
+  },
+  {
+   "seed": 1,
+   "name": "S7 interleaved y>y' L=6",
+   "L": 6,
+   "model": {
+    "t": 1.0,
+    "V": 0.7,
+    "mu": 0.3,
+    "t2": 0.4
+   },
+   "valid": true,
+   "validate_msgs": [],
+   "spin": [
+    5.860275556316935,
+    -81.90219112116081
+   ],
+   "fermion": [
+    5.860275556316928,
+    -81.9021911211608
+   ],
+   "rel_err": 1.9349546532344544e-16,
+   "max_fit_residual": 6.794961742384625e-17,
+   "negative_control": "False",
+   "koszul": -1,
+   "n_strings_at_0": 0
+  },
+  {
+   "seed": 1,
+   "name": "S8 nested L=6",
+   "L": 6,
+   "model": {
+    "t": 1.0,
+    "V": 0.7,
+    "mu": 0.3,
+    "t2": 0.4
+   },
+   "valid": true,
+   "validate_msgs": [],
+   "spin": [
+    193.6240011843553,
+    99.63702042739308
+   ],
+   "fermion": [
+    193.6240011843551,
+    99.63702042739295
+   ],
+   "rel_err": 1.086149060804252e-15,
+   "max_fit_residual": 4.1360210036119424e-16,
+   "negative_control": "False",
+   "koszul": 1,
+   "n_strings_at_0": 0
+  },
+  {
+   "seed": 1,
+   "name": "S9 interleaved, one across tau=0 and across the cut L=7",
+   "L": 7,
+   "model": {
+    "t": 1.0,
+    "V": 0.7,
+    "mu": 0.3,
+    "t2": 0.4
+   },
+   "valid": true,
+   "validate_msgs": [],
+   "spin": [
+    -210.59654965682836,
+    101.82787579301186
+   ],
+   "fermion": [
+    -210.59654965682824,
+    101.82787579301174
+   ],
+   "rel_err": 6.873102841478466e-16,
+   "max_fit_residual": 4.731945707090228e-16,
+   "negative_control": "False",
+   "koszul": -1,
+   "n_strings_at_0": 1
+  },
+  {
+   "seed": 1,
+   "name": "S10 split defects, other polymer in between L=7",
+   "L": 7,
+   "model": {
+    "t": 1.0,
+    "V": 0.7,
+    "mu": 0.3,
+    "t2": 0.4
+   },
+   "valid": true,
+   "validate_msgs": [],
+   "spin": [
+    256.15442987892675,
+    680.8904170134938
+   ],
+   "fermion": [
+    256.154429878929,
+    680.8904170134944
+   ],
+   "rel_err": 3.2216897533204498e-15,
+   "max_fit_residual": 6.25528156782498e-16,
+   "negative_control": "False",
+   "koszul": 1,
+   "n_strings_at_0": 0
+  },
+  {
+   "seed": 1,
+   "name": "S10b same family, other admissible string net (stay on 1 until 0.6... via 1->2->3)",
+   "L": 7,
+   "model": {
+    "t": 1.0,
+    "V": 0.7,
+    "mu": 0.3,
+    "t2": 0.4
+   },
+   "valid": true,
+   "validate_msgs": [],
+   "spin": [
+    -16158.00999118454,
+    -26422.55220846739
+   ],
+   "fermion": [
+    -16158.009991184521,
+    -26422.55220846736
+   ],
+   "rel_err": 1.1081363824422114e-15,
+   "max_fit_residual": 6.760462332480584e-16,
+   "negative_control": "False",
+   "koszul": 1,
+   "n_strings_at_0": 0
+  },
+  {
+   "seed": 1,
+   "name": "NEG S10bad string jumps outside its slice (1 -> 3 at t=2.0)",
+   "L": 7,
+   "model": {
+    "t": 1.0,
+    "V": 0.7,
+    "mu": 0.3,
+    "t2": 0.4
+   },
+   "valid": false,
+   "validate_msgs": [
+    "comp 0 t=2.0: strand change {1, 3} not a horizontal chain in X=[1]"
+   ],
+   "spin": [
+    811.4057384715429,
+    -7507.890590056357
+   ],
+   "fermion": [
+    -1.416721676130607e-13,
+    1.0428323294133598e-13
+   ],
+   "rel_err": 1.0,
+   "max_fit_residual": 1.0,
+   "negative_control": "True",
+   "koszul": 1,
+   "n_strings_at_0": 0
+  },
+  {
+   "seed": 1,
+   "name": "NEG S10bad-wide same jump, operator fitted on [1,2,3]",
+   "L": 7,
+   "model": {
+    "t": 1.0,
+    "V": 0.7,
+    "mu": 0.3,
+    "t2": 0.4
+   },
+   "valid": false,
+   "validate_msgs": [
+    "comp 0 t=2.0: strand change {1, 3} not a horizontal chain in X=[1]"
+   ],
+   "spin": [
+    -4068.675738455049,
+    -14487.57904581668
+   ],
+   "fermion": [
+    4068.6757384550187,
+    14487.579045816767
+   ],
+   "rel_err": 2.000000000000005,
+   "max_fit_residual": 2.029705468277382e-15,
+   "negative_control": "sign",
+   "koszul": 1,
+   "n_strings_at_0": 0
+  },
+  {
+   "seed": 1,
+   "name": "NEG S6 without the Koszul sign",
+   "L": 6,
+   "model": {
+    "t": 1.0,
+    "V": 0.7,
+    "mu": 0.3,
+    "t2": 0.4
+   },
+   "valid": true,
+   "validate_msgs": [],
+   "spin": [
+    8086.219194472915,
+    -5102.862986596848
+   ],
+   "fermion": [
+    -8086.219194472915,
+    5102.862986596848
+   ],
+   "rel_err": 2.0,
+   "max_fit_residual": 1.421144198503645e-16,
+   "negative_control": "nokoszul",
+   "koszul": 1,
+   "n_strings_at_0": 0
+  },
+  {
+   "seed": 1,
+   "name": "S11 U-turn string net (3 strands) + two others L=7",
+   "L": 7,
+   "model": {
+    "t": 1.0,
+    "V": 0.7,
+    "mu": 0.3,
+    "t2": 0.4
+   },
+   "valid": true,
+   "validate_msgs": [],
+   "spin": [
+    -355.4309422072238,
+    274.4685737639791
+   ],
+   "fermion": [
+    -355.4309422072238,
+    274.4685737639793
+   ],
+   "rel_err": 3.797406527140192e-16,
+   "max_fit_residual": 7.311154423274542e-16,
+   "negative_control": "False",
+   "koszul": 1,
+   "n_strings_at_0": 0
+  },
+  {
+   "seed": 1,
+   "name": "S12 winding defect, string inside [0.6,1.9] L=6",
+   "L": 6,
+   "model": {
+    "t": 1.0,
+    "V": 0.7,
+    "mu": 0.3,
+    "t2": 0.4
+   },
+   "valid": true,
+   "validate_msgs": [],
+   "spin": [
+    505.94354925191726,
+    -1013.1083241959983
+   ],
+   "fermion": [
+    505.943549251917,
+    -1013.1083241959973
+   ],
+   "rel_err": 9.37749147433021e-16,
+   "max_fit_residual": 3.249966269470909e-16,
+   "negative_control": "False",
+   "koszul": 1,
+   "n_strings_at_0": 0
+  },
+  {
+   "seed": 1,
+   "name": "S12b winding defect, complementary string (wraps tau=0) L=6",
+   "L": 6,
+   "model": {
+    "t": 1.0,
+    "V": 0.7,
+    "mu": 0.3,
+    "t2": 0.4
+   },
+   "valid": true,
+   "validate_msgs": [],
+   "spin": [
+    2458.496533073006,
+    -418.1839460826155
+   ],
+   "fermion": [
+    2458.496533073005,
+    -418.18394608261565
+   ],
+   "rel_err": 3.710564205034042e-16,
+   "max_fit_residual": 2.711988744121303e-16,
+   "negative_control": "False",
+   "koszul": 1,
+   "n_strings_at_0": 1
+  },
+  {
+   "seed": 1,
+   "name": "S13 hopping defect alive at all times, winding string cycle L=5",
+   "L": 5,
+   "model": {
+    "t": 1.0,
+    "V": 0.7,
+    "mu": 0.3,
+    "t2": 0.4
+   },
+   "valid": true,
+   "validate_msgs": [],
+   "spin": [
+    608.7614069655938,
+    501.9112028756336
+   ],
+   "fermion": [
+    608.7614069655949,
+    501.91120287563297
+   ],
+   "rel_err": 1.6444759392765704e-15,
+   "max_fit_residual": 7.638189233385896e-16,
+   "negative_control": "False",
+   "koszul": 1,
+   "n_strings_at_0": 1
+  },
+  {
+   "seed": 1,
+   "name": "S14 mixed: cut-crossing slices, U-turn, across tau=0 L=7",
+   "L": 7,
+   "model": {
+    "t": 1.0,
+    "V": 0.7,
+    "mu": 0.3,
+    "t2": 0.4
+   },
+   "valid": true,
+   "validate_msgs": [],
+   "spin": [
+    714.8380341272119,
+    -3167.5098060802893
+   ],
+   "fermion": [
+    714.8380341272168,
+    -3167.5098060802893
+   ],
+   "rel_err": 1.505475323239486e-15,
+   "max_fit_residual": 7.940329094468073e-16,
+   "negative_control": "False",
+   "koszul": 1,
+   "n_strings_at_0": 1
+  },
+  {
+   "seed": 2,
+   "name": "S1 auditor XX L=5",
+   "L": 5,
+   "model": {
+    "t": 1.0,
+    "V": 0.0,
+    "mu": 0.3,
+    "t2": 0.0
+   },
+   "valid": true,
+   "validate_msgs": [],
+   "spin": [
+    481.7504526345478,
+    0.0
+   ],
+   "fermion": [
+    481.75045263454757,
+    0.0
+   ],
+   "rel_err": 4.719739736616625e-16,
+   "max_fit_residual": 2.220446049250313e-16,
+   "negative_control": "False",
+   "koszul": 1,
+   "n_strings_at_0": 0
+  },
+  {
+   "seed": 2,
+   "name": "S2 excursion across tau=0",
+   "L": 5,
+   "model": {
+    "t": 1.0,
+    "V": 0.0,
+    "mu": 0.3,
+    "t2": 0.0
+   },
+   "valid": true,
+   "validate_msgs": [],
+   "spin": [
+    481.7504526345482,
+    0.0
+   ],
+   "fermion": [
+    481.7504526345479,
+    0.0
+   ],
+   "rel_err": 5.899674670770776e-16,
+   "max_fit_residual": 2.220446049250313e-16,
+   "negative_control": "False",
+   "koszul": 1,
+   "n_strings_at_0": 1
+  },
+  {
+   "seed": 2,
+   "name": "S3 cut-adjacent defects L=4",
+   "L": 4,
+   "model": {
+    "t": 1.0,
+    "V": 0.7,
+    "mu": 0.3,
+    "t2": 0.4
+   },
+   "valid": true,
+   "validate_msgs": [],
+   "spin": [
+    -3.432719651984641,
+    4.349270484976332
+   ],
+   "fermion": [
+    -3.4327196519846415,
+    4.349270484976334
+   ],
+   "rel_err": 4.87532857349385e-16,
+   "max_fit_residual": 0.0,
+   "negative_control": "False",
+   "koszul": -1,
+   "n_strings_at_0": 0
+  },
+  {
+   "seed": 2,
+   "name": "S3 cut-adjacent defects L=6",
+   "L": 6,
+   "model": {
+    "t": 1.0,
+    "V": 0.7,
+    "mu": 0.3,
+    "t2": 0.4
+   },
+   "valid": true,
+   "validate_msgs": [],
+   "spin": [
+    -659.1078366677298,
+    -1061.2130587810725
+   ],
+   "fermion": [
+    -659.10783666773,
+    -1061.213058781072
+   ],
+   "rel_err": 4.0698640129348107e-16,
+   "max_fit_residual": 1.3104326117167374e-16,
+   "negative_control": "False",
+   "koszul": -1,
+   "n_strings_at_0": 0
+  },
+  {
+   "seed": 2,
+   "name": "S4 hopping defect L=6",
+   "L": 6,
+   "model": {
+    "t": 1.0,
+    "V": 0.7,
+    "mu": 0.3,
+    "t2": 0.4
+   },
+   "valid": true,
+   "validate_msgs": [],
+   "spin": [
+    3689.5452312892044,
+    15424.318313648062
+   ],
+   "fermion": [
+    3689.5452312891944,
+    15424.318313648055
+   ],
+   "rel_err": 7.800056629270413e-16,
+   "max_fit_residual": 8.888633494157475e-16,
+   "negative_control": "False",
+   "koszul": 1,
+   "n_strings_at_0": 0
+  },
+  {
+   "seed": 2,
+   "name": "S5 cut-crossing event + string across cut L=6",
+   "L": 6,
+   "model": {
+    "t": 1.0,
+    "V": 0.7,
+    "mu": 0.3,
+    "t2": 0.4
+   },
+   "valid": true,
+   "validate_msgs": [],
+   "spin": [
+    2254.506223078238,
+    -6715.686248164835
+   ],
+   "fermion": [
+    2254.5062230782364,
+    -6715.686248164835
+   ],
+   "rel_err": 1.9258039954038118e-16,
+   "max_fit_residual": 9.197742698677224e-16,
+   "negative_control": "False",
+   "koszul": 1,
+   "n_strings_at_0": 0
+  },
+  {
+   "seed": 2,
+   "name": "S6 interleaved y<y' L=6",
+   "L": 6,
+   "model": {
+    "t": 1.0,
+    "V": 0.7,
+    "mu": 0.3,
+    "t2": 0.4
+   },
+   "valid": true,
+   "validate_msgs": [],
+   "spin": [
+    752.3965241133625,
+    -2438.302814599096
+   ],
+   "fermion": [
+    752.3965241133619,
+    -2438.3028145990957
+   ],
+   "rel_err": 2.852753336951884e-16,
+   "max_fit_residual": 1.6496227504486243e-16,
+   "negative_control": "False",
+   "koszul": -1,
+   "n_strings_at_0": 0
+  },
+  {
+   "seed": 2,
+   "name": "S7 interleaved y>y' L=6",
+   "L": 6,
+   "model": {
+    "t": 1.0,
+    "V": 0.7,
+    "mu": 0.3,
+    "t2": 0.4
+   },
+   "valid": true,
+   "validate_msgs": [],
+   "spin": [
+    -599.070317527121,
+    732.0157158103591
+   ],
+   "fermion": [
+    -599.070317527121,
+    732.0157158103591
+   ],
+   "rel_err": 0.0,
+   "max_fit_residual": 1.2367688854337516e-16,
+   "negative_control": "False",
+   "koszul": -1,
+   "n_strings_at_0": 0
+  },
+  {
+   "seed": 2,
+   "name": "S8 nested L=6",
+   "L": 6,
+   "model": {
+    "t": 1.0,
+    "V": 0.7,
+    "mu": 0.3,
+    "t2": 0.4
+   },
+   "valid": true,
+   "validate_msgs": [],
+   "spin": [
+    255.1168423214513,
+    -702.7163180175323
+   ],
+   "fermion": [
+    255.11684232145086,
+    -702.716318017532
+   ],
+   "rel_err": 7.302950102143996e-16,
+   "max_fit_residual": 3.5783867130239723e-16,
+   "negative_control": "False",
+   "koszul": 1,
+   "n_strings_at_0": 0
+  },
+  {
+   "seed": 2,
+   "name": "S9 interleaved, one across tau=0 and across the cut L=7",
+   "L": 7,
+   "model": {
+    "t": 1.0,
+    "V": 0.7,
+    "mu": 0.3,
+    "t2": 0.4
+   },
+   "valid": true,
+   "validate_msgs": [],
+   "spin": [
+    273.6964335587294,
+    518.0189313629703
+   ],
+   "fermion": [
+    273.6964335587291,
+    518.018931362971
+   ],
+   "rel_err": 1.2612934785413593e-15,
+   "max_fit_residual": 3.8662954280136613e-16,
+   "negative_control": "False",
+   "koszul": -1,
+   "n_strings_at_0": 1
+  },
+  {
+   "seed": 2,
+   "name": "S10 split defects, other polymer in between L=7",
+   "L": 7,
+   "model": {
+    "t": 1.0,
+    "V": 0.7,
+    "mu": 0.3,
+    "t2": 0.4
+   },
+   "valid": true,
+   "validate_msgs": [],
+   "spin": [
+    1933.1604739602212,
+    8725.771500404982
+   ],
+   "fermion": [
+    1933.1604739602196,
+    8725.771500404971
+   ],
+   "rel_err": 1.23407755648425e-15,
+   "max_fit_residual": 7.522842162061861e-16,
+   "negative_control": "False",
+   "koszul": 1,
+   "n_strings_at_0": 0
+  },
+  {
+   "seed": 2,
+   "name": "S10b same family, other admissible string net (stay on 1 until 0.6... via 1->2->3)",
+   "L": 7,
+   "model": {
+    "t": 1.0,
+    "V": 0.7,
+    "mu": 0.3,
+    "t2": 0.4
+   },
+   "valid": true,
+   "validate_msgs": [],
+   "spin": [
+    3136.70717254491,
+    5711.8601594274005
+   ],
+   "fermion": [
+    3136.707172544907,
+    5711.8601594274005
+   ],
+   "rel_err": 4.884907492542666e-16,
+   "max_fit_residual": 6.420610165465503e-16,
+   "negative_control": "False",
+   "koszul": 1,
+   "n_strings_at_0": 0
+  },
+  {
+   "seed": 2,
+   "name": "NEG S10bad string jumps outside its slice (1 -> 3 at t=2.0)",
+   "L": 7,
+   "model": {
+    "t": 1.0,
+    "V": 0.7,
+    "mu": 0.3,
+    "t2": 0.4
+   },
+   "valid": false,
+   "validate_msgs": [
+    "comp 0 t=2.0: strand change {1, 3} not a horizontal chain in X=[1]"
+   ],
+   "spin": [
+    1215.3356863820502,
+    -3064.298427954283
+   ],
+   "fermion": [
+    -4.419484921880805e-15,
+    -4.202730950780143e-14
+   ],
+   "rel_err": 1.0,
+   "max_fit_residual": 1.0000000000000002,
+   "negative_control": "True",
+   "koszul": 1,
+   "n_strings_at_0": 0
+  },
+  {
+   "seed": 2,
+   "name": "NEG S10bad-wide same jump, operator fitted on [1,2,3]",
+   "L": 7,
+   "model": {
+    "t": 1.0,
+    "V": 0.7,
+    "mu": 0.3,
+    "t2": 0.4
+   },
+   "valid": false,
+   "validate_msgs": [
+    "comp 0 t=2.0: strand change {1, 3} not a horizontal chain in X=[1]"
+   ],
+   "spin": [
+    -7787.877617310465,
+    12020.422127514435
+   ],
+   "fermion": [
+    7787.877617310453,
+    -12020.42212751442
+   ],
+   "rel_err": 1.9999999999999984,
+   "max_fit_residual": 1.4554693326581202e-15,
+   "negative_control": "sign",
+   "koszul": 1,
+   "n_strings_at_0": 0
+  },
+  {
+   "seed": 2,
+   "name": "NEG S6 without the Koszul sign",
+   "L": 6,
+   "model": {
+    "t": 1.0,
+    "V": 0.7,
+    "mu": 0.3,
+    "t2": 0.4
+   },
+   "valid": true,
+   "validate_msgs": [],
+   "spin": [
+    -39.63894510284464,
+    -45.65861948434838
+   ],
+   "fermion": [
+    39.63894510284465,
+    45.65861948434828
+   ],
+   "rel_err": 1.999999999999999,
+   "max_fit_residual": 1.1338731258131654e-16,
+   "negative_control": "nokoszul",
+   "koszul": 1,
+   "n_strings_at_0": 0
+  },
+  {
+   "seed": 2,
+   "name": "S11 U-turn string net (3 strands) + two others L=7",
+   "L": 7,
+   "model": {
+    "t": 1.0,
+    "V": 0.7,
+    "mu": 0.3,
+    "t2": 0.4
+   },
+   "valid": true,
+   "validate_msgs": [],
+   "spin": [
+    -1720.66523033839,
+    1149.9549490029958
+   ],
+   "fermion": [
+    -1720.6652303383885,
+    1149.9549490029942
+   ],
+   "rel_err": 1.0876141825717277e-15,
+   "max_fit_residual": 6.707314634057275e-16,
+   "negative_control": "False",
+   "koszul": 1,
+   "n_strings_at_0": 0
+  },
+  {
+   "seed": 2,
+   "name": "S12 winding defect, string inside [0.6,1.9] L=6",
+   "L": 6,
+   "model": {
+    "t": 1.0,
+    "V": 0.7,
+    "mu": 0.3,
+    "t2": 0.4
+   },
+   "valid": true,
+   "validate_msgs": [],
+   "spin": [
+    255.43755761330095,
+    -505.40403729829404
+   ],
+   "fermion": [
+    255.43755761330078,
+    -505.4040372982937
+   ],
+   "rel_err": 6.733632894487357e-16,
+   "max_fit_residual": 3.0538803283731956e-16,
+   "negative_control": "False",
+   "koszul": 1,
+   "n_strings_at_0": 0
+  },
+  {
+   "seed": 2,
+   "name": "S12b winding defect, complementary string (wraps tau=0) L=6",
+   "L": 6,
+   "model": {
+    "t": 1.0,
+    "V": 0.7,
+    "mu": 0.3,
+    "t2": 0.4
+   },
+   "valid": true,
+   "validate_msgs": [],
+   "spin": [
+    1137.9666064623316,
+    761.2164825309097
+   ],
+   "fermion": [
+    1137.9666064623311,
+    761.2164825309094
+   ],
+   "rel_err": 4.1519002046920174e-16,
+   "max_fit_residual": 3.2384014743972435e-16,
+   "negative_control": "False",
+   "koszul": 1,
+   "n_strings_at_0": 1
+  },
+  {
+   "seed": 2,
+   "name": "S13 hopping defect alive at all times, winding string cycle L=5",
+   "L": 5,
+   "model": {
+    "t": 1.0,
+    "V": 0.7,
+    "mu": 0.3,
+    "t2": 0.4
+   },
+   "valid": true,
+   "validate_msgs": [],
+   "spin": [
+    156.653580498191,
+    -82.00225851980821
+   ],
+   "fermion": [
+    156.65358049819105,
+    -82.00225851980815
+   ],
+   "rel_err": 4.546403252551405e-16,
+   "max_fit_residual": 8.026342383877696e-16,
+   "negative_control": "False",
+   "koszul": 1,
+   "n_strings_at_0": 1
+  },
+  {
+   "seed": 2,
+   "name": "S14 mixed: cut-crossing slices, U-turn, across tau=0 L=7",
+   "L": 7,
+   "model": {
+    "t": 1.0,
+    "V": 0.7,
+    "mu": 0.3,
+    "t2": 0.4
+   },
+   "valid": true,
+   "validate_msgs": [],
+   "spin": [
+    -44.14379656495646,
+    1046.9244741150821
+   ],
+   "fermion": [
+    -44.143796564955096,
+    1046.9244741150824
+   ],
+   "rel_err": 1.319896773365333e-15,
+   "max_fit_residual": 6.904041253941539e-16,
+   "negative_control": "False",
+   "koszul": 1,
+   "n_strings_at_0": 1
+  },
+  {
+   "seed": 3,
+   "name": "S1 auditor XX L=5",
+   "L": 5,
+   "model": {
+    "t": 1.0,
+    "V": 0.0,
+    "mu": 0.3,
+    "t2": 0.0
+   },
+   "valid": true,
+   "validate_msgs": [],
+   "spin": [
+    481.7504526345478,
+    0.0
+   ],
+   "fermion": [
+    481.75045263454757,
+    0.0
+   ],
+   "rel_err": 4.719739736616625e-16,
+   "max_fit_residual": 2.220446049250313e-16,
+   "negative_control": "False",
+   "koszul": 1,
+   "n_strings_at_0": 0
+  },
+  {
+   "seed": 3,
+   "name": "S2 excursion across tau=0",
+   "L": 5,
+   "model": {
+    "t": 1.0,
+    "V": 0.0,
+    "mu": 0.3,
+    "t2": 0.0
+   },
+   "valid": true,
+   "validate_msgs": [],
+   "spin": [
+    481.7504526345482,
+    0.0
+   ],
+   "fermion": [
+    481.7504526345479,
+    0.0
+   ],
+   "rel_err": 5.899674670770776e-16,
+   "max_fit_residual": 2.220446049250313e-16,
+   "negative_control": "False",
+   "koszul": 1,
+   "n_strings_at_0": 1
+  },
+  {
+   "seed": 3,
+   "name": "S3 cut-adjacent defects L=4",
+   "L": 4,
+   "model": {
+    "t": 1.0,
+    "V": 0.7,
+    "mu": 0.3,
+    "t2": 0.4
+   },
+   "valid": true,
+   "validate_msgs": [],
+   "spin": [
+    637.4333550772444,
+    -99.48090479141749
+   ],
+   "fermion": [
+    637.4333550772445,
+    -99.4809047914175
+   ],
+   "rel_err": 1.7758921530975635e-16,
+   "max_fit_residual": 0.0,
+   "negative_control": "False",
+   "koszul": -1,
+   "n_strings_at_0": 0
+  },
+  {
+   "seed": 3,
+   "name": "S3 cut-adjacent defects L=6",
+   "L": 6,
+   "model": {
+    "t": 1.0,
+    "V": 0.7,
+    "mu": 0.3,
+    "t2": 0.4
+   },
+   "valid": true,
+   "validate_msgs": [],
+   "spin": [
+    -753.8701695038437,
+    -847.7770862793401
+   ],
+   "fermion": [
+    -753.8701695038435,
+    -847.7770862793403
+   ],
+   "rel_err": 2.83438021724277e-16,
+   "max_fit_residual": 1.6078127425290145e-16,
+   "negative_control": "False",
+   "koszul": -1,
+   "n_strings_at_0": 0
+  },
+  {
+   "seed": 3,
+   "name": "S4 hopping defect L=6",
+   "L": 6,
+   "model": {
+    "t": 1.0,
+    "V": 0.7,
+    "mu": 0.3,
+    "t2": 0.4
+   },
+   "valid": true,
+   "validate_msgs": [],
+   "spin": [
+    12246.745579223767,
+    -7717.385000840978
+   ],
+   "fermion": [
+    12246.745579223767,
+    -7717.385000840974
+   ],
+   "rel_err": 3.1414913635056497e-16,
+   "max_fit_residual": 6.683873518684959e-16,
+   "negative_control": "False",
+   "koszul": 1,
+   "n_strings_at_0": 0
+  },
+  {
+   "seed": 3,
+   "name": "S5 cut-crossing event + string across cut L=6",
+   "L": 6,
+   "model": {
+    "t": 1.0,
+    "V": 0.7,
+    "mu": 0.3,
+    "t2": 0.4
+   },
+   "valid": true,
+   "validate_msgs": [],
+   "spin": [
+    12740.26225285713,
+    687.4607532742036
+   ],
+   "fermion": [
+    12740.262252857123,
+    687.4607532742107
+   ],
+   "rel_err": 7.939821370936432e-16,
+   "max_fit_residual": 8.881671437386486e-16,
+   "negative_control": "False",
+   "koszul": 1,
+   "n_strings_at_0": 0
+  },
+  {
+   "seed": 3,
+   "name": "S6 interleaved y<y' L=6",
+   "L": 6,
+   "model": {
+    "t": 1.0,
+    "V": 0.7,
+    "mu": 0.3,
+    "t2": 0.4
+   },
+   "valid": true,
+   "validate_msgs": [],
+   "spin": [
+    -969.099677581728,
+    -1453.3534680048906
+   ],
+   "fermion": [
+    -969.0996775817282,
+    -1453.3534680048908
+   ],
+   "rel_err": 1.8407986446567998e-16,
+   "max_fit_residual": 1.3710506186958353e-16,
+   "negative_control": "False",
+   "koszul": -1,
+   "n_strings_at_0": 0
+  },
+  {
+   "seed": 3,
+   "name": "S7 interleaved y>y' L=6",
+   "L": 6,
+   "model": {
+    "t": 1.0,
+    "V": 0.7,
+    "mu": 0.3,
+    "t2": 0.4
+   },
+   "valid": true,
+   "validate_msgs": [],
+   "spin": [
+    -3016.241108667403,
+    92.81420310267448
+   ],
+   "fermion": [
+    -3016.241108667402,
+    92.81420310267447
+   ],
+   "rel_err": 3.014266249245843e-16,
+   "max_fit_residual": 5.57214588499413e-17,
+   "negative_control": "False",
+   "koszul": -1,
+   "n_strings_at_0": 0
+  },
+  {
+   "seed": 3,
+   "name": "S8 nested L=6",
+   "L": 6,
+   "model": {
+    "t": 1.0,
+    "V": 0.7,
+    "mu": 0.3,
+    "t2": 0.4
+   },
+   "valid": true,
+   "validate_msgs": [],
+   "spin": [
+    1355.6913456944087,
+    24.333706073100757
+   ],
+   "fermion": [
+    1355.6913456944085,
+    24.33370607310178
+   ],
+   "rel_err": 7.730167011322937e-16,
+   "max_fit_residual": 2.650404440897342e-16,
+   "negative_control": "False",
+   "koszul": 1,
+   "n_strings_at_0": 0
+  },
+  {
+   "seed": 3,
+   "name": "S9 interleaved, one across tau=0 and across the cut L=7",
+   "L": 7,
+   "model": {
+    "t": 1.0,
+    "V": 0.7,
+    "mu": 0.3,
+    "t2": 0.4
+   },
+   "valid": true,
+   "validate_msgs": [],
+   "spin": [
+    -3.1006087102996975,
+    -64.01604154838753
+   ],
+   "fermion": [
+    -3.100608710299724,
+    -64.01604154838746
+   ],
+   "rel_err": 1.1840335647674132e-15,
+   "max_fit_residual": 4.871805417398927e-16,
+   "negative_control": "False",
+   "koszul": -1,
+   "n_strings_at_0": 1
+  },
+  {
+   "seed": 3,
+   "name": "S10 split defects, other polymer in between L=7",
+   "L": 7,
+   "model": {
+    "t": 1.0,
+    "V": 0.7,
+    "mu": 0.3,
+    "t2": 0.4
+   },
+   "valid": true,
+   "validate_msgs": [],
+   "spin": [
+    -636.3830083797673,
+    3524.340836071762
+   ],
+   "fermion": [
+    -636.3830083797674,
+    3524.340836071757
+   ],
+   "rel_err": 1.397108156370712e-15,
+   "max_fit_residual": 5.863083934777411e-16,
+   "negative_control": "False",
+   "koszul": 1,
+   "n_strings_at_0": 0
+  },
+  {
+   "seed": 3,
+   "name": "S10b same family, other admissible string net (stay on 1 until 0.6... via 1->2->3)",
+   "L": 7,
+   "model": {
+    "t": 1.0,
+    "V": 0.7,
+    "mu": 0.3,
+    "t2": 0.4
+   },
+   "valid": true,
+   "validate_msgs": [],
+   "spin": [
+    4074.180570443972,
+    7411.242741059043
+   ],
+   "fermion": [
+    4074.1805704439653,
+    7411.242741059043
+   ],
+   "rel_err": 8.065496145191743e-16,
+   "max_fit_residual": 5.869492125840952e-16,
+   "negative_control": "False",
+   "koszul": 1,
+   "n_strings_at_0": 0
+  },
+  {
+   "seed": 3,
+   "name": "NEG S10bad string jumps outside its slice (1 -> 3 at t=2.0)",
+   "L": 7,
+   "model": {
+    "t": 1.0,
+    "V": 0.7,
+    "mu": 0.3,
+    "t2": 0.4
+   },
+   "valid": false,
+   "validate_msgs": [
+    "comp 0 t=2.0: strand change {1, 3} not a horizontal chain in X=[1]"
+   ],
+   "spin": [
+    3288.062472383318,
+    -15687.36543238638
+   ],
+   "fermion": [
+    2.6533189769644717e-13,
+    2.079464960725916e-13
+   ],
+   "rel_err": 1.0,
+   "max_fit_residual": 1.0,
+   "negative_control": "True",
+   "koszul": 1,
+   "n_strings_at_0": 0
+  },
+  {
+   "seed": 3,
+   "name": "NEG S10bad-wide same jump, operator fitted on [1,2,3]",
+   "L": 7,
+   "model": {
+    "t": 1.0,
+    "V": 0.7,
+    "mu": 0.3,
+    "t2": 0.4
+   },
+   "valid": false,
+   "validate_msgs": [
+    "comp 0 t=2.0: strand change {1, 3} not a horizontal chain in X=[1]"
+   ],
+   "spin": [
+    9940.761319260977,
+    586.7759079613794
+   ],
+   "fermion": [
+    -9940.761319260973,
+    -586.7759079613743
+   ],
+   "rel_err": 1.9999999999999996,
+   "max_fit_residual": 1.565435972937624e-15,
+   "negative_control": "sign",
+   "koszul": 1,
+   "n_strings_at_0": 0
+  },
+  {
+   "seed": 3,
+   "name": "NEG S6 without the Koszul sign",
+   "L": 6,
+   "model": {
+    "t": 1.0,
+    "V": 0.7,
+    "mu": 0.3,
+    "t2": 0.4
+   },
+   "valid": true,
+   "validate_msgs": [],
+   "spin": [
+    4870.108219330628,
+    7899.010219293501
+   ],
+   "fermion": [
+    -4870.108219330628,
+    -7899.010219293501
+   ],
+   "rel_err": 2.0,
+   "max_fit_residual": 1.2586560912179824e-16,
+   "negative_control": "nokoszul",
+   "koszul": 1,
+   "n_strings_at_0": 0
+  },
+  {
+   "seed": 3,
+   "name": "S11 U-turn string net (3 strands) + two others L=7",
+   "L": 7,
+   "model": {
+    "t": 1.0,
+    "V": 0.7,
+    "mu": 0.3,
+    "t2": 0.4
+   },
+   "valid": true,
+   "validate_msgs": [],
+   "spin": [
+    -6531.132231853264,
+    -6520.036207997928
+   ],
+   "fermion": [
+    -6531.132231853257,
+    -6520.036207997925
+   ],
+   "rel_err": 8.420290009401068e-16,
+   "max_fit_residual": 7.063621143569375e-16,
+   "negative_control": "False",
+   "koszul": 1,
+   "n_strings_at_0": 0
+  },
+  {
+   "seed": 3,
+   "name": "S12 winding defect, string inside [0.6,1.9] L=6",
+   "L": 6,
+   "model": {
+    "t": 1.0,
+    "V": 0.7,
+    "mu": 0.3,
+    "t2": 0.4
+   },
+   "valid": true,
+   "validate_msgs": [],
+   "spin": [
+    -2178.784338470831,
+    -1613.4268348200376
+   ],
+   "fermion": [
+    -2178.78433847083,
+    -1613.4268348200362
+   ],
+   "rel_err": 6.047708876285148e-16,
+   "max_fit_residual": 3.307632558223752e-16,
+   "negative_control": "False",
+   "koszul": 1,
+   "n_strings_at_0": 0
+  },
+  {
+   "seed": 3,
+   "name": "S12b winding defect, complementary string (wraps tau=0) L=6",
+   "L": 6,
+   "model": {
+    "t": 1.0,
+    "V": 0.7,
+    "mu": 0.3,
+    "t2": 0.4
+   },
+   "valid": true,
+   "validate_msgs": [],
+   "spin": [
+    -3397.262703318821,
+    -3267.66172688539
+   ],
+   "fermion": [
+    -3397.262703318819,
+    -3267.6617268853875
+   ],
+   "rel_err": 6.956800132546027e-16,
+   "max_fit_residual": 4.0419507767726946e-16,
+   "negative_control": "False",
+   "koszul": 1,
+   "n_strings_at_0": 1
+  },
+  {
+   "seed": 3,
+   "name": "S13 hopping defect alive at all times, winding string cycle L=5",
+   "L": 5,
+   "model": {
+    "t": 1.0,
+    "V": 0.7,
+    "mu": 0.3,
+    "t2": 0.4
+   },
+   "valid": true,
+   "validate_msgs": [],
+   "spin": [
+    -182.01584377172344,
+    12.50982985437086
+   ],
+   "fermion": [
+    -182.0158437717235,
+    12.509829854370873
+   ],
+   "rel_err": 3.1893160014791945e-16,
+   "max_fit_residual": 1.0347557896344121e-15,
+   "negative_control": "False",
+   "koszul": 1,
+   "n_strings_at_0": 1
+  },
+  {
+   "seed": 3,
+   "name": "S14 mixed: cut-crossing slices, U-turn, across tau=0 L=7",
+   "L": 7,
+   "model": {
+    "t": 1.0,
+    "V": 0.7,
+    "mu": 0.3,
+    "t2": 0.4
+   },
+   "valid": true,
+   "validate_msgs": [],
+   "spin": [
+    -326.3692202873703,
+    -205.84679574583984
+   ],
+   "fermion": [
+    -326.36922028737,
+    -205.84679574584013
+   ],
+   "rel_err": 1.041676247919817e-15,
+   "max_fit_residual": 8.285816137615426e-16,
+   "negative_control": "False",
+   "koszul": 1,
+   "n_strings_at_0": 1
+  }
+ ]
+}

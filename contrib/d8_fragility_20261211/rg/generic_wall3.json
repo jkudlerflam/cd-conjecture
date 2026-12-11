@@ -1,0 +1,72 @@
+{
+ "member": "wall3",
+ "fermi_orbital": 2,
+ "Lambda": 0.1,
+ "l_last_switch": 20.769478912050378,
+ "results": [
+  {
+   "direction": "V1>0 (Fermi orbital NN)",
+   "C": 1272132179623.586,
+   "exact_nonforward": 4,
+   "reason": "strong",
+   "s_star": 1.626672619270144,
+   "top": "L0R5<-L2R3"
+  },
+  {
+   "direction": "V1<0 (Fermi orbital NN)",
+   "C": 1272132179623.586,
+   "exact_nonforward": 4,
+   "reason": "strong",
+   "s_star": 2.144453813464949,
+   "top": "L1R4<-L2R3"
+  },
+  {
+   "direction": "random #0",
+   "C": 454013624591.2366,
+   "exact_nonforward": 4,
+   "reason": "strong",
+   "s_star": 1.6266676871407697,
+   "top": "R5L0<-L2R3"
+  },
+  {
+   "direction": "random #1",
+   "C": 345075489395.1528,
+   "exact_nonforward": 4,
+   "reason": "strong",
+   "s_star": 1.6266758606910552,
+   "top": "L0R5<-L2R3"
+  },
+  {
+   "direction": "random #2",
+   "C": 1027288878366.5536,
+   "exact_nonforward": 4,
+   "reason": "strong",
+   "s_star": 2.1444574685506708,
+   "top": "L2R3<-L1R4"
+  },
+  {
+   "direction": "random #3",
+   "C": 151837254529.45877,
+   "exact_nonforward": 4,
+   "reason": "strong",
+   "s_star": 1.626666275894498,
+   "top": "R5L0<-L2R3"
+  },
+  {
+   "direction": "random #4",
+   "C": 859524531556.6592,
+   "exact_nonforward": 4,
+   "reason": "strong",
+   "s_star": 2.1444446418258636,
+   "top": "L1R4<-L2R3"
+  },
+  {
+   "direction": "random #5",
+   "C": 2534615273770.766,
+   "exact_nonforward": 4,
+   "reason": "strong",
+   "s_star": 2.1444497324338934,
+   "top": "R3L2<-L1R4"
+  }
+ ]
+}

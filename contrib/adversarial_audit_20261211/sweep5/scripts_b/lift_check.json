@@ -1,0 +1,12 @@
+{
+ "a_KtW_minus_WH": 8.881784197001252e-16,
+ "b_trace_H": 135.93214103687342,
+ "b_trace_K_PW": 135.9321410368734,
+ "b_rel_err": 2.0908748448752997e-16,
+ "c_Href_commutes_Pi": 0.0,
+ "c_EtW_minus_WE": 3.331391796911832e-16,
+ "V_Zi_commutator": 0.6843769533761872,
+ "d_trace_K_noPW": 147.8166539539975,
+ "d_inclusion_exclusion": 147.8166539539975,
+ "d_rel_err": 0.0
+}

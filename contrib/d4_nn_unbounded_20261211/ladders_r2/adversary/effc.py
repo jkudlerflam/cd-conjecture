@@ -3,6 +3,7 @@ Leg m=4: forbidden seps {1,2,3}; hop +-4 amp -1; diag 2N -2 D4 +10/3 D5 +14/3 D6
 Leg m=3 (t=128/3): forbidden seps {1,2,4}; hop +-3 amp -t; diag 2tN -2t D3 + 8 sum n_j n_{j+8}(1-n_{j+3})(1-n_{j+5}).
  (m=3 leg checked against the literal qubit leg at L=12, r=0.06,0.03: max dev 14.3, 3.6, i.e. O(r^2).)
 Inter-leg: tau rung hop; W nA(x)nB(x); Vp nA(x)nB(x+1); Vm nB(x)nA(x+1); X (|B_x A_x+1><A_x B_x+1| + h.c.)
+Optional phenomenological lam * (same-leg pairs at distance m) = lam D_m per leg (NOT a NN d=4 term).
 Sector: residue content over both legs; optional momentum by T^m not used (all momenta)."""
 import numpy as np, itertools
 from numba import njit
@@ -42,15 +43,15 @@ def basis(L,m,cont):
 @njit(cache=True)
 def bit(s,x,L): return (s>>(x%L))&1
 @njit(cache=True)
-def legdiag(s,L,m):
+def legdiag(s,L,m,lam=0.0):
     e=0.0
     for x in range(L):
         if bit(s,x,L):
             if m==4:
-                e+=2-2*bit(s,x+4,L)+10/3*bit(s,x+5,L)+14/3*bit(s,x+6,L)
+                e+=2-2*bit(s,x+4,L)+10/3*bit(s,x+5,L)+14/3*bit(s,x+6,L)+lam*bit(s,x+4,L)
             else:
                 t=128/3
-                e+=2*t-2*t*bit(s,x+3,L)+8*bit(s,x+8,L)*(1-bit(s,x+3,L))*(1-bit(s,x+5,L))
+                e+=2*t-2*t*bit(s,x+3,L)+8*bit(s,x+8,L)*(1-bit(s,x+3,L))*(1-bit(s,x+5,L))+lam*bit(s,x+3,L)
     return e
 @njit(cache=True)
 def legok(s,L,m):
@@ -71,12 +72,12 @@ def find(A,B,a,b):
     if lo<len(A) and A[lo]==a and B[lo]==b: return lo
     return -1
 @njit(cache=True)
-def build_nb(A,B,L,m,tau,W,Vp,Vm,X,mu):
+def build_nb(A,B,L,m,tau,W,Vp,Vm,X,mu,lam):
     n=len(A); R=[];C=[];V=[]
     th=-1.0 if m==4 else -128/3
     for i in range(n):
         a=A[i];b=B[i]
-        d=legdiag(a,L,m)+legdiag(b,L,m)
+        d=legdiag(a,L,m,lam)+legdiag(b,L,m,lam)
         for x in range(L):
             na=bit(a,x,L);nb_=bit(b,x,L)
             d+=-mu*(na+nb_)+W*na*nb_+Vp*na*bit(b,x+1,L)+Vm*nb_*bit(a,x+1,L)
@@ -108,7 +109,7 @@ def build_nb(A,B,L,m,tau,W,Vp,Vm,X,mu):
     return np.array(R),np.array(C),np.array(V)
 def ham(L,m,cont,p):
     A,B=basis(L,m,cont)
-    R,C,V=build_nb(A,B,L,m,p.get('tau',0.),p.get('W',0.),p.get('Vp',0.),p.get('Vm',0.),p.get('X',0.),p.get('mu',0.))
+    R,C,V=build_nb(A,B,L,m,p.get('tau',0.),p.get('W',0.),p.get('Vp',0.),p.get('Vm',0.),p.get('X',0.),p.get('mu',0.),p.get('lam',0.))
     H=csr_matrix((V,(R,C)),shape=(len(A),len(A)))
     return A,B,H
 def ground(L,m,cont,p,k=1,vec=False):

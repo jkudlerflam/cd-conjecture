@@ -1,0 +1,7 @@
+single excursion: spin 401.978936523440  parity-sector fermion 401.978936523440  diff 5.7e-14
+excursion straddling tau=0: spin 401.978936523440  fermion(sector=code parity at 0) 236.961344178722  diff 1.7e+02
+linked pair x1=1 x2=3: spin 44.6260716201  fermion op-product -44.6260716201  ratio -1.000000
+linked pair x1=3 x2=1: spin 44.6260716201  fermion op-product -44.6260716201  ratio -1.000000
+convention check: 4025.6067763488027 4025.606776348802
+||H_spin - H_F(P)|| on sectors: 0.0
+||s H_F(x;-s) s - H_F(x;s)||: 0.0

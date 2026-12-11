@@ -76,6 +76,6 @@ eff = np.sort(eff)[:nlev]
 print('m', m, 'L', L, 'pars (absolute, leading-order units)', pars, 'effective lowest', np.round(eff, 5))
 for r in rs:
     H = sum(r ** kk * Hk for kk, Hk in legterms.items()) + r ** 6 * H6
-    w = np.sort(eigsh(H, k=nlev + 4, sigma=-1.0 * r ** 6 * 20, which='LM', tol=1e-13)[0])[:nlev]
+    w = np.sort(eigsh(H, k=nlev + 4, sigma=(min(eff[0], 0) * 1.3 - 5) * r ** 6, which='LM', tol=1e-13)[0])[:nlev]
     err = np.abs(w / r ** 6 - eff)
     print('r %.3f  literal/r^6' % r, np.round(w / r ** 6, 5), ' max|diff| %.4f' % err.max(), flush=True)

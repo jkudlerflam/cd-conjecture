@@ -28,7 +28,7 @@ def apply_monomial(S, Sp, state, m):
     return sign, st
 
 
-def decompose(entries, m, zero):
+def decompose(entries, m, zero, tol=None):
     """entries: dict (row, col) -> value (number conserving). Returns dict (S,Sp)->coef (nonzero only)."""
     res = dict(entries)
     coeffs = {}
@@ -39,7 +39,7 @@ def decompose(entries, m, zero):
             for Sp in combinations(modes, k):
                 sSp = sum(1 << (m - 1 - p) for p in Sp)
                 val = res.get((sS, sSp))
-                if not val:
+                if not val or (tol is not None and abs(val) <= tol):
                     continue
                 sign, dest = apply_monomial(S, Sp, sSp, m)
                 assert dest == sS
@@ -52,6 +52,9 @@ def decompose(entries, m, zero):
                         sg, d = apply_monomial(S, Sp, st, m)
                         key = (d, st)
                         res[key] = res.get(key, zero) - c * sg
-    left = {k: v for k, v in res.items() if v}
+    if tol is None:
+        left = {k: v for k, v in res.items() if v}
+    else:
+        left = {k: v for k, v in res.items() if abs(v) > tol}
     assert not left, f"decomposition residual nonzero: {len(left)} entries"
     return coeffs

@@ -31,7 +31,7 @@ The first-round audit is
 | # | Claim | File @ commit | Verdict | Evidence |
 |---|---|---|---|---|
 | P1 | Lemma D: H_bd ≥ Js + 𝒟*(H_code) + (λ/2)N_def, including when Y₁ creates pins next to deep defects | reduction/README.md §3 @ ea02880d | SURVIVES | §P1 [line-check] |
-| P2 | "A defect costs λ/2 relative to the code, whatever the code state", read as decay of e^{−sH} in the defect sector *relative to the code dynamics* | reduction §5 heuristic; the premise of construction/ | BROKEN as a semigroup statement; a correct trace version exists | §P2 [independent] `opineq_counterexample.py` |
+| P2 | "A defect costs λ/2 relative to the code, whatever the code state", read as decay of e^{−sH} in the defect sector *relative to the code dynamics* | reduction §5 heuristic (a tempting premise; construction/ does **not** use it, see E2) | BROKEN as a semigroup statement; a correct trace (Hölder) version exists | §P2 [independent] `opineq_counterexample.py` |
 | P3 | Imaginary-time locality: ‖e^{sH}Ae^{−sH}‖ grows only like e^{c s} | reduction §5–6 ("Araki only valid for s ≲ t⁻¹²") | BROKEN for interacting chains (super-exponential); true for free fermions. Irrelevant to the Hölder route | §P3 [read] + [independent] `imag_time_profile.py` |
 | P4 | Optimal truncation: per-step gain λ = t⁵ uniform in the step number; ADHH applies | reduction §2 Remark (c) | GAP as worded in reduction; **resolved** by T1 below | §P4 [line-check] |
 | P5 | c-notions: T² theorem gives Σ1/\|v_a\|; Casimir theorem; variational bounds give lower bounds on c | reduction §6, first-round audit §4 | see §P5 | §P5 [read] + [assessment] |
@@ -327,6 +327,82 @@ The numbers reproduce (N1, N2). On the reading [assessment]:
 3. **Not covered by construction/ either.** Corollary E's rate condition (R1) needs code-touching rates ≤ ηΔ with η = 1/128. M1's μ, μ₁ and τ at λ = 8τ violate it: ηλ = 0.0625 against μ + μ₁ = 0.5, before the d^{4|X|}e^{x|X|} weights. These toys therefore probe a regime *beyond* the proved one, which is consistent with Lemma E but is not a test of its proof.
 4. **M3 is a spin ladder** (mutually bosonic channels), not the d = 8 n-orbital fermion code. The README says so.
 
+## F. Fermionic form on the ring (round 2): independent test bench
+
+Target: the round-2 repair of Proposition 4 by parity sectors (sibling folder
+`fermionic_ring/`, not yet pushed when this bench was built). Scripts in `ring/`, all
+[independent]. Each model is a ring of L sites with letters, every term commuting between
+sites (hard-core bosons), closing bond included, exact Tr e^{−βH} by full diagonalization.
+
+**Method.** Suppose a fermionic form is obtained by a *local rule*: each event becomes a local
+fermion operator, closing-bond terms get a fixed sign σ, and time 0 carries a sector projector.
+The Dyson/cluster expansion of the resulting fixed-twist Hamiltonian H_rule^σ is then exactly
+the claimed Σ_σ Tr_F[P_σ e^{−βH_code^σ} T exp(𝒲_F)]. So Z_rule = Σ_σ Tr[P_σ e^{−βH_rule^σ}]
+can be compared with Z directly, without building 𝒲. (`ringlib.py`; the rule for a term with
+odd-parity changes on sites K is: |K| = 0 or a non-cut pair, factor 1; a cut pair, σ·P; a single
+odd site k, string-dropped s_{<k}.) Controls: with no code-odd constituents (g = 0) every even
+rule is exact (1e-14).
+
+**Toy D** (`ring_gradings.py`, `ring_cutdiag.py`; letters 0, 1, D; D = defect that has absorbed
+one code particle, 1 ↔ D on site; D mobile over 0 and 1 and across the cut; L = 4, 5, 6). Relative
+errors at β = 3:
+
+| rule | static D | mobile D |
+|---|---|---|
+| D bosonic (frozen code copy, string carried by the code fermion only), code-parity sectors | 7e-2 to 9e-2 | 6e-2 to 1.4e-1 |
+| D fermionic (D counts in the string), sectors of P_tot = P_code·(−1)^{N_D} | **1e-14** | **1e-14** |
+| same, but time-0 projector on P_code | 4e-2 | 3e-2 |
+| same, but closing-bond sign from P_code instead of P_tot | 7e-2 to 1.3e-1 | 7e-2 to 1.2e-1 |
+
+Three lessons, all exact statements about this toy:
+1. **The sector label is the conserved total parity, not code parity.** An odd excursion
+   alive at time 0 flips P_code relative to the parity seen by the rest of the period.
+2. **Defects that hold an odd number of absorbed code fermions must be fermions themselves**
+   (Grassmann auxiliary fields). With a bosonic auxiliary factor (as in the doubling of §2), dropping
+   the string leaves a sign (−1) per pair of time-linked odd excursions that depends on their spatial
+   order relative to the cut. That sign is non-local between compatible polymers.
+3. **The closing-bond twist must be read off P_tot.** Within a single excursion, string conjugation
+   and the twist flip cancel exactly, which is why the naive argument looks right. With several
+   excursions they do not.
+
+**Toy S ("semionic", d = 8-like)** (`ring_gradings.py`; letters 0, 1 (charge 2), heads A, X
+(charge −1) and B, Y (charge +1); conversion A1 ↔ B0; pair sources 00 ↔ XB, YA, YX; all heads
+mobile; L = 4). As in Lemma C, no letter grading with p(1) = 1 makes every term even. Among all
+16 gradings of the heads, with either projector, **none is exact**: errors 2e-5 to 1e-2. The
+g = 0 control is exact for the two even gradings. So in a Lemma C situation no letter-level
+fixed-twist rule exists. A polymer-level rule is not excluded by this bench. Polymer aux charge
+is always even, so "polymer fermion parity" = (Q_aux/2) mod 2 is defined. But a polymer whose
+heads straddle the cut contributes phases i^{±1} under the conserved Z₄ string. This is the
+point to check in any polymer-level argument.
+
+**Single and linked excursions on the XX ring** (`single_excursion.py`, L = 5, the setting of
+sweep 5's `jw_ring.py`). The code fermion is c_x = s_{<x}a_x, and in sector σ the closing bond has
+a fixed sign.
+
+- **One odd excursion, not straddling τ = 0.** Spin word 401.978936523440 against
+  parity-sector fermion word 401.978936523440 (difference 6e-14). Inside the excursion, string
+  conjugation flips the closing bond exactly as the parity flip does (‖s H′_F(−σ) s − H′_F(σ)‖ = 0).
+  So sweep 5's spin-level non-commutation is **not** a counterexample to the parity-sector form.
+- **The same excursion straddling τ = 0**, with the sector taken as code parity at time 0:
+  236.96 against 401.98. The label must be the parity *outside* the odd excursions, P_tot. In
+  operator form this is a local repair: write P_σ = ½Σ_k (σP)^k and give each odd polymer that
+  straddles τ = 0 the sign (−1)^k. In a Grassmann integral with (anti)periodic fields it is
+  automatic.
+- **Two time-linked odd excursions** at x₁ ≠ x₂ (t_a < t_b < t_c < t_d). The plain time-ordered
+  operator product of the fermion words is exactly **−1 ×** the spin word, for both spatial orders.
+  So the words must be merged with the *fermionic* (super-)shuffle sign, i.e. as Grassmann
+  elements. The commutative bosonic merge ⋆ of construction §3, applied to fermion words with odd
+  constituents, is wrong by (−1)^{#linked pairs}. The sign does not depend on spatial order, so it
+  is local once Grassmann ordering is used.
+
+| # | Claim | File @ commit | Verdict | Evidence |
+|---|---|---|---|---|
+| R0 | (bench) A parity-sector fermionic form with code-parity sectors and a bosonic auxiliary factor is exact on the ring | own formulation, `ring/` | BROKEN | Toy D: 3e-2 to 1.4e-1 relative error, L = 4–7, static and mobile |
+| R0′ | (bench) With odd-charged defects fermionic and P_tot sectors it is exact, when a consistent letter grading exists | own formulation | SURVIVES (exact to 1e-14) | Toy D |
+| R0‴ | (bench) Sweep 5's ring counterexample (`jw_ring.py`) refutes the parity-sector form | sweep5 scripts_b | BROKEN (as a refutation): the single-excursion word is exact in the sector form, 6e-14 | `single_excursion.py` |
+| R0⁗ | (bench) Bosonic merge ⋆ of fermion words with odd constituents; time-0 code-parity label | own formulation | BROKEN: (−1) per linked pair; straddling excursion 237 vs 402 | `single_excursion.py` |
+| R0″ | (bench) A letter-level fermionic rule exists in a Lemma C (semionic) situation | own formulation | BROKEN | Toy S: all 16 gradings fail |
+
 ## Reproducing
 
 From this folder (numpy, scipy):
@@ -337,6 +413,11 @@ OMP_NUM_THREADS=4 python3 imag_time_profile.py  # ~6 min, writes imag_time_profi
 python3 doubling_check.py           # ~1 min, writes doubling_check.json
 python3 toy_m1_check.py             # ~2 min, writes toy_m1_check.json (needs ../toy_numerics/data_M1_pert.json)
 # imag_time_growth.py: first, noise-dominated attempt (see P3); not needed
+cd ring
+python3 ring_parity_test.py   # ~35 s, first bench (code-parity sectors), ring_parity_test.json
+python3 ring_gradings.py      # ~2 min, toys D and S, all gradings, ring_gradings.json
+python3 ring_cutdiag.py       # ~1 min, toy D ingredient-by-ingredient, ring_cutdiag.json
+python3 single_excursion.py   # ~5 s, single / straddling / linked excursions, single_excursion.out
 ```
 
 ## Provenance

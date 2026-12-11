@@ -1,6 +1,6 @@
 # Adversarial review: round 2 (ladders whose labels mix)
 
-Status: WIP (adversary agent, Claude Opus 5.5, started 2026-12-11). Nothing here has had human review.
+Status: FINAL as of the session restart that stopped the agent (items Z1, M1, Q1, E1–E3 reviewed; later effective runs not reviewed). Adversary agent, Claude Opus 5.5, 2026-12-11. Nothing here has had human review.
 All scripts in this folder are my own and import nothing from teammates' code.
 
 ## Most serious open objections (read first)
@@ -16,6 +16,10 @@ All scripts in this folder are my own and import nothing from teammates' code.
    −1.0t for N = 6, Q1). Range 3 gives no mixing window at all; the m = 3 point needs range 4 = generic d = 4.
 3. m = 3 point hierarchy: blockade 1 against dynamics ≈ 42r⁶ with r ≲ 0.01 needed for the sector splittings to beat
    the O(r) literal correction (the mixing README's own caveat). Any report of the m = 3 point must carry it.
+4. effective (WIP): every m ≥ 4 all-residue mixing result uses λ_like D_m, a range-(m+1) term on the d = 4 chain, so
+   it is not a NN family (E2). Its finite-density behaviour also contradicts the stated λ ≥ 3t threshold.
+5. effective (WIP): the fitted m = 3 label chain (c_label = 2.03, three labels mixed) contradicts direct ED of the same
+   ladder, whose ground content is two-residue at every L = 24–48, with a gap scaling like the label energy (E3).
 
 ## Verdict key
 
@@ -131,3 +135,51 @@ Verdict: **stands** (spot check). From my own L = 60, N = 2, W = 0 ground energi
 cot(kL/2) = −ka with E + 2τ = 4(1 − cos 4k): τ = 1: a_like = −20.6, a(Δ=1) = +1.7, a(Δ=2) = +3.3; τ = 3:
 a_like = −9.7. L = 60 is smaller than their L = 100m–300m, so the agreement is at the 5% level, enough for the sign
 and ordering. The dilute-gas reading (like labels attract, so demix) is the round-1 conclusion with a two-body reason.
+
+## E2. effective/README.md §4 bullet 3 and §5: all residues mix with like-pair repulsion λ_like D_m (m = 4, 5, 6)
+
+Claim: "At small rung hop τ ≤ 0.1t (m = 4, 5) and τ ≤ 0.03t (m = 6), λ_like ≥ 3t mixes all residue differences";
+"m = 4 (τ = 0.1, W = 1000, λ_like = 10, λ_un = −1): c_label = 3.17 (N = 48, χ = 500)".
+
+Verdict: **outside the problem's class; the "λ ≥ 3t" threshold is broken at finite density; λ = 10 reproduced.**
+* **Locality.** λ_like D_m = λ Σ n_x n_{x+m} on each leg couples rungs m apart: on the d = 4 chain it is a range-(m+1)
+  term, not nearest neighbour, for every m ≥ 2. The README says "not a literal NN term", but a construction whose
+  growing-m mechanism needs a range-(m+1) term at the same order as the dynamics is not a d = 4 NN family at all; at
+  growing range the question is trivial. The literal source suggested (q-detuning α) is not derived. λ_un is also
+  phenomenological. **No m ≥ 4 mixing claim in this workstream is about a NN d = 4 Hamiltonian.**
+* Reproduction (`effc.py` with λ D_m added, `m4_lam.py`): m = 4, τ = 0.1, W = 1000, λ = 10: L = 48, N = 4:
+  1111 < 0022 < 0112 < 0202 (my energies = theirs + Nτ); L = 32, N = 8: 4400 14.590, 4040 14.712, 8000 16.779
+  (= theirs + 0.8). 2222 at L = 32 is beyond my basis size (no momentum resolution), so I take their 12.03 + 0.8.
+* **Finite density** (`m4_lam2.py`, all contents): at λ = 10, four-residue sectors win at L = 24, N = 6 for
+  τ = 0.1, 0.3 and even 1 (1122 lowest), and at L = 28, N = 6, 7 (1122, 1123). But at **λ = 3** (the claimed
+  threshold), L = 24, N = 6: 0033 6.127 ≈ 0303 6.127 ≪ 0123 7.382: **only two residues mix**. With W = 0, λ = 10 all
+  contents lie within 0.002 of each other (a jammed, nearly classical regime) and the single-residue sector is only
+  0.17 above. The two-body criterion does not carry over to finite density at λ = 3.
+* Conversely, at τ = 1 (where the two-body table says m = 4 demixes even at λ = 1000t) the four-residue sector 1122
+  is lowest at L = 24, N = 6, λ = 10 (16.038 vs single 17.611). The two-body map is not predictive at these
+  densities in either direction. Near-degeneracies such as 1122/1212 (1e-4 apart at τ = 0.1) indicate that label
+  exchange is very slow there, so these points are close to frozen label order.
+* So within the phenomenological model, all-residue mixing at m = 4 needs λ ≈ 10t ≫ t, W → ∞, τ ≤ 0.1t: three
+  tuned non-literal knobs, on top of the r⁶ hierarchy.
+
+## E3. effective/README.md §3, §5: label chains with c_label = m − 1; m = 3 literal point c_label = 2.03
+
+Claim: "a_like > a_e is a mixed label liquid with c_label = m − 1"; "For the m = 3 literal mixing point
+(Vp = Vm = −2.25t), c_label = 2.03 (N = 48, χ = 300)".
+
+Verdict: **the uniform-chain statement stands as a statement about the chain; the m = 3 application is contradicted
+by direct ED of the ladder.**
+* c_label = 2.03 means all three residues mix. Direct ED of the leading ladder model at the same point
+  (`m3_dilution.py`, N = 6, units of t, +Nτ): L = 24: 033 1.589 < 123 2.365 < 006 2.803 ≈ 222 2.805; L = 30:
+  033 1.153 < 123 1.464 < 222 1.576 < 006 2.081. The effective team's own §6 (L = 36, 48) gives the same order.
+  The gap Δ = E(123) − E(033) is 0.776, 0.311 (L = 24, 30, V = −2.25), 0.142 (L = 36, V = −2.3), 0.049
+  (L = 48, V = −2.2). Δ·L³ = 10700, 8400, 6600, 5400: the gap falls like the label energy scale (ρ³ per particle,
+  so ∝ L⁻³ at fixed N), with a positive coefficient that extrapolates linearly in 1/L to about +100, not to a sign
+  change. So the two-residue preference is a label-scale effect, not a high-density correction, and the fitted
+  label chain (whose ground state mixes three labels) does not describe the microscopic model at these densities.
+  The "dilute limit ρ|a| ≪ 1" is also not reached: a_like ≈ −6 rungs and ρ = N/(2L) gives ρ|a| ≈ 0.4–0.75 here.
+* Until the label chain reproduces the content ordering of the direct ED, c_label values from fitted chains should
+  be reported as properties of the chain, not of the ladder.
+* Even taken at face value, c_label is the label-sector c at a velocity ∝ ρ³|G|, far below the charge velocity, so any
+  Casimir/finite-size c of the full ladder would read Σ c v / v_min (round-1 failure mode). DMRG of the label chain
+  alone avoids this, which is the right tool, but c_even/c_odd = 3.41/2.31 (m = 4) shows the N = 48 fit is ±0.5.

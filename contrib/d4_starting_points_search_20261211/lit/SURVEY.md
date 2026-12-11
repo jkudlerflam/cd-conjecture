@@ -1,6 +1,6 @@
 # d = 4 nearest-neighbour chains: largest known c, bounds, starting points
 
-Status: draft, not yet adversarially checked
+Status: draft, adversarially checked 2026-12-11 (see [../adversary/ATTACK.md](../adversary/ATTACK.md) C6); corrections applied in place and marked *Correction*.
 
 Literature agent, 2026-12-11. Scope: translation-invariant (TI), Hermitian, strictly nearest-neighbour (NN) chains on (C^4)^⊗L,
 the Latorre–Sierra bound c ≤ d − 1 = 3. Complements `lit.md` §2(c), which already lists SU(4)_1 (c = 3), spin-3/2
@@ -18,7 +18,7 @@ contraction (K = 4 P_0 on spin-3/2, [own, numerically checked]).
 | SU(4) ULS (spin-3/2 / spin-orbital / ladder rung) | +P = P_3+P_1−P_2−P_0 = −(9/8)[X − (44/81)X² − (16/81)X³] + const | **3** (SU(4)_1) | yes | yes | Sutherland 1975; 2311.08099 | [read] |
 | Kugel–Khomskii region V (incl. SO(4) ladder J_4 ≥ 4J_1) | (S·S + x)(T·T + y), x, y below SU(4) pt. | **3** (≈ SU(2)_2×SU(2)_2, two velocities) | yes | yes (site = spin⊗orbital) | Itoi–Qin–Affleck cond-mat/9910109; Azaria et al. cond-mat/9903047; Fuji et al. 2602.17029 | [read] |
 | Sp(4)=SO(5) spin-3/2 line, J_0 < J_2 | −(J_0 P_0 + J_2 P_2) | gapless; c not stated (3 near SU(4)? see §1.1) | yes | yes | Hung–Wang–Wu 1103.1926; Wu cond-mat/0409247 | [read] |
-| Sp(4) integrable point | P + K/3 = −(2/3)(P_0 + 3P_2) + 1 | **2** (4 Majoranas, not Sp(4)_1) | yes | yes | Martins cond-mat/0012159 | [read]+[own] |
+| Sp(4) integrable point | P + K/3 = −(2/3)(P_0 + 3P_2) + 1 | ≈ 3 [numerical, adversary C6]; the earlier "2" over-read Martins' abstract | yes | yes | Martins cond-mat/0012159 | [numerical] |
 | Spin-3/2 Takhtajan–Babujian | P_1 + (3/2)P_2 + (11/6)P_3 ∝ −X + (8/27)X² + (16/27)X³ | 9/5 (SU(2)_3) | yes | yes | LS 2403.17242 table | [read]+[own] |
 | Spin-3/2 bilinear–biquadratic–bicubic, LL phase / DM–LL line | J X + K X² + L X³ | 1 (SU(2)_1); tetramer phase "maybe critical" | yes | yes | Chen–Hu–Pan–Wang 2311.08099 | [read] |
 | Spin-3/2 J_1–J_2–J_3 | J_1 X + J_2 S_{i−1}·S_{i+1} + 3-site | 9/5 (SU(2)_3 lines) | yes | **no** (NNN + 3-site) | Chepiga–Affleck–Mila 2002.08982 | [read] |
@@ -62,7 +62,8 @@ marginal deformation of it. I found no d = 4 NN example with 3 < c, and none wit
   - Phase diagram [read, 1103.1926]: dimerized for J_0 > J_2; "gapless spin liquid" with four-site periodicity and exponent ≈ 1.5
     for J_0 ≤ J_2. No central charge is given there, and Wu's bosonization (cond-mat/0409247) [read] identifies the gapless phase
     with the SU(4) Heisenberg model and also gives no c.
-  - **Tension [own].** If the whole J_0 < J_2 region were a single SU(4)_1-like phase with c = 3, the integrable point with c = 2
+  - *Correction (adversary C6).* Martins' abstract gives no coupling ratio or regime, only "2N Majoranas"; the ratio 1:3 and the sign above are this survey's own. Numerically, the critical sign h = −(2/3)P_0 − 2P_2 reads c_mid(8,16) = 3.44 and c_mid(16,32) = 3.15 on open DMRG chains, against 3.18 / 3.00 for SU(4) at the same settings, so c = 2 is excluded at these sizes and the point is consistent with the c = 3 gapless phase (c = 5/2 not strictly excluded). The opposite sign has a degenerate, frustration-free ground state. The tension below is resolved in favour of c ≈ 3.
+  - **Tension [own, now resolved; see correction above].** If the whole J_0 < J_2 region were a single SU(4)_1-like phase with c = 3, the integrable point with c = 2
     could not lie inside it. So either the c = 2 claim refers to a different sign or regime, or the J_0 < J_2 side holds a
     c = 3 → c = 2 transition. This should be resolved numerically. It is cheap (one parameter) and directly relevant: it tells
     us whether Sp(4)-invariant deformations can *raise* c anywhere.
@@ -123,7 +124,7 @@ marginal deformation of it. I found no d = 4 NN example with 3 < c, and none wit
   [read, Rossini–Vicari 2601.18922].
 - Fateev–Zamolodchikov Z_4 is c = 1 (Z_4 parafermion = orbifold boson at a special radius); the chiral clock gives c ≤ 1 [recalled].
 - Two-qubit site, decoupled: c = c_A + c_B ≤ 2 [own]. With Kugel–Khomskii coupling it reaches SU(4)_1 (c = 3) above.
-- Free-fermion cap: the free-fermion NN bound c ≤ log₂ d (lit.md §2(a), [own] there) caps every
+- Free-fermion cap: the free-fermion NN bound c ≤ log₂ d (lit.md §2(a), [own]; scope: chains quadratic in JW Majoranas, see ../search_clock and adversary C1) caps every
   Jordan–Wigner-free d = 4 chain at **c = 2**.
 
 ### 1.5 Anyonic and constrained chains
@@ -164,7 +165,7 @@ marginal deformation of it. I found no d = 4 NN example with 3 < c, and none wit
 
 - **No known d = 4 NN realization of a unitary c > 3 CFT.** Specifically:
   - Sp(4)_2 ≅ SO(5)_2 (c = 4): none found. The natural Sp(4) TB-analogue would need the 5 or 10 at each site. On the 4, the
-    integrable point gives c = 2, not even Sp(4)_1 (5/2) [read, Martins].
+    integrable point reads c ≈ 3 numerically (adversary C6), not more.
   - SU(2)_k with k ≥ 4 at spin 3/2: not expected (k ≤ 2s); SU(2)_3 (9/5) is the maximum reported.
   - SU(4)_1 ⊗ Ising (3.5), SU(4)_1 ⊗ anything: none found.
   - Two copies of SU(2)_2: c = 3 (KK region V), not more.

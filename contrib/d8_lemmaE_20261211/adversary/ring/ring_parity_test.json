@@ -1,0 +1,202 @@
+[
+ {
+  "L": 4,
+  "letters": 4,
+  "label": "full (D odd, E even, mobile, cross cut)",
+  "beta": 0.7,
+  "Z_spin": 45.73687065392901,
+  "left-string, sigma-twist": -0.020321391838887332,
+  "right-string, sigma-twist": -0.020321391838887176,
+  "no-string(spin op), sigma-twist": -0.005186081564171761
+ },
+ {
+  "L": 4,
+  "letters": 4,
+  "label": "full (D odd, E even, mobile, cross cut)",
+  "beta": 3.0,
+  "Z_spin": 1237.6741093490516,
+  "left-string, sigma-twist": -0.06124000523344213,
+  "right-string, sigma-twist": -0.06124000523342872,
+  "no-string(spin op), sigma-twist": -0.09737797540253448
+ },
+ {
+  "L": 5,
+  "letters": 4,
+  "label": "full (D odd, E even, mobile, cross cut)",
+  "beta": 0.7,
+  "Z_spin": 117.98635307961447,
+  "left-string, sigma-twist": -0.027055196458920888,
+  "right-string, sigma-twist": -0.027055196458920766,
+  "no-string(spin op), sigma-twist": -0.006484767881620225
+ },
+ {
+  "L": 5,
+  "letters": 4,
+  "label": "full (D odd, E even, mobile, cross cut)",
+  "beta": 3.0,
+  "Z_spin": 5629.185833332329,
+  "left-string, sigma-twist": -0.08335312833613134,
+  "right-string, sigma-twist": -0.08335312833614669,
+  "no-string(spin op), sigma-twist": -0.10945466219071538
+ },
+ {
+  "L": 4,
+  "letters": 3,
+  "label": "D only, mobile",
+  "beta": 0.7,
+  "Z_spin": 27.323040526863444,
+  "left-string, sigma-twist": -0.026178317329263928,
+  "right-string, sigma-twist": -0.026178317329263928,
+  "no-string(spin op), sigma-twist": -0.007247301146185795
+ },
+ {
+  "L": 4,
+  "letters": 3,
+  "label": "D only, mobile",
+  "beta": 3.0,
+  "Z_spin": 1095.9962203289274,
+  "left-string, sigma-twist": -0.06414565520553092,
+  "right-string, sigma-twist": -0.06414565520552738,
+  "no-string(spin op), sigma-twist": -0.10314615647945834
+ },
+ {
+  "L": 5,
+  "letters": 3,
+  "label": "D only, mobile",
+  "beta": 0.7,
+  "Z_spin": 61.7226767914249,
+  "left-string, sigma-twist": -0.03485037598302339,
+  "right-string, sigma-twist": -0.03485037598302316,
+  "no-string(spin op), sigma-twist": -0.00911271436978018
+ },
+ {
+  "L": 5,
+  "letters": 3,
+  "label": "D only, mobile",
+  "beta": 3.0,
+  "Z_spin": 4720.238096436323,
+  "left-string, sigma-twist": -0.09052016049419367,
+  "right-string, sigma-twist": -0.09052016049418539,
+  "no-string(spin op), sigma-twist": -0.11583092684747792
+ },
+ {
+  "L": 6,
+  "letters": 3,
+  "label": "D only, mobile",
+  "beta": 0.7,
+  "Z_spin": 140.33184560562032,
+  "left-string, sigma-twist": -0.04387622698272068,
+  "right-string, sigma-twist": -0.04387622698272068,
+  "no-string(spin op), sigma-twist": -0.011026960188918255
+ },
+ {
+  "L": 6,
+  "letters": 3,
+  "label": "D only, mobile",
+  "beta": 3.0,
+  "Z_spin": 20977.551305494846,
+  "left-string, sigma-twist": -0.136792942613635,
+  "right-string, sigma-twist": -0.13679294261363725,
+  "no-string(spin op), sigma-twist": -0.14705217534141055
+ },
+ {
+  "L": 7,
+  "letters": 3,
+  "label": "D only, mobile",
+  "beta": 0.7,
+  "Z_spin": 319.626372228325,
+  "left-string, sigma-twist": -0.05328860863112646,
+  "right-string, sigma-twist": -0.05328860863112646,
+  "no-string(spin op), sigma-twist": -0.012922238184689348
+ },
+ {
+  "L": 7,
+  "letters": 3,
+  "label": "D only, mobile",
+  "beta": 3.0,
+  "Z_spin": 98670.39580934828,
+  "left-string, sigma-twist": -0.15874564984041462,
+  "right-string, sigma-twist": -0.15874564984040843,
+  "no-string(spin op), sigma-twist": -0.16450348542806906
+ },
+ {
+  "L": 5,
+  "letters": 3,
+  "label": "D only, STATIC",
+  "beta": 0.7,
+  "Z_spin": 58.399530883783946,
+  "left-string, sigma-twist": -0.007478640293729222,
+  "right-string, sigma-twist": -0.007478640293729222,
+  "no-string(spin op), sigma-twist": -0.005687218055775784
+ },
+ {
+  "L": 5,
+  "letters": 3,
+  "label": "D only, STATIC",
+  "beta": 3.0,
+  "Z_spin": 4957.9819129047155,
+  "left-string, sigma-twist": -0.0704998717541051,
+  "right-string, sigma-twist": -0.07049987175410106,
+  "no-string(spin op), sigma-twist": -0.11803237789165584
+ },
+ {
+  "L": 6,
+  "letters": 3,
+  "label": "D only, STATIC",
+  "beta": 0.7,
+  "Z_spin": 131.27118868575866,
+  "left-string, sigma-twist": -0.01087270997754323,
+  "right-string, sigma-twist": -0.010872709977543013,
+  "no-string(spin op), sigma-twist": -0.007314794003936101
+ },
+ {
+  "L": 6,
+  "letters": 3,
+  "label": "D only, STATIC",
+  "beta": 3.0,
+  "Z_spin": 22165.766507858654,
+  "left-string, sigma-twist": -0.09171045566152686,
+  "right-string, sigma-twist": -0.09171045566152686,
+  "no-string(spin op), sigma-twist": -0.15094960228861753
+ },
+ {
+  "L": 5,
+  "letters": 3,
+  "label": "g=0 control (no odd constituents)",
+  "beta": 0.7,
+  "Z_spin": 50.58175811916453,
+  "left-string, sigma-twist": -1.123792864749615e-15,
+  "right-string, sigma-twist": -1.123792864749615e-15,
+  "no-string(spin op), sigma-twist": -1.123792864749615e-15
+ },
+ {
+  "L": 5,
+  "letters": 3,
+  "label": "g=0 control (no odd constituents)",
+  "beta": 3.0,
+  "Z_spin": 2419.9140712171243,
+  "left-string, sigma-twist": -4.284548663745136e-14,
+  "right-string, sigma-twist": -4.284548663745136e-14,
+  "no-string(spin op), sigma-twist": -4.284548663745136e-14
+ },
+ {
+  "L": 6,
+  "letters": 3,
+  "label": "g=0 control (no odd constituents)",
+  "beta": 0.7,
+  "Z_spin": 110.47042538784578,
+  "left-string, sigma-twist": 3.087346789581317e-15,
+  "right-string, sigma-twist": 3.087346789581317e-15,
+  "no-string(spin op), sigma-twist": 3.087346789581317e-15
+ },
+ {
+  "L": 6,
+  "letters": 3,
+  "label": "g=0 control (no odd constituents)",
+  "beta": 3.0,
+  "Z_spin": 9037.90398324905,
+  "left-string, sigma-twist": 7.024054504386191e-14,
+  "right-string, sigma-twist": 7.024054504386191e-14,
+  "no-string(spin op), sigma-twist": 7.024054504386191e-14
+ }
+]

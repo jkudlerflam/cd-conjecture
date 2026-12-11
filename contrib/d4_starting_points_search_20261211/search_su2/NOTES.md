@@ -144,7 +144,7 @@ the largest to the smallest nonzero |coefficient| in the stated basis.
    This has the highest c_half here, but it is within noise of 3.
 4. p4top (spin-3/2): λ = (0, −0.382, −0.830, −0.406), i.e. h = 0.0120 S·S + 0.0773 (S·S)² + 0.0034 (S·S)³ + const.
    2 params, max/min 22.7. c_half 3.00.
-6. p4c (spin-3/2): λ = (0, 0.711, −0.644, −0.283) = −0.722 S·S + 0.2892 (S·S)² + 0.1037 (S·S)³ + const; 2 params, max/min 7.0. c_half 3.25: **the largest c_half found**, but it sits at
+6. p4c (spin-3/2): λ = (0, 0.711, −0.644, −0.283) = −0.722 S·S + 0.2892 (S·S)² + 0.1037 (S·S)³ + const; 2 params, max/min 7.0. c_half 3.25: **the largest c_half found** (*adversary C3: not evidence for c > 3 — open DMRG at L ≤ 32 reads below the SU(4) calibration, the soft mode is a descending S = 3–4 multiplet, and just past p4c the ground state turns high-spin; 3.25 is a finite-size precursor of that level crossing*), but it sits at
    a phase boundary with v ≈ 0.15, so it is unresolved and probably a finite-size bump.
 5. p4b (spin-3/2): λ = (0, −0.077, −0.945, −0.317), i.e. h = −0.2236 S·S + 0.1803 (S·S)² + 0.0413 (S·S)³ + const.
    max/min 5.4. c_half 2.99.

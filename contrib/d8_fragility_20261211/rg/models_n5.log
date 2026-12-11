@@ -1,0 +1,17 @@
+wall_n5 t=1.685e-11 lamC=0.09 strong l=4.409 s=0.3968 R3L2<-L0R5
+wall_n5 t=5.368e-12 lamC=0.00914 strong l=50.45 s=0.4609 L2R3<-L0R5
+wall_n5 t=1.710e-12 lamC=0.000928 strong l=534.6 s=0.4959 L2R3<-L0R5
+wall_n5 t=5.450e-13 lamC=9.42e-05 strong l=5306 s=0.4996 L2R3<-L0R5
+wall_n5 t=1.736e-13 lamC=9.56e-06 strong l=5.231e+04 s=0.5 L2R3<-L0R5
+wall_n5 t=5.532e-14 lamC=9.7e-07 strong l=5.153e+05 s=0.5 R3L2<-L0R5
+wall_n5 t=1.763e-14 lamC=9.85e-08 strong l=5.076e+06 s=0.5 R3L2<-L0R5
+wall_n5 t=5.616e-15 lamC=1e-08 strong l=5e+07 s=0.5 L2R3<-L0R5
+wall_n5 C=3.17e+20 fwd=3.17e+20 exact nonfwd 3 Lambda 0.1 l_last 25.3
+    L0R5<-L1R4 q=0 amp~=6.274e+10 dDelta/unit=-5.11e+19
+    L0R5<-L2R3 q=0 amp~=3.17e+20 dDelta/unit=-6.341e+20
+    L1R4<-L2R3 q=0 amp~=6.274e+10 dDelta/unit=-5.11e+19
+    L0R4<-L1R3 q=1.05e-12 amp~=1.33e+20 dDelta/unit=-2.659e+20
+    L1R5<-L2R4 q=1.05e-12 amp~=1.33e+20 dDelta/unit=-2.659e+20
+    L0L2<-R3R5 q=2.02e-10 amp~=3.17e+20 dDelta/unit=6.341e+20
+    L0L1<-R3R4 q=2.03e-10 amp~=1.33e+20 dDelta/unit=2.659e+20
+    L1L2<-R4R5 q=2.03e-10 amp~=1.33e+20 dDelta/unit=2.659e+20

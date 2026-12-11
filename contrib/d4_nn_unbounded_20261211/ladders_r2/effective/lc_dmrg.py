@@ -88,5 +88,11 @@ if __name__ == '__main__':
     cont = [int(x) for x in sys.argv[6].split(',')] if len(sys.argv) > 6 else None
     E, S, psi = run(m, N, chi, A, G, cont)
     ce, call = cfit(S, N)
+    sel = (np.arange(1, N) >= max(2, N // 8)) & (np.arange(1, N) <= N - max(2, N // 8))
+    xx = np.log((2 * N / np.pi) * np.sin(np.pi * np.arange(1, N) / N))
+    cwide = 6 * np.polyfit(xx[sel], S[sel], 1)[0]
+    json.dump(dict(m=m, N=N, chi=chi, A=A, G=G, E=E, S=list(map(float, S))),
+              open('data/S_m%d_N%d_chi%d_%s.json' % (m, N, chi, abs(hash((tuple(A), tuple(G)))) % 10**6), 'w'))
+    print('c_wide(N/8..7N/8) %.3f' % cwide)
     print('m %d N %d chi %d E %.10f  c_even %.3f c_odd %.3f c_all %.3f  Smid %.4f  chi_max_used %d' %
           (m, N, chi, E, ce[0], ce[1], call, S[N // 2 - 1], max(psi.chi)))

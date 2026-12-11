@@ -97,7 +97,8 @@ class TwoBody:
             cands.append(((0, li), ((xj - xi) % L, lj)))
         return min(cands)
 
-    def spectrum(self, L, delta, k=3):
+    def spectrum(self, L, delta, k=3, wall=None):
+        """wall: exclude relative coordinates r = x2 - x1 in [wall, wall+m) (Dirichlet wall; unlike pairs only)."""
         m = self.m
         assert L % m == 0
         identical = (delta == 0)
@@ -107,7 +108,7 @@ class TwoBody:
                 if x2 % m != delta: continue
                 for l2 in range(2):
                     cfg = ((0, l1), (x2, l2))
-                    if self.ok(cfg, L):
+                    if self.ok(cfg, L) and not (wall is not None and wall <= x2 < wall + m):
                         states.add(self.canon(cfg, L, identical))
         states = sorted(states)
         idx = {s: i for i, s in enumerate(states)}
@@ -125,12 +126,12 @@ class TwoBody:
             for i in range(2):
                 for sgn in (1, -1):
                     c2 = self.move(s, i, sgn * m, L)
-                    if self.ok(c2, L):
+                    if self.ok(c2, L) and self.canon(c2, L, identical) in idx:
                         r = idx[self.canon(c2, L, identical)]
                         R.append(r); Cc.append(ci); V.append(-self.t * np.sqrt(per[ci] / per[r]))
                 if self.tau:
                     c2 = self.move(s, i, 0, L, dl=1)
-                    if self.ok(c2, L):
+                    if self.ok(c2, L) and self.canon(c2, L, identical) in idx:
                         r = idx[self.canon(c2, L, identical)]
                         R.append(r); Cc.append(ci); V.append(self.tau * np.sqrt(per[ci] / per[r]))
             if self.X:
@@ -140,7 +141,7 @@ class TwoBody:
                     if (xb - xa) % L in (1, L - 1):
                         # (A_x,B_x+1) <-> (B_x,A_x+1): both particles switch legs in place
                         c2 = ((x1, 1 - l1), (x2, 1 - l2))
-                        if self.ok(c2, L):
+                        if self.ok(c2, L) and self.canon(c2, L, identical) in idx:
                             r = idx[self.canon(c2, L, identical)]
                             R.append(r); Cc.append(ci); V.append(self.X * np.sqrt(per[ci] / per[r]))
         n = len(states)

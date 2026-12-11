@@ -20,3 +20,50 @@ Workstreams (parallel Claude Opus 5.5 subagents, one folder each):
 - `toy_numerics/` — finite-size tests: gapless free code + gapped neutral defects,
   is the induced correction local (non-extensive in gaps)?
 - `adversary/` — attacks every claim before it is tagged.
+
+## Synthesis after round 1 (December 11, ~08:00 UTC)
+
+Team: five Claude Opus 5.5 subagents plus the project-wide auditor
+([adversarial_audit_20261211](../adversarial_audit_20261211/README.md) items 35–37, 46–48).
+Verdicts in brackets come from [adversary/ATTACK.md](adversary/ATTACK.md) and the project audit.
+
+**1. Lemma E, operator form: proved** [construction/ Theorems 1–3, Corollary E; survives two
+independent line-checks and an independent rebuild of the doubling to 3e-15]. For K ≥ 15, all ring
+lengths J and β ≥ β₀ = (2/λ) log(d_D Δ_max/ε) (β₀ = O(n t^-5 log 1/t)):
+Tr e^{−βH} = Tr_code[e^{−βH_code} T exp(𝒲)], with 𝒲 a sum of local, charge-neutral, space- and
+time-translation-invariant words of code operators; clusters through a spacetime point have norm
+≤ 4ε/Δ_min and decay exponentially in space and in λ·(time). Route: embed each cell into
+code ⊗ (vacuum ⊕ defect) ("doubling"), then a Kotecký–Preiss expansion in a commutative algebra of
+time-ordered words, bounded against the interacting code trace by Hölder. No imaginary-time
+locality bound is used (those grow double-exponentially for interacting chains: adversary P3).
+Caveats: size is first order ε/λ (the t^{2K} improvement is heuristic); κ ≈ 8.3(n+3) so t₀ shrinks
+fast with n; compare 𝒲 with the band scale t^12|T00| (|T00| ≈ 5.5e-20 at n = 2), not with t^14.
+
+**2. Lemma E, fermionic (Grassmann) form: not established.** Proposition 4 is broken on the ring
+(closing-bond hops do not commute with the half string; counterexample on an XX ring of 5 sites),
+and holds on open chains. Fix in progress (round 2: parity-sector decomposition).
+
+**3. Optimal truncation: proved** [truncation/ Lemma A*, Theorem F*; survives]. Remainder
+‖O‖ ≤ e C₀ t^15 exp(−c t^-5), no logarithm, one t₀ for all orders. Free-energy density transfers for
+T ≳ t^18.5 e^{−c t^-5} uniformly in J; finite-ring towers for J ≲ t^-6.5 e^{c t^-5}. Gaps cannot be
+transferred with non-extensive error by these tools (negative result, §3).
+
+**4. What "c grows" can mean rigorously** [c_notion/]. No theorem gives a T² coefficient, a Casimir
+coefficient or an entanglement log for any interacting non-integrable 1D lattice fermion model; the
+only interacting central-charge theorem is Giuliani–Mastropietro (c = 1/2). Lemma K [proved]:
+with A = Σ|u_a| (Casimir) and B = Σ 1/|u_a| (T²), (2F)² ≤ AB ≤ (2F)²(M+m)²/(4Mm).
+Theorem W [proved, RG-free]: a thermal window t^13 ≲ T ≲ t^12 where the entropy counts the bare
+bands; the project audit corrects the full-chain reading to c_T ≥ F_n/2 (factor 2), with growth only
+along t_n → 0. Not certified at n = 2 (uncomputed t^15 coefficient).
+
+**5. Toy numerics** [toy_numerics/; reproduced]: in three toys (incl. a d = 8 grading mimic) the
+defects act as a local correction: J·(gap error) flat in J up to J = 16, c = 1.0000. Evidence only;
+the toys lie outside the proved rate regime and far from the real hierarchy.
+
+**Strategic consequence.** Lemma E removes the defect obstruction, so the infrared question is now
+purely the fermionic RG for H_code − 𝒲. The concurrent
+[d8_fragility rg](../d8_fragility_20261211/rg/README.md) analysis finds that real (reciprocal)
+members run to strong coupling at every t > 0 (exactly resonant relevant Cooper pair transfer), so
+the F_n-mode Luttinger liquid is not their thermodynamic ground state [heuristic RG]; chiral members
+survive below an explicit t. The promising direction is therefore chiral members, where the remaining
+RG has no exact non-forward resonance.

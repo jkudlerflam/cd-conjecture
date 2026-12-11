@@ -11,7 +11,7 @@ reviewed this. All code here is independent: `bonds.py`, `edring.py`, `dmrg_open
 |---|---|
 | C1 free-fermion cap c ≤ 2 | **stands with correction** (scope wording only) |
 | C2 two copies = range-3 doubling; "c ≤ 3 at d=4 ⇒ c ≤ 3/2 for qubit chains" | **stands** (add the two-different-chains form) |
-| C3 p4c c_half = 3.25: any c > 3? | value **reproduced** (3.253); the c > 3 reading is **broken** (open-chain DMRG to L = 32 reads p4c *below* SU(4)); "gapless c ≈ 3" is **not yet checkable** |
+| C3 p4c c_half = 3.25: any c > 3? | value **reproduced** (3.253); the c > 3 reading is **broken**: open DMRG reads p4c below SU(4), and the soft mode is a high-spin multiplet that becomes the ground state just past p4c (ferrimagnetic-like level crossing); whether p4c itself has c = 3 is **not yet checkable** |
 | C4 four-spin chain 4(S·S)(T·T), c ≈ 3 | **stands** (open DMRG matches SU(4) to ±0.01 up to L = 32) |
 | C5 anisotropic SU(4), c ≈ 3 for Δ < 1 | **stands** at Δ = 0.5, 0, −0.5; "c = 3 is the maximum in the family" is **heuristic only** |
 | C6 literature: Sp(4) integrable point "c = 2" | **broken / needs correction**: numerically c ≈ 3 (≥ 3 at L ≤ 32), not 2 |
@@ -104,22 +104,52 @@ What this shows:
 * p4c needs much larger chi than SU(4) at the same L (trunc 3e-6 at chi = 600, L = 24, against 2e-7 for SU(4)). It
   has a slow mode (v about 0.15 on the ring) and near-degenerate open-chain levels (the open L = 8 gap is 0.016). This
   fits a phase boundary or a nearby level crossing, not a clean CFT at these sizes.
-* What I cannot decide: whether p4c is gapless with c = 3 (SU(4)_1 basin plus a soft mode), or c < 3 / first-order. The
-  open c_mid falls faster with L than SU(4)'s does (2.95, then about 2.9, then ≥ 2.43 with truncation), which leans
-  slightly toward the edge of the c = 3 region, but it is not conclusive.
+* What I cannot decide: whether p4c is still inside the c = 3 singlet phase or already at the singlet/high-spin
+  transition in the thermodynamic limit. The crossing moves with L. Its finite-size precursor (a descending S = 3, 4
+  multiplet) explains both the ring bump and the slow DMRG convergence. A c > 3 multicritical point is not supported:
+  the neighbouring phase is ferrimagnetic-like, not an extra CFT sector.
 
 Cut SU(4) → p4c. My parametrisation: μ = (1 − t) μ̂_SU4 + t μ̂_p4c, with λ_0 = 0 and unit-normalised μ̂. It
-reproduces both endpoints, but t is my reconstruction of the teammates' cut. Open-chain Smid:
-see `data/dmrg_open.jsonl` and the update section below.
+reproduces both endpoints, but t is my reconstruction of the teammates' cut.
+
+**The key finding: p4c sits next to a level crossing into a high-spin ground state.** Exact L = 8 ED with the total
+spin measured (`stot_check.py`, `data/stot_check.txt`):
+
+| t | OBC: GS S; first excitation (gap, S) | PBC: GS S; first excitation (gap, S) |
+|---|---|---|
+| 0 (SU(4)) | 0; (0.124, mixed SU(4) multiplet) | 0; (0.327, SU(4) multiplet) |
+| 0.85 | 0; (0.031, S = 3) | 0; (0.097, S = 4) |
+| 1 (p4c) | 0; (**0.016, S = 3**) | 0; (**0.054, S = 4**) |
+| 1.15 | **S = 7** (S = 8 at +0.001) | **S = 8** (singlet at +0.014) |
+| 1.3 | **S = 8** | **S = 8** |
+
+So the "slow mode" at p4c (ring v ≈ 0.15, L·gap ≈ 0.43) is a high-spin (S = 3, 4 at L = 8) multiplet that comes down
+and crosses the singlet between t = 1 and t = 1.15. Beyond that the ground state is partially polarised
+(ferrimagnetic-like, S = L at L = 8).
+
+Open DMRG along the cut (S^z = 0 sector, chi 400):
+
+| t | Smid at L = 8 / 16 / 24 | c_mid(8,16) | c_mid(16,24) |
+|---|---|---|---|
+| 0.85 | 1.639 / 2.016 / 2.218 | 3.26 | 3.00 |
+| 1.15 | 2.266 / 3.136 / 3.270 | 7.5 | 1.97 |
+| 1.3 | 2.006 / 2.688 / 2.791 | 5.9 | 1.53 |
+
+At t = 1.15 and 1.3 the S^z = 0 state is one member of a large-S multiplet, and its entropy is a multiplet-counting
+artefact, not a CFT entanglement. The bump does not grow into a larger-c region. It marks the approach to a
+**singlet / high-spin level crossing, which is first-order-like** at L = 8; the order of the transition in the
+thermodynamic limit is not determined. Within the singlet phase (t = 0.85) c_mid tracks SU(4): 3.26/3.00 against
+3.18/3.04.
 
 Required wording for C3: "p4c: ring c_half(8→12) = 3.25 [reproduced independently]. Open-chain DMRG at L ≤ 32 reads
-p4c *below* the SU(4) calibration at equal sizes (c_mid(8,16) = 2.95 vs 3.18), so the 3.25 is a boundary-condition-
-dependent finite-size bump at the edge of the period-4 region. There is no evidence for c > 3. Whether p4c is c = 3
-gapless or a transition point is unresolved."
+p4c *below* the SU(4) calibration at equal sizes (c_mid(8,16) = 2.95 vs 3.18). Exact L = 8 ED shows the soft mode is
+a descending S = 3–4 multiplet. Slightly beyond p4c along the cut, the ground state becomes high-spin (S = L at L = 8),
+i.e. a singlet / ferrimagnetic-like level crossing. The 3.25 is a finite-size precursor of that crossing, not evidence
+for c > 3. Whether p4c is c = 3 or at the transition is unresolved."
 
 ## C4 — four-spin chain 4(S·S)(T·T): stands
 
-Open DMRG with U(1)×U(1). Smid = 1.4689, 1.8365, 2.0415, and 2.2008 (L = 32, chi = 600):
+Open DMRG with U(1)×U(1). Smid = 1.4689, 1.8365, 2.0415, and 2.1830 (L = 32, chi = 600, trunc 7e-7):
 
 | pair | four-spin | SU(4) |
 |---|---|---|
@@ -210,3 +240,6 @@ the 1D cuts examined, no c increased monotonically with a parameter. This is a s
 search of generic d = 4 bonds; [numerical, L ≤ 12 rings and L ≤ 32 open chains]."
 
 ## Update log
+
+* p4c L = 24 at chi = 900 and L = 32 at chi = 800 were stopped at the end of the session because they were over budget
+  (35 min, still running). So p4c c_mid at L ≥ 24 stays truncation-limited, biased low.

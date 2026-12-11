@@ -1,0 +1,8 @@
+{"direction": "V1>0 (Fermi orbital NN)", "C": 7.6145641697606235e+56, "exact_nonforward": 30, "reason": "strong", "s_star": 1.1946458333103187, "top": "L2R9<-L3R8"}
+{"direction": "V1<0 (Fermi orbital NN)", "C": 7.6145641697606235e+56, "exact_nonforward": 30, "reason": "strong", "s_star": 0.48013643551983104, "top": "L2R9<-L3R8"}
+{"direction": "random #0", "C": 4.767615135937411e+56, "exact_nonforward": 30, "reason": "strong", "s_star": 0.4801448387763216, "top": "L2R9<-L3R8"}
+{"direction": "random #1", "C": 2.9653867097385416e+56, "exact_nonforward": 30, "reason": "strong", "s_star": 0.48013569492333247, "top": "L3R8<-L2R9"}
+{"direction": "random #2", "C": 7.819218318754916e+56, "exact_nonforward": 30, "reason": "strong", "s_star": 0.48013381715821235, "top": "L3R8<-R9L2"}
+{"direction": "random #3", "C": 2.823491412289621e+56, "exact_nonforward": 30, "reason": "strong", "s_star": 0.4801254079748635, "top": "L2R9<-L3R8"}
+{"direction": "random #4", "C": 1.9293619873252772e+56, "exact_nonforward": 30, "reason": "strong", "s_star": 1.1946902416557905, "top": "L2R9<-L3R8"}
+{"direction": "random #5", "C": 2.1294681891030677e+56, "exact_nonforward": 30, "reason": "strong", "s_star": 0.4801315699701897, "top": "L2R9<-L3R8"}

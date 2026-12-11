@@ -1,0 +1,50 @@
+[
+ {
+  "L": 4,
+  "mobile": true,
+  "beta": 3.0,
+  "exact rule": -2.448009692428399e-14,
+  "P_code projector": -0.03534138132627712,
+  "cut twist sign from P_code": -0.06572723802714736
+ },
+ {
+  "L": 4,
+  "mobile": false,
+  "beta": 3.0,
+  "exact rule": -1.7033650597051863e-14,
+  "P_code projector": -0.04489538848696881,
+  "cut twist sign from P_code": -0.07232211531592364
+ },
+ {
+  "L": 5,
+  "mobile": true,
+  "beta": 3.0,
+  "exact rule": -3.5067730131587844e-14,
+  "P_code projector": -0.03275123543376661,
+  "cut twist sign from P_code": -0.08389527110739757
+ },
+ {
+  "L": 5,
+  "mobile": false,
+  "beta": 3.0,
+  "exact rule": 1.174019226693096e-14,
+  "P_code projector": -0.041445580524515906,
+  "cut twist sign from P_code": -0.09035118579589087
+ },
+ {
+  "L": 6,
+  "mobile": true,
+  "beta": 3.0,
+  "exact rule": 5.896364053163865e-15,
+  "P_code projector": -0.033429736432410866,
+  "cut twist sign from P_code": -0.11688604957310637
+ },
+ {
+  "L": 6,
+  "mobile": false,
+  "beta": 3.0,
+  "exact rule": -6.072662355920539e-15,
+  "P_code projector": -0.04221451153102043,
+  "cut twist sign from P_code": -0.12557919235661397
+ }
+]

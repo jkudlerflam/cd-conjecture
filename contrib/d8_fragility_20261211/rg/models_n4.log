@@ -1,0 +1,50 @@
+coef_n2 t=1.225e-03 lamC=0.09 strong l=5.146 s=0.4631 R2L1<-L0R3
+coef_n2 t=3.904e-04 lamC=0.00914 lmax l=7.255 s=0.06628 L0R3<-L0R3
+coef_n2 t=1.244e-04 lamC=0.000928 lmax l=7.255 s=0.006729 L0R3<-L0R3
+coef_n2 t=3.963e-05 lamC=9.42e-05 lmax l=7.255 s=0.0006831 L0R3<-L0R3
+coef_n2 t=1.263e-05 lamC=9.56e-06 lmax l=7.255 s=6.935e-05 L0R3<-L0R3
+coef_n2 t=4.024e-06 lamC=9.7e-07 lmax l=7.255 s=7.04e-06 L0R3<-L0R3
+coef_n2 t=1.282e-06 lamC=9.85e-08 lmax l=7.255 s=7.147e-07 L0R3<-L0R3
+coef_n2 t=4.085e-07 lamC=1e-08 lmax l=7.255 s=7.255e-08 L0R3<-L0R3
+coef_n2 t_c (no coupling reaches 1 before all near-resonant terms switch off) = 1.120e-03
+coef_n2 C=5.994e+04 fwd=5.994e+04 exact nonfwd 0 Lambda 0.1 l_last 6.254956137151701
+    L0R3<-L1R2 q=0.000192 amp~=5.905e+04 dDelta/unit=-1.181e+05
+wall_n2 t=1.082e-04 lamC=0.09 strong l=5.059 s=0.4553 L0R3<-L1R2
+wall_n2 t=3.448e-05 lamC=0.00914 strong l=54.23 s=0.4955 L1R2<-L0R3
+wall_n2 t=1.099e-05 lamC=0.000928 strong l=538.6 s=0.4995 L0R3<-L1R2
+wall_n2 t=3.500e-06 lamC=9.42e-05 strong l=5310 s=0.5 L0R3<-L1R2
+wall_n2 t=1.115e-06 lamC=9.56e-06 strong l=5.231e+04 s=0.5 R2L1<-L0R3
+wall_n2 t=3.553e-07 lamC=9.7e-07 strong l=5.153e+05 s=0.5 R2L1<-L0R3
+wall_n2 t=1.132e-07 lamC=9.85e-08 strong l=5.076e+06 s=0.5 L1R2<-L0R3
+wall_n2 t=3.607e-08 lamC=1e-08 strong l=5e+07 s=0.5 R3L0<-L1R2
+wall_n2 C=7.685e+06 fwd=7.685e+06 exact nonfwd 1 Lambda 0.1 l_last 15.489052822510104
+    L0R3<-L1R2 q=0 amp~=7.685e+06 dDelta/unit=-1.537e+07
+    L0L1<-R2R3 q=1.88e-08 amp~=7.685e+06 dDelta/unit=1.537e+07
+wall_n3 t=6.302e-07 lamC=0.09 strong l=3.077 s=0.2769 L0R4<-R3L1
+wall_n3 t=2.008e-07 lamC=0.00914 strong l=42.75 s=0.3906 L0R5<-L2R3
+wall_n3 t=6.398e-08 lamC=0.000928 strong l=595 s=0.5519 L0R5<-L2R3
+wall_n3 t=2.038e-08 lamC=9.42e-05 strong l=6079 s=0.5724 L0R5<-L2R3
+wall_n3 t=6.495e-09 lamC=9.56e-06 strong l=6.011e+04 s=0.5745 R5L0<-L2R3
+wall_n3 t=2.069e-09 lamC=9.7e-07 strong l=5.923e+05 s=0.5748 L0R5<-L2R3
+wall_n3 t=6.593e-10 lamC=9.85e-08 strong l=5.835e+06 s=0.5748 L0R5<-L2R3
+wall_n3 t=2.101e-10 lamC=1e-08 strong l=5.748e+07 s=0.5748 R5L0<-L2R3
+wall_n3 C=2.266e+11 fwd=2.265e+11 exact nonfwd 3 Lambda 0.1 l_last 20.769478912050378
+    L0R5<-L1R4 q=0 amp~=440.5 dDelta/unit=2.56e+11
+    L0R5<-L2R3 q=0 amp~=1.971e+11 dDelta/unit=-3.942e+11
+    L1R4<-L2R3 q=0 amp~=440.4 dDelta/unit=2.56e+11
+    L0R4<-L1R3 q=9.55e-11 amp~=2.266e+11 dDelta/unit=-4.531e+11
+    L1R5<-L2R4 q=9.55e-11 amp~=2.266e+11 dDelta/unit=-4.531e+11
+    L0L1<-R3R4 q=4.14e-09 amp~=2.266e+11 dDelta/unit=4.531e+11
+    L1L2<-R4R5 q=4.14e-09 amp~=2.266e+11 dDelta/unit=4.531e+11
+    L0L2<-R3R5 q=4.23e-09 amp~=1.971e+11 dDelta/unit=3.943e+11
+wall_n4 t=4.367e-09 lamC=0.09 strong l=5.056 s=0.455 L1R2<-L0R3
+wall_n4 t=1.392e-09 lamC=0.00914 strong l=54.23 s=0.4955 L1R2<-L0R3
+wall_n4 t=4.434e-10 lamC=0.000928 strong l=538.6 s=0.4996 L1R2<-L0R3
+wall_n4 t=1.413e-10 lamC=9.42e-05 strong l=5310 s=0.5 L0R3<-L1R2
+wall_n4 t=4.501e-11 lamC=9.56e-06 strong l=5.231e+04 s=0.5 L1R2<-L0R3
+wall_n4 t=1.434e-11 lamC=9.7e-07 strong l=5.153e+05 s=0.5 R3L0<-L1R2
+wall_n4 t=4.569e-12 lamC=9.85e-08 strong l=5.076e+06 s=0.5 L0R3<-L1R2
+wall_n4 t=1.456e-12 lamC=1e-08 strong l=5e+07 s=0.5 R2L1<-L0R3
+wall_n4 C=4.719e+15 fwd=4.719e+15 exact nonfwd 1 Lambda 0.1 l_last 18.548305296818082
+    L0R3<-L1R2 q=0 amp~=4.719e+15 dDelta/unit=-9.437e+15
+    L0L1<-R2R3 q=8.8e-10 amp~=4.719e+15 dDelta/unit=9.437e+15
