@@ -1,0 +1,26 @@
+{
+ "files": [
+  "contrib/typhon_d2_c2_reproduction_20261211/z2mps.py",
+  "contrib/typhon_d2_c2_reproduction_20261211/run.py",
+  "contrib/typhon_d2_c2_reproduction_20261211/smoke.py"
+ ],
+ "command": [
+  "python",
+  "contrib/typhon_d2_c2_reproduction_20261211/smoke.py",
+  "../results"
+ ],
+ "seed": {
+  "ed": 7,
+  "smoke_p153c_L64_P0": 11,
+  "smoke_p153c_L64_P1": 12,
+  "smoke_p153c_L64_P0_prod": 13,
+  "smoke_four_L32_P0": 14,
+  "smoke_four_L64_P0": 15
+ },
+ "resources": {
+  "cpus-per-task": 16,
+  "mem": "32G",
+  "time": "04:00:00",
+  "qos": "short"
+ }
+}

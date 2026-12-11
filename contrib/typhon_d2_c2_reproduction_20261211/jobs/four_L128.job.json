@@ -1,0 +1,27 @@
+{
+ "files": [
+  "contrib/typhon_d2_c2_reproduction_20261211/z2mps.py",
+  "contrib/typhon_d2_c2_reproduction_20261211/run.py",
+  "contrib/typhon_d2_c2_reproduction_20261211/plans/four_L128.json"
+ ],
+ "command": [
+  "python",
+  "contrib/typhon_d2_c2_reproduction_20261211/run.py",
+  "--plan",
+  "contrib/typhon_d2_c2_reproduction_20261211/plans/four_L128.json",
+  "--out",
+  "../results"
+ ],
+ "seed": {
+  "four_L128_P0_rand7000": 7000,
+  "four_L128_P0_rand7010": 7010,
+  "four_L128_P1_rand7001": 7001,
+  "four_L128_P1_rand7011": 7011
+ },
+ "resources": {
+  "cpus-per-task": 16,
+  "mem": "48G",
+  "time": "3-00:00:00",
+  "qos": "medium"
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "files": [
+  "contrib/typhon_d2_c2_reproduction_20261211/z2mps.py",
+  "contrib/typhon_d2_c2_reproduction_20261211/run.py",
+  "contrib/typhon_d2_c2_reproduction_20261211/plans/sym40_L256_seeds.json"
+ ],
+ "command": [
+  "python",
+  "contrib/typhon_d2_c2_reproduction_20261211/run.py",
+  "--plan",
+  "contrib/typhon_d2_c2_reproduction_20261211/plans/sym40_L256_seeds.json",
+  "--out",
+  "../results"
+ ],
+ "seed": {
+  "sym40_L256_P0_prod52": 4040,
+  "sym40_L256_P1_prod51": 4041
+ },
+ "resources": {
+  "cpus-per-task": 16,
+  "mem": "64G",
+  "time": "3-00:00:00",
+  "qos": "medium"
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "files": [
+  "contrib/typhon_d2_c2_reproduction_20261211/z2mps.py",
+  "contrib/typhon_d2_c2_reproduction_20261211/run.py",
+  "contrib/typhon_d2_c2_reproduction_20261211/plans/p153c_L512_P0.json"
+ ],
+ "command": [
+  "python",
+  "contrib/typhon_d2_c2_reproduction_20261211/run.py",
+  "--plan",
+  "contrib/typhon_d2_c2_reproduction_20261211/plans/p153c_L512_P0.json",
+  "--out",
+  "../results"
+ ],
+ "seed": {
+  "p153c_L512_P0_rand1650": 1650
+ },
+ "resources": {
+  "cpus-per-task": 16,
+  "mem": "240G",
+  "time": "7-00:00:00",
+  "qos": "long"
+ }
+}
