@@ -16,7 +16,7 @@ from itertools import product
 from pathlib import Path
 import sys
 
-from flint import fmpq, fmpq_mat
+from flint import arb, arb_mat, ctx, fmpq, fmpq_mat
 
 WALL_DIR = Path(__file__).resolve().parents[2] / "d8_wall_band_20261204"
 sys.path.insert(0, str(WALL_DIR))
@@ -41,7 +41,14 @@ def kronecker_sum(left, right, size):
 
 
 class Member:
-    def __init__(self, n, a, D, walk, termination):
+    def __init__(self, n, a, D, walk, termination, prec=None):
+        """prec=None: exact rationals. prec=bits: arb ball arithmetic (rigorous enclosures) for the
+        vectors and the Gram matrices; blocks, gauge and the Kronecker inverse stay exact."""
+        self.prec = prec
+        if prec:
+            ctx.prec = prec
+        self.MAT = arb_mat if prec else fmpq_mat
+        self.nz = (lambda x: not x.is_zero()) if prec else bool
         self.N, self.A, self.D, self.WALK, self.TERM = n, a, D, fmpq(walk), termination
         self.M = n + 2
         self.SIZE = 2 * self.M
@@ -122,43 +129,53 @@ class Member:
                     assert mat[i, j] == s[i] * s[j] * H0[i, j], "block not gauge-equivalent to H0"
             self.gauge[tag] = s
         self.inv0 = kronecker_sum(H0, H0, SIZE).inv()
+        if self.prec:
+            self.inv0 = arb_mat(self.inv0)
 
     @cache
     def block_inverse(self, ls, rs):
         return kronecker_sum(self.block[ls], self.block[rs], self.SIZE).inv()
 
-    def apply_inverse(self, vector):
+    def apply_inverse(self, vector, batch=4096):
+        """K0^{-1} on a sparse word vector: gauge-transform each (tag_l, tag_r) block to the canonical
+        Kronecker sum, then multiply all blocks' right-hand sides by the single inverse in batches."""
         SIZE = self.SIZE
         grouped = defaultdict(dict)
         for (left, right), entries in vector.items():
             tag_l, i = self.lookup[left]
             tag_r, j = self.lookup[right]
             grouped[tag_l, tag_r][SIZE*i + j] = entries
-        out = {}
+        jobs = []  # (tag_l, tag_r, cols, sg, offset)
+        allcols = []
         for (tag_l, tag_r), rows in grouped.items():
             cols = sorted({c for entries in rows.values() for c in entries})
-            cidx = {c: k for k, c in enumerate(cols)}
-            rhs = fmpq_mat(SIZE ** 2, len(cols))
-            for row, entries in rows.items():
-                for col, value in entries.items():
-                    rhs[row, cidx[col]] = value
             gl, gr = self.gauge[tag_l], self.gauge[tag_r]
             sg = [gl[i] * gr[j] for i in range(SIZE) for j in range(SIZE)]
-            for row in rows:
-                if sg[row] < 0:
-                    for k in range(len(cols)):
-                        rhs[row, k] = -rhs[row, k]
+            jobs.append((tag_l, tag_r, rows, cols, sg))
+            allcols.append(len(cols))
+        out = {}
+        k0 = 0
+        while k0 < len(jobs):
+            chunk, width = [], 0
+            while k0 < len(jobs) and (not chunk or width + len(jobs[k0][3]) <= batch):
+                chunk.append((jobs[k0], width)); width += len(jobs[k0][3]); k0 += 1
+            rhs = self.MAT(SIZE ** 2, width)
+            for (tag_l, tag_r, rows, cols, sg), off in chunk:
+                cidx = {c: off + k for k, c in enumerate(cols)}
+                for row, entries in rows.items():
+                    for col, value in entries.items():
+                        rhs[row, cidx[col]] = value if sg[row] > 0 else -value
             solved = self.inv0 * rhs
-            for row in range(SIZE * SIZE):
-                if sg[row] < 0:
-                    for k in range(len(cols)):
-                        solved[row, k] = -solved[row, k]
-            for i, left in enumerate(self.words[tag_l]):
-                for j, right in enumerate(self.words[tag_r]):
-                    row = SIZE*i + j
-                    entries = {col: solved[row, k] for k, col in enumerate(cols) if solved[row, k]}
-                    if entries:
-                        out[left, right] = entries
+            for (tag_l, tag_r, rows, cols, sg), off in chunk:
+                for i, left in enumerate(self.words[tag_l]):
+                    for j, right in enumerate(self.words[tag_r]):
+                        row = SIZE*i + j
+                        if sg[row] > 0:
+                            entries = {col: solved[row, off + k] for k, col in enumerate(cols) if self.nz(solved[row, off + k])}
+                        else:
+                            entries = {col: -solved[row, off + k] for k, col in enumerate(cols) if self.nz(solved[row, off + k])}
+                        if entries:
+                            out[left, right] = entries
         return out
 
     def convert(self, vector):
@@ -211,7 +228,7 @@ class Member:
             lc = sorted({c for wd in ws for c in left[wd]})
             rc = sorted({c for wd in ws for c in right[wd]})
             li, ri = {c: k for k, c in enumerate(lc)}, {c: k for k, c in enumerate(rc)}
-            A, B = fmpq_mat(len(ws), len(lc)), fmpq_mat(len(ws), len(rc))
+            A, B = self.MAT(len(ws), len(lc)), self.MAT(len(ws), len(rc))
             for r, wd in enumerate(ws):
                 for c, v in left[wd].items():
                     A[r, li[c]] = v
@@ -223,9 +240,9 @@ class Member:
             for a_, i in enumerate(lc):
                 for b_, j in enumerate(rc):
                     v = P[a_, b_]
-                    if v:
+                    if self.nz(v):
                         acc[i, j] += v
-        matrix = fmpq_mat(self.DIM, self.DIM)
+        matrix = self.MAT(self.DIM, self.DIM)
         for (i, j), v in (acc or {}).items():
             matrix[i, j] = v
         return matrix
