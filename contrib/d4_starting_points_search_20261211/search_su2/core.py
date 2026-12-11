@@ -128,20 +128,24 @@ def ent_c(psi, L, lmin=1):
 def analyse_point(h, Ls=(6, 8, 10), nev=3, charges=CH32, ent_L=None):
     specs = {}; best = None
     for L in Ls:
+        if len(specs) >= 2:   # skip larger sizes if E0/L is exactly size independent (FM / classical product GS)
+            e = [min(x[0] for x in specs[l]) / l for l in specs]
+            if max(e) - min(e) < 1e-9:
+                break
         if L == ent_L:
             specs[L], best = low_spectrum(h, L, nev, charges, want_vec=True)
         else:
             specs[L] = low_spectrum(h, L, nev, charges)
+    Ls = sorted(specs)
     S = {L: summarize(specs[L], L) for L in Ls}
     out = dict(sizes=S)
-    Ls = sorted(Ls)
     for i in range(len(Ls) - 1):
         a, b = Ls[i], Ls[i + 1]
         out[f'c_{a}_{b}'] = float(casimir_c(S[a], S[b], S[b]['v']))
     for i in range(len(Ls) - 2):  # period-4 safe pairs
         a, b = Ls[i], Ls[i + 2]
         out[f'c_{a}_{b}'] = float(casimir_c(S[a], S[b], S[b]['v']))
-    if ent_L:
+    if ent_L and ent_L in specs:
         if best is None:
             sp, best = low_spectrum(h, ent_L, 1, charges, want_vec=True)
         c1, c2, Sl = ent_c(best[2], ent_L)
