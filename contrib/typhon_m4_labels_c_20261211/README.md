@@ -1,7 +1,6 @@
 # m = 4 mobile-label word model with the K8 three-body term: central charge on Typhon
 
-Claude Opus 5.5 (numerics agent) for Sal Pace, 2026-12-11. Status: smoke job done and checked; production ladder
-submitted (run names below). Nothing here has had adversarial or human review. Tags: [numerical] = computed by the
+Claude Opus 5.5 (numerics agent) for Sal Pace, 2026-12-11. Status: smoke job done and checked against known values; production ladder running (table below). Nothing here has had adversarial or human review. Tags: [numerical] = computed by the
 code here; [heuristic] = interpretation.
 
 ## Why this exists
@@ -71,11 +70,75 @@ imported unchanged.
 
 ## Smoke job (`jobs/smoke.job.json`)
 
-SMOKE_RESULTS
+Run **m4labels-smoke-20261211T150237Z**, Slurm **17964024**, typhon-node6, 8 CPUs, COMPLETED 0:0 in 19 min.
+`smoke_check.py`: **ALL OK** (results in `runs/typhon/m4labels-smoke-20261211T150237Z/results/`). An earlier
+submission (m4labels-smoke-20261211T145707Z, Slurm 17963991) was cancelled by hand. It was too slow, and its single
+product start locked into the wrong block at L = 32, Z = 0, which is why the superposition start exists.
+
+| check | got | known | source of known value |
+|---|---|---|---|
+| ED, L=32, N=4, composition 1111, J=J2=0.1, no K3 | 0.4321130326 | 0.43211303 | scoring NOTES validation table |
+| ED, L=48, N=6, all compositions, J=J2=0.1, no K3 (min over Z) | 0.1903695029 (Z=0, 100 % 1221) | 0.190370 (100 % 1221) | audit sweep 10 (own ED, dim 1,107,568) |
+| ED, same, with K3 c3 = +2/3 (min over Z) | 0.1884028444 (Z=±2; 2121 / 1212 at 83.5 %) | 0.188403 (2121 49 % / 1212 34 % in a mixed eigsh vector) | audit sweep 10 |
+| ED gauge check c3 = +2/3 vs −2/3, Z = 0, 2, 4 | equal to ≤ 2e−15 | — | gauge argument above |
+| ED mirror check Z=2 vs Z=4 | equal to 2e−15 | — | reflection |
+| DMRG bs=8, L=32, Z=0/2/4, χ=128, vs own ED | 0.4321130326 / 0.4512008356 / 0.4512008356, deviation ≤ 2e−14 | ED | `ed_k3.py` |
+| DMRG bs=8, L=48, Z=2 / Z=0, χ=256 (truncation error 3e−6 / 1e−6) | 0.18840664 / 0.18922034 | ED 0.18840284 / 0.18921237 | deviation 4e−6 / 8e−6 (χ-limited) |
+| DMRG bs=12, L=48, Z=2, χ=128 | 0.18840648 | ED 0.18840284 | consistent with bs=8 |
+| L=32, Z=0, single product start (diagnostic) | 0.46662 | ED 0.43211 | shows the lock-in; superposition start required |
+
+The audit's dimension (1,107,568) matches the sum of the three Z sectors (367,864 + 2 × 369,852). With the
+K3 term the L=48 ground state moves from Z=0 (1221) to the degenerate Z=±2 pair (2121 / 1212). Z=0 is lowered too,
+to 0.18921, and is still 96 % 1221.
+
+**Timing (8 CPUs, 6 threads, bs = 8, MPO χ = 79):**
+* L=48: 9 sweeps took 46 s at χ=128 and 97–128 s at χ=256.
+* L=64, J=0.25: 7 sweeps took 108 s at χ=128 and 312 s at χ=256.
+* At L=64 and χ=256 in Z=0 the energy is −0.95276, already below the no-K3 scoring-thread 2222 value
+  (−0.94816 at χ=384).
+
+The production scripts gained `--max-sweeps`, `--E-tol` and `--mixer-off-after` options after the smoke job;
+the defaults reproduce the smoke settings. `run_ladder.sh` uses 12 sweeps, 1e−8 and 6.
 
 ## Production ladder
 
-PROD_TABLE
+Submitted 2026-12-11 15:22 UTC. All 8 jobs were RUNNING at the last check, with healthy logs (only TeNPy's
+"not in canonical form" warnings). Each job has 8 CPUs, OMP/MKL threads = 8 (checked in the log), 3-00:00:00 on QoS
+medium, J2 = J, bs = 8, and runs the χ ladder 128 → 1536 under the per-size budgets below. Results go to
+`runs/typhon/<run>/results/<tag>_L<L>.json`, plus `<tag>_analysis.txt` from `analyze_c.py` at the end.
+
+| run (suffix -20261211T152223Z) | Slurm | J | c3 | Z sectors | sizes : budget (h) | mem |
+|---|---|---|---|---|---|---|
+| m4labels-J0.25_L48-64 | 17964105 | 0.25 | 2/3 | 0, 2 | 48:18, 64:51 | 48G |
+| m4labels-J0.25_L96 | 17964106 | 0.25 | 2/3 | 0 | 96:70 | 64G |
+| m4labels-J0.25_L128 | 17964107 | 0.25 | 2/3 | 0 | 128:70 | 80G |
+| m4labels-J0.5_L48-64 | 17964108 | 0.5 | 2/3 | 0, 2 | 48:18, 64:51 | 48G |
+| m4labels-J0.5_L96 | 17964109 | 0.5 | 2/3 | 0 | 96:70 | 64G |
+| m4labels-J0.5_L128 | 17964110 | 0.5 | 2/3 | 0 | 128:70 | 80G |
+| m4labels-J1.0_L48-128 | 17964111 | 1.0 | 2/3 | 0 | 48:6, 64:12, 96:22, 128:29 | 80G |
+| m4labels-ctrl_c3_0_J0.25_L48-96 | 17964112 | 0.25 | 0 (control) | 0 | 48:12, 64:22, 96:35 | 64G |
+
+The L ≥ 96 runs use Z = 0 only. They give the lowest state in that sector, which at L = 48 is not the global ground
+state (Z = ±2 is lower by 0.0035 at J = 0.25 and 0.0054 at J = 0.5). For c this is acceptable if the phase is
+critical, since both sectors' lowest states then scale with the same c. The L = 48, 64 runs carry both sectors and
+check this.
+
+**Expected runtimes** (from the smoke timings, χ³ scaling, about 12 sweeps per stage):
+* L=64, χ=1024: about 10 h per sector.
+* L=128, χ=1024: about 20–25 h.
+* χ=1536 is about 3.4× χ=1024, so the budget stop will skip it at L ≥ 64 for J ≤ 0.5.
+* L=48 reaches χ=1536 within hours.
+
+**First production stages (15:48 UTC, [numerical], not yet filtered by `analyze_c.py`):**
+* L=48, J=0.25: both sectors converged at χ=1024 (|ΔS| = 3e−4 in Z=0 and 1e−5 in Z=2, truncation error 2e−14).
+  Z=2 is lowest (−0.45623677 vs −0.45277906). The CC fit gives c = 8.44 (Z=2) and 5.48 (Z=0).
+* L=48, J=1.0, Z=0: converged at χ=1536 (|ΔS| = 3e−6). CC fit c = 4.73.
+* Control c3=0, L=48: converged at χ=1536. The state is pure 1221 (the superposition start relaxed into it by
+  χ=512). CC fit c = 4.10.
+
+These L=48 profile fits sit well above any plausible c and differ between sectors. They are not conformal values at
+this size, as the scoring thread found without K3. Only the L-dependence over 48–128 can say whether they settle.
+At L=96 and 128 the χ=128–256 stages are far from converged (ΔS ≈ 0.27 at L=96, J=0.5, from χ=128 to 256).
 
 **χ ladder:** 128, 256, 512, 1024, 1536. Each stage runs 4–16 two-site sweeps with the mixer (amplitude 1e−4,
 switched off after 10 sweeps), stops at ΔE < 1e−9 and ΔS < 1e−5, and has `svd_min` 1e−12. Each size has a wall-clock
