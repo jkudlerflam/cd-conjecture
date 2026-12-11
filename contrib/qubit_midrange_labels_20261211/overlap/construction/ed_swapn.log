@@ -1,0 +1,11 @@
+(a) G(2,2) n=2 R=8 full-space checks
+  L=12 pbc=True: |H-H^dag|, legal/content violations = (np.float64(0.0), 0)
+  L=13 pbc=False: |H-H^dag|, legal/content violations = (np.float64(0.0), 0)
+(b) G(6,3): n=24, R=17; 0s
+  J=+0.5 L=24: dims [('aa', 60, True), ('bb', 60, True), ('ab', 120, True)]; E0 aa=-3.38906 ab=-3.52773; |spec(aa)-spec(bb)|=0.0e+00; aa-levels in spec(ab): 5.3e-15
+  J=+0.5 L=27: dims [('aa', 108, True), ('bb', 108, True), ('ab', 216, True)]; E0 aa=-3.73632 ab=-3.76414; |spec(aa)-spec(bb)|=0.0e+00; aa-levels in spec(ab): 5.3e-15
+  J=+0.5 L=36 N=3: dims/ok [('aaa', 336, True), ('aab', 1008, True), ('abc', 2016, True)]; E0 aaa=-4.93436 aab=-5.08608 abc=-5.22444; aaa in aab 3.9e-14; aab in abc 8.2e-14
+  J=-0.5 L=24: dims [('aa', 60, True), ('bb', 60, True), ('ab', 120, True)]; E0 aa=-3.55727 ab=-3.55727; |spec(aa)-spec(bb)|=0.0e+00; aa-levels in spec(ab): 7.1e-15
+  J=-0.5 L=27: dims [('aa', 108, True), ('bb', 108, True), ('ab', 216, True)]; E0 aa=-3.78952 ab=-3.78952; |spec(aa)-spec(bb)|=0.0e+00; aa-levels in spec(ab): 2.4e-14
+  J=-0.5 L=36 N=3: dims/ok [('aaa', 336, True), ('aab', 1008, True), ('abc', 2016, True)]; E0 aaa=-5.22444 aab=-5.22444 abc=-5.22444; aaa in aab 3.6e-14; aab in abc 4.4e-13
+runtime 197.4s

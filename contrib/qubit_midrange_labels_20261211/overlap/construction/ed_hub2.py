@@ -99,7 +99,7 @@ if __name__ == '__main__':
                 print(f'pbc={pbc} s={s:+d} L_AA={La}: AA {np.round(eAA[:4],4)} | BB-AA {np.max(np.abs(eBB[:4]-eAA[:4])):.1e}'
                       f' | AB {np.round(eAB[:5],4)} | max dist AA-levels to AB spectrum {dev:.1e}')
             for La in (12,):
-                e3 = [spec(q, La + q.count('B'), pbc, s, k=6)[0] for q in ('AAA', 'AAB', 'ABB', 'BBB')]
+                e3 = [spec(q, La + q.count('B'), pbc, s, k=10**6)[0] for q in ('AAA', 'AAB', 'ABB', 'BBB')]
                 d = max(np.min(np.abs(e3[1] - x)) for x in e3[0][:3])
                 d2 = max(np.min(np.abs(e3[2] - x)) for x in e3[1][:3])
                 print(f'  N=3 pbc={pbc} s={s:+d}: E0 AAA {e3[0][0]:.5f} AAB {e3[1][0]:.5f} ABB {e3[2][0]:.5f} BBB {e3[3][0]:.5f};'

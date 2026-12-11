@@ -1,0 +1,33 @@
+== (1) full-space checks
+L=10 pbc=False s=-1: |H-H^dag|=0.0e+00, legal<->illegal leaks=0, content/order violations=0
+L=10 pbc=False s=1: |H-H^dag|=0.0e+00, legal<->illegal leaks=0, content/order violations=0
+L=12 pbc=False s=-1: |H-H^dag|=0.0e+00, legal<->illegal leaks=0, content/order violations=0
+L=12 pbc=False s=1: |H-H^dag|=0.0e+00, legal<->illegal leaks=0, content/order violations=0
+L=12 pbc=True s=-1: |H-H^dag|=0.0e+00, legal<->illegal leaks=0, content/order violations=0
+L=12 pbc=True s=1: |H-H^dag|=0.0e+00, legal<->illegal leaks=0, content/order violations=0
+L=14 pbc=True s=-1: |H-H^dag|=0.0e+00, legal<->illegal leaks=0, content/order violations=0
+L=14 pbc=True s=1: |H-H^dag|=0.0e+00, legal<->illegal leaks=0, content/order violations=0
+== (2) SU(2) multiplets (sectors at equal squeezed length: L_AB = L_AA + 1, L_BB = L_AA + 2)
+pbc=False s=-1 L_AA=10: AA [-3.262  -2.6131 -2.1796 -1.8478] | BB-AA 0.0e+00 | AB [-3.3099 -3.262  -2.7189 -2.6131 -2.3078] | max dist AA-levels to AB spectrum 2.7e-15
+pbc=False s=-1 L_AA=13: AA [-3.6015 -3.2287 -2.9922 -2.7498] | BB-AA 0.0e+00 | AB [-3.6198 -3.6015 -3.2674 -3.2287 -3.0404] | max dist AA-levels to AB spectrum 6.2e-15
+  N=3 pbc=False s=-1: E0 AAA -4.41147 AAB -4.55260 ABB -4.55260 BBB -4.41147; quartet in AAB 8.0e-15, AAB low levels in ABB 2.3e-14
+pbc=False s=+1 L_AA=10: AA [-3.262  -2.6131 -2.1796 -1.8478] | BB-AA 0.0e+00 | AB [-3.3099 -3.262  -2.7189 -2.6131 -2.3078] | max dist AA-levels to AB spectrum 2.7e-15
+pbc=False s=+1 L_AA=13: AA [-3.6015 -3.2287 -2.9922 -2.7498] | BB-AA 0.0e+00 | AB [-3.6198 -3.6015 -3.2674 -3.2287 -3.0404] | max dist AA-levels to AB spectrum 6.2e-15
+  N=3 pbc=False s=+1: E0 AAA -4.41147 AAB -4.55260 ABB -4.55260 BBB -4.41147; quartet in AAB 8.0e-15, AAB low levels in ABB 2.3e-14
+pbc=True s=-1 L_AA=10: AA [-3.6955 -2.9897 -2.9897 -2.69  ] | BB-AA 2.1e-01 | AB [-3.6955 -3.5819 -3.5819 -3.1127 -3.1127] | max dist AA-levels to AB spectrum 2.7e-02
+pbc=True s=-1 L_AA=13: AA [-3.838  -3.3984 -3.3984 -3.2672] | BB-AA 1.1e-01 | AB [-3.838  -3.7558 -3.7558 -3.4587 -3.4587] | max dist AA-levels to AB spectrum 2.2e-02
+  N=3 pbc=True s=-1: E0 AAA -5.06418 AAB -5.07040 ABB -5.09234 BBB -5.06418; quartet in AAB 1.1e-01, AAB low levels in ABB 6.2e-03
+pbc=True s=+1 L_AA=10: AA [-3.6955 -2.9897 -2.9897 -2.69  ] | BB-AA 2.1e-01 | AB [-3.7307 -3.5466 -3.5466 -3.148  -3.148 ] | max dist AA-levels to AB spectrum 1.4e-01
+pbc=True s=+1 L_AA=13: AA [-3.838  -3.3984 -3.3984 -3.2672] | BB-AA 1.1e-01 | AB [-3.8519 -3.7419 -3.7419 -3.4728 -3.4728] | max dist AA-levels to AB spectrum 7.0e-02
+  N=3 pbc=True s=+1: E0 AAA -5.06418 AAB -5.16561 ABB -5.16561 BBB -5.06418; quartet in AAB 2.1e-01, AAB low levels in ABB 5.7e-03
+== (3) like/unlike and overlap weight, U = 1, 2, 4 (t = tD = 1), open chains
+U=1.0 s=-1: AAAA: E0=-6.56244 (dim 715); AAAB: E0=-6.65400 (dim 3640); AABB: E0=-6.68688 (dim 5915)
+U=1.0 s=+1: AAAA: E0=-6.56244 (dim 715); AAAB: E0=-6.65400 (dim 3640); AABB: E0=-6.68688 (dim 5915)
+U=2.0 s=-1: AAAA: E0=-6.56244 (dim 715); AAAB: E0=-6.63415 (dim 3640); AABB: E0=-6.66038 (dim 5915)
+U=2.0 s=+1: AAAA: E0=-6.56244 (dim 715); AAAB: E0=-6.63415 (dim 3640); AABB: E0=-6.66038 (dim 5915)
+U=4.0 s=-1: AAAA: E0=-6.56244 (dim 715); AAAB: E0=-6.61233 (dim 3640); AABB: E0=-6.63093 (dim 5915)
+U=4.0 s=+1: AAAA: E0=-6.56244 (dim 715); AAAB: E0=-6.61233 (dim 3640); AABB: E0=-6.63093 (dim 5915)
+U=1.0: two-object (A,B) open L=15 ground state: weight of overlap (D) configurations = 0.004
+U=2.0: two-object (A,B) open L=15 ground state: weight of overlap (D) configurations = 0.002
+U=4.0: two-object (A,B) open L=15 ground state: weight of overlap (D) configurations = 0.001
+runtime 33.7s
