@@ -22,6 +22,9 @@ Numerical sanity check of O1 (`checks.py`; two-leg ladder, 4 rungs, 3 objects, 3
 label-blind amplitudes: leg hops, rung hop (passing), plaquette exchange, three contact types). With bosonic signs,
 E(3,0,0) = E(2,1,0) = E(1,1,1) to 10⁻⁶, a ferromagnetic multiplet. With fermionic (Jordan–Wigner) signs,
 E(1,1,1) < E(2,1,0) < E(3,0,0) in every draw, e.g. −5.09 < −3.99 < −2.47, the Lieb–Mattis side [numerical].
+O3 check (same file; bosonic blind model plus a like-pair contact energy γ): γ = −0.05 gives E(3,0,0) = −5.103 <
+E(2,1,0) = −5.038 < E(1,1,1) = −5.006 (demixing), and γ = +0.05 gives the reverse order −4.909 > −4.974 > −5.006
+(mixing). The sign of Γ alone decides [numerical].
 
 ### Evasion list (what the theorems do NOT cover; ordered by promise)
 

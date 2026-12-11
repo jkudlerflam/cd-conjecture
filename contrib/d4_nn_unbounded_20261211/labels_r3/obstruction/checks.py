@@ -16,7 +16,7 @@ rng = np.random.default_rng(12345)
 out = {}
 
 # ---------------------------------------------------------------- 1. O1 on a ladder
-def ladder_model(Lr, N, n, pars, fermionic=False):
+def ladder_model(Lr, N, n, pars, fermionic=False, like_pen=0.0):
     sites = [(x, l) for x in range(Lr) for l in (0, 1)]        # zig-zag order j = 2x + l
     idx = {s: j for j, s in enumerate(sites)}
     M = len(sites)
@@ -51,7 +51,7 @@ def ladder_model(Lr, N, n, pars, fermionic=False):
         contacts.append((idx[(x, 1)], idx[((x + 1) % Lr, 0)], Vdiag))
     for b in basis:
         d = state_dict(b); i0 = pos[b]
-        H[i0, i0] += sum(V for (i, j, V) in contacts if i in d and j in d)
+        H[i0, i0] += sum(V + (like_pen if d[i] == d[j] else 0.0) for (i, j, V) in contacts if i in d and j in d)
         for (i, j, t) in bonds_hop:
             for (a, c) in ((i, j), (j, i)):
                 if a in d and c not in d:
@@ -99,6 +99,14 @@ for trial in range(4):
                    "E(1,1,1)": round(r[(1, 1, 1)], 6)})
         print(o1[-1]); sys.stdout.flush()
 out["O1_ladder_L4_N3_n3"] = o1
+# O3: label-dependent contact (like-pair penalty gamma; Gamma_ab = 2 gamma per contact) on bosonic blind model
+o3 = []
+pars = (0.8, 0.6, 0.3, 0.5, 0.2, 0.1)
+for g in (-0.2, -0.05, 0.05, 0.2):
+    r = ladder_model(4, 3, 3, pars, fermionic=False, like_pen=g)
+    o3.append({"like_pen": g, "E(3,0,0)": round(r[(3, 0, 0)], 6), "E(2,1,0)": round(r[(2, 1, 0)], 6),
+               "E(1,1,1)": round(r[(1, 1, 1)], 6)}); print(o3[-1])
+out["O3_bosonic_like_penalty"] = o3
 
 # ---------------------------------------------------------------- 2. O1'
 def rand_stoq(D, p=0.4):
