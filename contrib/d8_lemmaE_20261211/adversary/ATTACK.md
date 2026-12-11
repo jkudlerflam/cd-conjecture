@@ -33,10 +33,19 @@ The first-round audit is
 | P1 | Lemma D: H_bd ≥ Js + 𝒟*(H_code) + (λ/2)N_def, including when Y₁ creates pins next to deep defects | reduction/README.md §3 @ ea02880d | SURVIVES | §P1 [line-check] |
 | P2 | "A defect costs λ/2 relative to the code, whatever the code state", read as decay of e^{−sH} in the defect sector *relative to the code dynamics* | reduction §5 heuristic; the premise of construction/ | BROKEN as a semigroup statement; a correct trace version exists | §P2 [independent] `opineq_counterexample.py` |
 | P3 | Imaginary-time locality: ‖e^{sH}Ae^{−sH}‖ grows only like e^{c s} | reduction §5–6 ("Araki only valid for s ≲ t⁻¹²") | see §P3 | §P3 [read] + [independent] `imag_time_growth.py` |
-| P4 | Optimal truncation: per-step gain λ = t⁵ uniform in the step number; ADHH applies | reduction §2 Remark (c) | GAP (fixable) | §P4 [line-check] |
+| P4 | Optimal truncation: per-step gain λ = t⁵ uniform in the step number; ADHH applies | reduction §2 Remark (c) | GAP as worded in reduction; **resolved** by T1 below | §P4 [line-check] |
 | P5 | c-notions: T² theorem gives Σ1/\|v_a\|; Casimir theorem; variational bounds give lower bounds on c | reduction §6, first-round audit §4 | see §P5 | §P5 [read] + [assessment] |
 
-(Sibling claims are appended below as they are pushed.)
+| T1 | Lemma A\*: one t₀ for all orders, ‖O‖_{κ/2} ≤ eC₀λ³e^{−c/λ}, c = κ/(eΓ), no logarithm | truncation/README.md §1 @ e4f2ec7c | SURVIVES | §T1 [line-check]: every constant of the induction rechecked |
+| T2 | Theorem F\* (i)–(iii): eigenvalues, free energy, GS fidelity, ⟨N_def⟩ ≤ 4η/λ | truncation §2 @ e4f2ec7c | SURVIVES | §T2 [line-check] |
+| T3 | §3a Feshbach: gaps of H = gaps of H_code − W(E₀) up to relative error L; §3b one-sided local bracket | truncation §3 @ e4f2ec7c | SURVIVES (3a rests on recalled Feshbach isospectrality with multiplicities) | §T3 [line-check] |
+| T4 | §4 corollary: under (LL), T² law for T ≥ e^{−c't⁻⁵}, tower for J ≤ e^{c't⁻⁵} | truncation §4 @ e4f2ec7c | SURVIVES as a conditional | Conditional on (LL), which is the open problem; c is uncomputed and inherits the \|T00\| scale issue |
+| C1 | Lemma K: C² ≤ AB ≤ C²(M+m)²/(4Mm) | c_notion/README.md §3 @ 8183bd85 | SURVIVES | [line-check]. It agrees with my P5.3 (CS is an upper bound on F) |
+| C2 | Theorem W (W1–W3, Corollary W): RG-free thermal window C_n t¹³ ≲ T ≲ c_n t¹², full-chain entropy lower bound | c_notion §4 @ 8183bd85 | SURVIVES; the reading needs a caveat | §C2 [line-check] + [rerun] `window_n2.py` (T₊ = 5.62e-6, t_max = 1.42e-7, identical) |
+| C3 | §1 literature table: no T², Casimir or entanglement theorem for interacting Luttinger-class lattice fermions; GM 2013 c = 1/2 only | c_notion §1 @ 8183bd85 | SURVIVES | [read] I independently fetched GM 2013 (arXiv:1211.3030): it says the c = 1 case is "unproved so far" and uses a ferromagnetic inequality |
+| C4 | §5: one-sided variational route needs e from below; no flow-insensitive argument reaches T → 0 | c_notion §5 @ 8183bd85 | SURVIVES | Same sign analysis as my P5.2, reached independently |
+
+(Further sibling claims are appended below as they are pushed.)
 
 ## P1. Lemma D, line check — SURVIVES
 
@@ -159,6 +168,60 @@ So the issue is genuine for interacting chains. For free fermions only ω ≤ ba
    - So it requires two-sided control of C₁ and C₂ (lower bounds on both) *and* an a-priori velocity ratio. For the interacting model the velocity ratio is itself an output of PSS-type RG, not an input.
    - At n = 2 the first-round audit found v_min/v_max between 0.68 and 1 (c_numerics), so the loss factor is mild there. For growing n the ratio is not controlled.
 4. **"Fermi-point count".** For the interacting model this is well defined only as an output of a PSS-type theorem (the k_F^ω solving (4.53) there). It is a rigorous notion only where that theorem applies, i.e. to H_code^{(K)} with Lemma E or in the window. Counting zeros of the bare dispersion is not a notion of c for the interacting chain.
+
+## T1–T3. truncation/ line check — SURVIVES
+
+[line-check, truncation/README.md @ e4f2ec7c] **Lemma A\*.**
+
+- **x ≤ ½.** x = 8ε_j/(λδ) with δ = κ/(2m), so x = 16mε_j/(λκ) ≤ 16C₀λ/(eΓ), which is ≤ ½ under λ ≤ eΓ/(32C₀).
+- **Pure G^p words.** Σ_{k≥1} y^k ≤ 2y ≤ x with y = 4‖G^p‖/δ. This uses ‖G^p‖ ≤ ε/λ and ‖G‖ ≤ 2ε/λ. ✓
+- **Mixed words.** (a+b)^k − a^k ≤ kb(a+b)^{k−1} gives ≤ b(1−x)^{−2} ≤ 4b, so 32a_jλε_j/δ. a + b ≤ x needs ε/λ + 2ε ≤ 2ε/λ, i.e. λ ≤ ½. ✓
+- **N₂ and N₃.** (x/(1−x))‖Y₂‖ ≤ 16b_jλε_j/δ. ✓ Σ (k/(k+1)) x^k ε ≤ 2xε = 16ε²/(λδ). ✓
+- **(T4).** Collecting e^{ad G}H_D + e^{ad G}O gives Σ_{k≥1}[1/k! − 1/(k+1)!] ad^k O. ✓ G is anti-Hermitian. ✓
+- **Pinching.** The block-off-diagonal part has norm ≤ ‖a‖, and so does the pinching. ✓
+- **Recursion.** ε_{j+1} ≤ Γ(mλ/κ)ε_j ≤ ε_j/e, with Γ = 2(64A₁+32B₂+16). ✓
+- **Y-drift.** Σx_j ≤ 25.6C₀λ/(eΓ) ≤ ln 2 gives a_m ≤ 2A₁. Y₂ increments ≤ C₀λ³ ≤ B₂λ². ✓
+
+The m-dependence of the per-step gain (my P4.1) is handled correctly through m ≤ κ/(eΓλ). The ADHH point (P4.4) agrees with mine: integer spectrum is not needed.
+
+**Caveats** [assessment]:
+
+1. c = κ/(eΓ) is uncomputed. Γ contains A₁ = ‖Y₁⁽⁰⁾‖_κ/λ and B₂. These NORMAL_FORM constants include e^{κ·range} factors, so c is optimized at some finite κ. At n = 2 the t-scales hiding |T00| ≈ 5.5×10⁻²⁰ enter only through what "T ≪ t¹²" means, not through c.
+2. Lemma D for the A\* output needs 2A₁λ ≤ ¼-type thresholds. These are included in "t < t₀".
+
+**Theorem F\*.**
+
+- The local Schur sum is (4‖O‖₀/λ)Σ_X‖O_X‖ ≤ 4J‖O‖₀²/λ and (λ/4)N_def. ✓
+- (iii): 𝒟\*(H_code) commutes with Z, so ⟨𝒟\*(H_code)⟩ ≥ e_code + g_J‖(1−Π₀)ZΨ‖². This gives g_J‖(1−Π₀)ZΨ‖² + (λ/4)⟨N_def⟩ ≤ η. ✓
+
+**§3a.**
+
+- Orthogonality of u_Xψ and u_Yψ for disjoint X, Y on ran Z (u_Y commutes with Z_X). ✓
+- ‖OZ‖² ≤ J‖O‖₀‖O‖_{κ/2}·2/(eκ). ✓
+- W' = ZOR²OZ ≥ 0 and slope ≤ L. ✓ The gap identity follows from E_j = μ_j(F(E_j)).
+- The isospectrality with multiplicities is [recalled] (Bach–Fröhlich–Sigal, Griesemer–Hasler). I accept it: it holds for a self-adjoint H with a Feshbach pair below the threshold.
+
+**§3b.**
+
+- One point needs an extra sentence: K is ≥ 0 only on ran Z, and 𝒟\*(K) ≥ 0 on ran Z^⊥ needs Ω_i ∈ ran Z_i (so that the defect-sector action is a compression of K into ran Z).
+- I assume this holds for LOW_ENERGY.md's Ω_i, but did not re-read that file.
+
+## C2. Theorem W line check — SURVIVES (reading caveat)
+
+[line-check, c_notion/README.md @ 8183bd85]
+
+- **(W1).** Decompose (f−e) − (f₀−e₀) = [f−s−f_code] − [e−s−e_code] + [f_code−f₀] − [e_code−e₀]. The four brackets lie in [−C−T log(…), 0], [−C, 0], [w₋, w₊] and [w₋, w₊]. ✓
+- **(W2).** Tr_full ≥ Tr_sector gives f_full ≤ f. e_full = e by uniform_walls (compatible rings, J ≥ J₀(t), t ≤ t₀ of that theorem). e − f(T) = ∫₀ᵀ s ≤ T s(T) because s is non-decreasing. ✓
+- **(W3).** Sommerfeld per Fermi point is −(π/12)T²/|v|. ✓
+- **Rerun.** `window_n2.py` reproduces the n = 2 numbers: T₊ = 5.62×10⁻⁶, T₋ = 39.6t, t ≤ 1.42×10⁻⁷.
+
+**Reading caveats** [assessment]:
+
+1. Theorem W is a **high-temperature-relative-to-interaction** statement: T²B ≫ δ, with δ the spread of the interaction energy per cell. Any free fermion plus a weak perturbation obeys it. "c_T = F_n" there is the bare band count, read thermally. It is compatible with a gapped or phase-separated IR below T ~ t¹³, and it says nothing about the conjecture's c. The README says this (§4.3). The Summary's phrase "rigorous … thermal c = F_n" should keep the word "intermediate-scale" every time it is quoted.
+2. **At n = 2 the window is not certified.**
+   - It needs t ≤ 1.4×10⁻⁷ *and* t < t₀(16, 2) of Theorem F *and* t ≤ t₀ of uniform_walls; none of the three t₀ is computed.
+   - The uncomputed t¹⁵ payload terms enter δ as C₁₅t³/|T00|. At t = 1.4×10⁻⁷ that is ≈ 0.05·C₁₅ in band units, against δ = 9×10⁻⁹. So the window survives only if C₁₅ ≲ 2×10⁻⁷.
+   - The README flags the t¹⁵ issue. I add the quantitative threshold.
 
 ## Reproducing
 
