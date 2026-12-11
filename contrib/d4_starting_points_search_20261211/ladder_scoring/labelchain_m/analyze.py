@@ -72,13 +72,14 @@ if __name__ == '__main__':
         rows = table(best, m)
         Ls = sorted({L for d in rows.values() for L in d if L % m == 0})
         print(f'\n=== m = {m}  (sG=+1, balanced, L = {Ls}) ===')
-        hdr = 'x      ' + ' '.join(f'cmid{a},{b}'.rjust(11) for a, b in zip(Ls, Ls[1:])) + \
+        mp = [(a, b) for i, a in enumerate(Ls) for b in Ls[i + 1:] if (a // 2) % m == (b // 2) % m]
+        hdr = 'x      ' + ' '.join(f'cmid{a},{b}'.rjust(11) for a, b in mp) + \
               ' ' + ' '.join(f'cres{a},{b}'.rjust(11) for a, b in zip(Ls, Ls[1:])) + \
               ' ' + ' '.join(f'prof{L}'.rjust(8) for L in Ls) + '   maxtrunc  max|dS_chi|  E/L(Lmax)'
         print(hdr)
         for x in sorted(rows):
             d = rows[x]
-            cm = [c_mid(d[a], d[b]) if a in d and b in d else np.nan for a, b in zip(Ls, Ls[1:])]
+            cm = [c_mid(d[a], d[b]) if a in d and b in d else np.nan for a, b in mp]
             cr = [c_res(d[a], d[b], m) if a in d and b in d else np.nan for a, b in zip(Ls, Ls[1:])]
             cp = [c_prof(d[L], m) if L in d else np.nan for L in Ls]
             tr = max(d[L]['trunc'] for L in d if L in Ls)
@@ -88,9 +89,9 @@ if __name__ == '__main__':
                   ' ' + ' '.join(f'{c:8.3f}' for c in cp) + f'   {tr:.1e}   {ds:.3f}   {d[Lm]["E"] / Lm:.6f}')
         if 1.0 in rows:
             d1 = rows[1.0]
-            print('ratios c_mid(x)/c_mid(1):')
+            print('ratios c_res(x)/c_res(1) for successive L pairs:')
             for x in sorted(rows):
                 d = rows[x]
-                rr = [c_mid(d[a], d[b]) / c_mid(d1[a], d1[b]) if all(k in d and k in d1 for k in (a, b)) else np.nan
+                rr = [c_res(d[a], d[b], m) / c_res(d1[a], d1[b], m) if all(k in d and k in d1 for k in (a, b)) else np.nan
                       for a, b in zip(Ls, Ls[1:])]
                 print(f'{x:5.2f}  ' + ' '.join(f'{v:7.3f}' for v in rr))
