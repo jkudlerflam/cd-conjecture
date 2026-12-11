@@ -1,0 +1,8 @@
+fusion pbc False {12,12,133} ~ {13,13,122}: True sector dim 63504
+fusion pbc True {12,12,133} ~ {13,13,122}: True sector dim 63504
+wallcarrier tw=0.0 L=6 OBC: comps 1093, invariant classes 1093, violations 0
+wallcarrier tw=0.0 L=7 OBC: comps 3280, invariant classes 3280, violations 0
+wallcarrier tw=0.0 L=8 OBC: comps 9841, invariant classes 9841, violations 0
+wallcarrier tw=0.7 L=6 OBC: comps 247, invariant classes 247, violations 0
+wallcarrier tw=0.7 L=7 OBC: comps 502, invariant classes 502, violations 0
+wallcarrier tw=0.7 L=8 OBC: comps 1013, invariant classes 1013, violations 0

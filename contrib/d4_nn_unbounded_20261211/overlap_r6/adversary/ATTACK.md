@@ -18,7 +18,7 @@ All scripts in this folder are my own and import nothing from teammates' code (c
 
 ### Objections on WIP
 
-* **CS2 (12:15 UTC) — both |S| = 4 hits of `monoid_search.py` A8 are broken by three-object contents.** Own
+* **CS2 (~11:47 UTC; an earlier draft mislabelled it 12:15) — both |S| = 4 hits of `monoid_search.py` A8 are broken by three-object contents.** Own
   Krylov check (`monoid_hits.py`, generic random amplitudes inside each class, BFS components, OBC and PBC, L = 5–12,
   all multisets of ≤ 3 labels, every ordering): passing holds everywhere, but protection fails from L = 9 on.
   - Hit 1, classes {01,10,23,32}, {12,21}, {13,31}, labels 012, 013, 122, 133: content {012,012,133} lies in the same
@@ -98,4 +98,23 @@ profile, chord fit. `selftest6.py`: XX ring L = 12/14 chord 1.034/1.028; SU(4) s
 
 ## Claim-by-claim review
 
-(none yet)
+(Resumed 11:56 UTC after session restart by a relaunched adversary; same folder, same rules.)
+
+* **`candidates/r6_ov_fusion.py`: "{12,12,133} and {13,13,122} lie in the same Krylov sector (L = 10)"; "not a
+  growing-c candidate".** Verdict: **stands** (it is a negative control, consistent with CS2). Own BFS with generic
+  amplitudes (tf = 0.83, ta = 1.21, tb = 0.67), OBC and PBC, L = 10: the two contents are in one sector (dim 63504).
+  Also agrees with the rank count (additive invariants per object: n2 − n3 and n1 + n3, rank 2 < 4 labels).
+  Script `cand_check.py`, log `cand_check.log`.
+* **`candidates/r6_ov_wallcarrier.py`: Krylov sectors = squeezed {0,1,2}-word (tw = 0) or (squeezed {0,1}-word,
+  #walls) (tw ≠ 0).** Verdict: **stands** (OBC, L = 6–8, generic U, V; component count equals invariant-class count
+  and every component carries one invariant value). Their "c ≤ 3" / "c = 1 + frozen labels" is a qualitative
+  expectation, not computed; the tw = 0 frozen-order phase has extensive degeneracy lifted only at O(t) via the
+  label-dependent diagonal environment, so "c = 1" is exactly the T1/O1 cannot-pass outcome. No objection as a control.
+* **`manybody/contact.py`: tolerance |dV|/U for |Γ/J| = 1 falls ~ e^{−2 s} (s = 2..10, U = 1, 2, 4).**
+  Verdict: **stands with correction (heuristic, not ED).** Own two-species rod ED (`rods_own.py`, `demix_dv.py`,
+  N = 4 OBC) finds the demixing crossing E(4,0) = E(2,2) at dV/U = −1.68 for s = 2 (heuristic Γ/J = −2 predicts
+  −3.43: off by 2×) and −0.41 for s = 3 (heuristic −0.39: agrees). So the scaling is plausible but the s = 2 number is
+  not reliable; quote it as an order-of-magnitude heuristic. Note it cuts both ways: like-favouring dV < 0 demixes,
+  unlike-favouring dV > 0 Ising-locks the n = 2 label sector (their own docstring) — the label liquid exists only in
+  a window of width ~ e^{−2 s} around SU(n) symmetry, i.e. fine tuning grows with object length. This is the
+  quantitative form of PR2/PR8 for the soft-rod model.
