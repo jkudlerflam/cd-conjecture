@@ -1,0 +1,6 @@
+{"design": "d8", "rp": 8, "L": 14, "seed": 1, "kappa": 1.0, "min_illegal": 39.29424715892924, "ref": -104.66534870896166, "margin_over_Delta": 2.270916388046795, "legal_spec_err": 4.263256414560601e-13, "leak": 0.0}
+{"design": "d3", "rp": 5, "L": 9, "seed": 1, "kappa": 1.0, "min_illegal": -8.380266906309759, "ref": -16.277588345053598, "margin_over_Delta": 0.48516532494469095, "legal_spec_err": null, "leak": null}
+{"design": "d3", "rp": 5, "L": 12, "seed": 1, "kappa": 1.0, "min_illegal": -2.325358796432816, "ref": -38.09431786242407, "margin_over_Delta": 2.1974360272392977, "legal_spec_err": 7.105427357601002e-14, "leak": 0.0}
+{"design": "d4", "rp": 6, "L": 10, "seed": 1, "kappa": 1.0, "min_illegal": 17.359242430973293, "ref": -40.85483270661015, "margin_over_Delta": 2.3089087889194984, "legal_spec_err": 7.105427357601002e-14, "leak": 0.0}
+{"design": "d4", "rp": 6, "L": 11, "seed": 1, "kappa": 1.0, "min_illegal": -10.6795638605239, "ref": -25.212808499388984, "margin_over_Delta": 0.5764230763588788, "legal_spec_err": null, "leak": null}
+{"design": "d7", "rp": 7, "L": 12, "seed": 1, "kappa": 1.0, "min_illegal": 33.423237292248594, "ref": -93.95129589511751, "margin_over_Delta": 2.415208727850764, "legal_spec_err": 1.8474111129762605e-13, "leak": 0.0}

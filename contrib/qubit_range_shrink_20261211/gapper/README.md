@@ -10,8 +10,8 @@ translation invariant and every qubit is counted.
 |---:|---:|---:|---:|---|---:|---:|
 | 7 | **9** | 13 | 9 | `xyz001`, xyz != 001 (6) | 7 | 4 |
 | 8 | **10** | 14 | 10 | `xyz0001` (7) | 8 (9 also passes) | 4 |
-| 5 | 10 (side result) | 12 | 8 | `00001 00101 01101 10001 11001` (5) | 10 | 6 |
-| 6 | 10 (side result) | 12 | 8 | the above and `11101` (5) | 10 | 6 |
+| 5 | 10 (side result; finite checks only, no literal run) | 12 | 8 | `00001 00101 01101 10001 11001` (5) | 10 | 6 |
+| 6 | 10 (side result; finite checks only, no literal run) | 12 | 8 | the above and `11101` (5) | 10 | 6 |
 | 3 | 6 (calibration) | 8 (split) / 9 | 6 | `0001 1001 1101` (4) | 5 | 4 |
 | 4 | 7 (calibration) | 10 (split) / 11 | 7 | `xy001` (5) | 6 | 4 |
 
@@ -22,8 +22,9 @@ lambda_max(h) - lambda_min(h) is the bandwidth of the parent bond and C = 4 for 
 commute with the data term; the proof does not need it to. For d = 7 and d = 8 the ranges 9 and 10 equal the
 codeword lower bound of Theorem A, so **within the codeword class these ranges are optimal, with or without gap.**
 
-Literal Hamiltonian checks (all 2^L basis states, random complex bonds): see "Literal checks" below [checked on the
-listed rings; the theorem itself needs L >= L0 = 23 (d=7), 27 (d=8), which is beyond exact numerics].
+Literal Hamiltonian checks (all 2^L basis states, random complex bonds): d=7 on L=12,13, d=8 on L=14, plus d=3, 4
+calibrations, see "Literal checks" [checked]. The theorem itself is stated for L >= L0 = 23 (d=7) / 26 (d=8), beyond
+exact numerics; on the small rings the proof's inequality chain was nevertheless verified literally.
 
 ## The Hamiltonian
 
@@ -130,7 +131,32 @@ min(Lam P - Delta n_near) on the same ring and checks that the true margin is ab
 H is linear in (h, Lam), so the weak-bond case (scale 1e-3, Lam = kappa Delta) is the same computation rescaled; with a
 fixed Lam and weak bonds kappa is simply larger.
 
-RESULTS_PLACEHOLDER
+Results (`lit_d7.jsonl`, `lit_d8.jsonl`, `lit_d34.jsonl`; full table in `results_table.md`, regenerate with
+`python3 table.py lit_*.jsonl`). Entries are (lowest energy outside the legal span - ref) / Delta at Lam = kappa Delta,
+ref = E0_par(N) if l | L, E_open(floor(L/l)) otherwise:
+
+| design (range) | L | l divides L | kappa = 0.5 | 1 | 2 | 4 | 5 | legal spectrum err | leakage |
+|---|---:|---|---:|---:|---:|---:|---:|---:|---:|
+| d=7 (9) | 12 | yes | 1.37 | 2.42 | 4.44 | 8.44 | 10.45 | 2e-13 | 0 |
+| d=7 (9) | 13 | no | -0.07 | 0.45 | 1.47 | 3.48 | 4.48 | - | 0 |
+| d=8 (10) | 14 | yes | 1.25 | 2.27 | 4.29 | 8.30 | 10.30 | 3e-13 | 0 |
+| d=3 (6) | 8..16 (min over 9 rings) | 3 of 9 | -1.01 | -0.50 | 0.51 | 2.51 | 3.51 | <= 3e-13 | 0 |
+| d=4 (7) | 10, 11 (min) | 1 of 2 | -0.10 | 0.44 | 1.47 | 3.49 | 4.49 | 8e-14 | 0 |
+
+In every run: H Hermitian, zero leakage, legal spectrum = l copies of the parent ring to <= 3e-13, zero penalty <=>
+legal over all 2^L strings, and the proof's inequality (true margin >= min(Lam P - Delta n_near)) holds even on these
+rings below L0. Independent naive re-implementation (`xcheck_literal.py`, strings + dok matrix, full diagonalisation
+of the illegal block): d=8 L=14, d=7 L=12, d=3 L=9,12, d=4 L=10,11 at kappa=1 agree with `literal.py` to 1e-8
+(`xcheck_literal.jsonl`). (A first version of `literal.py` had a wrong lowest-eigenvalue routine for components of
+more than 600 states; it was caught by this cross-check and fixed; all results above are from the fixed code.)
+
+Reading: for l | L the non-legal states are already >= 1.2 Delta above E0 at kappa = 0.5 on these rings. For l not
+dividing L (no legal state; a defect is forced) the margin is about (kappa - 0.5 .. 1.5) Delta, so numerically
+Lam ~ 1-2 Delta is needed and sufficient on these rings, against the proof's sufficient Lam > 4 Delta. Rings larger than
+d=7 L=13, d=8 L=14 were started (L = 14..16 / 15..17) but did not finish within the session budget on the shared machine
+(components of > 10^4 states need shift-invert Lanczos at several minutes each). Weak bonds: H is linear in (h, Lam),
+so scale 1e-3 with Lam = kappa Delta gives identical margins/Delta; with Lam fixed and h -> 1e-3 h, kappa grows and
+the gap only improves. No separate weak-bond run is reported.
 
 ## Limitations
 

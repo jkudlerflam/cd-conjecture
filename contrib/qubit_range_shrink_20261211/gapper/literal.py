@@ -174,18 +174,19 @@ def main(name, rp, L, seed, scale, kappas, verbose=True):
         H = sp.csr_matrix((np.concatenate(V), (np.concatenate(R), np.concatenate(C))), shape=(k, k))
         return H, mem
 
-    def lowest(H):
+    def lowest(H, lb):
         if H.shape[0] <= 1500:
             return np.linalg.eigvalsh(H.toarray())[0]
-        # Lanczos for the smallest algebraic eigenvalue (two independent runs with different start vectors
-        # must agree; otherwise fall back to dense)
-        Hc = H.tocsr()
-        e1 = sla.eigsh(Hc, k=2, which='SA', ncv=48, tol=1e-11, maxiter=200000)[0].min()
-        v0 = np.random.default_rng(7).normal(size=Hc.shape[0]) + 0j
-        e2 = sla.eigsh(Hc, k=2, which='SA', ncv=48, tol=1e-11, maxiter=200000, v0=v0)[0].min()
-        if abs(e1 - e2) > 1e-7 * max(1.0, abs(e1)):
+        # shift-invert Lanczos at sigma below a rigorous lower bound lb: the eigenvalue nearest sigma is the lowest.
+        # Two shifts must agree, else dense fallback.
+        Hc = H.tocsc()
+        es = []
+        for sig in (lb - 1.0, lb - 0.1 * (abs(lb) + 1.0) - 2.0):
+            es.append(float(sla.eigsh(Hc, k=1, sigma=sig, which='LM', tol=1e-12)[0][0].real))
+        if abs(es[0] - es[1]) > 1e-7 * max(1.0, abs(es[0])):
+            print('  shift-invert disagreement, dense fallback', es, file=sys.stderr)
             return np.linalg.eigvalsh(Hc.toarray())[0]
-        return float(min(e1, e2))
+        return min(es)
 
     # legal spectrum
     res = []
@@ -209,12 +210,16 @@ def main(name, rp, L, seed, scale, kappas, verbose=True):
     starts = np.r_[0, np.nonzero(np.diff(labs_s))[0] + 1]
     ends = np.r_[starts[1:], len(labs_s)]
     out['n_ill_components'] = int(len(starts)); out['max_comp'] = int((ends - starts).max())
-    for kappa in kappas:
+    minP = np.minimum.reduceat(P[xs_s].astype(float), starts)
+    known = {}  # component -> (Lam, exact lowest eigenvalue): H(Lam2) >= H(Lam) + (Lam2-Lam) minP for Lam2 >= Lam
+    for kappa in sorted(kappas):
         Lam = kappa * Delta
         gl = Lam * P[xs_s] + diagD[xs_s] - rad[xs_s]
         # second valid lower bound: H >= diag(Lam P - Delta n_fire) since every gated term is >= -Delta Gamma_i
         gl2 = Lam * P[xs_s] - Delta * nfire[xs_s]
         cmin = np.maximum(np.minimum.reduceat(gl, starts), np.minimum.reduceat(gl2, starts))
+        for c, (L0_, e0_) in known.items():
+            cmin[c] = max(cmin[c], e0_ + (Lam - L0_) * minP[c])
         if NOPRUNE:
             cmin = -np.inf * np.ones(len(starts))
         oc = np.argsort(cmin)
@@ -224,10 +229,11 @@ def main(name, rp, L, seed, scale, kappas, verbose=True):
                 break
             H, _ = comp_matrix(xs_s[starts[c]:ends[c]], Lam)
             herr = max(herr, float(abs(H - H.getH()).max()))
-            t1 = time.time(); e = lowest(H)
+            t1 = time.time(); e = lowest(H, cmin[c])
             if verbose and time.time() - t1 > 2:
                 print('  comp size %d  %.1fs' % (H.shape[0], time.time() - t1), file=sys.stderr, flush=True)
             ndiag += 1
+            known[c] = (Lam, e)
             best = min(best, e)
         # diagnostic: the minimum of Lam*P - Delta*#near firing over illegal strings is >= (Lam - C Delta)
         pb = float((Lam * P[xs_s] - Delta * nnear[xs_s]).min()) if len(xs_s) else np.inf
