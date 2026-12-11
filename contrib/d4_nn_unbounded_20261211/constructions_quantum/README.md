@@ -1,6 +1,6 @@
 # Quantum degenerate starting points at d = 4 (constructions_quantum)
 
-Status: WIP. Claude Opus 5.5 for Sal Pace, 2026-12-11. Nothing here has had human review.
+Status: FINAL (2026-12-11). Claude Opus 5.5 for Sal Pace, 2026-12-11. Nothing here has had human review.
 
 Tags: [proved] = argument given here; [numerical] = finite-size computation with the script named;
 [heuristic] = physical reasoning, not controlled.
@@ -66,7 +66,38 @@ q = q_m per m; (2) exchange at the hop order: yes, via the second leg; new requi
 label-diagonal energetics must not favour like labels. It fails here, structurally, because the FF parent kernel is
 label-ferromagnetic. (3) locking was not reached.
 
-## 2. Next (WIP)
+## 2. Temperley–Lieb rank-one points: exponential quantum degeneracy, but a fixed, frozen alphabet
 
-* The Temperley–Lieb / pair-flip point (rank-one ψ = Σ_a |aa⟩ or a symplectic singlet), whose ground space grows as
-  (2+√3)^L and whose sectors carry conserved irreducible words protected by a non-onsite commutant.
+For e = |ψ⟩⟨ψ| with ψ = Σ_a |aa⟩ (O(4), the d=4 pair-flip class) or the Sp(4) singlet, e² = 4e and
+H₀ = Σ e_i has an open-chain kernel of dimension 15, 56, 209, 780, 2911 for L = 2…6 [numerical, `tl_point.py`],
+the Chebyshev sequence a_L = 4a_{L−1} − a_{L−2} with growth (2+√3)^L. That is larger than any classical d=2 face
+(φ^L). The Sp(4) point is θ = 5π/4 on the Sp(4) circle of [tci_target_d4](../../tci_target_d4/README.md), next to the
+region where c_half read 1.5 to 5.8 at L ≤ 12, which that study attributed to Dicke-type states.
+
+[proved, standard] For ψ = Σ|aa⟩ every bond in span{1, e} preserves the irreducible word (cancel adjacent equal
+letters), because e only rewrites aa as Σ_b bb. So the Krylov labels are words over a **fixed** four-letter alphabet
+with no repeated neighbours (at most 3 choices per letter), in conserved order: the U = ∞ structure again, with the
+alphabet not growing. Exchange needs a TL-breaking perturbation, and then the labels are single letters of a d ≤ 4
+label chain. This point supplies exponential degeneracy, not a growing protected alphabet. The adversary's N2/N3 note
+on the pair-flip class (composite labels protected by fragmentation, order conserved) is consistent with this. I did
+not compute the first-order effective dynamics on the kernel.
+
+## 3. Bottom line
+
+* No d=4 family with growing c was found in this workstream.
+* The ladder geometry does solve requirement 2 for residue labels [proved, 1b]. That exposes a further requirement,
+  **miscibility (2′)**: like labels must not be energetically preferred. Labels inherited from frustration-free
+  rank-one parents fail it, because the parent kernel is label-ferromagnetic [numerical 1c, heuristic reason]. Parity
+  forbids the fermionic fix [proved].
+* A positive construction would need a degenerate starting point whose kernel already contains **mixed** label words
+  at zero energy, for example a parent with one residue per particle type, and a second leg for passing. At fixed d
+  the number of types is bounded (≤ 3 at d=4), so the growth has to come from elsewhere.
+* Route back to qubits: the ladder is exactly two qubit chains coupled by a rung (σ⁺σ⁻ + h.c. and nn). A qubit chain
+  with range 3 and period 2 would emulate it. A single qubit leg cannot pass labels: that is the frozen-order
+  obstruction of the earlier qubit studies.
+
+## Files
+
+`ladder_eff.py` (leading ladder model), `scan_content.py`, `scan_lam.py`, `scan_W.py`, `scan_ferm.py` (sector scans),
+`micro_check.py`, `micro_check2.py` + `micro_check2_L8.txt` (literal-bond checks), `tl_point.py` (TL kernels).
+Run from this folder with `OMP_NUM_THREADS=1 python3 scan_content.py 1 32 4 3` etc.
