@@ -11,6 +11,10 @@ All scripts in this folder are my own and import nothing from teammates' code.
    the balanced three-residue sector (2,2,2) is even above the single-residue one. The teammates' own N = 4 data
    already show 022 < 112. So the m = 3 point gives at most a two-label mixture, not three miscible labels. The
    summary sentence must say so.
+2. qubit_emulation (FINAL): the range-3 period-2 "mixed unbound" strips bind at finite density ((0,3,3) at −0.3t to
+   −1.0t for N = 6, Q1). Range 3 gives no mixing window at all; the m = 3 point needs range 4 = generic d = 4.
+3. m = 3 point hierarchy: blockade 1 against dynamics ≈ 42r⁶ with r ≲ 0.01 needed for the sector splittings to beat
+   the O(r) literal correction (the mixing README's own caveat). Any report of the m = 3 point must carry it.
 
 ## Verdict key
 
@@ -94,3 +98,23 @@ Verdict: **stands with correction (only two residues mix).**
 
 **Stands.** In the one-site-invariant chain the rung and diagonal carry the same term, so τ comes with an equal
 B_x → A_{x+1} hop that shifts x mod m (Z1 confirms the qubit bookkeeping).
+
+## Q1. qubit_emulation/README.md (FINAL): zig-zag, Néel attempt, range-3 mixing
+
+* §1 range/period classification of blocked bonds [proved]: **stands** (checked by hand: chain distance between A_x
+  and B_{x+1} is 3, so any term touching both is range 4; X touches four distinct qubits). Literal identity of the
+  round-1 ladder with a range-3 period-2 qubit chain: **stands** (Z1).
+* §2c one-site-invariant chain loses residue labels: **stands.** The band 2 − 2cos(2mk) + 2τ cos k − μ has its
+  2m-fold valley set split at order τr⁶ with a unique minimum at k = π for τ > 0 (checked by hand). It is a control.
+* §3 lemma (one-body labels need all hop displacements in gZ) [proved]: **stands as scoped** (single band,
+  T-invariant vacuum). The many-body extension is correctly tagged heuristic. Not covered: a T-invariant vacuum
+  with several one-particle bands (internal states), where the lemma's hypothesis fails.
+* §3 Néel attempt fails at order r⁴: **stands.** `neel_mine.py` (own construction of
+  H'' = Σ[n_{j+1}P(j,j+2) + (1−n_{j+1})P̃(j,j+2)], 12 qubits, full spectrum): no zero mode, 52 levels below r²,
+  lowest levels 1.61e-4 (r = 0.1) and 1.00e-5 (r = 0.05), ratio 16 = 2⁴, as stated.
+* §4 range-3 period-2 mixing (Vp = X = 0): **stands, and is stronger than stated.** My model reproduces their strip
+  points (τ = 0.3t, W = 10t, Vm = −1.5t, L = 36, N = 4: 022 0.1794, 013 0.3388, 004 0.4748, 112 0.5940). At
+  finite density (`r3_check.py`) the two-residue sector **binds**: (0,3,3) = −0.42t (L = 24, N = 6) and −0.31t
+  (L = 30, N = 6) at that point; −0.99t / −0.97t at (τ, Vm) = (0.6, −2.5). Three-residue (2,2,2) stays far above
+  (+2.18t / +1.33t / +1.96t / +1.10t). So the few-body "mixed unbound" strips are cluster-binding at N = 6: there is
+  no range-3 mixing window, even for two labels.
