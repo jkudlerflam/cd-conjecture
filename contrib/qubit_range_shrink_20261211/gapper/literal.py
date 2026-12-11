@@ -8,6 +8,9 @@ Gershgorin pruning, exact diagonalisation of every component that could beat the
 """
 import itertools, sys, json, time
 import numpy as np
+import scipy.sparse as sp
+import scipy.linalg
+import scipy.sparse.linalg as sla
 from designs import DESIGNS
 
 
@@ -152,7 +155,7 @@ def main(name, rp, L, seed, scale, kappas, verbose=True):
 
     def comp_matrix(mem, Lam):
         mem = np.sort(mem); k = len(mem)
-        H = np.diag(Lam * P[mem] + diagD[mem]).astype(complex)
+        R = [np.arange(k)]; C = [np.arange(k)]; V = [(Lam * P[mem] + diagD[mem]).astype(complex)]
         for i in range(L):
             g = gates[i][mem].astype(np.int64); mm = np.nonzero(g >= 0)[0]
             if len(mm) == 0:
@@ -165,16 +168,27 @@ def main(name, rp, L, seed, scale, kappas, verbose=True):
                 xs2 = move(mem[mm[sel]], i, gs[sel], ng)
                 j = np.searchsorted(mem, xs2)
                 assert np.all(mem[j] == xs2)
-                np.add.at(H, (j, mm[sel]), hp[ng, gs[sel]])
+                R.append(j); C.append(mm[sel]); V.append(hp[ng, gs[sel]])
+        H = sp.csr_matrix((np.concatenate(V), (np.concatenate(R), np.concatenate(C))), shape=(k, k))
         return H, mem
+
+    def lowest(H):
+        if H.shape[0] <= 600:
+            return np.linalg.eigvalsh(H.toarray())[0]
+        # shift-invert Lanczos below a Gershgorin lower bound: eigenvalue nearest sigma = the lowest one
+        Hc = H.tocsr()
+        absrow = np.asarray(abs(Hc).sum(axis=1)).ravel() - np.abs(Hc.diagonal())
+        sigma = float((Hc.diagonal().real - absrow).min()) - 1.0
+        return float(sla.eigsh(Hc - sigma * sp.identity(Hc.shape[0]), k=1, which='LM', ncv=64, tol=1e-11)[0][0].real
+                     + sigma)
 
     # legal spectrum
     res = []
     if legal.any():
         N = L // l
         Hl, mem = comp_matrix(np.nonzero(legal)[0], 0.0)
-        out['herm_err_legal'] = float(np.abs(Hl - Hl.conj().T).max())
-        el = np.sort(np.linalg.eigvalsh(Hl))
+        out['herm_err_legal'] = float(abs(Hl - Hl.getH()).max())
+        el = np.sort(np.linalg.eigvalsh(Hl.toarray()))
         ep = np.sort(np.linalg.eigvalsh(chain(hp, d, N, ring=True)))
         out['legal_spec_err'] = float(np.abs(el - np.sort(np.repeat(ep, l))).max())
         E0 = ep[0]; refname = 'E0_par(N)'
@@ -193,15 +207,19 @@ def main(name, rp, L, seed, scale, kappas, verbose=True):
     for kappa in kappas:
         Lam = kappa * Delta
         gl = Lam * P[xs_s] + diagD[xs_s] - rad[xs_s]
-        cmin = np.minimum.reduceat(gl, starts)
+        # second valid lower bound: H >= diag(Lam P - Delta n_fire) since every gated term is >= -Delta Gamma_i
+        gl2 = Lam * P[xs_s] - Delta * nfire[xs_s]
+        cmin = np.maximum(np.minimum.reduceat(gl, starts), np.minimum.reduceat(gl2, starts))
         oc = np.argsort(cmin)
         best = np.inf; ndiag = 0; herr = 0.0
         for c in oc:
             if cmin[c] >= best:
                 break
             H, _ = comp_matrix(xs_s[starts[c]:ends[c]], Lam)
-            herr = max(herr, float(np.abs(H - H.conj().T).max()))
-            e = np.linalg.eigvalsh(H)[0] if len(H) < 6000 else None
+            herr = max(herr, float(abs(H - H.getH()).max()))
+            t1 = time.time(); e = lowest(H)
+            if verbose and time.time() - t1 > 2:
+                print('  comp size %d  %.1fs' % (H.shape[0], time.time() - t1), file=sys.stderr, flush=True)
             ndiag += 1
             best = min(best, e)
         # diagnostic: the minimum of Lam*P - Delta*#near firing over illegal strings is >= (Lam - C Delta)
