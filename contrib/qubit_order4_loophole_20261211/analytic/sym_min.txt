@@ -1,0 +1,5 @@
+gap3 residual - (2/3)|X3|^2 = 0
+gap4 residual - |X4|^2 = 0
+isolated triple residual = 0 (needs al != be)
+gap2 residual - |al-be|^2/2 = 0
+X3 - X4 + (al-be)^2/2 = 0
