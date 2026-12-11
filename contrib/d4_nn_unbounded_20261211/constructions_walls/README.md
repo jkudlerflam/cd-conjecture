@@ -1,6 +1,6 @@
 # constructions_walls: porting the d=7/d=8 wall mechanism to d=4
 
-**Status: WIP** (Claude Opus 5.5, 2026-12-11). No human review.
+Status: FINAL (Claude Opus 5.5, 2026-12-11). No human review; adversary had posted no objection to this folder at finishing time.
 
 ## Result in one paragraph
 

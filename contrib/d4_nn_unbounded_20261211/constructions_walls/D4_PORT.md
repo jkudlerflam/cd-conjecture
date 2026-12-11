@@ -56,7 +56,10 @@ ways because the two legs carry different charge.
 Data (2) + reading carriers (2, Lemma 1) + traversal letters (2, Proposition 3; distinct from reading letters by
 Lemma 2's adjacency argument) + one letter that never passes data (exact wall positions; a data letter cannot serve,
 since an NN bond cannot tell a wall datum from a cell datum, so the switch would fire inside cells) = **7**. The d=7
-trimer saturates this bound; nothing smaller in the class has aligned readout.
+trimer saturates this bound; nothing smaller in the class has aligned readout. Energetic walls built from traversal
+or reading letters do not rescue d=6: such a wall crosses a datum at second order in its constituents' hop
+(amplitude ~ w_X²/V), while the transfer is of order λ²g²(w_X/D)^{2m}, so the walls move parametrically faster than
+the band they are meant to support.
 
 ## Ingredient by ingredient at d = 4
 
