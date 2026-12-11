@@ -53,6 +53,37 @@ def main(name):
             rows.append(row)
         err[n] = rows
     S['errors'] = err
+    # locality test: fit J*dg = a + b/J^2 + c*J on J >= 8.  A local residual
+    # gives c = 0 (gap error ~ 1/J); an extensive/non-local gap error would
+    # show up as c != 0 (dg ~ const) -- reported as c*Jmax/a.
+    fits = {}
+    for n in orders:
+        rows = [r for r in err[n] if r['J'] >= 8]
+        if len(rows) < 4:
+            continue
+        Jv = np.array([r['J'] for r in rows], float)
+        fits[n] = {}
+        for g in GAPS:
+            y = np.array([r['J_d' + g] for r in rows])
+            X = np.vstack([np.ones_like(Jv), 1 / Jv ** 2, Jv]).T
+            (a, b, c), *_ = np.linalg.lstsq(X, y, rcond=None)
+            fits[n][g] = dict(a=float(a), b=float(b), c=float(c), c_Jmax_over_a=float(c * Jv[-1] / a))
+    S['locality_fits'] = fits
+    # local-vs-local proxy: J*(g_eff_n - g_eff_nmax) on all eff sizes (both
+    # are sums of local terms); compare with J*(g_eff_n - g_full) where both exist
+    nmax = orders[-1]
+    proxy = {}
+    for n in orders[:-1]:
+        rows = []
+        for J in sorted(eff, key=int):
+            if str(nmax) not in eff[J] or str(n) not in eff[J]:
+                continue
+            row = dict(J=int(J))
+            for g, fn in GAPS.items():
+                row['J_d' + g] = int(J) * (fn(eff[J][str(n)]) - fn(eff[J][str(nmax)]))
+            rows.append(row)
+        proxy[n] = rows
+    S['local_proxy_vs_order%d' % nmax] = proxy
     json.dump(S, open('summary_%s.json' % name, 'w'), indent=1)
     # text
     print('config', name, D['par'])
@@ -62,6 +93,12 @@ def main(name):
         for r in err[n]:
             print('  %3d %+.3e %+.3e %+.3e %+.3e %+.3e' % (r['J'], r['dE0_per_cell'], r['J_dg_k1'], r['J_dg_k2'],
                                                          r['J_dg_k0b'], r['J_dg_charge']))
+    for n in proxy:
+        print('proxy J*(g_eff%d - g_eff%d) k1,k2,k0b,charge:' % (n, nmax))
+        for r in proxy[n]:
+            print('  %3d %+.3e %+.3e %+.3e %+.3e' % (r['J'], r['J_dg_k1'], r['J_dg_k2'], r['J_dg_k0b'], r['J_dg_charge']))
+    for n in fits:
+        print('fit order', n, {g: '%.2e / %.2e (%.2f)' % (v['a'], v['c'], v['c_Jmax_over_a']) for g, v in fits[n].items()})
     for lab, c in [('full', S['cft_full'])] + [('eff%d' % n, S['cft_eff'][n]) for n in S['cft_eff']]:
         if c is None:
             continue
