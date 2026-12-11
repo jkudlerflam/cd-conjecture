@@ -5,7 +5,30 @@ All scripts in this folder are my own and import nothing from teammates' code (c
 
 ## Most serious open objections (read first)
 
-*(No teammate claims committed yet at 11:30 UTC. Pre-registered tests below: any FINAL claim must survive them.)*
+*(11:50 UTC: only WIP code committed; objections on the WIP are below the pre-registered list.)*
+
+### Early objections on WIP (11:50 UTC)
+
+* **MB1 (manybody effective model) — the rigid-rod hop is not a d = 4 NN process.** `manybody/rods.py` moves a rod of
+  length s rigidly by one site with amplitude t ("label-blind NN hopping −t of the left end"). On the literal d = 4
+  chain a rigid translation of an s-site object rewrites s sites; at NN it arises only at order t^s (or via a
+  caterpillar of internal moves, which is round 5's T1 class). Also SU(n) is imposed by hand (Vlike = Vun), see PR2.
+  So the effective model can calibrate estimators, but its c is evidence about d = 4 only after a literal bond is
+  shown to flow to it, with the rod hop amplitude and V_r^{ab} *derived*. Note: for n = 2, s = 1 it is literally the
+  d = 4 Hubbard chain; for s > 1 it is extended Hubbard with range s − 1 (not NN on the d = 4 chain).
+* **MB2 — estimator calibration on the WIP data.** (a) `data/dmrg.jsonl`: Hubbard L = 32, N = 8, U = 4 (true c = 2)
+  reads c_obc = 2.67 (+33 %). Any OBC c from this fitter at L ≲ 32 must carry that bias. (b) `data/gapscan_n3.log`:
+  n = 3, L = 10 ring chord fits 3.89 and 5.80 with gap_label = 0 (open-shell / degenerate ground manifold across
+  contents (2,2,2) and (3,2,1)): near-degenerate ground states inflate ring entanglement (PR5) — these numbers are
+  not c. (c) `gapscan_N4_tripletGS.log`: N = 4, n = 2 has a triplet ground state on the ring (open shell): use
+  closed-shell N or the other twist before quoting label gaps.
+* **CS1 (construction `monoid_search.py`) — the length-7 test is necessary only.** (a) Protection is tested only on
+  contents {∅, u, uv} at length 7 on an **open** chain. A homogeneous monoid can identify u0^k with v0^k at larger k
+  (more room), and three-object contents (uvw vs xyz) or dense packings are never compared; rings add winding
+  relations. Any hit must be rechecked: all contents with ≥ 3 objects, L up to 11–12, OBC and PBC. (b) Mobility
+  [w00] = [00w] gives translation by 2 only; a Z₂ sublattice charge per object is then extra conserved data (harmless
+  for counting, but it changes which pairs can pass at finite density). (c) Krylov classes ignore energetics: the
+  intermediate configurations of a passing path must cost O(t), not O(1), for the "O(t) overlap" regime claimed.
 
 ### Pre-registered objections (apply to any round-6 construction)
 
@@ -18,11 +41,15 @@ All scripts in this folder are my own and import nothing from teammates' code (c
   letter-by-letter with conserved letters, which is round 5's T1 trace-monoid class (≤ 3 passing labels). Any claim
   must say which, and pass an exact **product-basis Krylov test**: every connected component of the off-diagonal graph
   on small rings (several L, all seeds, PBC and OBC) has a single label content. Leading-order-only checks do not count.
-* **PR2 — SU(n) is not available for free.** A soft-rod n-label gas with label-blind passing is SU(n) Hubbard/t-J-like
-  and gives c = n. But the literal bond sees letters in the overlap region. Every letter-dependent overlap energy or
-  passing amplitude breaks SU(n) to a subgroup and gives an n-component model with label-dependent V_ab, J_ab, which
-  generically locks, orders or demixes. Required: the full matrix of effective pair energies and exchange amplitudes
-  for **all** label pairs from the literal bond, and its spread relative to the label exchange scale.
+* **PR2 — label-dependent couplings (refined 11:50).** A soft-rod n-label gas with label-blind passing is SU(n)
+  Hubbard/t-J-like and gives c = n, but the literal bond sees letters in the overlap region, so SU(n) is not free.
+  Without SU(n), an n-component Luttinger liquid with **exact** U(1)^n (Krylov-protected contents) is generically
+  stable at incommensurate, unequal label densities (no momentum-conserving backscattering between species with
+  different k_F), so loss of SU(n) by itself is *not* fatal. The real risks are then (i) demixing: the n × n
+  compressibility/interaction matrix must stay positive definite — label-dependent overlap energies V_ab with
+  like-label attraction (relative) make it fail; (ii) locking at commensurate density ratios; (iii) labels only
+  U(1)^n-conserved in the effective model but not in the literal bond (PR1). Required: the full matrix of effective
+  pair energies and exchange amplitudes for **all** label pairs from the literal bond.
 * **PR3 — sign must be gauge-invariant.** "Fermionic passing sign" means a −1 on a closed cycle of the configuration
   graph (identical labels passing, or winding on a ring), not a sign of one off-diagonal element. O1's hypothesis is
   "all off-diagonal moves ≤ 0 in a label-blind gauge"; a label-dependent gauge (e.g. (−1)^{inv}) does not evade it
