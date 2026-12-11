@@ -1,0 +1,404 @@
+{
+ "q": 3,
+ "L": 15,
+ "J": 1.0,
+ "info": {
+  "P_dim": 1364,
+  "order1_on_P": 0.0,
+  "offdiag_order2": 0.0,
+  "min_diag_order2": 0.0,
+  "P2_dim": 309,
+  "order3_on_P2": 0.0,
+  "offdiag_order4": 0.0,
+  "min_diag_order4": 0.0,
+  "P4_dim": 159,
+  "order4_on_P4": 0.0,
+  "order5_on_P4": 0.0,
+  "F4": 0.0,
+  "F5": 0.0,
+  "B6_minus_1": 0.0
+ },
+ "herm_err": [
+  2.1316282072803006e-14,
+  9.592326932761353e-14,
+  6.821210263296962e-13
+ ],
+ "order6_change_minus_PWP": 0.0,
+ "order6_change": {
+  "classes": {
+   "N2_residue_conserving_offdiag": 30
+  },
+  "onebody": {},
+  "max": 1.0,
+  "two_body": {
+   "(5, -1, 1)": {
+    "kind": "two_body_exchange",
+    "mean": [
+     1.0,
+     0.0
+    ],
+    "spread": 0.0,
+    "count": 15
+   },
+   "(7, 1, -1)": {
+    "kind": "two_body_exchange",
+    "mean": [
+     1.0,
+     0.0
+    ],
+    "spread": 0.0,
+    "count": 15
+   }
+  }
+ },
+ "order7_change": {
+  "classes": {
+   "N3->N2": 120,
+   "N2->N3": 120
+  },
+  "onebody": {},
+  "max": 1.0,
+  "two_body": {}
+ },
+ "order8_change": {
+  "classes": {
+   "N3->N1": 75,
+   "N2_Na_changing": 510,
+   "N2_residue_conserving_offdiag": 60,
+   "N3_residue_conserving_offdiag": 150,
+   "N3_Na_changing": 330,
+   "N3_diag": 35,
+   "N1->N3": 75,
+   "N4_residue_conserving_offdiag": 30
+  },
+  "onebody": {},
+  "max": 12.0,
+  "two_body": {
+   "(3, 1, 3)": {
+    "kind": "two_body_residue_change",
+    "mean": [
+     -0.5,
+     0.0
+    ],
+    "spread": 0.0,
+    "count": 15
+   },
+   "(3, -3, -1)": {
+    "kind": "two_body_residue_change",
+    "mean": [
+     -0.5,
+     0.0
+    ],
+    "spread": 0.0,
+    "count": 15
+   },
+   "(3, -3, 1)": {
+    "kind": "two_body_residue_change",
+    "mean": [
+     -0.5,
+     0.0
+    ],
+    "spread": 0.0,
+    "count": 15
+   },
+   "(3, -1, 3)": {
+    "kind": "two_body_residue_change",
+    "mean": [
+     -0.5,
+     0.0
+    ],
+    "spread": 0.0,
+    "count": 15
+   },
+   "(5, 0, 1)": {
+    "kind": "one_body_residue_change",
+    "mean": [
+     0.5,
+     0.0
+    ],
+    "spread": 0.0,
+    "count": 15
+   },
+   "(5, 1, 1)": {
+    "kind": "two_body_residue_change",
+    "mean": [
+     3.0,
+     0.0
+    ],
+    "spread": 0.0,
+    "count": 15
+   },
+   "(5, 3, 1)": {
+    "kind": "two_body_residue_change",
+    "mean": [
+     -0.5,
+     0.0
+    ],
+    "spread": 0.0,
+    "count": 15
+   },
+   "(5, -3, 1)": {
+    "kind": "two_body_residue_change",
+    "mean": [
+     0.5,
+     0.0
+    ],
+    "spread": 0.0,
+    "count": 15
+   },
+   "(5, -2, 1)": {
+    "kind": "two_body_residue_change",
+    "mean": [
+     1.5,
+     0.0
+    ],
+    "spread": 0.0,
+    "count": 15
+   },
+   "(5, -1, -3)": {
+    "kind": "two_body_residue_change",
+    "mean": [
+     -0.5,
+     0.0
+    ],
+    "spread": 0.0,
+    "count": 15
+   },
+   "(5, -1, -1)": {
+    "kind": "two_body_residue_change",
+    "mean": [
+     3.0,
+     0.0
+    ],
+    "spread": 0.0,
+    "count": 15
+   },
+   "(5, -1, 0)": {
+    "kind": "one_body_residue_change",
+    "mean": [
+     0.5,
+     0.0
+    ],
+    "spread": 0.0,
+    "count": 15
+   },
+   "(5, -1, 1)": {
+    "kind": "two_body_exchange",
+    "mean": [
+     -12.0,
+     0.0
+    ],
+    "spread": 0.0,
+    "count": 15
+   },
+   "(5, -1, 2)": {
+    "kind": "two_body_residue_change",
+    "mean": [
+     1.5,
+     0.0
+    ],
+    "spread": 0.0,
+    "count": 15
+   },
+   "(5, -1, 3)": {
+    "kind": "two_body_residue_change",
+    "mean": [
+     0.5,
+     0.0
+    ],
+    "spread": 0.0,
+    "count": 15
+   },
+   "(6, 0, -1)": {
+    "kind": "one_body_residue_change",
+    "mean": [
+     0.5,
+     0.0
+    ],
+    "spread": 0.0,
+    "count": 15
+   },
+   "(6, 1, 0)": {
+    "kind": "one_body_residue_change",
+    "mean": [
+     0.5,
+     0.0
+    ],
+    "spread": 0.0,
+    "count": 15
+   },
+   "(6, 0, 1)": {
+    "kind": "one_body_residue_change",
+    "mean": [
+     0.5,
+     0.0
+    ],
+    "spread": 0.0,
+    "count": 15
+   },
+   "(6, 1, 3)": {
+    "kind": "two_body_residue_change",
+    "mean": [
+     0.5,
+     0.0
+    ],
+    "spread": 0.0,
+    "count": 15
+   },
+   "(6, -3, -1)": {
+    "kind": "two_body_residue_change",
+    "mean": [
+     0.4999999999999995,
+     0.0
+    ],
+    "spread": 6.6058269965196814e-15,
+    "count": 15
+   },
+   "(6, -3, 1)": {
+    "kind": "two_body_residue_change",
+    "mean": [
+     0.5,
+     0.0
+    ],
+    "spread": 0.0,
+    "count": 15
+   },
+   "(6, -1, 0)": {
+    "kind": "one_body_residue_change",
+    "mean": [
+     0.5,
+     0.0
+    ],
+    "spread": 0.0,
+    "count": 15
+   },
+   "(6, -1, 3)": {
+    "kind": "two_body_residue_change",
+    "mean": [
+     0.5,
+     0.0
+    ],
+    "spread": 0.0,
+    "count": 15
+   },
+   "(7, 1, -3)": {
+    "kind": "two_body_residue_change",
+    "mean": [
+     -0.5,
+     0.0
+    ],
+    "spread": 0.0,
+    "count": 15
+   },
+   "(7, 0, -1)": {
+    "kind": "one_body_residue_change",
+    "mean": [
+     0.5,
+     0.0
+    ],
+    "spread": 0.0,
+    "count": 15
+   },
+   "(7, 1, -1)": {
+    "kind": "two_body_exchange",
+    "mean": [
+     -12.0,
+     0.0
+    ],
+    "spread": 0.0,
+    "count": 15
+   },
+   "(7, 3, -1)": {
+    "kind": "two_body_residue_change",
+    "mean": [
+     -0.5,
+     0.0
+    ],
+    "spread": 0.0,
+    "count": 15
+   },
+   "(7, 1, 0)": {
+    "kind": "one_body_residue_change",
+    "mean": [
+     0.5,
+     0.0
+    ],
+    "spread": 0.0,
+    "count": 15
+   },
+   "(7, 0, 1)": {
+    "kind": "one_body_residue_change",
+    "mean": [
+     -2.0,
+     0.0
+    ],
+    "spread": 0.0,
+    "count": 15
+   },
+   "(7, 1, 1)": {
+    "kind": "two_body_residue_change",
+    "mean": [
+     3.0,
+     0.0
+    ],
+    "spread": 0.0,
+    "count": 15
+   },
+   "(7, 1, 3)": {
+    "kind": "two_body_residue_change",
+    "mean": [
+     0.5,
+     0.0
+    ],
+    "spread": 0.0,
+    "count": 15
+   },
+   "(7, -3, -1)": {
+    "kind": "two_body_residue_change",
+    "mean": [
+     0.5,
+     0.0
+    ],
+    "spread": 0.0,
+    "count": 15
+   },
+   "(7, -2, 1)": {
+    "kind": "two_body_residue_change",
+    "mean": [
+     1.4999999999999971,
+     0.0
+    ],
+    "spread": 1.1324274851176597e-14,
+    "count": 15
+   },
+   "(7, -1, -1)": {
+    "kind": "two_body_residue_change",
+    "mean": [
+     3.0,
+     0.0
+    ],
+    "spread": 0.0,
+    "count": 15
+   },
+   "(7, -1, 0)": {
+    "kind": "one_body_residue_change",
+    "mean": [
+     -2.0,
+     0.0
+    ],
+    "spread": 0.0,
+    "count": 15
+   },
+   "(7, -1, 2)": {
+    "kind": "two_body_residue_change",
+    "mean": [
+     1.4999999999999971,
+     0.0
+    ],
+    "spread": 1.1324274851176597e-14,
+    "count": 15
+   }
+  }
+ },
+ "time_s": 6.377650260925293
+}
