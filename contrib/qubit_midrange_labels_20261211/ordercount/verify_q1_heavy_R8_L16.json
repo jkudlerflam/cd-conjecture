@@ -1,0 +1,64 @@
+{
+ "name": "q1_heavy_R8",
+ "q": 1,
+ "L": 16,
+ "S_change_orders_1to5": [
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "P2_same": true,
+ "P4_same": true,
+ "K_change_orders_3to5": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "F_change_orders_4to5": [
+  0.0,
+  0.0
+ ],
+ "F4_on_P4": 0.0,
+ "F5_on_P4": 0.0,
+ "order6_change_classes": {
+  "N2_diag": 32,
+  "N2_residue_conserving": 8,
+  "N2_word_change": 24,
+  "N3_diag": 48,
+  "N3_residue_conserving": 32
+ },
+ "order6_two_body": {
+  "(5, 0, 0)": {
+   "kind": "diagonal",
+   "mean": -0.25,
+   "imag": 0.0,
+   "spread": 0.0,
+   "count": 16
+  },
+  "(5, -3, -1)": {
+   "kind": "two_body_exchange",
+   "mean": -0.25,
+   "imag": 0.0,
+   "spread": 0.0,
+   "count": 16
+  },
+  "(7, 0, 0)": {
+   "kind": "diagonal",
+   "mean": -0.25,
+   "imag": 0.0,
+   "spread": 0.0,
+   "count": 16
+  },
+  "(7, 3, 1)": {
+   "kind": "two_body_exchange",
+   "mean": -0.25,
+   "imag": 0.0,
+   "spread": 0.0,
+   "count": 16
+  }
+ },
+ "order6_change_N1_block_max": 0.0,
+ "time_s": 2.3076462745666504
+}

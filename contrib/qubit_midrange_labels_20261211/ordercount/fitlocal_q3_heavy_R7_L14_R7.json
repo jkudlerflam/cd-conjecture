@@ -1,0 +1,28 @@
+{
+ "name": "q3_heavy_R7",
+ "L": 14,
+ "R": 7,
+ "nbasis": 1156,
+ "dimP4": 120,
+ "linear+quadratic in leg a": {
+  "norm": 1.0,
+  "residual": 2.770097589559029e-15,
+  "residual_two_body": {}
+ },
+ "linear+quadratic in leg b": {
+  "norm": 1.0,
+  "residual": 2.272360767842203e-15,
+  "residual_two_body": {}
+ },
+ "bilinear ab": {
+  "norm": 0.25,
+  "residual": 0.25,
+  "residual_two_body": {
+   "(5, -1, 1)": [
+    "two_body_exchange",
+    -0.25
+   ]
+  }
+ },
+ "time_s": 9.091620683670044
+}
