@@ -1,0 +1,49 @@
+basis 441 0.5025632381439209
+level 0 40 candidates
+0 [0, 5] [-1, 6] [-1, 1, 2, 5] {'ok': True, 'why': None, 'clean': False, 'exchange': {'(5, -1, 1)': -1.0}, 'offdiag_residual': 1.5433958088109594}
+0 [0, 5] [-1, 6] [-1, 2, 3, 5] {'ok': True, 'why': None, 'clean': False, 'exchange': {'(5, -1, 1)': -1.0}, 'offdiag_residual': 1.2951337538607004}
+0 [0, 5] [-1, 6] [-1, 3, 4, 5] {'ok': True, 'why': None, 'clean': False, 'exchange': {'(5, -1, 1)': -0.5}, 'offdiag_residual': 3.242326381553127}
+0 [0, 5] [-1, 6] [0, 1, 2, 6] {'ok': True, 'why': None, 'clean': False, 'exchange': {'(5, -1, 1)': -0.5}, 'offdiag_residual': 3.242326381553134}
+0 [0, 5] [-1, 6] [0, 2, 3, 6] {'ok': True, 'why': None, 'clean': False, 'exchange': {'(5, -1, 1)': -1.0}, 'offdiag_residual': 1.2951337538607048}
+0 [0, 5] [-1, 6] [0, 3, 4, 6] {'ok': True, 'why': None, 'clean': False, 'exchange': {'(5, -1, 1)': -1.0}, 'offdiag_residual': 1.543395808810955}
+0 [0, 5] [-1, 6] [-1, 1, 2, 3, 5] {'ok': True, 'why': None, 'clean': False, 'exchange': {'(5, -1, 1)': -0.5}, 'offdiag_residual': 2.5000000000000018}
+0 [0, 5] [-1, 6] [-1, 1, 2, 4, 5] {'ok': True, 'why': None, 'clean': False, 'exchange': {'(5, -1, 1)': -0.5}, 'offdiag_residual': 4.0}
+0 [0, 5] [-1, 6] [-1, 1, 3, 4, 5] {'ok': True, 'why': None, 'clean': False, 'exchange': {'(5, -1, 1)': -0.5}, 'offdiag_residual': 1.3750000000000049}
+0 [0, 5] [-1, 6] [-1, 2, 3, 4, 5] {'ok': True, 'why': None, 'clean': False, 'exchange': {'(5, -1, 1)': -0.333333}, 'offdiag_residual': 1.3333333333333335}
+0 [0, 5] [-1, 6] [0, 1, 2, 3, 6] {'ok': True, 'why': None, 'clean': False, 'exchange': {'(5, -1, 1)': -0.333333}, 'offdiag_residual': 1.3333333333333335}
+0 [0, 5] [-1, 6] [0, 1, 2, 4, 6] {'ok': True, 'why': None, 'clean': False, 'exchange': {'(5, -1, 1)': -0.5}, 'offdiag_residual': 1.3750000000000042}
+0 [0, 5] [-1, 6] [0, 1, 3, 4, 6] {'ok': True, 'why': None, 'clean': False, 'exchange': {'(5, -1, 1)': -0.5}, 'offdiag_residual': 4.0}
+0 [0, 5] [-1, 6] [0, 2, 3, 4, 6] {'ok': True, 'why': None, 'clean': False, 'exchange': {'(5, -1, 1)': -0.5}, 'offdiag_residual': 2.5}
+0 [0, 5] [-1, 6] [-1, 1, 2, 3, 4, 5] {'ok': True, 'why': None, 'clean': True, 'exchange': {'(5, -1, 1)': -0.25}, 'offdiag_residual': 1.3322676295501878e-15}
+0 [0, 5] [-1, 6] [0, 1, 2, 3, 4, 6] {'ok': True, 'why': None, 'clean': True, 'exchange': {'(5, -1, 1)': -0.25}, 'offdiag_residual': 2.220446049250313e-15}
+0 [0, 7] [1, 6] [0, 2, 3, 6] {'ok': True, 'why': None, 'clean': False, 'exchange': {'(5, -1, 1)': -1.0}, 'offdiag_residual': 1.5433958088109594}
+0 [0, 7] [1, 6] [0, 3, 4, 6] {'ok': True, 'why': None, 'clean': False, 'exchange': {'(5, -1, 1)': -1.0}, 'offdiag_residual': 1.2951337538607004}
+0 [0, 7] [1, 6] [0, 4, 5, 6] {'ok': True, 'why': None, 'clean': False, 'exchange': {'(5, -1, 1)': -0.5}, 'offdiag_residual': 3.242326381553127}
+0 [0, 7] [1, 6] [1, 2, 3, 7] {'ok': True, 'why': None, 'clean': False, 'exchange': {'(5, -1, 1)': -0.5}, 'offdiag_residual': 3.242326381553134}
+0 [0, 7] [1, 6] [1, 3, 4, 7] {'ok': True, 'why': None, 'clean': False, 'exchange': {'(5, -1, 1)': -1.0}, 'offdiag_residual': 1.2951337538607048}
+0 [0, 7] [1, 6] [1, 4, 5, 7] {'ok': True, 'why': None, 'clean': False, 'exchange': {'(5, -1, 1)': -1.0}, 'offdiag_residual': 1.543395808810955}
+0 [0, 7] [1, 6] [0, 2, 3, 4, 6] {'ok': True, 'why': None, 'clean': False, 'exchange': {'(5, -1, 1)': -0.5}, 'offdiag_residual': 2.5000000000000018}
+0 [0, 7] [1, 6] [0, 2, 3, 5, 6] {'ok': True, 'why': None, 'clean': False, 'exchange': {'(5, -1, 1)': -0.5}, 'offdiag_residual': 4.0}
+0 [0, 7] [1, 6] [0, 2, 4, 5, 6] {'ok': True, 'why': None, 'clean': False, 'exchange': {'(5, -1, 1)': -0.5}, 'offdiag_residual': 1.3750000000000049}
+0 [0, 7] [1, 6] [0, 3, 4, 5, 6] {'ok': True, 'why': None, 'clean': False, 'exchange': {'(5, -1, 1)': -0.333333}, 'offdiag_residual': 1.3333333333333335}
+0 [0, 7] [1, 6] [1, 2, 3, 4, 7] {'ok': True, 'why': None, 'clean': False, 'exchange': {'(5, -1, 1)': -0.333333}, 'offdiag_residual': 1.3333333333333335}
+0 [0, 7] [1, 6] [1, 2, 3, 5, 7] {'ok': True, 'why': None, 'clean': False, 'exchange': {'(5, -1, 1)': -0.5}, 'offdiag_residual': 1.3750000000000042}
+0 [0, 7] [1, 6] [1, 2, 4, 5, 7] {'ok': True, 'why': None, 'clean': False, 'exchange': {'(5, -1, 1)': -0.5}, 'offdiag_residual': 4.0}
+0 [0, 7] [1, 6] [1, 3, 4, 5, 7] {'ok': True, 'why': None, 'clean': False, 'exchange': {'(5, -1, 1)': -0.5}, 'offdiag_residual': 2.5}
+0 [0, 7] [1, 6] [0, 2, 3, 4, 5, 6] {'ok': True, 'why': None, 'clean': True, 'exchange': {'(5, -1, 1)': -0.25}, 'offdiag_residual': 1.3322676295501878e-15}
+0 [0, 7] [1, 6] [1, 2, 3, 4, 5, 7] {'ok': True, 'why': None, 'clean': True, 'exchange': {'(5, -1, 1)': -0.25}, 'offdiag_residual': 2.220446049250313e-15}
+0 [0, 5] [-4, 3] [0, 1, 3] {'ok': True, 'why': None, 'clean': False, 'exchange': {'(5, -4, -2)': -1.0}, 'offdiag_residual': 0.49999999999999983}
+0 [0, 5] [-4, 3] [-4, 0, 1, 5] {'ok': True, 'why': None, 'clean': False, 'exchange': {'(5, -4, -2)': -1.0}, 'offdiag_residual': 0.5833333333333359}
+0 [0, 5] [2, 9] [2, 4, 5] {'ok': True, 'why': None, 'clean': False, 'exchange': {'(5, 2, 4)': -1.0}, 'offdiag_residual': 0.573863636363638}
+0 [0, 5] [2, 9] [0, 4, 5, 9] {'ok': True, 'why': None, 'clean': False, 'exchange': {'(5, 2, 4)': -1.0}, 'offdiag_residual': 0.5833333333333355}
+0 [0, 7] [-2, 3] [0, 2, 3] {'ok': True, 'why': None, 'clean': False, 'exchange': {'(5, 2, 4)': -1.0}, 'offdiag_residual': 0.573863636363638}
+0 [0, 7] [-2, 3] [-2, 2, 3, 7] {'ok': True, 'why': None, 'clean': False, 'exchange': {'(5, 2, 4)': -1.0}, 'offdiag_residual': 0.5833333333333355}
+0 [0, 7] [-2, 6] [-2, 2, 3, 7] {'ok': True, 'why': None, 'clean': False, 'exchange': {'(7, 1, 2)': -1.0, '(7, -2, -1)': -1.0}, 'offdiag_residual': 3.1246793227296012}
+0 [0, 7] [-2, 6] [0, 2, 3, 6] {'ok': True, 'why': None, 'clean': False, 'exchange': {'(7, 1, 2)': -1.0, '(7, -2, -1)': -1.0}, 'offdiag_residual': 3.1246793227296026}
+level 1 4 candidates
+1 [0, 5] [-1, 6] [-1, 1, 3, 5] {'ok': True, 'why': None, 'clean': False, 'exchange': {'(5, -1, 1)': -0.166667}, 'offdiag_residual': 1.5000000000000022}
+1 [0, 5] [-1, 6] [0, 2, 4, 6] {'ok': True, 'why': None, 'clean': False, 'exchange': {'(5, -1, 1)': -0.166667}, 'offdiag_residual': 1.5000000000000022}
+1 [0, 7] [1, 6] [0, 2, 4, 6] {'ok': True, 'why': None, 'clean': False, 'exchange': {'(5, -1, 1)': -0.166667}, 'offdiag_residual': 1.5000000000000022}
+1 [0, 7] [1, 6] [1, 3, 5, 7] {'ok': True, 'why': None, 'clean': False, 'exchange': {'(5, -1, 1)': -0.166667}, 'offdiag_residual': 1.5000000000000022}
+level 2 0 candidates
+time 235.63549637794495

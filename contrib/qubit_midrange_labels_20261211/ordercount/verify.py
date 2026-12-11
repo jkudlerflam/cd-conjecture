@@ -38,6 +38,9 @@ GADGETS = {
     # clean range-6 gadget at q=1 found by gscan (light defect, jets at order 3)
     'q1_light_clean_R6': (1, [(3, 1.0, (-3, 2), [0], [-3, 1, 2]),
                               (3, 1.0, (1, 5), [1, 2, 5], [4])]),
+    # clean range-6 gadget at q=3 found by gscan (NMAX=6): four-particle virtual block
+    'q3_block_clean_R6': (3, [(3, 1.0, (-1, 4), [0], [-1, 1, 2, 3, 4]),
+                              (3, 1.0, (1, 6), [1, 2, 3, 4, 5], [6])]),
     'q3_light_R5': (3, [(3, 1.0, (-1, 3), [0], [-1, 2, 3]),
                         (3, 1.0, (2, 6), [2, 3, 5], [6])]),
 }

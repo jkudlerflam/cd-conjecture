@@ -1,0 +1,72 @@
+order 3 violation 0.0 residual after range-6 fit 0.0
+order 4 violation 2.0 residual after range-6 fit 1.7763568394002505e-15
+order 5 violation 1.0 residual 1.5543122344752192e-15
+D6 - X: residual after range-R fit 1.5987211554602254e-14 {}
+offdiag(D6 - X): residual 1.5987211554602254e-14 {}
+{
+ "name": "q1_light_clean_R6",
+ "L": 17,
+ "R": 6,
+ "nbasis": 441,
+ "order3_violation": 0.0,
+ "order3_fit_residual": 0.0,
+ "order4_violation": 2.0,
+ "order4_fit_residual": 1.7763568394002505e-15,
+ "order5_violation": 1.0,
+ "order5_fit_residual": 1.5543122344752192e-15,
+ "check_K3": 0.0,
+ "check_K4_change": 1.7763568394002505e-15,
+ "check_F5": 1.5543122344752192e-15,
+ "gap4": 2.666666666666655,
+ "order6_change_classes": {
+  "N1_diag": 17,
+  "N2->N1": 102,
+  "N1->N2": 102,
+  "N2_diag": 85,
+  "N2_Na_changing": 50,
+  "N3->N2": 561,
+  "N2_word_change": 18,
+  "N2->N3": 561,
+  "N3_diag": 119,
+  "N3_Na_changing": 202,
+  "N4->N3": 204,
+  "N3_residue_conserving": 28,
+  "N3->N4": 204,
+  "N4_diag": 17,
+  "N4_Na_changing": 34,
+  "N3_word_change": 8
+ },
+ "order6_nonlocal_residual": 1.0,
+ "order6_residual_two_body": {
+  "(5, -3, -1)": [
+   "two_body_exchange",
+   -1.0,
+   0.0
+  ],
+  "(7, 3, 1)": [
+   "two_body_exchange",
+   -1.0,
+   0.0
+  ]
+ },
+ "order6_residual_classes": {
+  "N2_Na_changing": 16,
+  "N2_word_change": 18,
+  "N3_Na_changing": 32,
+  "N3_residue_conserving": 28,
+  "N3_word_change": 8
+ },
+ "exchange_ops": {
+  "(5, -3, -1)": [
+   -1.0,
+   0.0,
+   9
+  ]
+ },
+ "D6_minus_exchange_nonlocal_residual": 1.5987211554602254e-14,
+ "D6_minus_exchange_residual_classes": {},
+ "offdiag_nonlocal_residual": 1.5987211554602254e-14,
+ "offdiag_residual_classes": {},
+ "offdiag_residual_two_body": {},
+ "time_s": 102.5301251411438
+}
