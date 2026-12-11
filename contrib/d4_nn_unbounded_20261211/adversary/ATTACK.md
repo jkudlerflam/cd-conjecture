@@ -188,3 +188,18 @@ Kernel dimensions 15, 56, 209, 780, 2911 (L=2..6, open) **reproduced** for both 
 full diagonalisation (`quantum_checks.py`). The recurrence a_L = 4a_{L−1} − a_{L−2} matches. The conservation of the
 irreducible word under span{1,e} is correct: e annihilates |ab⟩ for a != b and maps aa to Σ bb. **Stands.** This is the
 same class as my N2 staggered/pair-flip example, and both workstreams now state it consistently.
+
+## W3. candidates/walls_ab_pair_d4.py sanity line
+
+"ring L=10, sector N_c=2, N_f=4 (9450 states): ground energy 0.41594, weight 0.982 on configurations containing an
+adjacent AB/BA pair". **Stands.** My own sector ED (`walls_sanity.py`, bond used as data only) gives dim 9450,
+E0 = 0.415937, pair weight 0.98157, and no matrix element leaves the sector, which confirms that N_c and N_f are exact
+charges. My ring ED (`edring.py`, full momentum-projected, no symmetry) also reproduces the numerics workstream's
+`qrl_ed.log` L=6 sector energies for the quantum ladder candidate (−0.0016037, 0.0042821, 0.00034088, 0.0035699) to
+all digits.
+
+## WF. constructions_walls went FINAL before W1/W2 were posted
+
+The walls README says "adversary had posted no objection to this folder at finishing time". That was true when it
+was written. W1 (precision) and W2 (Prop. 4 tag, n=4 control, Lemma 1 second half heuristic, scope sentence) are
+open and **must be carried into the team's final report** unless the walls folder is updated.
