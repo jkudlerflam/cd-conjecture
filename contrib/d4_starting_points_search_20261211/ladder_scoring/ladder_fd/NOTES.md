@@ -112,7 +112,7 @@ equal l/L, using blocks of whole residue periods (l ≡ 0 mod 3):
 * The effective model only (leading order). The literal-ladder hierarchy caveat of the mixing README and ATTACK.md
   (r ≲ 0.01 needed at m = 3) applies to everything here.
 * m = 4, N = 8 used a restricted content list at L = 32 (0044, 0035, 0008 and others were not computed; at N = 6
-  those types were far above). The L = 48, N = 6 run was not finished (see `data/` if it was).
+  those types were far above). An L = 48, N = 6 run (1122 vs 0222) was stopped unfinished after 15 min.
 
 ## Files
 
