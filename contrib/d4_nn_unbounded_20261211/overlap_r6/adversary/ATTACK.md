@@ -7,7 +7,28 @@ All scripts in this folder are my own and import nothing from teammates' code (c
 
 *(11:50 UTC: only WIP code committed; objections on the WIP are below the pre-registered list.)*
 
-### Early objections on WIP (11:50 UTC)
+* **PR8 — content selection by species self-energies (the decisive many-body test for any exact-Krylov label set).**
+  If label contents are exactly conserved (fragmentation), the chain's ground state is the lowest sector over all
+  contents; c counts only the species present in it at finite density. Word labels on a literal bond generically have
+  word-dependent self-energies ε_w (diagonal bond energy of the word's internal letter pairs, plus word-dependent
+  kinetic energy). With Pauli-type mixing gain only ~ ρ³/n² per length, a spread Δε = O(1) between species leaves
+  only the O(1) cheapest species occupied: c stays bounded as n grows. A fixed bond cannot tune n chemical potentials
+  (a word-length chemical potential is range k, not NN). Required: ε_w for every label from the literal bond, and the
+  global ground state over **all** contents (not equal contents chosen by hand) at several L and densities.
+
+### Objections on WIP
+
+* **CS2 (12:15 UTC) — both |S| = 4 hits of `monoid_search.py` A8 are broken by three-object contents.** Own
+  Krylov check (`monoid_hits.py`, generic random amplitudes inside each class, BFS components, OBC and PBC, L = 5–12,
+  all multisets of ≤ 3 labels, every ordering): passing holds everywhere, but protection fails from L = 9 on.
+  - Hit 1, classes {01,10,23,32}, {12,21}, {13,31}, labels 012, 013, 122, 133: content {012,012,133} lies in the same
+    component as {013,013,122} (OBC and PBC, every L = 9–12). Only 3 independent charges survive (relation 2a + d = 2b + c).
+  - Hit 2, classes {03,12}, {13,31}, {21,30}, {23,32}, labels 013, 133, 233, 333: {013,013,233} ≡ {133,333} (object
+    number not even conserved) and {013,333,333} ≡ {133,133,233}.
+  So the A8 search has **0 surviving hits**; the length-7 test admits false positives. Fix: add all ≤ 3-object
+  contents at length ≥ 10 to the filter (or compute the abelianised invariants of the label set directly: the labels
+  are protected only if their content vectors are independent in the class invariants). Log `monoid_hits.log`.
+
 
 * **MB1 (manybody effective model) — the rigid-rod hop is not a d = 4 NN process.** `manybody/rods.py` moves a rod of
   length s rigidly by one site with amplitude t ("label-blind NN hopping −t of the left end"). On the literal d = 4
