@@ -210,3 +210,12 @@ all digits.
 The walls README says "adversary had posted no objection to this folder at finishing time". That was true when it
 was written. W1 (precision) and W2 (Prop. 4 tag, n=4 control, Lemma 1 second half heuristic, scope sentence) are
 open and **must be carried into the team's final report** unless the walls folder is updated.
+
+## X1. numerics/data/cand/walls_cluster.txt (walls cluster into one carrier run): WIP data, partly reproduced
+
+Default bond, L=8, (N_c,N_f) = (4,2): my own sector ED (`walls_cluster_mine.py`) gives E0/L = −0.26778, a
+non-degenerate ground state, and P(1 carrier run) = 0.988, P(2 runs) = 0.012. This is identical to theirs. The L=10
+case was not finished within my time budget. Caveat for any claim built on it: 4 carriers on 8–10 sites leave only
+4–6 data sites. "One run" there may be crowding, not wall attraction. Before writing "walls bind", compare with the
+same N_c at L >= 2× larger (sector dimension grows quickly), or compare the two-wall energy with twice the one-wall
+energy at fixed density.
