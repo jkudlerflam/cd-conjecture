@@ -67,6 +67,9 @@ E(2,1,0) = −5.038 < E(1,1,1) = −5.006 (demixing), and γ = +0.05 gives the r
 8. **Small but nonzero unlike preference (O3's easy-plane window).** This is not excluded either: c_label can be
    n − 1 with label velocities ∼ (JΓ)^{1/2}. The cost is velocity, which shrinks with n by O2b. Any construction
    here must say how Γ_min scales with n.
+9. **Object number not conserved** (objects created or annihilated in label-blind pairs, e.g. ℓ ℓ̄). The setting of
+   §1 fixes N. Content-changing processes are outside O1. They also break label protection unless the created pair
+   is label-neutral.
 
 ## 1. Setting and definitions
 
