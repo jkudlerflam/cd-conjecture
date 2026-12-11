@@ -6,14 +6,16 @@ All scripts in this folder are my own and import nothing from teammates' code (c
 ## Most serious open objections (read first)
 
 *(13:20 UTC, final.)* Both teammate READMEs are FINAL and were reviewed. No claim of growing c was made, and none
-survives. What remains open is how the negatives are worded (items 1–4).
+survives. What remains open is how the negatives are worded (items 1–4), plus 3 unresolved 4-sets (CS5).
 
 1. **Construction's negative is "exhaustive within class", not a theorem (PR9).** ~1.2·10⁷ structures, labels of
    length ≤ 3/4, product-basis fragmentation only, classes A≤9/M10/C/P_π (not all ~8.7·10⁸ partitions). The README
    states this verbatim (good). The final report must not say "no d = 4 bond protects ≥ 4 passing labels".
-1b. **CS5: "0 hits survive ≥ 3 objects" is false as stated** (audit item 88, reproduced): 30 atomic 4-sets survive all
-   ≤ 3-object tests at L = 12 once the odd-ring A/B identification is not counted as a kill; they need 4+ objects.
-   See CS5 for how many I could kill.
+1b. **CS5: "0 hits survive ≥ 3 objects" is false as stated** (audit item 88, reproduced). 30 atomic 4-sets survive
+   all ≤ 3-object tests at L = 12 once the odd-ring A/B identification is not counted as a kill. All 30 have
+   period-2 rank 2. I realised the rank relation as an actual Krylov merge at 4–5 objects (OBC L = 16) for
+   **27 of 30**. **3 remain open** (they need L = 20). The negative holds for 27/30, not for all; the correct wording
+   is "no 4-set survives ≤ 5 objects except 3 sets whose period-2 relations need ≥ 5 objects (unchecked)".
 2. **CS4: the staggered "counterexample" is T1 in an on-site gauge** (identical Krylov partitions after 1 ↔ 2 on odd
    sites). It refutes my period-1 rank conjecture *in the literal basis* (conceded), but it is not a new structure
    and its "c ≤ 3, untested" (HANDOFF) is the known T1 case. P_π hits must be checked against their gauge image (PR10).
@@ -163,13 +165,20 @@ profile, chord fit. `selftest6.py`: XX ring L = 12/14 chord 1.034/1.028; SU(4) s
   12 and PBC L = 12; odd PBC L = 11 merges 1112 ≡ 1121 and 1132 ≡ 1321 (translation partners) (`audit88_check.log`).
   Period-2 abelian rank 2 of 4 (`p2rank.py`); the smallest relation is 1132 + 3·1321 = 3·1121 (4 vs 3 objects) and
   bidirectional BFS **confirms the merge at OBC L = 16** (`bibfs.py`, `audit88_bibfs.log`). So this set dies at
-  4 objects, like item F. For the other 29, see `audit30.py` / `audit30.log` (below). Consequences: (i) the FINAL
+  4 objects, like item F. **All 30 (13:55 UTC):** `audit30.py` computes for each set the smallest-L period-2
+  relation and tests it by bidirectional BFS on the open chain (`audit30.log`, cap 5M; capped L = 16 cases rerun
+  with cap 16M by `audit30_caps.sh`, `audit30_caps.log`). Every one of the 30 sets has period-2 abelian rank 2 < 4.
+  **27/30 merges are realised** at L = 16 (4–5 objects; item F included, now confirmed numerically: 1.2·10⁷ states).
+  **3/30 are open**: their smallest relation needs L = 20 (5-vs-1+4 objects), beyond BFS here:
+  {0122, 0133, 1222, 1333} (fusion monoid, item F's algebra very likely applies), {0113, 0231, 0323, 1131} (classes
+  {02,10},{03,12},{11,22},{21,30}), {0123, 0132, 1232, 1323} (classes {01,10,22,33},{12,31},{13,21}). Other sets in
+  the same three structures all merged. Consequences: (i) the FINAL
   verdict must read "every hit breaks at ≤ 3 objects *or* has a period-2 rank deficit whose relation is realised
   at 4+ objects — shown for N of 30 sets, open for the rest"; (ii) the odd-ring kill criterion must be dropped for
   staggered species (or applied consistently).
 * **construction FINAL (13:10): "no ≥ 4 protected passing label set in 1.9·10⁷ Krylov structures (A≤9, M10, C,
-  P_π; labels ℓ ≤ 3/4); 57 pair-level hits, 0 survive; no handoff".** Verdict: **stands, as a statement within the
-  searched classes** (PR9 scope stated verbatim in their §3; CS4 accepted in §4 and HANDOFF). Independent evidence:
+  P_π; labels ℓ ≤ 3/4); 57 pair-level hits, 0 survive; no handoff".** Verdict: **stands with correction (CS5): within the
+  searched classes, and with "0 survive" replaced by "27/30 + 3 open" for the 4-object level** (PR9 scope stated verbatim in their §3; CS4 accepted in §4 and HANDOFF). Independent evidence:
   my own BFS breaks every hit I tested, 10 of 57: A8 ℓ ≤ 3 ×2 (CS2), A9 (CS3), A6m6 ×3 (CS3), 4 random A8 ℓ ≤ 4 hits
   (`spotcheck_A8w4.log`, all merged at 3 objects, L = 12, OBC + PBC). I also checked the item-F 4-object proof by
   hand. Hit counts reconcile (2 + 1 + 54 = 57; `summarize_all.py`). Positive controls: class C contains exactly one
