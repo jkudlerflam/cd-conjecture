@@ -6,6 +6,13 @@ only as data: `bond()` matrices are loaded and checked against my own rebuilds f
 
 ## Most serious open objections (read first)
 
+0. **obstruction (FINAL): the stated sign test, §3 *Use* and evasion 1 are broken; O1 itself stands (OB0, OB1;
+   agrees with the independent project audit, sweep 7 items 61–62).** Label-blind, AFM-ordering bonds pass the
+   "gauge-invariant" cycle test on open chains: SU(n) Heisenberg J·P (own check), SU(3) t-J and SU(4) ULS (audit).
+   No microscopic sign problem in that test's sense is needed for SU(n)_1-type labels: an in-place exchange with
+   positive amplitude, or a hard like-label exclusion (Hubbard), suffices. Neither is new at d = 4 (c ≤ 3 in all these
+   examples). O2a(ii) "inert ⇒ frozen" has a false proof step (caterpillar counterexample, audit item 62); the
+   frozen-order conclusion looks right but is unproved.
 1. **obstruction (FINAL) evasion 1 mislabels the d = 4 Hubbard encoding, and the evasion list misses one route (OB1).**
    The d = 4 NN Hubbard bond {0, ↑, ↓, ↑↓} with local Jordan–Wigner signs is *sign-free* on every open chain
    (gauge-invariant cycle test passes in every (N↑, N↓) sector, L = 4–6), yet its labels are antiferromagnetic
@@ -62,12 +69,24 @@ Claims (obstruction/README.md table): O1 proved; O1′ proved; O2a, O2b proved; 
 
 Verdict: **O1, O1′, O2a(iii), O2b stand** (proofs re-derived line by line). Notes, none fatal:
 * O1 proof: the Cauchy–Schwarz step needs the sign gauge to be **label-blind** (s(g, κ∘a)), as stated in the
-  theorem. The §1 "gauge-invariant form" (every cycle has Π(−H_ij) > 0) is equivalent to a blind gauge only when it is
-  applied to the whole labelled space including the polarised sector. Applied inside one content sector it is false
-  as a test: fermions with label-blind amplitudes pass it in the all-distinct sector (1,1,…,1) (any closed cycle
-  there is an even permutation), and their own check shows E(1,1,1) < E(3,0,0). Wording fix only.
+  theorem. **The §1 "gauge-invariant form" (every cycle has Π(−H_ij) > 0) is not equivalent to that hypothesis, and is
+  broken as a test** (independently found by the project audit, contrib/adversarial_audit_20261211 sweep 7 item 61).
+  My first version of this note claimed it is rescued by applying the test to the whole labelled space, including
+  the polarised sector. **That rescue is wrong** once in-place exchanges (g′ = g) are present, because a like-label swap is
+  diagonal and leaves no cycle. Counterexample (`ob_inplace.py`): the SU(n) Heisenberg bond J·P (J > 0) has amplitude
+  +J for every pair, so it is label-blind. It passes the cycle test in **every** content sector on open chains
+  (n = 3, 4, L = 6; the inversion-parity gauge (−1)^{inv(a)} is label-dependent). Yet it is antiferromagnetic:
+  E(2,2,2) = −4.070 < E(3,2,1) = −3.454 < … < E(6,0,0) = +5.000 (n = 3, L = 6). The rescue holds only for models
+  whose label exchange always changes g (passing through distinct positions), where like-label exchange cycles exist
+  in the polarised sector. Correct hypothesis (audit's wording): exchange-move amplitudes ≤ 0 in a label-blind gauge.
 * The setting requires g′_m ≠ g_m, which excludes in-place label exchanges (SU(n) swap, kink-type swaps of
   domain_types B2). The proof goes through unchanged for moves with g′ = g and π ≠ id; the scope sentence should say so.
+* **O2a(ii) "inert data is frozen": proof step false** (found by audit sweep 7, item 62; I checked the example by
+  hand). Alphabet {0, C, A, B} with NN moves |0C⟩ ↔ |CA⟩ and |AC⟩ ↔ |C0⟩: the word CAAAAAAC translates by ±1 by
+  touching only its end sites. "Translating a word changes the sites where it differs from its shift" counts sites,
+  not terms: caterpillar growth/shrink at the two ends moves a uniform core without any term touching it. The
+  conclusion (label *order* frozen) seems to survive, because a word with distinguishing data in the core (CAAABAAC)
+  cannot move this way. But (ii) as stated is not proved.
 * O1′: correct (Z-matrix inverse ≥ 0). The SW-order-3 non-stoquasticity comes from diagonal QVQ insertions that the
   Brillouin–Wigner resummation puts into denominators, so it is a truncation artefact. Correctly stated.
 * O2b: the packing constant is right (δ-separated points in a 2D²-dimensional product of unit balls:
@@ -147,6 +166,12 @@ a single hole with a π flux). The balanced sectors used for c_half(9→12) at f
 satisfy the parity condition, so the 2.10 is unaffected (reproduced in DW2). B2's reading of the model as O3's easy-plane side at
 Γ ~ t, outside O1 because like-pair swaps are absent, is correct. It also illustrates my OB0 scope remark: in-place
 swaps (g′ = g) are the moves here.
+
+### DW4. §C "G₀-multiplets … spin-S chains: c ≤ 3S/(S+1) < 3 at the Takhtajan–Babujian point, else 0 or 1"
+
+Verdict: **broken as worded** (heuristic item). The SU(2S+1) Sutherland chain is a spin-S SU(2)-invariant chain with
+c = 2S; see OB2. §C's conclusion (internal multiplets need growing width w and fall under O2) does not depend on the
+sentence, but the sentence must go or be restricted to "integrable SU(2) points".
 
 ### OB2. Evasion 4 heuristic ("G-symmetric label chains have c bounded by G-data")
 
