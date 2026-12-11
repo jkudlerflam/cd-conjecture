@@ -11,7 +11,7 @@ and end with 1 and contain no run of R-1 zeros) such that, pairwise (including u
               objects separated by >= R-1 zeros parses as the multiset {u, v}
 (G = R-1 zeros: no window touches two separated objects).  We report the largest such W
 (a clique search).  T1 (qubit form) predicts |W| <= 1 for letter-conserving moves.
-Usage: python numcons_scan.py R [maxlen] [nsample(0=all)] [cons|all]
+Usage: python numcons_scan.py R [maxlen] [nsample(0=all)] [cons|all] [p_edge]
 """
 import sys, itertools, json, time, random
 import numpy as np
@@ -22,6 +22,7 @@ R = int(sys.argv[1]) if len(sys.argv) > 1 else 3
 MAXLEN = int(sys.argv[2]) if len(sys.argv) > 2 else 4
 NSAMP = int(sys.argv[3]) if len(sys.argv) > 3 else 0
 CONS = (sys.argv[4] != 'all') if len(sys.argv) > 4 else True   # 'all': drop number conservation
+PEDGE = float(sys.argv[5]) if len(sys.argv) > 5 else 0.5        # edge probability when sampling
 G = R - 1
 
 def bits(x, L):
@@ -126,7 +127,7 @@ def main():
     E = len(edges)
     if NSAMP:
         rng = random.Random(1)
-        models = [tuple(e for e in range(E) if rng.random() < 0.5) for _ in range(NSAMP)]
+        models = [tuple(e for e in range(E) if rng.random() < PEDGE) for _ in range(NSAMP)]
     else:
         models = [tuple(e for e in range(E) if m >> e & 1) for m in range(2 ** E)]
     hist, examples = {}, {}
@@ -137,7 +138,7 @@ def main():
         hist[k] = hist.get(k, 0) + 1
         if k >= 2 and len(examples) < 20:
             examples[str([(bits(edges[e][0], R), bits(edges[e][1], R)) for e in m])] = best
-    out = dict(R=R, number_conserving=CONS, maxlen=MAXLEN, nmodels=len(models), n_edges=E, words=words,
+    out = dict(R=R, number_conserving=CONS, p_edge=PEDGE if NSAMP else None, maxlen=MAXLEN, nmodels=len(models), n_edges=E, words=words,
                hist_maxW=hist, examples_W_ge2=examples, runtime_s=round(time.time() - t0, 1))
     print(json.dumps(out, indent=1))
 

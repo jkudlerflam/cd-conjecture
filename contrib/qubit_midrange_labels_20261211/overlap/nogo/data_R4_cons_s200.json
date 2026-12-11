@@ -1,0 +1,23 @@
+{
+ "R": 4,
+ "number_conserving": true,
+ "maxlen": 4,
+ "nmodels": 200,
+ "n_edges": 27,
+ "words": [
+  "1",
+  "11",
+  "101",
+  "111",
+  "1001",
+  "1011",
+  "1101",
+  "1111"
+ ],
+ "hist_maxW": {
+  "1": 180,
+  "0": 20
+ },
+ "examples_W_ge2": {},
+ "runtime_s": 137.3
+}
