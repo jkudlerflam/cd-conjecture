@@ -1,0 +1,117 @@
+{
+ "name": "q1_shell1_R6",
+ "L": 16,
+ "R": 6,
+ "nbasis": 441,
+ "order3_violation": 0.0,
+ "order3_fit_residual": 0.0,
+ "order4_violation": 0.0,
+ "order4_fit_residual": 0.0,
+ "order5_violation": 0.0,
+ "order5_fit_residual": 0.0,
+ "check_K3": 0.0,
+ "check_K4_change": 0.0,
+ "check_F5": 0.0,
+ "gap4": 2.666666666666666,
+ "order6_change_classes": {
+  "N1->N0": 16,
+  "N0->N1": 16,
+  "N1_diag": 16,
+  "N2->N1": 144,
+  "N1->N2": 144,
+  "N2_diag": 72,
+  "N3->N2": 224,
+  "N2_residue_conserving": 8,
+  "N2_word_change": 24,
+  "N2->N3": 224,
+  "N3_diag": 80,
+  "N3_residue_conserving": 32
+ },
+ "order6_nonlocal_residual": 0.5,
+ "order6_residual_two_body": {
+  "(4, 0, 0)": [
+   "diagonal",
+   -0.05536475603979352,
+   0.0
+  ],
+  "(5, 0, 0)": [
+   "diagonal",
+   -0.10824253908100667,
+   0.0
+  ],
+  "(5, -3, -1)": [
+   "two_body_exchange",
+   -0.25,
+   0.0
+  ],
+  "(6, 0, 0)": [
+   "diagonal",
+   -0.011783514921841709,
+   3.552713678800501e-15
+  ],
+  "(7, 0, 0)": [
+   "diagonal",
+   0.1132164850781584,
+   0.0
+  ],
+  "(7, 3, 1)": [
+   "two_body_exchange",
+   -0.25,
+   0.0
+  ]
+ },
+ "order6_residual_classes": {
+  "N0_diag": 1,
+  "N1->N0": 16,
+  "N0->N1": 16,
+  "N1_diag": 16,
+  "N2->N1": 160,
+  "N1->N2": 160,
+  "N2_diag": 72,
+  "N3->N2": 272,
+  "N2_residue_conserving": 8,
+  "N2_word_change": 24,
+  "N2->N3": 272,
+  "N3_diag": 80,
+  "N4->N3": 16,
+  "N3_residue_conserving": 32,
+  "N3->N4": 16,
+  "N4_diag": 4
+ },
+ "exchange_ops": {
+  "(5, -3, -1)": [
+   -0.25,
+   0.0,
+   9
+  ]
+ },
+ "D6_minus_exchange_nonlocal_residual": 0.5,
+ "D6_minus_exchange_residual_classes": {
+  "N0_diag": 1,
+  "N1->N0": 16,
+  "N0->N1": 16,
+  "N1_diag": 16,
+  "N2->N1": 160,
+  "N1->N2": 160,
+  "N2_diag": 72,
+  "N3->N2": 272,
+  "N2->N3": 272,
+  "N3_diag": 80,
+  "N4->N3": 16,
+  "N3->N4": 16,
+  "N4_diag": 4
+ },
+ "offdiag_nonlocal_residual": 0.5,
+ "offdiag_residual_classes": {
+  "N1->N0": 16,
+  "N0->N1": 16,
+  "N2->N1": 160,
+  "N1->N2": 160,
+  "N3->N2": 272,
+  "N2->N3": 272,
+  "N4->N3": 16,
+  "N3->N4": 16
+ },
+ "offdiag_residual_two_body": {},
+ "time_s": 34.44161510467529
+}

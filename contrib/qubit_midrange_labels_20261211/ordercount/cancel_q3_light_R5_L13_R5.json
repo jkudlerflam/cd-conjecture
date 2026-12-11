@@ -1,0 +1,125 @@
+{
+ "name": "q3_light_R5",
+ "L": 13,
+ "R": 5,
+ "nbasis": 169,
+ "order3_violation": 0.0,
+ "order3_fit_residual": 0.0,
+ "order4_violation": 1.0,
+ "order4_fit_residual": 8.881784197001252e-16,
+ "order5_violation": 7.0,
+ "order5_fit_residual": 3.552713678800501e-15,
+ "check_K3": 0.0,
+ "check_K4_change": 8.881784197001252e-16,
+ "check_F5": 3.9968028886505635e-15,
+ "gap4": 3.9999999999999933,
+ "order6_change_classes": {
+  "N1->N0": 13,
+  "N0->N1": 13,
+  "N1_diag": 13,
+  "N2->N1": 130,
+  "N1->N2": 130,
+  "N2_diag": 39,
+  "N2_Na_changing": 86,
+  "N3->N2": 156,
+  "N2_word_change": 18,
+  "N2->N3": 156,
+  "N3_diag": 26,
+  "N3_Na_changing": 52
+ },
+ "order6_nonlocal_residual": 1.658730158730156,
+ "order6_residual_two_body": {
+  "(3, 0, 0)": [
+   "diagonal",
+   -0.7482443820224742,
+   0.0
+  ],
+  "(3, 0, 2)": [
+   "one_body_residue_change",
+   -0.7119140624999986,
+   2.220446049250313e-16
+  ],
+  "(3, -2, 0)": [
+   "one_body_residue_change",
+   0.41308593750000117,
+   0.0
+  ],
+  "(3, -1, 1)": [
+   "two_body_residue_change",
+   -0.8749999999999942,
+   0.0
+  ],
+  "(5, 0, -2)": [
+   "one_body_residue_change",
+   -0.7119140624999986,
+   2.220446049250313e-16
+  ],
+  "(5, 1, -1)": [
+   "two_body_residue_change",
+   -0.8749999999999942,
+   0.0
+  ],
+  "(5, 0, 0)": [
+   "diagonal",
+   0.10709269662921717,
+   0.0
+  ],
+  "(5, 2, 0)": [
+   "one_body_residue_change",
+   0.41308593750000117,
+   0.0
+  ],
+  "(5, 0, 2)": [
+   "one_body_residue_change",
+   0.413085937499999,
+   0.0
+  ],
+  "(5, -2, 0)": [
+   "one_body_residue_change",
+   0.41308593749999895,
+   0.0
+  ],
+  "(5, -1, 1)": [
+   "two_body_exchange",
+   -0.9999999999999997,
+   0.0
+  ],
+  "(6, 0, 0)": [
+   "diagonal",
+   0.1070926966292145,
+   0.0
+  ],
+  "(6, 0, 2)": [
+   "one_body_residue_change",
+   0.41308593749999895,
+   0.0
+  ],
+  "(6, -2, 0)": [
+   "one_body_residue_change",
+   0.413085937499999,
+   0.0
+  ],
+  "(6, -1, 1)": [
+   "two_body_residue_change",
+   -0.9999999999999997,
+   0.0
+  ]
+ },
+ "order6_residual_classes": {
+  "N0_diag": 1,
+  "N1->N0": 13,
+  "N0->N1": 13,
+  "N1_diag": 13,
+  "N1_Na_changing": 26,
+  "N2->N1": 78,
+  "N1->N2": 78,
+  "N2_diag": 39,
+  "N2_Na_changing": 138,
+  "N3->N2": 78,
+  "N2_word_change": 18,
+  "N2->N3": 78,
+  "N3_diag": 26,
+  "N3_Na_changing": 78
+ },
+ "time_s": 1.0049512386322021
+}

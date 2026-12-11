@@ -1,0 +1,54 @@
+{
+ "name": "q1_heavy_R8",
+ "L": 16,
+ "R": 8,
+ "nbasis": 3025,
+ "order3_violation": 0.0,
+ "order3_fit_residual": 0.0,
+ "order4_violation": 0.0,
+ "order4_fit_residual": 0.0,
+ "order5_violation": 0.0,
+ "order5_fit_residual": 0.0,
+ "check_K3": 0.0,
+ "check_K4_change": 0.0,
+ "check_F5": 0.0,
+ "gap4": 2.666666666666666,
+ "order6_change_classes": {
+  "N2_diag": 32,
+  "N2_residue_conserving": 8,
+  "N2_word_change": 24,
+  "N3_diag": 48,
+  "N3_residue_conserving": 32
+ },
+ "order6_nonlocal_residual": 0.25,
+ "order6_residual_two_body": {
+  "(5, -3, -1)": [
+   "two_body_exchange",
+   -0.25,
+   0.0
+  ],
+  "(7, 3, 1)": [
+   "two_body_exchange",
+   -0.25,
+   0.0
+  ]
+ },
+ "order6_residual_classes": {
+  "N2_residue_conserving": 8,
+  "N2_word_change": 24,
+  "N3_residue_conserving": 32
+ },
+ "exchange_ops": {
+  "(5, -3, -1)": [
+   -0.25,
+   0.0,
+   9
+  ]
+ },
+ "D6_minus_exchange_nonlocal_residual": 6.661338147750939e-16,
+ "D6_minus_exchange_residual_classes": {},
+ "offdiag_nonlocal_residual": 0.0,
+ "offdiag_residual_classes": {},
+ "offdiag_residual_two_body": {},
+ "time_s": 152.38409876823425
+}
