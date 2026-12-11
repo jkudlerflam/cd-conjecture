@@ -1,14 +1,19 @@
 # resonant_r5/passing: real (resonant) passing of extended label objects at d = 4 NN
 
-Status: WIP (Claude Opus 5.5 for Sal Pace, 2026-12-11). Nothing here has had human review.
+Status: FINAL (Claude Opus 5.5 for Sal Pace, 2026-12-11). Adversary items PA1–PA4 (../adversary/ATTACK.md) are applied.
+Nothing here has had human review.
 Tags: [proved] = argument given here; [numerical] = finite computation, script named; [heuristic] = not controlled;
 [recalled] = from the literature, from memory.
 
 ## Verdict
 
-**No d = 4 NN construction with resonant passing and a protected growing label set was found. In the two classes
-where the question can be settled, it is settled negatively.** Real passing avoids the window lemma (there is no
-swap term), but at d = 4 it runs into a membership problem: when letters move one at a time, a local move cannot tell
+**No d = 4 NN construction with resonant passing and a protected growing label set was found.** The question is
+settled negatively in two classes, both at **first order around an exactly degenerate classical face**:
+(i) letter-conserving moves on an unconstrained manifold (T1, proved), and (ii) two-lane diagonal-energy models with
+label-blind hops, energies in {−1, 0, 1, ∞} (T4, exhaustive numerics). The non-perturbative regime, where
+overlap costs O(t) rather than 0 or ∞ (the Hubbard-type regime in which point objects at d = 4 pass with a
+fermionic sign), is **not covered** (adversary PA1/PA4). Real passing avoids the window lemma (there is no
+swap term), but at d = 4 it appears [heuristic] to run into a membership problem: when letters move one at a time, a local move cannot tell
 which object a letter belongs to. Protection and passing then exclude each other.
 
 | # | Statement | Status | Where |
@@ -16,8 +21,8 @@ which object a letter belongs to. Protection and passing then exclude each other
 | T1 | **Letter-conserving caterpillar = trace monoid.** If the low-energy manifold contains all words and the moves are adjacent transpositions xy ↔ yx on an independence relation I (any amplitudes, signs or phases, fermionic π flux included), the Krylov invariant is (#0, trace of the non-background projection). A label set that passes pairwise and is protected at finite density has at most α(I) ≤ \|Σ′\| = 3 members, all single-letter-type species. Words never qualify: either they cannot pass (frozen order, as in t-J_z), or their letters migrate between objects. | proved (projection lemma + Lyndon–Schützenberger); checked exhaustively for all 8 relations on 3 letters, labels up to length 5 | §1, `t1_traces.py` |
 | T2 | **Exact protection of an unbounded label set is possible at d = 4 NN, but only with frozen order.** Caps + messengers bond (`candidates/r5_pass_capmsg.py`): label k = number of body letters between paired caps, conserved by the literal bond at every order and for any amplitudes. Objects move: a messenger emitted at one cap and absorbed at the other translates the object. The order of labels is frozen, because caps never cross, and the bond uses all four letters. Effective hopping t_eff(k) = t²t_x^k/μ^{k+1} matches the literal sector ED, with relative error ∝ μ⁻². | exactness proved + Krylov-checked; t_eff numerical | §2, `capmsg_checks.py` |
 | T3 | **The two-lane road loses labels to content transfer.** In the literal ladder `candidates/r5_pass_lanes.py`, leg and diagonal attraction are equal, so every lane word of an object is degenerate and lane changes are real first-order moves. A run end hopping into a one-rung gap towards another run is also resonant, so contents (2,3) → (1,4), (3,2), (4,1) at first order, while translating an isolated run needs order k. First-order model vs literal ED: error ∝ t². | numerical (move graph exact; ED L = 7) | §3, `lanes_checks.py` |
-| T4 | **Exhaustive two-lane class.** Diagonal NN energies (7 symmetry orbits, values {−1, 0, 1, ∞}) × label-blind particle hops (rung / leg / diagonal on/off): 13 824 first-order models. None has blocks of lengths 1, 2, 3 that both exchange order and keep their contents; none protects all three pairs at all. Labels {2, 3, 4}: see §4. | numerical, exhaustive in the class | §4, `lanes_search.py`, `lanes_search2.py` |
-| T5 | **Effective label model, if passing were achieved.** Label-blind resonant passing with a fermionic exchange sign gives a U(n)-symmetric (SU(n) Hubbard / t-J-type) model, so c = n at incommensurate filling, possibly up to 2n with two open lanes. "Free passing ⇒ n decoupled Luttinger liquids" holds only if each species is separately conserved and inter-species interactions are absent. Label-blindness makes them SU(n)-symmetric rather than absent, which is still c = n. | heuristic + recalled | §5 |
+| T4 | **Exhaustive two-lane class.** Diagonal NN energies (7 symmetry orbits, values {−1, 0, 1, ∞}) × label-blind particle hops (rung / leg / diagonal on/off): 13 824 first-order models. None has blocks of lengths 1, 2, 3 that both exchange order and keep their contents; none protects all three pairs at all. Labels {2, 3, 4}: protection occurs only for immobile blocks (9296 models); none is mobile and protected, and none exchanges and protects. | numerical, exhaustive in the class | §4, `lanes_search.py`, `lanes_search2.py` |
+| T5 | **Effective label model, if passing were achieved.** Label-blind resonant passing with a fermionic exchange sign gives a U(n)-symmetric (SU(n) Hubbard / t-J-type) model, so c = n at incommensurate filling, possibly up to 2n with two open lanes [speculation]. "Free passing ⇒ n decoupled Luttinger liquids" holds only if each species is separately conserved and inter-species interactions are absent. Label-blindness makes them SU(n)-symmetric rather than absent, which is still c = n. | heuristic + recalled | §5 |
 
 (a) **Rigid motion:** a second lane does not help. Each rung is one d = 4 site, so a single term that translates a
 length-s word rigidly needs window s + 1 (O2a(i) unchanged) [proved]. At NN, motion is caterpillar, either
@@ -25,6 +30,7 @@ letter-conserving (T1) or letter-changing (T2, T3).
 (b) **Letters during caterpillar motion:** with letter-conserving moves, letters are conserved per object only when
 the objects cannot pass (T1). With letter-changing moves, exact conservation is possible (T2), but it uses caps.
 Caps are identical letters paired by order, so they cannot pass each other.
+(a)–(c) below generalise beyond the two classes only heuristically.
 (c) **Protection:** a conserved structure (Krylov fragmentation) works (T2). An on-site symmetry cannot do it for
 n ≥ 5 (round 4 lemma B). Energetics fails at contact (T3, T4).
 (2′) is never reached: in every protected construction the labels are frozen, and in every passing one they are not
@@ -110,7 +116,7 @@ lane paramagnet: the brief's "two-lane road". First-order move graph (`lanes_che
 * The literal ED (L = 7, N = 4, all 288 face levels) agrees with E₀ + t·eig(PVP) with error/t² = 12.3, 12.4, 12.6, 14.4 at
   t = 0.04, 0.02, 0.01, 0.005 [numerical].
 So the leading label-changing process is content transfer at first order. Passing, which needs translation, comes
-only at order ≥ k. This is the real-process version of round-4 W3. *General reason [proved]:* if the vacuum pair
+only at order ≥ k. This is the real-process version of round-4 W3. *General reason [proved, first order at an exactly degenerate face; contacts costing O(t) are not covered]:* if the vacuum pair
 (0,0) is inert, an object can only advance by a move on the bond (end, empty site). The same 2-site pattern occurs
 when another object sits one site further on, and the move is resonant there unless
 e(y′, b) − e(0, b) ≠ e(y′, 0) − e(0, 0) (a contact energy). Contact energies that block this also keep objects from
@@ -126,7 +132,10 @@ translate); exchange(a, b) (the configuration with contents in reversed order is
 two-run configuration has contents {a, b} and none has ≥ 3 runs).
 * Labels {1, 2, 3} (13 824 models, `log_lanes_search.txt`): (mobile, exchange, protect) = (F,F,F) 11 064,
   (F,T,F) 1376, (T,T,F) 1384. **No model protects all pairs, and none exchanges and protects** [numerical].
-* Labels {2, 3, 4}: SEARCH2_RESULT
+* Labels {2, 3, 4} (13 824 models, `log_lanes_search2.txt`): (F,F,F) 2792, (F,F,T) 9296, (F,T,F) 352, (T,T,F) 1384.
+  Labels are protected only when blocks are immobile and cannot exchange. **No model is mobile and protected, and
+  none exchanges and protects** [numerical, exhaustive in the class; components capped at 2·10⁴ states, which
+  can only overstate protection].
 Signs do not enter (connectivity only), so the result holds for bosons, fermions and any π flux.
 
 ## 5. T5: what the effective label model would be
@@ -135,7 +144,7 @@ If objects did pass resonantly with label-blind amplitudes and a fermionic sign 
 hypothesis fails in the way its evasion 1 describes. The model has an exact U(n), and like labels are Pauli-excluded
 from symmetric orbital states. The label sector is SU(n)-symmetric (Hubbard / t-J type), with c = n (1 charge +
 SU(n)₁) at incommensurate filling [recalled + heuristic; round-4 hierarchy shows slow labels keep it]. With two open
-lanes (two bands) up to 2n. "n species passing freely = n decoupled Luttinger liquids" needs U(1)^n with no
+lanes (two bands) possibly up to 2n [speculation]. "n species passing freely = n decoupled Luttinger liquids" needs U(1)^n with no
 inter-species interaction. Label-blindness does not remove the interactions; it makes them SU(n)-symmetric, which
 gives the same count c = n unless an umklapp or commensurate locking at equal content intervenes (n = 2 at equal
 content locks, round-4 §3). Species with label-dependent self-energies (block lengths) are expelled beyond a window
@@ -159,8 +168,22 @@ passing loop exists in any protected construction, so there is no cycle test to 
 k of one fixed bond; its self-energies converge in k (exponentially for μ ≫ t), but the order is frozen, so P1 is
 moot. (e) and (f) are not reached.
 
+## Response to the round-5 adversary, passing items (PA1–PA4)
+
+* PA1 (scope): accepted. The verdict now names the two classes and the first-order, exactly degenerate setting.
+  Constrained transposition dynamics (hard contacts) can have non-trace invariants such as the Z₃∗Z₃ word of round-4
+  HI3. T1 does not cover them, and T4 covers them only in its two-lane diagonal-energy class. The membership
+  paragraph is tagged heuristic.
+* PA2: stands (independent rebuild of T2). No change.
+* PA3: "up to 2n with two lanes" is tagged speculation.
+* PA4: T3's general reason is tagged first order at an exactly degenerate face. Higher-order virtual letter-changing
+  processes generate range-3 letter-conserving rewrites (abc ↔ cba) that leave the trace class. They are not
+  covered.
+
 ## Open
 
+* **The O(t)-overlap (Hubbard-type) regime for extended objects**, where nothing is degenerate. This is the most
+  natural remaining route and is untouched here.
 * Letter-changing rewriting systems with passing (beyond T1, the T4 class, and the cap structure). §2–§3 suggest a
   membership obstruction: a move sees two sites and cannot tell which object a letter belongs to. I did not prove
   it.

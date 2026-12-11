@@ -1,0 +1,1 @@
+stats (mobile234, exchange all pairs, protect all pairs): {'(False, False, False)': 2792, '(False, False, True)': 9296, '(False, True, False)': 352, '(True, True, False)': 1384}
