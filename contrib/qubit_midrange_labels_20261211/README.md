@@ -59,6 +59,14 @@ and, phenomenologically, at m=4, but no c is assigned and its phase is undecided
 fixed range ≤ 8 has been built, and none has been ruled out. Larger-J runs (J=0.5, 1), a compressibility test and the
 twist stiffness are with the mobile-label scoring thread.
 
+**Scoring-thread DMRG** ([midrange_scoring/dmrg](../d4_starting_points_search_20261211/midrange_scoring/dmrg/NOTES.md),
+own occupation-basis code, numerical): J=0 confirmed as an RK/z=2 point. q=1 (J2=J, phenomenological, K8 term
+omitted): the balanced 4-residue content wins at L ≤ 96 for J=0.1–1, its lead grows ∝ L, content energy convex;
+imbalance gap × L stays flat (≈1.0 at J=0.1, ≈2.6 at J=0.25, ≈4.9 at J=0.5), so labels look gapless with stiffness ∝ J;
+a gap below ~0.03t is not excluded. **q=3 (the realisable branch, Js=J): the balanced content never wins**; at J=0.25 the
+winners are unbalanced all-3 contents (a label-polarised multiplet, not a balanced c=3 liquid). No c assigned.
+J=0.5 at q=3 is running there.
+
 ## What would be needed next
 
 * Decide item 13: is weak exchange at the equal-contact point an m-component label liquid? Needs larger sizes
