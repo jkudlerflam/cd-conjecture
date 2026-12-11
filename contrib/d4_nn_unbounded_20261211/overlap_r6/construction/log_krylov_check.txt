@@ -1,0 +1,13 @@
+wallcarrier tw=0.0 L=5: Krylov components 364, equal to the claimed invariant classes: True
+wallcarrier tw=0.0 L=6: Krylov components 1093, equal to the claimed invariant classes: True
+wallcarrier tw=0.0 L=7: Krylov components 3280, equal to the claimed invariant classes: True
+wallcarrier tw=0.7 L=5: Krylov components 120, equal to the claimed invariant classes: True
+wallcarrier tw=0.7 L=6: Krylov components 247, equal to the claimed invariant classes: True
+wallcarrier tw=0.7 L=7: Krylov components 502, equal to the claimed invariant classes: True
+wallcarrier tw=0.7 L=7: |2 01 2 1 2 3> reaches |2 0 2 11 2 3> (segment words (01,1)->(0,11)): projection norm 1.000, cyclic dim 140
+wallcarrier tw=0   L=7: |2 01 2 1 2 3> reaches |2 1 2 01 2 3> (segments pass): projection norm 0.000, cyclic dim 7
+fusion L=6: Krylov components 275
+fusion L=7: Krylov components 626
+fusion L=8: Krylov components 1457
+fusion: literal-bond components == monoid classes at L=8: True
+fusion L=10: [12 0 12 0 133 0] == [13 0 13 0 122 0] (content transfer among 3 objects): True

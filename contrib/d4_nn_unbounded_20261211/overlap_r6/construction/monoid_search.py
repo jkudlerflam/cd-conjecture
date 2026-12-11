@@ -21,6 +21,7 @@ Reports the largest S (capped at 6).  T1 (letter-conserving) gives |S| <= 3.
 
 Class C: free vacancy (0x ~ x0, x = 1,2,3) plus ANY set partition of the remaining 13 items (Bell(13) = 27.6M).
 Usage: python monoid_search.py C <chunk> <nchunks>
+       python monoid_search.py M <m> <chunk> <nchunks>     (exactly m active configs, all classes of size 2)
        python monoid_search.py A <maxactive> <chunk> <nchunks>   (partitions with <= maxactive active configs)
 """
 import os, sys, time, json
@@ -254,12 +255,29 @@ def scan(subs, parts, chunk, nchunks, sym, hist, hits, hitS):
     return nh
 
 
-def run_A(maxactive, chunk, nchunks):
+def run_M(m, chunk, nchunks):
+    """Class M_m: exactly m active configurations, perfect matching (every class has size 2)."""
+    t0 = time.time()
+    hist = np.zeros(128, np.int64)
+    hits = np.zeros((10000, 16), np.int64); hitS = np.zeros((10000, 6), np.int64)
+    P = rgs_partitions_no_singletons(m)
+    P = np.array([p for p in P if (np.bincount(p) == 2).all()], np.int64)
+    subs = np.array(list(combinations(range(16), m)), np.int64)
+    nh = scan(subs, P, chunk, nchunks, SYM, hist, hits, hitS)
+    allhits = [{'rep': hits[i].tolist(), 'S': hitS[i].tolist()} for i in range(nh)]
+    h = {int(i - 64): int(c) for i, c in enumerate(hist) if c}
+    with open(f'data_search_M{m}_{chunk}of{nchunks}.json', 'w') as f:
+        json.dump({'tag': f'M{m}', 'chunk': chunk, 'nchunks': nchunks, 'hist': h, 'hits': allhits,
+                   'sec': time.time() - t0}, f)
+    print('M', m, chunk, nchunks, 'hist', h, 'hits', len(allhits), f'{time.time()-t0:.0f}s')
+
+
+def run_A(maxactive, chunk, nchunks, mmin=2):
     t0 = time.time()
     hist = np.zeros(128, np.int64)
     hits = np.zeros((10000, 16), np.int64); hitS = np.zeros((10000, 6), np.int64)
     allhits = []
-    for m in range(2, maxactive + 1):
+    for m in range(mmin, maxactive + 1):
         parts = rgs_partitions_no_singletons(m)
         subs = np.array(list(combinations(range(16), m)), np.int64)
         nh = scan(subs, parts, chunk, nchunks, SYM, hist, hits, hitS)
@@ -351,7 +369,11 @@ if __name__ == '__main__':
     mode = sys.argv[1]
     if mode == 'A':
         ma, ch, nch = map(int, sys.argv[2:5])
-        run_A(ma, ch, nch)
+        mmin = int(sys.argv[5]) if len(sys.argv) > 5 else 2
+        run_A(ma, ch, nch, mmin)
+    elif mode == 'M':
+        m, ch, nch = map(int, sys.argv[2:5])
+        run_M(m, ch, nch)
     elif mode == 'C':
         ch, nch = map(int, sys.argv[2:4])
         run_C(ch, nch)
