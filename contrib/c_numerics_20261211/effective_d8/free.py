@@ -70,7 +70,7 @@ def slopes(ls, S, N):
 
 
 def lgrid(lmax):
-    ls = sorted(set(np.unique(np.round(np.geomspace(1, lmax, 120)).astype(int)).tolist()))
+    ls = sorted(set(np.unique(np.round(np.geomspace(1, lmax, int(5*np.log2(lmax))+1)).astype(int)).tolist()))
     return ls
 
 
