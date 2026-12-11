@@ -1,0 +1,5 @@
+wall_n3: pair space reached 93500, sources 128
+H4 off-diagonal: max rel dev 2.6701891675561797  nonzero count 624  max float entry where exact is zero 1.7164433402273293e-65
+H4 diagonal differences d_b - d_0 (resolvable ones): max rel dev 1.2084846255377456e-07  count 32  scalar rel dev 2.220446049250313e-16
+finite difference (g=[0.01, 0.005, 0.0025]) on 144 off-diagonal g^4-only entries: max rel dev (raw g=0.0025) 2.1751526063772488e-06  Richardson 1.782804150970277e-10  median 1.2913006562099447e-10
+[exact] independent literal-chain rational H4 == junction.py H4: True  (75s, 935 K0 components)

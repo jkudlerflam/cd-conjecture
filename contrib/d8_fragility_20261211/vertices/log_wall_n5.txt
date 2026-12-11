@@ -1,0 +1,1 @@
+wall_n5: n=5 words/cell=1792 distinct blocks=64
