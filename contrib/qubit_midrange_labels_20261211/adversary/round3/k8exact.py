@@ -1,7 +1,7 @@
 """Round-3 adversary: non-perturbative check of the K8 eps^6 elements (independent of advhier/khier's
 order-by-order Schur + des Cloizeaux code).  Builds the microscopic H(eps) = sum_k eps^k H_k (NN chain
 micro.default_jets(1); K8 legs at order 5 = c_combo SWAP=K8 spec) on N <= NCAP, takes P4 = configurations with all
-cyclic gaps >= 4 (checked: H_QQ min eigenvalue ~ eps^4, H_eff eigenvalues ~ eps^6), forms the exact Loewdin
+cyclic gaps >= 4 (KNOWN FLAW: H_eff then has an eps^4-scale eigenvalue, see REVIEW3 s.1), forms the exact Loewdin
 partitioning H_eff(E=0) = H_PP - H_PQ H_QQ^-1 H_QP at several eps, and fits (H_eff(K8) - H_eff(base))/eps^6 as a
 polynomial in eps.  At E=0 this equals the des Cloizeaux H_eff through eps^7 (P2\\P4 admixture is O(eps)).
 Only micro.py (chain definition) and advhier.pattern_op (bit-pattern operator) are imported.

@@ -6,16 +6,23 @@ Claude Opus 5.5 (in-team adversary, round 3) for Sal Pace, 2026-12-11. Targets: 
 
 | script | what | runtime |
 |---|---|---|
-| `k8exact.py L` | K8 ε⁶ elements by **exact Löwdin partitioning at finite ε + polynomial fit** (no order-by-order Schur code; imports only `micro.py` and `advhier.pattern_op`) | ~12 min (L=16) |
+| `k8exact.py L` | attempted non-perturbative K8 check (exact Löwdin at finite ε + fit); **did not complete, P4 candidate flawed** — see §1 | >15 min, aborted |
 | `span5.py` | independent minimal swap spans on the final space {m} ∪ {≥9}, m=5,6, 2- and 3-particle moves | 10 s |
 | `lapcheck.py` | J=0 zero modes per composition (med.py, PBC); Dicke-state entanglement fit | 20 s |
 | `calibcheck.py` | exact Schmidt spectrum of the c=4 calibration, optimal χ-truncation, DMRG energy error | 2 s |
 | `compress.py q L J Nmax` | E0(N) at fixed L (med.py, all compositions, all T^m momenta); second differences | 1–15 min |
 
-## 1. K8 three-body ε⁶ term — **survives** (see §1 result line for the non-perturbative check)
+## 1. K8 three-body ε⁶ term — **not independently checked; MSCALE stands on its own (single-code) evidence**
 
-* `k8exact.py` result at L=16 (N ≤ 6 cap, P4 = all cyclic gaps ≥ 4, d = 173): see `k8exact_L16.log` / `.json`.
-  RESULT_K8
+* `k8exact.py` (exact Löwdin partitioning at finite ε, fit in ε) **did not deliver**: (a) the candidate P4 = "all
+  cyclic gaps ≥ 4" (d = 173 at L=16) is too large — H_eff has an eigenvalue ≈ 145 ε⁶ = 0.36 ε⁴ at ε = 0.05, i.e. at least
+  one included state belongs to the ε⁴ shell, so P4 must be taken from the hierarchy itself; (b) sparse LU of H_QQ
+  (14 720 states, 8.9e7 fill) costs ~60 s per ε and the run ended without output inside the budget. The script is kept
+  as a starting point (fix: take P4 from the kernel of the ε²/ε⁴ blocks, use translation-momentum blocks). So the
+  three-body term rests on MSCALE's khier.py, which shares the des Cloizeaux convention and `classify` with advhier;
+  its L=16/20/24 L-independence and the hand mechanism (leg 1 on a gap-6 pair next to a gap-4 spectator → 4-chain
+  {0,3,6,9} → reversed leg 2) are consistent, and the mechanism is kinematically correct by my own check: {0,4,10}
+  → {0,3,6,9} → {−1,5,9}, residues {0,0,2} → {3,1,1}, net span 12 > 8.
 * Bookkeeping check of the MSCALE text: the summary writes the term as {0,6,10} ↔ {1,5,11}, the table and mechanism as
   {0,4,10} → {−1,5,9}. These are the same term (mirror image = h.c. translated by one site), residues {0,0,2} → {1,1,3},
   span 12. Not an inconsistency, but the README should quote one form.
