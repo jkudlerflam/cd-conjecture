@@ -11,8 +11,8 @@ repeated at every site of a periodic ring (no other condition on h). Checked aga
 
 | family | literal bond (imported, not retyped: `bonds.py`) | one-site invariant, NN, Hermitian | hidden structure? |
 |---|---|---|---|
-| d=8 chiral wall members ([d8_arbitrary_chirality](../../d8_arbitrary_chirality_20261207/README.md), [uniform walls](../../d8_uniform_walls_20261207/README.md)) | `d8_wall_band_20261204/bond.py::full_bond(w,D,g,lam,U,field=tau u,a,termination=V,wall_mu)` + `i tau chi(|10><01|-|01><10|)` exactly as `chirality/certify_chiral.py::chiral_bond`; 64x64 | yes (same 64x64 matrix at every bond; on-site energies are split half/half into the bond, identical on rings) | none: no period-2 couplings, no longer-range terms, no site-dependent fields, no twist. The wall pattern (period b = n+3) is **selected by the bond**, not imposed |
-| d=7 chiral trimer ([d7_fixed_coupling](../../d7_fixed_coupling_20261207/README.md)) | `d7_wall_compression_20261207/trimer.py::transitions, diagonal` + `i eps chi(|10><01|-|01><10|)` (sign as `wall_moves.py`); 49x49 | yes | none; period p = n+3 selected by the bond |
+| d=8 chiral wall members ([d8_arbitrary_chirality](../../d8_arbitrary_chirality_20261207/README.md), [uniform walls](../../d8_uniform_walls_20261207/README.md)) | `d8_wall_band_20261204/bond.py::full_bond(w,D,g,lam,U,field=tau u,a,termination=V,wall_mu)` + `i tau chi(|10><01|-|01><10|)` exactly as `chirality/certify_chiral.py::chiral_bond`; 64x64 | yes (same 64x64 matrix at every bond; on-site energies are split half/half into the bond, identical on rings) | none: no period-2 couplings, no longer-range terms, no site-dependent fields, no twist. The wall pattern (period b = n+3) is **selected by the bond**, not imposed [checked by adversary round 3, see ../adversary/ATTACK_ROUND3.md] |
+| d=7 chiral trimer ([d7_fixed_coupling](../../d7_fixed_coupling_20261207/README.md)) | `d7_wall_compression_20261207/trimer.py::transitions, diagonal` + `i eps chi(|10><01|-|01><10|)` (sign as `wall_moves.py`); 49x49 | yes | none (no twist, no site-dependent term); period-p selection is **open** in the source (markers move, WWb <-> bWW) [checked by adversary round 3, see ../adversary/ATTACK_ROUND3.md] |
 
 `python3 bonds.py` checks Hermiticity and that the parameter patterns reproduce the literal off-diagonal bonds.
 
@@ -22,19 +22,27 @@ alphabet (bond.py order `0 1 A B XA XB P Q`; trimer order `0 1 A B XA XB W`) get
 
 **Ring sizes.** Theorem G gives, for L = l N >= L0 (23 for d=7, 26 for d=8), the legal sector = l copies of the
 parent N-site ring spectrum (shift -N lambda_max(h)) and everything else >= Lam - 4 Delta above the legal ground
-energy. Hence any statement about the parent ring on N sites transfers verbatim to the qubit ring L = l N. Wall /
-marker selection is stated in the sources for parent rings N in bN (b = n+3; d8_uniform_walls: N >= max{3b,
-16(16-nu)_+/kappa}, uniform gap; d7: "sufficiently long compatible rings", N = Jp). It therefore transfers to qubit
-rings with **7(n+3) | L (d=8)** and **6(n+3) | L (d=7)** (plus the parent's own N >= N0); L >= L0 is then automatic
-(n >= 1). Ground multiplicity on such rings = l x (parent multiplicity; the b wall translates). For l | L with
+energy. Hence any statement about the parent ring on N sites transfers verbatim to the qubit ring L = l N.
+d=8: wall selection is proved in the source for parent rings N in bN (b = n+3; d8_uniform_walls: N >= max{3b,
+16(16-nu)_+/kappa}, uniform gap), so it transfers to qubit rings with **7(n+3) | L** (plus the parent's own
+N >= N0) [checked by adversary round 3, see ../adversary/ATTACK_ROUND3.md]. d=7: the source proves only that on
+every sufficiently long compatible ring (N = Jp, J >= M) the ground state contains marker triples (with density
+bounds), and bounds on defects inside the conserved target sector. Period-p selection and the identity of the
+minimising sector are **open** in the source (d7_fixed_coupling_20261207/README.md). Those proved statements transfer
+to qubit rings L = 6Jp, J >= M (so 6(n+3) | L); no selection statement does. L >= L0 is then automatic (n >= 1).
+Ground multiplicity on d=8 compatible rings = l x (parent ground multiplicity), which is >= b (d8_uniform_walls
+proves the ground space lies in the b wall translates, not that each translate has a unique ground state). For l | L with
 b not dividing N, the qubit ring shows whatever the incompatible parent ring does; for l not dividing L there is no
 legal state and the whole spectrum is >= E_open(floor(L/l)) + Lam - 4 Delta (no parent statement transfers).
 
 **Penalty requirement in the members' couplings** [computed; `bonds.py` + eigvalsh]: Delta = bandwidth of the whole
 bond, dominated by the largest diagonal control:
-* d=8 (g=t, lam=t^5, U=t^-30, D=4^(n+4) or 4096, a=4): Delta = U (1 + O(D/U)) (numerically Delta/U = 1.000 at t=0.1, 0.3;
-  n=2, 18). So **Lam > 4 t^-30**.
-* d=7 (g=t, h=t^-3, U=t^-12, lam=t^5): Delta = U + a + D + O(1) (Delta/U = 1.00001 at t=0.3). So **Lam > 4 t^-12**.
+* d=8 (g=t, lam=t^5, U=t^-30, D=4^(n+4) or 4096, a=4): Delta = max diagonal entry + O(off-diagonal) ≈ max(U, D)
+  (the largest of the U- and D-controlled diagonal entries). It equals U(1+o(1)) only for t^-30 >> D = 4^(n+4), e.g.
+  not at t=0.5, n=18, where Delta = D = 16384 U (adversary round 3, `r3_delta.py`). In the sources' regime
+  t <= t0(n) (e.g. 2^-400 at n=11), Delta ~ U. So **Lam > 4 Delta**, which reads **Lam > 4 t^-30** only in that regime.
+* d=7 (g=t, h=t^-3, U=t^-12, lam=t^5): Delta = U + a + D + O(1) (Delta/U = 1.00001 at t=0.3; Delta - U = a + D exactly). So **Lam > 4 t^-12** [checked by adversary round 3, see
+  ../adversary/ATTACK_ROUND3.md].
 
 Honest reading (Sal's simplicity criteria): the compiled chain adds one coupling Lam that is ~4-5 times the parent's
 largest coupling U; it does not add a new small scale. The total hierarchy (largest/smallest literal coefficient)
@@ -45,7 +53,7 @@ tau chi = t^12 chi with chi = 10^-e |T00| (e.g. n=18: e=72; |T00| ~ 1e-240 at n=
 Numerically (below) Lam ~ 0.5-1 Delta already suffices on l | L rings and ~1-2 Delta on l-not-dividing-L rings, i.e.
 Lam ~ U, not 4U, is enough there.
 
-### Literal compiled-chain checks [checked]
+### Literal compiled-chain checks [checked; reproduced by adversary round 3 with independent code, see ../adversary/ATTACK_ROUND3.md]
 
 Relaxed couplings (all scales visible in double precision): d=8: w=0.3, D=2, g=0.3, lam=0.05, U=20, a=4, V=1,
 field tau u and exchange i tau chi with u=chi=1, tau=(lam g)^2 (set 0) or weak scale 0.2 instead of tau (set 1).
@@ -90,21 +98,28 @@ Validation: the same code reproduces SWAP at d=3 (compiles at r=5, not at r=4; .
 bound r=6 with its design 0001/1001/1101.
 
 Results so far:
-* **l >= r-1 is impossible for both bonds [proved, elementary]**: the swaps s b <-> b s (all four heads, both bits)
+* **l >= r-1 is impossible for both bonds [proved, elementary; needs w > 0, not chi; checked by adversary round 3, see ../adversary/ATTACK_ROUND3.md]**: the swaps s b <-> b s (all four heads, both bits)
   force r >= l + 1 + spread(diff(w_s,w_b)), so l <= r-1; at l = r-1 every w_s is at Hamming distance 1 from both
   w_0 and w_1, which are at distance 2 (distance 1 is impossible: a common neighbour of two words at distance 1 does
   not exist), and two words at distance 2 have only 2 common neighbours, fewer than the 4 heads. (The span filter
   alone also gives 0 assignments for d7 r=8 l=7, d8 r=8 l=7.)
 * l = 1, 2: no assignment (d=7, 8 need >= 7 distinct words; rejected) [checked].
-* d=8, r=9, l=3: **no survivor** (complete DFS, 1886 s; `lb_d8_r9_l3_firstrun.txt`) [checked, single code].
-* d=7, r=8, l=3: **no survivor** (complete DFS, 628 s; `lb_d7_r8.jsonl`) [checked, single code].
+* The l=3 results below are [checked for chi != 0 members only: span pruning uses the exchange element <10|h|01>].
+  The real (chi = 0) member of each family is not covered.
+* d=8, r=9, l=3: **no survivor** (complete DFS, 1886 s; `lb_d8_r9_l3_firstrun.txt`) [numerical, single run, not
+  reproducible from committed code]: the run used a pre-commit code version (c00e44b0 plus uncommitted "full interior
+  checks"); its rejection rule is stricter and independent of w, so it covers every w > 0, but the replay with the
+  committed code (W_MAX=1000) did not finish (see ../adversary/ATTACK_ROUND3.md).
+* d=7, r=8, l=3: **no survivor** (complete DFS, 628 s; `lb_d7_r8.jsonl`) [checked, chi != 0]. Rerun by adversary
+  round 3 with w unbounded (W_MAX=1000, committed code): 0 survivors, so it holds for every w > 0 [checked by
+  adversary round 3, see ../adversary/ATTACK_ROUND3.md].
 * d=8, r=9, l = 4..7 and d=7, r=8, l = 4..6: **not completed**. The DFS has ~10^4 two-letter roots per l with
   subtrees of ~20 s each (rejection rate of the partial checks is low because the residuals of a multi-parameter
   family often can vanish), i.e. hours to days of CPU; runs were stopped at the end of the session budget.
 
 So **it is open** whether the sparse d=8 wall/chiral bond or the d=7 trimer admits a codeword compiler below
-range 10 / 9. Nothing found below. Effective local dimension: wall/marker positions and the charge are conserved,
-but a C_inv compiler must reproduce the whole parent ring (all sectors), so all d letters need distinct words.
+range 10 / 9. Nothing found below. Effective local dimension: for d=8, wall positions and the charge are conserved;
+for d=7, markers move (WWb <-> bWW via heads) and only the cyclic parity sequence is conserved. In both cases a C_inv compiler must reproduce the whole parent ring (all sectors), so all d letters need distinct words.
 A "sector compiler" reproducing only the selected wall sector (2 wall letters, 6 bulk letters at period b) is a
 different object (outside C_inv, and akin to blocking a b-site cell); it was not analysed.
 
