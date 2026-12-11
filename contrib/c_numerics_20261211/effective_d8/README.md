@@ -25,17 +25,23 @@ open chains. For F gapless free Fermi pairs it equals F whatever the velocities 
    * All Fermi points sit on the lowest levels of a graded band, so v_F/|T00| ≈ 10^{-6.4(n-1)}: 1e-6 at n = 2,
      4e-32 at n = 6, 1e-57 at n = 10 and 1e-39 to 1e-41 at the chiral n = 11 member.
    * **Avoided crossings.** Higher levels hybridise with the next level at near-crossings, giving massive Dirac
-     fermions with correlation length ξ of 18 to ~1600 cells. For the chiral n = 11 member, P(k) varies strongly over
+     fermions with correlation length ξ from 18 cells to ≥ 3100 cells (n = 10). For the chiral n = 11 member, P(k) varies strongly over
      most of the zone.
    * **Resonances.** The real walk-1/8 members are exactly resonant: their Fermi sets are reciprocal and, up to the
      1e-15 field, symmetric under k → π−k. The non-reciprocal members have pair-sum margins of 1.2e-4 to 1.4e-3.
      Resolving those margins takes N ≳ 2π/margin ≈ 5e3 to 5e4 cells.
-3. **[numerical] Free model: c → F_n, with no saturation, but only beyond N* ≈ 4 ξ_max.** The method is the exact
-   correlation matrix on rings of up to 131072 cells, with intervals of ℓ cells. The windowed slope c_eff(ℓ) starts
+3. **[numerical] Free model: c → F_n, with no saturation, but only beyond a crossover size N\*.** N* ≈ 4–5 ξ_max
+   when only a few avoided crossings are near-critical (n = 2, 3). For n ≥ 6 there are dozens of them and N* is far
+   beyond 1e3 cells. The method is the exact
+   correlation matrix on rings of up to 65536 cells, with intervals of ℓ cells. The windowed slope c_eff(ℓ) starts
    near F plus the number of near-critical avoided crossings and decreases to F. Values of N* (5%):
    * n = 2 COEFFICIENT member: 79 cells;
    * walk-1/8 n = 2: 1.7e3 cells;
-   * walk-1/8 n = 3: see Table 2;
+   * walk-1/8 n = 3: N* ≈ 3e3 cells. The slope is 8.4 at ℓ ≈ 200, 3.47 on 2000→4000, 3.04 on 4000→8000 and
+     3.000 on 8000→16000;
+   * walk-1/8 n = 6 (F = 4): c_eff ≈ 25 at ℓ ≈ 100, 22 at ℓ ≈ 500 and 17.9 on 640→1280;
+   * walk-1/8 n = 10: c_eff = 74, 69, 65, 63, 61 and 57 on the doublings from ℓ = 10 to 640 (F = 6). There are ≥ 52
+     unresolved avoided crossings on a 16384-point grid. N* ≫ 1e3 cells.
    * chiral n = 11: c_eff = 90 at ℓ = 10, 46 at ℓ = 100 and still 14.7 at ℓ ≈ 500 (F = 9). N* is beyond 1e3 cells and beyond the reach of this run.
 
    Open chains need about 3.5 times more (n = 2 COEFFICIENT member: N* ≈ 256 cells). **Below N\*, finite chains
@@ -50,22 +56,33 @@ open chains. For F gapless free Fermi pairs it equals F whatever the velocities 
 5. **[numerical] Interacting proxies (DMRG, N = 96 cells, open).** The proxy is one orbital per cell with a
    reciprocal band ε(k) ∝ ∏_a(cos k − cos k_a) at the certified members' Fermi momenta, plus a nearest-cell V in units
    of max|ε|. The estimator is calibrated on the exact free chain at the same N (Table 4).
-   * **F = 2** (the walk-1/8 n = 2 momenta) is stable: c = 1.97 ± 0.09 at V = +1 and 2.04 ± 0.05 at V = −1. At V = 4 it
+   * **F = 2** (the walk-1/8 n = 2 momenta) is stable: c = 1.97 ± 0.09 at V = +1 and 2.06 ± 0.06 at V = −1. At V = 4 it
      becomes an insulating product state (c ≈ 0).
-   * **F = 3** (the n = 3 momenta, half filling, k → π − k symmetric Fermi set) loses entanglement already at small V:
-     c = 2.4 ± 0.4 at V = 0.25, 2.1 ± 0.8 at V = 0.5 and fully gapped at V = 1 (S saturates at 1.29). This is the
-     umklapp / k_a + k_b = π channel that the real members leave open.
+   * **F = 3** (the n = 3 momenta, half filling, k → π − k symmetric Fermi set) loses entanglement already at small V.
+     At V = 0.25, c = 2.4 ± 0.4 (N = 96). At V = 0.5, c = 2.1 ± 0.8 at N = 96 and 1.2 ± 0.5 at N = 192, so the
+     deficit grows with size. It is fully gapped at V = 1, where S saturates at 1.29. This is the umklapp /
+     k_a + k_b = π channel that the real members leave open.
+   * **F = 4** (the n = 6 momenta) is fully gapped at V = 1, where S saturates at 0.83.
 
-**Verdict.** In the free logical model, c = F_n grows with n with no saturation (F = 2, 3, 2, 3, 4, 6, 9 for the
-members above). Numerics see it only beyond a crossover size, which is at least 1e3 cells from n = 2 on (walk-1/8
-schedule) and grows with n. Interactions:
-* For the real (reciprocal, π-symmetric) members, a generic nearest-cell density interaction of half the active
-  bandwidth gaps all three modes at F = 3. There are signs of partial gapping already at a quarter of the bandwidth.
-  **c is not robust for these members. Flag: saturation or collapse under interactions is not excluded.**
-* In the microscopic n = 2 member, the actual g⁴ interaction is a cell-parity term whose coefficient exceeds v_F unless
-  g ≲ 1e-4. At accessible fixed couplings the logical model is therefore strongly interacting.
-* The nonresonant members cannot be tested by DMRG on the literal model. Their scales are 1e-40 of |T00| and their
-  margins need more than 1e4 cells.
+**Verdict.**
+
+* **Free logical model [numerical]: c = F_n with no saturation.** This is verified to 0.2% at n = 2 (two members)
+  and n = 3 (ℓ up to 16000 cells). For n = 6, 10 and 11, F_n is the certified count. Finite-size numerics there are
+  dominated by near-critical avoided crossings and give c_eff ≈ 22 (F = 4), 57 (F = 6) and 15 (F = 9) at ℓ ≈ 500.
+  So small or moderate chains do not see c = F_n at all for n ≳ 6. They overestimate it, and the overestimate is
+  larger at larger n. "c grows with n" cannot be distinguished numerically from "c_eff is inflated by the hierarchy".
+* **Interactions [numerical, proxies].** The real walk-1/8 members are exactly resonant (reciprocal and k → π − k
+  symmetric). For them, a nearest-cell density interaction gaps modes at modest strength: all modes at V = max|ε|
+  for F = 3 and F = 4, and F = 3 flows toward c ≈ 1 already at V = max|ε|/2. F = 2 is stable at |V| = max|ε|.
+  **Flag: the logical c of the real (theorem) members is not robust to generic interactions of order the active
+  bandwidth. Partial gapping at F = 3 is seen.**
+* **The actual microscopic interaction [exact + heuristic].** For n = 2, the g⁴ cell-parity coefficient is 2.5e9 v_F
+  per unit g². The perturbative window is g ≲ 1e-4 for that member. Since v_F/|T00| ~ 10^{-6.4(n-1)} while
+  interaction coefficients are not suppressed the same way (an untested extrapolation), the window presumably shrinks
+  with n.
+* **Nonresonant members.** These are the chiral members whose pair sums are separated. They are the ones the infrared
+  argument needs, and they are out of numerical reach. Their margins (1e-4) need N ≳ 5e4 cells, and their free c_eff
+  has not come down to F by ℓ ≈ 600.
 
 ## Table 1. Bands (units |T00|, cell momentum) [exact reconstruction, numerical roots at 30–860 digits]
 
@@ -77,7 +94,7 @@ schedule) and grows with n. Interactions:
 | wall_n4 | 4 | 2 | 4 | 2.41e-19 | 1.000 | 0.889 | 0 | 934 |
 | wall_n5 | 5 | 3 | 6 | 1.06e-25 | 0.990 | 0.749 | 0 | 1077 |
 | wall_n6 | 6 | 4 | 8 | 4.47e-32 | 0.933 | 0.627 | 0 | 1561 |
-| wall_n10 | 10 | 6 | 12 | 1.24e-57 | 0.676 | 0.394 | 0 | 1489 |
+| wall_n10 | 10 | 6 | 12 | 1.24e-57 | 0.676 | 0.394 | 0 | ≥ 3120 (at k = ±π/2; the coarse search gave 1489) |
 | bands_n11_D64 (bands.json case 0) | 11 | 5 | 10 | 1.38e-15 | 0.012 | 0.355 | 1.41e-03 | 208 |
 | chiral_n11_V1 (certify_chiral, D=4^15, 1e-41) | 11 | 9 | 18 | 1.05e-39 | 0.014 | 0.032 | 1.15e-04 | ≥195* |
 
@@ -103,7 +120,9 @@ nearest-neighbour chains with the same k_F: their estimator error is below 0.01 
 | control (2 NN chains) | 2 | 32768 | 2.05 | 2.00 | 2.00 | 2.00 | – | 494 | 7 |
 | coef_n2 | 2 | 32768 | 3.53 | 2.67 | 2.04 | 2.00 | – | 494 | 79 (≈4.3 ξ) |
 | wall_n2 | 2 | 32768 | 4.08 | 3.97 | 3.81 | 3.31 | 2.36 | 1981: 2.06 | 1.72e3 (≈4.2 ξ) |
-| WALL3ROW |
+| wall_n10 | 6 | 16384 | 74 (10→20) | 69 (20→40) | 63 (80→160) | 61 (160→320) | – | 320→640: 57.5 | ≫ 1e3 |
+| wall_n3 | 3 | 65536 | – | – | 8.4 (125→250) | 7.7 (250→500) | 6.4 (500→1000), 4.7 (1000→2000) | 3.47 (2000→4000), 3.04 (4000→8000), 3.000 (8000→16000) | ≈3e3, between 2000 and 4000 (≈4.5 ξ) |
+| wall_n6 | 4 | 32768 | 28 (10→20) | 26 (40→80) | 25 (80→160) | 24 (160→320) | 22 (320→640) | 17.9 (640→1280) | ≫ 1e3 |
 | chiral_n11_V1 | 9 | 8192 | 90 | 71 | 46 | 21 (300→420) | – | 420→600: 14.7 (dense) | > 1e3 (still 1.6 F at ℓ ≈ 500) |
 
 Open chains for coef_n2 (exact diagonalisation in double precision, chord fit over the middle 60%): c_eff = 3.00, 2.88,
@@ -142,12 +161,13 @@ smoothing widths. The error is the spread. c = F + Δc. At N = 96 the same chord
 | F (momenta from) | V | c | trunc. err | comment |
 |---|---:|---:|---:|---|
 | 2 (wall_n2) | +1 | 1.97 ± 0.09 | 2e-7 | stable |
-| 2 | −1 | 2.06 ± 0.03 | 3e-7 | stable |
+| 2 | −1 | 2.06 ± 0.06 | 3e-7 | stable |
 | 2 | +4 | ≈ 0 (S < 0.1) | 1e-18 | insulating / product |
 | 3 (wall_n3) | +0.25 | 2.4 ± 0.4 | 8e-6 | entropy below free by 0.1–0.25 |
 | 3 | +0.5 | 2.1 ± 0.8 | 1e-6 | entropy below free by ~0.5, uniformly |
 | 3 | +1 | 0.1 ± 0.2 (S saturates at 1.29) | 2e-10 | fully gapped |
-| DMRGEXTRA |
+| 3 | +0.5, N = 192 | 1.2 ± 0.5 (raw chord fit 1.09; free 2.89) | 2e-6 | entropy deficit grows with N (0.5 → 0.8): flows toward gapping |
+| 4 (wall_n6) | +1 | ≈ 0 (S saturates at 0.83; Δc = −1.6 ± 2 is boundary-dominated) | 4e-10 | fully gapped |
 
 The DMRG was validated against exact free entropies on the F = 2 chain at V = 0 and N = 48, where they agree to 6e-4.
 
@@ -167,10 +187,15 @@ python3 pairsums.py               # pair-sum margins
 python3 xi.py coef wall dyadic chiral   # projector smoothness lengths (~15 min)
 python3 extract_h4.py             # Table 3 (~5 s)
 python3 free.py coef2 32768 30 1000; python3 free.py wall2 32768 30 4000   # Table 2 (minutes to ~1 h)
-python3 free.py wall3 65536 40 8000; python3 chiral_large.py
+python3 cacheP.py wall3 65536 40; KMAX=1000 python3 targeted.py wall_n3_N65536 4000,8000,16000
+python3 cacheP.py wall6 32768 60; KMAX=1000 python3 targeted.py wall_n6_N32768 10,20,40,80,160,320,640,1280
+python3 free.py chiral11 8192 80 500; python3 chiral_large.py   # chiral n=11 (~30 min)
+python3 free.py wall10 16384 90 40; python3 targeted.py wall_n10_N16384 10,20,40,80,160,320,640
+python3 jumps.py data/P_wall_n10_N16384.npy; python3 xi_refine.py wall_n10_N16384 90 3   # unresolved avoided crossings
 python3 free_open.py 32,64,128,256,512
 python3 estimator_test.py         # free calibration of open-chain estimators
 sh run_dmrg.sh; sh run_dmrg_b.sh  # Table 4 (5-15 min per point on one core)
+SWEEPS=16 python3 dmrg.py band 0.5 192 400 0.388825241685,1.570796327806,2.752767414022   # ~30 min
 python3 summarize.py              # tables from data/
 ```
 

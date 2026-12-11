@@ -40,7 +40,7 @@ def projectors_control(kfs, N):
     return P
 
 
-def entropies_lanczos(P, ls, kmax=400, thr=1e-13):
+def entropies_lanczos(P, ls, kmax=int(__import__("os").environ.get("KMAX", 400)), thr=1e-13):
     """S(l) from the nontrivial eigenvalues of C(1-C) only, with FFT block-Toeplitz matvecs (ARPACK)."""
     from scipy.sparse.linalg import LinearOperator, eigsh
     N, n, _ = P.shape
