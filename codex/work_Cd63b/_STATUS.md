@@ -1,0 +1,169 @@
+# Where the c–d conjecture stands
+
+Last updated 2026-12-07. This page lists only the main results and what is open. [REPORT.md](REPORT.md) is the chronological record, [UPDATES.md](UPDATES.md) keeps the dated announcements of each research round, and [STATUS_DETAIL.md](STATUS_DETAIL.md) is an earlier long version. The standard is theoretical physics (standard RG, controlled perturbation theory, calibrated numerics), and nothing has had independent human review. Conditional infrared predictions are not counted as established microscopic counterexamples.
+
+Latorre and Sierra ([arXiv:2403.17242](https://arxiv.org/abs/2403.17242)) conjecture c ≤ d − 1 for translation-invariant nearest-neighbour chains on (ℂ^d)^⊗L whose low-energy spectrum is a unitary CFT.
+
+## In short
+
+1. At d = 2 there is a candidate counterexample, a family of explicit nearest-neighbour qubit chains that reads c ≈ 2 on open and infinite chains, with a mechanism and an effective model that give the same answer. At the phase-1.53 bond the one relevant operator that could lock a mode, the charge-four quartet, is detuned, and its coupling, measured there through the anomalous pair correlator, gives a locking length of at least 6900 sites against the 273 it would need. A second test, from pair exponents, agrees. So c = 2 holds there in the infrared at physics level, under stated assumptions (REPORT §9.224). On the symmetric line itself the quartet is resonant and probably locks beyond about 10⁴ sites.
+2. At $d=7$ a three-marker bond has exactly $n$ nonresonant leading Fermi pairs for every $n$. At fixed couplings a different momentum sector approaches the unrestricted ground energy. Its physical translation order and interacting central charge remain open. At $d=8$ the intended wall spacing is proved at fixed couplings for a separate family with a diverging count of nonresonant leading modes.
+3. A replacement bound, Σ_a c_a v_a ≤ π M log₂ d, holds in every solvable family and is proved in several classes, including the whole U(1) class at d = 2.
+
+Current priority (set 2026-11-17): large c at d = 2, and unbounded c at the smallest fixed d, while tracking term counts, coefficient hierarchy and strength of evidence.
+
+At **d=7** the original bond has certificates for eight simple Fermi
+points at n=4 and n=5, and ten at n=6, 7 and 8, with all 55 unordered
+pair sums distinct in the five-mode examples. Adding one diagonal
+two-site projector gives ten crossings at n=5 and twelve at both n=6 and
+n=7. These six-mode examples separate all 78 sums. Small slopes and
+coefficient hierarchies remain important. In a simpler real five-mode
+member a matched one-loop flow drives a pair transfer to strong coupling.
+[Original bond at eight bits](contrib/d7_eight_bit_20261207/INTERFACE.md) ·
+[Six-mode certificates](contrib/d7_readout_growth_20261207/README.md) ·
+[One-loop stability test](contrib/d7_cooper_flow_20261207/README.md)
+
+A separate
+all-size proof gives two nonresonant leading modes for every n≥3.
+The two swap magnitudes can approach equality and can be exactly equal
+on n divisible by four. The proof also bounds the count in its specified
+large-mass regime. At n=3 the six real weak coefficients can lie within a factor
+of 1.65, and alternatives with fewer terms or tied swap phases are
+available. The full microscopic coefficient hierarchy and interacting
+infrared matching remain material. A nonzero-port comparison selects
+the original cell pattern on compatible rings with K=0.
+[Seven-bit retuning](contrib/d7_seven_bit_retuning_20261203/README.md) · [November 29 work and evidence](contrib/d7_campaign_20261129/README.md)
+
+A different seven-state Hamiltonian sends two carriers out of a three-site
+marker run and reads the same bit index on the two arms. The limiting
+transfer is a positive definite Gram matrix. For every $n$ a physical
+bond with finite carrier parameters gives exactly $n$ simple leading
+Fermi pairs in its selected finite-ring limiting code. The construction
+uses 15 reversible transition supports and large coefficient ratios.
+One extra imaginary exchange splits all pair-sum resonances at every
+$n$ on the fixed ratio $\chi/e=\pi/3$. A 32-bit member with equal
+weak coefficients certifies 64 simple crossings and 2,080 distinct
+sums. At the same fixed microscopic couplings, a packet-energy and
+word comparison forces a positive density of three consecutive markers
+ending before data in every absolute ground sector. A distinct momentum
+has energy within $O_n(t^{28}/L)$ of the ground energy. Whether these
+markers develop a thermodynamic Bragg peak at $2\pi/(n+3)$ and which
+interacting modes survive remain open. [Chiral proof](contrib/d7_fixed_coupling_20261207/CHIRAL.md) ·
+[Finite bond](contrib/d7_trimer_translation_20261207/SIMPLE_BAND.md) ·
+[Unrestricted ground-energy proof](contrib/d7_trimer_translation_20261207/FILLING.md)
+
+Both carriers of the original bond start at the same junction. Its transfer is a reflected submatrix of a positive Gram matrix. The signed endpoint crossing count stays small at zero background. On both six-bit witnesses, keeping only the proposed dimer hoppings gives zero crossings. The full bond gives ten. A different rule that sends one carrier across its cell gives 2(n−1) crossings counted with multiplicity for suitable backgrounds if the walls stay inert. Simple roots and separated pair sums are certified for n=3 through 10. With walls built from the head letter, a competing internal hop survives at order 1/D_b² on the open two-cell segment at every fixed n≥2, where D_b is the wall penalty. This result allows unrestricted wall motion. [December 3 audit](contrib/d7_obstruction_audit_20261203/README.md) On the periodic head-wall chain the leading band still reaches the maximal 2(n−1) simple Fermi points at n=3 and 4 (certified; n=4 needs a field on R1), but every intercell hop passes through one junction, the transfer is nearly rank one, and the window of weak backgrounds that keeps all modes shrinks from about 1e-6 at n=3 to 1e-15–1e-12 at n=4. [Periodic head-wall chain](contrib/d7_periodic_wall_20261203/README.md)
+
+At **d=8**, a two-state wall and six bulk states realize $F_n$ simple
+leading Fermi pairs with $\liminf F_n/n\ge0.47807245\ldots$ and all
+unordered momentum sums separated, using one exchange-to-field ratio
+$\chi/u=\pi/3$ across the family. At fixed $n$ the microscopic couplings
+can be chosen independently of ring length. On sufficiently long compatible
+rings every ground state has the intended wall spacing, up to translation,
+and a competing wall sector costs a positive size-independent energy.
+A 32-bit member has exactly 15 leading modes. An equal-walk 40-bit
+member has at least 16. The local Hamiltonian matches the band at
+order $t^{12}$ with an $O_n(t^{14})$ interaction error per cell, uniformly
+in ring length. A nonzero connected interaction is certified at that
+order for two bits. The infrared central charge at fixed nonzero
+couplings remains open. [Local matching](contrib/d8_microscopic_matching_20261207/NORMAL_FORM.md) ·
+[All-size band theorem](contrib/d8_arbitrary_chirality_20261207/analytic.md) ·
+[Ground-sector comparison](contrib/d8_uniform_walls_20261207/README.md) ·
+[Explicit examples and matching](contrib/small_d_campaign_20261207/README.md)
+
+The modified **d=9** family also has an all-size proof of
+pair-sum nonresonance and ground-sector selection.
+At each of the original frozen bond's seven published finite members,
+the $n+1$ translated boundary patterns are selected at nonzero coupling
+uniformly in compatible ring length. A mobile vacancy changes this
+question because its hopping preserves order in the sequence of occupied
+sites. [Original frozen selector](contrib/unbounded_c_translation_review_20261207/FROZEN_NINE.md) ·
+[Physical translation across the families](contrib/unbounded_c_translation_review_20261207/README.md)
+Local bounds and complete three-cell fourth-order matching strengthen its
+finite-coupling evidence. The original d=10 response is checked through
+N=14 (20,058,300 gap states), and a signed defect bound simplifies the
+second-cumulant comparison. Uniform response and higher connected terms
+remain open. [November 28 results](contrib/unbounded_c_campaign_20261128/FIRST_RESULTS.md)
+
+## d = 2: a candidate counterexample with c = 2
+
+The chain is
+
+H = Σ_j [ (X_j X_{j+1} − Y_j Y_{j+1})/2 + (X_j Y_{j+1} − Y_j X_{j+1})/160 + 10 Z_j Z_{j+1} ] + h_z Σ_j Z_j, with h_z = −19.976047,
+
+together with a family of neighbours of it. One of them, proposed by Pace, adds a small XX + YY term (hopping phase 1.53). Off the symmetric line the quartet's momentum mismatch cuts off charge locking (open item 5), which makes the phase-1.53 bond the candidate for an infrared c = 2.
+
+The strong ZZ term, with the field near its blockade value, leaves a dilute gas of blockaded particles. Their direct hop (the XY − YX term) is tuned down to the size of the next-nearest hop that the pairing term XX − YY generates at second order. The particles then move on a zigzag ladder whose band has two valleys, and the proposed infrared theory is a two-component Luttinger liquid with c = 2.
+
+The spread of couplings is one small parameter ε = Δ/V (pair amplitude Δ = J_x − J_y, blockade energy V = 4J_z), not three tunings. The next-nearest hop exists only at second order, |t₂| = Δ²/2V, and the direct hop 2D is set equal to it (D = 1/160 above), giving the ladder εΔ : Δ : Δ/ε. The field sits at the blockade value plus a remainder of order t₂ that sets the density. As ε → 0 only the hopping phase, the pairing strength and the density matter, and the readings agree at V/Δ = 40 and 80.
+
+The same family also contains a much simpler point at V/Δ = 4, on its tuning condition (REPORT §9.213). After a π/4 rotation it is the four-term chain
+
+H(δ, h) = Σ_j [ ((1+δ)/2) X_j Y_{j+1} + ((1−δ)/2) Y_j X_{j+1} + Z_j Z_{j+1} ] − h Σ_j Z_j,
+
+which reads c ≈ 2 in a narrow wedge below a staggered-chirality ordering line, with δ = 3/16, h = 1.783 the cleanest point. A c = 3/2 reading reported here on 2026-11-18 was withdrawn on 2026-11-19 (REPORT §9.209b).
+
+Evidence, all numerical:
+
+- The large-blockade bonds. Parity-resolved DMRG on open chains of L = 64, 128 and 256, with no projection, converged in bond dimension up to χ = 1024, reads c = 2.00 for the bond above and for the phase-1.53 bond from the entropy difference between L = 128 and 256, which passes the pre-registered test at both. From 256 to 512 at χ = 2048 they read 1.95 and 1.98, where an exact c = 2 control reads 1.95. Four further tuned bonds (two densities, V/Δ = 40 and 80) read 1.94 to 2.03 at χ = 768. Independent CPU and GPU codes agree (REPORT §9.178, §9.186, §9.192, §9.203).
+- The four-term chain. At δ = 3/16, h = 1.783 the infinite chain reads 1.97 ± 0.01 and open chains from L = 96 to 384 read 1.96 ± 0.08. A nearby one-boson point reads 1.00 with the same estimator, and across the wedge c(h) reads 1.7 to 2.7 between L = 128 and 256. An independent DMRG code reproduces the open-chain states to L = 128 ([contrib](contrib/d2_xy_yx_chirality_imps_20261118/README.md), [review](contrib/qubit_c2_status_20261123/README.md), REPORT §9.212, §9.216).
+- The effective model. The second-order model of the blockaded particles reads c = 1.99 to 2.00 on the infinite chain at three densities, out to correlation lengths of 500 to 600 sites. Its open chains read 1.82, 1.88 and 1.93 over the same three size doublings, approaching 2 from below while the qubit chain approaches from above (REPORT §9.163, §9.179, §9.205).
+- The mechanism. One particle from each valley binds into a pair in the dilute limit, which alone would give a pair liquid with c = 1. At the candidate density the inter-valley backscattering responsible is irrelevant if the pseudospin Luttinger parameter K_s exceeds 1. K_s reads 1.2 to 1.5 in the effective model, 1.4 to 1.6 on the large-blockade chain at L = 256, and 1.8 to 2.0 on the four-term chain (REPORT §9.160, §9.161, §9.182, §9.214).
+
+Open, before this is called established:
+
+1. Convergence at the largest sizes. The entropy at L = 512 still moves by 0.010 to 0.012 from χ = 1536 to 2048, just above the registered 0.01 (REPORT §9.199, §9.203). On the four-term chain the L = 512 entries fail the convergence filter, and dropping the smallest length moves the fits appreciably.
+2. Entanglement scaling on the infinite large-blockade chain. Two attempts did not converge, because the finite-χ state breaks particle number (REPORT §9.183, §9.187).
+3. The pseudospin gap. In the effective model the pair gap is seen directly at low density and closes near n ≈ 0.07, against the candidate's 0.19. The registered test puts the candidate on the gapless side in substance, and falls short of the letter only because no single density shows the gap above three errors on both chains at once (REPORT §9.188, §9.204).
+4. The V/Δ = 8 reading. On the bond re-tuned to its tuning condition, the infinite chain still reads about 1.5 and open chains read 2.4 to 2.5 from L = 128 to 256. A charge-four correlator shows the pair phase locking there within about 100 sites, against an extrapolated 10⁴ at V/Δ = 40 (REPORT §9.223).
+5. Charge locking. The chain conserves only parity, so particle number is emergent. A number-changing term O₄ (two inter-valley pairs, scaling dimension 2η_pair ≈ 1.25 to 1.29) is relevant, and on the symmetric line its momentum matches. A cosine of dimension x whose operator carries momentum q locks only if q < 2xM, with M its soliton mass, so at the phase-1.53 bond (q₄ ≥ 0.0104) locking needs a locking length below 273 sites. Two measurements on the qubit chain, each calibrated in an exact one-mode analogue (an XXZ chain plus a cos 2θ anisotropy with the same dimensions and free ends), exclude that. The anomalous pair correlator, first order in the quartet coupling, measures that coupling at each bond (L = 128, both sectors, data from the V/Δ = 8 rerun session). At the phase-1.53 bond it gives a zero-mismatch locking length of 6900 to 19600 sites, and on the symmetric line 6200 to 16000; the coupling at phase 1.53 is 5 to 15% below the symmetric-line one. The pair exponents, second order, give at least 1163 to 1922 sites if the coupling is the same at the two bonds, and exclude locking at phase 1.53 for any coupling ratio at the measured errors. The valley exchange maps φ to π − φ exactly, so the coupling's magnitude is even in φ − π/2. Entanglement cannot decide this, because a phase locked with free ends raises c_two. This assumes the two-boson identification, and that the analogue fixes the correlator's first-order amplitude to within the factor 10 margin in coupling (REPORT §9.224). On the symmetric line the same correlator says the quartet probably locks beyond about 10⁴ sites, so c ≈ 2 there would be a long crossover (REPORT §9.161, §9.162, §9.224; [collaborator note](contrib/collaborator_notes/qubit_c2/notes_qubit_c2.pdf), Sec. 6). The earlier finite-ring quartet response and mismatch are in [quartet](contrib/qubit_detuned_quartet_20261118/README.md) and [dressed modes](contrib/qubit_finite_density_modes_20261118/README.md).
+6. Operator identification. On the four-term chain the measured exponents fix the locking question only once one knows which operators carry them. Under one natural two-boson dictionary the quartet is the only relevant generic locking harmonic, while a different assignment reproduces the same exponents with no relevant locking. The pair momentum is now measured to be π, so the quartet sits at momentum zero. If the pair is a vertex operator, the quartet's dimension follows from the pair exponent and is 1.7 to 1.84 depending on the estimator, weakly relevant. The direct measurement of the quartet, first quoted as x4 ≈ 2.05 ± 0.2, is biased high by its filter (REPORT §9.219). Corrected for that bias it reads x4 ≈ 1.5 to 1.7 at L = 384, and 1.4 to 1.8 over sizes, bond dimensions and filter widths, so the direct and inferred values now agree and lean toward a relevant quartet, in which case c ≈ 2 would be a long crossover to c = 1. This is a corrected reading and not a calibrated dimension. A richer fit moves one of the two operators to about 2.0, and neither the charge of the operator nor its coupling is established (REPORT §9.217, correction). Koo–Saleur on rings does not resolve the chain at reachable bond dimension. The bulk velocities and the compactification are the missing measurements ([audit](contrib/qubit_ir_cft_team_20261123/README.md), [list](contrib/qubit_ir_cft_team_20261123/TODO.md), REPORT §9.215, §9.216, §9.217, §9.219).
+
+Pace's earlier runs of the phase-1.53 bond read a downturn from L = 64 to 128 on states that were not fully optimized ([record](contrib/d2_tenpy_20261109/RESULT.md), [rational bond](contrib/d2_dmrg_priority_20261109/SIMPLE_PARITY_CANDIDATE.md)). The converged rerun lies lower in energy and reads 2.2, so the downturn does not reproduce (REPORT §9.167). Their [transverse-DM deformation](contrib/counterexample_push_20261109/FACILITATED_ROUTE.md) reads c ≈ 1, and their [symmetry audit](contrib/d2_priority_audit_20261109/UNIFORM_Y_SOURCE.md) allows a small uniform Y source.
+
+## Elsewhere at d = 2
+
+Away from this family no chain with c > 1 was found in about 103,000 sampled chains, targeted searches, or the literature (REPORT §9.110 to §9.150, refereed only where noted). A recalibrated screen of the uniform sample bounds any open c > 1 region at about 0.1 percent of bond space.
+
+- c ≤ 1 is derived at the physics standard at generic points of every symmetric class: U(1), free fermion, XYZ, cyclic, parity (outside the corner above), staggered charge, and the singular strata. On the time-reversal strata T and K_I it holds given a one-species assumption, and the sheet K_II is open. Isolated multicritical points on the strata have not been inventoried.
+- The XZ point, the only bond with a second decoupled gapless species, gives no c > 1. Its neighbourhood, which reads c ≈ 1.3 on open chains to L = 256, is a gapped Néel bulk seen through a slowly relaxing cat, confirmed at L = 512.
+- Close to the ferromagnetic Heisenberg point every conformal bond has c ≤ 1, given standard semiclassics (refereed, and checked on 48 lattice bonds).
+- Where a symmetry makes two soliton valleys degenerate, the two-valley gas does not mix, so c = 1.
+
+Open here: generic bonds with no symmetry, and attractive liquids whose U(1)-breaking is as large as the exchange (REPORT §9.127). This region includes single-species c > 1 theories such as Z₅ parafermions and three-state Potts order next to a floating liquid (c = 9/5). A structured search for exact maps into the nearest-neighbour class found no c > 1 model (REPORT §9.134). Searches for a second gapless sector at strong U(1)-breaking, through a staggered Ising transition inside an incommensurate liquid or accidental two-valley soliton onsets, found neither. The c ≈ 2 wedge they turned up instead belongs to the candidate family above.
+
+## Conditional constructions with c > d − 1
+
+These chains use gapped auxiliary states to produce logical bands with many Fermi points. The number established at each cell size and the infrared assumptions depend on the construction. At d = 8, the leading count grows at least linearly and the exact wall-position comparison holds at fixed couplings. A fixed-coupling lattice-to-CFT theorem remains open. [Eight-state results](contrib/small_d_campaign_20261207/README.md)
+
+1. d = 9 and 10, the [markerless chains](contrib/markerless_d9_d10/README.md). Nine material states with frozen cells give predicted c = n, and one uncoloured vacancy gives c = n + 1 at d = 10. Every head moves by one rule, so the legal sector and the cell pattern are exact invariants, which removes finite-K leakage. The band data are certified with C84's pipeline at n = 9, 10, 11, 12, 14, 16 and 20 (predicted c up to 21 at d = 10), not for all n. An AI referee confirmed the frozen chain and re-checked the corrected mobile bond.
+   - A modified d = 9 bond, with a biased clock and an L1 readout, has [2n simple, pair-sum-separated roots for every n](contrib/markerless_all_n_20261118/README.md), plus [local interaction bounds independent of volume and exact ground-sector selection](contrib/markerless_uniform_matching_20261118/README.md) on compatible rings at nonzero port coupling.
+   - For the d = 10 mobile chain, [finite certificates](contrib/markerless_mobile_control_20261118/README.md) compare the intended sector with competitors at N = 20, V = 2, J/t = 1/25, and one uniform susceptibility channel at half occupancy is [proved](contrib/markerless_thermodynamic_selector_20261118/README.md). Thermodynamic mobile selection, the dressed-band J/t budget and the severe coefficient hierarchy remain open.
+2. d = 11 (frozen, c = 11) and d = 13 (mobile, c = 14), in [contrib/small_d_note/](contrib/small_d_note/note.pdf). Certified finite members with AI referee checks, and a red-team review of d = 13. The [independent audit](contrib/counterexample_push_20261109/README.md) leaves the d = 13 model-specific hypotheses open. A [d = 12 mobile proposal](contrib/mobile_below_13/README.md) has additional heuristic dynamical steps.
+3. d₀ = 4464, with predicted c = n + 1 for every n (C39, C42, C44, C45). The finite inputs are proved and refereed. The conclusion is conditional on the stated Wilsonian input.
+4. Growing d with c/d → ∞. A sparse species-graph family has predicted c = (p+1)(p²+p+1) + 1 at d = O(p² log p) ([argument](contrib/research_continuation/PROPOSED_COUNTEREXAMPLE.md), [infrared audit](contrib/research_continuation/IR_AUDIT.md)).
+5. Numerics agree. The logical vacancy model gives c = 2.0, 2.9 ± 0.1 and 3.98 ± 0.05 at n = 1, 2, 3, and the projected d₀ = 4464 chain gives c = 3.00 ± 0.02 at n = 2.
+
+## A replacement bound
+
+The proposed replacement is A = Σ_a c_a v_a ≤ π M log₂ d, with M the gauge-optimized bond half-spread. It is proved for quasi-free chains (A ≤ 2M, sharp), for free-fermion and classical chains, and for WZW sectors coupled to on-site symmetries. Every solvable family satisfies it, and an adversarial search found no violation. The general case reduces to C(d) = sup_L L(E_{2L} − 2E_L)/M < ∞.
+
+- d = 2, U(1) class (XXZ plus DM along z plus field). C(2) is finite on every bond, every row proved and refereed by AI agents (REPORT §9.94 to §9.109, §9.207). The ferromagnetic strip is closed by a uniform counting bound on the Bethe roots, and the easy-axis side has C = 10781. On −1 < J_z/J ≤ −1/√2 the constant is explicit, L(E_{2L} − 2E_L)/M ≤ 2π sin η + π²/4 ≤ 6.91 with J_z/J = −cos η, which also lowers the middle range to about 10²⁰ (REPORT §9.210, checked by the coordinator, not yet refereed).
+- General d, three theorems (REPORT §9.207). For every chain, (L e₀ − E_L)/M → 0 uniformly in the bond at fixed d, a qualitative result with no content at reachable sizes that does not bound A. Two-species exchange chains with any internal register obey A ≤ 2M at zero interaction. Critical ferromagnetic Potts chains at Q = 3, 4 obey a crossover-free bound inherited from XXZ, which covers the neutral c = 4/5 sector.
+- Cell constructions. For gapped cells coupled at second order through one bond per interface, with quadratic effective dynamics, the sum of Fermi speeds is at most C d⁴ times the largest bond norm, uniformly in the cell length and the number of modes. The budget extends to all orders for g/Δ ≤ 1/(1728√10 d) as long as the effective dynamics stays quadratic. With interactions the sum of renormalized velocities is not controlled (REPORT §9.210, §9.211, not yet refereed). The Fermi velocities of the d = 9 chain lie within a factor 76 of each other at n = 9, not on the 10^−2.74 ladder quoted earlier (REPORT §9.211).
+
+A general finite C(d) is still open.
+
+## Small d other than 2
+
+At d = 3 to 7, nothing above d − 1 in symmetric families. A Casimir-type bound Σ c v ≤ 2π‖h‖ is false (SU(N) chains with rank-2 symmetric representations, from N = 7).
+
+## Where help is most useful
+
+1. An independent reproduction of the d = 2 candidate. Either Hamiltonian above, any DMRG code, L = 128 and 256 at bond dimension 768 or more.
+2. The missing qubit measurements in the [prioritized list](contrib/qubit_ir_cft_team_20261123/TODO.md), above all the two bulk velocities, the compactification, and the quartet's charge and locking amplitude. The pair momentum is now measured (REPORT §9.216).
+3. Find a growing number of seven-state crossings beyond the regimes covered by the two-mode large-mass theorem. Compare the physical coefficient spreads, perturbation windows and finite-conversion spectra for competing schedules.
+4. Constructive RG and microscopic matching for the cell constructions: resolve the modified d=9 sixth-order correction, and control the original d=10 local susceptibility and higher connected remainder. The [campaign overview](contrib/unbounded_c_campaign_20261128/README.md) and [audited results](contrib/unbounded_c_campaign_20261128/FIRST_RESULTS.md) distinguish the hypotheses and remaining numerical tasks.
+5. A general proof of the replacement bound (a finite C(d) at any d ≥ 2 beyond the classes above), or a reasonable constant on −1/√2 ≤ J_z/J ≤ 0 at d = 2.
+
+All of this was produced with AI assistance (Claude Opus 5.5 and Claude Fable 5 coordinating, with gpt-6-astra runs).

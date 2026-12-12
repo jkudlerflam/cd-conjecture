@@ -1,0 +1,48 @@
+random L= 2 n=40: max sup_B Q = 2.116301 at (Delta,a0)=(-0.0852, 2.9268); claimed bound at that point 10.421  [3.1s]
+random L= 3 n=40: max sup_B Q = 1.427199 at (Delta,a0)=(-0.119, 4.4508); claimed bound at that point 10.342  [2.4s]
+random L= 4 n=40: max sup_B Q = 1.718869 at (Delta,a0)=(0.0, 6.2191); claimed bound at that point 10.388  [2.8s]
+random L= 5 n=40: max sup_B Q = 1.547558 at (Delta,a0)=(-0.0359, 1.2687); claimed bound at that point 10.375  [3.8s]
+random L= 6 n=40: max sup_B Q = 1.533792 at (Delta,a0)=(-0.0882, 3.0563); claimed bound at that point 10.342  [6.8s]
+random L= 7 n=40: max sup_B Q = 1.560831 at (Delta,a0)=(-0.0112, 3.5078); claimed bound at that point 10.373  [9.0s]
+random L= 8 n=40: max sup_B Q = 1.527303 at (Delta,a0)=(-0.0481, 0.1906); claimed bound at that point 10.362  [22.7s]
+random: overall max 2.116301 vs uniform bound 10.542620
+adversarial L=2: sup Q = 2.343146 at c=-Delta=0.00000, alpha0/pi=1.00000, B*=-0.41421; claimed bound 10.453  [0.1s]
+adversarial L=3: sup Q = 1.607695 at c=-Delta=0.00000, alpha0/pi=1.33333, B*=-0.26795; claimed bound 10.404  [0.2s]
+adversarial L=4: sup Q = 1.722410 at c=-Delta=0.00000, alpha0/pi=1.50000, B*=-0.19891; claimed bound 10.388  [0.5s]
+adversarial L=5: sup Q = 1.583844 at c=-Delta=0.00000, alpha0/pi=0.00000, B*=-0.30902; claimed bound 10.380  [4.4s]
+adversarial L=6: sup Q = 1.635560 at c=-Delta=0.00000, alpha0/pi=0.33333, B*=-0.13165; claimed bound 10.376  [114.3s]
+Traceback (most recent call last):
+  File "/Users/jkudlerflam/IAS Dropbox/Jonah Kudler-Flam/Claude/Projects/Modular c-Theorem/notes/cd_conjecture/codex/work_Cd63b/referee/q_scan.py", line 86, in <module>
+    q, (c, a0) = adversarial(L, rng)
+                 ^^^^^^^^^^^^^^^^^^^
+  File "/Users/jkudlerflam/IAS Dropbox/Jonah Kudler-Flam/Claude/Projects/Modular c-Theorem/notes/cd_conjecture/codex/work_Cd63b/referee/q_scan.py", line 71, in adversarial
+    r = minimize(negQ, np.array(g), method='Nelder-Mead',
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/scipy/optimize/_minimize.py", line 772, in minimize
+    res = _minimize_neldermead(fun, x0, args, callback, bounds=bounds,
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/scipy/optimize/_optimize.py", line 913, in _minimize_neldermead
+    fxcc = func(xcc)
+           ^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/scipy/optimize/_optimize.py", line 560, in function_wrapper
+    fx = function(np.copy(x), *(wrapper_args + args))
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/jkudlerflam/IAS Dropbox/Jonah Kudler-Flam/Claude/Projects/Modular c-Theorem/notes/cd_conjecture/codex/work_Cd63b/referee/q_scan.py", line 62, in negQ
+    G2 = sector_energies(2 * L, Jp, D, Jz)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/jkudlerflam/IAS Dropbox/Jonah Kudler-Flam/Claude/Projects/Modular c-Theorem/notes/cd_conjecture/codex/work_Cd63b/referee/ed_core.py", line 120, in sector_energies
+    G[m] = lowest(sector_H(N, m, t, Jz))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/jkudlerflam/IAS Dropbox/Jonah Kudler-Flam/Claude/Projects/Modular c-Theorem/notes/cd_conjecture/codex/work_Cd63b/referee/ed_core.py", line 111, in lowest
+    e = spla.eigsh(Hs, k=2, which='SA', v0=v0, tol=1e-12, maxiter=20000)[0]
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/scipy/sparse/linalg/_eigen/arpack/arpack.py", line 1658, in eigsh
+    ret = eigs(A, k, M=M, sigma=sigma, which=which, v0=v0,
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/scipy/sparse/linalg/_eigen/arpack/arpack.py", line 1429, in eigs
+    params.iterate()
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/scipy/sparse/linalg/_eigen/arpack/arpack.py", line 831, in iterate
+    self._raise_no_convergence()
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/scipy/sparse/linalg/_eigen/arpack/arpack.py", line 422, in _raise_no_convergence
+    raise ArpackNoConvergence(f"No convergence ({num_iter} iterations, "
+scipy.sparse.linalg._eigen.arpack.arpack.ArpackNoConvergence: ARPACK error -1: No convergence (20001 iterations, 1/2 eigenvectors converged)

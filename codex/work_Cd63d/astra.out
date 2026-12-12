@@ -1,0 +1,18 @@
+(T2). I obtained an exact reduction to weakly interacting lattice fermions in discrete imaginary time. The remaining assumption is a single multichannel infrared proposition P.
+
+The reduction sums out the clock and charged excitations, including the residual coupling to the code. With \(\lambda=g^4\), the resulting fermionic interaction is \(O(g^2)\) in an exponentially weighted space-time norm at fixed \(n\).
+
+There is also a problem with T1 as written. Even free fermions generally have a filling-dependent correction of order \(1/L\). Under P, the nine-state chain has \(c_{\rm eff}=n\) in its oscillator spectrum, with the vacuum Casimir coefficient recovered along a subsequence of compatible rings.
+
+The unconditional microscopic CFT theorem remains open.
+
+- [RESULT.md](./RESULT.md) gives the outcome and precise proposition P.
+- [PROOF.md](./PROOF.md) gives the complete argument and literature assessment.
+- [PROGRESS.md](./PROGRESS.md) records the investigation.
+- [check_rings.py](./check_rings.py) and [check_seams.py](./check_seams.py) both pass.
+
+The independent carrier calculation gives \(\delta_2\simeq0.00532417\) and \(\delta_4\simeq2.97708\times10^{-7}\) at the saved two-channel point.
+
+All work stayed inside this directory. I ran no network commands and marked the literature references for verification.
+
+[gpt_solve: backend=codex model=gpt-6.3-astra effort=max transcript=20261211T235919-52794]

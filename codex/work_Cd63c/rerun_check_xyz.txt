@@ -1,0 +1,15 @@
+L= 2, dim(2L)=     3, max random  3.324677435, max control  4.000000000
+L= 3, dim(2L)=     4, max random -0.006733058, max control  0.149167590
+L= 4, dim(2L)=    12, max random  2.324655488, max control  2.791252729
+L= 5, dim(2L)=    22, max random -0.000116059, max control  0.082925093
+L= 6, dim(2L)=    71, max random  2.180859448, max control  2.617924296
+L= 7, dim(2L)=   181, max random -0.000001854, max control  0.035927147
+L= 8, dim(2L)=   618, max random  2.130026943, max control  2.558247316
+L= 9, dim(2L)=  1957, max random -0.000000029, max control  0.014190168
+L=10, dim(2L)=  6966, max random  2.104543955, max control  2.530123582
+L=11, dim(2L)= 24367, max random -0.000000000, max control  0.005350332
+L=12, dim(2L)= 89010, max random  2.088780364, max control  2.514415640
+143 doublings, random maximum (np.float64(3.3246774348502193), (2, array([-0.21724177, -0.37892162,  0.41900389])))
+real 7.03
+user 5.23
+sys 0.64

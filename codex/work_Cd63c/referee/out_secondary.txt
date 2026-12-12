@@ -1,0 +1,6 @@
+S15: max rel |M_opt - M_formula| = 1.1738156764279735e-15
+S12 random: max Q = 2.34315 (bound 8.75059) at (Jx,Jy,D,bz)=[ 1.3425  1.3425  0.     -0.388 ]; D=0 max Q = 2.34315 (bound 2.46740)
+S12 optimizer (D free=False), L<=4: max Q = 2.34315 at [-0.2346 -0.2346 -1.3072  0.0465]
+S12 optimizer (D free=True), L<=4: max Q = 2.34315 at [0.5153 0.5153 0.     0.1809]
+S13 part 2 regime: max Q = 0.266331 (bound 12)
+S13 part 1 regime: max Q = 0.000863 (bound 4.5)

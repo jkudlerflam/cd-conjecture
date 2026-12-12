@@ -1,0 +1,4 @@
+52 formula or spectrum checks, max error 1.776e-14, 55 extension doublings
+real 2.10
+user 1.27
+sys 0.14

@@ -1,0 +1,26 @@
+A. spin-chain ED vs free fermions in the two JW parity sectors
+   one band, mu=1, M=3..14: max |E_ED - E_free| = 4.44e-15
+   two orbitals per cell (joint parity), M=3..7: max |E_ED - E_free| = 6.22e-15
+B. one band, a(M) = M (E_M - M e_f)/(2 pi v), claimed -1/12 on M=6l, -1/18 on 6l+1
+   M= 6000 +r: r=0: -0.083333 (pred -0.083333); r=1: -0.055548 (pred -0.055556); r=2: -0.055563 (pred -0.055556); r=3: -0.083333 (pred -0.083333); r=4: -0.055548 (pred -0.055556); r=5: -0.055563 (pred -0.055556)
+   M= 60000 +r: r=0: -0.083333 (pred -0.083333); r=1: -0.055555 (pred -0.055556); r=2: -0.055556 (pred -0.055556); r=3: -0.083333 (pred -0.083333); r=4: -0.055555 (pred -0.055556); r=5: -0.055556 (pred -0.055556)
+   irrational filling mu = 0.7071...:
+   M=20000..20039: a ranges over [-0.08333, -0.02588]; max |a - pred| = 1.83e-06
+C. replacement-bound quantity L (E_2L - 2 E_L) / (pi v); Casimir value c/4 = 0.25
+   mu=1.0000: L=30000..30011 -> 0.2500 0.1667 0.1667 0.2500 0.1667 0.1667 0.2500 0.1667 0.1667 0.2500 0.1667 0.1667   max = 0.25000
+   mu=0.7071: L=30000..30011 -> 0.2500 0.0831 0.2500 0.1469 0.2381 0.2500 0.0080 0.2500 0.2221 0.1629 0.2500 0.0671   max = 0.25000
+D. two decoupled bands, unequal velocities, one joint parity projection
+   max |X - pred(Lambda)| = 1.30e-04;  max |X - pred(separate parities)| = 4.47e-01
+E. free torus trace e^{beta M e_f} Z vs B(t, M chi) of (17), one band
+   mu=1.0000 M=3000 t=0.3: exact 3.005854  B 3.005851  rel 7.7e-07
+   mu=1.0000 M=3000 t=1.0: exact 2.803003  B 2.803003  rel 8.7e-08
+   mu=1.0000 M=3001 t=0.3: exact 3.005803  B 3.005801  rel 7.0e-07
+   mu=1.0000 M=3001 t=1.0: exact 2.590632  B 2.590770  rel 5.3e-05
+   mu=1.0000 M=3004 t=0.3: exact 3.005803  B 3.005801  rel 7.0e-07
+   mu=1.0000 M=3004 t=1.0: exact 2.590632  B 2.590770  rel 5.3e-05
+   mu=0.7071 M=3000 t=0.3: exact 2.851667  B 2.851666  rel 4.7e-07
+   mu=0.7071 M=3000 t=1.0: exact 2.921644  B 2.921581  rel 2.2e-05
+   mu=0.7071 M=3001 t=0.3: exact 2.851571  B 2.851570  rel 3.0e-07
+   mu=0.7071 M=3001 t=1.0: exact 2.689000  B 2.689122  rel 4.5e-05
+   mu=0.7071 M=3004 t=0.3: exact 2.851522  B 2.851521  rel 3.8e-07
+   mu=0.7071 M=3004 t=1.0: exact 2.568277  B 2.568309  rel 1.3e-05

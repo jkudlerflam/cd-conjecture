@@ -1,0 +1,29 @@
+I obtained a proof for the full zero-field XYZ chain. For every real coupling triple and every \(L\ge2\),
+
+\[
+\boxed{L(E_{2L}-2E_L)_+\le550\pi M.}
+\]
+
+The constant improves to \(500\pi\) for even rings or \(J_xJ_yJ_z\le0\). The proof includes frustrated signs and all critical lines.
+
+The main step is constructing an ordered elliptic counting equation and identifying its ground-state branch without assuming Bethe completeness. The odd-ring problem uses twice the imaginary period. I also obtained an explicit exponential estimate whenever one coupling magnitude is strictly largest.
+
+Three extensions have explicit constants.
+
+| Class | Bound on \(Q_L^+\) |
+|---|---:|
+| Quadratic plane with axial field and DM | \(\pi^2/4+2\pi\) |
+| Interacting chain with dominant transverse Ising exchange | \(12\) |
+| General qubit bond with dominant uniform field | \(9/2\) |
+
+The last two require the coupling inequalities in [RESULT.md](RESULT.md). Unrestricted interacting DM, field and general qubit bonds remain open.
+
+All four numerical scripts passed. Direct diagonalization checked 143 doublings through \(12\) against \(24\) sites. The counting formula matched 168 spin ground energies with maximum error below \(2\times10^{-13}M\).
+
+- [RESULT.md](RESULT.md) gives the results, hypotheses and reproduction commands.
+- [PROOF.md](PROOF.md) contains the complete derivation.
+- [PROGRESS.md](PROGRESS.md) records the working history and corrections.
+
+The proof has not had independent review. The constants establish finiteness and leave the sharp velocity conjecture unresolved. All work stayed in this directory, offline.
+
+[gpt_solve: backend=codex model=gpt-6.3-astra effort=max transcript=20261211T213710-86156]

@@ -1,0 +1,27 @@
+[proved] The full strip is closed with
+\[
+\boxed{\sup Q_L\le 2\sqrt2\,\pi+4(\sqrt2-1)
+=10.542620\ldots<11.}
+\]
+
+The bound holds for every \(L\ge2\), field, DM angle and sign of \(J_\perp\).
+
+The repair to Cd62 is to average the failed kernel inequality over the actual Bethe roots. Their counting equations constrain the exponential distances between rapidities strongly enough to control the excess. This gives the sector estimate
+\[
+L|F_{2L}(2n)-2F_L(n)|\le\sqrt2\,\pi J.
+\]
+Perron–Frobenius and analytic continuation identify the ground state without assuming Bethe completeness.
+
+A second proof through the counting method gives \(K<36\).
+
+[numerical] All four scripts passed. The checks include 126 spin-matrix ring pairs through \(12\) against \(24\) sites, and 312 Bethe sector doublings through \(512\) against \(1024\) sites. Above 18 sites the spin checks use fields near or above saturation.
+
+The optimal constant remains undetermined.
+
+- [RESULT.md](RESULT.md) contains the results and reproduction commands.
+- [PROOF.md](PROOF.md) contains both complete proofs.
+- [PROGRESS.md](PROGRESS.md) records the derivations and checks.
+
+All work stayed in the supplied directory, offline.
+
+[gpt_solve: backend=codex model=gpt-6.3-astra effort=max transcript=20261211T213708-85877]

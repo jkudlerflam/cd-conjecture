@@ -1,0 +1,15 @@
+Neither (P) nor (D). The finiteness of \(C(d)\) remains open.
+
+I proved three partial results.
+
+1. The C201 join has a genuine obstruction. At fixed finite \(d\), exact reconstruction of the interior marginal can force a connecting energy of order \(L^{-1/2}\), even allowing quantum correlations between the input arcs. The same examples have unrestricted doubling defect \(O(L^{-3})\).
+2. The uniform C201 bound improves from \(O(M/\sqrt N)\) to \(O_d(M/N)\), where \(N\) counts the available tower scales. I also proved a matching obstruction for the full-window comparison method.
+3. Already at \(d=2\), ordinary Petz recovery can cost order \(1/L\) per bond at every memory length on a pure ground state. For this example the optimized channel costs zero.
+
+The remaining opening is a join that changes long-range correlations inside the reconstructed interval while controlling its total energy.
+
+[RESULT.md](RESULT.md) · [PROOF.md](PROOF.md) · [PROGRESS.md](PROGRESS.md) · [check_cd63a.py](check_cd63a.py)
+
+All numerical checks passed, including 21 exact-diagonalization pairs and 94 Petz tests. The large auxiliary construction is analytic and has not been independently refereed. I kept all work local and offline.
+
+[gpt_solve: backend=codex model=gpt-6.3-astra effort=max transcript=20261211T213706-85786]

@@ -1,0 +1,2 @@
+min relative off-diagonal C_ij over n=2..8, four q values: 1.9985205118755565e-28
+max relative error of the closed current formula: 3.4694484677244237e-15

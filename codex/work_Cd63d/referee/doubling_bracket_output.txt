@@ -1,0 +1,3 @@
+bracket over generic y: min -1.0000 max 0.00e+00
+bracket on the diagonal y=(x,x) (reflection-symmetric one band): min -0.2500
+so L(E_2L - 2E_L)/(pi v) lies in [-0.7500, 0.25] for two branches

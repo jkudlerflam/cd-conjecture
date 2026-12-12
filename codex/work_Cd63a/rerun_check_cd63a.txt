@@ -1,0 +1,17 @@
+alternating pair  compression residual 2.36e-16  helper residual 8.33e-17  Petz cost 0.500000000000
+spinor N=4  zero energy -9.3e-16  one-pin gap 0.1453623  least two-pin energy 0.1706855
+spinor N=6  zero energy 5.93e-16  one-pin gap 0.0788822  least two-pin energy 0.0736250
+directed row residual 3.03e-16  kernel dimension 1
+geometry L=256  joins 349504  cases [4960, 343671, 873]
+d=2 swap    L=2..6 L(E2L-2EL)  4.0000000 -7.8166538 2.7912527 -7.7937838 2.6179243
+d=2 complex L=2..6 L(E2L-2EL)  1.2515734 0.0720446 0.2988851 0.0556001 0.0708160
+d=2 XX      L=2..6 L(E2L-2EL)  2.3431458 -6.0000000 1.7224096 -6.1803399 1.6355603
+d=3 swap    L=2..4 L(E2L-2EL)  4.0000000 4.1833462 -5.6253818
+d=3 complex L=2..4 L(E2L-2EL)  0.8622620 0.2377259 0.2027145
+ED pairs 21  Petz tests 94  maximum identity residual 4.4e-14  largest sum of absolute energy errors 1.0000000
+pure complementary memory residual 2.3e-15
+qubit selected cost 0.066666666667  small short-sector minimum 0.00001620
+all checks passed
+real 2.14
+user 1.20
+sys 0.14

@@ -1,0 +1,2 @@
+adversarial L=7: sup Q = 1.577421 at c=-Delta=0.00000, alpha0/pi=2.00000, B*=-0.33237; claimed bound 10.374  [14.5s]
+adversarial L=8: sup Q = 1.606735 at c=-Delta=0.00000, alpha0/pi=1.00000, B*=-0.09849; claimed bound 10.372  [61.5s]

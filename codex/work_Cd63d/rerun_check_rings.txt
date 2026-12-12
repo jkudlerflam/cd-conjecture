@@ -1,0 +1,11 @@
+n=2 carrier, delta2, delta4, minimum absolute eigenvalue slope
+0.0053241660292611 2.9770754782543e-7 7.9790071682672e-7
+one band, M, scaled energy / v, prediction / v, relative trace error 1200 -0.08333339995558027 -0.08333333333333333 1.454355279539854e-06
+one band, M, scaled energy / v, prediction / v, relative trace error 1201 -0.05551830221670296 -0.05555555555555872 1.3126332590873702e-06
+two bands, M, scaled energy, prediction, relative trace error 128 0.037512063348862854 0.037086784597389344 0.0003163616891437293
+two bands, M, scaled energy, prediction, relative trace error 257 -0.08372018313481458 -0.08394880031062207 3.720065025114572e-05
+two bands, M, scaled energy, prediction, relative trace error 512 -0.0013732157951200487 -0.0013656136398860763 3.18993329913031e-05
+two bands, M, scaled energy, prediction, relative trace error 1025 -0.03738909327853018 -0.03743278041708453 6.885531782852006e-06
+real 0.72
+user 0.51
+sys 0.05

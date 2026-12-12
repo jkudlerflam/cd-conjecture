@@ -1,0 +1,19 @@
+L= 2  largest Q=2.3431457505  2L minority counts=[0, 1, 2]
+L= 3  largest Q=1.3561988569  2L minority counts=[0, 1, 2, 3]
+L= 4  largest Q=1.7224095599  2L minority counts=[0, 1, 2, 3, 4]
+L= 5  largest Q=1.2713298623  2L minority counts=[0, 1, 2, 3, 4, 5]
+L= 6  largest Q=1.6355603381  2L minority counts=[0, 3, 4, 6]
+L= 7  largest Q=1.2714985077  2L minority counts=[0, 1, 3, 4, 6, 7]
+L= 8  largest Q=1.6067354244  2L minority counts=[0, 1, 3, 5, 7, 8]
+L= 9  largest Q=1.4741573232  2L minority counts=[0, 1, 3, 6, 7, 8, 9]
+L=10  largest Q=0.4898668364  2L minority counts=[0, 1, 2, 3]
+L=11  largest Q=0.4468861112  2L minority counts=[0, 2, 3]
+L=12  largest Q=0.3910296930  2L minority counts=[0, 2, 3]
+126 pairs (104 interior bonds), 1005 nontrivial matrices
+largest dimension=48620, max residual / J=8.97e-12
+max Q=2.343145750508 at (L, sample, bond, m1, m2)=(2, 1, (-0.8538210985591571, -0.0, -0.0, -0.0), 1, 2)
+max interior Q=2.215433944835 at (2, 11, (0.547068455298943, -0.05996494219812173, -0.030993622083445964, -0.17884657282918262), 1, 2)
+uniform bound=10.542620125809
+real 26.24
+user 23.11
+sys 0.84
