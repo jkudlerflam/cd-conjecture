@@ -40,11 +40,18 @@ for m, s0 in (('p153c', 1530), ('sym40', 4000)):
     JOBS['%s_L256_seeds' % m] = (
         [run(m, 256, P, 'prod:%d' % NPROD[(m, 256, P)], 'to768', s0 + 40 + P, measure=False) for P in (0, 1)],
         dict(cpus=16, mem='28G', time='3-00:00:00', qos='medium'))
-# L = 512: the repository's ground branch (p153c even, sym40_n316 odd at L = 512)
-JOBS['p153c_L512_P0'] = ([run('p153c', 512, 0, 'rand:1650:16', 'to1536', 1650)],
-                         dict(cpus=16, mem='190G', time='3-00:00:00', qos='medium'))
-JOBS['sym40_L512_P1'] = ([run('sym40', 512, 1, 'rand:4151:16', 'to1536', 4151)],
-                         dict(cpus=16, mem='190G', time='3-00:00:00', qos='medium'))
+# L = 512: the repository's ground branch (p153c even, sym40_n316 odd at L = 512).
+# Ladder revised 2026-12-14 (README "L = 512 plan"): stages 32..512 as run; then one sweep at chi = 768, two at
+# 1024 (phase 1, job file <name>), and one at 1536 (phase 2, job file <name>_x1536, the same plan extended).
+# A sweep costs ~17 h at chi = 768, ~26 h at 1024 and ~55 h at 1536 here.
+L512_HEAD = BASE[:6]
+L512_P1 = L512_HEAD + [[768, 1, 1, 1e-9, 0.0], [1024, 2, 2, 1e-9, 0.0]]
+L512_P2 = L512_P1 + [[1536, 1, 1, 1e-9, 0.0]]
+for name, m, P, seed in (('p153c_L512_P0', 'p153c', 0, 1650), ('sym40_L512_P1', 'sym40', 1, 4151)):
+    for suffix, lad, mem in (('', L512_P1, '100G'), ('_x1536', L512_P2, '230G')):
+        r = run(m, 512, P, 'rand:%d:16' % seed, 'to1536', seed)
+        r['ladder'] = lad
+        JOBS[name + suffix] = ([r], dict(cpus=16, mem=mem, time='3-00:00:00', qos='medium'))
 # four-term chain
 JOBS['four_L128'] = ([run('four', 128, P, 'rand:%d:16' % (7000 + 10 * k + P), 'to1024', 7000 + 10 * k + P)
                       for P in (0, 1) for k in (0, 1)],

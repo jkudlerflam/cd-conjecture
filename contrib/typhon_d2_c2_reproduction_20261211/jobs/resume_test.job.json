@@ -1,6 +1,10 @@
 {
  "files": ["contrib/typhon_d2_c2_reproduction_20261211/z2mps.py", "contrib/typhon_d2_c2_reproduction_20261211/run.py", "contrib/typhon_d2_c2_reproduction_20261211/resume_test.py"],
- "command": ["python", "contrib/typhon_d2_c2_reproduction_20261211/resume_test.py", "../results"],
- "seed": {"rt": 77},
- "resources": {"cpus-per-task": 4, "mem": "4G", "time": "01:00:00", "qos": "short"}
+ "command": ["python", "contrib/typhon_d2_c2_reproduction_20261211/resume_test.py", "../results",
+             "/home/pace/cd-conjecture/runs/d2c2-indep-resume-test-20261211a/src/contrib/typhon_d2_c2_reproduction_20261211",
+             "/home/pace/cd-conjecture/ckpt/d2c2_20261211/p153c_L128_P0_rand1540",
+             "/home/pace/cd-conjecture/ckpt/d2c2_20261211/sym40_L512_P1_rand4151",
+             "/home/pace/cd-conjecture/ckpt/d2c2_20261211/p153c_L512_P0_rand1650"],
+ "seed": {"rt": 77, "kill_times": 2026},
+ "resources": {"cpus-per-task": 4, "mem": "4G", "time": "00:30:00", "qos": "short"}
 }

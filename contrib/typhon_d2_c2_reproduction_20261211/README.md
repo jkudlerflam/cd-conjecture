@@ -36,8 +36,10 @@ the MPO).
 
 - `z2mps.py` solver library; `run.py` driver (plans, χ ladder, stop rule, checkpoints, measurements);
   `smoke.py` smoke test; `analyze.py` read-out; `make_plans.py` writes `plans/*.json` and `jobs/*.job.json`.
-- Checkpoints (MPS after every sweep, several GB at L = 256) live on IAS under
-  `~/cd-conjecture/ckpt/d2c2_20261211/<tag>/`, so a resubmitted job resumes.
+- Checkpoints (several GB at L = 256; 4.6 GB at L = 512, χ = 768; ≈ 8.6 GB at χ = 1024 and 19 GB at χ = 1536)
+  live on IAS under `~/cd-conjecture/ckpt/d2c2_20261211/<tag>/`, so a resubmitted job resumes. Since 2026-12-14
+  they are also written inside a sweep; see "Mid-sweep checkpoints" below.
+- `resume_test.py` interrupt-and-resume test; `jobs/membench.job.json` memory comparison of the old and new code.
 
 ## Protocol
 
@@ -47,7 +49,8 @@ the MPO).
   right-block Hamiltonians, solved in their eigenbases). Basis-selection noise 1e-4, 1e-5, 1e-6 at χ = 32, 64, 128
   (the state itself is projected from the noiseless θ), none from χ = 256 on.
 - **χ ladder.** 32, 64, 128 (2 sweeps each), then 256, 384, 512, 768 (2 to 4 sweeps), then 1024 (2 to 4 at L = 128,
-  2 to 3 at L ≥ 256) and 1536 (2 to 3) at L = 256 and 512. A stage ends after its minimum sweeps once
+  2 to 3 at L ≥ 256) and 1536 (2 to 3) at L = 256 and 512. The L = 512 ladder above χ = 512 was shortened on
+  2026-12-14 (one sweep at 768, two at 1024, one at 1536; see "L = 512 plan"). A stage ends after its minimum sweeps once
   |ΔE| < max(1e-9, 1e-11 L) and |ΔS̄₆| < 2e-4 between consecutive sweeps, or at its maximum. A sweep is right then left.
 - **After every stage.** The state is brought to exact Schmidt form (QR, then SVD with no truncation) and the full
   profile S(l) (natural log), S̄_W for W = 1, 6, 12 (C190 convention: mean over |l − L/2| ≤ W) and over the
@@ -94,6 +97,90 @@ the MPO).
   norm 1 − 7e-15 and energy −2570.2569690989, equal to the last recorded sweep energy.
 - **Live resume.** All 15 production jobs were cancelled after 35–40 min and resubmitted (run names ending -r2)
   with resized requests; every one logged "resuming at stage 3 sweep 0/1" from its checkpoint.
+
+## Mid-sweep checkpoints and resume (2026-12-14)
+
+Claude Opus 5.5 subagent. Until 2026-12-14 checkpoints were written only after each full sweep. At L = 512 one sweep
+takes 17 h at χ = 768 and is projected at about 26 h at χ = 1024 and 55 h at χ = 1536, so a time limit could cost a
+day or more (the sym40 L = 512 run lost 20 h this way). `run.py` and `z2mps.py` now checkpoint inside a sweep.
+The numerics are unchanged: a run that is interrupted and resumed gives the same numbers as one that is not.
+
+- **What is saved.** `mps.npz` (one file, written to a temporary name and moved into place with `os.replace`) holds
+  the tensors and, in its `extra` field, a JSON block with format 2, the full record (history, stages, position),
+  the generator state of the noise RNG, and, inside a sweep, the sweep progress. Progress means the direction, the
+  next bond, the running maximum truncation and residual, the matvec count, the last energy, the entropies of the
+  bonds already passed in the left half-sweep, and the elapsed sweep time. `record.json` and `results/<tag>.json`
+  are mirrors written after each sweep. `mid.json` is a small progress note. `lock.json` names the job holding the tag.
+- **What is rebuilt.** Environments are not saved, because at χ = 1536 they would take about 38 GB. On resume they
+  are recomputed from the saved tensors with the same `update_left` / `update_right` calls the sweep made. This costs
+  about one bond update per site, under 1 % of a sweep.
+- **When.** A checkpoint is written:
+  - after every sweep;
+  - before each stage measurement (`pending_stage_end`), so a stage's last sweep is not lost if the measurement
+    is interrupted;
+  - after each stage measurement;
+  - inside a sweep after a bond once `--ckpt-interval` seconds have passed (default 3600). The interval is raised
+    to at least 30 times the last write time, so writing uses under 3.5 % of the run.
+- **Time limit.** Under Slurm the job reads its end time once (`squeue -o %e`). At the first bond after
+  end − `--stop-margin` (default 30 min, at most 10 % of the time left) it writes a checkpoint and exits with
+  status 75. Slurm therefore records FAILED with exit code 75:0. That means "checkpointed, resubmit", not a crash.
+  `typhon.py` passes no `--signal`, and Slurm's KillWait is 30 s, too short to write a 19 GB file. So the run stops
+  itself before the limit rather than relying on SIGTERM.
+- **Memory.** A sweep now frees the environments it has passed (right environments during the right half-sweep,
+  left ones during the left half), keeping one per bond instead of two. The numbers are unchanged; see the memory
+  comparison below.
+- **Compatibility.** Format-1 checkpoints from the 2026-12-11 code (mps.npz without `extra` plus record.json; the
+  L = 256 `-r3` runs) load and resume at the start of sweep `pos`, with a freshly seeded RNG, as before.
+- **Plan changes on resume.** A plan may change only ahead of the run's position. Finished stages must be
+  identical, and a begun stage keeps its χ, tolerance and noise; otherwise the run is refused. Its sweep limits and
+  later stages may change. A stage that has already done as many sweeps as the new maximum ends at once (it is
+  measured, not swept again). A finished run whose plan gains stages continues. Changes are logged in
+  `rec['plan_history']`.
+- **No duplicates.** If `lock.json` names a Slurm job that is still pending or running, or a live process on the
+  same host, a second job on the same tag refuses to start.
+
+### Typhon test (2026-12-14)
+
+**Interrupt and resume, mid-sweep.** `resume_test.py`, run d2c2-indep-resume-test-20261214d, Slurm 18058040: 4 CPUs,
+4 GB, COMPLETED 0:0 in 18 min, **PASS**. Same model, chain length, sector and ladder as the 2026-12-11 test (p153c,
+L = 40, odd, χ = 16 with noise, then 32, 48, 64). Run A is the uninterrupted reference. Every comparison below matched
+A's final energy, full-contraction energy, entropy profile, density, variance and G₁, and its whole sweep and stage
+history, with difference **exactly 0.0**. The tolerance was 1e-10.
+
+| run | what happened before it finished |
+|---|---|
+| B | SIGKILLed right after a mid-sweep checkpoint: in the noisy χ = 16 stage at the right-moving bond 17, then in χ = 48 sweep 1 at the left-moving bond 11. Each rerun logged "resuming … mid-sweep: next bond 17 (right)" and "… 11 (left)". |
+| F | 8 external SIGKILLs at random times 2–5 s after each start, with checkpoints as often as the write-time rule allows, so some kills landed during writes. It resumed mid-sweep 3 times and at sweep boundaries otherwise. |
+| C | Stopped twice by the deadline (`--stop-after`): it wrote a checkpoint inside a sweep, exited 75, and was rerun. |
+| E | A finished one-stage plan, then extended to the full plan. |
+| D | The 2026-12-11 code was SIGKILLed at its stage 2 sweep 1 format-1 checkpoint. The new code resumed it ("format 1"). |
+| L | The 2026-12-11 code, run uninterrupted. It equals A, so the numerics are unchanged. |
+| G | Killed after χ = 48 sweep 0, then resumed with that stage cut to one sweep. The stage ended without a new sweep, and the result equals an uninterrupted run of the cut plan. |
+
+Further checks:
+- A plan that changes a finished stage was refused (H).
+- A second process on a live tag was refused, and a stale lock was taken over (I).
+
+**Bug found by the earlier attempts (18057828, 18057983).** Mid-sweep resumes first differed from A by up to
+1.4e-9 in S and 1e-12 in E. The left-canonical tensors made in the right half-sweep are row blocks of
+column-major SVD factors. `np.savez` stored them row-major, so after a reload BLAS ran in a different memory order
+and rounded differently. `MPS.save` now stores such blocks column-major, which makes the resume exact. In 18057983 two test plans shared a file
+name, which caused a spurious G failure. The test was fixed; the solver was not involved.
+
+**Production checkpoints, read-only, all format 1.**
+
+| checkpoint | size | position | result |
+|---|---|---|---|
+| p153c_L128_P0_rand1540 | 1.7 GB | done | Full load: 508 blocks; norm 1 − 5e-14; energy −1290.113415929836, 6.8e-13 from the recorded E_check. |
+| sym40_L512_P1_rand4151 | 2.1 GB | stage 6 sweep 0 | Full load in run 18057828: norm 1 − 1.8e-13; energy 4.5e-12 from E_check. |
+| p153c_L512_P0_rand1650 | 4.6 GB | stage 6 sweep 1 | Every one of the 2044 blocks was read and checked against the bond dimensions: no bad blocks. |
+
+MaxRSS 4.19 GB is at the 4 GB request. Most of this is probably page cache from reading the 4.6 GB file; the job did not run out of memory.
+
+**Memory comparison.** `jobs/membench.job.json`, run d2c2-indep-membench-20261214a, Slurm 18057829, COMPLETED 0:0.
+It ran the old and new code side by side on 2 threads each (p153c L = 64, up to χ = 256). The final energy and
+entropy profile were identical (differences 0.0), as was the wall time (1086 s each). MaxRSS was 649 MB for the old
+code and 549 MB for the new.
 
 ## Runs
 
@@ -295,4 +382,90 @@ These are envelope fits of block maxima over r ∈ [8, L/2], from i₀ = L/4 and
   - A single χ = 1536 sweep at L = 512 would then nearly fill a 3-day allocation, and the ladder to χ = 1536 would take roughly 10 to 15 days of 16-CPU wall time.
   - Unless checkpointing within a sweep, or a shorter ladder (for example χ = 768 → 1536 directly), is adopted, L = 512 at χ = 1536 is at risk of never completing a sweep.
   - The repository's own L = 512 readings came from GPU/χ = 2048 runs (§9.199, §9.203). Matching them independently at L = 512 on CPU is the expensive part of this reproduction.
+  - (2026-12-14) Mid-sweep checkpointing is now in place, and the ladder has been shortened. See "L = 512 plan" below.
+
+## L = 512 plan (2026-12-14, not yet submitted)
+
+Claude Opus 5.5 subagent.
+
+### Measured sweep costs
+
+Wall time per sweep at L = 512 on 16 CPUs, from the checkpoint records:
+
+| χ | 256 | 384 | 512 | 768 |
+|---|---|---|---|---|
+| hours per sweep | 1.0–1.5 | 3.2–4.1 | 6.7–8.7 | 17.1 (p153c, sweep 0) |
+
+Projections from the L = 256 ratios:
+- χ = 1024: 1.47 to 1.52 times χ = 768, about 26 h (22–30 h) per sweep.
+- χ = 1536: 2.0 to 2.2 times χ = 1024, about 52–60 h per sweep.
+
+Stage measurements take minutes (variance 3 min at L = 256, χ = 1024).
+
+### Why fewer sweeps per stage
+
+At L = 512 the stop rule never fired, and every stage ran its four sweeps. Extra sweeps at fixed χ moved S̄₆ less than the next χ step did:
+- At χ = 512, sweeps 1 to 3 added +0.024, +0.010 and +0.007 to S̄₆ (p153c). For sym40 they added +0.028, +0.014 and +0.010.
+- The χ = 512 → 768 step added +0.09 in its first sweep.
+
+### Ladder
+
+Stages 32 to 512 are finished and unchanged. The rest of the ladder is:
+- **χ = 768: one sweep.** p153c has done it already, so on resume that stage ends at once and is measured, without another sweep. For sym40 it is a new 17–18 h sweep.
+- **χ = 1024: two sweeps.**
+- **χ = 1536: one sweep.**
+
+The work runs in two phases:
+- **Phase 1** (`jobs/<name>.job.json`, plan to χ = 1024, 100G): correlators are measured at χ = 1024.
+- **Phase 2** (`jobs/<name>_x1536.job.json`, the same plan plus χ = 1536, 230G): it continues the same checkpoint. Any unfinished phase-1 sweep is completed first.
+
+The plan change is recorded in `plan_history`. `make_plans.py` regenerates these files.
+
+### Wall time
+
+| job | phase 1 (3-day limit) | phase 2 (3-day limit) |
+|---|---|---|
+| p153c_L512_P0 | χ 768 stage end + 2 × χ 1024 ≈ 53 h | 1 × χ 1536 ≈ 55–62 h |
+| sym40_L512_P1 | 1 × χ 768 + 2 × χ 1024 ≈ 72 h | rest of phase 1, if any, + 1 × χ 1536 ≈ 57–66 h |
+
+If sym40's phase 1 overruns, its last χ = 1024 sweep is checkpointed at the deadline (exit 75), and phase 2 completes it. A third, short job is needed only if the sweeps run more than about 10 % slower than projected.
+
+### Memory
+
+Measured MaxRSS of the old code:
+- 40 GB (p153c) and 36 GB (sym40) at L = 512, χ = 768.
+- 55 GB at L = 256, χ = 1024.
+- 74.5 GB at L = 256, χ = 1536.
+
+The new code frees passed environments. On the membench job (L = 64, χ ≤ 256) the old code's MaxRSS was 649 MB and the new code's 549 MB. The final energy and entropy profile were identical (differences 0.0), and so was the wall time.
+
+Taking 0.7 of the old code's χ² scaling gives projected peaks of about 50 GB at χ = 1024 and about 112 GB at χ = 1536. Requests are about twice that:
+- 100G for phase 1.
+- 230G for phase 2.
+
+**Re-size phase 2 from measurement before submitting it:** mem ≈ 2 × 2.25 × MaxRSS(phase 1).
+
+Disk: a χ = 1536 checkpoint is about 19 GB, with a second copy while it is written. The quota is 1 TB, with 76 GB used.
+
+### What it delivers
+
+The plan gives S̄₆ at L = 512 for χ = 512, 768, 1024 and 1536 (the last after one sweep). From these it gives:
+- c_two(256 → 512) at matched χ = 768 and 1024;
+- an extrapolation of S̄₆ in χ, compared with the repository's χ = 2048 values (2.3195 for p153c, 2.2940 for sym40).
+
+The L = 512 χ = 1024 entropy will probably still lie 0.03–0.05 below χ = 2048. A matched-χ c_two at χ = 1024 is therefore a lower bound, not a converged value.
+
+### Submit commands
+
+Do not submit these while the same tag runs. The lock file refuses a duplicate, but do not rely on it.
+
+```
+python3 tools/typhon/typhon.py submit d2c2-indep-p153c-l512-p0-20261211-r4 contrib/typhon_d2_c2_reproduction_20261211/jobs/p153c_L512_P0.job.json
+python3 tools/typhon/typhon.py submit d2c2-indep-sym40-l512-p1-20261211-r4 contrib/typhon_d2_c2_reproduction_20261211/jobs/sym40_L512_P1.job.json
+# after phase 1 of a tag has ended (COMPLETED, or FAILED 75:0 at the deadline), re-size mem, then:
+python3 tools/typhon/typhon.py submit d2c2-indep-p153c-l512-p0-20261211-r5 contrib/typhon_d2_c2_reproduction_20261211/jobs/p153c_L512_P0_x1536.job.json
+python3 tools/typhon/typhon.py submit d2c2-indep-sym40-l512-p1-20261211-r5 contrib/typhon_d2_c2_reproduction_20261211/jobs/sym40_L512_P1_x1536.job.json
+```
+
+QoS `long` on partition `typhon` allows 7 days, which would let one job run each phase-2 ladder, or both phases, in a single allocation. The 3-day limit was kept as requested.
 - After the runs finish: fetch the newest run name of each job, rerun `python3 analyze.py runs/typhon/<run>/results ...`, and update this section.

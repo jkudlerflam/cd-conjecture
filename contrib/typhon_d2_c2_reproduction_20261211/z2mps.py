@@ -334,6 +334,9 @@ class MPS:
         d = {'L': self.L, 'P': self.P, 'D': np.array(self.D)}
         for i, a in enumerate(self.A):
             for (p, s), v in a.items():
+                if not (v.flags.c_contiguous or v.flags.f_contiguous) and v.ndim == 2 and v.strides[0] == v.itemsize:
+                    v = np.asfortranarray(v)     # column-major view (row block of an F-ordered SVD factor): keep the
+                                                 # memory order, so BLAS sees the same layout after a reload
                 d['A_%d_%d_%d' % (i, p, s)] = v
         if extra is not None:
             d['extra'] = np.array(extra)
@@ -577,19 +580,40 @@ def davidson(Aop, v0, prec, tol, mmax=28, keep=3, max_mv=500):
 # two-site DMRG
 # ----------------------------------------------------------------------------------------------------------
 class DMRG:
-    def __init__(self, mps, mpo, log=print):
+    def __init__(self, mps, mpo, log=print, next_bond=None):
+        """next_bond=None: mps is right-canonical with the centre on site 0 (start of a sweep).
+        next_bond=n: mid-sweep state, sites < n left-canonical, sites > n+1 right-canonical (see rebuild_mid)."""
         self.mps, self.mpo, self.log = mps, mpo, log
         L = mps.L
         self.Lenv = [None] * (L + 1)
         self.Renv = [None] * (L + 1)
         self.Lenv[0] = {mpo.start: {0: 'I'}}
         self.Renv[L] = {mpo.end: {mps.P: 'I'}}
-        self.rebuild_right()
+        if next_bond is None:
+            self.rebuild_right()
+        else:
+            self.rebuild_mid(next_bond)
 
     def rebuild_right(self):
         """Assumes mps is right-canonical with the centre on site 0."""
         m = self.mps
+        for i in range(1, m.L + 1):
+            self.Lenv[i] = None          # stale left environments are not kept (memory)
         for i in range(m.L - 1, 0, -1):
+            self.Renv[i] = update_right(self.Renv[i + 1], m.A[i], self.mpo, m.D[i])
+
+    def rebuild_mid(self, n):
+        """Environments for optimizing bond n (sites n, n+1) in the middle of a sweep, in either direction:
+        sites 0..n-1 left-canonical, sites n+2..L-1 right-canonical.  Builds Lenv[1..n] and Renv[n+2..L-1] with
+        the same update_left / update_right calls, on the same tensors, as the uninterrupted sweep did."""
+        m = self.mps
+        for i in range(1, m.L + 1):
+            self.Lenv[i] = None
+        for i in range(0, m.L):
+            self.Renv[i] = None
+        for i in range(0, n):
+            self.Lenv[i + 1] = update_left(self.Lenv[i], m.A[i], self.mpo, m.D[i + 1])
+        for i in range(m.L - 1, n + 1, -1):
             self.Renv[i] = update_right(self.Renv[i + 1], m.A[i], self.mpo, m.D[i])
 
     # ---- theta helpers
@@ -836,25 +860,51 @@ class DMRG:
         self.last_S = {mid: svds[mid][1][:kept[mid]] for mid in svds}
         return max(0.0, 1.0 - normsq / tot) if tot > 0 else 0.0
 
-    def sweep(self, chi, tol, noise=0.0, rng=None):
+    def sweep(self, chi, tol, noise=0.0, rng=None, state=None, hook=None):
         """One right sweep and one left sweep.  Returns dict with energy, max truncation, residual, matvecs,
-        and the bond entropies from the left sweep (exact Schmidt values at the moment of each split)."""
+        and the bond entropies from the left sweep (exact Schmidt values at the moment of each split).
+
+        state: None for a fresh sweep, or the JSON-serialisable progress dict passed to `hook` (resume in the middle
+        of a sweep; the DMRG object must then have been built with next_bond=state['next']).
+        hook(state): called after every bond except the last, with the progress of this sweep:
+          dir ('right'/'left': direction of the next bond), next (next bond), tr, res, nmv, E, S, t (seconds so far).
+        Environments that are stale (to the right of the centre in a right sweep, to the left in a left sweep) are
+        freed as the sweep passes; the numbers are unchanged by this."""
         L = self.mps.L
-        t0 = time.time()
-        tr_max, res_max, nmv_tot = 0.0, 0.0, 0
-        for i in range(0, L - 1):
-            E, tr, res, nmv = self.optimize_bond(i, chi, tol, 'right', noise, rng)
-            tr_max, res_max, nmv_tot = max(tr_max, tr), max(res_max, res), nmv_tot + nmv
-        Sb = [0.0] * (L - 1)
-        for i in range(L - 2, -1, -1):
-            E, tr, res, nmv = self.optimize_bond(i, chi, tol, 'left', noise, rng)
-            tr_max, res_max, nmv_tot = max(tr_max, tr), max(res_max, res), nmv_tot + nmv
-            s2 = np.concatenate([x ** 2 for x in self.last_S.values()])
-            s2 = s2 / s2.sum()
-            s2 = s2[s2 > 1e-300]
-            Sb[i] = float(-np.sum(s2 * np.log(s2)))
-        return dict(E=float(E), trunc=tr_max, res=res_max, nmv=nmv_tot, t=time.time() - t0,
-                    Dmax=max(max(d) for d in self.mps.D), S=Sb)
+        if state is None:
+            st = dict(dir='right', next=0, tr=0.0, res=0.0, nmv=0, E=None, S=[0.0] * (L - 1), t=0.0)
+        else:
+            st = dict(state)
+            st['S'] = list(state['S'])
+        t0 = time.time() - st['t']
+        if L < 2:
+            raise ValueError('L >= 2 needed')
+        while True:
+            i, d = st['next'], st['dir']
+            E, tr, res, nmv = self.optimize_bond(i, chi, tol, d, noise, rng)
+            st['tr'], st['res'], st['nmv'], st['E'] = max(st['tr'], tr), max(st['res'], res), st['nmv'] + nmv, float(E)
+            if d == 'right':
+                if i + 2 < L:
+                    self.Renv[i + 2] = None
+                if i == L - 2:
+                    st['dir'], st['next'] = 'left', L - 2
+                else:
+                    st['next'] = i + 1
+            else:
+                s2 = np.concatenate([x ** 2 for x in self.last_S.values()])
+                s2 = s2 / s2.sum()
+                s2 = s2[s2 > 1e-300]
+                st['S'][i] = float(-np.sum(s2 * np.log(s2)))
+                if i > 0:
+                    self.Lenv[i] = None
+                if i == 0:
+                    break
+                st['next'] = i - 1
+            if hook is not None:
+                st['t'] = time.time() - t0
+                hook(st)
+        return dict(E=st['E'], trunc=st['tr'], res=st['res'], nmv=st['nmv'], t=time.time() - t0,
+                    Dmax=max(max(d) for d in self.mps.D), S=st['S'])
 
 
 # ----------------------------------------------------------------------------------------------------------

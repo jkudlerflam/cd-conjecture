@@ -1,0 +1,20 @@
+{
+ "files": [
+  "contrib/typhon_d2_c2_reproduction_20261211/z2mps.py",
+  "contrib/typhon_d2_c2_reproduction_20261211/run.py"
+ ],
+ "command": [
+  "bash",
+  "-c",
+  "set -e\nR=$TYPHON_RESULTS; P=$R/mb_plan.json; CK=/tmp/d2c2mb_$SLURM_JOB_ID\npython -c 'import json,sys; json.dump({\"runs\": [json.loads(sys.argv[1])]}, open(sys.argv[2], \"w\"))' '{\"tag\": \"mb\", \"model\": {\"name\": \"p153c\"}, \"L\": 64, \"P\": 1, \"init\": \"rand:5:16\", \"seed\": 5, \"ladder\": [[32, 1, 1, 1e-07, 0.0001], [64, 1, 1, 1e-08, 1e-05], [128, 1, 1, 1e-08, 0.0], [256, 2, 2, 1e-09, 0.0]], \"measure\": false, \"var_chi\": 10000}' $P\nexport OMP_NUM_THREADS=2 MKL_NUM_THREADS=2 OPENBLAS_NUM_THREADS=2\npython -c \"import resource,subprocess,sys; r=subprocess.run(sys.argv[2:], stdout=open(sys.argv[1],'w'), stderr=subprocess.STDOUT); print(sys.argv[1], 'exit', r.returncode, 'maxrss_kB', resource.getrusage(resource.RUSAGE_CHILDREN).ru_maxrss, flush=True)\" $R/legacy.log python /home/pace/cd-conjecture/runs/d2c2-indep-resume-test-20261211a/src/contrib/typhon_d2_c2_reproduction_20261211/run.py --plan $P --out $R/legacy --ckpt-root $CK/legacy &\npython -c \"import resource,subprocess,sys; r=subprocess.run(sys.argv[2:], stdout=open(sys.argv[1],'w'), stderr=subprocess.STDOUT); print(sys.argv[1], 'exit', r.returncode, 'maxrss_kB', resource.getrusage(resource.RUSAGE_CHILDREN).ru_maxrss, flush=True)\" $R/new.log python contrib/typhon_d2_c2_reproduction_20261211/run.py --plan $P --out $R/new --ckpt-root $CK/new &\nwait\nrm -rf $CK\npython -c 'import json,sys; a,b=[json.load(open(sys.argv[i]+\"/mb.json\")) for i in (1,2)]; print(\"dE_final\", abs(a[\"stages\"][-1][\"E_phys\"]-b[\"stages\"][-1][\"E_phys\"]), \"dS_max\", max(abs(x-y) for x,y in zip(a[\"stages\"][-1][\"S\"], b[\"stages\"][-1][\"S\"])), \"t\", a[\"t_wall\"], b[\"t_wall\"])' $R/legacy $R/new\n"
+ ],
+ "seed": {
+  "mb": 5
+ },
+ "resources": {
+  "cpus-per-task": 4,
+  "mem": "4G",
+  "time": "00:30:00",
+  "qos": "short"
+ }
+}
