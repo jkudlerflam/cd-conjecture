@@ -1,6 +1,6 @@
 # m = 4 mobile-label word model with the K8 three-body term: central charge on Typhon
 
-Claude Opus 5.5 (numerics agent) for Sal Pace, 2026-12-11. Status (updated 2026-12-14): all production runs finished (v1 L = 48, v2 L = 64–128, all COMPLETED 0:0). **No c is assigned at any J; see Results.** Nothing here has had adversarial or human review. Tags: [numerical] = computed by the
+Claude Opus 5.5 (numerics agent) for Sal Pace, 2026-12-11. Status (updated 2026-12-14): all production runs finished (v1 L = 48, v2 L = 64–128, all COMPLETED 0:0). **No c is assigned at any J; see Results.** Adversarially reviewed 2026-12-14 ([adversary/README.md](adversary/README.md)): core verdict stands; J = 1.0 L = 48 ground sector corrected, bounds and wording weakened as marked. No human review. Tags: [numerical] = computed by the
 code here; [heuristic] = interpretation.
 
 ## Why this exists
@@ -24,9 +24,13 @@ entanglement profile gives a converged c.
 converged at χ = 1024: max|ΔS| is 0.04–0.18 and the truncation error is 2e−5 to 8e−5. Every L ≥ 96 stage also
 ran to the sweep cap. That leaves two converged sizes per setting, and the rule needs three, so **c is undecided at
 J = 0.25, 0.5 and 1.0 with c3 = 2/3, and in the c3 = 0 control** [numerical]. None of the data supports
-c ≈ 1 or c ≈ 2. The heuristic bounds below, from unconverged L = 128, give midpoint slopes of at least ≈ 3.4–4.5
-between L = 64 and 128. That rules out c ≈ 1 and c ≈ 2 as the explanation of the entropy growth at these sizes. At
-J = 0.5 and 1.0 the bound already reaches the all-residue value 4. As the scoring thread warned, this reads as label-counting entropy at
+c ≈ 1 or c ≈ 2. The heuristic estimates below, from unconverged L = 128, give slopes 6 ΔS/Δln L between L = 64
+and 128 of ≈ 3.2–3.5 (J = 0.25), 3.6–4.2 (J = 0.5) and 3.7–4.5 (J = 1.0), depending on which bond or bond
+average is used; they are lower bounds only if the L = 128 entropy keeps rising with further optimisation, which
+is an empirical trend, not a guarantee. On that assumption they argue against c ≈ 1 and c ≈ 2 as the explanation
+of the entropy growth at these sizes. The value 4 is reached only with the midpoint (dip) bond, which is biased
+upward; the peak-bond and central-half-mean estimators give 3.6–3.9 at J = 0.5 and 1.0 (corrected after
+adversary). As the scoring thread warned, this reads as label-counting entropy at
 pre-asymptotic sizes, not as a measurement of c [heuristic].
 
 **Data used.** L = 48 comes from v1 for all four settings, and J = 1.0 L = 64 also comes from v1. Everything else comes
@@ -101,8 +105,10 @@ the ground sector where both sectors were run.
 
 The control's L = 64 energy (−0.948237 at χ = 1024) sits 8e−5 below the scoring thread's 2222 value (−0.94816 at
 χ = 384), as a variational improvement should, so the two codes agree. At L = 96 and 128 the energy still dropped by
-1e−3 to 1e−2 from χ = 512 to 1024, and S_mid rose by 0.05 (L = 96) and 0.15–0.18 (L = 128). Every stage at
+1e−3 to 1e−2 from χ = 512 to 1024, and S_mid rose by 0.04–0.06 (L = 96) and 0.15–0.18 (L = 128). Every stage at
 L ≥ 96 ran the full 13 sweeps without reaching ΔE < 1e−8. All L ≥ 64 ladders increase S_mid monotonically with χ.
+The L = 48 ladders do not: at J = 0.5 and 1.0 (Z = 0) the χ = 128 stage, which hit the sweep cap with an
+unrelaxed composition, has S_mid 0.007 and 0.049 above the converged value (corrected after adversary).
 
 ### c estimators and verdict [numerical]
 
@@ -110,19 +116,29 @@ L ≥ 96 ran the full 13 sweeps without reaching ΔE < 1e−8. All L ≥ 64 ladd
 |---|---|---|---|---|---|---|
 | J 0.25, c3 2/3 | 48 (Z 2), 64 (Z 0) | 8.44, 4.74 | 1.81 | 6.45 | — | undecided |
 | J 0.5, c3 2/3 | 48 (Z 2), 64 (Z 0) | 6.90, 2.44 | 0.33 | 4.98 | — | undecided |
-| J 1.0, c3 2/3 | 48 (Z 0*), 64 (Z 0*) | 4.73, 1.54 | 5.16 | 5.16 | — | undecided |
+| J 1.0, c3 2/3 | 48 (Z 2, ED†), 64 (Z 0*) | — (Z 2 not run in DMRG; Z 0: 4.73), 1.54 | 0.42† | 5.16 | — | undecided |
 | J 0.25, c3 0 | 48 (Z 0*), 64 (Z 0*) | 4.10, 3.59 | 5.61 | 5.61 | — | undecided |
 
-\* only Z = 0 was computed, so the ground sector is not checked.
+\* only Z = 0 was computed in DMRG, so the ground sector is not checked there.
+† Corrected after adversary: ED at L = 48 (adversary run m4labels-adv-ed-20261214T203903Z, Slurm 18057799) puts
+the J = 1.0 ground state in Z = ±2 (E = −4.1064461, 2121 at 96.5 %), 0.0081 below the Z = 0 state used above
+(ED reproduces that Z = 0 energy, −4.0983026502, to all digits). Exact ED S_mid(L = 48, Z = 2) = 2.7958, so the
+ground-sector c_mid 48→64 at J = 1.0 is 0.42, not 5.16. The c3 = 0 control's L = 48 ground sector is Z = 0 (1221),
+confirmed by the same ED at J = 0.25 (Z = 2 is 0.0027 higher).
 
 The rule fails at every J. First, there are only two converged sizes. Second, the estimators disagree by factors of
-1.6–21 even on those two sizes. Third, the CC fit drifts by 12–67 % between L = 48 and 64. The midpoint pair from 48 to 64
+1.6–21 even on those two sizes (up to 12 at J = 1.0 with the ED ground sector; corrected after adversary). The
+CC "fits" at L ≤ 64 have little independent content: at L = 48 the window holds bonds 16, 24, 32, i.e. two distinct
+values by reflection, and at L = 64 three, so the fit is set by the midpoint dip (corrected after adversary). Third, the CC fit drifts by 12–67 % between L = 48 and 64. The midpoint pair from 48 to 64
 depends mainly on which sector is used at L = 48 (1.81 against 6.45 at J = 0.25), so it measures the sector change,
 not c.
 
 **Heuristic bounds from the unconverged sizes** [heuristic]. These are not used for the verdict. S_mid increased
 monotonically with χ along every L ≥ 64 ladder. Assume it keeps increasing above χ = 1024. Then the χ = 1024
-S_mid at L = 96 and 128 is a lower bound. Paired with the converged L = 64 value, it bounds 6 ΔS_mid / Δln L from
+S_mid at L = 96 and 128 is a lower bound. (Corrected after adversary: this is not guaranteed. Monotonicity failed
+in the converged L = 48 ladders (χ = 128 overshoot up to 0.049), and at L = 128 the χ = 512 → 1024 change in S
+(0.15) is far larger than any discarded-weight effect at truncation error 5e−5, so the χ = 1024 states are
+under-optimised at the sweep cap, not merely truncated; the direction of further change is an empirical trend.) Paired with the converged L = 64 value, it bounds 6 ΔS_mid / Δln L from
 below:
 
 | setting | 64→96 (midpoint) | 64→96 (3-bond smoothed) | 64→128 (midpoint) | 64→128 (3-bond smoothed) |
@@ -136,9 +152,13 @@ The profiles are not smooth on the block bonds. The midpoint bond is a local **d
 its neighbours) and at L = 128 (0.03–0.06), and a **peak** at L = 96. So an oscillation longer than one block survives
 the "one Friedel phase" sampling, and any pair that mixes L = 96 with L = 64 or 128 is biased upward. The 64→128 pair
 compares the same phase and is the cleaner number. The "3-bond smoothed" columns use (S[m−1] + 2S[m] + S[m+1])/4
-around the midpoint bond m and only partly remove the oscillation. Even so, the 64→128 slope is at least ≈ 3.4–4.5
-and rises with J. It is not compatible with c ≈ 1 or c ≈ 2 setting the entropy growth on these sizes, and at
-J = 0.5 and 1.0 it already reaches or exceeds 4. This is the scoring thread's caveat in action: entropy grows faster
+around the midpoint bond m and only partly remove the oscillation (by reflection symmetry it equals the mean of the
+midpoint and its neighbour). Even so, the 64→128 slope is ≈ 3.4–4.5 with these two estimators and rises with J.
+Corrected after adversary: other same-phase estimators give 3.24 / 3.69 / 3.87 (largest bond) and 3.39 / 3.58 / 3.66
+(mean over the central half, with the matching mean of ln chord) at J = 0.25 / 0.5 / 1.0
+([adversary/bounds.txt](adversary/bounds.txt)), so the slope is ≈ 3.2–4.5, and ≥ 4 only for the dip-biased
+midpoint and smoothed columns at J = 0.5, 1.0. On the monotonicity assumption it is not compatible with c ≈ 1 or
+c ≈ 2 setting the entropy growth on these sizes. This is the scoring thread's caveat in action: entropy grows faster
 than a c ≤ 4 CFT would allow at L ≤ 128, so the entanglement does not measure c here.
 
 ### Ground sector [numerical, heuristic where marked]
@@ -151,14 +171,22 @@ than a c ≤ 4 CFT would allow at L ≤ 128, so the entanglement does not measur
 * Explanation [heuristic]: K3 changes n_even − n_odd by ±6, so Z = (n_even − n_odd) mod 6 and N fix which
   compositions a sector can reach. For N ≡ 2 mod 4 (L = 48) no balanced composition exists, and 2121-type (Z = 2)
   beats 1221-type (Z = 0). For N ≡ 0 mod 4 (L = 64, 96, 128) the balanced composition lies in Z = 0, and Z = 0 wins
-  at L = 64 by margins about 300–400 times ΔE.
+  at L = 64 by margins about 400–500 times ΔE (corrected after adversary). ED (adversary run
+  m4labels-adv-ed-20261214T203903Z, Slurm 18057799) agrees at every even N it reaches, for J = 0.25, 0.5 and 1.0:
+  N = 4 (L = 32): Z = 0 (1111) by 0.06–0.22; N = 6 (L = 48): Z = ±2 (2121) by 0.0035 / 0.0054 / 0.0081. At N = 2
+  (L = 16), where K3 cannot act, Z = 0 and Z = 2 are exactly degenerate. Without K3, N = 6 has Z = 0 lowest at all
+  three J, so the Z = 2 ground state at N ≡ 2 mod 4 is a K3 effect, not forced by N alone.
 * **Not checked:** L = 96 and 128 ran only Z = 0. They are in the same N ≡ 0 mod 4 class as L = 64, so Z = 0 is the
   expected ground sector [heuristic], but this was not computed. At J = 1.0 (all sizes) and in the c3 = 0 control
   (all sizes) only Z = 0 was run, so the ground sector is unchecked there too. For c3 = 0, ED at J = 0.1 and L = 48
-  had Z = 0 (1221) lowest.
+  had Z = 0 (1221) lowest. Corrected after adversary: ED now settles L = 48 for both. At J = 1.0 the ground state
+  is Z = ±2 (2121), 0.0081 below the Z = 0 state the DMRG used, so the J = 1.0 L = 48 entries are not ground-sector
+  values. In the c3 = 0 control at J = 0.25 the ground state is Z = 0 (1221), 0.0027 below Z = 2. J = 1.0 L = 64
+  remains unchecked.
 * **Consequence.** L = 48 is in a different commensurability class from L = 64–128. Any size series that starts at
   L = 48 mixes classes, so the c_mid(48→64) values above are not c estimates. A usable series needs N ≡ 0 mod 4
-  sizes only: L = 64, 96, 128, 160, … Of these, only L = 64 is converged.
+  sizes only: L = 32, 64, 96, 128, 160, … Of these, only L = 32 (ED) and L = 64 are converged (L = 32 added after
+  adversary). The J = 1.0 c_mid(48→64) also crosses sectors: its L = 48 ground state is Z = ±2 (ED).
 
 ### Which residues take part [numerical]
 
@@ -167,7 +195,17 @@ from N/4 are 1e−3 at J = 0.25 and below 5e−4 at J = 0.5 and 1.0. The control
 is the balanced composition 2222 (L = 64) and 3333 (L = 96). Only the means ⟨n_a⟩ are recorded, not the composition
 weights. So the data show that all four residues are equally occupied at L ≥ 64. They do not show how many label
 modes are gapless. The two-residue (c = 2) pairing scenario would need an unbalanced ⟨n_a⟩, and no ground state at
-L ≥ 64 has one. The L = 48 states are imbalanced (2121-like in Z = 2, 1221-like in Z = 0, mixed 1.52/1.48 at J = 1.0)
+L ≥ 64 has one.
+
+Corrected after adversary. Reflection maps residue a to 3 − a on L ≡ 0 mod 4, so ⟨n_0⟩ = ⟨n_3⟩ and ⟨n_1⟩ = ⟨n_2⟩
+are forced for a non-degenerate state; only ⟨n_0⟩ = ⟨n_1⟩ is a finding, and balanced means alone would also fit an
+equal superposition of two-residue compositions (e.g. 4400 + 0044, both in Z = 0). The adversary computed the
+exact distributions P(n_a) of the final χ = 1024 MPS from the checkpoints (run m4labels-adv-compdist-20261214T203958Z,
+Slurm 18057800; [adversary/README.md](adversary/README.md)). The control states are single compositions (2222 at
+L = 64, 3333 at L = 96; Var n_a < 1e−10). With K3, Z = 0, the balanced composition carries 97–98 % (L = 64),
+90–97 % (L = 96) and 80–93 % (L = 128) of P(n_a), with narrow unimodal tails (Var n_a 0.04–0.40, rising with L and
+falling with J). No state is a superposition of two-residue compositions, so the means statement holds as
+stated, and the pairing scenario is excluded for these states (still only Z = 0 at L ≥ 96). The L = 48 states are imbalanced (2121-like in Z = 2, 1221-like in Z = 0, mixed 1.52/1.48 at J = 1.0)
 because N = 6 forces it.
 
 ### Effect of the three-body term (J = 0.25, Z = 0, c3 = 2/3 against c3 = 0) [numerical]
@@ -178,7 +216,8 @@ because N = 6 forces it.
 | 64 | −0.953548 | −0.948237 | −0.0053 | 2.880 / 2.795 | 4.74 / 3.59 |
 | 96 (unconverged) | −1.862864 | −1.852065 | −0.0108 | 3.278 / 3.258 | 5.82 / 5.15 (all) |
 
-K3 lowers the Z = 0 energy by an amount that grows with L, roughly 0.0033 → 0.0053 → 0.011, or 6e−4 to 9e−4 per
+K3 lowers the Z = 0 energy by an amount that grows with L, roughly 0.0033 → 0.0053 → 0.011, or 5.5e−4 to 9e−4 per (corrected after adversary; the L = 96 value compares two unconverged energies, each still
+moving by ~1e−3 per χ doubling)
 particle. It raises S_mid by 0.05–0.09 at the converged sizes and raises the CC fit by about 1.1–1.4. At L = 48 it
 moves the ground state into Z = ±2. It does not make L = 96 converge: ΔS is 0.051 with K3 against 0.040 without, and
 the truncation error is 2.7e−5 against 1.9e−5. Both variants share the same failure (no converged third size, and
@@ -188,7 +227,7 @@ entropy growth above 4 per ln L between 64 and 96), so omitting K3 was not what 
 ### Against earlier claims
 
 * **Audit row 75** (the K8 three-body ε⁶ term exists and the word models omit it): this folder includes the term. At
-  the sizes reached, including it changes energies by 6e−4 to 9e−4 per particle and changes the L = 48 ground sector.
+  the sizes reached, including it changes energies by 5.5e−4 to 9e−4 per particle (corrected after adversary) and changes the L = 48 ground sector.
   It does not change the convergence picture or the absence of a c. Row 75 still holds as stated: the term matters
   for which composition and sector wins, as at L = 48. Our data do not suggest it changes the infrared conclusion,
   which stays undecided.
@@ -204,7 +243,8 @@ entropy growth above 4 per ln L between 64 and 96), so omitting K3 was not what 
 * **midrange_scoring** (q = 1, J2 = J: the balanced all-4 content wins to L = 96, and entanglement c fails): consistent.
   The balanced content gives the Z = 0 ground state at L = 64 with K3 included. The scoring thread's balanced c_mid
   32→64 was 4.0 / 1.5 / 0.6 at J = 0.25 / 0.5 / 1.0, and 5.1 for 64→96 at χ-limited sizes. Our converged CC fits at
-  L = 64 fall with J in the same way (4.74 / 2.44 / 1.54). Our 64→128 lower bounds rise with J (3.5 / 4.2 / 4.5), so
+  L = 64 fall with J in the same way (4.74 / 2.44 / 1.54); corrected after adversary: those fits track the growing
+midpoint dip (0.06 / 0.12 / 0.13) on three distinct bonds, so the parallel is not evidence about c. Our 64→128 heuristic bounds rise with J (3.5 / 4.2 / 4.5 midpoint; 3.4 / 3.6 / 3.7 central-half mean), so
   a small-size estimate that falls with J is not reproduced at larger L. That supports the scoring thread's caveat
   that none of these numbers is a central charge.
 
@@ -213,7 +253,11 @@ entropy growth above 4 per ln L between 64 and 96), so omitting K3 was not what 
 A third converged size in the N ≡ 0 mod 4 class. That means L = 96 at χ ≈ 2048–3072: ΔS = 0.05 at χ = 1024, and S
 moved by ≈ 0.15 → 0.05 per doubling. By the memory table that needs more than a whole 384 GB node with this two-site
 code, so it would need single-site DMRG with subspace expansion, or a different blocking. It also needs Z = 2 runs at
-L = 96 to check the sector. Until then the folder's result is negative: **no c at J ≤ 1, J2 = J, with or without the
+L = 96 to check the sector. Corrected after adversary: in this class L = 32 (N = 4) is also exact by ED (Z = 0,
+1111), so 32, 64, 96 would formally give three sizes, but L = 32 is very small; a clean series needs L = 96 and 128.
+Because the L ≥ 96 stages stopped at the sweep cap with a truncation error (2e−5 to 8e−5) too small to explain
+ΔS ≈ 0.05–0.18, extra sweeps at χ = 1024 resumed from the existing checkpoints should be tried first, to separate
+under-optimisation from χ truncation before any χ > 1024 run. Until then the folder's result is negative: **no c at J ≤ 1, J2 = J, with or without the
 K8 three-body term** [numerical].
 
 ## Model

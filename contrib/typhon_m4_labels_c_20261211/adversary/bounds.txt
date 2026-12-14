@@ -1,0 +1,33 @@
+== J 0.25 c3 0.0
+  L48 Z0 chi1536 npts all=3 cen=3 distinct-by-reflection=2  cCC all 4.099 cen 4.099  Smid 2.5259
+  L64 Z0 chi1024 npts all=5 cen=5 distinct-by-reflection=3  cCC all 3.586 cen 3.586  Smid 2.7950
+  L96 Z0 chi1024 npts all=9 cen=7 distinct-by-reflection=5  cCC all 5.145 cen 2.742  Smid 3.2575
+  pair 64->96: mid 6.84  peak 5.53  smooth 5.34  pair 5.34  cenmean 4.55
+== J 0.25 c3 0.6667
+  L48 Z0 chi1536 npts all=3 cen=3 distinct-by-reflection=2  cCC all 5.477 cen 5.477  Smid 2.5710
+  L48 Z2 chi1536 npts all=3 cen=3 distinct-by-reflection=3  cCC all 8.442 cen 8.442  Smid 2.7933
+  L64 Z0 chi1024 npts all=5 cen=5 distinct-by-reflection=3  cCC all 4.736 cen 4.736  Smid 2.8803
+  L64 Z2 chi1024 npts all=5 cen=5 distinct-by-reflection=5  cCC all 7.011 cen 7.011  Smid 2.8933
+  L96 Z0 chi1024 npts all=9 cen=7 distinct-by-reflection=6  cCC all 5.819 cen 3.265  Smid 3.2778
+  L128 Z0 chi1024 npts all=13 cen=9 distinct-by-reflection=7  cCC all 5.788 cen 3.668  Smid 3.2813
+  pair 64->96: mid 5.88  peak 5.02  smooth 4.80  pair 4.80  cenmean 4.43
+  pair 64->128: mid 3.47  peak 3.24  smooth 3.36  pair 3.36  cenmean 3.39
+  pair 96->128: mid 0.07  peak 0.72  smooth 1.32  pair 1.32  cenmean 1.91
+== J 0.5 c3 0.6667
+  L48 Z0 chi1536 npts all=3 cen=3 distinct-by-reflection=2  cCC all 5.114 cen 5.114  Smid 2.5752
+  L48 Z2 chi1536 npts all=3 cen=3 distinct-by-reflection=3  cCC all 6.904 cen 6.904  Smid 2.7982
+  L64 Z0 chi1024 npts all=5 cen=5 distinct-by-reflection=3  cCC all 2.444 cen 2.444  Smid 2.8138
+  L64 Z2 chi1024 npts all=5 cen=5 distinct-by-reflection=5  cCC all 5.648 cen 5.648  Smid 2.8639
+  L96 Z0 chi1024 npts all=9 cen=7 distinct-by-reflection=5  cCC all 4.659 cen 2.582  Smid 3.2774
+  L128 Z0 chi1024 npts all=13 cen=9 distinct-by-reflection=7  cCC all 5.195 cen 3.935  Smid 3.3038
+  pair 64->96: mid 6.86  peak 5.16  smooth 5.23  pair 5.23  cenmean 4.14
+  pair 64->128: mid 4.24  peak 3.69  smooth 3.97  pair 3.97  cenmean 3.58
+  pair 96->128: mid 0.55  peak 1.61  smooth 2.19  pair 2.19  cenmean 2.78
+== J 1.0 c3 0.6667
+  L48 Z0 chi1536 npts all=3 cen=3 distinct-by-reflection=2  cCC all 4.731 cen 4.731  Smid 2.5682
+  L64 Z0 chi1024 npts all=5 cen=5 distinct-by-reflection=3  cCC all 1.543 cen 1.543  Smid 2.8158
+  L96 Z0 chi1024 npts all=9 cen=7 distinct-by-reflection=5  cCC all 4.022 cen 2.436  Smid 3.3027
+  L128 Z0 chi1024 npts all=13 cen=9 distinct-by-reflection=8  cCC all 4.769 cen 3.944  Smid 3.3337
+  pair 64->96: mid 7.20  peak 5.26  smooth 5.41  pair 5.41  cenmean 4.01
+  pair 64->128: mid 4.48  peak 3.87  smooth 4.17  pair 4.17  cenmean 3.66
+  pair 96->128: mid 0.65  peak 1.92  smooth 2.43  pair 2.43  cenmean 3.16

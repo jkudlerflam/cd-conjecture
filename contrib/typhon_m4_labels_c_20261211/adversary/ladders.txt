@@ -1,0 +1,158 @@
+# m4labels-J0.25_L128-20261211T152223Z/results/k3_J0.25_s0_L128.json  J 0.25 c3 0.6667 L 128 max_sweeps 12 mixer_off 6
+  Z 0  start ['4444', '3454', '4345', '4543', '5434', '3355', '3553', '5335']
+   chi   128 maxchi   128 sw 13 E -2.7048405311 dElast -5.0e-05 terr 9.5e-04 Smid 2.5574 Ssm 2.5772 maxS 2.7053 dSmax nan Rtot [4.004, 3.99, 3.996, 4.01] sec 538
+   chi   256 maxchi   256 sw 13 E -2.7237914410 dElast -7.8e-07 terr 4.0e-04 Smid 2.8593 Ssm 2.8822 maxS 2.9213 dSmax 0.309 Rtot [4.001, 3.999, 3.999, 4.001] sec 1986
+# m4labels-J0.25_L128-v2-20261211T170417Z/results/k3_J0.25_s0_L128.json  J 0.25 c3 0.6667 L 128 max_sweeps 12 mixer_off 6
+  Z 0  start ['4444', '3454', '4345', '4543', '5434', '3355', '3553', '5335']
+   chi   128 maxchi   128 sw 13 E -2.7048405311 dElast -5.0e-05 terr 9.5e-04 Smid 2.5574 Ssm 2.5772 maxS 2.7053 dSmax nan Rtot [4.004, 3.99, 3.996, 4.01] sec 515
+   chi   256 maxchi   256 sw 13 E -2.7237914410 dElast -7.8e-07 terr 4.0e-04 Smid 2.8593 Ssm 2.8822 maxS 2.9213 dSmax 0.309 Rtot [4.001, 3.999, 3.999, 4.001] sec 1822
+   chi   512 maxchi   512 sw 13 E -2.7318619711 dElast +3.0e-07 terr 1.6e-04 Smid 3.1338 Ssm 3.1532 maxS 3.1729 dSmax 0.274 Rtot [4.0, 4.0, 4.0, 4.0] sec 8221
+   chi  1024 maxchi  1024 sw 13 E -2.7347306683 dElast -2.2e-07 terr 4.7e-05 Smid 3.2813 Ssm 3.2969 maxS 3.3125 dSmax 0.147 Rtot [3.999, 4.001, 4.001, 3.999] sec 45607
+# m4labels-J0.25_L48-64-20261211T152223Z/results/k3_J0.25_s02_L48.json  J 0.25 c3 0.6667 L 48 max_sweeps 12 mixer_off 6
+  Z 0  start ['1122', '1221', '2112', '2211', '0132', '0231', '1023', '1320']
+   chi   128 maxchi   128 sw 13 E -0.4521877216 dElast -4.3e-05 terr 1.6e-04 Smid 2.5589 Ssm 2.4914 maxS 2.5589 dSmax nan Rtot [1.141, 1.767, 1.859, 1.232] sec 56
+   chi   256 maxchi   256 sw 13 E -0.4527596607 dElast -2.7e-07 terr 2.9e-06 Smid 2.5679 Ssm 2.5017 maxS 2.5679 dSmax 0.0272 Rtot [1.126, 1.861, 1.874, 1.138] sec 97
+   chi   512 maxchi   512 sw 11 E -0.4527790008 dElast -2.0e-09 terr 3.5e-09 Smid 2.5708 Ssm 2.5051 maxS 2.5708 dSmax 0.00622 Rtot [1.114, 1.886, 1.886, 1.114] sec 180
+   chi  1024 maxchi  1024 sw 10 E -0.4527790611 dElast -1.1e-10 terr 1.7e-14 Smid 2.5710 Ssm 2.5053 maxS 2.5710 dSmax 0.000298 Rtot [1.113, 1.887, 1.887, 1.113] sec 488
+   chi  1536 maxchi  1346 sw  8 E -0.4527790612 dElast -9.8e-12 terr 6.6e-24 Smid 2.5710 Ssm 2.5053 maxS 2.5710 dSmax 5.8e-06 Rtot [1.113, 1.887, 1.887, 1.113] sec 828
+  Z 2  start ['2121', '1131', '2022', '2220', '3111', '0213', '0312', '1032']
+   chi   128 maxchi   128 sw 13 E -0.4555982729 dElast -3.6e-07 terr 2.2e-04 Smid 2.7835 Ssm 2.6843 maxS 2.7835 dSmax nan Rtot [1.894, 1.11, 1.895, 1.1] sec 39
+   chi   256 maxchi   256 sw 13 E -0.4562223763 dElast -2.3e-09 terr 3.6e-06 Smid 2.7929 Ssm 2.6918 maxS 2.7929 dSmax 0.00942 Rtot [1.893, 1.113, 1.893, 1.101] sec 93
+   chi   512 maxchi   512 sw  9 E -0.4562367462 dElast -5.0e-10 terr 4.2e-09 Smid 2.7933 Ssm 2.6921 maxS 2.7933 dSmax 0.000382 Rtot [1.892, 1.113, 1.893, 1.102] sec 124
+   chi  1024 maxchi  1024 sw  8 E -0.4562367733 dElast -2.6e-10 terr 2.0e-14 Smid 2.7933 Ssm 2.6921 maxS 2.7933 dSmax 1.15e-05 Rtot [1.892, 1.113, 1.893, 1.102] sec 344
+   chi  1536 maxchi  1244 sw  8 E -0.4562367733 dElast -6.5e-12 terr 7.5e-25 Smid 2.7933 Ssm 2.6921 maxS 2.7933 dSmax 5.86e-08 Rtot [1.892, 1.113, 1.893, 1.102] sec 786
+# m4labels-J0.25_L48-64-20261211T152223Z/results/k3_J0.25_s02_L64.json  J 0.25 c3 0.6667 L 64 max_sweeps 12 mixer_off 6
+  Z 0  start ['2222', '1232', '2123', '2321', '3212', '1133', '1331', '3113']
+   chi   128 maxchi   128 sw 13 E -0.9478826597 dElast +6.8e-05 terr 1.5e-03 Smid 2.7628 Ssm 2.8107 maxS 2.8605 dSmax nan Rtot [1.999, 2.0, 2.001, 2.0] sec 135
+   chi   256 maxchi   256 sw 13 E -0.9527702304 dElast +1.5e-06 terr 2.1e-04 Smid 2.8605 Ssm 2.8927 maxS 2.9250 dSmax 0.0978 Rtot [1.999, 2.001, 2.001, 1.999] sec 366
+   chi   512 maxchi   512 sw 13 E -0.9534933168 dElast +2.2e-08 terr 1.6e-05 Smid 2.8787 Ssm 2.9079 maxS 2.9371 dSmax 0.0182 Rtot [1.999, 2.001, 2.001, 1.999] sec 1113
+  Z 2  start ['2132', '2231', '3122', '3221', '1313', '0323', '1142', '1214']
+   chi   128 maxchi   128 sw 13 E -0.9264943075 dElast -2.3e-05 terr 1.5e-03 Smid 2.7442 Ssm 2.7324 maxS 2.7442 dSmax nan Rtot [2.134, 1.789, 2.249, 1.828] sec 148
+   chi   256 maxchi   256 sw 13 E -0.9314573707 dElast -3.3e-07 terr 2.5e-04 Smid 2.8677 Ssm 2.8424 maxS 2.8677 dSmax 0.123 Rtot [2.119, 1.826, 2.219, 1.835] sec 396
+# m4labels-J0.25_L64-v2-20261211T170417Z/results/k3_J0.25_s02_L64.json  J 0.25 c3 0.6667 L 64 max_sweeps 12 mixer_off 6
+  Z 0  start ['2222', '1232', '2123', '2321', '3212', '1133', '1331', '3113']
+   chi   128 maxchi   128 sw 13 E -0.9478826597 dElast +6.8e-05 terr 1.5e-03 Smid 2.7628 Ssm 2.8107 maxS 2.8605 dSmax nan Rtot [1.999, 2.0, 2.001, 2.0] sec 122
+   chi   256 maxchi   256 sw 13 E -0.9527702304 dElast +1.5e-06 terr 2.1e-04 Smid 2.8605 Ssm 2.8927 maxS 2.9250 dSmax 0.0978 Rtot [1.999, 2.001, 2.001, 1.999] sec 344
+   chi   512 maxchi   512 sw 13 E -0.9534933168 dElast +2.2e-08 terr 1.6e-05 Smid 2.8787 Ssm 2.9079 maxS 2.9371 dSmax 0.0182 Rtot [1.999, 2.001, 2.001, 1.999] sec 1103
+   chi  1024 maxchi  1024 sw 10 E -0.9535479405 dElast +1.5e-09 terr 5.4e-07 Smid 2.8803 Ssm 2.9093 maxS 2.9382 dSmax 0.00162 Rtot [1.999, 2.001, 2.001, 1.999] sec 3718
+  Z 2  start ['2132', '2231', '3122', '3221', '1313', '0323', '1142', '1214']
+   chi   128 maxchi   128 sw 13 E -0.9264943075 dElast -2.3e-05 terr 1.5e-03 Smid 2.7442 Ssm 2.7324 maxS 2.7442 dSmax nan Rtot [2.134, 1.789, 2.249, 1.828] sec 131
+   chi   256 maxchi   256 sw 13 E -0.9314573707 dElast -3.3e-07 terr 2.5e-04 Smid 2.8677 Ssm 2.8424 maxS 2.8677 dSmax 0.123 Rtot [2.119, 1.826, 2.219, 1.835] sec 372
+   chi   512 maxchi   512 sw 13 E -0.9322738481 dElast +9.1e-09 terr 2.0e-05 Smid 2.8908 Ssm 2.8629 maxS 2.8908 dSmax 0.0231 Rtot [2.115, 1.832, 2.215, 1.837] sec 1193
+   chi  1024 maxchi  1024 sw 11 E -0.9323401866 dElast +3.4e-09 terr 7.0e-07 Smid 2.8933 Ssm 2.8651 maxS 2.8933 dSmax 0.0025 Rtot [2.115, 1.833, 2.215, 1.837] sec 3756
+# m4labels-J0.25_L96-20261211T152223Z/results/k3_J0.25_s0_L96.json  J 0.25 c3 0.6667 L 96 max_sweeps 12 mixer_off 6
+  Z 0  start ['3333', '2343', '3234', '3432', '4323', '2244', '2442', '4224']
+   chi   128 maxchi   128 sw 13 E -1.8423309876 dElast +3.9e-06 terr 1.1e-03 Smid 2.7394 Ssm 2.7049 maxS 2.7755 dSmax nan Rtot [2.998, 3.0, 3.003, 2.999] sec 366
+   chi   256 maxchi   256 sw 13 E -1.8567639963 dElast -5.6e-07 terr 5.7e-04 Smid 3.0810 Ssm 3.0382 maxS 3.0810 dSmax 0.342 Rtot [2.999, 3.0, 3.001, 3.0] sec 1195
+# m4labels-J0.25_L96-v2-20261211T170417Z/results/k3_J0.25_s0_L96.json  J 0.25 c3 0.6667 L 96 max_sweeps 12 mixer_off 6
+  Z 0  start ['3333', '2343', '3234', '3432', '4323', '2244', '2442', '4224']
+   chi   128 maxchi   128 sw 13 E -1.8423309876 dElast +3.9e-06 terr 1.1e-03 Smid 2.7394 Ssm 2.7049 maxS 2.7755 dSmax nan Rtot [2.998, 3.0, 3.003, 2.999] sec 321
+   chi   256 maxchi   256 sw 13 E -1.8567639963 dElast -5.6e-07 terr 5.7e-04 Smid 3.0810 Ssm 3.0382 maxS 3.0810 dSmax 0.342 Rtot [2.999, 3.0, 3.001, 3.0] sec 982
+   chi   512 maxchi   512 sw 13 E -1.8616226815 dElast +2.6e-07 terr 1.6e-04 Smid 3.2268 Ssm 3.1835 maxS 3.2268 dSmax 0.146 Rtot [2.999, 3.001, 3.001, 2.999] sec 4494
+   chi  1024 maxchi  1024 sw 13 E -1.8628638317 dElast -1.1e-07 terr 2.7e-05 Smid 3.2778 Ssm 3.2336 maxS 3.2778 dSmax 0.0509 Rtot [2.999, 3.001, 3.001, 2.999] sec 23773
+# m4labels-J0.5_L128-20261211T152223Z/results/k3_J0.5_s0_L128.json  J 0.5 c3 0.6667 L 128 max_sweeps 12 mixer_off 6
+  Z 0  start ['4444', '3454', '4345', '4543', '5434', '3355', '3553', '5335']
+   chi   128 maxchi   128 sw 13 E -6.0199481901 dElast -5.4e-05 terr 1.0e-03 Smid 2.4792 Ssm 2.5167 maxS 2.7276 dSmax nan Rtot [4.001, 3.994, 3.998, 4.006] sec 429
+   chi   256 maxchi   256 sw 13 E -6.0539360589 dElast -2.3e-06 terr 5.3e-04 Smid 2.8568 Ssm 2.8980 maxS 2.9763 dSmax 0.39 Rtot [4.001, 3.999, 3.999, 4.001] sec 1439
+# m4labels-J0.5_L128-v2-20261211T170417Z/results/k3_J0.5_s0_L128.json  J 0.5 c3 0.6667 L 128 max_sweeps 12 mixer_off 6
+  Z 0  start ['4444', '3454', '4345', '4543', '5434', '3355', '3553', '5335']
+   chi   128 maxchi   128 sw 13 E -6.0199481901 dElast -5.4e-05 terr 1.0e-03 Smid 2.4792 Ssm 2.5167 maxS 2.7276 dSmax nan Rtot [4.001, 3.994, 3.998, 4.006] sec 432
+   chi   256 maxchi   256 sw 13 E -6.0539360589 dElast -2.3e-06 terr 5.3e-04 Smid 2.8568 Ssm 2.8980 maxS 2.9763 dSmax 0.39 Rtot [4.001, 3.999, 3.999, 4.001] sec 1396
+   chi   512 maxchi   512 sw 13 E -6.0694161380 dElast +9.8e-06 terr 2.1e-04 Smid 3.1504 Ssm 3.1821 maxS 3.2235 dSmax 0.294 Rtot [4.0, 4.0, 4.0, 4.0] sec 6111
+   chi  1024 maxchi  1024 sw 13 E -6.0751078426 dElast -5.6e-06 terr 6.3e-05 Smid 3.3038 Ssm 3.3293 maxS 3.3548 dSmax 0.153 Rtot [4.0, 4.0, 4.0, 4.0] sec 37106
+# m4labels-J0.5_L48-64-20261211T152223Z/results/k3_J0.5_s02_L48.json  J 0.5 c3 0.6667 L 48 max_sweeps 12 mixer_off 6
+  Z 0  start ['1122', '1221', '2112', '2211', '0132', '0231', '1023', '1320']
+   chi   128 maxchi   128 sw 13 E -1.6236558345 dElast -1.3e-05 terr 2.6e-04 Smid 2.5818 Ssm 2.5170 maxS 2.5818 dSmax nan Rtot [1.242, 1.36, 1.758, 1.639] sec 59
+   chi   256 maxchi   256 sw 13 E -1.6253068727 dElast -1.3e-06 terr 8.8e-06 Smid 2.5682 Ssm 2.5070 maxS 2.5682 dSmax 0.0388 Rtot [1.351, 1.574, 1.649, 1.426] sec 110
+   chi   512 maxchi   512 sw 11 E -1.6253854596 dElast -6.7e-09 terr 1.9e-08 Smid 2.5743 Ssm 2.5130 maxS 2.5743 dSmax 0.0133 Rtot [1.363, 1.632, 1.637, 1.368] sec 190
+   chi  1024 maxchi  1024 sw 11 E -1.6253858437 dElast -7.0e-11 terr 1.5e-13 Smid 2.5752 Ssm 2.5139 maxS 2.5752 dSmax 0.00133 Rtot [1.361, 1.639, 1.639, 1.361] sec 602
+   chi  1536 maxchi  1327 sw  8 E -1.6253858437 dElast -1.1e-11 terr 4.0e-24 Smid 2.5752 Ssm 2.5139 maxS 2.5752 dSmax 5.59e-06 Rtot [1.361, 1.639, 1.639, 1.361] sec 965
+  Z 2  start ['2121', '1131', '2022', '2220', '3111', '0213', '0312', '1032']
+   chi   128 maxchi   128 sw 13 E -1.6293396289 dElast -1.3e-06 terr 3.4e-04 Smid 2.7839 Ssm 2.7041 maxS 2.7839 dSmax nan Rtot [1.936, 1.065, 1.937, 1.063] sec 44
+   chi   256 maxchi   256 sw 13 E -1.6307028612 dElast +8.3e-09 terr 7.9e-06 Smid 2.7976 Ssm 2.7149 maxS 2.7976 dSmax 0.0137 Rtot [1.933, 1.067, 1.934, 1.065] sec 100
+   chi   512 maxchi   512 sw  9 E -1.6307459804 dElast -1.5e-09 terr 1.3e-08 Smid 2.7982 Ssm 2.7154 maxS 2.7982 dSmax 0.000602 Rtot [1.933, 1.067, 1.934, 1.065] sec 133
+   chi  1024 maxchi  1024 sw  8 E -1.6307460790 dElast -2.5e-10 terr 8.5e-14 Smid 2.7982 Ssm 2.7154 maxS 2.7982 dSmax 1.3e-05 Rtot [1.933, 1.067, 1.934, 1.065] sec 365
+   chi  1536 maxchi  1240 sw  8 E -1.6307460790 dElast -9.8e-12 terr 1.4e-24 Smid 2.7982 Ssm 2.7154 maxS 2.7982 dSmax 3.17e-08 Rtot [1.933, 1.067, 1.934, 1.065] sec 811
+# m4labels-J0.5_L48-64-20261211T152223Z/results/k3_J0.5_s02_L64.json  J 0.5 c3 0.6667 L 64 max_sweeps 12 mixer_off 6
+  Z 0  start ['2222', '1232', '2123', '2321', '3212', '1133', '1331', '3113']
+   chi   128 maxchi   128 sw 13 E -2.5678756876 dElast -6.5e-06 terr 1.7e-03 Smid 2.6666 Ssm 2.7489 maxS 2.8320 dSmax nan Rtot [2.0, 2.0, 2.0, 2.0] sec 135
+   chi   256 maxchi   256 sw 13 E -2.5772338003 dElast -7.0e-06 terr 2.7e-04 Smid 2.7857 Ssm 2.8476 maxS 2.9098 dSmax 0.119 Rtot [2.0, 2.0, 2.0, 2.0] sec 364
+   chi   512 maxchi   512 sw 13 E -2.5787342598 dElast +1.1e-07 terr 2.2e-05 Smid 2.8113 Ssm 2.8691 maxS 2.9268 dSmax 0.0256 Rtot [2.0, 2.0, 2.0, 2.0] sec 1194
+  Z 2  start ['2132', '2231', '3122', '3221', '1313', '0323', '1142', '1214']
+   chi   128 maxchi   128 sw 13 E -2.5145021371 dElast +1.1e-04 terr 1.5e-03 Smid 2.6871 Ssm 2.6816 maxS 2.6871 dSmax nan Rtot [2.243, 1.658, 2.332, 1.766] sec 130
+   chi   256 maxchi   256 sw 13 E -2.5236136332 dElast -1.3e-06 terr 3.1e-04 Smid 2.8286 Ssm 2.8084 maxS 2.8286 dSmax 0.141 Rtot [2.231, 1.723, 2.276, 1.77] sec 363
+# m4labels-J0.5_L64-v2-20261211T170417Z/results/k3_J0.5_s02_L64.json  J 0.5 c3 0.6667 L 64 max_sweeps 12 mixer_off 6
+  Z 0  start ['2222', '1232', '2123', '2321', '3212', '1133', '1331', '3113']
+   chi   128 maxchi   128 sw 13 E -2.5678756876 dElast -6.5e-06 terr 1.7e-03 Smid 2.6666 Ssm 2.7489 maxS 2.8320 dSmax nan Rtot [2.0, 2.0, 2.0, 2.0] sec 125
+   chi   256 maxchi   256 sw 13 E -2.5772338003 dElast -7.0e-06 terr 2.7e-04 Smid 2.7857 Ssm 2.8476 maxS 2.9098 dSmax 0.119 Rtot [2.0, 2.0, 2.0, 2.0] sec 307
+   chi   512 maxchi   512 sw 13 E -2.5787342598 dElast +1.1e-07 terr 2.2e-05 Smid 2.8113 Ssm 2.8691 maxS 2.9268 dSmax 0.0256 Rtot [2.0, 2.0, 2.0, 2.0] sec 1015
+   chi  1024 maxchi  1024 sw 10 E -2.5788481904 dElast -1.7e-09 terr 8.4e-07 Smid 2.8138 Ssm 2.8711 maxS 2.9285 dSmax 0.00247 Rtot [2.0, 2.0, 2.0, 2.0] sec 3473
+  Z 2  start ['2132', '2231', '3122', '3221', '1313', '0323', '1142', '1214']
+   chi   128 maxchi   128 sw 13 E -2.5145021371 dElast +1.1e-04 terr 1.5e-03 Smid 2.6871 Ssm 2.6816 maxS 2.6871 dSmax nan Rtot [2.243, 1.658, 2.332, 1.766] sec 126
+   chi   256 maxchi   256 sw 13 E -2.5236136332 dElast -1.3e-06 terr 3.1e-04 Smid 2.8286 Ssm 2.8084 maxS 2.8286 dSmax 0.141 Rtot [2.231, 1.723, 2.276, 1.77] sec 320
+   chi   512 maxchi   512 sw 13 E -2.5252153974 dElast +5.1e-08 terr 2.8e-05 Smid 2.8603 Ssm 2.8368 maxS 2.8603 dSmax 0.0317 Rtot [2.227, 1.736, 2.267, 1.771] sec 1072
+   chi  1024 maxchi  1024 sw 11 E -2.5253571245 dElast -1.6e-09 terr 1.2e-06 Smid 2.8639 Ssm 2.8400 maxS 2.8639 dSmax 0.00363 Rtot [2.226, 1.738, 2.266, 1.77] sec 3646
+# m4labels-J0.5_L96-20261211T152223Z/results/k3_J0.5_s0_L96.json  J 0.5 c3 0.6667 L 96 max_sweeps 12 mixer_off 6
+  Z 0  start ['3333', '2343', '3234', '3432', '4323', '2244', '2442', '4224']
+   chi   128 maxchi   128 sw 13 E -4.3076782166 dElast +3.7e-05 terr 1.5e-03 Smid 2.8363 Ssm 2.7749 maxS 2.8473 dSmax nan Rtot [3.0, 2.999, 3.0, 3.001] sec 307
+   chi   256 maxchi   256 sw 13 E -4.3345316740 dElast -4.8e-05 terr 6.6e-04 Smid 3.0881 Ssm 3.0333 maxS 3.0881 dSmax 0.271 Rtot [3.0, 3.0, 3.0, 3.0] sec 905
+   chi   512 maxchi   512 sw 13 E -4.3430718934 dElast -2.0e-06 terr 1.9e-04 Smid 3.2241 Ssm 3.1714 maxS 3.2241 dSmax 0.141 Rtot [3.0, 3.0, 3.0, 3.0] sec 4095
+# m4labels-J0.5_L96-v2-20261211T170417Z/results/k3_J0.5_s0_L96.json  J 0.5 c3 0.6667 L 96 max_sweeps 12 mixer_off 6
+  Z 0  start ['3333', '2343', '3234', '3432', '4323', '2244', '2442', '4224']
+   chi   128 maxchi   128 sw 13 E -4.3076782166 dElast +3.7e-05 terr 1.5e-03 Smid 2.8363 Ssm 2.7749 maxS 2.8473 dSmax nan Rtot [3.0, 2.999, 3.0, 3.001] sec 286
+   chi   256 maxchi   256 sw 13 E -4.3345316740 dElast -4.8e-05 terr 6.6e-04 Smid 3.0881 Ssm 3.0333 maxS 3.0881 dSmax 0.271 Rtot [3.0, 3.0, 3.0, 3.0] sec 853
+   chi   512 maxchi   512 sw 13 E -4.3430718934 dElast -2.0e-06 terr 1.9e-04 Smid 3.2241 Ssm 3.1714 maxS 3.2241 dSmax 0.141 Rtot [3.0, 3.0, 3.0, 3.0] sec 3394
+   chi  1024 maxchi  1024 sw 13 E -4.3453452229 dElast -1.5e-07 terr 3.2e-05 Smid 3.2774 Ssm 3.2245 maxS 3.2774 dSmax 0.0533 Rtot [3.0, 3.0, 3.0, 3.0] sec 21821
+# m4labels-J1.0_L48-128-20261211T152223Z/results/k3_J1.0_s0_L48.json  J 1.0 c3 0.6667 L 48 max_sweeps 12 mixer_off 6
+  Z 0  start ['1122', '1221', '2112', '2211', '0132', '0231', '1023', '1320']
+   chi   128 maxchi   128 sw 13 E -4.0945255215 dElast -2.1e-05 terr 3.3e-04 Smid 2.6171 Ssm 2.5535 maxS 2.6171 dSmax nan Rtot [1.157, 1.26, 1.844, 1.739] sec 47
+   chi   256 maxchi   256 sw 13 E -4.0981392138 dElast -6.1e-07 terr 1.6e-05 Smid 2.5664 Ssm 2.5100 maxS 2.5664 dSmax 0.0573 Rtot [1.465, 1.461, 1.535, 1.539] sec 97
+   chi   512 maxchi   512 sw 13 E -4.0983014252 dElast -8.0e-09 terr 5.6e-08 Smid 2.5679 Ssm 2.5112 maxS 2.5679 dSmax 0.00396 Rtot [1.514, 1.476, 1.486, 1.524] sec 166
+   chi  1024 maxchi  1024 sw  9 E -4.0983026501 dElast -9.3e-10 terr 5.2e-13 Smid 2.5682 Ssm 2.5115 maxS 2.5682 dSmax 0.000709 Rtot [1.524, 1.476, 1.476, 1.524] sec 429
+   chi  1536 maxchi  1329 sw  8 E -4.0983026502 dElast -1.4e-11 terr 4.5e-24 Smid 2.5682 Ssm 2.5115 maxS 2.5682 dSmax 3.37e-06 Rtot [1.524, 1.476, 1.476, 1.524] sec 799
+# m4labels-J1.0_L48-128-20261211T152223Z/results/k3_J1.0_s0_L64.json  J 1.0 c3 0.6667 L 64 max_sweeps 12 mixer_off 6
+  Z 0  start ['2222', '1232', '2123', '2321', '3212', '1133', '1331', '3113']
+   chi   128 maxchi   128 sw 13 E -5.9552890932 dElast +4.5e-06 terr 2.0e-03 Smid 2.6396 Ssm 2.7360 maxS 2.8343 dSmax nan Rtot [2.0, 2.0, 2.0, 2.0] sec 117
+   chi   256 maxchi   256 sw 13 E -5.9740928012 dElast -1.4e-05 terr 3.6e-04 Smid 2.7750 Ssm 2.8472 maxS 2.9195 dSmax 0.135 Rtot [2.0, 2.0, 2.0, 2.0] sec 300
+   chi   512 maxchi   512 sw 13 E -5.9773904519 dElast -2.2e-09 terr 3.1e-05 Smid 2.8121 Ssm 2.8784 maxS 2.9447 dSmax 0.0371 Rtot [2.0, 2.0, 2.0, 2.0] sec 972
+   chi  1024 maxchi  1024 sw 11 E -5.9776478645 dElast +3.7e-10 terr 1.5e-06 Smid 2.8158 Ssm 2.8816 maxS 2.9473 dSmax 0.00373 Rtot [2.0, 2.0, 2.0, 2.0] sec 3045
+# m4labels-J1.0_L96-128-v2-20261211T170417Z/results/k3_J1.0_s0_L128.json  J 1.0 c3 0.6667 L 128 max_sweeps 12 mixer_off 6
+  Z 0  start ['4444', '3454', '4345', '4543', '5434', '3355', '3553', '5335']
+   chi   128 maxchi   128 sw 13 E -12.9313783797 dElast -2.0e-04 terr 1.2e-03 Smid 2.4348 Ssm 2.4860 maxS 2.7358 dSmax nan Rtot [4.0, 3.994, 4.0, 4.005] sec 470
+   chi   256 maxchi   256 sw 13 E -12.9933646918 dElast -1.5e-05 terr 6.5e-04 Smid 2.8408 Ssm 2.8928 maxS 2.9973 dSmax 0.423 Rtot [4.001, 3.999, 3.999, 4.001] sec 1279
+   chi   512 maxchi   512 sw 13 E -13.0225384376 dElast +3.3e-06 terr 2.6e-04 Smid 3.1567 Ssm 3.1947 maxS 3.2533 dSmax 0.316 Rtot [4.0, 4.0, 4.0, 4.0] sec 6044
+   chi  1024 maxchi  1024 sw 13 E -13.0337297996 dElast -1.1e-05 terr 7.6e-05 Smid 3.3337 Ssm 3.3637 maxS 3.3947 dSmax 0.177 Rtot [4.0, 4.0, 4.0, 4.0] sec 28309
+# m4labels-J1.0_L96-128-v2-20261211T170417Z/results/k3_J1.0_s0_L96.json  J 1.0 c3 0.6667 L 96 max_sweeps 12 mixer_off 6
+  Z 0  start ['3333', '2343', '3234', '3432', '4323', '2244', '2442', '4224']
+   chi   128 maxchi   128 sw 13 E -9.4544296051 dElast -1.0e-03 terr 1.8e-03 Smid 2.8496 Ssm 2.7779 maxS 2.8561 dSmax nan Rtot [3.0, 3.0, 3.0, 3.0] sec 278
+   chi   256 maxchi   256 sw 13 E -9.5030076983 dElast +6.2e-07 terr 7.6e-04 Smid 3.0908 Ssm 3.0314 maxS 3.0908 dSmax 0.27 Rtot [3.0, 3.0, 3.0, 3.0] sec 798
+   chi   512 maxchi   512 sw 13 E -9.5190796615 dElast +1.7e-06 terr 2.3e-04 Smid 3.2388 Ssm 3.1832 maxS 3.2388 dSmax 0.157 Rtot [3.0, 3.0, 3.0, 3.0] sec 3274
+   chi  1024 maxchi  1024 sw 13 E -9.5235640063 dElast +5.6e-08 terr 4.3e-05 Smid 3.3027 Ssm 3.2472 maxS 3.3027 dSmax 0.0645 Rtot [3.0, 3.0, 3.0, 3.0] sec 21004
+# m4labels-ctrl_c3_0_J0.25_L48-96-20261211T152223Z/results/noK3_J0.25_s0_L48.json  J 0.25 c3 0.0 L 48 max_sweeps 12 mixer_off 6
+  Z 0  start ['1122', '1221', '2112', '2211', '0132', '0231', '1023', '1320']
+   chi   128 maxchi   128 sw 13 E -0.4489438181 dElast -2.5e-04 terr 4.8e-05 Smid 2.5161 Ssm 2.4656 maxS 2.5161 dSmax nan Rtot [1.0, 1.914, 2.0, 1.086] sec 48
+   chi   256 maxchi   256 sw 13 E -0.4494989560 dElast -3.0e-08 terr 1.9e-07 Smid 2.5258 Ssm 2.4767 maxS 2.5258 dSmax 0.0302 Rtot [1.0, 2.0, 2.0, 1.0] sec 127
+   chi   512 maxchi   512 sw 12 E -0.4495010598 dElast -4.5e-09 terr 2.6e-11 Smid 2.5259 Ssm 2.4768 maxS 2.5259 dSmax 0.000118 Rtot [1.0, 2.0, 2.0, 1.0] sec 194
+   chi  1024 maxchi  1024 sw  8 E -0.4495010626 dElast -4.2e-10 terr 3.2e-18 Smid 2.5259 Ssm 2.4768 maxS 2.5259 dSmax 2.37e-07 Rtot [1.0, 2.0, 2.0, 1.0] sec 317
+   chi  1536 maxchi  1355 sw  8 E -0.4495010628 dElast -2.5e-11 terr 1.8e-23 Smid 2.5259 Ssm 2.4768 maxS 2.5259 dSmax 2.79e-08 Rtot [1.0, 2.0, 2.0, 1.0] sec 688
+# m4labels-ctrl_c3_0_J0.25_L48-96-20261211T152223Z/results/noK3_J0.25_s0_L64.json  J 0.25 c3 0.0 L 64 max_sweeps 12 mixer_off 6
+  Z 0  start ['2222', '1232', '2123', '2321', '3212', '1133', '1331', '3113']
+   chi   128 maxchi   128 sw 13 E -0.9437827461 dElast +1.8e-05 terr 1.2e-03 Smid 2.7000 Ssm 2.7606 maxS 2.8227 dSmax nan Rtot [2.0, 2.0, 2.0, 2.0] sec 102
+   chi   256 maxchi   256 sw 13 E -0.9477827764 dElast -1.1e-06 terr 1.1e-04 Smid 2.7820 Ssm 2.8284 maxS 2.8749 dSmax 0.082 Rtot [2.0, 2.0, 2.0, 2.0] sec 298
+   chi   512 maxchi   512 sw 13 E -0.9482158096 dElast -4.6e-08 terr 5.6e-06 Smid 2.7943 Ssm 2.8387 maxS 2.8831 dSmax 0.0123 Rtot [2.0, 2.0, 2.0, 2.0] sec 932
+# m4labels-ctrl_c3_0_J0.25_L48-96-20261211T152223Z/results/noK3_J0.25_s0_L96.json  J 0.25 c3 0.0 L 96 max_sweeps 12 mixer_off 6
+  Z 0  start ['3333', '2343', '3234', '3432', '4323', '2244', '2442', '4224']
+   chi   128 maxchi   128 sw 13 E -1.8325448022 dElast -1.0e-05 terr 1.1e-03 Smid 2.9182 Ssm 2.8473 maxS 2.9182 dSmax nan Rtot [3.0, 3.0, 3.0, 3.0] sec 275
+   chi   256 maxchi   256 sw 13 E -1.8470300037 dElast -1.1e-06 terr 5.1e-04 Smid 3.1031 Ssm 3.0448 maxS 3.1031 dSmax 0.216 Rtot [3.0, 3.0, 3.0, 3.0] sec 901
+# m4labels-ctrl_c3_0_J0.25_L64-96-v2-20261211T170417Z/results/noK3_J0.25_s0_L64.json  J 0.25 c3 0.0 L 64 max_sweeps 12 mixer_off 6
+  Z 0  start ['2222', '1232', '2123', '2321', '3212', '1133', '1331', '3113']
+   chi   128 maxchi   128 sw 13 E -0.9437827461 dElast +1.8e-05 terr 1.2e-03 Smid 2.7000 Ssm 2.7606 maxS 2.8227 dSmax nan Rtot [2.0, 2.0, 2.0, 2.0] sec 110
+   chi   256 maxchi   256 sw 13 E -0.9477827764 dElast -1.1e-06 terr 1.1e-04 Smid 2.7820 Ssm 2.8284 maxS 2.8749 dSmax 0.082 Rtot [2.0, 2.0, 2.0, 2.0] sec 323
+   chi   512 maxchi   512 sw 13 E -0.9482158096 dElast -4.6e-08 terr 5.6e-06 Smid 2.7943 Ssm 2.8387 maxS 2.8831 dSmax 0.0123 Rtot [2.0, 2.0, 2.0, 2.0] sec 998
+   chi  1024 maxchi  1024 sw  9 E -0.9482369601 dElast -1.1e-10 terr 1.0e-07 Smid 2.7950 Ssm 2.8393 maxS 2.8836 dSmax 0.000727 Rtot [2.0, 2.0, 2.0, 2.0] sec 2784
+# m4labels-ctrl_c3_0_J0.25_L64-96-v2-20261211T170417Z/results/noK3_J0.25_s0_L96.json  J 0.25 c3 0.0 L 96 max_sweeps 12 mixer_off 6
+  Z 0  start ['3333', '2343', '3234', '3432', '4323', '2244', '2442', '4224']
+   chi   128 maxchi   128 sw 13 E -1.8325448022 dElast -1.0e-05 terr 1.1e-03 Smid 2.9182 Ssm 2.8473 maxS 2.9182 dSmax nan Rtot [3.0, 3.0, 3.0, 3.0] sec 337
+   chi   256 maxchi   256 sw 13 E -1.8470300037 dElast -1.1e-06 terr 5.1e-04 Smid 3.1031 Ssm 3.0448 maxS 3.1031 dSmax 0.216 Rtot [3.0, 3.0, 3.0, 3.0] sec 980
+   chi   512 maxchi   512 sw 13 E -1.8510572072 dElast +2.5e-06 terr 1.3e-04 Smid 3.2174 Ssm 3.1605 maxS 3.2174 dSmax 0.118 Rtot [3.0, 3.0, 3.0, 3.0] sec 4185
+   chi  1024 maxchi  1024 sw 13 E -1.8520650314 dElast +3.9e-07 terr 1.9e-05 Smid 3.2575 Ssm 3.2005 maxS 3.2575 dSmax 0.0401 Rtot [3.0, 3.0, 3.0, 3.0] sec 24176

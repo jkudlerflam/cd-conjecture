@@ -1,0 +1,14 @@
+{
+  "files": [
+    "contrib/typhon_m4_labels_c_20261211/adversary/adv_ed.py",
+    "contrib/typhon_m4_labels_c_20261211/ed_k3.py",
+    "contrib/typhon_m4_labels_c_20261211/k3model.py",
+    "contrib/typhon_m4_labels_c_20261211/cfit.py",
+    "contrib/d4_starting_points_search_20261211/midrange_scoring/dmrg/occmodel.py",
+    "contrib/d4_starting_points_search_20261211/midrange_scoring/dmrg/occblock.py",
+    "contrib/d4_starting_points_search_20261211/midrange_scoring/dmrg/dmrgrun.py"
+  ],
+  "command": ["python", "contrib/typhon_m4_labels_c_20261211/adversary/adv_ed.py", "--Ls", "16,24,32,40,48", "--Js", "0.25,0.5,1.0", "--out", "../results/adv_ed.json"],
+  "seed": null,
+  "resources": {"cpus-per-task": 4, "mem": "16G", "time": "02:00:00", "qos": "short"}
+}

@@ -1,0 +1,23 @@
+{
+  "files": [
+    "contrib/typhon_m4_labels_c_20261211/adversary/adv_compdist.py",
+    "contrib/typhon_m4_labels_c_20261211/k3model.py",
+    "contrib/d4_starting_points_search_20261211/midrange_scoring/dmrg/occmodel.py",
+    "contrib/d4_starting_points_search_20261211/midrange_scoring/dmrg/occblock.py",
+    "contrib/d4_starting_points_search_20261211/midrange_scoring/dmrg/dmrgrun.py"
+  ],
+  "command": ["python", "contrib/typhon_m4_labels_c_20261211/adversary/adv_compdist.py",
+    "/home/pace/cd-conjecture/ckpt/m4labels_20261211/noK3_J0.25_s0_L64.pkl",
+    "/home/pace/cd-conjecture/ckpt/m4labels_20261211/k3_J0.25_s02_L64.pkl",
+    "/home/pace/cd-conjecture/ckpt/m4labels_20261211/k3_J0.5_s02_L64.pkl",
+    "/home/pace/cd-conjecture/ckpt/m4labels_20261211/noK3_J0.25_s0_L96.pkl",
+    "/home/pace/cd-conjecture/ckpt/m4labels_20261211/k3_J0.25_s0_L96.pkl",
+    "/home/pace/cd-conjecture/ckpt/m4labels_20261211/k3_J0.5_s0_L96.pkl",
+    "/home/pace/cd-conjecture/ckpt/m4labels_20261211/k3_J1.0_s0_L96.pkl",
+    "/home/pace/cd-conjecture/ckpt/m4labels_20261211/k3_J0.25_s0_L128.pkl",
+    "/home/pace/cd-conjecture/ckpt/m4labels_20261211/k3_J0.5_s0_L128.pkl",
+    "/home/pace/cd-conjecture/ckpt/m4labels_20261211/k3_J1.0_s0_L128.pkl",
+    "--out", "../results/compdist.json"],
+  "seed": null,
+  "resources": {"cpus-per-task": 4, "mem": "16G", "time": "02:00:00", "qos": "short"}
+}
