@@ -132,4 +132,167 @@ L = 64 even reached χ = 256 (E = −650.0414852446 against the repository's χ 
 To continue a run that hits its time limit:
 `python3 tools/typhon/typhon.py submit d2c2-indep-<job>-20261211-r3 contrib/typhon_d2_c2_reproduction_20261211/jobs/<job>.job.json`
 (finished runs are skipped, the rest resume). Then `fetch` the newest run name of each job and run
-`python analyze.py runs/typhon/<run>/results ...` in the cluster environment.
+`python3 contrib/typhon_d2_c2_reproduction_20261211/analyze.py runs/typhon/<run>/results ...` (pure Python, runs locally).
+
+## Interim results (2026-12-14)
+
+Claude Opus 5.5 subagent. **Interim; L = 256 and 512 not finished.** Read-out: `analyze.py` (now pure Python, standard
+library only) on the fetched `runs/typhon/d2c2-indep-*-20261211-r2/results/`; full output in
+[interim_analysis_20261214.txt](interim_analysis_20261214.txt). Every result file is byte-identical (md5) to the IAS
+checkpoint `record.json` of the same tag, so nothing newer exists on the cluster. All L = 128 jobs completed to
+χ = 1024. Every L = 256 and L = 512 job hit the 3-day limit (Slurm TIMEOUT) partway through its χ ladder. They were
+resubmitted as `-r3` and resume from their checkpoints. On 2026-12-14 the two seeds jobs were running and the other
+eight were pending.
+
+### Ladder tops per run
+
+For each run the table lists energy, discarded weight, variance per site, S̄₆ and the step in S̄₆ from the previous χ.
+"Partial" is the last finished sweep of a stage that had not finished. Variance is not measured below χ = 768 at L = 512.
+
+| tag | status | previous stage | last stage | partial | c_prof raw/smoothed |
+|---|---|---|---|---|---|
+| p153c_L128_P0_rand1540 | done | 768: −1290.1134159056, 4.0e-11, 2.0e-08, 1.8611 (+0.0020) | 1024: −1290.1134159298, 8.8e-12, 4.6e-09, 1.8614 (+0.0003) | – | 2.16/2.22 |
+| p153c_L128_P0_prod30 | done | 768: −1290.1134159056, 3.9e-11, 2.0e-08, 1.8611 (+0.0020) | 1024: −1290.1134159298, 8.8e-12, 4.6e-09, 1.8614 (+0.0003) | – | 2.16/2.22 |
+| p153c_L128_P1_rand1541 | done | 768: −1290.1134109250, 3.6e-11, 1.8e-08, 1.8528 (+0.0018) | 1024: −1290.1134109469, 8.1e-12, 4.1e-09, 1.8531 (+0.0003) | – | 2.17/2.22 |
+| p153c_L128_P1_prod29 | done | 768: −1290.1134109250, 3.5e-11, 1.8e-08, 1.8528 (+0.0018) | 1024: −1290.1134109469, 8.1e-12, 4.1e-09, 1.8531 (+0.0003) | – | 2.17/2.22 |
+| p153c_L256_P0_rand1560 | timed out | 512: −2570.2570970370, 1.3e-09, 8.8e-07, 2.0486 (+0.1113) | 768: −2570.2571001936, 3.7e-10, 2.3e-07, 2.0831 (+0.0345) | χ 1024 sw 0: −2570.2571008192, 9.3e-11, S̄₆ 2.0913 | 1.99/1.96 |
+| p153c_L256_P0_prod58 | done (ladder ends at 768) | 512: −2570.2570970676, 1.2e-09, 8.6e-07, 2.0350 (+0.1101) | 768: −2570.2571001928, 3.7e-10, 2.3e-07, 2.0829 (+0.0479) | – | 1.99/1.96 |
+| p153c_L256_P1_rand1561 | timed out | 768: −2570.2571184398, 3.5e-10, 2.2e-07, 2.0827 (+0.0278) | 1024: −2570.2571190098, 1.3e-10, 8.2e-08, 2.0899 (+0.0072) | – (χ 1536 not begun) | 2.08/2.05 |
+| p153c_L256_P1_prod57 | timed out | 384: −2570.2571098333, 2.6e-09, 2.0e-06, 2.0192 (+0.0739) | 512: −2570.2571154845, 1.2e-09, 8.6e-07, 2.0550 (+0.0358) | χ 768 sw 0: −2570.2571186100, 1.9e-10, S̄₆ 2.0828 | 1.77/1.74 |
+| p153c_L512_P0_rand1650 | timed out | 384: −5130.5443887882, 2.9e-09, –, 1.9774 (+0.1728) | 512: −5130.5444080940, 2.0e-09, –, 2.1359 (+0.1585) | χ 768 sw 0: −5130.5444234768, 4.5e-10, S̄₆ 2.2267 | 0.72/0.70 |
+| sym40_L128_P0_rand4010 | done | 768: −1290.1231027470, 2.6e-11, 1.1e-08, 1.8197 (+0.0014) | 1024: −1290.1231027616, 5.5e-12, 2.6e-09, 1.8199 (+0.0002) | – | 2.17/2.22 |
+| sym40_L128_P0_prod26 | done | 768: −1290.1231027469, 2.6e-11, 1.1e-08, 1.8197 (+0.0014) | 1024: −1290.1231027616, 5.5e-12, 2.6e-09, 1.8199 (+0.0002) | – | 2.17/2.22 |
+| sym40_L128_P1_rand4011 | done | 768: −1290.1231207186, 2.9e-11, 1.3e-08, 1.8326 (+0.0016) | 1024: −1290.1231207357, 6.3e-12, 3.1e-09, 1.8328 (+0.0002) | – | 2.17/2.22 |
+| sym40_L128_P1_prod27 | done | 768: −1290.1231207186, 2.8e-11, 1.3e-08, 1.8326 (+0.0016) | 1024: −1290.1231207357, 6.3e-12, 3.1e-09, 1.8328 (+0.0002) | – | 2.17/2.22 |
+| sym40_L256_P0_rand4030 | timed out | 512: −2570.2769978510, 1.1e-09, 7.1e-07, 2.0324 (+0.0337) | 768: −2570.2770003195, 3.0e-10, 1.7e-07, 2.0579 (+0.0255) | χ 1024 sw 1: −2570.2770007838, 1.0e-10, S̄₆ 2.0642 | 2.01/1.99 |
+| sym40_L256_P0_prod52 | done (ladder ends at 768) | 512: −2570.2769978500, 1.1e-09, 7.1e-07, 2.0324 (+0.0337) | 768: −2570.2770003192, 3.0e-10, 1.7e-07, 2.0579 (+0.0255) | – | 2.01/1.99 |
+| sym40_L256_P1_rand4031 | timed out | 768: −2570.2770066301, 2.9e-10, 1.7e-07, 2.0558 (+0.0244) | 1024: −2570.2770070766, 1.0e-10, 5.9e-08, 2.0619 (+0.0060) | – (χ 1536 not begun) | 2.08/2.06 |
+| sym40_L256_P1_prod51 | timed out | 384: −2570.2769997504, 2.2e-09, 1.6e-06, 2.0001 (+0.0759) | 512: −2570.2770042509, 1.0e-09, 6.8e-07, 2.0314 (+0.0314) | χ 768 sw 1: −2570.2770066353, 2.8e-10, S̄₆ 2.0561 | 1.81/1.78 |
+| sym40_L512_P1_rand4151 | timed out | 384: −5130.5846677462, 2.5e-09, –, 1.9366 (+0.1568) | 512: −5130.5846832990, 1.7e-09, –, 2.0994 (+0.1627) | – (χ 768 sweep 0 unfinished after 20 h) | 0.66/0.65 |
+| four_L128_P0_rand7000 | done | 768: −133.5645016542, 5.5e-10, 6.3e-09, 1.8551 (+0.0021) | 1024: −133.5645017604, 1.4e-10, 1.5e-09, 1.8556 (+0.0005) | – | 2.44/2.61 |
+| four_L128_P0_rand7010 | done | 768: −133.5645016542, 5.5e-10, 6.3e-09, 1.8551 (+0.0024) | 1024: −133.5645017604, 1.4e-10, 1.5e-09, 1.8556 (+0.0005) | – | 2.44/2.61 |
+| four_L128_P1_rand7001 | done | 768: −133.5642916819, 5.8e-10, 6.7e-09, 1.8276 (+0.0012) | 1024: −133.5642917939, 1.4e-10, 1.6e-09, 1.8278 (+0.0002) | – | 2.23/2.32 |
+| four_L128_P1_rand7011 | done | 768: −133.5642916819, 5.8e-10, 6.7e-09, 1.8276 (+0.0012) | 1024: −133.5642917939, 1.4e-10, 1.6e-09, 1.8278 (+0.0002) | – | 2.23/2.32 |
+| four_L256_P0_rand7100 | timed out | 768: −266.4177122319, 4.4e-09, 6.4e-08, 2.0485 (+0.0175) | 1024: −266.4177145664, 1.6e-09, 2.2e-08, 2.0534 (+0.0049) | χ 1536 sw 0: −266.4177154952, 2.1e-10, S̄₆ 2.0555 | 2.13/2.11 |
+| four_L256_P1_rand7101 | timed out | 768: −266.4177914018, 4.5e-09, 6.6e-08, 2.0575 (+0.0176) | 1024: −266.4177937991, 1.6e-09, 2.3e-08, 2.0625 (+0.0049) | χ 1536 sw 0: −266.4177947541, 2.1e-10, S̄₆ 2.0646 | 2.12/2.10 |
+
+Stop rule (|ΔE| < max(1e-9, 1e-11 L) and |ΔS̄₆| < 2e-4 between the last two sweeps):
+- At L = 128 every χ = 1024 stage ended within 2 sweeps.
+- At L = 256, p153c P1 and sym40 P1 met it at χ = 768 and 1024.
+- p153c P0 at χ = 768 ended at its sweep maximum with ΔS̄₆ = −2.1e-4 (rand) and +2.6e-4 (prod).
+- The four-term L = 256 stages ended at their sweep maximum with |ΔE| ≈ 6.5e-9.
+
+### What is converged
+
+- [numerical] **L = 128, all three models, both sectors: converged.**
+  - The S̄₆ step from χ = 768 to 1024 is 0.0002 to 0.0005, and the discarded weight is 5e-12 to 1.4e-10.
+  - The variance per site is 1.5e-9 to 4.6e-9.
+  - Random and product starts (two random seeds for the four-term chain) agree at χ = 1024 to |ΔE| ≤ 1.8e-11 and
+    |ΔS̄₆| ≤ 2.4e-7.
+- [numerical] **L = 256, P1 sector of p153c and sym40_n316 at χ = 1024: inside the registered entropy tolerance, not
+  converged in variance.**
+  - The S̄₆ step from χ = 768 to 1024 is +0.0072 and +0.0060.
+  - The variance per site is 8.2e-8 and 5.9e-8, about 20 times the L = 128 value.
+  - χ = 1536 has not started.
+- [numerical] **Not yet converged:**
+  - L = 256 P0 for both large-blockade models has only finished χ = 768. Its S̄₆ step there is 0.035 and 0.026. The partial χ = 1024 sweeps have already moved S̄₆ by +0.008 and +0.006.
+  - The four-term L = 256 runs finished χ = 1024 with a step of 0.0049, inside the tolerance. Sweep 0 of χ = 1536 has moved S̄₆ by another +0.002.
+  - **L = 512 is far from converged.** It has only finished χ = 512, with S̄₆ still rising by 0.16 per stage. Its c_prof is 0.7. The repository's χ = 2048 values are S̄₆ = 2.3195 and 2.2940, against our 2.136 and 2.099.
+
+### Ground states and agreement with the repository
+
+- [numerical] At matched χ the energies agree with the repository's codes to the 1e-10 level:
+  - p153c L = 128 at χ = 512: −1290.1134157016 (rand) and −1290.1134157020 (prod) here, against C190g's −1290.1134157022.
+  - sym40_n316 L = 128 at χ = 512: −1290.1231026155 here and in the repository.
+  - L = 256 at χ = 1024: the partial sweeps already lie at or below C190g's χ = 1024 energies. p153c P0 is 4e-8 below. sym40 P0 is 1.5e-9 below.
+  - The L = 256 χ = 1536 references (C190x1536) are 1.9e-7 to 2.5e-7 below our χ = 1024. That is consistent with their larger χ.
+- [numerical] Four-term chain:
+  - At L = 128 we get E = −133.5645017604 (P0), against the repository's −133.5645017600 (TeNPy, C190). Its central-quarter S̄ is 1.84252, against 1.84253.
+  - At L = 256 we get −266.4177145664 (P0) and −266.4177937991 (P1). §9.216 gives −266.4177145646 (P0) and −266.4177937971 (P1). Our S̄₆ is 2.0534 and 2.0625, against 2.0534 and 2.0625.
+  - So the ground-state parity flips from even at L = 128 to odd at L = 256, as §9.216 found.
+- [numerical] The ground sector is the repository's at every size:
+  - p153c: P0 at L = 128, by 5.0e-6; P1 at L = 256, by 1.8e-5 at χ = 1024 against the P0 partial.
+  - sym40_n316: P1 at L = 128, by 1.8e-5; P1 at L = 256, by 6.3e-6.
+- [numerical] Start dependence. No run fell into a higher metastable state.
+  - At L = 128 all starts coincide, as above.
+  - At L = 256 in P1 the random and product starts agree to |ΔE| ≤ 2.0e-9 and |ΔS̄₆| ≤ 3e-5 at χ = 512.
+  - In P0 at χ = 768 the agreement is 3.6e-10 and 3.5e-6 for sym40. For p153c it is 7.8e-10 and 1.9e-4, because that stage ended unconverged.
+  - The p153c P0 starts still differed by 3e-8 in energy and 0.014 in S̄₆ at χ = 512.
+
+### c from the L = 128 profile
+
+[numerical] The Calabrese–Cardy fit over l ∈ [L/4, 3L/4] at χ = 1024 reads as follows.
+- p153c and sym40_n316: 2.16 to 2.17 raw and 2.22 four-cut smoothed, in both sectors.
+- Four-term chain: 2.44/2.61 (P0) and 2.23/2.32 (P1).
+- At L = 256 and χ = 1024 the P1 runs read 2.08 (p153c) and 2.08 (sym40). §9.192 gives 2.08 and 2.09.
+
+The profile estimate falls from L = 128 to 256 toward 2. At L = 128 it is above 2 by the same amount in both models and both sectors.
+
+### Preliminary c_two(128 → 256)
+
+L = 128 is taken at χ = 1024, converged. L = 256 is taken at the χ shown. All values use W = 6 unless stated.
+
+| model | branch | L = 256 state | c_two at W = 1 / 6 / 12 / central quarter | status |
+|---|---|---|---|---|
+| p153c | ground (128 P0 → 256 P1) | χ 1024 | 1.944 / **1.978** / 2.013 / 1.984 | L = 256 step 0.0072, inside the tolerance; variance not converged; χ 1536 pending |
+| p153c | P1 → P1 | χ 1024 | 2.019 / 2.050 / 2.083 / 2.054 | same |
+| p153c | P0 → P0 | χ 768 (χ 1024 sweep 0) | 1.894 / 1.920 / 1.954 / 1.929 (W = 6 partial: 1.991) | not converged |
+| sym40_n316 | ground (128 P1 → 256 P1) | χ 1024 | 1.952 / **1.983** / 2.017 / 1.987 | L = 256 step 0.0060, inside the tolerance; variance not converged; χ 1536 pending |
+| sym40_n316 | P0 → P0 | χ 768 (χ 1024 sweep 1) | 2.035 / 2.061 / 2.094 / 2.065 (W = 6 partial: 2.115) | not converged |
+| four-term | P1 → P1 | χ 1024 (χ 1536 sweep 0) | 2.006 / 2.031 / 2.032 / 2.026 (W = 6 partial: 2.049) | step 0.0049 |
+| four-term | P0 → P0 | χ 1024 (χ 1536 sweep 0) | 1.548 / 1.712 / 1.776 / 1.762 (W = 6 partial: 1.730) | step 0.0049 |
+| four-term | ground (128 P0 → 256 P1) | χ 1024 | 1.617 / 1.790 / 1.851 / 1.838 | mixes parities |
+
+Readings:
+
+- [numerical] On the ground branch at the largest χ reached at both sizes, the large-blockade bonds read 1.978
+  (p153c) and 1.983 (sym40_n316). §9.192 reported 1.998 and 1.999 at the same χ = 1024 for L = 256. Our S̄₆(256) equals the value those numbers imply: 2.0899 and 2.0619 here, against 2.0899 and 2.0619 there. The difference comes entirely from L = 128:
+  - The repository used χ = 512 at L = 128 (S̄₆ = 1.8591 and 1.8310).
+  - Our converged χ = 1024 values are higher by 0.0023 and 0.0018, which lowers c_two by 0.020 and 0.016.
+  - The L = 256 entropy still rises with χ. The repository's χ = 1536 values (2.0938 and 2.0650) combined with our converged L = 128 would give 2.012 and 2.010. That is a projection; our own χ = 1536 runs will test it.
+  - So the reproduction at present supports c_two(128 → 256) between 1.98 (a lower bound, L = 256 at χ = 1024) and about 2.01.
+- [numerical] Sector-resolved readings spread more than the ground branch does:
+  - p153c P1 reads 2.05.
+  - sym40 P0 reads 2.06, rising to 2.12 in the partial χ = 1024 sweep.
+  - The P0 sectors at L = 256 are not converged, so the sector spread is not yet a result.
+- [numerical, correction to §9.216] At the four-term chain's even parity, §9.216 quotes c(128 → 256) = 1.83 from S̄ = 2.0534 at L = 256 and attributes most of the gap to TeNPy's 1.76 to χ convergence. The data here say that gap is a mismatch of estimators, not of convergence:
+  - 2.0534 is S̄₆ at L = 256. Our central-quarter value there is 2.0461, which is exactly TeNPy's number.
+  - 1.83 pairs that S̄₆ with the L = 128 central-quarter value 1.8425 (S̄₆ at L = 128 is 1.8556).
+  - With one estimator at both sizes the even sector reads 1.71 (W = 6) or 1.76 (central quarter), the latter equal to TeNPy's.
+  - The odd sector reads 2.03 at either estimator, as §9.216 says.
+  - The four-term two-size readings depend strongly on parity, and the ground parity flips between the sizes. A two-size c_two there needs more sizes or a parity-aware fit.
+- L = 512: no c_two(256 → 512) can be read yet. At matched χ = 512 it is 0.4 to 0.7, a pure truncation artefact.
+
+### Correlators at L = 128 (χ = 1024)
+
+These are envelope fits of block maxima over r ∈ [8, L/2], from i₀ = L/4 and i₀ = L/8; see the full output. With r ≤ 64 the power-law and exponential fits differ in rms by at most a factor of about 2. This is an indication only, not a test.
+
+- [numerical] p153c and sym40_n316, both sectors:
+  - Single-particle G₁: power-law exponent 0.18 (i₀ = L/4) and 0.23 (L/8), rms 0.03 and 0.016. The exponential fit is slightly worse, and its correlation length of 128 to 190 sites is at least L.
+  - Normal pair ⟨P†P⟩ at d = 2, 3: exponents 0.62 to 0.72, rms 0.03 against 0.06 to 0.08 for the exponential.
+  - Connected ⟨nn⟩: exponents 1.05 to 1.18, power preferred.
+  - None of these decays shows a correlation length shorter than the chain.
+  - The pair exponent is consistent with the C193b values 0.63 to 0.68 quoted in §9.224, from a different estimator.
+- [numerical] Anomalous correlators, large-blockade bonds:
+  - ⟨b b⟩ has a mean envelope of about 4e-3 (p153c) and 5e-3 to 1e-2 (sym40) that is nearly flat over r ≤ 64, with exponents −0.04 to 0.24 and rms up to 0.2.
+  - The charge-four ⟨P P⟩ is about 1e-4, 2% of the normal pair correlator. Its envelope is flat within noise, with rms 0.1 to 0.4 in log, so neither form fits and no decay law can be assigned at this size.
+  - The mean ratio |⟨PP⟩| / |⟨P†P⟩| over r ∈ [L/8, L/2] from i₀ = L/4 is 0.0214 (p153c) and 0.0240 (sym40), a ratio of 0.89. That is in the direction of §9.224's "5 to 15% below".
+  - From i₀ = L/8 the same ratio is 1.07 to 1.41. So this crude amplitude is reference-dependent and is not a coupling measurement; §9.224's calibrated estimator is the relevant one.
+- [numerical] Four-term chain: G₁ exponent 0.28 to 0.41, connected ⟨nn⟩ 1.0 to 1.26 (from i₀ = L/4 the exponential fits better, with correlation length 24 to 28), and pair 0.34 to 0.90. The fits here are noisy, with rms 0.1 to 0.25.
+- [numerical] Unlike the large-blockade bonds, the four-term chain's charge-four ⟨P P⟩ is as large as the normal pair correlator: the ratio is 0.7 to 1.0. It decays at least as slowly, with exponents mostly 0.18 to 0.33 (one fit gives 1.08). Strong anomalous pair-pair correlations at V/Δ = 4 bear on open item 6, the quartet's relevance at the four-term point. Calibrating this needs larger L.
+
+### What the `-r3` runs must deliver
+
+- **L = 256, all six large-blockade jobs and both four-term jobs.**
+  - Finish χ = 1024 in P0 and χ = 1536 in every sector, with the S̄₆ step from 1024 to 1536 below 0.01 and, ideally, the stop rule met.
+  - Bring the variance per site down from about 6e-8 toward the L = 128 level.
+  - Then re-read c_two(128 → 256) on the ground branch. The test is whether it lands near the projected 2.01 or stays at 1.98.
+  - The seeds jobs must finish χ = 768 in P1 (prod57, prod51) for the start-spread check at that χ.
+  - Measured per-sweep cost at L = 256 is 7 to 12 h at χ = 1024 and 14 h at χ = 1536 (four-term, sweep 0). The large-blockade χ = 1536 sweeps are likely 20 to 30 h. Two to three such sweeps fit in one or two further 3-day allocations.
+- **L = 512, both jobs.** They must reach χ = 1536 with the S̄₆ step below 0.01 before any c_two(256 → 512) is read.
+  - **Feasibility flag.** One χ = 768 sweep took 17.1 h (p153c). The sym40 χ = 768 sweep 0 did not finish in the last 20 h of its allocation, and that work was lost, because checkpoints are written only after each sweep.
+  - Scaling by the measured L = 256 ratios (χ 768 → 1024 about 1.5×, 1024 → 1536 about 2.2×) gives about 26 h per sweep at χ = 1024 and 55 to 65 h at χ = 1536.
+  - A single χ = 1536 sweep at L = 512 would then nearly fill a 3-day allocation, and the ladder to χ = 1536 would take roughly 10 to 15 days of 16-CPU wall time.
+  - Unless checkpointing within a sweep, or a shorter ladder (for example χ = 768 → 1536 directly), is adopted, L = 512 at χ = 1536 is at risk of never completing a sweep.
+  - The repository's own L = 512 readings came from GPU/χ = 2048 runs (§9.199, §9.203). Matching them independently at L = 512 on CPU is the expensive part of this reproduction.
+- After the runs finish: fetch the newest run name of each job, rerun `python3 analyze.py runs/typhon/<run>/results ...`, and update this section.

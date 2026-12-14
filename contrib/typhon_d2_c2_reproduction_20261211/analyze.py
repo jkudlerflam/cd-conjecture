@@ -1,6 +1,6 @@
 """Read-out for the independent reproduction (Claude Opus 5.5 subagent, 2026-12-11).
 
-usage: python analyze.py <results dir or run json> [...]      (numpy needed; run on the cluster env)
+usage: python3 analyze.py <results dir or run json> [...]      (pure Python, standard library only)
 
 Prints, for every run, the chi ladder (energy, discarded weight, Sbar_W, entropy step, variance per site,
 density) and, per model, (i) lowest-energy state per (L, sector) with the spread over initial states and the
@@ -11,8 +11,24 @@ the correlators of the final states.
 import glob
 import json
 import os
+import math
 import sys
-import numpy as np
+
+
+class _np:
+    """the few numpy operations this read-out needs, in pure Python (lists of floats)"""
+    inf = math.inf
+
+    @staticmethod
+    def log(x):
+        return [math.log(v) for v in x] if isinstance(x, (list, tuple)) else math.log(x)
+
+    @staticmethod
+    def array(x):
+        return list(x)
+
+
+np = _np
 
 # repository values: (model, L, P) -> (E_phys, chi, source)
 REF = {
@@ -55,32 +71,38 @@ def mname(rec):
 
 
 def fit_line(x, y):
-    A = np.vstack([x, np.ones_like(x)]).T
-    c, *_ = np.linalg.lstsq(A, y, rcond=None)
-    r = y - A @ c
-    return c, float(np.sqrt(np.mean(r ** 2)))
+    """least squares y = a x + b; returns ((a, b), rms residual)"""
+    n = len(x)
+    mx, my = sum(x) / n, sum(y) / n
+    sxx = sum((u - mx) ** 2 for u in x)
+    a = sum((u - mx) * (v - my) for u, v in zip(x, y)) / sxx
+    b = my - a * mx
+    rms = math.sqrt(sum((v - a * u - b) ** 2 for u, v in zip(x, y)) / n)
+    return (a, b), rms
 
 
 def envelope(r, g, w=6):
-    r, g = np.asarray(r, float), np.abs(np.asarray(g, float))
+    """block maxima of |g| over consecutive blocks of w separations"""
+    r, g = [float(v) for v in r], [abs(v) for v in g]
     xs, ys = [], []
     for k in range(0, len(r) - w + 1, w):
-        j = k + int(np.argmax(g[k:k + w]))
+        blk = g[k:k + w]
+        j = k + max(range(len(blk)), key=lambda i: blk[i])
         if g[j] > 0:
             xs.append(r[j]); ys.append(g[j])
-    return np.array(xs), np.array(ys)
+    return xs, ys
 
 
 def decay_fits(r, g, rmin, rmax):
     x, y = envelope(r, g)
-    m = (x >= rmin) & (x <= rmax)
-    x, y = x[m], y[m]
+    keep = [i for i in range(len(x)) if rmin <= x[i] <= rmax]
+    x, y = [x[i] for i in keep], [y[i] for i in keep]
     if len(x) < 4:
         return None
     (pw, _), rms_p = fit_line(np.log(x), np.log(y))
     (ex, _), rms_e = fit_line(x, np.log(y))
     return dict(power_exp=-pw, power_rms=rms_p, xi=(-1 / ex if ex < 0 else np.inf), exp_rms=rms_e,
-                better='power' if rms_p < rms_e else 'exp', n=len(x), gmin=float(y.min()))
+                better='power' if rms_p < rms_e else 'exp', n=len(x), gmin=float(min(y)))
 
 
 def main(paths):
@@ -167,6 +189,32 @@ def main(paths):
                     mt = ' | matched chi %d: S6 %.3f' % (c, 6 * (s2['Sbar6'] - s1['Sbar6']) / np.log(L2 / L1))
                 print('%-12s sector %s  %d(P%d, chi %d) -> %d(P%d, chi %d):  %s%s' % (
                     m, P, L1, a['run']['P'], sa['chi'], L2, b['run']['P'], sb['chi'], '  '.join(out), mt))
+    # ---------------------------------------------------------------- c_two(128 -> 256) chi by chi
+    print('\n######## c_two(L1 -> L2) at W = 6, L1 at its largest chi, L2 at each finished stage '
+          '(and, marked *, the last finished sweep of a stage still running)')
+    for m in models:
+        Ls = sorted(set(k[1] for k in by if k[0] == m))
+        for L1, L2 in zip(Ls[:-1], Ls[1:]):
+            for P in (0, 1, 'g'):
+                def ground(L):
+                    ks = [k for k in best if k[0] == m and k[1] == L]
+                    return min(ks, key=lambda k: best[k]['stages'][-1]['E_phys'])[2] if ks else None
+                P1_, P2_ = (ground(L1), ground(L2)) if P == 'g' else (P, P)
+                if (m, L1, P1_) not in by or (m, L2, P2_) not in by:
+                    continue
+                a = best.get((m, L1, P1_))
+                sa = a['stages'][-1]
+                row = []
+                for rec in sorted(by[(m, L2, P2_)], key=lambda r: r['run']['tag']):
+                    pts = [(st['chi'], st['Sbar6'], '') for st in rec['stages']]
+                    if rec['status'] != 'done' and rec['hist']:
+                        h = rec['hist'][-1]
+                        if not rec['stages'] or h['chi'] > rec['stages'][-1]['chi']:
+                            pts.append((h['chi'], h['Sbar6'], '*s%d' % h['sweep']))
+                    row.append('%s: ' % rec['run']['tag'] + ' '.join(
+                        '%d%s %.3f' % (c, t, 6 * (s - sa['Sbar6']) / math.log(L2 / L1)) for c, s, t in pts if c >= 256))
+                print('%-11s %s  L1=%d P%d chi %d S6 %.5f -> L2=%d P%d | %s' % (
+                    m, P, L1, P1_, sa['chi'], sa['Sbar6'], L2, P2_, ' || '.join(row)))
     # ---------------------------------------------------------------- correlators
     print('\n######## correlator envelopes, reference i0 = L/4, r in [8, L/2]: power-law exponent vs correlation length')
     for key in sorted(best):
@@ -175,30 +223,33 @@ def main(paths):
             continue
         L = key[1]
         c = st['corr']
-        d = c['ref%d' % (L // 4)]
-        i0, js = d['i0'], np.array(d['j'])
-        print('%s L=%d P=%d chi=%d' % (key[0], L, key[2], st['chi']))
-        for name in ('G1', 'nn_conn', 'anom2', 'pair2', 'pair3', 'quart2', 'quart3'):
-            if name == 'nn_conn':
-                g = np.array(d['nn_conn'])
-                jj = js
-            else:
-                g = np.array(d[name + '_re']) + 1j * np.array(d[name + '_im'])
-                jj = js if len(g) == len(js) else np.array([j for j in js if j > i0 + int(name[-1])])
-            f = decay_fits(jj - i0, g, 8, L // 2)
-            if f:
-                print('   %-8s power-law exponent %.3f (rms %.3f) | exp xi %.1f (rms %.3f) -> %s;  |g| at largest r %.2e' % (
-                    name, f['power_exp'], f['power_rms'], f['xi'], f['exp_rms'], f['better'], f['gmin']))
+        for ref in (L // 4, L // 8):
+            d = c.get('ref%d' % ref)
+            if d is None:
+                continue
+            i0, js = d['i0'], list(d['j'])
+            print('%s L=%d P=%d chi=%d (%s) i0=%d' % (key[0], L, key[2], st['chi'], best[key]['run']['tag'], i0))
+            for name in ('G1', 'nn_conn', 'anom2', 'pair2', 'pair3', 'quart2', 'quart3'):
+                if name == 'nn_conn':
+                    g = list(d['nn_conn'])
+                else:
+                    g = [complex(a, b) for a, b in zip(d[name + '_re'], d[name + '_im'])]
+                rr = [j - i0 for j in js]
+                f = decay_fits(rr, g, 8, L // 2)
+                if f:
+                    print('   %-8s power-law exponent %.3f (rms %.3f) | exp xi %.1f (rms %.3f) -> %s;  |g| at largest r %.2e' % (
+                        name, f['power_exp'], f['power_rms'], f['xi'], f['exp_rms'], f['better'], f['gmin']))
+                    sel = [abs(v) for rv, v in zip(rr, g) if L // 8 <= rv <= L // 2]
+                    print('            mean |g| over r in [L/8, L/2]: %.3e' % (sum(sel) / len(sel)))
         for sep in (1, 2, 3):
-            v = np.abs(np.array(c['P1pt_sep%d_re' % sep]) + 1j * np.array(c['P1pt_sep%d_im' % sep]))
-            x = np.arange(len(v))
-            dist = np.minimum(x, len(v) - 1 - x) + 1
-            f = decay_fits(dist[: len(v) // 2], v[: len(v) // 2], 8, L // 2)
-            mid = float(np.mean(v[L // 2 - 8: L // 2 + 8]))
+            v = [abs(complex(a, b)) for a, b in zip(c['P1pt_sep%d_re' % sep], c['P1pt_sep%d_im' % sep])]
+            n = len(v)
+            dist = [min(x, n - 1 - x) + 1 for x in range(n)]
+            f = decay_fits(dist[: n // 2], v[: n // 2], 8, L // 2)
+            mid = sum(v[L // 2 - 8: L // 2 + 8]) / len(v[L // 2 - 8: L // 2 + 8])
             if f:
                 print('   <b_i b_i+%d> vs edge distance: power %.3f (rms %.3f) | exp xi %.1f (rms %.3f) -> %s; mean at centre %.2e' % (
                     sep, f['power_exp'], f['power_rms'], f['xi'], f['exp_rms'], f['better'], mid))
-
 
 if __name__ == '__main__':
     main(sys.argv[1:])
