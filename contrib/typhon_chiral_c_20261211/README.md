@@ -1,7 +1,8 @@
 # Typhon: does the interacting chiral d = 8 model keep c = F at small t? (n = 2, 3)
 
-2026-12-11. Claude Opus 5.5 for Sal Pace. **Status: smoke run validated; production runs submitted, results
-pending. No human review.** Tags as in CONTRIBUTING: [exact] exact given the inputs, [numerical] DMRG or
+2026-12-11, results 2026-12-14. Claude Opus 5.5 for Sal Pace. **Status: all eight production ladders finished and
+analysed ([Results](#results-2026-12-14)). Numerical, on a proxy model; most rows are undecided by the pre-registered
+criteria. No human review.** Tags as in CONTRIBUTING: [exact] exact given the inputs, [numerical] DMRG or
 floating point, [heuristic RG] the one-loop patch RG of `d8_fragility_20261211/rg/fragility.py`.
 
 ## Question and why this calculation
@@ -96,7 +97,7 @@ optimistic.
 | `n3e10_L64` | n3e10 | 3 | 64 | 0, 0.0025, 0.03, 0.1, 0.3 | 64, 128, 256 | short |
 | `n3e10_L128` | n3e10 | 3 | 128 | same | 64 … 384 | medium |
 
-The smallest nonzero λ is ≈ λ_HF of each member. The runtimes are extrapolated from the smoke run, which took
+The resources above are those of the first (cancelled) batch. The analysed v2 batch used 4 CPU with 4 G (short) or 8 G (medium); see [Runs](#runs). The smallest nonzero λ is ≈ λ_HF of each member. The runtimes are extrapolated from the smoke run, which took
 55–80 s per (λ, χ = 64) stage at 48 sites on 2 CPUs and was dominated by overhead. They are uncertain by a factor of
 a few. The `--budget-h` guard stops starting new stages before the wall limit, and each stage is appended to the
 JSONL as it completes. A time-out therefore loses only the running stage, and the χ-outer order still leaves a full
@@ -135,24 +136,210 @@ superseded.
 |---|---|
 | `chiralc.py` | proxy construction, checks, DMRG ladder. It imports `d8_fragility_20261211/rg/{apply,fragility}.py` (Fermi data, vertex projection, one-loop flow) and `c_numerics_20261211/pipeline/cfit.py` (c_open), unchanged. |
 | `jobs/*.job.json` | Typhon recipes: every local import and input is listed. |
+| `analyse.py` | Pure-Python analysis of the v2 JSONL. It gives per-χ tables, the control subtraction, Δc_2L, the energy check, the README classification and the v1/v2 comparison (`--compact` prints the README table). |
+| `resume_smoke.sh` | Interrupt-resume test of `--ckpt`. |
 
 Reproduce: from the repo root, run `python3 tools/typhon/typhon.py submit <run> contrib/typhon_chiral_c_20261211/jobs/<job>.job.json`,
 then `fetch <run>`. Results land in `runs/typhon/<run>/results/` (`*.jsonl`: one meta line, then one line per (χ, λ)).
 
-## Runs submitted 2026-12-11 (results pending)
+## Runs
 
-| run | Slurm | state at submission |
-|---|---:|---|
-| chiralc-smoke-20261211T150825Z | 17964047 | COMPLETED 0:0 (validated smoke) |
-| chiralc-n2e4_L96-20261211T151715Z | 17964083 | RUNNING |
-| chiralc-n2e4_L192-20261211T151715Z | 17964084 | RUNNING |
-| chiralc-n2e6_L96-20261211T151715Z | 17964085 | RUNNING |
-| chiralc-n2e6_L192-20261211T151715Z | 17964087 | RUNNING |
-| chiralc-n3e9_L64-20261211T151715Z | 17964088 | RUNNING |
-| chiralc-n3e9_L128-20261211T151715Z | 17964090 | RUNNING |
-| chiralc-n3e10_L64-20261211T151715Z | 17964091 | RUNNING |
-| chiralc-n3e10_L128-20261211T151715Z | 17964092 | RUNNING |
+The first production batch (`*-20261211T151715Z`, 8 CPU and 24 G each) was cancelled by the user after about
+1 h 20 min, when checkpointing was added. Its partial JSONL is kept and is superseded. The analysed batch is
+`*-v2-20261211T163749Z`: 4 CPU and 4 G (short) or 8 G (medium), with `--ckpt`. The checkpoint/resume path was first
+checked by `chiralc-resume-smoke-20261211T163036Z` (Slurm 17964360, `resume_smoke.sh`). States are from `sacct`,
+checked 2026-12-14.
 
-Fetch with `python3 tools/typhon/typhon.py fetch <run>`. Each `results/<member>_L<L>.jsonl` has one meta line
-(the proxy, its checks, and the per-t² proxy HF shift), then one line per (χ, λ) with c_est = F + Δc, dc_spread,
-S_cells, trunc_err, leg densities and the one-loop verdicts.
+| run | Slurm | state | elapsed | node |
+|---|---:|---|---:|---|
+| chiralc-smoke-20261211T150825Z | 17964047 | COMPLETED 0:0 (validated smoke) | 0:08:36 | |
+| chiralc-{n2e4_L96, n2e4_L192, n2e6_L96, n2e6_L192, n3e9_L64, n3e9_L128, n3e10_L64, n3e10_L128}-20261211T151715Z | 17964083, 84, 85, 87, 88, 90, 91, 92 | CANCELLED (superseded v1, partial) | ≈ 1:20 | |
+| chiralc-n2e4_L96-v2-20261211T163749Z | 17964370 | COMPLETED 0:0 | 3:01:38 | typhon-node1 |
+| chiralc-n2e4_L192-v2-20261211T163749Z | 17964369 | COMPLETED 0:0 | 10:54:48 | typhon-node1 |
+| chiralc-n2e6_L96-v2-20261211T163749Z | 17964372 | COMPLETED 0:0 | 2:43:05 | typhon-node1 |
+| chiralc-n2e6_L192-v2-20261211T163749Z | 17964371 | COMPLETED 0:0 | 13:07:18 | typhon-node1 |
+| chiralc-n3e9_L64-v2-20261211T163749Z | 17964376 | COMPLETED 0:0 | 4:24:25 | typhon-node6 |
+| chiralc-n3e9_L128-v2-20261211T163749Z | 17964375 | COMPLETED 0:0 | 18:13:32 | typhon-node6 |
+| chiralc-n3e10_L64-v2-20261211T163749Z | 17964374 | COMPLETED 0:0 | 4:40:00 | typhon-node6 |
+| chiralc-n3e10_L128-v2-20261211T163749Z | 17964373 | COMPLETED 0:0 | 18:10:27 | typhon-node6 |
+
+Every v2 ladder completed all its (λ, χ) stages within budget. The χ values were 64, 128 and 256 at L = 96 (n = 2)
+or L = 64 (n = 3), and up to 384 at 2L. The results are in `runs/typhon/<run>/results/<member>_L<L>.jsonl`. Each file
+has one meta line, then one line per (χ, λ), which records c_est = F + Δc, dc_spread, S_cells, trunc_err, the leg
+densities, the energy and the one-loop verdicts.
+
+## Results (2026-12-14)
+
+The analysis script is `python3 contrib/typhon_chiral_c_20261211/analyse.py`. It is pure Python and reads the v2
+JSONL. It prints the full per-χ table, the classifications and the v1/v2 check. `analyse.py --compact` prints the
+table below.
+
+### What the data look like overall [numerical]
+
+1. **The λ = 0 control is not χ-converged at any L.** It should give Δc = 0 exactly. At χ_max it gives the following.
+
+   | member | Δc at L | Δc at 2L |
+   |---|---:|---:|
+   | n2e4 | −0.05 (L = 96) | −0.17 (L = 192) |
+   | n2e6 | −0.11 (L = 96) | −0.32 (L = 192) |
+   | n3e9 | −1.20 (L = 64) | −2.12 (L = 128) |
+   | n3e10 | −1.32 (L = 64) | −2.00 (L = 128) |
+
+   At 2L, Δc still rises by 0.26 to 0.47 per χ step. For F = 3 the control also fails trunc_err < 1e-6, with values
+   from 1.4e-6 to 2.5e-6. Almost every stage stopped at the 30-sweep cap (recorded `sweeps` = 31), not at the ΔE/ΔS
+   stopping test. So the raw "converged in χ" criterion fails for every weak- and intermediate-coupling row. Only
+   low-entanglement strong-coupling states meet it: n2e4 at λ = 1, n2e6 at λ = 0.3 and 1, and n3e10 at λ = 0.3.
+2. **Control subtraction.** Each λ > 0 is compared with the control at the same (L, χ), through Δc − Δc₀ and
+   ΔS_mid − ΔS₀. This assumes the truncation bias is the same with and without the interaction. That is plausible
+   only while the state stays close to the free one. A subtracted quantity is called "χ-stable" if it changes by less
+   than 0.05 (Δc) or 0.01 (ΔS_mid) between the two largest χ.
+3. **Second estimator.** The analysis also uses the two-size midpoint estimator
+   Δc_2L = 6 [ΔS_mid(2L) − ΔS_mid(L)] / ln 2, raw and control-subtracted. An L-independent shift of ΔS cancels in it.
+   Moved Fermi points shift S_free in this way. It is evaluated at (χ_max(L), χ_max(2L)) and at the previous pair; the
+   difference between the two measures how stable it is in χ.
+4. **Reproducibility.** The cancelled v1 stages can be compared with v2 at the same (L, λ, χ).
+   * For n = 2 at λ ≤ 0.1 they agree to |ΔE| ≤ 3e-4 and |Δ(Δc)| ≤ 0.01.
+   * For n = 3 at χ = 64, which is far from converged, they differ by up to ΔE = 1.4e-2 and Δ(Δc) = 0.25, even at
+     λ ≤ 0.005.
+   * At strong coupling, two cold starts can land in different states. For n2e6 at L = 192, λ = 0.3 and χ = 64, the
+     energies agree to 4e-5 but Δc differs by 3.7. The energies differ by 0.34 for n3e10 (L = 64, λ = 0.1, χ = 64) and
+     by 0.11 for n3e9 (L = 64, λ = 0.3, χ = 64).
+5. **Energy sanity.** E(2L) − 2E(L) at χ_max is approximately minus the boundary energy. For every control it lies
+   between −0.29 and −0.37. For every other row, apart from the three below, it lies between −0.31 and −0.92. It is
+   **positive** for n2e4 at λ = 1 (+0.77), n2e6 at λ = 0.3 (+0.24) and n2e6 at λ = 1 (+4.0). In the last case E/L is
+   0.02 higher at L = 192 than at L = 96. In these three cases the 2L state is probably not the continuation of the L
+   state: it may contain a domain wall, or be metastable from the cold product start.
+
+### Table: two largest χ per (member, λ, L)
+
+The flags are as follows.
+
+* `t`: trunc_err(χ_max) < 1e-6.
+* `c`: |Δc(χ_max) − Δc(χ_prev)| < 0.05.
+* `S`: |S_mid(χ_max) − S_mid(χ_prev)| < 0.01.
+* `¬` marks a failed test.
+* `sub:` gives the c and S tests for the control-subtracted quantities.
+
+The window spread follows each Δc. At λ = 0 the leg densities are the free fillings. The one-loop columns read
+`reason@l_end` for the size-L cut and for the infinite cut. `lmax` means no runaway before the cut; `strong` means
+runaway at l_end.
+
+| member | λ | λ/λ_HF | λ/λ_c^1L | L | χ | Δc | Δc−Δc₀ | ΔS_mid−ΔS₀ (χ_max) | trunc (χ_max) | flags | leg densities | one loop size_L / ∞ |
+|---|---:|---:|---:|---:|---|---|---|---:|---:|---|---|---|
+| n2e4 | 0 | 0 | 0 | 96 | 128→256 | -0.37→-0.05 (±0.02) | control | -0.006 (ΔS_mid) | 2.8e-08 | t¬c¬S | 0.667/0.083 | - |
+| n2e4 | 0 | 0 | 0 | 192 | 256→384 | -0.43→-0.17 (±0.05) | control | -0.021 (ΔS_mid) | 2.5e-08 | t¬c¬S | 0.661/0.078 | - |
+| n2e4 | 0.01 | 0.77 | 0.015 | 96 | 128→256 | -0.41→-0.06 (±0.02) | -0.04→-0.01 | +0.001 | 5.0e-08 | t¬c¬S sub:cS | 0.667/0.083 | lmax@2.26/lmax@2.65 |
+| n2e4 | 0.01 | 0.77 | 0.015 | 192 | 256→384 | -0.48→-0.21 (±0.06) | -0.06→-0.04 | -0.002 | 4.1e-08 | t¬c¬S sub:cS | 0.661/0.078 | lmax@2.95/lmax@2.65 |
+| n2e4 | 0.03 | 2.3 | 0.044 | 96 | 128→256 | -0.51→-0.09 (±0.02) | -0.14→-0.04 | +0.006 | 8.3e-08 | t¬c¬S sub:¬c¬S | 0.666/0.084 | lmax@2.26/lmax@2.65 |
+| n2e4 | 0.03 | 2.3 | 0.044 | 192 | 256→384 | -0.60→-0.28 (±0.08) | -0.17→-0.11 | -0.005 | 6.7e-08 | t¬c¬S sub:¬c¬S | 0.661/0.078 | lmax@2.95/lmax@2.65 |
+| n2e4 | 0.1 | 7.7 | 0.15 | 96 | 128→256 | -0.77→-0.16 (±0.04) | -0.40→-0.11 | +0.044 | 2.4e-07 | t¬c¬S sub:¬c¬S | 0.663/0.087 | lmax@2.26/lmax@2.65 |
+| n2e4 | 0.1 | 7.7 | 0.15 | 192 | 256→384 | -0.88→-0.47 (±0.12) | -0.45→-0.30 | +0.003 | 1.6e-07 | t¬c¬S sub:¬c¬S | 0.659/0.081 | lmax@2.95/lmax@2.65 |
+| n2e4 | 0.3 | 23 | 0.44 | 96 | 128→256 | -0.85→-0.53 (±0.31) | -0.47→-0.48 | -0.143 | 1.8e-07 | t¬c¬S sub:cS | 0.632/0.118 | lmax@2.26/lmax@2.65 |
+| n2e4 | 0.3 | 23 | 0.44 | 192 | 256→384 | -1.16→-0.98 (±0.11) | -0.74→-0.80 | -0.264 | 9.9e-08 | t¬c¬S sub:¬cS | 0.630/0.110 | lmax@2.95/lmax@2.65 |
+| n2e4 | 1 | 77 | 1.5 | 96 | 128→256 | -0.70→-0.69 (±0.43) | -0.33→-0.64 | -0.458 | 5.4e-10 | tcS sub:¬c¬S | 0.476/0.274 | strong@0.02/strong@0.02 |
+| n2e4 | 1 | 77 | 1.5 | 192 | 256→384 | -0.95→-0.94 (±0.10) | -0.52→-0.77 | -0.570 | 3.5e-10 | tcS sub:¬c¬S | 0.471/0.269 | strong@0.02/strong@0.02 |
+| n2e6 | 0 | 0 | 0 | 96 | 128→256 | -0.58→-0.11 (±0.03) | control | -0.014 (ΔS_mid) | 2.5e-07 | t¬c¬S | 0.740/0.260 | - |
+| n2e6 | 0 | 0 | 0 | 192 | 256→384 | -0.68→-0.32 (±0.08) | control | -0.043 (ΔS_mid) | 2.1e-07 | t¬c¬S | 0.740/0.255 | - |
+| n2e6 | 0.01 | 0.14 | 0.13 | 96 | 128→256 | -0.57→-0.12 (±0.03) | +0.01→-0.01 | -0.001 | 3.4e-07 | t¬c¬S sub:cS | 0.740/0.260 | lmax@2.26/lmax@7.20 |
+| n2e6 | 0.01 | 0.14 | 0.13 | 192 | 256→384 | -0.66→-0.30 (±0.08) | +0.02→+0.01 | +0.003 | 2.8e-07 | t¬c¬S sub:cS | 0.740/0.255 | lmax@2.95/lmax@7.20 |
+| n2e6 | 0.03 | 0.41 | 0.4 | 96 | 128→256 | -0.65→-0.15 (±0.04) | -0.06→-0.04 | -0.010 | 4.9e-07 | t¬c¬S sub:cS | 0.739/0.261 | lmax@2.26/lmax@7.20 |
+| n2e6 | 0.03 | 0.41 | 0.4 | 192 | 256→384 | -0.69→-0.31 (±0.09) | -0.01→+0.01 | +0.007 | 3.8e-07 | t¬c¬S sub:cS | 0.739/0.256 | lmax@2.95/lmax@7.20 |
+| n2e6 | 0.1 | 1.4 | 1.3 | 96 | 128→256 | -1.02→-0.64 (±0.06) | -0.44→-0.53 | -0.283 | 3.5e-07 | t¬c¬S sub:¬cS | 0.734/0.266 | lmax@2.26/strong@4.54 |
+| n2e6 | 0.1 | 1.4 | 1.3 | 192 | 256→384 | +0.68→+0.96 (±0.30) | +1.35→+1.28 | +0.022 | 5.3e-07 | t¬c¬S sub:¬c¬S | 0.731/0.264 | lmax@2.95/strong@4.54 |
+| n2e6 | 0.3 | 4.1 | 4 | 96 | 128→256 | -1.74→-1.74 (±0.07) | -1.16→-1.63 | -1.158 | 1.9e-10 | tcS sub:¬c¬S | 0.674/0.326 | strong@1.18/strong@1.18 |
+| n2e6 | 0.3 | 4.1 | 4 | 192 | 256→384 | +8.01→+7.97 (±3.81) | +8.69→+8.29 | -0.256 | 1.2e-08 | tcS sub:¬c¬S | 0.672/0.323 | strong@1.18/strong@1.18 |
+| n2e6 | 1 | 14 | 13 | 96 | 128→256 | -1.87→-1.87 (±0.08) | -1.29→-1.76 | -1.455 | 1.7e-14 | tcS sub:¬c¬S | 0.569/0.431 | strong@0.02/strong@0.02 |
+| n2e6 | 1 | 14 | 13 | 192 | 256→384 | +5.52→+5.45 (±2.58) | +6.20→+5.76 | -0.800 | 5.9e-11 | t¬cS sub:¬c¬S | 0.569/0.426 | strong@0.02/strong@0.02 |
+| n3e9 | 0 | 0 | 0 | 64 | 128→256 | -2.40→-1.20 (±0.35) | control | -0.157 (ΔS_mid) | 2.5e-06 | ¬t¬c¬S | 0.875/0.484/0.109 | - |
+| n3e9 | 0 | 0 | 0 | 128 | 256→384 | -2.59→-2.12 (±0.41) | control | -0.323 (ΔS_mid) | 1.4e-06 | ¬t¬c¬S | 0.867/0.492/0.117 | - |
+| n3e9 | 0.005 | 0.91 | 0.043 | 64 | 128→256 | -2.40→-1.28 (±0.34) | -0.00→-0.08 | -0.016 | 2.7e-06 | ¬t¬c¬S sub:¬cS | 0.875/0.484/0.109 | lmax@1.86/lmax@6.20 |
+| n3e9 | 0.005 | 0.91 | 0.043 | 128 | 256→384 | -2.62→-2.24 (±0.44) | -0.03→-0.12 | -0.023 | 1.8e-06 | ¬t¬c¬S sub:¬cS | 0.867/0.492/0.117 | lmax@2.55/lmax@6.20 |
+| n3e9 | 0.03 | 5.5 | 0.26 | 64 | 128→256 | -2.68→-1.71 (±0.36) | -0.28→-0.51 | -0.108 | 6.0e-06 | ¬t¬c¬S sub:¬c¬S | 0.867/0.485/0.118 | lmax@1.86/lmax@6.20 |
+| n3e9 | 0.03 | 5.5 | 0.26 | 128 | 256→384 | -3.06→-2.79 (±0.50) | -0.47→-0.67 | -0.164 | 3.6e-06 | ¬t¬c¬S sub:¬cS | 0.863/0.492/0.122 | lmax@2.55/lmax@6.20 |
+| n3e9 | 0.1 | 18 | 0.85 | 64 | 128→256 | -3.03→-2.54 (±0.55) | -0.63→-1.34 | -0.604 | 4.1e-06 | ¬t¬c¬S sub:¬c¬S | 0.819/0.470/0.180 | lmax@1.86/lmax@6.20 |
+| n3e9 | 0.1 | 18 | 0.85 | 128 | 256→384 | -2.10→-1.96 (±1.01) | +0.49→+0.17 | -0.643 | 2.3e-06 | ¬t¬c¬S sub:¬c¬S | 0.818/0.477/0.181 | lmax@2.55/lmax@6.20 |
+| n3e9 | 0.3 | 55 | 2.6 | 64 | 128→256 | +1.63→-3.97 (±0.86) | +4.03→-2.77 | -1.160 | 1.9e-07 | t¬c¬S sub:¬c¬S | 0.632/0.474/0.363 | strong@1.37/strong@1.37 |
+| n3e9 | 0.3 | 55 | 2.6 | 128 | 256→384 | -5.40→-4.40 (±1.38) | -2.81→-2.28 | -1.237 | 7.9e-08 | t¬c¬S sub:¬c¬S | 0.625/0.492/0.359 | strong@1.37/strong@1.37 |
+| n3e10 | 0 | 0 | 0 | 64 | 128→256 | -2.39→-1.32 (±0.43) | control | -0.197 (ΔS_mid) | 2.2e-06 | ¬t¬c¬S | 0.875/0.500/0.125 | - |
+| n3e10 | 0 | 0 | 0 | 128 | 256→384 | -2.40→-2.00 (±0.24) | control | -0.380 (ΔS_mid) | 1.8e-06 | ¬t¬c¬S | 0.875/0.500/0.125 | - |
+| n3e10 | 0.0025 | 1 | 0.035 | 64 | 128→256 | -2.39→-1.34 (±0.43) | -0.00→-0.02 | -0.006 | 2.8e-06 | ¬t¬c¬S sub:cS | 0.875/0.500/0.125 | lmax@1.86/lmax@9.20 |
+| n3e10 | 0.0025 | 1 | 0.035 | 128 | 256→384 | -2.40→-2.03 (±0.24) | +0.00→-0.03 | -0.010 | 1.9e-06 | ¬t¬c¬S sub:cS | 0.875/0.500/0.125 | lmax@2.55/lmax@9.20 |
+| n3e10 | 0.03 | 12 | 0.42 | 64 | 128→256 | -2.90→-1.95 (±0.53) | -0.51→-0.62 | -0.131 | 6.2e-06 | ¬t¬c¬S sub:¬c¬S | 0.871/0.500/0.129 | lmax@1.86/lmax@9.20 |
+| n3e10 | 0.03 | 12 | 0.42 | 128 | 256→384 | -2.57→-2.72 (±0.39) | -0.16→-0.72 | -0.128 | 3.8e-06 | ¬t¬c¬S sub:¬c¬S | 0.868/0.500/0.132 | lmax@2.55/lmax@9.20 |
+| n3e10 | 0.1 | 40 | 1.4 | 64 | 128→256 | -2.24→-2.05 (±0.64) | +0.15→-0.73 | -0.762 | 1.5e-06 | ¬t¬c¬S sub:¬c¬S | 0.808/0.500/0.191 | lmax@1.86/strong@4.49 |
+| n3e10 | 0.1 | 40 | 1.4 | 128 | 256→384 | -6.33→-2.97 (±0.30) | -3.93→-0.97 | -0.921 | 6.6e-07 | t¬c¬S sub:¬c¬S | 0.807/0.500/0.192 | lmax@2.55/strong@4.49 |
+| n3e10 | 0.3 | 1.2e+02 | 4.2 | 64 | 128→256 | -2.34→-2.34 (±0.78) | +0.05→-1.02 | -1.391 | 5.8e-09 | tcS sub:¬c¬S | 0.622/0.500/0.378 | strong@1.18/strong@1.18 |
+| n3e10 | 0.3 | 1.2e+02 | 4.2 | 128 | 256→384 | -3.03→-3.03 (±0.24) | -0.62→-1.03 | -1.578 | 6.9e-10 | tcS sub:¬c¬S | 0.622/0.500/0.378 | strong@1.18/strong@1.18 |
+
+### Classification per (member, λ) [numerical]
+
+The README criteria use the raw estimator at χ_max of both L. "Δc ≲ −0.7" is read with a tolerance of 0.05. The
+control-subtracted reading is listed alongside it. **It is not a pre-registered criterion.**
+
+| member | λ | λ/λ_HF | λ/λ_c^1L | one loop (size L / ∞) | README verdict | control-subtracted reading |
+|---|---:|---:|---:|---|---|---|
+| n2e4 | 0.01 | 0.77 | 0.015 | none / none | undecided (control not χ-converged) | Δc−Δc₀ −0.01 → −0.04, χ-stable; Δc_2L −0.03. Consistent with c = F up to L = 192. |
+| n2e4 | 0.03 | 2.3 | 0.044 | none / none | undecided | −0.04 → −0.11, not χ-stable (moves toward 0 with χ); Δc_2L −0.10 |
+| n2e4 | 0.1 | 7.7 | 0.15 | none / none | undecided | −0.11 → −0.30. At 2L it moves toward 0 with χ (−0.45 → −0.30). ΔS_mid−ΔS₀ is +0.04 and +0.003. Δc_2L −0.35 (−0.13 at χ_prev). |
+| n2e4 | 0.3 | 23 | 0.44 | none / none | undecided (raw Δc −0.53 → −0.98, not χ-converged) | −0.48 → −0.80. ΔS_mid−ΔS₀ goes −0.14 → −0.26 and is χ-stable to 0.003 at 2L. Δc_2L −1.05 (−0.97 at χ_prev). **Leans toward losing one mode.** Leg fillings moved by about 0.03. |
+| n2e4 | 1 | 77 | 1.5 | runaway at l = 0.02 / same | **loses modes** (raw converged, −0.69 → −0.94, so c ≈ 1.06 at L = 192) | Raw Δc_2L −1.10, χ-stable. Energy flag: E(2L) − 2E(L) = +0.77. Fermi points far from the bare ones (legs 0.47/0.27 against 0.66/0.08). |
+| n2e6 | 0.01 | 0.14 | 0.13 | none / none | undecided (control not χ-converged) | −0.01 → +0.01, χ-stable; Δc_2L +0.04. Consistent with c = F up to L = 192. |
+| n2e6 | 0.03 | 0.41 | 0.40 | none / none | undecided (control not χ-converged) | −0.04 → +0.01, χ-stable; Δc_2L +0.15. Consistent with c = F up to L = 192. |
+| n2e6 | 0.1 | 1.4 | 1.3 | none / runaway at 4.54 | undecided | At L = 96: −0.53, ΔS_mid−ΔS₀ −0.28, χ-stable. At L = 192: +1.28, ΔS_mid−ΔS₀ +0.02. The two contradict each other, and Δc_2L = +2.6 is unphysical. |
+| n2e6 | 0.3 | 4.1 | 4.0 | runaway at 1.18 / same | undecided (the L = 192 estimator fails: Δc +8 ± 3.8) | At L = 96 alone: converged, Δc = −1.74 ± 0.07, so c ≈ 0.26. Energy flag +0.24 at 2L. |
+| n2e6 | 1 | 14 | 13 | runaway at 0.02 / same | undecided (the L = 192 estimator fails: Δc +5.5 ± 2.6) | At L = 96 alone: converged, Δc = −1.87 ± 0.08, so c ≈ 0.13. Energy flag +4.0 at 2L. |
+| n3e9 | 0.005 | 0.91 | 0.043 | none / none | undecided (control Δc −1.2 and −2.1) | −0.08 → −0.12, not χ-stable. ΔS_mid−ΔS₀ −0.016 and −0.023. Δc_2L −0.05. |
+| n3e9 | 0.03 | 5.5 | 0.26 | none / none | undecided | −0.51 → −0.67; Δc_2L −0.48 (−0.36 at χ_prev) |
+| n3e9 | 0.1 | 18 | 0.85 | none / none | undecided | −1.34 → +0.17, while ΔS_mid−ΔS₀ is −0.60 and −0.64. The two do not agree. |
+| n3e9 | 0.3 | 55 | 2.6 | runaway at 1.37 / same | undecided | −2.77 → −2.28, with a spread of up to 1.4. Subtracted Δc_2L −0.67 at χ_max and −5.9 at χ_prev. Not converged. |
+| n3e10 | 0.0025 | 1.0 | 0.035 | none / none | undecided (control Δc −1.3 and −2.0) | −0.02 → −0.03, χ-stable; Δc_2L −0.03. Consistent with c = F up to L = 128. |
+| n3e10 | 0.03 | 12 | 0.42 | none / none | undecided | The slope estimator gives −0.62 → −0.72, not χ-stable. But Δc_2L = +0.02 and ΔS_mid−ΔS₀ ≈ −0.13 at both L. The estimators disagree. |
+| n3e10 | 0.1 | 40 | 1.4 | none / runaway at 4.49 | undecided | −0.73 → −0.97. At L = 128 the state changed between χ = 256 and 384: E dropped by 0.22 and the leg densities moved. |
+| n3e10 | 0.3 | 120 | 4.2 | runaway at 1.18 / same | **loses modes** (raw converged, −2.34 → −3.03, so c ≈ 0) | Raw Δc_2L −3.2, χ-stable. ΔS_mid saturates, so the state is gapped on the ladder. No energy flag. Legs 0.62/0.50/0.38 against 0.875/0.5/0.125. |
+
+### What is and is not established
+
+* [numerical] **No (member, λ) qualifies as "keeps c = F"** under the pre-registered criteria. The reason is that
+  the λ = 0 control is not χ-converged.
+* [numerical] Two rows qualify as **"loses modes"**. One is n2e4 at λ = 1, with c ≈ 1 at L = 192 and a
+  boundary-energy flag. The other is n3e10 at λ = 0.3, with c ≈ 0. Both lie above λ_c^{1L}, where one loop runs away
+  within the system size. So they agree with one loop [heuristic RG] in the regime where agreement was expected.
+* [numerical] For n2e6 at λ = 0.3 and 1, the L = 96 ladder alone is converged and nearly gapped (c ≈ 0.26 and 0.13).
+  This also agrees with the one-loop runaway. At λ ≥ 0.1 the L = 192 ladders did not reach a usable state. The
+  estimator fails, the energy flag is positive, and two cold starts land in different states. No L trend can be
+  quoted there.
+* [numerical; control-subtracted, not a pre-registered criterion] At λ ≈ λ_HF or below, every member stays within 0.12
+  of the λ = 0 control at both L. These rows are n2e4 at 0.01, n2e6 at 0.01 and 0.03, n3e9 at 0.005, and n3e10 at
+  0.0025. For n2e4, n2e6 and n3e10 the difference is also χ-stable, and Δc_2L is within 0.15 of 0. So nothing shows
+  mode loss up to L = 192 (n = 2) or L = 128 (n = 3) at the couplings of the real members' t < t_HF regime. This does
+  not prove gaplessness. One loop puts any gap far beyond L at these couplings, and the ladders cannot see ξ > L.
+* [numerical, suggestive] At n2e4, λ = 0.3 (0.44 λ_c^{1L}), one loop finds no runaway at either cut. Yet the
+  subtracted midpoint entropy falls by 0.12 between L = 96 and 192, χ-stable. That fall is (1/6) ln 2 = 0.116, the
+  value for one lost mode. Δc_2L ≈ −1.0, and the subtracted slope reaches −0.80. If this survives larger χ, the DMRG
+  is **more pessimistic than one loop** at intermediate coupling. One likely cause is the movement of the leg
+  fillings by about 0.03 (leg 1: 0.083 → 0.118), which is beyond the first-order HF counterterm. That movement
+  changes the mismatches, which one loop evaluates at the bare k_a. This coupling is λ = 23 λ_HF, outside the real
+  member's t < t_HF regime.
+* The intermediate couplings remain **undecided**: n2e4 at 0.03–0.1, n3e9 at 0.03–0.1, n3e10 at 0.03–0.1, and n2e6 at
+  0.1. For each, either the estimators disagree or the subtracted value still moves with χ.
+* Some limits apply to every row.
+  * This is the leg proxy, not the microscopic d = 8 chain. It has no deep orbitals, no induced t⁴ vertex, no t_pert
+    (which binds for n = 3), no t¹⁵, and no band structure away from the Fermi points.
+  * The HF counterterm is first order. The real HF shift, which includes the deep Hartree term, is not in the
+    proxy. Every row with λ ≫ λ_HF moves the leg fillings, so its Fermi points are not the member's.
+  * L lies below the resonance scale 2π/q4_min for every member. The closest is n2e4, with 2π/q ≈ 320 cells against
+    L = 96–192. So these ladders test the resonant q → 0 problem up to scale L.
+  * For the F = 3 ladders at L = 128, the control alone needs χ well above 384.
+* Not established:
+  * c = F at any λ > 0 for any member in the thermodynamic limit;
+  * any statement about the actual chiral d = 8 chain;
+  * any λ at which n3e9 loses modes.
+
+### Possible next steps (not run)
+
+* Run χ = 512–768 at 2L for the λ = 0 control and the λ ≈ λ_HF rows. That would turn the subtracted readings into
+  pre-registered verdicts. The n = 3 rows need the most χ.
+* Warm-start the L = 192 strong-coupling states from the converged L = 96 states tiled to L = 192, or use several cold
+  seeds. That would remove the domain-wall and metastability flags.
+* For n2e4 at λ = 0.3, add λ = 0.15 and 0.2 with a self-consistent HF counterterm. That would separate a genuine
+  intermediate-coupling instability from Fermi-point drift.
