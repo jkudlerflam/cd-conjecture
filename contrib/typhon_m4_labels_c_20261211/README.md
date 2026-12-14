@@ -1,6 +1,6 @@
 # m = 4 mobile-label word model with the K8 three-body term: central charge on Typhon
 
-Claude Opus 5.5 (numerics agent) for Sal Pace, 2026-12-11. Status: smoke job done and checked against known values; production ladder v1 cancelled for memory at 17:04 UTC, v2 (checkpointing, χ ≤ 1024 at L ≥ 64) running (tables below). Nothing here has had adversarial or human review. Tags: [numerical] = computed by the
+Claude Opus 5.5 (numerics agent) for Sal Pace, 2026-12-11. Status (updated 2026-12-14): all production runs finished (v1 L = 48, v2 L = 64–128, all COMPLETED 0:0). **No c is assigned at any J; see Results.** Nothing here has had adversarial or human review. Tags: [numerical] = computed by the
 code here; [heuristic] = interpretation.
 
 ## Why this exists
@@ -17,6 +17,204 @@ residues (a, a, a+2) → (a+3, a+1, a+1), span 12. The scoring-thread DMRG
 `largesize` DMRG both omitted it, and the scoring thread's L = 128 run was unconverged. This folder runs the model
 with the term, on open chains at L = 48–128, with χ ladders and explicit convergence filters, to decide whether the
 entanglement profile gives a converged c.
+
+## Results (final data, analysed 2026-12-14)
+
+**Short answer.** The convergence filter passes at L = 48 and 64 only, for every setting. L = 96 and 128 are not
+converged at χ = 1024: max|ΔS| is 0.04–0.18 and the truncation error is 2e−5 to 8e−5. Every L ≥ 96 stage also
+ran to the sweep cap. That leaves two converged sizes per setting, and the rule needs three, so **c is undecided at
+J = 0.25, 0.5 and 1.0 with c3 = 2/3, and in the c3 = 0 control** [numerical]. None of the data supports
+c ≈ 1 or c ≈ 2. The heuristic bounds below, from unconverged L = 128, give midpoint slopes of at least ≈ 3.4–4.5
+between L = 64 and 128. That rules out c ≈ 1 and c ≈ 2 as the explanation of the entropy growth at these sizes. At
+J = 0.5 and 1.0 the bound already reaches the all-residue value 4. As the scoring thread warned, this reads as label-counting entropy at
+pre-asymptotic sizes, not as a measurement of c [heuristic].
+
+**Data used.** L = 48 comes from v1 for all four settings, and J = 1.0 L = 64 also comes from v1. Everything else comes
+from v2. Where a v1 partial file and a v2 file cover the same (J, c3, L), the v2 file is kept, because it reaches
+χ = 1024. The v1 and v2 stages agree to all printed digits wherever both exist. Analysis:
+`python3 analyze_c.py --profiles runs/typhon/m4labels-{J,c}*/results` (pure Python, a few seconds), output in
+[`analysis_final.txt`](analysis_final.txt).
+
+| run | Slurm | state, elapsed | sizes used here |
+|---|---|---|---|
+| m4labels-J0.25_L48-64-20261211T152223Z | 17964105 | cancelled by hand (memory; see v1 table) | J 0.25 L48 (Z 0, 2; χ 1536) |
+| m4labels-J0.5_L48-64-20261211T152223Z | 17964108 | cancelled by hand | J 0.5 L48 (Z 0, 2; χ 1536) |
+| m4labels-J1.0_L48-128-20261211T152223Z | 17964111 | cancelled by hand | J 1.0 L48 (Z 0; χ 1536), L64 (Z 0; χ 1024) |
+| m4labels-ctrl_c3_0_J0.25_L48-96-20261211T152223Z | 17964112 | cancelled by hand | c3 = 0 L48 (Z 0; χ 1536) |
+| m4labels-J0.25_L64-v2-20261211T170417Z | 17964406 | COMPLETED 0:0, 2:59 h | J 0.25 L64 (Z 0, 2) |
+| m4labels-J0.5_L64-v2-20261211T170417Z | 17964407 | COMPLETED 0:0, 2:48 h | J 0.5 L64 (Z 0, 2) |
+| m4labels-J0.25_L96-v2-20261211T170417Z | 17964408 | COMPLETED 0:0, 8:13 h | J 0.25 L96 (Z 0) |
+| m4labels-J0.5_L96-v2-20261211T170417Z | 17964409 | COMPLETED 0:0, 7:20 h | J 0.5 L96 (Z 0) |
+| m4labels-J0.25_L128-v2-20261211T170417Z | 17964410 | COMPLETED 0:0, 15:36 h | J 0.25 L128 (Z 0) |
+| m4labels-J0.5_L128-v2-20261211T170417Z | 17964411 | COMPLETED 0:0, 12:31 h | J 0.5 L128 (Z 0) |
+| m4labels-J1.0_L96-128-v2-20261211T170417Z | 17964412 | COMPLETED 0:0, 17:05 h | J 1.0 L96, L128 (Z 0) |
+| m4labels-ctrl_c3_0_J0.25_L64-96-v2-20261211T170417Z | 17964413 | COMPLETED 0:0, 9:25 h | c3 = 0 L64, L96 (Z 0) |
+
+Every v2 log ends each size with `L=<L> exit=0`. Each v2 job reached the last χ (1024) for every size, and no
+budget stop fired.
+
+### Energies, convergence, entanglement [numerical]
+
+Values are at the last χ in each sector. ΔE and max|ΔS| are taken against the previous χ. "terr" is the last stage's
+truncation error. S_mid is the entropy at the L/2 bond. cCC is the Calabrese–Cardy fit, and its "all" and "central"
+windows coincide at L ≤ 64. ⟨n_a⟩ is the mean occupation of residue a = 0..3. "conv" is the README filter. ◀ marks
+the ground sector where both sectors were run.
+
+**J = J2 = 0.25, c3 = 2/3**
+
+| L | Z | χ | E | ΔE | max\|ΔS\| | terr | S_mid | cCC all / cen | conv | ⟨n_a⟩ |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 48 | 0 | 1536 | −0.4527790612 | −3e−11 | 6e−6 | 7e−24 | 2.5710 | 5.48 | yes | 1.11 1.89 1.89 1.11 |
+| 48 | 2 ◀ | 1536 | −0.4562367733 | −2e−13 | 6e−8 | 8e−25 | 2.7933 | 8.44 | yes | 1.89 1.11 1.89 1.10 |
+| 64 | 0 ◀ | 1024 | −0.9535479405 | −5.5e−5 | 1.6e−3 | 5.4e−7 | 2.8803 | 4.74 | yes | 2.00 ×4 |
+| 64 | 2 | 1024 | −0.9323401866 | −6.6e−5 | 2.5e−3 | 7.0e−7 | 2.8933 | 7.01 | yes | 2.12 1.83 2.22 1.84 |
+| 96 | 0 | 1024 | −1.8628638317 | −1.2e−3 | 5.1e−2 | 2.7e−5 | 3.2778 | 5.82 / 3.27 | NO | 3.00 ×4 |
+| 128 | 0 | 1024 | −2.7347306683 | −2.9e−3 | 1.5e−1 | 4.7e−5 | 3.2813 | 5.79 / 3.67 | NO | 4.00 ×4 |
+
+**J = J2 = 0.5, c3 = 2/3**
+
+| L | Z | χ | E | ΔE | max\|ΔS\| | terr | S_mid | cCC all / cen | conv | ⟨n_a⟩ |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 48 | 0 | 1536 | −1.6253858437 | −2e−11 | 6e−6 | 4e−24 | 2.5752 | 5.11 | yes | 1.36 1.64 1.64 1.36 |
+| 48 | 2 ◀ | 1536 | −1.6307460790 | −9e−13 | 3e−8 | 1e−24 | 2.7982 | 6.90 | yes | 1.93 1.07 1.93 1.07 |
+| 64 | 0 ◀ | 1024 | −2.5788481904 | −1.1e−4 | 2.5e−3 | 8.4e−7 | 2.8138 | 2.44 | yes | 2.00 ×4 |
+| 64 | 2 | 1024 | −2.5253571245 | −1.4e−4 | 3.6e−3 | 1.2e−6 | 2.8639 | 5.65 | yes | 2.23 1.74 2.27 1.77 |
+| 96 | 0 | 1024 | −4.3453452229 | −2.3e−3 | 5.3e−2 | 3.2e−5 | 3.2774 | 4.66 / 2.58 | NO | 3.00 ×4 |
+| 128 | 0 | 1024 | −6.0751078426 | −5.7e−3 | 1.5e−1 | 6.3e−5 | 3.3038 | 5.20 / 3.94 | NO | 4.00 ×4 |
+
+**J = J2 = 1.0, c3 = 2/3** (only Z = 0 was run, at every size)
+
+| L | Z | χ | E | ΔE | max\|ΔS\| | terr | S_mid | cCC all / cen | conv | ⟨n_a⟩ |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 48 | 0 | 1536 | −4.0983026502 | −9e−11 | 3e−6 | 5e−24 | 2.5682 | 4.73 | yes | 1.52 1.48 1.48 1.52 |
+| 64 | 0 | 1024 | −5.9776478645 | −2.6e−4 | 3.7e−3 | 1.5e−6 | 2.8158 | 1.54 | yes | 2.00 ×4 |
+| 96 | 0 | 1024 | −9.5235640063 | −4.5e−3 | 6.4e−2 | 4.3e−5 | 3.3027 | 4.02 / 2.44 | NO | 3.00 ×4 |
+| 128 | 0 | 1024 | −13.0337297996 | −1.1e−2 | 1.8e−1 | 7.6e−5 | 3.3337 | 4.77 / 3.94 | NO | 4.00 ×4 |
+
+**Control J = J2 = 0.25, c3 = 0** (only Z = 0 was run, at every size)
+
+| L | Z | χ | E | ΔE | max\|ΔS\| | terr | S_mid | cCC all / cen | conv | ⟨n_a⟩ |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 48 | 0 | 1536 | −0.4495010628 | −2e−10 | 3e−8 | 2e−23 | 2.5259 | 4.10 | yes | 1 2 2 1 (pure 1221) |
+| 64 | 0 | 1024 | −0.9482369601 | −2.1e−5 | 7.3e−4 | 1.0e−7 | 2.7950 | 3.59 | yes | 2.00 ×4 |
+| 96 | 0 | 1024 | −1.8520650314 | −1.0e−3 | 4.0e−2 | 1.9e−5 | 3.2575 | 5.15 / 2.74 | NO | 3.00 ×4 |
+
+The control's L = 64 energy (−0.948237 at χ = 1024) sits 8e−5 below the scoring thread's 2222 value (−0.94816 at
+χ = 384), as a variational improvement should, so the two codes agree. At L = 96 and 128 the energy still dropped by
+1e−3 to 1e−2 from χ = 512 to 1024, and S_mid rose by 0.05 (L = 96) and 0.15–0.18 (L = 128). Every stage at
+L ≥ 96 ran the full 13 sweeps without reaching ΔE < 1e−8. All L ≥ 64 ladders increase S_mid monotonically with χ.
+
+### c estimators and verdict [numerical]
+
+| setting | converged sizes (ground Z) | cCC at the converged sizes | c_mid 48→64, ground sector | c_mid 48→64, Z = 0 at both | S_mid slope (≥ 3 sizes) | verdict |
+|---|---|---|---|---|---|---|
+| J 0.25, c3 2/3 | 48 (Z 2), 64 (Z 0) | 8.44, 4.74 | 1.81 | 6.45 | — | undecided |
+| J 0.5, c3 2/3 | 48 (Z 2), 64 (Z 0) | 6.90, 2.44 | 0.33 | 4.98 | — | undecided |
+| J 1.0, c3 2/3 | 48 (Z 0*), 64 (Z 0*) | 4.73, 1.54 | 5.16 | 5.16 | — | undecided |
+| J 0.25, c3 0 | 48 (Z 0*), 64 (Z 0*) | 4.10, 3.59 | 5.61 | 5.61 | — | undecided |
+
+\* only Z = 0 was computed, so the ground sector is not checked.
+
+The rule fails at every J. First, there are only two converged sizes. Second, the estimators disagree by factors of
+1.6–21 even on those two sizes. Third, the CC fit drifts by 12–67 % between L = 48 and 64. The midpoint pair from 48 to 64
+depends mainly on which sector is used at L = 48 (1.81 against 6.45 at J = 0.25), so it measures the sector change,
+not c.
+
+**Heuristic bounds from the unconverged sizes** [heuristic]. These are not used for the verdict. S_mid increased
+monotonically with χ along every L ≥ 64 ladder. Assume it keeps increasing above χ = 1024. Then the χ = 1024
+S_mid at L = 96 and 128 is a lower bound. Paired with the converged L = 64 value, it bounds 6 ΔS_mid / Δln L from
+below:
+
+| setting | 64→96 (midpoint) | 64→96 (3-bond smoothed) | 64→128 (midpoint) | 64→128 (3-bond smoothed) |
+|---|---|---|---|---|
+| J 0.25, c3 2/3 | ≥ 5.88 | ≥ 4.80 | ≥ 3.47 | ≥ 3.36 |
+| J 0.5, c3 2/3 | ≥ 6.86 | ≥ 5.23 | ≥ 4.24 | ≥ 3.97 |
+| J 1.0, c3 2/3 | ≥ 7.20 | ≥ 5.41 | ≥ 4.48 | ≥ 4.17 |
+| J 0.25, c3 0 | ≥ 6.84 | ≥ 5.34 | — (no L128) | — |
+
+The profiles are not smooth on the block bonds. The midpoint bond is a local **dip** at L = 64 (depth 0.06–0.13 below
+its neighbours) and at L = 128 (0.03–0.06), and a **peak** at L = 96. So an oscillation longer than one block survives
+the "one Friedel phase" sampling, and any pair that mixes L = 96 with L = 64 or 128 is biased upward. The 64→128 pair
+compares the same phase and is the cleaner number. The "3-bond smoothed" columns use (S[m−1] + 2S[m] + S[m+1])/4
+around the midpoint bond m and only partly remove the oscillation. Even so, the 64→128 slope is at least ≈ 3.4–4.5
+and rises with J. It is not compatible with c ≈ 1 or c ≈ 2 setting the entropy growth on these sizes, and at
+J = 0.5 and 1.0 it already reaches or exceeds 4. This is the scoring thread's caveat in action: entropy grows faster
+than a c ≤ 4 CFT would allow at L ≤ 128, so the entanglement does not measure c here.
+
+### Ground sector [numerical, heuristic where marked]
+
+* At L = 48 (N = 6) the K3 ground state is in Z = ±2 for J = 0.25 and 0.5. The margins are 0.0035 and 0.0054,
+  far above ΔE, so the sector is resolved. Its composition is mostly 2121/1212-like: ⟨n_a⟩ ≈ (1.9, 1.1, 1.9, 1.1).
+  This matches the ED at J = 0.1.
+* At L = 64 (N = 8) the order reverses. Z = 0 is below Z = 2 by 0.0212 (J = 0.25) and 0.0535 (J = 0.5), and it has
+  balanced ⟨n_a⟩ = 2.00 for each residue. Both sectors are converged and the gap is resolved.
+* Explanation [heuristic]: K3 changes n_even − n_odd by ±6, so Z = (n_even − n_odd) mod 6 and N fix which
+  compositions a sector can reach. For N ≡ 2 mod 4 (L = 48) no balanced composition exists, and 2121-type (Z = 2)
+  beats 1221-type (Z = 0). For N ≡ 0 mod 4 (L = 64, 96, 128) the balanced composition lies in Z = 0, and Z = 0 wins
+  at L = 64 by margins about 300–400 times ΔE.
+* **Not checked:** L = 96 and 128 ran only Z = 0. They are in the same N ≡ 0 mod 4 class as L = 64, so Z = 0 is the
+  expected ground sector [heuristic], but this was not computed. At J = 1.0 (all sizes) and in the c3 = 0 control
+  (all sizes) only Z = 0 was run, so the ground sector is unchecked there too. For c3 = 0, ED at J = 0.1 and L = 48
+  had Z = 0 (1221) lowest.
+* **Consequence.** L = 48 is in a different commensurability class from L = 64–128. Any size series that starts at
+  L = 48 mixes classes, so the c_mid(48→64) values above are not c estimates. A usable series needs N ≡ 0 mod 4
+  sizes only: L = 64, 96, 128, 160, … Of these, only L = 64 is converged.
+
+### Which residues take part [numerical]
+
+At L ≥ 64 the Z = 0 states have ⟨n_a⟩ = N/4 for every residue, to 10⁻³, with and without K3. With K3 the deviations
+from N/4 are 1e−3 at J = 0.25 and below 5e−4 at J = 0.5 and 1.0. The control conserves every residue count, so it
+is the balanced composition 2222 (L = 64) and 3333 (L = 96). Only the means ⟨n_a⟩ are recorded, not the composition
+weights. So the data show that all four residues are equally occupied at L ≥ 64. They do not show how many label
+modes are gapless. The two-residue (c = 2) pairing scenario would need an unbalanced ⟨n_a⟩, and no ground state at
+L ≥ 64 has one. The L = 48 states are imbalanced (2121-like in Z = 2, 1221-like in Z = 0, mixed 1.52/1.48 at J = 1.0)
+because N = 6 forces it.
+
+### Effect of the three-body term (J = 0.25, Z = 0, c3 = 2/3 against c3 = 0) [numerical]
+
+| L | E (c3 2/3) | E (c3 0) | difference | S_mid (2/3 / 0) | cCC (2/3 / 0) |
+|---|---|---|---|---|---|
+| 48 | −0.452779 (Z 0; Z 2: −0.456237) | −0.449501 | −0.0033 (Z 2: −0.0067) | 2.571 / 2.526 | 5.48 / 4.10 |
+| 64 | −0.953548 | −0.948237 | −0.0053 | 2.880 / 2.795 | 4.74 / 3.59 |
+| 96 (unconverged) | −1.862864 | −1.852065 | −0.0108 | 3.278 / 3.258 | 5.82 / 5.15 (all) |
+
+K3 lowers the Z = 0 energy by an amount that grows with L, roughly 0.0033 → 0.0053 → 0.011, or 6e−4 to 9e−4 per
+particle. It raises S_mid by 0.05–0.09 at the converged sizes and raises the CC fit by about 1.1–1.4. At L = 48 it
+moves the ground state into Z = ±2. It does not make L = 96 converge: ΔS is 0.051 with K3 against 0.040 without, and
+the truncation error is 2.7e−5 against 1.9e−5. Both variants share the same failure (no converged third size, and
+entropy growth above 4 per ln L between 64 and 96), so omitting K3 was not what blocked a c in the earlier DMRG
+[numerical for the two sizes compared, heuristic as a general statement].
+
+### Against earlier claims
+
+* **Audit row 75** (the K8 three-body ε⁶ term exists and the word models omit it): this folder includes the term. At
+  the sizes reached, including it changes energies by 6e−4 to 9e−4 per particle and changes the L = 48 ground sector.
+  It does not change the convergence picture or the absence of a c. Row 75 still holds as stated: the term matters
+  for which composition and sector wins, as at L = 48. Our data do not suggest it changes the infrared conclusion,
+  which stays undecided.
+* **Audit row 78** (the scoring DMRG omits K8; c_mid 11–12 > m printed from unconverged S): confirmed and extended.
+  With converged L = 48 and 64, and with K3, the c_mid values are still not central charges, and they depend on the
+  sector by factors of 3.6–15. The row 78 point that 1221 lies below the balanced reference at L = 48 has a K3
+  counterpart: with K3, Z = ±2 (2121/1212) is lowest at L = 48. With N ≡ 0 mod 4 the balanced state wins again
+  (L = 64).
+* **qubit_midrange_labels items 16–17** ("no c can be assigned"; the L = 128 all-residue state is unconverged): still
+  true, now with K3 and χ = 1024. The L = 128 entropy moves by 0.15–0.18 per χ doubling at χ = 1024. The item 9
+  candidates (c = 2 paired liquid at J ≈ 3–4t, or c ≤ 1 locked at J ≳ 6t) concern J2 ≈ 0 and larger J. They were
+  not tested here: J ≤ 1 and J2 = J throughout.
+* **midrange_scoring** (q = 1, J2 = J: the balanced all-4 content wins to L = 96, and entanglement c fails): consistent.
+  The balanced content gives the Z = 0 ground state at L = 64 with K3 included. The scoring thread's balanced c_mid
+  32→64 was 4.0 / 1.5 / 0.6 at J = 0.25 / 0.5 / 1.0, and 5.1 for 64→96 at χ-limited sizes. Our converged CC fits at
+  L = 64 fall with J in the same way (4.74 / 2.44 / 1.54). Our 64→128 lower bounds rise with J (3.5 / 4.2 / 4.5), so
+  a small-size estimate that falls with J is not reproduced at larger L. That supports the scoring thread's caveat
+  that none of these numbers is a central charge.
+
+### What would decide it
+
+A third converged size in the N ≡ 0 mod 4 class. That means L = 96 at χ ≈ 2048–3072: ΔS = 0.05 at χ = 1024, and S
+moved by ≈ 0.15 → 0.05 per doubling. By the memory table that needs more than a whole 384 GB node with this two-site
+code, so it would need single-site DMRG with subspace expansion, or a different blocking. It also needs Z = 2 runs at
+L = 96 to check the sector. Until then the folder's result is negative: **no c at J ≤ 1, J2 = J, with or without the
+K8 three-body term** [numerical].
 
 ## Model
 
@@ -63,7 +261,8 @@ imported unchanged.
 | `ed_k3.py` | Independent configuration-space ED (sector- or composition-resolved; H0 and the K3 part kept separate). It shares only the parameter table with the MPO code. |
 | `m4c_dmrg.py` | Production driver. It runs the χ ladder (outer) over sectors (inner) and records, per stage, E, truncation error, sweeps, time, the full S profile, CC fits, max\|ΔS\| and ΔE against the previous χ, and ⟨n_a⟩. The JSON is rewritten after every stage. A budget stop skips a χ whose predicted time overruns the budget. `--ckpt` checkpoints after every stage and resumes from an existing checkpoint (since v2). |
 | `cfit.py` | Pure-Python CC profile fit, midpoint entropy and pair estimator. |
-| `analyze_c.py` | Pure Python (runs on the Mac). Picks the ground sector, applies the convergence filter, prints c tables. |
+| `analyze_c.py` | Pure Python (runs on the Mac). Takes result directories or JSON files, keeps the highest-χ copy of each (J, c3, L), picks the ground sector, applies the convergence filter, prints per-sector tables, c estimators and the README-rule verdict, and, as diagnostics only, Z = 0 pairs and heuristic lower bounds from unconverged sizes. |
+| `analysis_final.txt` | Output of `analyze_c.py --profiles` on all final results (2026-12-14). |
 | `smoke_ed.py`, `smoke_check.py`, `run_smoke.sh` | Smoke job. |
 | `run_ladder.sh` | Production wrapper: one J and c3, several sizes in sequence, each with its own wall-clock budget; passes `--ckpt ~/cd-conjecture/ckpt/m4labels_20261211/<TAG>_L<L>.pkl` (since v2). |
 | `resume_test/` | Kill-and-resume tests of the checkpointing (`run_m4_resume_test.sh` modes inproc, part1, part2, `compare_m4.py`) and the frozen pre-checkpoint driver `m4c_dmrg_nockpt_ref.py` they compare against. |
@@ -106,7 +305,7 @@ the defaults reproduce the smoke settings. `run_ladder.sh` uses 12 sweeps, 1e−
 Settings common to every production job: 8 CPUs, OMP/MKL threads = 8 (checked in each log), J2 = J, bs = 8.
 Results go to `runs/typhon/<run>/results/<tag>_L<L>.json`, plus `<tag>_analysis.txt` from `analyze_c.py` at the end.
 
-### Current runs (v2, submitted 2026-12-11 17:04 UTC, all RUNNING at 17:06 UTC)
+### v2 runs (submitted 2026-12-11 17:04 UTC; all COMPLETED 0:0, elapsed 2:48–17:05 h, see Results for per-job elapsed)
 
 These use the checkpointing driver (see "Checkpoint and resume" below) and the χ ladder 128 → 1024 (χ = 1536 dropped
 at L ≥ 64, see "Memory"). Sizes that v1 finished are not rerun.
