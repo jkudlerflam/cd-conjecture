@@ -1,0 +1,16 @@
+{
+  "files": [
+    "contrib/typhon_chiral_c_20261211/chiralc.py",
+    "contrib/d8_fragility_20261211/rg/apply.py",
+    "contrib/d8_fragility_20261211/rg/fragility.py",
+    "contrib/c_numerics_20261211/pipeline/cfit.py",
+    "contrib/d8_chiral_stability_20261211/nscaling/data/fermi_chiral_n2_e4_bpi_3.json",
+    "contrib/d8_chiral_stability_20261211/nscaling/data/model_chiralrail_n2.json"
+  ],
+  "command": ["python", "contrib/typhon_chiral_c_20261211/chiralc.py", "run", "n2e4",
+    "--L", "144", "--lams", "0,0.3", "--chis", "128,256,384", "--hf", "sub",
+    "--budget-h", "2.7", "--out", "../results/n2e4_L144.jsonl",
+    "--ckpt", "~/cd-conjecture/ckpt/chiralc_adv/n2e4_L144.pkl"],
+  "seed": null,
+  "resources": {"cpus-per-task": 4, "mem": "6G", "time": "03:00:00", "qos": "short"}
+}

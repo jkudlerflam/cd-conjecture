@@ -2,7 +2,7 @@
 
 2026-12-11, results 2026-12-14. Claude Opus 5.5 for Sal Pace. **Status: all eight production ladders finished and
 analysed ([Results](#results-2026-12-14)). Numerical, on a proxy model; most rows are undecided by the pre-registered
-criteria. No human review.** Tags as in CONTRIBUTING: [exact] exact given the inputs, [numerical] DMRG or
+criteria. Adversarially reviewed 2026-12-15 ([adversary/README.md](adversary/README.md)): (a)–(c) stand with fixes, (d) weakened, (e) withdrawn. No human review.** Tags as in CONTRIBUTING: [exact] exact given the inputs, [numerical] DMRG or
 floating point, [heuristic RG] the one-loop patch RG of `d8_fragility_20261211/rg/fragility.py`.
 
 ## Question and why this calculation
@@ -197,6 +197,11 @@ table below.
    Δc_2L = 6 [ΔS_mid(2L) − ΔS_mid(L)] / ln 2, raw and control-subtracted. An L-independent shift of ΔS cancels in it.
    Moved Fermi points shift S_free in this way. It is evaluated at (χ_max(L), χ_max(2L)) and at the previous pair; the
    difference between the two measures how stable it is in χ.
+   (Corrected after adversary.) The midpoint-only version has a finite-size bias of its own: on the exact free
+   ladders it returns 2.39 (n2e4), 1.76 (n2e6), 3.26 (n3e9) and 3.21 (n3e10) instead of F. Subtracting S_free removes
+   this bias only while the oscillating part of S is the free one, that is, at the bare Fermi points. A version that
+   uses every cut, 6/ln 2 times the mean of ΔS_{2L}(2x) − ΔS_L(x) over x in [L/4, 3L/4], is less sensitive to the
+   midpoint. See [adversary](adversary/README.md).
 4. **Reproducibility.** The cancelled v1 stages can be compared with v2 at the same (L, λ, χ).
    * For n = 2 at λ ≤ 0.1 they agree to |ΔE| ≤ 3e-4 and |Δ(Δc)| ≤ 0.01.
    * For n = 3 at χ = 64, which is far from converged, they differ by up to ΔE = 1.4e-2 and Δ(Δc) = 0.25, even at
@@ -207,8 +212,13 @@ table below.
 5. **Energy sanity.** E(2L) − 2E(L) at χ_max is approximately minus the boundary energy. For every control it lies
    between −0.29 and −0.37. For every other row, apart from the three below, it lies between −0.31 and −0.92. It is
    **positive** for n2e4 at λ = 1 (+0.77), n2e6 at λ = 0.3 (+0.24) and n2e6 at λ = 1 (+4.0). In the last case E/L is
-   0.02 higher at L = 192 than at L = 96. In these three cases the 2L state is probably not the continuation of the L
-   state: it may contain a domain wall, or be metastable from the cold product start.
+   0.02 higher at L = 192 than at L = 96. In these three cases the 2L state may not be the continuation of the L
+   state: it may contain a domain wall, or be metastable from the cold product start. (Corrected after adversary.)
+   The flag is not diagnostic on its own. Its value is minus the boundary energy, and the boundary energy can depend
+   on λ: the bulk HF counterterm is not matched at the edges. With only two sizes the two cannot be separated. The
+   flag also misses smaller problems: the normal rows already span −0.31 to −0.92, and it did not flag the n3e10
+   (L = 128, λ = 0.1) state change. Only the n2e6 λ = 1 value (+4.0, and still +4 for the χ = 64 state at L = 192,
+   whose midpoint entropy equals the L = 96 value) is strong evidence of a defect.
 
 ### Table: two largest χ per (member, λ, L)
 
@@ -281,7 +291,7 @@ control-subtracted reading is listed alongside it. **It is not a pre-registered 
 | n2e4 | 0.01 | 0.77 | 0.015 | none / none | undecided (control not χ-converged) | Δc−Δc₀ −0.01 → −0.04, χ-stable; Δc_2L −0.03. Consistent with c = F up to L = 192. |
 | n2e4 | 0.03 | 2.3 | 0.044 | none / none | undecided | −0.04 → −0.11, not χ-stable (moves toward 0 with χ); Δc_2L −0.10 |
 | n2e4 | 0.1 | 7.7 | 0.15 | none / none | undecided | −0.11 → −0.30. At 2L it moves toward 0 with χ (−0.45 → −0.30). ΔS_mid−ΔS₀ is +0.04 and +0.003. Δc_2L −0.35 (−0.13 at χ_prev). |
-| n2e4 | 0.3 | 23 | 0.44 | none / none | undecided (raw Δc −0.53 → −0.98, not χ-converged) | −0.48 → −0.80. ΔS_mid−ΔS₀ goes −0.14 → −0.26 and is χ-stable to 0.003 at 2L. Δc_2L −1.05 (−0.97 at χ_prev). **Leans toward losing one mode.** Leg fillings moved by about 0.03. |
+| n2e4 | 0.3 | 23 | 0.44 | none / none | undecided (raw Δc −0.53 → −0.98, not χ-converged) | −0.48 → −0.80. ΔS_mid−ΔS₀ goes −0.14 → −0.26 and is χ-stable to 0.003 at 2L. Δc_2L −1.05 (−0.97 at χ_prev). Leg fillings moved by about 0.03. (Corrected after adversary.) The all-cut two-size estimator gives −0.55 to −0.60. An adversary run at L = 144 gives ΔS_mid−ΔS₀ = +0.17 and Δc−Δc₀ = +2.2, so the signal is not monotone in L. **Undecided**, not "leans toward losing one mode". |
 | n2e4 | 1 | 77 | 1.5 | runaway at l = 0.02 / same | **loses modes** (raw converged, −0.69 → −0.94, so c ≈ 1.06 at L = 192) | Raw Δc_2L −1.10, χ-stable. Energy flag: E(2L) − 2E(L) = +0.77. Fermi points far from the bare ones (legs 0.47/0.27 against 0.66/0.08). |
 | n2e6 | 0.01 | 0.14 | 0.13 | none / none | undecided (control not χ-converged) | −0.01 → +0.01, χ-stable; Δc_2L +0.04. Consistent with c = F up to L = 192. |
 | n2e6 | 0.03 | 0.41 | 0.40 | none / none | undecided (control not χ-converged) | −0.04 → +0.01, χ-stable; Δc_2L +0.15. Consistent with c = F up to L = 192. |
@@ -299,13 +309,21 @@ control-subtracted reading is listed alongside it. **It is not a pre-registered 
 
 ### What is and is not established
 
-* [numerical] **No (member, λ) qualifies as "keeps c = F"** under the pre-registered criteria. The reason is that
-  the λ = 0 control is not χ-converged.
+* [numerical] **No (member, λ) qualifies as "keeps c = F"** under the pre-registered criteria. (Corrected after
+  adversary.) The reason is that the weak-coupling rows themselves fail the χ-convergence test. For the rows at
+  λ ≲ λ_HF, at 2L, Δc still moves by 0.27 to 0.38 and S_mid by 0.04 to 0.15 between χ = 256 and 384. The λ = 0 control fails in the same way, which shows
+  that this is truncation and not interaction.
 * [numerical] Two rows qualify as **"loses modes"**. One is n2e4 at λ = 1, with c ≈ 1 at L = 192 and a
   boundary-energy flag. The other is n3e10 at λ = 0.3, with c ≈ 0. Both lie above λ_c^{1L}, where one loop runs away
-  within the system size. So they agree with one loop [heuristic RG] in the regime where agreement was expected.
-* [numerical] For n2e6 at λ = 0.3 and 1, the L = 96 ladder alone is converged and nearly gapped (c ≈ 0.26 and 0.13).
-  This also agrees with the one-loop runaway. At λ ≥ 0.1 the L = 192 ladders did not reach a usable state. The
+  within the system size. So they agree with one loop [heuristic RG] in the regime where agreement was expected. (Corrected after
+  adversary.) For n2e4 at λ = 1, c ≈ 1 depends on the estimator. Using raw S, with no S_free subtraction, the all-cut
+  two-size estimate is c = 1.00 and the midpoint-only estimate is 1.29. Both are χ-converged. The energy flag
+  (+0.77) leaves open whether the L = 192 state continues the L = 96 state. So this is "loses about one mode, at
+  moved Fermi points". The n3e10 value is robust: S_mid is identical at L = 64 and 128 (0.984).
+* [numerical] For n2e6 at λ = 0.3 and 1, the L = 96 ladder alone is converged and nearly gapped. Its midpoint
+  entropy is flat in χ, at 0.85 and 0.55. (Corrected after adversary.) The slope fits Δc = −1.74 and −1.87 come from a
+  single L. For a gapped state they measure saturation, not a central charge, so "c ≈ 0.26 and 0.13" is not a c
+  value. This also agrees with the one-loop runaway. At λ ≥ 0.1 the L = 192 ladders did not reach a usable state. The
   estimator fails, the energy flag is positive, and two cold starts land in different states. No L trend can be
   quoted there.
 * [numerical; control-subtracted, not a pre-registered criterion] At λ ≈ λ_HF or below, every member stays within 0.12
@@ -313,13 +331,30 @@ control-subtracted reading is listed alongside it. **It is not a pre-registered 
   0.0025. For n2e4, n2e6 and n3e10 the difference is also χ-stable, and Δc_2L is within 0.15 of 0. So nothing shows
   mode loss up to L = 192 (n = 2) or L = 128 (n = 3) at the couplings of the real members' t < t_HF regime. This does
   not prove gaplessness. One loop puts any gap far beyond L at these couplings, and the ladders cannot see ξ > L.
-* [numerical, suggestive] At n2e4, λ = 0.3 (0.44 λ_c^{1L}), one loop finds no runaway at either cut. Yet the
-  subtracted midpoint entropy falls by 0.12 between L = 96 and 192, χ-stable. That fall is (1/6) ln 2 = 0.116, the
-  value for one lost mode. Δc_2L ≈ −1.0, and the subtracted slope reaches −0.80. If this survives larger χ, the DMRG
-  is **more pessimistic than one loop** at intermediate coupling. One likely cause is the movement of the leg
-  fillings by about 0.03 (leg 1: 0.083 → 0.118), which is beyond the first-order HF counterterm. That movement
-  changes the mismatches, which one loop evaluates at the bare k_a. This coupling is λ = 23 λ_HF, outside the real
-  member's t < t_HF regime.
+  (Corrected after adversary.) For n = 3 the effective length scale is well below L = 128. At fixed χ = 256 the
+  control's S_mid grows by only 0.04 (n3e10) and 0.10 (n3e9) from L = 64 to 128, where the free ladder grows by
+  0.37 and 0.38. The quoted Δc_2L pairs
+  χ = 256 at L with χ = 384 at 2L, and even that captures only about half of the free growth. So a mode loss on
+  scales between the χ-limited correlation length and L would be hidden in both the row and the control. For n = 2
+  the χ_max pair captures 95% (n2e4) and 85% (n2e6) of the free growth. At these couplings a null result is also the
+  expected one, since one loop has the coupling barely flowing up to L. So the test has little power to discriminate
+  here.
+* (Corrected after adversary; this replaces the earlier "suggestive one-mode loss" item.) At n2e4, λ = 0.3
+  (0.44 λ_c^{1L}), one loop finds no runaway at either cut. The subtracted midpoint entropy ΔS_mid − ΔS₀ is −0.143
+  at L = 96 and −0.264 at L = 192, and it is χ-stable. The drop of 0.12 is close to (1/6) ln 2 = 0.116, which is the
+  value for one lost mode. That closeness does not survive two checks.
+  * The match depends on using the single midpoint cut. Averaging over ±3 cells gives Δc_2L = −0.70. The all-cut
+    version, which uses ΔS_{2L}(2x) − ΔS_L(x) for x in [L/4, 3L/4], gives −0.55 to −0.60 for every χ pair.
+  * A third size does not lie on a log. Adversary run `chiralc-adv-n2e4_L144-20261214T204027Z` (Slurm 18057804,
+    COMPLETED 0:0) used χ = 128, 256 and 384. At L = 144 and χ = 384 it gives ΔS_mid − ΔS₀ = +0.17, with +0.14 at
+    χ = 256, and a subtracted slope of Δc − Δc₀ = +2.2. The control there is nearly converged, with Δc₀ = −0.07. The
+    raw S_mid is 2.14 at L = 144, against 1.67 at L = 96 and 1.81 at L = 192. E(144) lies 0.015 above the
+    interpolation between L = 96 and 192, against 0.002 for the control. So either the L = 144 state is a different,
+    metastable state, or the L-dependence at this coupling is dominated by commensurability effects. With leg-1
+    filling 0.11–0.12, the leg holds only 11–21 particles.
+  Either way, the two-size drop cannot be read as a central-charge change. This row is **undecided**. The statement
+  that the DMRG is more pessimistic than one loop at intermediate coupling is withdrawn. This coupling is λ = 23 λ_HF,
+  outside the real member's t < t_HF regime.
 * The intermediate couplings remain **undecided**: n2e4 at 0.03–0.1, n3e9 at 0.03–0.1, n3e10 at 0.03–0.1, and n2e6 at
   0.1. For each, either the estimators disagree or the subtracted value still moves with χ.
 * Some limits apply to every row.
