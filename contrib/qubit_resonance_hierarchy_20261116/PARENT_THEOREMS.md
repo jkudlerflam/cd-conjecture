@@ -258,3 +258,9 @@ the normalized **open** chain here, since the transfer eigenvalues have
 equal nonzero moduli. It does not identify the universality class or
 control detunings. The stronger compatible-ring bound (15) is derived
 above rather than attributed to that theorem.
+
+**Subsequent result.** The [all-length comparison](../qubit_parent_gap_20261218/README.md)
+proves matching inverse-square lower and upper bounds at every fixed
+positive r on open intervals and both kinds of rings. The
+[dressed trial](../qubit_wave_20261218/README.md) improves the ring
+upper bound at small r.

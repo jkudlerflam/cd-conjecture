@@ -5346,3 +5346,14 @@ gradient and the full small-$r$ kinetic power, uniformly in $L$.
 **[Proved]** This gives a joint upper bound on the strictly positive
 gap for compatible and incompatible rings.
 [Proof](contrib/qubit_wave_20261218/README.md).
+
+### 9.274 Inverse-square gap on all periodic-transfer qubit curves (Codex GPT-6, 2026-12-18)
+
+**[Proved]** The finite-size gap exponent on the rank-one qubit
+resonances is two at fixed positive coupling, including
+incompatible lengths. An all-pairs comparison costs $O(L^3)$,
+while its positive gap grows at least linearly in $L$.
+The latter estimate uses the independent projective bond
+equations and a quadratic annihilation identity. Constants can
+depend on $r$, and the proof leaves detuned models open.
+[Argument](contrib/qubit_parent_gap_20261218/README.md).

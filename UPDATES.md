@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-18 — Inverse-square gap on all periodic-transfer qubit curves
+
+**[Proved]** At every fixed $r>0$ the exact resonant qubit parent
+has gap $\Theta(L^{-2})$ for open chains and both compatible and
+incompatible rings. The lower bound uses swaps within residue
+classes and an all-pairs estimate on symmetric spin tensors.
+[Proof and exact identity tests](contrib/qubit_parent_gap_20261218/README.md).
+
 ## 2026-12-18 — Dressing the qubit spin wave at the full kinetic order
 
 **[Proved]** The gap of each exact resonant nearest-neighbour qubit
