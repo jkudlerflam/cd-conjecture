@@ -2,6 +2,10 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-18 — Ten-letter massive matching and the exact physical trace
+
+[Issue 2 review](contrib/c47_matching_20261218/README.md) **[proved]**. The C47 finite cells meet the symmetry, reduction and coefficient hypotheses for sufficiently small fixed coupling. A direct connected expansion gives a quadratic bound in off-diagonal leakage and an exponentially small thermal correction. Inclusion-exclusion removes the unused Fock states before logical tracing. The XXZ infrared question remains open.
+
 ## 2026-12-18 — Seven-state fixed walls with arbitrarily many leading Majorana modes
 
 [proved] For every prime $p>41$ a new bond with $n=p-1$ interior bits selects

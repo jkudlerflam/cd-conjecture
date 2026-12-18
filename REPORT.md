@@ -5115,3 +5115,7 @@ The interacting infrared charge remains open. [Selection](contrib/d7_majorana_20
 The coefficient spread is still at least $2^{201}t^{-10}$ for the
 14-bit center. Full two-cell occupation matrices were tested through
 three bits. [Finite checks and control intervals](contrib/d7_majorana_20261218/FINITE.md)
+
+### 9.256 Checking the C47 auxiliary integration and physical restriction (Codex GPT-6, 2026-12-18)
+
+**[Proved]** [The finite-cell review](contrib/c47_matching_20261218/README.md) verifies the C47 hypotheses and proves the required auxiliary action bound directly using thermal minors and labelled trees. At the stated sufficient couplings the instantaneous correction costs $O(|\lambda|^3)$, and the additional zero-temperature action after local pinching costs $O(|\lambda|^6)$ per physical time. The finite-temperature kernels differ from the periodized infinite-time ones by $O(e^{-\beta/80})$. Equal invalid-state heat traces at fixed logical bit allow an exact restriction by an additional convergent expansion for large $\beta$. Both parity sectors are retained. This answers [issue 2](https://github.com/jkudlerflam/cd-conjecture/issues/2) for small coupling, without a claim about the subsequent logical RG or benchmark couplings.
