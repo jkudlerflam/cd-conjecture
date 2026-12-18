@@ -5222,3 +5222,15 @@ a comparison of the full scaled traces with the free spin code
 in the [specified joint limits](contrib/d6_packet_20261218/README.md).
 The centering is an explicit packet energy. Fixed-coupling
 thermodynamic matching is open.
+
+### 9.264 Uniform carrier elimination in the six-state chain (Codex GPT-6, 2026-12-18)
+
+[proved] An [exponentially local rotation](contrib/d6_uniform_20261218/README.md)
+uses the exact two-carrier inverse on the fresh adjacent pair, keeping
+the full $U^{-1}$ suppression. A telescoping decomposition of the
+first residual commutator gives a relative bound by the carrier and
+adjacent-pair counts. The pressure comparison with the three-letter
+neutral operator costs $Ct^{27}+T\log(1+3e^{-c/T})$ per site at all
+lengths. This permits the thermodynamic limit first for this step.
+The six microscopic states, marker dynamics and remaining infrared
+problem are unchanged.
