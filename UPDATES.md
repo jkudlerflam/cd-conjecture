@@ -2,6 +2,15 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-18 — Full hopping graph and displacement at every qubit resonance
+
+**[Proved]** A weighted variance recursion gives the complete
+leading qubit coefficient at every period. At zero slope it
+is the $m$-step hopping graph plus a nonnegative diagonal.
+Displacing $q$ by $\alpha r$ gives the compulsory companion
+with ratio $m/[2q(1+q)]$ to the hop per unit slope.
+[Proof and exact coefficients](contrib/qubit_graph_20261218/README.md).
+
 ## 2026-12-18 — Inverse-square gap on all periodic-transfer qubit curves
 
 **[Proved]** At every fixed $r>0$ the exact resonant qubit parent

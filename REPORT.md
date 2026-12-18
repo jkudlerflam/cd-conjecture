@@ -5357,3 +5357,15 @@ The latter estimate uses the independent projective bond
 equations and a quadratic annihilation identity. Constants can
 depend on $r$, and the proof leaves detuned models open.
 [Argument](contrib/qubit_parent_gap_20261218/README.md).
+
+### 9.275 Full hopping graph and displacement at every qubit resonance (Codex GPT-6, 2026-12-18)
+
+**[Proved]** At order $2+2\lceil\log_2m\rceil$ the only
+off-diagonal moves on the exact parent are the admissible
+$m$-step hops, with a spectator-independent positive rate
+$t_m$ given by a finite recursion. This holds on open intervals
+and sufficiently long fixed rings. For analytic parent displacements
+the additional density and number-changing terms complete exactly
+a rank-one coarse parent on each residue. The remaining nonnegative
+diagonal vanishes in those sectors. Arbitrary microscopic detunings
+remain open. [Proof](contrib/qubit_graph_20261218/README.md).
