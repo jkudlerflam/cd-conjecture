@@ -3,10 +3,12 @@
 
 Run unit R_k (k >= 1 P letters between two B's) on (B_left logical, P_1..P_k, B_right logical):
   H_R(P_1 ; B_left) + lam sum_i V(x_i, x_i+1) + H_L(P_k ; B_right).
-H >= sum_B (-mu) + sum_runs e_k exactly (e_k = min spec R_k), so the energy per site of any type
-configuration is a weighted average of u_k = (-mu + e_k)/(k + 1) (u_0 = -mu + K for a BB bond).
-Tail k >= 5: R_k >= 2 f - |v_min| lam (k - 3), with f the lowest eigenvalue of [H_R(P_1;B) + lam V(x_1,x_2)]
-and v_min the lowest eigenvalue of V (= -2 for Jp = Jz = 1).
+H >= sum_B (-mu) + sum_runs e_k exactly (e_k = min spec R_k). This lower bound
+per site is a weighted average of u_k = (-mu + e_k)/(k + 1) (u_0 = -mu + K for a BB bond).
+Tail k >= 3: R_k >= f_R + f_L + v_min lam (k - 3), where f_s is the minimum
+of an endpoint check with its first port bond. The endpoints are inequivalent.
+This numerical diagnostic alone cannot show selection. For the full proof see
+../port_selector_20261218/. Updated by Codex GPT-6, 2026-12-18.
 Claude (Opus 5.5), 2026-10-28.
 """
 import argparse, json
@@ -49,32 +51,53 @@ def run_operator(k, lam, par, with_left=True, with_right=True):
 def lowest(H):
     if H.shape[0] <= 3000:
         return float(np.linalg.eigvalsh(H.toarray())[0])
-    return float(eigsh(H, k=1, which='SA', tol=1e-10)[0][0])
+    rng = np.random.default_rng(20261218)
+    e, vec = eigsh(H, k=1, which='SA', tol=1e-11, v0=rng.normal(size=H.shape[0]))
+    assert np.linalg.norm(H @ vec[:, 0] - e[0]*vec[:, 0]) < 1e-9
+    return float(e[0])
+
+
+def run_minimum(k, lam, par):
+    if lam == 0 and k >= 2:
+        # Positive checks on distinct Bell states at the two ends. The
+        # highly degenerate nullspace can be missed by a Krylov solve.
+        return 0.0
+    H = run_operator(k, lam, par)
+    if k > 2:
+        # Interior y registers are exact spectators.
+        idx = np.arange(H.shape[0]).reshape([4] + [9]*k + [4])
+        active = idx[(slice(None),)*2 + (slice(None, None, 3),)*(k-2)].ravel()
+        H = H[active][:, active]
+    return lowest(H)
 
 
 if __name__ == '__main__':
     ap = argparse.ArgumentParser()
-    ap.add_argument('--mu', type=float, default=1.0)
+    ap.add_argument('--mu', type=float, default=1.2)
     ap.add_argument('--K', type=float, default=3.0)
-    ap.add_argument('--lams', type=float, nargs='+', default=[0.0, 0.1, 0.2])
+    ap.add_argument('--lams', type=float, nargs='+', default=[0.0, 0.1, 0.15, 0.2])
     ap.add_argument('--kmax', type=int, default=4)
     ap.add_argument('--out', default=None)
     a = ap.parse_args()
+    if a.kmax < 2 or min(a.lams) < 0:
+        ap.error('require kmax >= 2 and nonnegative lambdas')
     import effective2 as E
     par = dict(E.DEFAULT)
     vmin = float(np.linalg.eigvalsh(C.port_V(par['Jp'], par['Jz']))[0])
     print('frustrated shared port eps =', lowest(run_operator(1, 0.0, par)), ' min spec V =', vmin)
     res = {}
     for lam in a.lams:
-        e = {k: lowest(run_operator(k, lam, par)) for k in range(1, a.kmax + 1)}
-        f = lowest(run_operator(2, lam, par, with_right=False))
+        e = {k: run_minimum(k, lam, par) for k in range(1, a.kmax + 1)}
+        f = lowest(run_operator(2, lam, par, with_right=False)) if lam else 0.0
+        f_left = lowest(run_operator(2, lam, par, with_left=False)) if lam else 0.0
         u = {'0': -a.mu + a.K}
         u.update({str(k): (-a.mu + e[k]) / (k + 1) for k in e})
-        u['tail'] = min((-a.mu + 2 * f + vmin * lam * (k - 3)) / (k + 1) for k in range(a.kmax + 1, 3000))
+        k = a.kmax + 1
+        u['tail'] = min((-a.mu + f + f_left + vmin*lam*(k-3))/(k+1), vmin*lam)
         m = {k: v - u['2'] for k, v in u.items() if k != '2'}
-        print(f'lam={lam}: e_k={ {k: round(v, 5) for k, v in e.items()} }  f={f:.5f}')
+        print(f'lam={lam}: e_k={ {k: round(v, 5) for k, v in e.items()} }  f_R={f:.5f} f_L={f_left:.5f}')
         print('   u_k =', {k: round(v, 5) for k, v in u.items()}, ' min margin', round(min(m.values()), 5), 'at', min(m, key=m.get))
-        res[str(lam)] = dict(e=e, f=f, u=u, margins=m)
+        res[str(lam)] = dict(e=e, f=f, f_left=f_left, u=u, margins=m)
     if a.out:
         json.dump(dict(args=vars(a), par={k: list(v) if isinstance(v, tuple) else v for k, v in par.items()}, vmin=vmin, res=res),
                   open(a.out, 'w'), indent=1)

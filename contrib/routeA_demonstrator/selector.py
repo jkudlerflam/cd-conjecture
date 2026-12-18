@@ -8,10 +8,10 @@ by runs of k >= 0 P's (k = 0 means a BB bond).  Writing H as a sum over run unit
 plus -mu per B gives the exact operator inequality  H >= sum_B (-mu) + sum_runs e_k,  e_k = min spec R_k,
 because R_k >= e_k as operators even though neighbouring units share the logical qubit c of a B.
 On a ring every site belongs to one B or one run, so the energy per site of any configuration is at
-least a weighted average of u_k = (-mu + e_k)/(k + 1).  The period-3 pattern (all k = 2) is selected
-when u_2 < u_k for every k != 2, with margins printed below; the true period-3 energy lies above
-u_2 by the logical-chain energy, which is O(lam^2) and is printed for comparison (from a 2-cell ring
-bound).  Claude (Opus 5.5), 2026-10-27.
+least a weighted average of u_k = (-mu + e_k)/(k + 1).  Differences between
+these lower bounds alone do not prove period-3 selection. The default
+parameters are covered by ../port_selector_20261218/.
+Claude (Opus 5.5), 2026-10-27. Tail corrected by Codex GPT-6, 2026-12-18.
 """
 import argparse, json
 import numpy as np
@@ -61,6 +61,9 @@ if __name__ == '__main__':
     ap.add_argument('--lams', type=float, nargs='+', default=[0.0, 0.05, 0.1, 0.15])
     ap.add_argument('--out', default=None)
     a = ap.parse_args()
+    if min(a.lams) < 0:
+        ap.error('the tail estimate needs nonnegative lambdas')
+    vmin = min(a.Jz, -a.Jz - abs(a.Jp))
     print('frustrated-port cost eps =', frustrated(a.D0, a.D1, a.kap))
     res = {}
     for lam in a.lams:
@@ -71,7 +74,7 @@ if __name__ == '__main__':
         # since every middle V >= -lam (its spectrum is {-1,-1,-1,3}); f = min spec of one bracket.
         f = float(np.linalg.eigvalsh(run_operator(2, lam, a.D0, a.D1, a.kap, a.Jp, a.Jz)
                                      - C.perm_op(np.kron(C.h_pair(a.D0, a.D1, a.kap), np.eye(8)), 6, [3, 4, 5, 0, 1, 2]))[0])
-        tail = min((-a.mu + 2 * f - lam * (k - 3)) / (k + 1) for k in range(8, 2000))
+        tail = min((-a.mu + 2*f + 5*lam*vmin)/9, lam*vmin)
         u['tail>=8'] = tail
         margins = {k: u[k] - u[2] for k in u if k != 2}
         print(f'lam={lam}: e_k =', {k: round(v, 5) for k, v in e.items()})

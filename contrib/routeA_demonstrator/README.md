@@ -4,7 +4,7 @@
 
 Class: one Hermitian nearest-neighbour bond h on ℂ¹⁰ ⊗ ℂ¹⁰, one-site translation invariant, rings and infinite chains. Virasoro c.
 
-1. [proved] Cells P B P form spontaneously. Site types are conserved, and an exact operator lower bound shows that the period-3 pattern beats every other type configuration by at least 0.021 per site for λ ≤ 0.15. VUMPS from random states finds it unaided [numerical].
+1. [proved] Cells P B P form spontaneously. Site types are conserved, and on rings with 3 dividing L the three period-3 words win by at least 1/400 per site in a defective run for 0 ≤ λ ≤ 0.15. [Corrected proof, 2026-12-18](../port_selector_20261218/README.md) VUMPS from random states finds it unaided [numerical].
 2. [proved] Each cell has an exactly degenerate one-qubit code, gap 0.4, and every port operator compresses to tr(O)/2, so first order vanishes. The second-order bond is exactly a logical XXZ bond with hopping J_xy = J⊥J_zκ²/[4D(D² − κ²)]. Exact two-cell diagonalization reproduces it with a residual ∝ λ³. The interface escapes C18's scalar-resolvent obstruction, which returns at κ = 0.
 3. [numerical] The full microscopic chain has c = 1 at λ = 0.05, 0.10, 0.15, from finite-entanglement scaling (FES) and from ring Casimir energies, both calibrated on XX and on the effective chain. Ring spectra (L = 9 to 18 sites) match the effective logical chain to 0.1 to 0.6%, and z = 1.
 
@@ -35,19 +35,19 @@ which annihilates Φ⁺ ⊗ anything and is ≥ 0 for D₀D₁ ≥ κ². All of 
 
 h conserves each site's type, the charge Q = Σ(Z_p − Z_s + Z_c)/2, the conjugation C = ΠX (Q → −Q, which needs the relative sign in κ), and a bond-centred reflection.
 
-Scales: K = 2 > D = 1 > μ = 0.55 > cell gap D − κ = 0.4 > frustrated-port cost ε = 0.229 > λ ≤ 0.15 ≫ logical hopping |J| = 6.0, 21, 42 × 10⁻⁴ ≫ three-cell terms ≈ 0.004λ³. The selection margins (≥ 0.021 per site) sit far above the logical scale.
+Scales: K = 2 > D = 1 > μ = 0.55 > cell gap D − κ = 0.4 > frustrated-port cost ε = 0.229 > λ ≤ 0.15 ≫ logical hopping |J| = 6.0, 21, 42 × 10⁻⁴ ≫ three-cell terms ≈ 0.004λ³.
 
 ## Mechanism
 
-**Selection.** A configuration is B's separated by runs of k P's. Assigning each check and port bond to its run gives the exact bound H ≥ Σ_B(−μ) + Σ_runs e_k, with e_k the lowest eigenvalue of the run operator (shared logical qubits do not spoil it). A one-P run is a port claimed by two partners, and monogamy costs ε. Long runs gain at most λ per P–P bond. The energy per site is then a weighted average of u_k = (−μ + e_k)/(k + 1), and in the window 3λ ≲ μ < 3ε the minimum is k = 2 (`selector.py`, exact e_k for k ≤ 7 and a bound beyond).
+**Selection.** A configuration is B's separated by runs of k P's. Assigning each check and port bond to its run gives the exact bound H ≥ Σ_B(−μ) + Σ_runs e_k, with e_k the lowest eigenvalue of the run operator (shared logical qubits do not spoil it). A one-P run is a port claimed by two partners, and monogamy costs ε. Long runs gain at most λ per P–P bond. The resulting lower bound per site is a weighted average of u_k = (−μ + e_k)/(k + 1). The numerical table compares these bounds (`selector.py`, diagonalization for k ≤ 7 and a bound beyond).
 
-| λ | u_2 | next best | margin | VUMPS period-3 energy |
+| λ | u_2 | next best | difference of bounds | VUMPS period-3 energy |
 |---|---|---|---|---|
 | 0.05 | −0.18492 | −0.16054 (k = 1) | 0.024 | −0.184845 |
 | 0.10 | −0.18925 | −0.16054 (k = 1) | 0.029 | −0.188973 |
 | 0.15 | −0.19577 | −0.17425 (k = 3) | 0.022 | −0.195211 |
 
-The true period-3 energy lies at most 6 × 10⁻⁴ above u_2, so configurations with more than a few percent of defect sites are excluded rigorously, and dilute defects pay the local margin. The window needs λ < ε, so λ/(D − κ) ≲ 0.5.
+The shared logical qubits preclude inferring a defect cost from the difference of bounds alone. The [corrected comparison](../port_selector_20261218/README.md) preserves the interacting parts of a competing state and covers dilute defects too.
 
 **Code and second order.** The code is Φ⁺(p_L, s_L) ⊗ Φ⁺(s_R, p_R) ⊗ ℂ²_c, so ports are silent. The term σ⁺_{pR}σ⁻_{pL} of V creates syndromes |01⟩, |10⟩ of charge ±1 in the two cells, κ converts each to Φ⁻ while moving the charge onto c, and the ZZ part of V closes both ports. The logical charge has hopped. With V = J⊥(σ⁺σ⁻ + h.c.) + J_zZZ (here J⊥ = 2, J_z = −1), solving the 2 × 2 blocks gives
 

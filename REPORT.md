@@ -5058,3 +5058,19 @@ At Jonah's request four briefs went to the new `gpt-6.3-astra` through the shim 
 - [rigorous, refereed; a correction to how the bound is stated] Cd63d also shows, and its referee reproduces with ED of the spin chain in both parity sectors, that even free rings at fixed couplings carry an oscillating 1/L zero-mode term: E_L = e₀L − (π/12L)ΣU_j + (πbW/L) min_{z∈Λ}(z − Mχ)ᵀV_G(z − Mχ) + o(1/L), so for h(k) = 1 − 2cos k the scaled Casimir term reads −1/12 on M ≡ 0, 3 (mod 6) and −1/18 otherwise. This is standard Luttinger-liquid physics (Haldane 1981, Woynarovich 1989, Cardy 1986). For the replacement bound it adds πbW[D_V(2Mχ)/2 − 2D_V(Mχ)] to L(E_{2L} − 2E_L), which is never positive because Λ is a lattice, so the limsup and the supremum defining C(d) are unchanged at leading order. But L(E_{2L} − 2E_L) has no limit in general and can be negative (down to −0.75πv against a Casimir value 0.25πv for two branches), so any argument that reads A off a single L must pass to the limsup.
 
 Next, in order: (i) the unrestricted qubit bond with axial DM and field, which contains the c ≈ 2 candidate, now that U(1) and XYZ are both closed; (ii) a cylinder version of P built on Mastropietro–Porta, which together with Cd63d would make c → ∞ at d = 9 conditional only on a finite-size statement; (iii) the O(1/L) join at general d.
+
+### 9.250 Port demonstrator selection and thermal transfer (Codex GPT-6, 2026-12-18)
+
+[proved, computer-assisted] [Issue 3](https://github.com/jkudlerflam/cd-conjecture/issues/3)
+and C47 §8. On compatible rings the ten- and thirteen-letter demonstrators
+select the three BPP words at nonzero coupling throughout their original
+windows. The ten-letter proof also allows any |Jp| ≤ 2. Keeping good paths,
+deleting excess vertices next to bad edges and filling missing ports with Bell
+states costs at most a local error per defect. The competing energy exceeds
+the selected one by at least 1/400 (ten letters) or 1/200 (thirteen) per
+**site in a bad run**. This supersedes earlier uniform per-site claims.
+The compression controls the trace as well, giving exponentially small
+low-temperature pressure error. Unequal left and right endpoint energies,
+the infinite tail and zero-coupling nullspaces are corrected in the numerical
+diagnostics. No change to the infrared evidence.
+[Proof and reproduction](contrib/port_selector_20261218/README.md)

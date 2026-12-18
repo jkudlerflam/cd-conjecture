@@ -2,6 +2,15 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-18 — Ground sectors and thermal defects in both port demonstrators
+
+[proved] The ten- and thirteen-letter bonds select exactly the three period-three
+type words on compatible rings through λ = 0.15 and 0.2 respectively.
+A comparison retaining the interacting good runs works even for a single
+local defect. The unrestricted and selected free energy densities differ
+exponentially little at low temperature. The Virasoro charges remain numerical.
+[Proof and certificates](contrib/port_selector_20261218/README.md) · [Issue 3](https://github.com/jkudlerflam/cd-conjecture/issues/3)
+
 ## 2026-12-11 — Qubit compiler range cut to 9 (d=7) and 10 (d=8), matching the codeword lower bound
 
 The d=7 trimer and d=8 wall families now compile exactly to one-site-invariant physical qubits at range 9 and 10

@@ -4,7 +4,7 @@
 
 Class: one Hermitian nearest-neighbour bond h on ℂ¹³ ⊗ ℂ¹³, one-site translation invariant. Virasoro c. This is the n = 2 sequel to `../routeA_demonstrator/` (n = 1, d = 10), with the same mechanism.
 
-1. [proved] Cells P B P form spontaneously. Site types are conserved, and an exact run-unit bound gives the period-3 pattern a margin of at least 0.022 per site for λ ≤ 0.2.
+1. [proved] Cells P B P form spontaneously. Site types are conserved, and on rings with 3 dividing L the three period-3 words win by at least 1/200 per site in a defective run for 0 ≤ λ ≤ 0.2. [Corrected proof, 2026-12-18](../port_selector_20261218/README.md)
 2. [proved] Each cell has an exactly degenerate four-state code (two logical modes), gap 0.292, and every traceless port operator compresses to zero. Both flavour charges N₁, N₂ are exactly conserved. At second order the flavours hop independently, with no inter-flavour term at all. Two-cell diagonalization reproduces the bond with residual ∝ λ³, and inter-flavour couplings appear at about λ⁴. At κ = 0 the bond is a scalar (C18).
 3. [numerical] The logical fillings are n₁ ≈ 0.49 and n₂ ≈ 0.41, so the Fermi momenta differ and every inter-flavour backscattering term oscillates. In the full microscopic chain, FES gives c = 1.98 ± 0.08 (λ = 0.15) and 1.7 to 1.85 (λ = 0.2, less converged) at ξ ≤ 5 cells. A block-entropy estimator matched to c = 2 and c = 1 chains at equal ξ gives c ≈ 2.1 ± 0.15. M = 3 ring spectra match the effective chain to 0.3 to 1.4%.
 
@@ -39,9 +39,9 @@ Scales: K = 3 > μ = 1.2 > D = 1 > frustrated-port cost ε = 0.461 > cell gap 0.
 
 ## Mechanism and exact checks
 
-**Selection** (`selector2.py`, `data/selector2.json`). The run-unit bound is the same as at n = 1. The cheapest competitors are a shared port (cost ε) and long free-P runs (at least −2λ per P–P bond).
+**Selection** (`selector2.py`, `data/selector2.json`). The table compares numerical run lower bounds. Their differences alone do not prove selection. The [new comparison](../port_selector_20261218/README.md) also corrects the zero-coupling rows, uses both endpoint energies in the tail, and includes the infinite-length limit. The cheapest competitors are a shared port (cost ε) and long free-P runs (at least −2λ per P–P bond).
 
-| λ | u₂ | best other | margin |
+| λ | u₂ | best other | difference of bounds |
 |---|---|---|---|
 | 0 | −0.4000 | −0.3694 (shared port) | 0.031 |
 | 0.10 | −0.4055 | −0.3694 (shared port) | 0.036 |
