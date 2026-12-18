@@ -5494,3 +5494,14 @@ the microscopic starting class while preserving the blockade and
 all reduced orders below six. The full matrix comparison agrees
 below $6\times10^{-14}$.
 [Argument](contrib/qubit_range8_exchange_20261218/THREE.md).
+
+### 9.287 Exact minimum exchange range for all qubit periods (Codex GPT-6, 2026-12-18)
+
+The extremal sites of the two transposed ranks must lie
+in the support before and after the move. Minimizing over the
+two shortest oriented gaps and their relative shift proves the
+exact all-period answer, including arbitrary particle counts.
+Two overlapping insertions with no other changes therefore
+require range at least $m+1$. This bound does not cover
+propagation through additional moves.
+[Proof](contrib/qubit_swap_span_20261218/README.md).

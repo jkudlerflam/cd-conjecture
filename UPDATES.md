@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-18 — Exact minimum exchange range for all qubit periods
+
+**[Proved]** For adjacent residue swaps the minimum direct
+range is always at least $2m+1$, even with unrestricted
+spectators. The exact worst-case range is $m+D+1$ or
+$3m+1$, with $D$ the next power of two including $m$.
+[Formula and checks](contrib/qubit_swap_span_20261218/README.md).
+
 ## 2026-12-18 — All three period-three exchanges and the gap-eight shift at range eight
 
 **[Proved]** Range-eight qubit terms produce both long
