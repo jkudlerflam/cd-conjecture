@@ -264,3 +264,10 @@ identified the Jordan parent in the
 [detuning analysis](../qubit_resonant_liquids_20261116/DERIVATION.md).
 The bounds above are derived directly for the displayed
 bond. No independent review is claimed.
+
+Run `python3 check.py` (standard library, about one second).
+It checks (2) at 250 integer inputs and tests all 42,366
+short-pair constraints through size five on a 23-site circle
+using rational arithmetic and a hard cutoff. This checks
+compatibility and exact cancellation. The smooth derivative
+bounds used for the asymptotic rate are analytic.
