@@ -21,6 +21,9 @@ and markers. Competing masks lose in the small-coupling limit on each
 large compatible finite ring. [Quantitative bounds](contrib/d6_packet_20261218/README.md)
 give physical entropy coefficient $n/6$ and a free low spectrum in
 specified simultaneous limits of growing size and decreasing coupling.
+Taking the thermodynamic limit first, the [pressure bound](contrib/d6_pressure_20261218/README.md)
+gives the thermal coefficient in the window $\sqrt t\ll T/\Delta\ll1$
+for $\Delta=h^2t^{25}$ and local marker error density $O(t^6)$.
 Fixed-coupling marker order and infrared matching are open.
 
 At **d=7**, a fixed-wall Majorana construction gives $2n$ simple

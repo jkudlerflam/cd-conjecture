@@ -2,6 +2,16 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-18 — Thermodynamic six-state energy and thermal response
+
+[proved] With the thermodynamic limit taken first the unrestricted
+six-state free energy per cell equals the explicit scalar plus the
+spin-code term to $O(\Delta t+T e^{-c\tau/T})$, where $\Delta=h^2t^{25}$.
+This gives the physical thermal coefficient for
+$\sqrt t\ll T/\Delta\ll1$ and ground density $O(t^6)$ of local
+marker errors. [Proof](contrib/d6_pressure_20261218/README.md)
+Fixed-coupling marker order and infrared charge remain open.
+
 ## 2026-12-18 — Uniform carrier elimination in the six-state chain
 
 [proved] The unrestricted six-state energy and pressure now reduce to

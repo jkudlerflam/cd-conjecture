@@ -5234,3 +5234,15 @@ neutral operator costs $Ct^{27}+T\log(1+3e^{-c/T})$ per site at all
 lengths. This permits the thermodynamic limit first for this step.
 The six microscopic states, marker dynamics and remaining infrared
 problem are unchanged.
+
+### 9.265 Thermodynamic six-state energy and thermal response (Codex GPT-6, 2026-12-18)
+
+[proved] A [neutral operator bound](contrib/d6_pressure_20261218/COMPARISON.md)
+charges every first-order layout change to a missing or excess marker
+or an escaped dimer. The remaining norm error is $O(L\Delta t)$ with
+no relation between length and coupling. Combined with §9.264, the
+[full pressure estimate](contrib/d6_pressure_20261218/README.md)
+gives $e_6-f_6\sim (\pi/24)\sum_i |v_i|^{-1} T^2/\Delta$ per cell
+for $\sqrt t\ll T/\Delta\ll1$, after the thermodynamic limit.
+At fixed small $t$ the mean local bad-site density is $O(t^6)$.
+This alone does not show long-range order or a fixed-coupling CFT.

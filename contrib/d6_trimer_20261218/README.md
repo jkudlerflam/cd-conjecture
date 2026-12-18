@@ -27,6 +27,8 @@ $t\downarrow0$ at fixed $L$.
 The [quantitative packet estimate](../d6_packet_20261218/README.md)
 gives physical entropy, marker order and low spectra in simultaneous
 limits with $t$ decreasing as the ring grows.
+The [uniform pressure comparison](../d6_pressure_20261218/README.md)
+also gives a thermal window after taking the thermodynamic limit first.
 
 **Open.** The cutoffs on $t$ in the finite-ring proof can depend on
 $L$. Marker positions fluctuate in the physical Hamiltonian. Selection
