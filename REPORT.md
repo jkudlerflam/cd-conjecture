@@ -5335,3 +5335,14 @@ known ground dimension, $L+1$ or two according to compatibility.
 This gives the first kinetic exponent $2+2\lceil\log_2 m\rceil$
 at every period. It does not identify a conformal limit.
 [Proof](contrib/qubit_dyadic_20261218/README.md).
+
+### 9.273 Dressing the qubit spin wave at the full kinetic order (Codex GPT-6, 2026-12-18)
+
+Rotate the uniform complex product ground state to the vacuum.
+Each row then removes only one particle in its recursive rule.
+Adding local clusters with through $1+\lceil\log_2m\rceil$ flips
+eliminates all lower orders. The remaining rows cost a discrete
+gradient and the full small-$r$ kinetic power, uniformly in $L$.
+**[Proved]** This gives a joint upper bound on the strictly positive
+gap for compatible and incompatible rings.
+[Proof](contrib/qubit_wave_20261218/README.md).
