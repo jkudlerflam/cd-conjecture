@@ -5416,3 +5416,14 @@ thermodynamic threshold left numerical in the word study.
 It does not identify a homogeneous phase or a microscopic
 nearest-neighbour implementation.
 [Proof](contrib/qubit_exchange_threshold_20261218/README.md).
+
+### 9.280 Period-three binding threshold with both exchange lengths (Codex GPT-6, 2026-12-18)
+
+**[Proved]** Allocating kinetic costs to gap-5 contacts and
+paying for blocked directions with neighboring exchanges
+bounds all sectors of the period-three word model. The bound
+is sharp for common exchange phases by a two-particle trial
+with an optimized gap-8 amplitude. It includes the pure short
+and pure long models. Opposed phases retain only a sufficient
+positivity condition here.
+[Proof](contrib/qubit_exchange_threshold_20261218/THREE.md).

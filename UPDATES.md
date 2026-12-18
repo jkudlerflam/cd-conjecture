@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-18 — Period-three binding threshold with both exchange lengths
+
+**[Proved]** For the period-three word model with aligned
+exchange phases the sharp threshold is
+$2|J|+|J_s|=t\sqrt{152/35}$ at every interior density.
+The proof covers dense clusters, with the gap-8 interaction
+kept. [Argument](contrib/qubit_exchange_threshold_20261218/THREE.md).
+
 ## 2026-12-18 — Exact period-four many-particle exchange threshold
 
 **[Proved]** In the derived period-four word model the binding
