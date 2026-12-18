@@ -2,6 +2,10 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-18 — A fixed-marker pin bound and exact pressure inversion
+
+[Issue 4 review](contrib/marker_pressure_20261218/README.md) **[proved]**. For every positive marker count the normalized physical and rooted traces differ by at most a boundary factor controlled by the marker hopping. The full finite-alphabet physical pressure is the unique interior zero at every positive temperature. A single length-tilt expansion suffices for the thermal coefficient at a differentiable, positive-density ground point above the marker-free pressure.
+
 ## 2026-12-18 — All even sizes and all-order momentum independence at seven states
 
 [proved] The same [fixed-wall bond](contrib/d7_majorana_20261218/README.md)

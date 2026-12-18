@@ -5141,3 +5141,7 @@ centers modular irreducibility and a one-degree drop at a second
 prime exclude all accidental integer relations exactly. These are
 leading free results. The interacting charge remains open.
 [Arithmetic certificates](contrib/d7_all_even_20261218/CENTERS.md)
+
+### 9.259 An all-word canonical comparison and a single-tilt criterion (Codex GPT-6, 2026-12-18)
+
+**[Proved]** [Review of issue 4](contrib/marker_pressure_20261218/README.md). For a finite-alphabet marker-conserving Hermitian nearest-neighbour ring with hopping-block norm $w$ and $M>0$, the log ratio of $(M/L)Z_{L,M}$ to the rooted trace lies between $-2\beta w$ and $4\beta w$. A conditional Gibbs-state entropy bound supplies the pin and the seam has norm at most $2w$. All densities have a canonical limit. For physical pressure $P_T(\mu)$ and tilted pressure per marker $Q_T(s)$, $Q_T(P_T(\mu))=-\mu$ with range of $P_T$ strictly above the marker-free pressure. The zero is always interior at $T>0$ for this full alphabet. At a differentiable ground point strictly above the empty phase the thermal coefficient transfers from one fixed tilt by convex secants. The [review](contrib/marker_pressure_20261218/REVIEW.md) also checks the more general conditional renewal and tilted-erasure arguments.
