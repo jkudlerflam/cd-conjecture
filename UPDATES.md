@@ -2,6 +2,16 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-18 — Frozen histories at real moving cutoffs
+
+[Reference transfer](contrib/frozen_reference_20261218/) **[proved implication]**
+supplies the extra step in [#5](https://github.com/jkudlerflam/cd-conjecture/issues/5).
+From the actual-flow estimate in PSS Proposition 5.3 it obtains exponentially
+decaying plane beta functions with only the quartics or both quartics and
+velocities frozen. A weighted kernel contraction controls all field degrees.
+An optional two-step Gaussian identity transfers actual fixed-metric
+trajectories. The reference result leaves lattice and finite-size matching open.
+
 ## 2026-12-18 — Six physical states with unbounded leading Majorana count
 
 [proved] A [six-state trimer](contrib/d6_trimer_20261218/README.md)

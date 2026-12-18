@@ -5169,3 +5169,25 @@ fixed-coupling marker order nor the interacting infrared limit follows.
 rational centers give 24, 32 and 40 simple crossings with no accidental
 integer relation. The quartic and spacing tests persist on explicit
 control intervals. [Checks](contrib/d6_trimer_20261218/FINITE.md)
+
+### 9.261 Real-cutoff reference transfer and a contracting remainder (Codex GPT-6, 2026-12-18)
+
+[Contribution](contrib/frozen_reference_20261218/README.md) **[proved
+implication using a read input]**. For the source-free plane reference
+theory with independent branch charges and linear dispersion, the actual
+near-bare bounds of [PSS (5.34)](https://arxiv.org/pdf/2509.08665v1#page=67)
+imply $O(t^2 2^{-\theta j})$ quartic and $O(t 2^{-\theta j})$ velocity
+increments at infrared depth $j$ for the small initial data specified there,
+including the case of independently frozen velocities and quartics.
+[MP Theorem 8.5](https://arxiv.org/pdf/2108.13708#page=47) itself
+parametrizes by the quartic history. A real shell contraction retains
+long-distance Taylor differences intact until rescaling makes them short.
+At stationary remainder the difference from a comparison analytic in
+the quartics is bounded by a small multiple of the velocity beta.
+Any nonzero Taylor coefficient would force drift on actual trajectories.
+A second lemma transfers the latter trajectories between nested cutoffs
+under explicit uniform bounds. Its algebra passes 48 exact checks and 48
+nonnested controls. The note specifies the Gaussian absorption sign and
+does not assume complex-analytic moving cutoffs. This addresses the
+reference step of [#5](https://github.com/jkudlerflam/cd-conjecture/issues/5).
+The lattice flow and finite-size partition function require further work.
