@@ -2,6 +2,15 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-18 — Complex microscopic qubit detunings through every first resonance
+
+**[Proved]** For uniform nearest-neighbour qubit blockade jets
+preserving the vacuum and all singles through the earlier orders,
+the full leading interaction is fixed by a moving rank-one bond.
+At every period the only extra target-order terms are a scalar
+and the projected field, chemical potential and one-step hop.
+[Hypotheses and proof](contrib/qubit_jet_hierarchy_20261218/README.md).
+
 ## 2026-12-18 — Correction and splitting at noncoprime incompatible lengths
 
 **[Proved]** If $1<g=\gcd(L,m)<m$, the first kinetic coefficient

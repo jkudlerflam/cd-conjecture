@@ -5391,3 +5391,15 @@ $m=4,L=14$ the full-spin test finds three order-six zero modes
 and only two through order eight. This corrects the previous
 incompatible-ring gap count in §9.272.
 [Details](contrib/qubit_dyadic_20261218/README.md).
+
+### 9.278 Complex microscopic qubit detunings through every first resonance (Codex GPT-6, 2026-12-18)
+
+**[Proved]** After an analytic onsite rotation the matched qubit
+square has bra $(s^2q,-s,s,1)$. Its distance identities apply to
+complex jets, giving every pair shell and the leading resonance
+graph. Counterterms invisible to the vacuum and all singles
+cannot alter the interaction at the same order. This proves
+admissible-jet rigidity, including the absence of extra direct
+two-particle exchanges, along the specified blockade hierarchy.
+Other low sectors and later orders are unconstrained.
+[Proof and symbolic tests](contrib/qubit_jet_hierarchy_20261218/README.md).
