@@ -2,6 +2,16 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-18 — A local vacancy estimate at arbitrary material rank
+
+[Tagged contact](contrib/tagged_vacancy_20261218/) **[proved]**
+gives the weak-coupling free contact at each specified bond of an
+arbitrary bounded array, jointly with any bounded internal observable.
+There is no volume restriction on $LJ/t$. Exact common-exterior
+comparisons now exclude arbitrarily long wrong cells at $d=24$
+and control retileable clusters. Separated phase slips in
+[#1](https://github.com/jkudlerflam/cd-conjecture/issues/1) remain open.
+
 ## 2026-12-18 — Frozen histories at real moving cutoffs
 
 [Reference transfer](contrib/frozen_reference_20261218/) **[proved implication]**

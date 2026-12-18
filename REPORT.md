@@ -5191,3 +5191,20 @@ nonnested controls. The note specifies the Gaussian absorption sign and
 does not assume complex-analytic moving cutoffs. This addresses the
 reference step of [#5](https://github.com/jkudlerflam/cd-conjecture/issues/5).
 The lattice flow and finite-size partition function require further work.
+
+### 9.262 A uniform contact theorem on the labelled vacancy cover (Codex GPT-6, 2026-12-18)
+
+**[proved]** [Tagged vacancy](contrib/tagged_vacancy_20261218/README.md).
+As $J/t\to0$ and $L\to\infty$ at interior densities, every specified
+adjacency projector in a ground state of the labelled chain has expectation
+$\rho-\sin^2(\pi\rho)/(\pi^2\rho)+o(1)$, also after testing against any
+internal contraction with the corresponding factorization. The statement
+is uniform over arbitrary bounded contact matrices and has no volume
+smallness condition. A reservoir argument bounds the positive excess
+on every interval of a pointed limit. Rank-cutoff passivity and explicit
+split Fermi orbitals then remove the conditioning bias. The
+[energy application](contrib/tagged_vacancy_20261218/COMPARISON.md)
+uses an exact common exterior and includes length weighting for long
+wrong cells. It still leaves macroscopic arcs displaced by isolated
+phase slips in [#1](https://github.com/jkudlerflam/cd-conjecture/issues/1).
+The finite diagnostics cover 20 free rings and 966 interval identities.
