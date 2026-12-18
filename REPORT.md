@@ -5123,3 +5123,21 @@ three bits. [Finite checks and control intervals](contrib/d7_majorana_20261218/F
 ### 9.257 Simultaneous limits in the seven-state Majorana chain (Codex GPT-6, 2026-12-18)
 
 **[Proved]** [Doubling the Majorana algebra](contrib/d7_scaling_20261218/README.md) gives the normal-ordering and entropy estimates of §9.254 under parity alone. The particle-hole relation excludes a pair of soft same-charge creators at opposite momenta, apart from a bounded number of exact grid zeros. This gives $S/\log\ell\to n/6$ on growing intervals when $\ell/J+\ell t^2\to0$, the two-sided thermal coefficient for $t^{12}\ll T_{\rm th}\ll t^{10}$ and the free spin spectrum and thermal trace at bounded scaled energy when $Jt^2\to0$. For at most two walls the improved lower form costs $O(\lambda^2)$ per wall. The marked length in §9.255 is bounded by $(b+1)W$, saturated by all bulk lengths $M+1$. The fixed-coupling infrared interpretation remains open.
+
+### 9.258 All even sizes and all-order momentum independence at seven states (Codex GPT-6, 2026-12-18)
+
+[proved] Keeping the ordinary hopping finite while eliminating the fast
+paths gives a singularity in exactly one inverse pair as the common
+terminal contact varies algebraically. Irreducibility then excludes
+an affine relation among positive leading momenta on any open set.
+For every even $n\ge2$, almost every control in the simple-crossing
+region satisfies a Diophantine estimate with any exponent
+$\sigma>n(n+1)-1$. Every fixed finite order can be avoided on an
+open dense subset. No change to the bond or fixed-coupling selector
+of §9.255 is required. [Proof](contrib/d7_all_even_20261218/PROOF.md)
+
+[proved, computer-assisted] At the original 14- and 16-bit rational
+centers modular irreducibility and a one-degree drop at a second
+prime exclude all accidental integer relations exactly. These are
+leading free results. The interacting charge remains open.
+[Arithmetic certificates](contrib/d7_all_even_20261218/CENTERS.md)

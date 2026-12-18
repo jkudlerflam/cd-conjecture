@@ -2,7 +2,7 @@
 
 ## Claim and status
 
-**[Proved]** For an unbounded sequence of even $n$ there is a one-site
+**[Proved]** For every even $n\ge2$ there is a one-site
 translation-invariant Hermitian nearest-neighbour spin chain on
 $(\mathbb C^7)^{\otimes L}$ with the following properties.
 
@@ -14,8 +14,10 @@ $(\mathbb C^7)^{\otimes L}$ with the following properties.
 * In a selected mask the local expansion through order $t^{10}$ gives
   $2n$ simple Majorana crossings with **no four-momentum coincidences
   except cancellations forced by reality**. The leading free theory has
-  chiral Virasoro charges $c_L=c_R=n/2$ per origin. The theorem works
-  for every $n=p-1$ with $p$ prime and $p>41$, among other sizes.
+  chiral Virasoro charges $c_L=c_R=n/2$ per origin. The elementary
+  proof below covers $n=p-1$ with $p$ prime and $p>41$. The
+  [all-even proof](../d7_all_even_20261218/README.md) also excludes
+  every accidental integer relation for almost all controls.
 * [Computer-assisted] The examples $n=14,16$ give free $c=7,8$ with
   independently variable intervals for the exchange and wall coefficient.
 

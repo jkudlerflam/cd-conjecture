@@ -2,6 +2,15 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-18 — All even sizes and all-order momentum independence at seven states
+
+[proved] The same [fixed-wall bond](contrib/d7_majorana_20261218/README.md)
+has leading free $c=n/2$ for every even $n\ge2$. Almost all controls
+in the open region give a polynomial lower bound against every nonzero
+integer momentum relation. The original rational centers at $n=14,16$
+also have no accidental relations of any order by a modular check.
+These conclusions apply to the leading band. [Proofs](contrib/d7_all_even_20261218/README.md)
+
 ## 2026-12-18 — Seven-state physical entropy and a uniform few-wall comparison
 
 [Joint scaling at d = 7](contrib/d7_scaling_20261218/README.md) **[proved]**. The physical entropy coefficient on growing intervals is $n/6$ for $\ell t^2+\ell/J\to0$. A parity-only version of the energy estimate gives the thermal coefficient for $t^{12}\ll T_{\rm th}\ll t^{10}$ and the scaled spin spectrum for $Jt^2\to0$. The few-wall margin now has independent length and coupling thresholds. The entropy count uses $(b+1)W$ for marked length.

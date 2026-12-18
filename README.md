@@ -107,9 +107,10 @@ low-energy spectrum and inherits the original infrared hypotheses. [Dimension mo
 
 **Seven physical states** suffice for an unbounded leading count with
 ground-sector selection at fixed couplings. A new fixed-wall chain has
-$n$ Majorana crossings of each chirality for an unbounded sequence of
-even $n$, giving **free** $c_L=c_R=n/2$. All pair sums separate except
-the zeros forced by conjugation. Two finite examples have leading $c=7,8$.
+$n$ Majorana crossings of each chirality for every even $n\ge2$,
+giving **free** $c_L=c_R=n/2$. There are [no accidental integer
+momentum relations](contrib/d7_all_even_20261218/README.md) for almost
+all controls in the region and for the two examples with leading $c=7,8$.
 In a [joint limit](contrib/d7_scaling_20261218/README.md) the physical
 ground-state entropy on $\ell$ cells is $(n/6+o(1))\log\ell$ for
 $\ell\to\infty$ with $\ell/J+\ell t^2\to0$. The weak coefficients

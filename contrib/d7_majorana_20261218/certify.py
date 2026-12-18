@@ -1,4 +1,5 @@
 """Rigorous checks at finite controls via real ball arithmetic (python-flint 0.9)."""
+from functools import reduce
 from itertools import combinations_with_replacement
 from flint import acb, acb_mat, arb, arb_mat, arb_poly, ctx, fmpq as Q
 from finite import exact
@@ -59,7 +60,7 @@ def minimum_gap(angles):
     gaps = [b-a for a, b in zip(sums, sums[1:]+[2*arb.pi()])]
     assert all(gap > 0 for gap in gaps)
     assert len(sums) == 2*n*n+1
-    return min(gaps, key=float)
+    return reduce(arb.min, gaps)
 
 
 def matrix(T, u, k):
@@ -90,9 +91,12 @@ def open_window(T, u, k, radius, vandermonde):
     n = T.nrows()
     safe = arb(1)
     signs = []
-    for angle in (k-radius, k+radius):
-        # Work at exact dyadic midpoints *inside* the declared arc.
+    for direction in (-1, 1):
+        # Check that the two exact dyadic points strictly bracket k.
+        angle = k + direction*radius
         angle = angle.mid()
+        assert angle > 0 and angle < arb.pi()
+        assert direction*(angle-k) > 0
         assert abs(angle-k) < radius*arb('1.01')
         A = matrix(T, arb(u), angle)
         vals = []
@@ -137,9 +141,9 @@ def certify(n, w, R, rho, xi, u, chosen_nu, nu_radius, gap_lower):
     velocities = [speed(T, u, k, p, det) for k in angles]
     print(f'{2*n} simple phases, {2*n*n+1} sums, minimum radians', gap.str(10))
     print('minimum/maximum absolute speed in cell units / tau',
-          min(velocities, key=float).str(10), max(velocities, key=float).str(10))
+          reduce(arb.min, velocities).str(10), reduce(arb.max, velocities).str(10))
     J = arb_mat([[(arb(i)-n//2)**j for j in range(n+1)] for i in range(n+1)]).inv()
-    safe = min((open_window(T, u, k, arb(gap_lower)/10, J) for k in angles), key=float)
+    safe = reduce(arb.min, (open_window(T, u, k, arb(gap_lower)/10, J) for k in angles))
     print('certified relative u radius', safe.str(10))
     assert safe >= arb(2)**-16
     for k, v in zip(angles, velocities):

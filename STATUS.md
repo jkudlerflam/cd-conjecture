@@ -13,8 +13,10 @@ Latorre and Sierra ([arXiv:2403.17242](https://arxiv.org/abs/2403.17242)) conjec
 Current priority (set 2026-11-17): large c at d = 2, and unbounded c at the smallest fixed d, while tracking term counts, coefficient hierarchy and strength of evidence.
 
 At **d=7**, a fixed-wall Majorana construction gives $2n$ simple
-crossings for every $n=p-1$ with $p$ prime above 41. Only the unavoidable
-conjugate pairs have equal sums. The full physical ground space selects
+crossings for every even $n\ge2$. The positive momenta and $2\pi$ are
+[rationally independent](contrib/d7_all_even_20261218/README.md) at almost
+every control point in the region and at both rational centers.
+The full physical ground space selects
 the $n+3$ translated wall masks at sufficiently small fixed $t>0$ on
 long compatible rings. The local expansion gives the band at $t^{10}$
 with $O_n(t^{12})$ local error and the wall comparison extends to pressure.
