@@ -2,6 +2,15 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-18 — Sharp logarithmic gap law for the Jordan qubit parent
+
+**[Proved]** On a periodic qubit chain with repeated forbidden
+bra $(0,-1,1,g)$ at any fixed nonzero $g$,
+$\log\mathrm{gap}=-(\log L)^2/(2\log 2)+O_g(\log L\log\log L)$.
+This also describes the single-residue block of displaced
+qubit resonance coefficients.
+[Two-sided proof](contrib/qubit_jordan_20261218/README.md).
+
 ## 2026-12-18 — Cost of mixing qubit residues at arbitrary period
 
 **[Proved]** In the leading resonance model each minimal

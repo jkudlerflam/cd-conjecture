@@ -5438,3 +5438,14 @@ divided by squared length. This gives the inverse-square
 gap of the leading operator and uniform relative form bounds
 for exchanges tied to mixed gaps.
 [Argument](contrib/qubit_label_cost_20261218/README.md).
+
+### 9.282 Sharp logarithmic gap law for the Jordan qubit parent (Codex GPT-6, 2026-12-18)
+
+**[Proved]** A uniform nearest-neighbour qubit parent with
+nontrivial Jordan transfer has a periodic gap smaller than
+every inverse power of length. Averaging over near-midpoint
+splits of an arc gives a lower bound, and compatible local
+divided differences give a matching upper bound at the
+leading $(\log L)^2$ scale with coefficient $-1/(2\log 2)$.
+The argument includes the unit-coefficient example $g=1$.
+[Proof](contrib/qubit_jordan_20261218/README.md).
