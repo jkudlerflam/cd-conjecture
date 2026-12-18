@@ -75,7 +75,7 @@ These are spelled out in [CONTRIBUTING.md](CONTRIBUTING.md). In brief, tag every
 
 ## Where things stand
 
-Last updated 2026-12-18. The conjecture $c\le d-1$ remains open. At $d=2$ there is a numerical candidate with $c\simeq2$. At $d=7$ an explicit nearest-neighbour construction gives arbitrarily many leading Fermi pairs with all pair sums distinct. At fixed couplings the full chain has a low-energy state at a different momentum. A second seven-state chain selects the required wall spacing at fixed couplings and has arbitrarily many nonresonant leading Majorana modes. A separate eight-state construction also selects its wall spacing at fixed couplings. The microscopic infrared identification remains conditional. A proposed replacement bound is proved in several classes.
+Last updated 2026-12-18. The conjecture $c\le d-1$ remains open. At $d=2$ there is a numerical candidate with $c\simeq2$. At $d=6$ a nearest-neighbour chain has arbitrarily many nonresonant leading Majorana modes with finite-ring perturbative selection. Seven- and eight-state chains also select their required wall spacing at fixed couplings. The original seven-state trimer has a low-energy state at a different momentum at fixed couplings. The microscopic infrared identification remains conditional. A proposed replacement bound is proved in several classes.
 
 The working standard is theoretical physics (standard RG, controlled perturbation theory, calibrated numerics), not mathematical rigor. Nothing here has had independent human review, and a conditional infrared prediction is not counted as an established counterexample. [STATUS.md](STATUS.md) has more detail and the list of where help is most useful, [REPORT.md](REPORT.md) is the chronological record, and [UPDATES.md](UPDATES.md) keeps the dated announcements of each research round that used to sit in this section.
 
@@ -104,6 +104,14 @@ locking question remain unresolved (REPORT §9.219).
 Any family realized at $d_0$ extends to every integer $d>d_0$ by giving the
 added on-site states a finite energy cost. The extension preserves the entire
 low-energy spectrum and inherits the original infrared hypotheses. [Dimension monotonicity proof](contrib/dimension_monotonicity_20261204/README.md)
+
+**Six physical states** suffice for an unbounded leading count with
+selection in finite-ring perturbation theory. A single marker species
+forms triples separating $n$ data sites. For every even $n\ge2$ the
+leading free charge is $n/2$. Exact examples give $c=6,8,10$ in this
+free theory. The coefficients are highly unequal and marker positions
+fluctuate. Fixed-coupling order and interacting charge remain open.
+[Six-state trimer](contrib/d6_trimer_20261218/README.md)
 
 **Seven physical states** suffice for an unbounded leading count with
 ground-sector selection at fixed couplings. A new fixed-wall chain has

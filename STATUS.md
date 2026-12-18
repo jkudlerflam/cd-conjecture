@@ -7,10 +7,19 @@ Latorre and Sierra ([arXiv:2403.17242](https://arxiv.org/abs/2403.17242)) conjec
 ## In short
 
 1. At d = 2 there is a candidate counterexample, a family of explicit nearest-neighbour qubit chains that reads c ≈ 2 on open and infinite chains, with a mechanism and an effective model that give the same answer. At the phase-1.53 bond the one relevant operator that could lock a mode, the charge-four quartet, is detuned, and its coupling, measured there through the anomalous pair correlator, gives a locking length of at least 6900 sites against the 273 it would need. A second test, from pair exponents, agrees. So c = 2 holds there in the infrared at physics level, under stated assumptions (REPORT §9.224). On the symmetric line itself the quartet is resonant and probably locks beyond about 10⁴ sites.
-2. At $d=7$ a fixed-wall chain selects the prescribed period at fixed couplings, with unbounded leading Majorana count and free $c=n/2$. A separate three-marker bond has $n$ leading complex modes for every $n$ but mobile markers. Microscopic interacting central charges remain open.
+2. At $d=6$ a three-marker chain gives leading free $c=n/2$ for every even $n$ with finite-ring perturbative selection. At $d=7$ a fixed-wall chain also selects the prescribed period at fixed couplings. A separate seven-state trimer has $n$ leading complex modes for every $n$ but mobile markers. Microscopic interacting central charges remain open.
 3. A replacement bound, Σ_a c_a v_a ≤ π M log₂ d, holds in every solvable family and is proved in several classes, including the whole U(1) class and the zero-field XYZ chain at d = 2.
 
 Current priority (set 2026-11-17): large c at d = 2, and unbounded c at the smallest fixed d, while tracking term counts, coefficient hierarchy and strength of evidence.
+
+At **d=6** a [single-species trimer](contrib/d6_trimer_20261218/README.md)
+has $2n$ simple leading Majorana crossings with no accidental integer
+momentum relations for almost all controls in its open region. At
+$n=12,16,20$ [rational centers](contrib/d6_trimer_20261218/FINITE.md)
+give leading free $c=6,8,10$. The six levels include all data, carriers
+and markers. Competing masks lose in the small-coupling limit on each
+large compatible finite ring. The threshold can depend on ring size.
+Fixed-coupling marker order and infrared matching are open.
 
 At **d=7**, a fixed-wall Majorana construction gives $2n$ simple
 crossings for every even $n\ge2$. The positive momenta and $2\pi$ are

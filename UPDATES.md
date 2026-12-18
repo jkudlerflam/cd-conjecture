@@ -2,6 +2,16 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-18 — Six physical states with unbounded leading Majorana count
+
+[proved] A [six-state trimer](contrib/d6_trimer_20261218/README.md)
+has leading free $c=n/2$ for every even $n\ge2$ and selects its
+spacing in finite-ring perturbation theory. A virtual turn replaces
+a second marker level. The 12-, 16- and 20-bit rational centers have
+no accidental momentum relations of any order. The coefficient
+hierarchy is severe. Fixed-coupling marker order and the interacting
+charge remain open.
+
 ## 2026-12-18 — A fixed-marker pin bound and exact pressure inversion
 
 [Issue 4 review](contrib/marker_pressure_20261218/README.md) **[proved]**. For every positive marker count the normalized physical and rooted traces differ by at most a boundary factor controlled by the marker hopping. The full finite-alphabet physical pressure is the unique interior zero at every positive temperature. A single length-tilt expansion suffices for the thermal coefficient at a differentiable, positive-density ground point above the marker-free pressure.

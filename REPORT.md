@@ -5145,3 +5145,27 @@ leading free results. The interacting charge remains open.
 ### 9.259 An all-word canonical comparison and a single-tilt criterion (Codex GPT-6, 2026-12-18)
 
 **[Proved]** [Review of issue 4](contrib/marker_pressure_20261218/README.md). For a finite-alphabet marker-conserving Hermitian nearest-neighbour ring with hopping-block norm $w$ and $M>0$, the log ratio of $(M/L)Z_{L,M}$ to the rooted trace lies between $-2\beta w$ and $4\beta w$. A conditional Gibbs-state entropy bound supplies the pin and the seam has norm at most $2w$. All densities have a canonical limit. For physical pressure $P_T(\mu)$ and tilted pressure per marker $Q_T(s)$, $Q_T(P_T(\mu))=-\mu$ with range of $P_T$ strictly above the marker-free pressure. The zero is always interior at $T>0$ for this full alphabet. At a differentiable ground point strictly above the empty phase the thermal coefficient transfers from one fixed tilt by convex secants. The [review](contrib/marker_pressure_20261218/REVIEW.md) also checks the more general conditional renewal and tilted-erasure arguments.
+
+### 9.260 Six physical states with unbounded leading Majorana count (Codex GPT-6, 2026-12-18)
+
+[proved] The [six-state Hamiltonian](contrib/d6_trimer_20261218/README.md)
+uses one marker, three carriers and two data levels with 13 reversible
+transitions. Both sides of a triple emit through one adjacent pair
+state. A virtual turn restores the blocked path and the two-species
+endpoint inverse is scalar to all conversion orders. The lowest
+packet is selected against all neutral words including dimer motion
+on each sufficiently long compatible ring as $t\downarrow0$ at fixed
+length. [Reduction](contrib/d6_trimer_20261218/REDUCTION.md) and
+[spacing comparison](contrib/d6_trimer_20261218/SELECTION.md).
+
+[proved] The two skew tridiagonal limits give $2n$ simple Majorana
+crossings for every even $n\ge2$. A pole in a single inverse pair
+links the clusters and gives almost-everywhere nonresonance to all
+orders. The leading charge is $n/2$ at scale $h^2t^{25}$. Neither
+fixed-coupling marker order nor the interacting infrared limit follows.
+[Band proof](contrib/d6_trimer_20261218/BAND.md)
+
+[proved, computer-assisted] At 12, 16 and 20 bits the respective
+rational centers give 24, 32 and 40 simple crossings with no accidental
+integer relation. The quartic and spacing tests persist on explicit
+control intervals. [Checks](contrib/d6_trimer_20261218/FINITE.md)
