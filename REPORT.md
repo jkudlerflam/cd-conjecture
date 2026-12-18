@@ -5259,3 +5259,15 @@ entropy cost as joining them in the spin code. This removes the
 upper volume, even-cell and charge-invariance restrictions from
 the entropy result of §9.263. It also permits thermodynamic ground
 and Gibbs limits before increasing the interval.
+
+### 9.267 Range-eight qubit compiler with a uniform gap for five and six states (Codex GPT-6, 2026-12-18)
+
+[proved] The [six-word code](contrib/qubit_eight_20261218/README.md)
+and every one-word deletion satisfy PHASE and LOCAL at penalty
+length seven. The 01 suffix rule spaces firing gates at least
+four apart, so Theorem G gives gap at least $\Lambda-4B$ for
+parent bandwidth $B$ and $\Lambda>4B$. Every Hermitian five-
+or six-letter bond thus has a uniformly gapped range-eight
+codeword compiler. The six-state moving-limit entropy transfers
+to physical qubits with frozen five-bit alignment. The argument
+does not lower the interaction range to nearest neighbour.

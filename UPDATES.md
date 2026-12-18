@@ -2,6 +2,15 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-18 — Range-eight qubit compiler with a uniform gap for five and six states
+
+[proved] Three data bits excluding prefix 01, followed by suffix
+01, give six codewords. Every six-bit factor fixes the phase.
+Seven-bit penalties and eight-bit gates attain the generic
+codeword lower bound with a uniform gap for both $d=5,6$.
+[Proof and exhaustive checks](contrib/qubit_eight_20261218/README.md)
+This gives a range-eight qubit implementation of the six-state trimer.
+
 ## 2026-12-18 — Six-state physical entropy with the thermodynamic limit first
 
 [proved] In translation-invariant six-state ground states
