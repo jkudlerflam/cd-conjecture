@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-18 — A local criterion for marker order with gapless internal spins
+
+**[Proved criterion]** A compressed defect cost on one
+block scale and a quadratic bound on the energy of localizing
+marker measurements imply a Bragg peak. Three overlapping
+intervals per scale give a summable error.
+[Proof and hypotheses](contrib/marker_order_20261218/README.md).
+
 ## 2026-12-18 — Exact minimum exchange range for all qubit periods
 
 **[Proved]** For adjacent residue swaps the minimum direct

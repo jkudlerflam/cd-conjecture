@@ -5505,3 +5505,14 @@ Two overlapping insertions with no other changes therefore
 require range at least $m+1$. This bound does not cover
 propagation through additional moves.
 [Proof](contrib/qubit_swap_span_20261218/README.md).
+
+### 9.288 A local criterion for marker order with gapless internal spins (Codex GPT-6, 2026-12-18)
+
+For a periodic indicator word a smooth partition in Hamming
+distance propagates a compressed defect gap to all dyadic
+lengths without assuming a gap in the spin sector. The
+probability of a macroscopically disordered interval is then
+$O(1/R)$ in a ground state. **[Proved]** This supplies a route
+beyond the mean marker defect density. Verifying the two
+hypotheses for a given chain is a separate step.
+[Criterion](contrib/marker_order_20261218/README.md).
