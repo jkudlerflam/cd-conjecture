@@ -75,7 +75,7 @@ These are spelled out in [CONTRIBUTING.md](CONTRIBUTING.md). In brief, tag every
 
 ## Where things stand
 
-Last updated 2026-12-07. The conjecture $c\le d-1$ remains open. At $d=2$ there is a numerical candidate with $c\simeq2$. At $d=7$ an explicit nearest-neighbour construction gives arbitrarily many leading Fermi pairs with all pair sums distinct. At fixed couplings the full chain has a low-energy state at a different momentum. At $d=8$ a separate construction also selects the required wall spacing at fixed couplings. The microscopic infrared identification remains conditional. A proposed replacement bound is proved in several classes.
+Last updated 2026-12-18. The conjecture $c\le d-1$ remains open. At $d=2$ there is a numerical candidate with $c\simeq2$. At $d=7$ an explicit nearest-neighbour construction gives arbitrarily many leading Fermi pairs with all pair sums distinct. At fixed couplings the full chain has a low-energy state at a different momentum. At $d=8$ a separate construction also selects the required wall spacing at fixed couplings. The microscopic infrared identification remains conditional. A proposed replacement bound is proved in several classes.
 
 The working standard is theoretical physics (standard RG, controlled perturbation theory, calibrated numerics), not mathematical rigor. Nothing here has had independent human review, and a conditional infrared prediction is not counted as an established counterexample. [STATUS.md](STATUS.md) has more detail and the list of where help is most useful, [REPORT.md](REPORT.md) is the chronological record, and [UPDATES.md](UPDATES.md) keeps the dated announcements of each research round that used to sit in this section.
 
@@ -113,7 +113,12 @@ All unordered momentum-pair sums are distinct. At each fixed $n$, one
 can fix the microscopic couplings before taking the ring large, and the
 ground space selects the required periodic wall spacing. An explicit
 40-bit example with equal ordinary and express walks has at least 16
-leading modes. Controlling the interacting infrared theory at fixed
+leading modes. In a [simultaneous weak-coupling limit](contrib/d8_scaling_20261218/README.md),
+the physical entropy on $\ell$ cells is $(F_n/3+o(1))\log\ell$ for
+$\ell\to\infty$, $\ell/J\to0$ and $\ell t^2\to0$, where $J$ counts cells.
+The full spectrum at bounded scaled energy also approaches the free
+spin spectrum with the translation multiplicity when $Jt^2\to0$.
+Controlling the interacting infrared theory at fixed
 couplings remains the step to an unbounded microscopic Virasoro $c$.
 [All-size band proof](contrib/d8_arbitrary_chirality_20261207/analytic.md) ·
 [Ground-sector theorem](contrib/d8_uniform_walls_20261207/README.md) ·

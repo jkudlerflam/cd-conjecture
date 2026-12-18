@@ -2,6 +2,10 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-18 — Growing intervals and the two-sided thermal window at d = 8
+
+[Simultaneous limits](contrib/d8_scaling_20261218/README.md) **[proved]**. The physical entropy on $\ell$ cells has coefficient $F_n/3$ for $\ell\to\infty$, $\ell/J+\ell t^2\to0$. The full-chain pressure and entropy match the leading band for $t^{14}\ll T\ll t^{12}$. If $Jt^2\to0$, the low spectrum and centered torus trace agree with the free spin code including the translation multiplicity. The fixed-coupling infrared problem remains open.
+
 ## 2026-12-18 — Eight-state thermal wall selection
 
 [Gibbs comparison](contrib/d8_gibbs_walls_20261218/README.md) **[proved]**. The pressure error from summing all wall patterns is exponentially small as temperature falls at fixed couplings. At fixed aspect ratio the full trace is the one-pattern trace times the translation multiplicity, up to an exponentially small relative error. This covers both scalar prescriptions with unit termination and any fixed positive reweighting of the right pin.
