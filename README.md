@@ -110,7 +110,10 @@ ground-sector selection at fixed couplings. A new fixed-wall chain has
 $n$ Majorana crossings of each chirality for an unbounded sequence of
 even $n$, giving **free** $c_L=c_R=n/2$. All pair sums separate except
 the zeros forced by conjugation. Two finite examples have leading $c=7,8$.
-The weak coefficients are extremely small. The interacting central charge
+In a [joint limit](contrib/d7_scaling_20261218/README.md) the physical
+ground-state entropy on $\ell$ cells is $(n/6+o(1))\log\ell$ for
+$\ell\to\infty$ with $\ell/J+\ell t^2\to0$. The weak coefficients
+are extremely small. The interacting central charge
 at nonzero coupling remains open.
 [Seven-state Majorana construction](contrib/d7_majorana_20261218/README.md)
 

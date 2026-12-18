@@ -19,6 +19,9 @@ the $n+3$ translated wall masks at sufficiently small fixed $t>0$ on
 long compatible rings. The local expansion gives the band at $t^{10}$
 with $O_n(t^{12})$ local error and the wall comparison extends to pressure.
 Finite certificates give leading $c=7,8$ with a severe coefficient hierarchy.
+[Growing-interval entropy and spectral comparison](contrib/d7_scaling_20261218/README.md)
+give physical $S/\log\ell\to n/6$ when $\ell\to\infty$ and
+$\ell/J+\ell t^2\to0$.
 [Physical bond](contrib/d7_majorana_20261218/README.md) ·
 [Band proof](contrib/d7_majorana_20261218/BAND.md) ·
 [Sector proof](contrib/d7_majorana_20261218/SELECTOR.md)

@@ -239,7 +239,9 @@ loss is at most $T\log 7$ times its physical length.
 
 Cut around every wrong cell. There are at most $W$ of these and
 at most $W$ intervening runs of target cells. The wrong singletons
-have total physical length at most $bW$ and divisible by $b$.
+have total physical length at most $(b+1)W$ and divisible by $b$.
+Indeed each such cell has length $b+(m_i-M)\le(b+1)|m_i-M|$.
+The extra site matters for a cell of bulk length $M+1$.
 Build a target ring with the same cut good runs and enough isolated
 target cells to fill that length. All terms on the cut good runs
 agree exactly, since the inverse and commutator labels used only
@@ -267,13 +269,16 @@ gap within a selected sector.
 
 For the pressure, the polynomially many few-wall sectors are then
 negligible. In (3) mark the physical sites in wrong cells. Their
-count $D'\le bW$. For $D'>0$ there are at most
+count $D'\le (b+1)W$. For $D'>0$ there are at most
 $\binom L{D'}2^{D'}$ masks, because unmarked runs must tile from
 their beginning by target cells and the marked sites need only
 a wall indicator. The all-good masks number $b$. For
 $0<T<c\lambda^2/(2C_2)$, the ratio of full to one selected
 partition function is bounded above by
-$b+(1+2e^{-c\lambda^2/(2bT)})^L$ plus the negligible few-wall term.
+$b+(1+2e^{-c\lambda^2/(2(b+1)T)})^L-1$ plus the negligible few-wall term.
+For a bound uniform in the simultaneous limit of low temperature,
+weak coupling and large length, see the
+[few-wall estimate](../d7_scaling_20261218/README.md).
 Consequently the excess log partition function per physical site
 vanishes exponentially as $T\downarrow0$ after the thermodynamic
 limit. Boundary terms are bounded at fixed couplings, so both
