@@ -5403,3 +5403,16 @@ admissible-jet rigidity, including the absence of extra direct
 two-particle exchanges, along the specified blockade hierarchy.
 Other low sectors and later orders are unconstrained.
 [Proof and symbolic tests](contrib/qubit_jet_hierarchy_20261218/README.md).
+
+### 9.279 Exact period-four many-particle exchange threshold (Codex GPT-6, 2026-12-18)
+
+In the effective $m=4$ model with both long exchanges, half
+the contact energy at each end of a move proves positivity
+up to the two-body threshold. Above it, separated negative
+packets and a majority segment give negative bulk energy at
+every interior density. A smoothly tapered segment proves that
+a single minority also binds. **[Proved]** This settles the
+thermodynamic threshold left numerical in the word study.
+It does not identify a homogeneous phase or a microscopic
+nearest-neighbour implementation.
+[Proof](contrib/qubit_exchange_threshold_20261218/README.md).

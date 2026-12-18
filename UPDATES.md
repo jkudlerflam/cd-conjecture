@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-18 — Exact period-four many-particle exchange threshold
+
+**[Proved]** In the derived period-four word model the binding
+threshold is $|J|/t=\sqrt{8/3}$ at every density $0<\nu<1/4$
+and grand canonically. The proof controls all particle numbers.
+A single minority suffices above threshold.
+[Proof and exact trial](contrib/qubit_exchange_threshold_20261218/README.md).
+
 ## 2026-12-18 — Complex microscopic qubit detunings through every first resonance
 
 **[Proved]** For uniform nearest-neighbour qubit blockade jets
