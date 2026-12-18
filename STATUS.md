@@ -18,9 +18,11 @@ momentum relations for almost all controls in its open region. At
 $n=12,16,20$ [rational centers](contrib/d6_trimer_20261218/FINITE.md)
 give leading free $c=6,8,10$. The six levels include all data, carriers
 and markers. Competing masks lose in the small-coupling limit on each
-large compatible finite ring. [Quantitative bounds](contrib/d6_packet_20261218/README.md)
-give physical entropy coefficient $n/6$ and a free low spectrum in
-specified simultaneous limits of growing size and decreasing coupling.
+large compatible finite ring. The [low spectrum](contrib/d6_packet_20261218/README.md)
+is controlled for $J^2t\to0$. The [physical entropy](contrib/d6_entropy_20261218/README.md)
+has coefficient $n/6$ in translation-invariant ground states for
+$\ell\to\infty$ with $\ell(\sqrt t+1/J)\to0$, also on infinite rings
+understood as thermodynamic limits.
 Taking the thermodynamic limit first, the [pressure bound](contrib/d6_pressure_20261218/README.md)
 gives the thermal coefficient in the window $\sqrt t\ll T/\Delta\ll1$
 for $\Delta=h^2t^{25}$ and local marker error density $O(t^6)$.

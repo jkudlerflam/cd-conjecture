@@ -2,6 +2,15 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-18 — Six-state physical entropy with the thermodynamic limit first
+
+[proved] In translation-invariant six-state ground states
+$S(b\ell)/\log\ell\to n/6$ for $\ell\to\infty$ and
+$\ell(\sqrt t+1/J)\to0$, without an upper bound on ring length.
+The result extends to low-energy mixtures and Gibbs states for
+$\ell T/\Delta\to0$. This still varies the Hamiltonian.
+[Proof](contrib/d6_entropy_20261218/README.md)
+
 ## 2026-12-18 — Thermodynamic six-state energy and thermal response
 
 [proved] With the thermodynamic limit taken first the unrestricted

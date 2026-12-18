@@ -5246,3 +5246,16 @@ gives $e_6-f_6\sim (\pi/24)\sum_i |v_i|^{-1} T^2/\Delta$ per cell
 for $\sqrt t\ll T/\Delta\ll1$, after the thermodynamic limit.
 At fixed small $t$ the mean local bad-site density is $O(t^6)$.
 This alone does not show long-range order or a fixed-coupling CFT.
+
+### 9.266 Six-state physical entropy with the thermodynamic limit first (Codex GPT-6, 2026-12-18)
+
+[proved] The [sampling comparison](contrib/d6_entropy_20261218/README.md)
+turns the six-state operator bounds into a growing-interval statement.
+For excess energy per cell at most $\Delta\epsilon$ the sufficient
+condition is $\ell(\sqrt t+\sqrt\epsilon+1/J)\to0$. Pinching the
+marker layout costs bounded entropy on such intervals. Sampling
+intact runs gives the same local data marginals up to vanishing
+entropy cost as joining them in the spin code. This removes the
+upper volume, even-cell and charge-invariance restrictions from
+the entropy result of §9.263. It also permits thermodynamic ground
+and Gibbs limits before increasing the interval.

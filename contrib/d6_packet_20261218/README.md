@@ -41,6 +41,11 @@ the thermodynamic limit of a **fixed** six-state member. The free
 theory has chiral charges $n/2$. The seven-state chain retains a
 stronger fixed-coupling wall result.
 
+The [stronger interval theorem](../d6_entropy_20261218/README.md)
+removes the upper bound on ring length for entropy and also covers
+low-temperature states. The spectral comparison above still uses
+its stated size window.
+
 ## Proof
 
 [The packet estimate](PACKET.md) bounds the error of **every**
