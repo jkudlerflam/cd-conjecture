@@ -5483,3 +5483,14 @@ order. Whole matrices through 16 sites agree below
 $4\times10^{-15}$. Higher-order label conservation and the
 thermodynamic phase remain open.
 [Proof](contrib/qubit_range8_exchange_20261218/README.md).
+
+### 9.286 All three period-three exchanges and the gap-eight shift at range eight (Codex GPT-6, 2026-12-18)
+
+The formerly missing long channels in the period-three equal-contact
+model can be produced at range eight. **[Proved]** Correcting
+the high-energy costs of two occupied patterns handles an exterior
+spectator and mediates the gap-eight correction. This enlarges
+the microscopic starting class while preserving the blockade and
+all reduced orders below six. The full matrix comparison agrees
+below $6\times10^{-14}$.
+[Argument](contrib/qubit_range8_exchange_20261218/THREE.md).

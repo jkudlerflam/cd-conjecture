@@ -86,6 +86,17 @@ L=48, Js=0.25: 440 at −0.3771 vs 431 at −0.3546). The same jet also gives ε
 **Corrected bottom line:** at range ≤ 8 there is no realised construction in which all m residues mix, on either
 branch. The all-residue preference exists only in word models whose swaps are not all realisable at range ≤ 8.
 
+## Later range-eight constructions
+
+The [period-four channels](../qubit_range8_exchange_20261218/README.md)
+now implement both difference-one moves and the difference-two
+swap together. The [period-three channels](../qubit_range8_exchange_20261218/THREE.md)
+include both long moves and permit canceling the gap-eight
+cost, using two additional zeroth-order diagonal terms in the
+eliminated sector. Thus the leading equal-contact models are
+available under those hypotheses. These constructions leave
+the phase and higher-order issues open.
+
 ## What would be needed next
 
 * Decide item 13: is weak exchange at the equal-contact point an m-component label liquid? Needs larger sizes

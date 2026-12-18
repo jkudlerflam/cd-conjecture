@@ -2,6 +2,13 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-18 — All three period-three exchanges and the gap-eight shift at range eight
+
+**[Proved]** Range-eight qubit terms produce both long
+period-three moves, the short move and the negative of the
+gap-eight cost. Two extra order-zero terms act outside the
+blockade. [Construction and tests](contrib/qubit_range8_exchange_20261218/THREE.md).
+
 ## 2026-12-18 — Clean simultaneous exchange of all four qubit residue labels
 
 **[Proved]** Range-eight qubit jets give both long period-four
