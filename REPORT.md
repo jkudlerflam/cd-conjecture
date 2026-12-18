@@ -5330,8 +5330,8 @@ For the rank-one qubit curves set $D=2^{\lceil\log_2 m\rceil}$.
 **[Proved]** At fixed $L>2D+2$, the forbidden pair distances double
 at each new even order until all distances through $D$ except
 $m$ are excluded. At the next order the form controls the
-$m$-step swap differences. Its remaining kernel has exactly the
-known ground dimension, $L+1$ or two according to compatibility.
+$m$-step swap differences. Its remaining kernel has dimension
+$L+1$ on compatible rings and $1+\gcd(L,m)$ otherwise.
 This gives the first kinetic exponent $2+2\lceil\log_2 m\rceil$
 at every period. It does not identify a conformal limit.
 [Proof](contrib/qubit_dyadic_20261218/README.md).
@@ -5379,3 +5379,15 @@ for nonmultiples of $m$ between $D+1$ and $2D$. A three-particle
 calculation suffices for each split of a gap. Full-spin tests on
 periods 3 through 8 agree to $1.5\times10^{-13}$.
 [Argument and reproduction](contrib/qubit_graph_20261218/POTENTIAL.md).
+
+### 9.277 Correction and splitting at noncoprime incompatible lengths (Codex GPT-6, 2026-12-18)
+
+**[Proved]** The $m$-step swap graph has $g=\gcd(L,m)$
+components. On incompatible rings its leading nullity is $g+1$.
+The first derivative of an even lower-energy lift must agree at
+distances $1$ and $1+g$, forcing the one-particle amplitudes
+to become uniform at the next even order when $g>1$. At
+$m=4,L=14$ the full-spin test finds three order-six zero modes
+and only two through order eight. This corrects the previous
+incompatible-ring gap count in §9.272.
+[Details](contrib/qubit_dyadic_20261218/README.md).

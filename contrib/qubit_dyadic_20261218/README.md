@@ -29,13 +29,16 @@ on these exact curves.
 * At order $2a+2$ the entire remaining kernel on a compatible
   ring is the vacuum plus the uniform fixed-number states on
   each one of the $m$ residue classes. On incompatible rings
-  it is the vacuum plus the uniform one-particle vector.
-  The smallest strictly positive energy is
-  $\Theta_{L,m,k}(r^{2a+2})$ on both kinds of rings.
+  it is the vacuum plus **one** uniform one-particle vector
+  **per class modulo $g=\gcd(L,m)$**.
+* The smallest strictly positive energy is
+  $\Theta_{L,m,k}(r^{2a+2})$ if $g=m$ or $g=1$. If
+  $1<g<m$, precisely $g-1$ additional branches split at
+  $\Theta_{L,m,k}(r^{2a+4})$, giving the gap instead.
 
 This determines the exponent without extrapolating the
-$m=3,4,5,6$ checks. The proof here leaves the individual entries
-of the leading matrix open. There is no uniform lower bound in
+$m=3,4,5,6$ checks. The [full leading matrix](../qubit_graph_20261218/README.md)
+is obtained separately. There is no uniform lower bound in
 length asserted for the gap. These parents have the exact
 ferromagnetic-type ground degeneracy on compatible rings.
 There is no inference of $m$ conformal modes or of a positive
@@ -188,16 +191,49 @@ which has zero amplitude. Thus only the vacuum and uniform
 fixed-number states on a single residue can survive. If $g<m$,
 even two particles in the same class can be placed at separation
 $g<m$, and two different classes also give a forbidden placement.
-At most the vacuum and uniform single survive. The bounds on
-kernel dimensions are therefore $L+1$ and two respectively.
-The [exact periodic parent ground dimensions](../qubit_resonance_hierarchy_20261116/PARENT_THEOREMS.md)
-attain both, so these are precisely the limiting kernels.
-All strictly positive branches have now been separated.
+At most the vacuum and one uniform single **per class modulo $g$**
+survive. The bounds on kernel dimensions are therefore $L+1$
+and $g+1$ respectively. The
+[exact periodic parent ground dimensions](../qubit_resonance_hierarchy_20261116/PARENT_THEOREMS.md)
+attain these bounds for $g=m$ and $g=1$.
+
+For $1<g<m$ take an arbitrary one-particle vector constant
+on each of the $g$ classes. Its shortest-pair lift already
+has all physical rows $O(r^{a+2})$. Indeed every resonance
+row is $O(r^2)$ by invariance. Every nonresonant row at
+distances $D/2<d\le D$ is also $O(r^2)$, since on a pair
+alone it is set to zero, and every lifted amplitude with
+at least three sites is $O(r^2)$ by the deletion rule.
+For the shorter rows repeat the sufficiency induction with
+one extra power. Two intersecting edges now have combined
+length at most $D$, where the improved bounds apply.
+This proves attainment of $g+1$ at the kinetic order.
+
 There are nonconstant one-particle trials in the penultimate
-space, so the order $2a+2$ actually occurs and gives the gap
-exponent. A diagonal one-particle compression could not both
+space that change under the $m$-step swap, so order $2a+2$
+actually occurs. A diagonal one-particle compression could not both
 annihilate the uniform vector and be positive on these trials.
 This proves the first kinetic order.
+
+## The extra splitting for a proper common divisor
+
+Suppose $1<g<m$ and an analytic lift $x^0+r x^1+\cdots$
+has energy $o(r^{2a+4})$. Equation (3) at the resonance
+forces both $x^0$ and $x^1$ to be invariant under the
+$m$-step transpositions. Denote the one-particle values of
+$x^0$ by $f_i$. The nonresonant rows at $d=1,1+g$ give
+$$
+ x^1_{\{i,i+d\}}=-c_d(f_i-f_{i+d}),
+$$
+since $1+g<m$ for the proper divisors in question. The
+left sides agree by the class permutations. The right
+sides have the same difference, but $c_1\ne c_{1+g}$
+by primitivity of the angle. Thus $f_i=f_{i+1}$ throughout.
+Only the vacuum and global uniform single remain, attained
+by the two exact ground branches. Analyticity and positivity
+for both signs of $r$ force precisely the $g-1$ remaining
+branches to start at order $2a+4$. This corrects the earlier
+count that grouped all incompatible lengths with $g=1$.
 
 ## Provenance and reproduction
 
@@ -210,3 +246,9 @@ periods. No independent review of the new argument is claimed.
 
 Run `python3 rows.py` in this folder with the listed SymPy version
 to check (1) and (2) on arbitrary three-site amplitudes (under a second).
+
+Run `python3 splitting.py` with NumPy and SciPy for the literal
+spin Schur check at $m=4$ (a few seconds). At lengths 12, 13, 14
+the order-six nullities are 13, 2, 3. Including order eight reduces
+the last to two, with one positive coefficient approximately
+17.14285714. The other two nullities remain unchanged.

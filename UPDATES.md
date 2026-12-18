@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-18 — Correction and splitting at noncoprime incompatible lengths
+
+**[Proved]** If $1<g=\gcd(L,m)<m$, the first kinetic coefficient
+leaves $g-1$ extra singles. They split exactly two powers of $r$
+later. This corrects the earlier assertion that every incompatible
+length has the coprime gap exponent. The fixed-$r$ inverse-square
+result is unchanged. [Proof and Schur check](contrib/qubit_dyadic_20261218/README.md).
+
 ## 2026-12-18 — Exact consecutive-gap potential on qubit resonances
 
 **[Proved]** The remaining leading diagonal costs only consecutive
@@ -38,9 +46,10 @@ correction cancels every lower-order residual exactly.
 ## 2026-12-18 — First kinetic order at every qubit resonance period
 
 **[Proved]** On the exact nearest-neighbour qubit parent of
-projective period $m$, the first one-particle dynamics and smallest
-positive gap on a sufficiently long fixed ring have order
-$r^{2+2\lceil\log_2 m\rceil}$. A three-site row identity and a
+projective period $m$, the first one-particle dynamics on a
+sufficiently long fixed ring has order $r^{2+2\lceil\log_2 m\rceil}$.
+The gap occurs two orders later when $1<\gcd(L,m)<m$.
+A three-site row identity and a
 shortest-pair recursion determine the intermediate spaces in all
 particle numbers. [Proof and algebra check](contrib/qubit_dyadic_20261218/README.md).
 
