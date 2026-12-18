@@ -5285,3 +5285,15 @@ average holds for arbitrary arrays at fixed interior density as well.
 [Checks](contrib/vacancy_excess_20261218/check.py) cover four small
 rings with cyclic twists and 180 counting strings. A total $o(J)$
 bound for a pattern displacement still requires an additional step.
+
+### 9.269 Thermal transfer for the short qubit compilers (Codex GPT-6, 2026-12-18)
+
+[proved] The [trace extension](contrib/qubit_pressure_20261218/README.md)
+bounds the number of free bits and phase choices by a constant
+per failed penalty test in the good-gate comparison. Each open-chain
+trace after these choices is bounded by the full parent trace by
+adding negative semidefinite bonds. The resulting binomial bound
+gives a pressure error exponentially small at low temperature,
+uniform in volume up to the finite number of translated copies.
+This applies to all Hermitian parents for the five- through
+eight-letter short qubit compilers.

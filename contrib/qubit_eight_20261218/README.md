@@ -88,8 +88,9 @@ thus gives coefficient $n/6$ on $5(n+3)\ell$ qubits in its
 moving-coupling ground-state limit for a translation-invariant
 mixture of the five encoded origins. For a concrete choice use
 the parent normalized ground projector. At most two partial
-words add $O(1)$ entropy. A uniform spectral gap to illegal
-strings alone is not a pressure-transfer argument.
+words add $O(1)$ entropy. The [separate counting argument](../qubit_pressure_20261218/README.md)
+also transfers the full low-temperature pressure with exponentially
+small error.
 
 The five-bit alignment is frozen. Every physical qubit is
 counted and the interaction has range eight. This leaves the

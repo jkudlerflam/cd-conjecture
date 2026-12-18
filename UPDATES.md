@@ -2,6 +2,13 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-18 — Thermal transfer for the short qubit compilers
+
+[proved] At qubit ranges 8, 9 and 10 the full pressure agrees
+with the shifted parent per word up to $O(T e^{-g/T})$ per site,
+where $g$ is the existing gap bound. This transfers the six-state
+moving thermal window at range eight. [Proof](contrib/qubit_pressure_20261218/README.md)
+
 ## 2026-12-18 — Positive kinetic excess on a growing material window
 
 [Vacancy excess](contrib/vacancy_excess_20261218/) **[proved]**
