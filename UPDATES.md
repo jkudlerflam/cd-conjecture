@@ -2,6 +2,10 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-18 — Eight-state thermal wall selection
+
+[Gibbs comparison](contrib/d8_gibbs_walls_20261218/README.md) **[proved]**. The pressure error from summing all wall patterns is exponentially small as temperature falls at fixed couplings. At fixed aspect ratio the full trace is the one-pattern trace times the translation multiplicity, up to an exponentially small relative error. This covers both scalar prescriptions with unit termination and any fixed positive reweighting of the right pin.
+
 ## 2026-12-18 — The missing eight-state cubic field
 
 [Exact calculation and diagnostic](contrib/d8_cubic_20261218/README.md) **[proved]**. At order $t^{15}$ the emitting flanks see the adjoining payload bits. For the two-orbital example at $t=10^{-4}$, no uniform field yields four simple crossings in the order-15 one-particle symbol. One additional physical pin projector and a field shift restore four there. The fixed-coupling many-body limit remains open.
