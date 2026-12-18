@@ -58,7 +58,9 @@ the apparent new density repulsion is accompanied by a particle-changing
 term. Their coefficients exactly complete another rank-one coarse
 parent on the small intervals, with whole-matrix agreement on larger
 intervals and compatible rings.
-No all-m formula for the first hopping order is claimed. An exact
+The subsequent [all-period proof](../qubit_dyadic_20261218/README.md)
+gives the first hopping order as $2+2\lceil\log_2 m\rceil$
+on sufficiently long fixed rings. An exact
 all-m resonance is not yet an all-m construction of positive-velocity
 conformal modes at finite detuning.
 

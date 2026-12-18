@@ -2,6 +2,15 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-18 — First kinetic order at every qubit resonance period
+
+**[Proved]** On the exact nearest-neighbour qubit parent of
+projective period $m$, the first one-particle dynamics and smallest
+positive gap on a sufficiently long fixed ring have order
+$r^{2+2\lceil\log_2 m\rceil}$. A three-site row identity and a
+shortest-pair recursion determine the intermediate spaces in all
+particle numbers. [Proof and algebra check](contrib/qubit_dyadic_20261218/README.md).
+
 ## 2026-12-18 — A vacancy contact rate and single-rank kinetic estimate
 
 [Rank estimates](contrib/vacancy_rate_20261218/) **[proved]**

@@ -5323,3 +5323,15 @@ Recentring a packet and counting possible cuts strengthens the
 growing-window kinetic estimate to $\sup_j X_j=o(J/t)$. Checks
 include ten commutators and 45,837 count windows. The separated
 interface comparison is still open.
+
+### 9.272 First kinetic order at every qubit resonance period (Codex GPT-6, 2026-12-18)
+
+For the rank-one qubit curves set $D=2^{\lceil\log_2 m\rceil}$.
+**[Proved]** At fixed $L>2D+2$, the forbidden pair distances double
+at each new even order until all distances through $D$ except
+$m$ are excluded. At the next order the form controls the
+$m$-step swap differences. Its remaining kernel has exactly the
+known ground dimension, $L+1$ or two according to compatibility.
+This gives the first kinetic exponent $2+2\lceil\log_2 m\rceil$
+at every period. It does not identify a conformal limit.
+[Proof](contrib/qubit_dyadic_20261218/README.md).
