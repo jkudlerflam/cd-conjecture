@@ -5427,3 +5427,14 @@ with an optimized gap-8 amplitude. It includes the pure short
 and pure long models. Opposed phases retain only a sufficient
 positivity condition here.
 [Proof](contrib/qubit_exchange_threshold_20261218/THREE.md).
+
+### 9.281 Cost of mixing qubit residues at arbitrary period (Codex GPT-6, 2026-12-18)
+
+**[Proved]** Restricting nonnegative microscopic residuals
+to a single interval bounds every minimal mixed contact from
+below by the full hopping rate. A weighted path estimate
+then controls changes of residue by the cube of their number
+divided by squared length. This gives the inverse-square
+gap of the leading operator and uniform relative form bounds
+for exchanges tied to mixed gaps.
+[Argument](contrib/qubit_label_cost_20261218/README.md).

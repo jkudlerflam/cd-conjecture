@@ -2,6 +2,15 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-18 — Cost of mixing qubit residues at arbitrary period
+
+**[Proved]** In the leading resonance model each minimal
+mixed gap costs at least $t_m$, and $k$ mixed consecutive
+gaps cost at least $t_m m^2 k^3/(6L^2)$ as a form.
+This also bounds the strength of local label exchanges
+needed to destabilize the clean sectors.
+[Proof](contrib/qubit_label_cost_20261218/README.md).
+
 ## 2026-12-18 — Period-three binding threshold with both exchange lengths
 
 **[Proved]** For the period-three word model with aligned
