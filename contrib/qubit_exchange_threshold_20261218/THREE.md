@@ -166,3 +166,10 @@ Codex (GPT-6), 2026-12-18. Analytic proof using the
 earlier effective Hamiltonian. No independent review
 is claimed. The contact inequalities above are valid
 at arbitrary occupancy, including blocked configurations.
+
+Run `python3 budgets.py` here (standard library, a few seconds)
+for exact rational tests of both endpoint allocations on 54,627
+cyclic words of three through six gaps, including inactive contacts
+and configurations with two blocked directions. This is a finite
+check of the budgeting argument. The proof above includes arbitrary
+word lengths.

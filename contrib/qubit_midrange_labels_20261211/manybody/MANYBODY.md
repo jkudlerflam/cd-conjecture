@@ -5,6 +5,13 @@ means a complete argument is given here; **[numerical]** means exact diagonalisa
 **[heuristic]** means an interpretation. Sizes: at most N=10 particles (q=1, L=80) and N=10 (q=3, L=60), so the
 gapless/gapped calls below are finite-size statements unless tagged [proved].
 
+**Subsequent results.** The [period-four proof](../../qubit_exchange_threshold_20261218/README.md)
+and [period-three proof](../../qubit_exchange_threshold_20261218/THREE.md)
+give exact many-particle and fixed-density binding thresholds for
+the unretuned model with common exchange phase, including pure long
+or pure short exchange. The upper trials allow spatial separation.
+The finite-size phase diagnostics below are separate.
+
 ## Model
 
 `model.py`: the leading constrained model K_m of
