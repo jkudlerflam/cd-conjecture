@@ -4,7 +4,7 @@
 
 Class: one Hermitian nearest-neighbour bond h on ℂ¹⁰ ⊗ ℂ¹⁰, one-site translation invariant, rings and infinite chains. Virasoro c.
 
-1. [proved] Cells P B P form spontaneously. Site types are conserved, and on rings with 3 dividing L the three period-3 words win by at least 1/400 per site in a defective run for 0 ≤ λ ≤ 0.15. [Corrected proof, 2026-12-18](../port_selector_20261218/README.md) VUMPS from random states finds it unaided [numerical].
+1. [proved] Cells P B P form spontaneously. Site types are conserved, and on rings with 3 dividing L the three period-3 words win by at least 9/1000 per site in a defective run for 0 ≤ λ ≤ 0.15. [Corrected proof](../port_selector_20261218/README.md) · [Sharper bounds, 2026-12-18](../demonstrator_selector_20261218/README.md) VUMPS from random states finds it unaided [numerical].
 2. [proved] Each cell has an exactly degenerate one-qubit code, gap 0.4, and every port operator compresses to tr(O)/2, so first order vanishes. The second-order bond is exactly a logical XXZ bond with hopping J_xy = J⊥J_zκ²/[4D(D² − κ²)]. Exact two-cell diagonalization reproduces it with a residual ∝ λ³. The interface escapes C18's scalar-resolvent obstruction, which returns at κ = 0.
 3. [numerical] The full microscopic chain has c = 1 at λ = 0.05, 0.10, 0.15, from finite-entanglement scaling (FES) and from ring Casimir energies, both calibrated on XX and on the effective chain. Ring spectra (L = 9 to 18 sites) match the effective logical chain to 0.1 to 0.6%, and z = 1.
 

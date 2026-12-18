@@ -4,7 +4,7 @@
 
 Class: one Hermitian nearest-neighbour bond h on ℂ¹³ ⊗ ℂ¹³, one-site translation invariant. Virasoro c. This is the n = 2 sequel to `../routeA_demonstrator/` (n = 1, d = 10), with the same mechanism.
 
-1. [proved] Cells P B P form spontaneously. Site types are conserved, and on rings with 3 dividing L the three period-3 words win by at least 1/200 per site in a defective run for 0 ≤ λ ≤ 0.2. [Corrected proof, 2026-12-18](../port_selector_20261218/README.md)
+1. [proved] Cells P B P form spontaneously. Site types are conserved, and on rings with 3 dividing L the three period-3 words win by at least 23/2000 per site in a defective run for 0 ≤ λ ≤ 0.2. [Corrected proof](../port_selector_20261218/README.md) · [Sharper bounds, 2026-12-18](../demonstrator_selector_20261218/README.md)
 2. [proved] Each cell has an exactly degenerate four-state code (two logical modes), gap 0.292, and every traceless port operator compresses to zero. Both flavour charges N₁, N₂ are exactly conserved. At second order the flavours hop independently, with no inter-flavour term at all. Two-cell diagonalization reproduces the bond with residual ∝ λ³, and inter-flavour couplings appear at about λ⁴. At κ = 0 the bond is a scalar (C18).
 3. [numerical] The logical fillings are n₁ ≈ 0.49 and n₂ ≈ 0.41, so the Fermi momenta differ and every inter-flavour backscattering term oscillates. In the full microscopic chain, FES gives c = 1.98 ± 0.08 (λ = 0.15) and 1.7 to 1.85 (λ = 0.2, less converged) at ξ ≤ 5 cells. A block-entropy estimator matched to c = 2 and c = 1 chains at equal ξ gives c ≈ 2.1 ± 0.15. M = 3 ring spectra match the effective chain to 0.3 to 1.4%.
 

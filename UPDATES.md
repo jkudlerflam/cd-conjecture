@@ -2,6 +2,10 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-18 — Stronger costs for short defective port runs
+
+[Proved with exact finite certificates](contrib/demonstrator_selector_20261218/README.md) Overlapping three-port tests raise the defect costs per site in a wrong run to 0.009 and 0.0115 for ten and thirteen letters. The pressure bound also improves. An all-charge-block diagonalization reproduces the corrected [two-flavour data](contrib/routeA_demonstrator_n2/data/selector2.json) from [issue #3](https://github.com/jkudlerflam/cd-conjecture/issues/3). See REPORT §9.251.
+
 ## 2026-12-18 — Ground sectors and thermal defects in both port demonstrators
 
 [proved] The ten- and thirteen-letter bonds select exactly the three period-three
