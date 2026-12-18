@@ -5297,3 +5297,16 @@ gives a pressure error exponentially small at low temperature,
 uniform in volume up to the finite number of translated copies.
 This applies to all Hermitian parents for the five- through
 eight-letter short qubit compilers.
+
+### 9.270 Actual-bond proof of the fourth-order qubit obstruction (Codex GPT-6, 2026-12-18)
+
+[proved] A [moving square and gap graph](contrib/qubit_fourth_20261218/README.md)
+give the actual uniform qubit operator for the branch studied on
+December 11. Matching $v,a,b,p$ leaves only one-body counterterms.
+A shared first correction on a gap-two graph contributes only when
+two edges meet at a common center, giving the gap-four cost.
+The exact identity
+$\sqrt{3c_3/2}+\sqrt{c_4}\ge|\alpha-\beta|^2/2$
+excludes simultaneous cancellation without losing the order-two
+constraint. Higher-order label dynamics and other qubit branches
+are outside this conclusion.

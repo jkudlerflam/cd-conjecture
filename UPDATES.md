@@ -2,6 +2,15 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-18 — Actual-bond proof of the fourth-order qubit obstruction
+
+[proved] On the uniform nearest-neighbour qubit blockade branch,
+the gap-three and gap-four penalties exhaust the fourth-order
+operator on arbitrary superpositions. A moving rank-one bond
+matches all remaining microscopic coefficients through the
+needed orders. The [proof](contrib/qubit_fourth_20261218/README.md)
+upgrades the December 11 numerical identity for general jets.
+
 ## 2026-12-18 — Thermal transfer for the short qubit compilers
 
 [proved] At qubit ranges 8, 9 and 10 the full pressure agrees
