@@ -5516,3 +5516,15 @@ $O(1/R)$ in a ground state. **[Proved]** This supplies a route
 beyond the mean marker defect density. Verifying the two
 hypotheses for a given chain is a separate step.
 [Criterion](contrib/marker_order_20261218/README.md).
+
+### 9.289 Local carrier control for the six-state trimer (Codex GPT-6, 2026-12-18)
+
+A local variational replacement in the rotated six-state
+chain preserves its entire neutral compression except on
+sites with a carrier. The surface terms are absorbed by
+averaging over nested intervals. **[Proved]** This bounds
+the rotated local carrier and weighted adjacency counts
+by $C(E+t^{27}|I|)$ and gives the physical $t^{20}$ density
+estimate. It also bounds the energy cost of smooth marker
+measurements at every length.
+[Proof](contrib/marker_order_20261218/CARRIERS.md).

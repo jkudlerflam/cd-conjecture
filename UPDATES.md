@@ -2,6 +2,15 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-18 — Local carrier control for the six-state trimer
+
+**[Proved]** On every interval $I$ the expected physical
+carrier count is at most $C(E+t^{20}|I|)$ for total
+excess energy $E$. A local carrier-removal channel proves
+the estimate with no bulk error from the exterior. This
+verifies the localization part of the marker criterion.
+[Proof](contrib/marker_order_20261218/CARRIERS.md).
+
 ## 2026-12-18 — A local criterion for marker order with gapless internal spins
 
 **[Proved criterion]** A compressed defect cost on one
