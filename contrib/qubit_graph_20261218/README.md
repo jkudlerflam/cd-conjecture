@@ -195,3 +195,7 @@ interval. Exact outputs for $k=1$, $m=3,4,5,6$ are
 $128/3,1,20992-28160\sqrt5/3,832/2187$, respectively. The
 last two values give $\kappa_m=80/3,52/3$. The printed table
 through $m=16$ is floating point.
+
+The [diagonal formula](POTENTIAL.md) reduces $V$ to a sum of
+explicit nonnegative costs over consecutive particle spacings.
+It includes full-spin matrix checks.

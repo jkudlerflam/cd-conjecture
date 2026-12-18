@@ -4,11 +4,11 @@ from itertools import combinations
 from math import pi, tan
 
 
-def weights(m, q, reduce=lambda x: x):
-    """Return t_m and the coefficient eta of the companion field per unit slope."""
+def recursion(m, q, reduce=lambda x: x):
+    """Return the backward row weight and the short cotangent coefficients."""
     a = (m-1).bit_length()
     c = {1: q*0+1}
-    for d in range(2, (1 << (a-1))+1):
+    for d in range(2, m):
         c[d] = reduce((c[d-1]-q)/(c[d-1]+1))
 
     @lru_cache(None)
@@ -40,7 +40,41 @@ def weights(m, q, reduce=lambda x: x):
             total += cost*factor**2
         return reduce(total)
 
-    return weight(a, (0, m), 0, m), reduce(m/(2*q*(1+q)))
+    return weight, c
+
+
+def weights(m, q, reduce=lambda x: x):
+    """Return t_m and the coefficient eta of the companion field per unit slope."""
+    weight, _ = recursion(m, q, reduce)
+    return weight((m-1).bit_length(), (0, m), 0, m), reduce(m/(2*q*(1+q)))
+
+
+def potential(m, q, reduce=lambda x: x):
+    """Diagonal per consecutive gap in (D, 2D]. All others have zero cost."""
+    weight, c = recursion(m, q, reduce)
+    a = (m-1).bit_length()
+    radius = 1 << a
+    values = {}
+    for d in range(radius+1, 2*radius+1):
+        value = q*0
+        if d != 2*m:
+            for u in range(d-radius, radius+1):
+                v = d-u
+                t = (0, u, d)
+                left = weight(a, t, 0, u) if 2*u > radius else 0
+                right = weight(a, t, u, d) if 2*v > radius else 0
+                if u == m or v == m:
+                    value += left if u == m else right
+                    continue
+                if 2*u <= radius:
+                    cost = right
+                elif 2*v <= radius:
+                    cost = left
+                else:
+                    cost = left*right/(left+right)
+                value += cost*(c[u % m]+c[v % m])**2
+        values[d] = reduce(value)
+    return values
 
 
 def exact():

@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-18 — Exact consecutive-gap potential on qubit resonances
+
+**[Proved]** The remaining leading diagonal costs only consecutive
+particle spacings $D<d\le2D$ not divisible by $m$, for
+$D=2^{\lceil\log_2m\rceil}$. The full matrix matches eight
+independent Schur computations through period 8.
+[Formula and tests](contrib/qubit_graph_20261218/POTENTIAL.md).
+
 ## 2026-12-18 — Full hopping graph and displacement at every qubit resonance
 
 **[Proved]** A weighted variance recursion gives the complete

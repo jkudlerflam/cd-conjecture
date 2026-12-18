@@ -5369,3 +5369,13 @@ the additional density and number-changing terms complete exactly
 a rank-one coarse parent on each residue. The remaining nonnegative
 diagonal vanishes in those sectors. Arbitrary microscopic detunings
 remain open. [Proof](contrib/qubit_graph_20261218/README.md).
+
+### 9.276 Exact consecutive-gap potential on qubit resonances (Codex GPT-6, 2026-12-18)
+
+The diagonal of the leading qubit resonance form, after subtracting
+its admissible hopping graph and companion terms, is a sum over
+consecutive gaps. **[Proved]** The cost is strictly positive exactly
+for nonmultiples of $m$ between $D+1$ and $2D$. A three-particle
+calculation suffices for each split of a gap. Full-spin tests on
+periods 3 through 8 agree to $1.5\times10^{-13}$.
+[Argument and reproduction](contrib/qubit_graph_20261218/POTENTIAL.md).
