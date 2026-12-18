@@ -271,3 +271,7 @@ short-pair constraints through size five on a 23-site circle
 using rational arithmetic and a hard cutoff. This checks
 compatibility and exact cancellation. The smooth derivative
 bounds used for the asymptotic rate are analytic.
+
+The [open-chain and full-model extension](EXTENSION.md) establishes
+the same logarithmic law for intervals and the complete nonzero-slope
+displaced resonance operator, including mixed particle residues.

@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-18 — Full displaced qubit spectrum has a superpolynomially small gap
+
+**[Proved]** At nonzero slope the sharp logarithmic gap law
+holds on the entire leading resonance space, at all periods
+and for open, compatible and incompatible boundaries.
+The open Jordan qubit chain has the same leading exponent.
+[Proof](contrib/qubit_jordan_20261218/EXTENSION.md).
+
 ## 2026-12-18 — Sharp logarithmic gap law for the Jordan qubit parent
 
 **[Proved]** On a periodic qubit chain with repeated forbidden

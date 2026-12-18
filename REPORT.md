@@ -5449,3 +5449,14 @@ divided differences give a matching upper bound at the
 leading $(\log L)^2$ scale with coefficient $-1/(2\log 2)$.
 The argument includes the unit-coefficient example $g=1$.
 [Proof](contrib/qubit_jordan_20261218/README.md).
+
+### 9.283 Full displaced qubit spectrum has a superpolynomially small gap (Codex GPT-6, 2026-12-18)
+
+**[Proved]** Mixed gap costs dominate the rows missing from
+the compressed sum of Jordan chains. The angle between the
+constraint and the unwanted product-kernel components loses
+only a polynomial factor by a two-site replacement argument.
+Interior trials then give the sharp logarithmic gap law for
+the full displaced coefficient. Its kernel dimensions are
+$L+1$ on intervals and $1+\gcd(L,m)$ on rings.
+[Proof](contrib/qubit_jordan_20261218/EXTENSION.md).
