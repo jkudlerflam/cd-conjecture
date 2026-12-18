@@ -2,6 +2,11 @@
 
 **Status: work in progress. Nothing here is a result until tagged.**
 
+**December 18 correction.** The [order-15 calculation](../d8_cubic_20261218/README.md)
+resolves the missing coefficient below. The field is reciprocity-even
+and orbital dependent. See the corrected one-particle comparison there
+before using the numerical windows in this directory.
+
 Goal: prove "Lemma E" of [d8_rg_matching_20261211](../d8_rg_matching_20261211/README.md)
 (reduction/README.md §6): integrate out the gapped defect sector of the d = 8 wall
 chain while the code sector is gapless and interacting, uniformly in volume J and

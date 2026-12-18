@@ -2,6 +2,10 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-18 — The missing eight-state cubic field
+
+[Exact calculation and diagnostic](contrib/d8_cubic_20261218/README.md) **[proved]**. At order $t^{15}$ the emitting flanks see the adjoining payload bits. For the two-orbital example at $t=10^{-4}$, no uniform field yields four simple crossings in the order-15 one-particle symbol. One additional physical pin projector and a field shift restore four there. The fixed-coupling many-body limit remains open.
+
 ## 2026-12-18 — Stronger costs for short defective port runs
 
 [Proved with exact finite certificates](contrib/demonstrator_selector_20261218/README.md) Overlapping three-port tests raise the defect costs per site in a wrong run to 0.009 and 0.0115 for ten and thirteen letters. The pressure bound also improves. An all-charge-block diagonalization reproduces the corrected [two-flavour data](contrib/routeA_demonstrator_n2/data/selector2.json) from [issue #3](https://github.com/jkudlerflam/cd-conjecture/issues/3). See REPORT §9.251.

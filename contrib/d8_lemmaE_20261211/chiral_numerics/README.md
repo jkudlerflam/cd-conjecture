@@ -189,6 +189,11 @@ The runaway is driven by the relevant pair tunnelling. It needs a bare dimension
 
 ## 4. The t¹⁵ payload-dependent diagonal terms: not computed
 
+> **Superseded on December 18.** The [exact calculation](../../d8_cubic_20261218/README.md)
+> refutes the scalar hypothesis below. A head leaving the emitting flank
+> exposes the adjacent data bit. The window estimates in this file omit
+> the resulting nonuniform field. They apply to the stated lower-order inputs.
+
 **What is missing (precisely).**
 
 - **The block.** NORMAL_FORM lumps all of order λ³ = t¹⁵ into R. Lemma A pinches its code-diagonal part into Y₂. Computing it needs the third-order Schrieffer–Wolff block Z(λ³ terms)Z on **three** cells (walls j, j+1). That is:
