@@ -5472,3 +5472,14 @@ The translation-invariant zero-energy state is the vacuum.
 This physical qubit model has much larger entropy than a
 linear thermal law without providing a conformal counterexample.
 [Argument](contrib/qubit_jordan_thermo_20261218/README.md).
+
+### 9.285 Clean simultaneous exchange of all four qubit residue labels (Codex GPT-6, 2026-12-18)
+
+**[Proved]** Three distinct intermediate patterns and a local
+cross-term cancellation implement all period-four label exchanges
+at order six with arbitrary amplitudes and range eight. The
+difference-two channel has no extra three-particle move at this
+order. Whole matrices through 16 sites agree below
+$4\times10^{-15}$. Higher-order label conservation and the
+thermodynamic phase remain open.
+[Proof](contrib/qubit_range8_exchange_20261218/README.md).

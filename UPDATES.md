@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-18 — Clean simultaneous exchange of all four qubit residue labels
+
+**[Proved]** Range-eight qubit jets give both long period-four
+exchanges and the missing difference-two exchange simultaneously.
+One local correction removes a cross term. This realizes the
+leading equal-contact model previously treated as phenomenological.
+[Construction and full-spin checks](contrib/qubit_range8_exchange_20261218/README.md).
+
 ## 2026-12-18 — Thermal entropy and field response of the simple Jordan qubit chain
 
 **[Proved]** For physical forbidden bra $(0,-1,1,g)$,
