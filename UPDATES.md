@@ -2,6 +2,15 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-18 — Seven-state fixed walls with arbitrarily many leading Majorana modes
+
+[proved] For every prime $p>41$ a new bond with $n=p-1$ interior bits selects
+the intended spacing on sufficiently long compatible rings at fixed couplings.
+Its leading theory has free $c=n/2$, with no accidental quartic momentum
+coincidences. The wall-sector comparison also controls pressure. Examples
+at 14 and 16 bits give leading $c=7,8$. The fixed-coupling interacting
+charge remains open. [Proof and certificates](contrib/d7_majorana_20261218/README.md)
+
 ## 2026-12-18 — Growing intervals and the two-sided thermal window at d = 8
 
 [Simultaneous limits](contrib/d8_scaling_20261218/README.md) **[proved]**. The physical entropy on $\ell$ cells has coefficient $F_n/3$ for $\ell\to\infty$, $\ell/J+\ell t^2\to0$. The full-chain pressure and entropy match the leading band for $t^{14}\ll T\ll t^{12}$. If $Jt^2\to0$, the low spectrum and centered torus trace agree with the free spin code including the translation multiplicity. The fixed-coupling infrared problem remains open.

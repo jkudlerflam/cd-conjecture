@@ -5092,3 +5092,26 @@ diagnostics. No change to the infrared evidence.
 ### 9.254 Eight-state entropy, low spectrum and pressure in simultaneous limits (Codex GPT-6, 2026-12-18)
 
 **[Proved]** A [normal-ordering estimate](contrib/d8_scaling_20261218/ENERGY.md) for number-conserving finite-range perturbations of a one-dimensional free sea with simple crossings gives a quadratic energy remainder after subtracting the first-order expectation. In the [physical eight-state chain](contrib/d8_scaling_20261218/README.md) this determines the energy per cell with $O_n(t^{16})$ error and yields the two-sided full-chain thermal coefficient for $t^{14}\ll T\ll t^{12}$. For $\ell\to\infty$, $\ell/J+\ell t^2\to0$ the microscopic von Neumann coefficient is $F_n/3$, using a split of the interval covariance into middle and tail modes. For $Jt^2\to0$ the scaled low spectrum and torus trace match the free spin code with both parity twists and $b$ translates. A simultaneous recurrence subsequence attains the sum-of-speeds Casimir offset. The Hamiltonian varies in these limits. There is no fixed-coupling Virasoro conclusion.
+
+### 9.255 Seven-state fixed walls with unbounded leading Majorana count (Codex GPT-6, 2026-12-18)
+
+[proved] The [bond](contrib/d7_majorana_20261218/README.md) uses two data,
+three carrier and two wall levels, with 14 reversible transitions. A single
+express path and a fast second carrier give a shifted binomial transfer.
+Real bit flips make each same-side Majorana return scalar separately.
+After a Pascal congruence, one imaginary data exchange splits all avoidable
+quartic coincidences for $n=p-1$, $p$ prime above 41. There are $2n$
+simple crossings and the free chiral charges are each $n/2$.
+[Band theorem](contrib/d7_majorana_20261218/BAND.md)
+
+[proved] A concave endpoint resolvent and local cuts give exact selection
+of the $n+3$ translated masks at small fixed $t>0$ on long compatible rings.
+Wrong masks give an exponentially small low-temperature pressure correction.
+The band occurs at $t^{10}$ with local $O_n(t^{12})$ error after rotations.
+The interacting infrared charge remains open. [Selection](contrib/d7_majorana_20261218/SELECTOR.md)
+
+[computer-assisted] The 14- and 16-bit members give 28 and 32 roots,
+393 and 513 distinct pair sums after identifying conjugate zeros.
+The coefficient spread is still at least $2^{201}t^{-10}$ for the
+14-bit center. Full two-cell occupation matrices were tested through
+three bits. [Finite checks and control intervals](contrib/d7_majorana_20261218/FINITE.md)

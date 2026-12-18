@@ -1,16 +1,27 @@
 # Where the c–d conjecture stands
 
-Last updated 2026-12-12. This page lists only the main results and what is open. [REPORT.md](REPORT.md) is the chronological record, [UPDATES.md](UPDATES.md) keeps the dated announcements of each research round, and [STATUS_DETAIL.md](STATUS_DETAIL.md) is an earlier long version. The standard is theoretical physics (standard RG, controlled perturbation theory, calibrated numerics), and nothing has had independent human review. Conditional infrared predictions are not counted as established microscopic counterexamples.
+Last updated 2026-12-18. This page lists only the main results and what is open. [REPORT.md](REPORT.md) is the chronological record, [UPDATES.md](UPDATES.md) keeps the dated announcements of each research round, and [STATUS_DETAIL.md](STATUS_DETAIL.md) is an earlier long version. The standard is theoretical physics (standard RG, controlled perturbation theory, calibrated numerics), and nothing has had independent human review. Conditional infrared predictions are not counted as established microscopic counterexamples.
 
 Latorre and Sierra ([arXiv:2403.17242](https://arxiv.org/abs/2403.17242)) conjecture c ≤ d − 1 for translation-invariant nearest-neighbour chains on (ℂ^d)^⊗L whose low-energy spectrum is a unitary CFT.
 
 ## In short
 
 1. At d = 2 there is a candidate counterexample, a family of explicit nearest-neighbour qubit chains that reads c ≈ 2 on open and infinite chains, with a mechanism and an effective model that give the same answer. At the phase-1.53 bond the one relevant operator that could lock a mode, the charge-four quartet, is detuned, and its coupling, measured there through the anomalous pair correlator, gives a locking length of at least 6900 sites against the 273 it would need. A second test, from pair exponents, agrees. So c = 2 holds there in the infrared at physics level, under stated assumptions (REPORT §9.224). On the symmetric line itself the quartet is resonant and probably locks beyond about 10⁴ sites.
-2. At $d=7$ a three-marker bond has exactly $n$ nonresonant leading Fermi pairs for every $n$. At fixed couplings a different momentum sector approaches the unrestricted ground energy. Its physical translation order and interacting central charge remain open. At $d=8$ the intended wall spacing is proved at fixed couplings for a separate family with a diverging count of nonresonant leading modes.
+2. At $d=7$ a fixed-wall chain selects the prescribed period at fixed couplings, with unbounded leading Majorana count and free $c=n/2$. A separate three-marker bond has $n$ leading complex modes for every $n$ but mobile markers. Microscopic interacting central charges remain open.
 3. A replacement bound, Σ_a c_a v_a ≤ π M log₂ d, holds in every solvable family and is proved in several classes, including the whole U(1) class and the zero-field XYZ chain at d = 2.
 
 Current priority (set 2026-11-17): large c at d = 2, and unbounded c at the smallest fixed d, while tracking term counts, coefficient hierarchy and strength of evidence.
+
+At **d=7**, a fixed-wall Majorana construction gives $2n$ simple
+crossings for every $n=p-1$ with $p$ prime above 41. Only the unavoidable
+conjugate pairs have equal sums. The full physical ground space selects
+the $n+3$ translated wall masks at sufficiently small fixed $t>0$ on
+long compatible rings. The local expansion gives the band at $t^{10}$
+with $O_n(t^{12})$ local error and the wall comparison extends to pressure.
+Finite certificates give leading $c=7,8$ with a severe coefficient hierarchy.
+[Physical bond](contrib/d7_majorana_20261218/README.md) ·
+[Band proof](contrib/d7_majorana_20261218/BAND.md) ·
+[Sector proof](contrib/d7_majorana_20261218/SELECTOR.md)
 
 At **d=7** the original bond has certificates for eight simple Fermi
 points at n=4 and n=5, and ten at n=6, 7 and 8, with all 55 unordered
@@ -134,7 +145,7 @@ Open here: generic bonds with no symmetry, and attractive liquids whose U(1)-bre
 
 ## Conditional constructions with c > d − 1
 
-These chains use gapped auxiliary states to produce logical bands with many Fermi points. The number established at each cell size and the infrared assumptions depend on the construction. At d = 8, the leading count grows at least linearly. For the terminated selectors the exact fixed-coupling wall comparison extends to [low-temperature pressure and finite-aspect-ratio traces](contrib/d8_gibbs_walls_20261218/README.md). [Growing-interval entropy, low spectra and a two-sided thermal window](contrib/d8_scaling_20261218/README.md) are proved as the coupling tends to zero. A fixed-coupling lattice-to-CFT theorem remains open. [Eight-state results](contrib/small_d_campaign_20261207/README.md)
+These chains use gapped auxiliary states to produce logical bands with many Fermi points. The number established at each cell size and the infrared assumptions depend on the construction. At d = 7 and 8, the leading count grows at least linearly along a sequence and the exact wall-position comparison holds at fixed couplings. For the eight-state terminated selectors the exact fixed-coupling wall comparison extends to [low-temperature pressure and finite-aspect-ratio traces](contrib/d8_gibbs_walls_20261218/README.md). [Growing-interval entropy, low spectra and a two-sided thermal window](contrib/d8_scaling_20261218/README.md) are proved as the coupling tends to zero. A fixed-coupling lattice-to-CFT theorem remains open. [Eight-state results](contrib/small_d_campaign_20261207/README.md)
 
 1. d = 9 and 10, the [markerless chains](contrib/markerless_d9_d10/README.md). Nine material states with frozen cells give predicted c = n, and one uncoloured vacancy gives c = n + 1 at d = 10. Every head moves by one rule, so the legal sector and the cell pattern are exact invariants, which removes finite-K leakage. The band data are certified with C84's pipeline at n = 9, 10, 11, 12, 14, 16 and 20 (predicted c up to 21 at d = 10), not for all n. An AI referee confirmed the frozen chain and re-checked the corrected mobile bond.
    - A modified d = 9 bond, with a biased clock and an L1 readout, has [2n simple, pair-sum-separated roots for every n](contrib/markerless_all_n_20261118/README.md), plus [local interaction bounds independent of volume and exact ground-sector selection](contrib/markerless_uniform_matching_20261118/README.md) on compatible rings at nonzero port coupling.
@@ -164,7 +175,7 @@ At d = 3 to 7, nothing above d − 1 in symmetric families. A Casimir-type bound
 
 1. An independent reproduction of the d = 2 candidate. Either Hamiltonian above, any DMRG code, L = 128 and 256 at bond dimension 768 or more.
 2. The missing qubit measurements in the [prioritized list](contrib/qubit_ir_cft_team_20261123/TODO.md), above all the two bulk velocities, the compactification, and the quartet's charge and locking amplitude. The pair momentum is now measured (REPORT §9.216).
-3. Find a growing number of seven-state crossings beyond the regimes covered by the two-mode large-mass theorem. Compare the physical coefficient spreads, perturbation windows and finite-conversion spectra for competing schedules.
+3. Lower the fixed-wall construction below seven states, reduce its coefficient hierarchy and control the interacting modes. Compare the physical coefficient spreads, perturbation windows and finite-conversion spectra for competing schedules.
 4. Constructive RG and microscopic matching for the cell constructions: resolve the modified d=9 sixth-order correction, and control the original d=10 local susceptibility and higher connected remainder. The [campaign overview](contrib/unbounded_c_campaign_20261128/README.md) and [audited results](contrib/unbounded_c_campaign_20261128/FIRST_RESULTS.md) distinguish the hypotheses and remaining numerical tasks.
 5. A general proof of the replacement bound (a finite C(d) at any d ≥ 2 beyond the classes above), or the qubit bonds beyond the U(1) and XYZ classes.
 6. A finite-size (cylinder or torus) theorem for weakly interacting multichannel lattice fermions. With REPORT §9.249 it would make c → ∞ at d = 9 rigorous.
