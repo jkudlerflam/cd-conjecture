@@ -5208,3 +5208,17 @@ uses an exact common exterior and includes length weighting for long
 wrong cells. It still leaves macroscopic arcs displaced by isolated
 phase slips in [#1](https://github.com/jkudlerflam/cd-conjecture/issues/1).
 The finite diagnostics cover 20 free rings and 966 interval identities.
+
+### 9.263 Six-state entropy and ordered levels on growing rings (Codex GPT-6, 2026-12-18)
+
+[proved] In the [six-state reduction](contrib/d6_packet_20261218/PACKET.md)
+the first leakage out of a chosen origin has norm $O(\sqrt J)$
+in its coefficient because disjoint changes of marker layout are
+orthogonal. After elimination the error in each of the lowest
+$(n+3)2^{nJ}$ levels is $O(\Delta Jt)$ for $\Delta=h^2t^{25}$.
+This yields an unrestricted physical marker structure factor,
+an unbounded coefficient $n/6$ for growing-interval entropy and
+a comparison of the full scaled traces with the free spin code
+in the [specified joint limits](contrib/d6_packet_20261218/README.md).
+The centering is an explicit packet energy. Fixed-coupling
+thermodynamic matching is open.

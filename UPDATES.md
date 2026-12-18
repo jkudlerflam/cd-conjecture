@@ -2,6 +2,16 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-18 — Six-state entropy and ordered levels on growing rings
+
+[proved] For the six-state trimer, each level in the low packet
+has error $O(Jt)$ in band units on a ring of $J$ cells for $Jt$
+sufficiently small. For even $J$ the physical interval entropy
+satisfies $S/\log\ell\to n/6$ when $\ell(\sqrt t+1/J)\to0$
+and $\ell\to\infty$ in a symmetry-invariant ground state.
+The scaled spectrum and torus traces follow when $J^2t\to0$.
+[Simultaneous limits](contrib/d6_packet_20261218/README.md)
+
 ## 2026-12-18 — A local vacancy estimate at arbitrary material rank
 
 [Tagged contact](contrib/tagged_vacancy_20261218/) **[proved]**

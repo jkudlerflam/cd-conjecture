@@ -18,7 +18,9 @@ momentum relations for almost all controls in its open region. At
 $n=12,16,20$ [rational centers](contrib/d6_trimer_20261218/FINITE.md)
 give leading free $c=6,8,10$. The six levels include all data, carriers
 and markers. Competing masks lose in the small-coupling limit on each
-large compatible finite ring. The threshold can depend on ring size.
+large compatible finite ring. [Quantitative bounds](contrib/d6_packet_20261218/README.md)
+give physical entropy coefficient $n/6$ and a free low spectrum in
+specified simultaneous limits of growing size and decreasing coupling.
 Fixed-coupling marker order and infrared matching are open.
 
 At **d=7**, a fixed-wall Majorana construction gives $2n$ simple

@@ -24,6 +24,10 @@ $t\downarrow0$ at fixed $L$.
   accidental integer momentum relation. In particular the smallest
   of these leading charges exceeds $d-1=5$.
 
+The [quantitative packet estimate](../d6_packet_20261218/README.md)
+gives physical entropy, marker order and low spectra in simultaneous
+limits with $t$ decreasing as the ring grows.
+
 **Open.** The cutoffs on $t$ in the finite-ring proof can depend on
 $L$. Marker positions fluctuate in the physical Hamiltonian. Selection
 and the interacting Virasoro charge at fixed nonzero couplings in the

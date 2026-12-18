@@ -109,7 +109,9 @@ low-energy spectrum and inherits the original infrared hypotheses. [Dimension mo
 selection in finite-ring perturbation theory. A single marker species
 forms triples separating $n$ data sites. For every even $n\ge2$ the
 leading free charge is $n/2$. Exact examples give $c=6,8,10$ in this
-free theory. The coefficients are highly unequal and marker positions
+free theory. The [physical entropy](contrib/d6_packet_20261218/README.md)
+has coefficient $n/6$ in a simultaneous limit of growing rings and
+decreasing coupling. The coefficients are highly unequal and marker positions
 fluctuate. Fixed-coupling order and interacting charge remain open.
 [Six-state trimer](contrib/d6_trimer_20261218/README.md)
 
