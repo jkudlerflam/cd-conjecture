@@ -2,6 +2,16 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-18 — Positive kinetic excess on a growing material window
+
+[Vacancy excess](contrib/vacancy_excess_20261218/) **[proved]**
+gives $o(J)$ positive particle and hole excess per label in every
+$\sqrt{t/J}$-sized window of an absolute cover ground state, for
+$L\ge t/J$ and zero chemical potential. A separate matrix-weighted
+contact cancellation works at fixed interior density. The cost of
+two distant ends of a translated pattern in
+[#1](https://github.com/jkudlerflam/cd-conjecture/issues/1) is still open.
+
 ## 2026-12-18 — Range-eight qubit compiler with a uniform gap for five and six states
 
 [proved] Three data bits excluding prefix 01, followed by suffix

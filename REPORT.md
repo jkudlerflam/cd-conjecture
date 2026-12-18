@@ -5271,3 +5271,17 @@ or six-letter bond thus has a uniformly gapped range-eight
 codeword compiler. The six-state moving-limit entropy transfers
 to physical qubits with frozen five-bit alignment. The argument
 does not lower the interaction range to nearest neighbour.
+
+### 9.268 A growing-window kinetic estimate for the vacancy lift (Codex GPT-6, 2026-12-18)
+
+**[proved]** [Positive kinetic excess](contrib/vacancy_excess_20261218/README.md).
+In the unrestricted labelled cover of the one-vacancy lift at zero
+chemical potential, set $s=J/t\to0$, $L\ge s^{-1}$. Positive free
+particle and hole energy squares assigned to output ranks give $o(J)$
+per label on every window of $\lceil s^{-1/2}\rceil$ material labels.
+A number-changing packet estimate uses cancellation of successive
+material differences. The underlying uniform matrix-weighted contact
+average holds for arbitrary arrays at fixed interior density as well.
+[Checks](contrib/vacancy_excess_20261218/check.py) cover four small
+rings with cyclic twists and 180 counting strings. A total $o(J)$
+bound for a pattern displacement still requires an additional step.
