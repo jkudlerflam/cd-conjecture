@@ -2,6 +2,16 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-18 — A vacancy contact rate and single-rank kinetic estimate
+
+[Rank estimates](contrib/vacancy_rate_20261218/) **[proved]**
+bound the contact error by every fixed inverse power of $\log(t/J)$
+and the localized positive kinetic excess by $o(J)$ at **each**
+label, for an unrestricted cover ground state at zero chemical
+potential and $L\ge t/J$. The earlier fixed-density result has
+wider scope. This does not yet settle separated phase slips in
+[#1](https://github.com/jkudlerflam/cd-conjecture/issues/1).
+
 ## 2026-12-18 — Actual-bond proof of the fourth-order qubit obstruction
 
 [proved] On the uniform nearest-neighbour qubit blockade branch,

@@ -5310,3 +5310,16 @@ $\sqrt{3c_3/2}+\sqrt{c_4}\ge|\alpha-\beta|^2/2$
 excludes simultaneous cancellation without losing the order-two
 constraint. Higher-order label dynamics and other qubit branches
 are outside this conclusion.
+
+### 9.271 Quantitative transfer through a rank projection (Codex GPT-6, 2026-12-18)
+
+**[proved]** [Contribution](contrib/vacancy_rate_20261218/README.md).
+With the unrestricted minimization and size hypotheses of §9.268,
+the single-rank adjacency error tested against any internal contraction
+is $O_m(\log(t/J)^{-m})$ for every fixed $m$. Repeated commutators
+with transfers over disjoint scales give high rank differences.
+The CAR and the occupied cut identity recover the local expectations.
+Recentring a packet and counting possible cuts strengthens the
+growing-window kinetic estimate to $\sup_j X_j=o(J/t)$. Checks
+include ten commutators and 45,837 count windows. The separated
+interface comparison is still open.
