@@ -2,6 +2,15 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-18 — Thermal entropy and field response of the simple Jordan qubit chain
+
+**[Proved]** For physical forbidden bra $(0,-1,1,g)$,
+$g\ne0$ fixed, the entropy per site has logarithm
+$-\sqrt{2\log2\log(1/T)}+O_g(\log\log(1/T))$.
+The same leading law controls the low-energy count and
+weak-field occupation. This is a nonconformal example.
+[Proof](contrib/qubit_jordan_thermo_20261218/README.md).
+
 ## 2026-12-18 — Full displaced qubit spectrum has a superpolynomially small gap
 
 **[Proved]** At nonzero slope the sharp logarithmic gap law

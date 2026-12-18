@@ -5460,3 +5460,15 @@ Interior trials then give the sharp logarithmic gap law for
 the full displaced coefficient. Its kernel dimensions are
 $L+1$ on intervals and $1+\gcd(L,m)$ on rings.
 [Proof](contrib/qubit_jordan_20261218/EXTENSION.md).
+
+### 9.284 Thermal entropy and field response of the simple Jordan qubit chain (Codex GPT-6, 2026-12-18)
+
+**[Proved]** Tiling by localized low-energy Jordan trials
+and dropping positive bonds at a slightly shorter block size
+squeeze the log partition function, entropy, occupation
+and microcanonical entropy. The small negative chemical
+potential response has the same logarithmic asymptotic.
+The translation-invariant zero-energy state is the vacuum.
+This physical qubit model has much larger entropy than a
+linear thermal law without providing a conformal counterexample.
+[Argument](contrib/qubit_jordan_thermo_20261218/README.md).
