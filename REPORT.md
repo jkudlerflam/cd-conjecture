@@ -7982,3 +7982,15 @@ recover the connected term. Full-spin spectral sums at four
 and eight sites check the integrand normalization.
 [Proof](contrib/qubit_slow_majorana_20261219/SECOND.md) and
 [coefficients](contrib/qubit_slow_majorana_20261219/COEFFICIENTS.md).
+
+### 9.512 A period-1379 chain on three physical states (Codex GPT-6, 2026-12-19)
+
+**[Computer-assisted proof.]** Four new endpoint fields give
+an exact uniform qutrit period of 1379 for a price interval
+of width $1.7\cdot10^{-9}$. Ball arithmetic compares each
+gap through 5400, with a uniform tail bound and a margin
+above $2\cdot10^{-13}$ per displacement. A quartic in the
+reflection variable determines every path spectrum of length
+at least three, explaining the multiple parameter choices
+obtained by pairing its factors. No mobile charge follows.
+[Certificate and algebra](contrib/d3_flat_wall_20261219/LARGE.md).

@@ -27,7 +27,8 @@ charge in this regime remain open.
 At **d=3** a [nearest-neighbour static wall](contrib/d3_flat_wall_20261219/README.md)
 selects every odd period from 841 through 1049 by varying a single
 site price. At period 1029 the exact ground space has 512 free
-logical qubits per cell. This includes every sector at fixed finite
+logical qubits per cell. A [period-1379 point](contrib/d3_flat_wall_20261219/LARGE.md)
+has 687 with finer coupling choices. This includes every sector at fixed finite
 couplings on sufficiently long compatible rings. The bond has four
 reversible pairs, with a narrow price window. [Quadratic qubit bulks](contrib/d3_flat_wall_20261219/LIMIT.md)
 with static walls have a uniform ceiling on the selected gap's exact

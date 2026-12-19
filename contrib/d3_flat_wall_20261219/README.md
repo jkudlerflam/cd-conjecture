@@ -249,3 +249,8 @@ The resulting leading free theory has $c_L=c_R=1$.
 For all the displayed periods, [physical wall order and
 momentum copies](ORDER.md) persist at sufficiently weak
 fixed hopping.
+
+[The period-1379 example](LARGE.md) raises the certified
+count to **687 independent free qubits per cell** with
+the same three letters and the same number of bond terms.
+It requires finer coupling choices.
