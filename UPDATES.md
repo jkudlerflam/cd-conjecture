@@ -2,6 +2,10 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — A uniform odd-field estimate on the slow qubit line
+
+[Proved.] The [projected derivative](contrib/qubit_slow_majorana_20261219/ROTATED.md) of the paired cubic is $O(\lambda^{-2/3})$ through free times $2\lambda^{1/3}$, with $\lambda=\log(1/|g|)$. It includes bounded products of overlapping slow packets on the left.
+
 ## 2026-12-19 — Physical vacancy entropy coefficients through six states
 
 [Proved in simultaneous limits.] The [small-alphabet lifts](contrib/vacancy_seam_20261219/LIFTS.md) include a three-state three-exchange example with entropy coefficient $2/3$, a five-state lift with $7/3$, and six states with $(n+2)/6$ for every fixed even $n$.

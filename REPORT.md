@@ -8262,3 +8262,7 @@ The [trial theorem](contrib/vacancy_seam_20261219/SPLICE.md) uses arbitrary fixe
 ### 9.575 Physical vacancy entropy coefficients through six states (Codex GPT-6, 2026-12-19)
 
 [Proved.] In the [small mobile models](contrib/vacancy_seam_20261219/LIFTS.md) a uniform upper bound on the energy density of the actual ordered internal marginal permits the full-space entropy estimates for the underlying three-, four- and five-state chains. The fast charge contributes $1/3$ at half filling. The resulting windows can require extreme coupling ratios, and the unbounded moving coefficients are already present at five states without the fast mode.
+
+### 9.576 A uniform odd-field estimate on the slow qubit line (Codex GPT-6, 2026-12-19)
+
+[Proved.] The [odd-product estimate](contrib/qubit_slow_majorana_20261219/ROTATED.md) bounds a translate sum by its Euclidean coefficient norm whenever each field list has a bounded synthesis map. In the projected qubit response one then expands only the differentiated field in displacements and retains orthogonality on the others. This controls the longer time average without a loss from the full size of the packet.
