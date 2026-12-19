@@ -296,3 +296,8 @@ a random common intensity supported on zero and the
 positive tangent density in the coexistence region.
 The kinetic and contact expectations have separate
 sharp coefficients.
+Actual [physical occupation measurements](SPIN_COUNTS.md)
+have those same limits without selecting a parity or
+number sector. In the staggered gauge the limiting
+interval states are mixtures of coherent states, with
+a quarter-turn-invariant phase law.

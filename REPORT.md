@@ -9693,3 +9693,7 @@ $1.53$. These are results near maximal density.
 ### 9.707 Poisson counts and the two intensities at qubit coexistence (Codex GPT-6, 2026-12-19)
 
 **[Proved.]** Consistency of the constant spatial modes forces a common random Poisson intensity on all intervals. Measuring the spans between flanking particles before applying the [block lower bound](contrib/qubit_cluster_20261219/POISSON.md#a-lower-bound-sensitive-to-fluctuations) bounds energy by the expectation of the original cubic at that intensity. Equality fixes its support and gives separate kinetic and contact limits.
+
+### 9.708 Physical qubit interval states at the critical vacuum edge (Codex GPT-6, 2026-12-19)
+
+**[Proved.]** A [state-level transfer](contrib/qubit_cluster_20261219/SPIN_COUNTS.md) controls failed bonds by the unrestricted free energy and compares interval entropies up to local unitaries. In the critical window and $0<|\epsilon|\ll\lambda/\sqrt{\log(1/\lambda)}$, consistency of the constant modes gives a coherent mixture. Physical translation imposes quarter-turn invariance, which alone does not decide phase locking.
