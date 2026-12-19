@@ -5856,3 +5856,14 @@ intersection estimate gives $Z_L/Z^{\rm par}_{L/b}=b+O(e^{-c/T})$
 for long compatible $L\le e^{a/T}$. Constants are uniform at
 small coupling in the stated units. The sparse seven- and eight-state
 parents have $b=5$. The argument requires no microscopic conformal claim.
+
+### 9.317 A local order criterion with growing circuit radius (Codex GPT-6, 2026-12-19)
+
+**[Proved, conditional criterion]** The [local cost criterion](contrib/small_marker_order_20261219/ORDER.md)
+allows variable auxiliary circuit colourings, with gluing across
+whole low cells. It gives a uniform excess on incompatible lengths
+and a common random phase for indicator statistics on compatible
+rings, with sitewise error independent of separations. If the
+indicator is conserved and local failures cost energy, the excess
+is linear in the number of faults. The result uses upper and lower
+local form estimates, and makes no gap assumption on the payload.
