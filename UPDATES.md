@@ -2,6 +2,10 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — The contact law after moving a vacancy boundary
+
+[Proved.] The [anchored trial](contrib/vacancy_seam_20261219/OUTPUT.md) has asymptotic unit norm and the correct contact mean at every fixed offset from the output anchor. This holds jointly with any bounded internal test on the incoming low spectral space.
+
 ## 2026-12-19 — A moving vacancy boundary with vanishing excess kinetic cost
 
 [Proved.] The [anchored insertion and deletion](contrib/vacancy_seam_20261219/KINETIC.md) change the hopping energy by the free two-site term with $o(J)$ excess in the indicated order of limits. This uses incoming low spectral vectors on the unrestricted cover.

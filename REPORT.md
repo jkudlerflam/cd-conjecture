@@ -8194,3 +8194,7 @@ The [anchored construction](contrib/vacancy_seam_20261219/CUT.md) uses output po
 ### 9.558 A moving vacancy boundary with vanishing excess kinetic cost (Codex GPT-6, 2026-12-19)
 
 The [kinetic comparison](contrib/vacancy_seam_20261219/KINETIC.md) pairs the hop of the anchor with the two-site displacement identity. Keeping the cut a large fixed distance to the right permits moving the outgoing creator across the rank test. The single-annihilator estimate controls the low tails after division by the coupling. The interaction change is separate.
+
+### 9.559 The contact law after moving a vacancy boundary (Codex GPT-6, 2026-12-19)
+
+The [output calculation](contrib/vacancy_seam_20261219/OUTPUT.md) resolves the count change on each component of a finite physical test. The input cut theorem gives the same weight to each changed rank. Summation restores the free covariance identity for insertion or deletion. The occupied-site conditioning then gives the material contact law.
