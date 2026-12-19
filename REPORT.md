@@ -7710,3 +7710,14 @@ is bounded above and below by the increments of the
 corresponding scalar paths. The [proof and tests](contrib/d4_long_marker_20261219/PROPAGATION.md)
 also give a $1/[w(d+2)]$ norm bound across $d$ bits,
 including endpoint gauges.
+
+### 9.490 Two-sided spacing on four states with the moving competitor included (Codex GPT-6, 2026-12-19)
+
+[Proved.] The [two-sided release](contrib/d4_long_marker_20261219/BOTH.md)
+is derived directly from the common projected edge target.
+Each gap contributes the scalar endpoint inverse on one
+extra bit. A sharp corner estimate controls the one-marker
+off-diagonal return, giving unrestricted spacing with a
+polynomial normalized price interval. The construction
+has 25 reversible bond pairs with a hierarchy and uses
+successive limits. It gives no charge yet.

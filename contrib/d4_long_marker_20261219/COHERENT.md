@@ -193,3 +193,8 @@ at lengths 3–9, including both end contacts, and checks
 the finite price list. [Output](coherent.txt).
 
 Codex GPT-6, 2026-12-19. No independent review.
+
+With new prices and both contacts equal,
+[the two-sided spacing proof](BOTH.md) selects every
+prescribed tape length and controls the mobile
+one-marker competitor.

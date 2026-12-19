@@ -2,6 +2,15 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Two-sided spacing on four states with the moving competitor included
+
+[Proved, fixed-ring successive limits.] [Equal contacts](contrib/d4_long_marker_20261219/BOTH.md)
+select $N$ free bits between guarded five-runs for every
+$N\ge1$ on $(N+7)J$ sites, $J\ge2$. A one-marker layout
+can move two sites in the same coefficient. Even its
+full lowering is too small to win. Active transport in
+the selected packet remains open.
+
 ## 2026-12-19 — Sharp comparison for block walks on qubit tapes
 
 [Proved.] [Scalar open paths](contrib/d4_long_marker_20261219/PROPAGATION.md)
