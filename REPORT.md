@@ -10152,3 +10152,19 @@ double zeros have very unequal slopes, and a second
 quartet is simple. This trades walk controls for a
 tuned weak-source phase and retains high then weak
 limits on unrestricted compatible rings.
+
+### 9.767 Independent crossing positions and arbitrarily close speeds through charge six (Codex GPT-6, 2026-12-19)
+
+The [dyadic certificates](contrib/d4_speed_control_20261219/INVERSE.md)
+give a local analytic inverse from the monic crossing
+polynomial to physical controls at simultaneous quadratic
+touchings of the four-state nearest-neighbour walks.
+Splitting each pair with a prescribed width and moving the
+extra edge root at odd charge realizes arbitrarily close
+speed ratios at $c_L=c_R=3,4,5,6$. Almost all resulting
+independent angles have no additional integer relations
+with $\pi$. This requires delicate tuning and very small
+velocities. The statements use unrestricted length selection,
+the high then weak fixed-ring limits and the leading free
+coefficient. Exact common speeds are excluded in these
+neighborhoods, and the microscopic CFT remains open.
