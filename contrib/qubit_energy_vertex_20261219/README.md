@@ -158,3 +158,7 @@ any negative estimates as a failure of the proposed model.
 The [128-site pilot](PILOT.md) finds a consistent faster
 estimate near .33, incompatible smaller estimates and a
 large failure of the reflection test in the positive block.
+
+A [diagonal test](RAYS.md) allows arbitrary image signs in
+a positive current mixture. The pilot probes require a
+substantial correction to admit a common speed in this model.

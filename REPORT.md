@@ -6349,3 +6349,7 @@ supports and strong tuning. No interacting infrared claim.
 ### 9.363 A boundary inconsistency in the four-term qubit energy vertex (Codex GPT-6, 2026-12-19)
 
 [Numerical] The [first energy insertion](contrib/qubit_energy_vertex_20261219/PILOT.md) agrees with overlapping prior contractions within $2\,10^{-15}$. Fitting the direct and image pieces separately, the positive block gives reflection eigenvalues .142 and 2.707 and an image identity error .81. The smaller velocity is unresolved and the finite strip fit cannot establish the microscopic CFT.
+
+### 9.364 A diagonal qubit speed test with unknown reflection (Codex GPT-6, 2026-12-19)
+
+[Proved, conditional] [Without fitting an image amplitude](contrib/qubit_energy_vertex_20261219/RAYS.md), the reflection uncertainty in a pointwise ratio is bounded by $1+\tanh A\tanh B<2$. The actual filters give factors 1.485–1.862. [Numerical] At 128 sites the $K_1,n$ data require speed spread factors 4.35–4.83 under the positive mixture hypothesis. Finite-size corrections and contamination are not bounded. The pair is fixed for the longer runs.

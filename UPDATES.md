@@ -2,6 +2,10 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — A diagonal qubit speed test with unknown reflection
+
+[Conditional proof and numerical pilot] [Two diagonal probes](contrib/qubit_energy_vertex_20261219/RAYS.md) need at least a 35% correction to one of their four signals to admit a common speed in the positive-mixture strip model on all 27 geometries tested individually. The pair was selected on this 128-site state.
+
 ## 2026-12-19 — A boundary inconsistency in the four-term qubit energy vertex
 
 [Numerical] The [128-site data](contrib/qubit_energy_vertex_20261219/PILOT.md) give fast estimates .328 and .330 but smaller estimates .082 and .029. The positive-sign block fails the reflection check despite small residuals in both shape fits.
