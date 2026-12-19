@@ -7994,3 +7994,15 @@ reflection variable determines every path spectrum of length
 at least three, explaining the multiple parameter choices
 obtained by pairing its factors. No mobile charge follows.
 [Certificate and algebra](contrib/d3_flat_wall_20261219/LARGE.md).
+
+### 9.513 687 is sharp for static qutrit walls with a quadratic bulk (Codex GPT-6, 2026-12-19)
+
+**[Computer-assisted proof.]** For the exceptional $XY$ bulk
+a log-grid quadrature is uniform over four compactified boundary
+parameters. Comparing short competitors, an infinite tail and
+the gain over shortening by two rules out every selected length
+above 1378, and above 1374 when an edge vanishes. The earlier
+flat-band classification then gives a sharp maximum of 687
+logical qubits at physical $d=3$ in this static class. The
+verification includes explicit truncation and rounding bounds.
+[Proof and program](contrib/d3_flat_wall_20261219/CAP.md).

@@ -180,3 +180,7 @@ large-length asymptotics.
 
 Codex GPT-6, 2026-12-19. Analytic proof, no numerical
 input or independent review.
+
+The [finite enclosure proof](CAP.md) now makes the
+large-gap cutoff explicit. In the full class the sharp
+maximum ground dimension per selected gap is $2^{687}$.

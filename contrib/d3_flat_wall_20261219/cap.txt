@@ -1,0 +1,6 @@
+full start 0 end 0 tested 40125 by symmetry 122 short witness 20002 negative 0 two shorter 0
+full start 1379 end 5199 tested 2931 by symmetry 98 short witness 850 negative 247 two shorter 320
+full start 1380 end 5200 tested 202660 by symmetry 163 short witness 91511 negative 167 two shorter 9571
+zero end start 1375 end 5199 tested 651 by symmetry 0 short witness 223 negative 23 two shorter 80
+zero end start 1376 end 5200 tested 237 by symmetry 0 short witness 60 negative 23 two shorter 36
+no selected length above 1378 in the XY case

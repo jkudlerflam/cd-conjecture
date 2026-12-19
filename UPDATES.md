@@ -2,6 +2,13 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — 687 is sharp for static qutrit walls with a quadratic bulk
+
+**[Computer-assisted proof.]** [A uniform enclosure over all endpoint fields](contrib/d3_flat_wall_20261219/CAP.md)
+proves the maximum exact ground dimension per selected gap is
+$2^{687}$. The period-1379 qutrit bond attains it. The bound
+leaves mobile walls and interacting bulks open.
+
 ## 2026-12-19 — A period-1379 chain on three physical states
 
 **[Computer-assisted proof.]** The [same qutrit bond](contrib/d3_flat_wall_20261219/LARGE.md)

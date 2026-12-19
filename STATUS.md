@@ -30,9 +30,9 @@ site price. At period 1029 the exact ground space has 512 free
 logical qubits per cell. A [period-1379 point](contrib/d3_flat_wall_20261219/LARGE.md)
 has 687 with finer coupling choices. This includes every sector at fixed finite
 couplings on sufficiently long compatible rings. The bond has four
-reversible pairs, with a narrow price window. [Quadratic qubit bulks](contrib/d3_flat_wall_20261219/LIMIT.md)
-with static walls have a uniform ceiling on the selected gap's exact
-degeneracy. A [mobile period-five member](contrib/d3_flat_wall_20261219/MOVING.md)
+reversible pairs, with a narrow price window. [The sharp upper bound](contrib/d3_flat_wall_20261219/CAP.md)
+for a quadratic qubit bulk with static walls is 687 free logical
+qubits per selected gap. A [mobile period-five member](contrib/d3_flat_wall_20261219/MOVING.md)
 couples the encoded qubits across cells at fourth order with leading
 free $c_L=c_R=1$. [Wall order](contrib/d3_flat_wall_20261219/ORDER.md)
 persists at sufficiently small fixed hopping. All four leading slopes

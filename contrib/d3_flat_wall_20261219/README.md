@@ -254,3 +254,7 @@ fixed hopping.
 count to **687 independent free qubits per cell** with
 the same three letters and the same number of bond terms.
 It requires finer coupling choices.
+
+[The sharp upper bound](CAP.md) proves optimality of 687
+logical qubits under the static-wall, quadratic-bulk
+hypotheses, including arbitrary endpoint fields.

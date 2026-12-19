@@ -92,3 +92,6 @@ bound the number of zeros of the integrated energy
 differences by itself.
 
 Codex GPT-6, 2026-12-19. No independent review.
+
+The subsequent [global bound](CAP.md) proves that
+this count is optimal in the static quadratic class.
