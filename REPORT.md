@@ -10215,3 +10215,15 @@ between representatives. At each walk this extends to all
 but countably many added coefficients with full simple real
 crossings. The specified rational values pass. These are
 leading free results under the same fixed-ring limits.
+
+### 9.772 Seventeen reversible pairs at leading charge four (Codex GPT-6, 2026-12-19)
+
+The [ordinary split bond](contrib/d4_speed_control_20261219/TIED.md)
+uses one reversible pair per equal-group sector after
+the tie. The positive spectator gap is greatly reduced
+but the active band is unchanged. In addition, at leading
+charges three through six full independence holds almost
+everywhere in open sets with arbitrarily small relative
+speed spread. The signed cases keep their earlier
+spectator schedule and 23 pairs. All statements are in
+the unrestricted fixed-ring reduction and leading free band.

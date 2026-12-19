@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Seventeen reversible pairs at leading charge four
+
+[Proved](contrib/d4_speed_control_20261219/TIED.md). Tying the spectator amplitude
+to the active data amplitude retains the split six- and
+eight-bit bands with two fewer reversible pairs. The
+eight-bit point has leading charge four and no integer
+relations among its eight positive angles and $\pi$.
+
 ## 2026-12-19 — All positive momenta are independent in the split four-state examples
 
 [Computer-assisted proof](contrib/d4_speed_control_20261219/INDEPENDENT.md).

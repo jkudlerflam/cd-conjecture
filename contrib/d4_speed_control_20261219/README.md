@@ -29,6 +29,8 @@ charge nor a fixed-coupling microscopic CFT.
 retains those speed bounds and gives
 [full rational independence](INDEPENDENT.md) of all $n$
 positive angles with $\pi$ at explicit parameters.
+[A tie at six and eight bits](TIED.md) keeps only 17
+reversible pairs but substantially lowers the spectator gap.
 With controls moving with
 ring size, the [entire centered spectrum](SPECTRUM.md)
 including both parities converges to a single-speed
