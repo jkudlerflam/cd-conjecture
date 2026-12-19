@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Eight qubits are necessary for the six-state trimer
+
+[A fixed-bond obstruction](contrib/qubit_sparse_limits_20261219/README.md) proves that
+the range-eight qubit compiler is optimal among equal-length
+computational words for the full six-state trimer, including zero
+data exchange. Rotations constrain diagonal energies and identical
+local input strings force contradictory transitions.
+
 ## 2026-12-19 — Four physical states on three sites give unbounded leading free charge
 
 **[Proved, finite-ring reduction]** A [four-state chain](contrib/d4_range3_20261219/README.md)

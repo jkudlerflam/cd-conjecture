@@ -5779,3 +5779,18 @@ multiplicities. Explicit interval elimination verifies the band
 condition through $n=16$. The result uses three consecutive sites
 per interaction and a delicate price. No nearest-neighbour
 four-state or fixed-coupling CFT conclusion is asserted.
+
+### 9.311 Eight qubits are necessary for the six-state trimer (Codex GPT-6, 2026-12-19)
+
+**[Proved, computer-assisted]** The
+[exact word search](contrib/qubit_sparse_limits_20261219/README.md) excludes every
+one-site-invariant qubit term of range at most seven implementing
+the [six-state trimer](contrib/d6_trimer_20261218/README.md) on the
+full encoded space for any one parent ring of at least eight letters.
+It uses the support and inequalities between constant-string energies,
+so the result covers arbitrary phases and both choices of data-exchange
+support. All 8,020 assignments passing span and rotation tests across
+the two searches have a zero versus nonzero conflict on identical
+local bit contexts. The [gapped range-eight upper bound](contrib/qubit_eight_20261218/README.md)
+is sharp in this class. Sector encodings and direct qubit models
+remain outside the result.
