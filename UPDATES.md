@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Quantum communication across the four-state marker
+
+[Proved, fixed-ring first data order.] The [full sixth-order
+operator](contrib/d4_signed_release_20261219/QUANTUM.md) connects
+all bit configurations with one scaled read and all except a
+fixed last bit per tape without reads. Single-bit commutators
+cross each marker at cubic order in rescaled time. No CFT claim.
+
 ## 2026-12-19 — A four-state marker couples arbitrarily long tapes at sixth order
 
 [Temporary dissolution](contrib/d4_signed_release_20261219/PASSAGE.md)

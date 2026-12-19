@@ -163,3 +163,7 @@ At [sixth order](PASSAGE.md) a four-run can dissolve.
 The resulting interaction is diagonal across a marker,
 with strictly nonzero mixed differences between every bit
 on the left and the first $n-2$ on the right for $n\ge3$.
+The [complete sixth-order operator](QUANTUM.md) also has
+one-tape quantum dynamics. A single scaled right read gives
+connectivity on all bits. Without reads the last bit per tape
+is conserved. In either case commutators spread across a marker.

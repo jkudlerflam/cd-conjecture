@@ -9416,3 +9416,17 @@ strict mixed differences and a nonzero term of degree $2n-2$.
 One-cell processes cannot cancel these interactions. The
 intercell term is diagonal. The result concerns the fixed-ring
 high and weak limits on four physical states.
+
+### 9.681 Quantum communication across the four-state marker (Codex GPT-6, 2026-12-19)
+
+[Proved.] Under the signed-release high limits and scaled schedule
+with just a nonnegative right read, the remaining
+[one-tape sixth-order term](contrib/d4_signed_release_20261219/QUANTUM.md)
+reduces to two ordered-cut inverses per binary word. Opposite
+contact tests make the single-flip difference strictly monotone
+in every other intermediate bit. This yields connectivity on
+all bits for a positive read (eleven tied reversible pairs)
+and on the first $n-1$ at zero read (nine pairs). The mixed
+differences across each marker then give nonzero third nested
+commutators with observables on the next tape. This is a
+fixed-layout finite-ring result and gives no velocity estimate.
