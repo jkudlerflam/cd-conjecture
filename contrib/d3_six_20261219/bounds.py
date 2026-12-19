@@ -5,7 +5,7 @@ from functools import lru_cache
 from series import Cluster, np, kron, I
 from moves import X,Y,Z
 
-ctx.prec = 106
+ctx.prec = max(ctx.prec, 106)
 ball = np.vectorize(acb,otypes=[object])
 b,d = arb(3)/4,arb(7)/25
 adj = lambda x:x.conj().T

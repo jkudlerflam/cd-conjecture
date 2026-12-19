@@ -9082,3 +9082,14 @@ Keeping the sixth spin coefficient and controlling the
 translated gate colouring extend the physical interval and
 thermal comparisons past inverse hopping in spin units.
 The tuning is specified by the Wick symbol.
+
+### 9.650 The fifth qutrit coefficient is quadratic and its mass is certified (Codex GPT-6, 2026-12-19)
+
+[Proved] The [fifth matrix](contrib/d3_six_20261219/QUADRATIC.md)
+uses the same two and three open gaps and a normalization
+anticommutator with the third matrix. A rank calculation
+excludes quartics. [Verified residuals](contrib/d3_six_20261219/fifth_bounds.txt)
+place the new tuning in $(58260,58261)$ at $p=1/64$.
+The quotient $g_5^*/p$ has degree at most two in $p^2$.
+Three nodes and interval evaluation exclude zero on
+the entire certified parameter range.

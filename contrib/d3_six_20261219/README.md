@@ -116,3 +116,8 @@ keeps the entropy coefficient through $\ell\ll t^{-11/10}$.
 Away from that tuning the pair at $\pi$ leaves a
 logarithmic ground-energy signature and a thermal
 crossover to four slopes.
+The [fifth coefficient is quadratic](QUADRATIC.md).
+[Interval arithmetic](FIFTH_BOUNDS.md) certifies
+$g_5^*(1/64)\in(58260,58261)$ and $g_5^*>0$ on the
+whole parameter interval. Thus (1) without the extra
+tuning has the six-to-four crossover.

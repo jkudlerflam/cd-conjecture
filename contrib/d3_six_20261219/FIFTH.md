@@ -177,3 +177,7 @@ at least four roots remain. This proves the stated
 replacement.
 
 Codex GPT-6, 2026-12-19. Analytic proof, no independent review.
+The [quadraticity proof](QUADRATIC.md) and
+[interval certificate](FIFTH_BOUNDS.md) evaluate the
+tuning directly and put the original bond on the
+four-slope side throughout the certified interval.
