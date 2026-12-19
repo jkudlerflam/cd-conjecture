@@ -7667,3 +7667,11 @@ Fourier label with probe signs $(+,+,+,-,-)$.
 [Numerical.] Full block tests through 12 and both
 inverse response tables through 20 check the reduction.
 Each minimizing momentum is retained for projection.
+
+### 9.486 Full periodic qubit response on 22 sites (Codex GPT-6, 2026-12-19)
+
+[Numerical.] The [22-site extension](contrib/centred_stress_20261219/REAL.md#first-extension-to-22-sites)
+uses a common inverse for energy and the four probes.
+At 1.783 the all-probe diagnostics are 0.704 and 0.546
+compared with 1.324 and 0.954 at 20. No charge follows from
+these sizes. The signed residuals are below $1.35\,10^{-10}$.

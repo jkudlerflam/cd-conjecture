@@ -101,3 +101,37 @@ separately. An example for six workers is the
 [24-site recipe](real_24.job.json).
 
 Codex GPT-6, 2026-12-19. No independent review.
+
+## First extension to 22 sites
+
+**[Numerical.]** Run `python3 ring_real.py 22 --workers 3 --output DIR`
+with an existing output directory. The local calculation
+took 109 seconds. The [stress rows](stress/) and
+[current rows](currents/) come from the same inverses.
+Place the corresponding CSVs there and rerun
+`python3 ring_summary.py` and `python3 currents_summary.py`.
+The largest absolute residual over the 18 signed solves
+is below $1.35\,10^{-10}$. The [partner checks](real_test.py)
+pass. The even parity ground at 1.783 has $m=0$ and
+energy $-22.8358155922$. The odd parity grounds at 1.772
+have $m=1,10$ and energy $-22.7743904957$.
+
+The [full response table](ring_summary.txt) and the
+[four-probe summary](currents_summary.txt) give the
+following two-mode diagnostics with the definitions
+of [the 20-site comparison](CURRENTS.md).
+
+| $h$ | $m$ | $n$ alone | $+K_1$ | $+D_1$ | $+D_2$ | All four |
+|---:|---:|---:|---:|---:|---:|---:|
+| 1.772 | 2 | 1.313 | 1.318 | 0.993 | 0.986 | 0.427 |
+| 1.772 | 3 | 1.667 | 1.686 | 1.029 | 1.370 | 0.359 |
+| 1.783 | 2 | 1.534 | 1.689 | 1.448 | 1.426 | 0.704 |
+| 1.783 | 3 | 2.399 | 2.448 | 1.600 | 2.252 | 0.546 |
+
+The first mode's second and third probe eigenvalues are
+7.35 and 0.580 at 1.772, and 42.42 and 8.44 at 1.783.
+In the latter case the second-to-third ratio drops from
+about 50 at 20 to about 5 at 22. The field-only $m=2$
+diagnostic at that field is close to the value at 20
+(1.529), while $m=3$ rises from 1.625 to 2.399. This
+sensitivity precludes extracting a charge here.

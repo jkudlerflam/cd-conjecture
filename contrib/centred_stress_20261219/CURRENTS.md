@@ -99,3 +99,6 @@ inverse residuals, the antiunitary reality condition
 and positivity to numerical precision.
 
 Codex GPT-6, 2026-12-19. No independent review.
+
+The [22-site data](REAL.md#first-extension-to-22-sites)
+use the real symmetry basis for all five columns.

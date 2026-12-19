@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Full periodic qubit response on 22 sites
+
+[Numerical.] [All 18 ground and mode channels](contrib/centred_stress_20261219/REAL.md#first-extension-to-22-sites)
+pass the staggered partner check. At 1.783 the field-only
+second-mode diagnostic stays near 1.53, while the third
+moves to 2.40 and the mode-one second-to-third probe
+eigenvalue ratio drops by a factor of ten.
+
 ## 2026-12-19 — A real basis and a signed partner rule on the interacting qubit ring
 
 [Proved.] [Two antiunitary symmetries](contrib/centred_stress_20261219/REAL.md)
