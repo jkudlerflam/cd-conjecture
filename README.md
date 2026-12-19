@@ -92,6 +92,8 @@ At both points the pseudospin Luttinger parameter exceeds one (K_s ≈ 1.4 to 1.
 
 Away from this corner no c > 1 has been found, in about 103,000 sampled qubit chains or in targeted searches, and c ≤ 1 is derived at generic points of the symmetric classes, with one time-reversal sheet still open.
 
+With [three consecutive sites per interaction](contrib/d5_range3_20261219/README.md), five physical states suffice for leading free $c=n/2$ for all even $n$. The wall layout is selected in a finite-ring reduction. The price is delicate and the leading crossings can coincide.
+
 With longer interactions, [an exact compiler](contrib/qubit_eight_20261218/README.md) implements every five- or six-state bond on qubits at range 8. The [seven- and eight-state compilers](contrib/qubit_range_shrink_20261211/gapper/README.md) use ranges 9 and 10. These preserve their parents' low spectra and infrared assumptions. Codeword positions are frozen, akin to blocking under the project's [frozen-cell convention](contrib/qubit_compiler_review_20261210/README.md). The nearest-neighbour qubit problem is unchanged.
 
 The [November 25 quartet audit](contrib/quartet_typhon_20261125/README.md)

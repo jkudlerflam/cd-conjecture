@@ -1,0 +1,16 @@
+directed off-diagonal triples {'beta': 20, 'walk': 32, 'mix': 20, 'relay': 8}
+L=4 low=388 neutral=20
+L=5 low=1684 neutral=42
+L=6 low=7468 neutral=88
+L=7 low=33072 neutral=184
+neutral two-wall columns 321 virtual columns 20488
+2 approximate nu and supporting slope 0.2271906272352404 0.00021812276970747946
+4 approximate nu and supporting slope 0.2285060289154765 6.492575543859402e-08
+2 nu~0.227190627235242 slope~0.000218123 slack~0.000211066
+4 nu~0.228506028915474 slope~6.49258e-08 slack~6.24178e-08
+6 nu~0.228506550611109 slope~2.7153e-11 slack~2.5963e-11
+8 nu~0.228506550883685 slope~1.42395e-14 slack~1.35688e-14
+12 nu~0.228506550883857 slope~5.47287e-21 slack~5.19672e-21
+16 nu~0.228506550883857 slope~2.59967e-27 slack~2.46419e-27
+20 nu~0.228506550883857 slope~1.37617e-33 slack~1.30307e-33
+exact nu 923439141069/4064600517665

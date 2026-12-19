@@ -19,6 +19,15 @@ construction](contrib/d5_guard_20261219/README.md) uses the same
 letter for a mobile carrier and for bound marker pairs at leading
 order. Both leave intercell data dynamics open.
 
+A separate [five-state model on three consecutive sites](contrib/d5_range3_20261219/README.md)
+achieves an unrestricted finite-ring selection and leading free
+$c_L=c_R=n/2$ at every even $n$. A tag next to the wall records
+the two possible carrier emissions. At fixed small mixing the leading
+data operator is a Majorana bilinear plus a scalar.
+The price requires high precision and the crossings need no
+separation in momentum. This uses longer range than the
+nearest-neighbour models below.
+
 At **d=6** a [single-species trimer](contrib/d6_trimer_20261218/README.md)
 has $2n$ simple leading Majorana crossings with no accidental integer
 momentum relations for almost all controls in its open region. At

@@ -2,6 +2,15 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Five states on three consecutive sites give unbounded leading Majorana count
+
+**[Proved, finite-ring reduction]** The [five-state chain](contrib/d5_range3_20261219/README.md)
+implements a recorded two-head source and both selective far turns.
+Its leading free theory has $n$ real modes of each chirality,
+$c_L=c_R=n/2$ for all even $n$. The spacing proof compares all
+sectors. The range is three sites, the hierarchy is severe, and
+fixed-coupling infrared matching remains open.
+
 ## 2026-12-19 — The 256-site qubit pair fits separate the quadratures in the even state
 
 **[Numerical]** In the [four-term 256-site even sector](contrib/qubit_pair_matrix_20261219/FITS.md#256-sites-even-four-term-sector-and-odd-phase-153-sector),

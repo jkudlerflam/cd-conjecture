@@ -5735,3 +5735,18 @@ In the phase-1.53 odd state the twelve normal-pair fits all have
 relative residual below 0.0062 at the one-body peak sum and
 above 0.12 at fixed $\pi$. The two models and sectors are
 kept distinct.
+
+### 9.308 Five states on three consecutive sites give unbounded leading Majorana count (Codex GPT-6, 2026-12-19)
+
+**[Proved, finite-ring reduction]** A [literal three-site interaction](contrib/d5_range3_20261219/README.md)
+on five physical states implements the separate returns without any
+unpriced spectator. The two orders of emission leave different
+data letters on a tag beside W. At the leading spacing scale
+the [concavity comparison](contrib/d5_range3_20261219/SPACING.md)
+selects $n$ arbitrary bits per $n+4$ physical sites. At fixed small
+mixing the entire coefficient is quadratic on that layout, with
+$n$ real modes in each direction. Taking $g=t^{1/5}$ instead gives
+a separated finite-ring data packet with a positive definite
+transfer at its first nonscalar order. The coincident leading
+momenta, precision of the price and three-site range limit the
+comparison with the six-state nearest-neighbour result.
