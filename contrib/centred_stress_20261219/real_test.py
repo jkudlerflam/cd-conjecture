@@ -39,9 +39,9 @@ def check_partners(currents,L):
                                        rtol=1.e-7,atol=1.e-7)
 
 
-def test_data(path,L):
+def test_data(path,L,tables=("stress","currents")):
     for h in (1772,1783):
-        for name in ["stress","currents"]:
+        for name in tables:
             file = f"{name}_{L}_{h}.csv"
             def read(base):
                 with (base/file).open() as f:
@@ -59,7 +59,10 @@ def test_data(path,L):
                 ref = np.array([float(r[a]) for a in columns])
                 now = np.array([float(new[key][a]) for a in columns])
                 np.testing.assert_allclose(now,ref,rtol=1.e-7,atol=1.e-7)
-    print("length",L,"both fields, partner signs, all Gram entries, channel counts and energies agree")
+    if len(tables)==2:
+        print("length",L,"both fields, partner signs, all Gram entries, channel counts and energies agree")
+    else:
+        print("length",L,tables[0],"both fields, all available entries, labels and energies agree")
 
 
 if __name__=="__main__":

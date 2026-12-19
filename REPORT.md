@@ -7841,3 +7841,15 @@ model. This gives leading free $c_L=c_R=1$ after unrestricted
 fixed-ring selection. Even at longer even lengths the zero-energy
 interior elimination leaves a quadratic determinant in $\cos k$.
 The mechanism has bounded crossing count at this order.
+
+### 9.501 Qubit stress and current inverses through 24 sites (Codex GPT-6, 2026-12-19)
+
+**[Numerical.]** The [real periodic solver](contrib/centred_stress_20261219/REAL.md)
+reaches 24 sites with inverse residuals below $2.94\,10^{-10}$.
+The independent complex stress computation agrees through 22.
+At 1.783 the four-probe diagnostics jump from 0.704 and 0.546
+to 1.459 and 1.676 at modes two and three. The [three-moment
+comparison](contrib/qubit_energy_vertex_20261219/STRIP_RING.md#ring-length-24)
+at mode two admits an exact negative-sign fit for either strip parity,
+requiring four columns on these finite inputs. The positive sign
+disagrees for any count. No continuum inference follows.

@@ -163,3 +163,35 @@ ratio is $w=0.99360$, passing all real directional
 tests. The matrix lower bound still requires about
 3.55% correction. This example distinguishes the
 constraints even at the level of finite measurements.
+
+## Ring length 24
+
+**[Numerical.]** With the [same real solver at 24](../centred_stress_20261219/REAL.md#extension-to-24-sites)
+at 1.783 and the all-placement 256-site fits, the updated
+[even](strip_even.txt) and [odd](strip_odd.txt) outputs give
+
+| Strip parity | Mode | Positive probes | Negative probes |
+|---|---:|---:|---:|
+| even | 1 | .2329–.2330 | .0314–.0327 |
+| even | 2 | .3465–.3484 | 0 |
+| even | 3 | .4486 | .1961–.2041 |
+| odd | 1 | .2247–.2248 | .0184–.0200 |
+| odd | 2 | .3390–.3412 | 0 |
+| odd | 3 | .4416 | .1850–.1922 |
+
+For the negative block at mode two both triples now
+admit an **exact finite-data fit**. In the notation of
+[the minimum table](COMPLETION.md#exact-minimum-for-two-probes)
+both eigenvalues of $K$ exceed 0.8 and those of $M$ exceed
+5. The minimum is therefore four oscillator pairs in the
+three-moment equations for each of these numerical triples.
+Run `python3 ring_minimum.py` with NumPy and SciPy in under
+one second for the [eigenvalue and reconstruction checks](ring_minimum.py).
+[Output](ring_minimum.txt). Speeds of the constructions
+are examples only.
+
+At the same mode the positive block requires over 33%
+correction even with arbitrarily many pairs. The change
+from 22 to 24 in the negative block, dependence on mode
+and inconsistency between signs prevent interpreting
+the finite minimum count as a count in the continuum.

@@ -2,6 +2,15 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Qubit stress and current inverses through 24 sites
+
+**[Numerical.]** The [24-site data](contrib/centred_stress_20261219/REAL.md#extension-to-24-sites)
+pass partner checks at both fields. At 1.783, mode two, the
+[negative probe block](contrib/qubit_energy_vertex_20261219/STRIP_RING.md#ring-length-24)
+can fit both 256-site strip triples separately with four oscillator
+pairs each. The positive block needs over 33% correction. These
+strong size and mode effects leave the infrared count unresolved.
+
 ## 2026-12-19 — Moving qutrit walls couple logical qubits across cells
 
 **[Computer-assisted proof.]** A [period-five qutrit member](contrib/d3_flat_wall_20261219/MOVING.md)

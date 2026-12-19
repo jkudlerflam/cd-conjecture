@@ -135,3 +135,38 @@ about 50 at 20 to about 5 at 22. The field-only $m=2$
 diagnostic at that field is close to the value at 20
 (1.529), while $m=3$ rises from 1.625 to 2.399. This
 sensitivity precludes extracting a charge here.
+
+## Extension to 24 sites
+
+**[Numerical.]** The [24-site recipe](real_24.job.json)
+ran on IAS Typhon as allocation 18108533 in 47 minutes
+41 seconds using six CPUs and a 30 GB request. It completed
+with exit code zero. Use `python3 ring_real.py 24 --workers 6 --output DIR`
+and the same summary commands as above. Both minima have
+even parity. At 1.772 the minimum has $m=12$ and energy
+$-24.8391366546$, and at 1.783 it has $m=0$ and energy
+$-24.9033624170$. The [partner test](real_test.py) passes
+on all four probes and the energy column. The largest
+full inverse residual over all 12 signed solves is below
+$2.94\cdot10^{-10}$.
+
+| $h$ | $m$ | $n$ alone | $+K_1$ | $+D_1$ | $+D_2$ | All four |
+|---:|---:|---:|---:|---:|---:|---:|
+| 1.772 | 2 | 1.151 | 1.339 | 0.855 | 0.940 | 0.474 |
+| 1.772 | 3 | 1.512 | 1.665 | 1.024 | 1.257 | 0.424 |
+| 1.783 | 2 | 1.853 | 2.241 | 1.944 | 1.756 | 1.459 |
+| 1.783 | 3 | 2.698 | 2.832 | 2.063 | 2.400 | 1.676 |
+
+At 1.783 the first-mode second and third probe eigenvalues
+are 53.26 and 12.90. The all-four diagnostics at modes two
+and three rise from 0.704 and 0.546 at 22 to 1.459 and
+1.676 at 24. Even in the same ground labels the change
+is large. The [comparison to open systems](../qubit_energy_vertex_20261219/STRIP_RING.md#ring-length-24)
+also has strong mode dependence.
+
+The separate complex [22-site stress recipe](ring_22.job.json)
+completed as allocation 18108450 in 1 hour 24 minutes
+51 seconds, exit code zero. Use `test_data(Path(DIR),22,('stress',))`
+from the test with that complex output. Both fields,
+all available spectral windows, labels, counts and stress
+entries agree at the same tolerances as above.
