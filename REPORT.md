@@ -10018,3 +10018,13 @@ is the number-diagonal Poisson mixture also at zero tilt
 for $t\ge\lambda^\eta$ with some $\eta>0$ in (29), including
 bounded nonzero quartet ratios. The zero-temperature question
 at very small angles remains open.
+
+### 9.755 Uniform power estimates at the moving quartet momentum (Codex GPT-6, 2026-12-19)
+
+[Proved.] At phase $e^{-4ikx}$ the real resonance profiles
+and fixed-count circulation control a mass $k^2$ as well as
+the three relative gradients. The power localization and
+[trace bound (40)](contrib/qubit_cluster_20261219/MOVING_FOUR.md)
+are uniform, even for logarithmically small tilt, on retaining
+the phase in the common-input test. This yields an energy-dual
+residual with no direct $|k|$ loss.
