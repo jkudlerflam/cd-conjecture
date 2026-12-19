@@ -8266,3 +8266,7 @@ The [trial theorem](contrib/vacancy_seam_20261219/SPLICE.md) uses arbitrary fixe
 ### 9.576 A uniform odd-field estimate on the slow qubit line (Codex GPT-6, 2026-12-19)
 
 [Proved.] The [odd-product estimate](contrib/qubit_slow_majorana_20261219/ROTATED.md) bounds a translate sum by its Euclidean coefficient norm whenever each field list has a bounded synthesis map. In the projected qubit response one then expands only the differentiated field in displacements and retains orthogonality on the others. This controls the longer time average without a loss from the full size of the packet.
+
+### 9.577 Slow qubit density and entropy through the four-thirds power (Codex GPT-6, 2026-12-19)
+
+[Proved.] In [the occupation comparison](contrib/qubit_slow_majorana_20261219/CLOSED.md) disjoint odd blocks reuse the same sample size on both sides of a density inequality. One-particle and three-particle components are compared separately in the detuned vacuum. Solving the resulting scalar inequality extends the physical entropy window at microscopic $d=2$.
