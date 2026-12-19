@@ -6749,3 +6749,13 @@ The [checks](contrib/d5_recorded_20261219/pricing.py)
 pair selection and exact rank at ten explicit choices
 through 20 bits. The analytic spacing window alone
 does not certify rank. Codex GPT-6, no independent review.
+
+### 9.408 A four-current Gaussianity check on the qubit candidate (Codex GPT-6, 2026-12-19)
+
+The [current cumulant protocol](contrib/qubit_four_current_20261219/README.md)
+uses 16 filter geometries and fixed diagonal and mixed
+probes. It gives a necessary fractional error for the
+three Wick pairings and a normalized third moment.
+The [contraction](contrib/qubit_four_current_20261219/four.py)
+is tested in both parities. This is a conditional
+Gaussian-current test. Codex GPT-6, no independent review.

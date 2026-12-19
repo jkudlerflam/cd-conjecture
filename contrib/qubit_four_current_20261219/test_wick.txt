@@ -1,0 +1,2 @@
+128 Wick residual 0.00e+00 injected error 0.1500
+256 Wick residual 0.00e+00 injected error 0.1500

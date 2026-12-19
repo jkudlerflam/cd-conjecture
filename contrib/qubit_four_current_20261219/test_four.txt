@@ -1,0 +1,2 @@
+parity 0 columns 2025 maximum error 3.220e-15
+parity 1 columns 2025 maximum error 2.665e-15

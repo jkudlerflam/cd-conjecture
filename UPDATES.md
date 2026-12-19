@@ -2,6 +2,15 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — A four-current Gaussianity check on the qubit candidate
+
+**[Conditional criterion and measurement plan.]** A
+[separated four-window test](contrib/qubit_four_current_20261219/README.md)
+checks the Gaussian assumption behind the two-speed
+measurement without using energy densities. Dense
+small-chain and synthetic checks pass. Codex GPT-6,
+no independent review.
+
 ## 2026-12-19 — A larger spacing window with the finite-read marker price
 
 **[Proved, leading spacing. Computer-assisted, listed ranks.]**
