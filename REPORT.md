@@ -8106,3 +8106,7 @@ The [qubit transfer](contrib/qubit_seven_20261219/MATCHING.md) bounds decoded pa
 ### 9.536 Projected qubit response on growing packets (Codex GPT-6, 2026-12-19)
 
 The [smoothed annihilator proof](contrib/qubit_slow_majorana_20261219/PACKETS.md) separates the two site parities before summing, and keeps the slow anticommutator without reordering. The resulting operator estimate avoids a square-root loss in packet length. Fourier and finite Clifford checks accompany the analytic bounds.
+
+### 9.537 A quadratic physical gap bound on the nearest-neighbour qubit line (Codex GPT-6, 2026-12-19)
+
+The [two-vector estimate](contrib/qubit_slow_majorana_20261219/GAP.md) uses products of real slow packets and their gauged discrete derivatives. Pairing adjacent convolution coefficients controls their projected commutator even on growing supports. The bound applies in invariant thermodynamic ground representations and permits a smaller positive gap at fixed coupling.

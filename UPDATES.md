@@ -2,6 +2,10 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — A quadratic physical gap bound on the nearest-neighbour qubit line
+
+[Proved.] For $XY+((2/\pi)g+h)YX+gZZ$ the [positive spin gap](contrib/qubit_slow_majorana_20261219/GAP.md) is at most $C(g^2+|h|)$, uniformly at small $|g|$. At cancellation this removes the logarithm from the previous scale. The argument excludes exact zero modes from the test.
+
 ## 2026-12-19 — Projected qubit response on growing packets
 
 [Proved.] A [uniform packet bound](contrib/qubit_slow_majorana_20261219/PACKETS.md) keeps the projected fast-bond error at $O(|g|)$ for slow packets of length polynomial in $\log(1/|g|)$. The staggered kernel has first-difference sum $O(1/\log(1/|g|))$.

@@ -242,7 +242,10 @@ times in invariant thermodynamic ground states.
 In particular the [positive spin gap](SPECTRUM.md)
 is $o(g^2\log(1/|g|))$ at cancellation. A single
 physical $YX$ bond witnesses arbitrarily low
-positive scaled energies there.
+positive scaled energies there. The [packet estimate](PACKETS.md)
+and a [two-vector spectral test](GAP.md) sharpen this to
+$O(g^2+|h|)$ for the physical positive gap, in particular
+$O(g^2)$ at cancellation.
 
 On the [thermal scale](GIBBS.md) the fixed
 physical marginal converges to the active vacuum
