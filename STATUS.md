@@ -16,7 +16,12 @@ At **d=2** on the [zero-field slow-Majorana line](contrib/qubit_slow_majorana_20
 $XY+(2g/\pi)YX+gZZ$, the thermodynamic ground energy density is
 $-2/\pi-(4/\pi^3)g^2\log(1/|g|)+O(g^2)$. Staggered $YX$ block
 averages have asymptotically maximal mean square over growing
-distances as $g\to0$. Order at fixed coupling and the infrared
+distances as $g\to0$. [Detuning the exchange](contrib/qubit_slow_majorana_20261219/DETUNING.md)
+by $\tau g^2\log(1/|g|)$ gives an explicit [thermal scaling
+function](contrib/qubit_slow_majorana_20261219/THERMAL.md).
+The [physical interval entropy](contrib/qubit_slow_majorana_20261219/INTERVAL.md)
+has logarithmic coefficient $1/3$ for $\tau=0$ and $1/6$ for
+fixed $\tau\ne0$ in moving windows. Order at fixed coupling and the infrared
 charge in this regime remain open.
 
 At **d=3** a [nearest-neighbour static wall](contrib/d3_flat_wall_20261219/README.md)

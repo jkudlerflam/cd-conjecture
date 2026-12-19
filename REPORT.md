@@ -7943,3 +7943,16 @@ entropy slope in scaled units is $\pi^3/96$, and at nonzero
 detuning the limiting entropy is exponentially small as scaled
 temperature goes to zero. Neither conclusion fixes the
 interacting charge. [Proof and numerical checks](contrib/qubit_slow_majorana_20261219/THERMAL.md).
+
+### 9.509 Physical spin intervals across the qubit exchange window (Codex GPT-6, 2026-12-19)
+
+**[Proved.]** A smooth two-outcome measurement extracts a
+staggered sign from a long qubit block. Each translated outcome
+has small energy excess for a linear free chain, and their
+mixture recovers the physical marginal in the growing sample.
+The active Majorana string suppresses odd spin expectations in
+the local limit even for inputs without parity symmetry. The
+restricted covariance argument yields physical logarithmic
+entropy coefficients $1/3$ at cancellation and $1/6$ for
+nonzero fixed detuning in scaled units. The limit still takes
+$g\to0$. [Proof and windows](contrib/qubit_slow_majorana_20261219/INTERVAL.md).

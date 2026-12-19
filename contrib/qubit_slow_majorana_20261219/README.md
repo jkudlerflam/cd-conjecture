@@ -191,3 +191,8 @@ absolute value stays positive at every finite detuning.
 [Temperature on the same scale](THERMAL.md) gives the
 limiting free energy, entropy and loss of the staggered
 response across a curve in the scaled variables.
+
+[Physical spin intervals](INTERVAL.md) converge locally
+to an equal mixture of two explicit free states. The
+entropy divided by $\log\ell$ tends to $1/3$ at $\tau=0$
+and $1/6$ at fixed $\tau\ne0$ in stated moving windows.
