@@ -1,0 +1,3 @@
+54 exact intervals checked, converted back to oscillator coordinates
+maximum absolute input difference 5e-13
+synthetic realization, inconsistency and basis changes checked

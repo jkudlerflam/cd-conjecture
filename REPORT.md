@@ -8074,3 +8074,7 @@ The [full thermal second coefficient](contrib/qubit_slow_majorana_20261219/FREE.
 ### 9.528 Both qubit time scales through the thermal crossover (Codex GPT-6, 2026-12-19)
 
 The [thermal multitime proof](contrib/qubit_slow_majorana_20261219/THERMAL_TIME.md) uses the saturated free-energy bound for the active vacuum and an exponential negative-frequency bound for the slow projected commutator. It includes the zero-mass case. Translation-averaged open Gibbs limits satisfy the stated hypotheses. No inference is made at unbounded scaled times.
+
+### 9.529 An exact five-moment test on the four qubit probes (Codex GPT-6, 2026-12-19)
+
+[Two Hankel matrices](contrib/qubit_joint_moments_20261219/README.md) encode the direct strip blocks and the periodic powers two through four with the inverse first power missing. Equal kernels are necessary for exact realization and unnecessary for the infimum over correction budgets. Primal and dual integer witnesses bound the joint fit and both separate fits. The bounds measure mismatch between finite data and oscillator identities, without a bound on physical corrections.

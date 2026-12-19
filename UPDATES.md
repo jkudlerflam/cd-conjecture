@@ -2,6 +2,10 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — An exact five-moment test on the four qubit probes
+
+[Proved matrix criterion, numerical physical inputs.] The [joint strip and ring test](contrib/qubit_joint_moments_20261219/README.md) permits any positive speeds and any number of current pairs. For the 22-site first mode at 1.783 and the even 256-site strip, the correction is 35.646–35.648% on the rounded matrices. Exact integer certificates cover all 54 fits.
+
 ## 2026-12-19 — Both qubit time scales through the thermal crossover
 
 [Proved.] In [thermal equilibrium](contrib/qubit_slow_majorana_20261219/THERMAL_TIME.md) the active packets have a vacuum scaling branch and the slow observables have the alternating free Gibbs dynamics. At cancellation on and above the curve, the slow generator vanishes on this scale.
