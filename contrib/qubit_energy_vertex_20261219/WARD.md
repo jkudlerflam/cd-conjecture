@@ -190,3 +190,9 @@ passed the entropy check. The [36 GB recipe](wardeven256big.job.json)
 uses the same source, state and measurements with more memory.
 The retry is `cd-vertex-wardeven256big-20261219a`, job 18107635.
 The failed job supplies no fit.
+
+The odd 18 GB run (18107602) completed the first filtered
+sweep and exhausted memory on the second after 31m39s
+with exit 0:125. The [36 GB retry](wardodd256big.job.json)
+preserves the inputs and measurements as well. Its run is
+`cd-vertex-wardodd256big-20261219a`, job 18107656.
