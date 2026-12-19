@@ -7125,3 +7125,13 @@ constraint incorporating the boundary means requires
 at least 2.67% even and 2.14% odd changes over all
 256 placements. The latter point test can be affected
 by smearing.
+
+### 9.440 A simultaneous matching test for the two qubit pair separations (Codex GPT-6, 2026-12-19)
+
+[Proved, criterion.] For [common pair-field amplitudes](contrib/qubit_pair_vertex_20261219/SPANS.md)
+grouping by geometry and quadratures leaves two unknown
+log amplitude ratios. Eliminating the individual row
+scales gives half-plane constraints, with a dual optimum
+supported on at most three directions. Sign conflicts
+are detected before optimization. This checks common
+operators independently of Gaussian vertex factorization.

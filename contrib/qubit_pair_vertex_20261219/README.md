@@ -311,3 +311,8 @@ A [separate rotation analysis](ROTATIONS.md) fits the
 even tensors before Gaussian factorization and tests
 the nonzero one-point functions under the common-phase
 Gaussian assumption.
+
+The [common-amplitude test](SPANS.md) determines
+the least relative correction to make those two
+physical spans proportional in each quadrature,
+allowing an arbitrary separated moment on every row.
