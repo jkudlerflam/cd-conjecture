@@ -2,6 +2,13 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — A reverse swap through either wall sector forces a data interaction
+
+[Proved.] The [four-state obstruction](contrib/d4_crossings_20261219/OPPOSITE.md#allowing-every-central-spin-state)
+extends to all central wall states, including arbitrary
+coherent combinations. The exterior coefficient is bounded
+below by $M^\dagger M/105$ at the standard point.
+
 ## 2026-12-19 — Two-sided spacing on four states with the moving competitor included
 
 [Proved, fixed-ring successive limits.] [Equal contacts](contrib/d4_long_marker_20261219/BOTH.md)

@@ -1,0 +1,2 @@
+positive-cost and allowed coefficients 1/105 11/84
+180 full four-state partial traces within 2e-12

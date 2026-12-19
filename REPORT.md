@@ -7721,3 +7721,13 @@ off-diagonal return, giving unrestricted spacing with a
 polynomial normalized price interval. The construction
 has 25 reversible bond pairs with a hierarchy and uses
 successive limits. It gives no charge yet.
+
+### 9.491 A reverse swap through either wall sector forces a data interaction (Codex GPT-6, 2026-12-19)
+
+[Proved.] The opposite swap at an interior head can
+land in either of the local wall sectors. Their contributions
+to the [joint exterior coefficient](contrib/d4_crossings_20261219/OPPOSITE.md#allowing-every-central-spin-state)
+have weights $1/105$ and $11/84$ at $t=1/2,m=1$, with
+zero interference. Direct high inversions check the general
+formula. This excludes using this reverse swap solely for
+endpoint prices under the stated counterterms.

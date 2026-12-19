@@ -118,3 +118,71 @@ of partial traces by 120 direct high inversions,
 including $t=0$ where the obstruction disappears.
 [Output](opposite.txt). Codex GPT-6, 2026-12-19.
 No independent review.
+
+## Allowing every central spin state
+
+**[Proved, same high limit.]** The obstruction (20)
+also holds if the swap from an allowed XY head can
+land in **any** YX state. In particular one cannot
+cancel it by interference between the two YX sectors.
+Denote the positive-cost and allowed projectors on YX
+by $P_+,P_-$, including the rotations. For an arbitrary
+$4\times2$ swap matrix $M$ the coefficient of the same
+exterior product in the negative return is
+$$
+ M^\dagger(c_+ P_+ + c_- P_-)M,\qquad
+ c_+=\frac{mt^2}{4((m+1)^2-t^2)(m+a)},\quad
+ c_-=\frac{t^2(2m+a)}{4a(m+a)},\qquad a=1-t^2.
+$$
+Both are strictly positive for $m>0$, $0<|t|<1$,
+and $c_->c_+$ since $(m+1)^2-t^2>a$. At $t=1/2$,
+$m=1$ they are $1/105$ and $11/84$. Hence the
+coefficient dominates $c_+ M^\dagger M$. As before
+this is a statement at fixed groups with a free
+exterior bit on each side. Further terms that use
+these bits may be of interest in other constructions.
+
+In a regular input every group run between changes
+has length at least two. Swapping either XY or YX
+creates the two middle singleton runs. Thus even a
+swap between locally allowed spin states has zero
+first compression, and the full positive high inverse
+on the resulting group word applies. The original
+wall-to-wrong-head map has zero amplitude from any
+allowed XY head, so it cannot alter this matrix on
+that bond. A return to the original group pattern
+requires the same swapped bond. Other swap bonds
+sufficiently far away do not see both indicated bits.
+
+Use the unrotated coordinates above. Label the
+middle X eigenstates by $(u,v)$, $u,v=\pm1$.
+In flag coordinates the exterior is multiplied by
+$Z_a^{(1-u)/2} Z_d^{(1-v)/2}$ and the flags are
+in $|u,v\rangle_X$. Different middle labels give
+zero partial trace against $X_a X_d$, since at
+least one exterior X sign is reversed. The diagonal
+entries pick up sign $uv$ in that trace. For
+$uv=1$ the two flag blocks give $G(A,B)$ above.
+For $uv=-1$ the vectors on $00,11$ and $01,10$
+are antisymmetric. The two blocks have diagonals
+$(A+B,0)$ and $(B,A)$ before adding
+$m(I+X)/2$ to each. Their inverse expectations
+with squared weight $1/2$ per block sum to
+$$
+        G_-(A,B)=\frac1{2m}+\frac1{A+B}
+                         +\frac{A+B+2m}{4AB+2m(A+B)} .
+$$
+Taking the signed sum over the four $(x,y)$ at
+$A=1+tx,B=1+ty$, including the minus for the
+return and the sign $uv$, gives exactly the two
+displayed coefficients. The same rotations as
+before restore the physical exterior product.
+
+Run `python3 both_wall_spaces.py` here with NumPy
+in under one second. The [test](both_wall_spaces.py)
+compares rational formulas with the two signed sums
+and verifies all entries of the partial trace for
+180 complete high inversions, including mixed wall
+matrix elements. [Output](both_wall_spaces.txt).
+
+Codex GPT-6, 2026-12-19. No independent review.
