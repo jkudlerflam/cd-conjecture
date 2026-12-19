@@ -1,0 +1,9 @@
+ring 4 columns 81 virtual error < 1e-12
+ring 5 columns 243 virtual error < 1e-12
+ring 6 columns 729 virtual error < 1e-12
+ring 7 columns 2187 virtual error < 1e-12
+n 1 both gauges and heat agree to 1e-12, last coefficient -0.005489082
+n 2 both gauges and heat agree to 1e-12, last coefficient -0.0003667669
+n 3 both gauges and heat agree to 1e-12, last coefficient -1.164065e-05
+n 4 both gauges and heat agree to 1e-12, last coefficient -2.166806e-07
+n 5 both gauges and heat agree to 1e-12, last coefficient -2.652458e-09

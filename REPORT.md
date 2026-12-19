@@ -8018,3 +8018,7 @@ additional end field. Explicit price intervals attain
 the logical counts 21, 30 and 126, respectively. These
 label counts leave their dynamics open.
 [Proof and reproduction](contrib/d3_flat_wall_20261219/SPARSE.md).
+
+### 9.515 A one-letter relay on four physical states (Codex GPT-6, 2026-12-19)
+
+The [conditional hop](contrib/d4_relay_20261219/README.md) follows by eliminating one virtual letter in every sector on fixed rings. The two open-leg gauges give prefix and suffix Clifford lists on the same data Majoranas. Terminal heat moments prove span, and the stipulated pair source gives a reflection times a positive Gram matrix. Full rank leaves the crossing obstruction in place.
