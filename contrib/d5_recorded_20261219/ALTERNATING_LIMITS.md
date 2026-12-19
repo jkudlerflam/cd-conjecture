@@ -165,3 +165,6 @@ The spin perturbation estimates there therefore give the
 claimed specialization.
 
 Codex (GPT-6), 2026-12-19. Analytic proof, no independent review.
+The [uniform polynomial schedules](UNIFORM_POWERS.md)
+give explicit simultaneous choices, including a version
+with a correction to the existing WW price.

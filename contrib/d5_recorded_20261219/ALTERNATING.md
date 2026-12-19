@@ -160,3 +160,6 @@ largest exponent from 92 to 10 for the same bond.
 For finite couplings chosen independently of ring length see
 [the uniform high rotation](ALTERNATING_LOCAL.md). The long
 blocks use local cancellation between adjacent emissions.
+The [uniform polynomial schedules](UNIFORM_POWERS.md) further
+reduce the exponent to $17/2$ or below with quantitative
+thermodynamic error estimates.

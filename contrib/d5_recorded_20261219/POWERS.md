@@ -162,3 +162,6 @@ markers with equal bit gaps two through four and verifies
 the switch component of AAAB. See [output](neutral.txt).
 
 Codex (GPT-6), 2026-12-19. Analytic proof, no independent review.
+The [uniform power proof](UNIFORM_POWERS.md) gives smaller
+exponents and a thermodynamic comparison using more local
+information about the charged blocks.

@@ -1,0 +1,5 @@
+s 0 adjust False U T0 N H 7 5 4 3
+s 1/2 adjust False U T0 N H 17/2 13/2 5 7/2
+s 0 adjust True U T0 N H 6 5 4 3
+s 1/2 adjust True U T0 N H 17/2 13/2 5 7/2
+third-fourth cross lengths [4, 6, 8, 10, 12, 14]

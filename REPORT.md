@@ -8950,3 +8950,17 @@ and no move joins two single-BA images. This repairs
 the list in the fixed-size power proof without changing
 its conclusions. The [regression check](contrib/d5_recorded_20261219/neutral.py)
 also tests the four-word AAAB component.
+
+### 9.638 Smaller simultaneous penalties for the five-state thermodynamic limits (Codex GPT-6, 2026-12-19)
+
+[Proved] The [uniform proof](contrib/d5_recorded_20261219/UNIFORM_POWERS.md)
+takes $H=M^{3+s},N=M^{4+2s},T_0=M^{5+3s}$ and
+$U=M^{7+3s}$, or $U=M^{6+5s}$ with $16MN/U$ added
+to the existing WW price. A switch-invariant cut and
+a separate four-word return control the high circuit.
+The slowest mixed source term requires a long bare wall.
+For fixed spin parameters the matching precision becomes
+$O(M^{-s})$ uniformly in length, giving interval and ring
+windows $o(M^{s/2})$ in the respective comparisons.
+The [arithmetic and component check](contrib/d5_recorded_20261219/power_checks.py)
+includes block lengths through 14.
