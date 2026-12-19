@@ -11,10 +11,13 @@ RADIUS = "1e-15"
 ctx.prec = 192
 
 
-def ball_pair(L, t, average, flux=False):
+def ball_pair(L, t, average, flux=False, arms=False):
     left, right, h, jsite = filtered(L, average)
     a = [(1-t)/2, (1+t)/2]
     v = [1+t, 1-t]
+    if arms:
+        assert not flux
+        h = jsite
     if flux:
         h = jsite
         v = [(1+t)**2, -(1-t)**2]
@@ -45,6 +48,13 @@ def ball_pair(L, t, average, flux=False):
     c, l, r = link(left, right), link(left, h), link(right, h)
     rweight = arb_mat(right[1].T.tolist())
     w = arb_mat(h[1].tolist())
+    if arms:
+        rows = []
+        for i, j in ((0, 0), (1, 1), (0, 1), (1, 0)):
+            rows.append((c[i, j]*rweight).entries()+
+                        (l[i, j]*w.transpose()).entries()+
+                        (r[i, j]*w.transpose()).entries())
+        return np.array(rows, dtype=object).T
     C, H = [], []
     for i, j in ((0, 0), (1, 1), (0, 1), (1, 0)):
         C.append((c[i, j]*rweight).entries())

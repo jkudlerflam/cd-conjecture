@@ -10272,3 +10272,15 @@ derivative tests pass. All positive angles are independent
 with $\pi$ at the explicit inputs. The momentum collision
 exponents apply almost everywhere nearby in these restricted
 families.
+
+### 9.777 Unused qubit current correlations test the fitted speeds (Codex GPT-6, 2026-12-19)
+
+The [shorter-separation test](contrib/qubit_p153_vertex_20261219/ARMS.md)
+uses all eighteen previously unused current matrices between
+the endpoints and the middle of the phase-1.53 open chain.
+Raw errors increase as the probe separation decreases at the
+free two-pair fit without flux. At arbitrary multiplicity,
+with no restrictions on speed magnitudes or ratios, the
+best equal-weight joint covariance error lies in
+[.0262399,.0262555]. These bounds concern finite arrays
+under the reflected-current model.

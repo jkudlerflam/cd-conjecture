@@ -2,6 +2,15 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Unused qubit current correlations test the fitted speeds
+
+**[Numerical and conditional bounds.]** On the 128-site
+[phase-1.53 state](contrib/qubit_p153_vertex_20261219/ARMS.md)
+the fit without flux misses the shorter-separation matrices
+by 8.10% raw, compared with 23.19% when trained with flux.
+Refitting all separation lists requires at least 2.62%
+even with any number of unrestricted speed pairs.
+
 ## 2026-12-19 — Independent angles with the two-amplitude wall
 
 **[Computer-assisted proof.]** [Explicit four-state examples](contrib/d4_speed_control_20261219/QUARTER_SPLIT.md)
