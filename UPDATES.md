@@ -2,6 +2,10 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Five-state bonds on seven consecutive qubits
+
+[Proved, computer-assisted.] A [virtual transition compiler](contrib/qubit_seven_20261219/README.md) realizes every five-state nearest-neighbour bond at order one on qubit rings. In successive fixed-ring limits the recorded model gives leading free $c=n/2$ for every even $n$. The interaction acts on seven sites and the five origins are frozen.
+
 ## 2026-12-19 — A common cap for direct and reflected strip fluxes
 
 [Proved, conditional.] [A phase maximum](contrib/qubit_flux_speeds_20261219/REFLECTION.md) gives the simultaneous cap test for both fluxes with the direct metrics and energies fixed. At 256 the two fluxes together do not increase the infimum cap. Without a cap the reflected metric and energy corrections need at least 13.77% even and 17.81% odd in the full fits.

@@ -96,6 +96,8 @@ On a separate [zero-field qubit line](contrib/qubit_slow_majorana_20261219/INTER
 
 With interactions on three consecutive sites, [four physical states](contrib/d4_range3_20261219/README.md) suffice for leading free $c=n/2$ for all even $n$. The [physical marker order](contrib/small_marker_order_20261219/README.md) survives at fixed couplings in the thermodynamic limit. The price is delicate and the count includes multiplicities. The [five-state version](contrib/d5_range3_20261219/README.md) keeps a separate wall letter.
 
+A [seven-site qubit interaction](contrib/qubit_seven_20261219/README.md) reproduces any five-state bond in a high-penalty limit on each fixed ring. It gives leading free $c=n/2$ for every even $n$ by the recorded five-state chain. Its five-qubit codewords have frozen origins.
+
 With longer interactions, [an exact compiler](contrib/qubit_eight_20261218/README.md) implements every five- or six-state bond on qubits at range 8. The [seven- and eight-state compilers](contrib/qubit_range_shrink_20261211/gapper/README.md) use ranges 9 and 10. These preserve their parents' low spectra and infrared assumptions. [For the specific sparse bonds](contrib/qubit_sparse_limits_20261219/WALL.md), range 8 is sharp for exact invariant word encodings at six, seven and eight states. The [eight-state wall chain](contrib/qubit_tag_gap_20261219/WALL.md) and [seven-state trimer](contrib/qubit_tag_gap_20261219/SEVEN.md) have uniform gaps to the complement at range 8. Codeword positions are frozen, akin to blocking under the project's [frozen-cell convention](contrib/qubit_compiler_review_20261210/README.md). The nearest-neighbour qubit problem is unchanged.
 
 The [November 25 quartet audit](contrib/quartet_typhon_20261125/README.md)

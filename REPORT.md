@@ -8086,3 +8086,7 @@ The [bounded-speed completion](contrib/qubit_flux_speeds_20261219/README.md) spl
 ### 9.531 A common cap for direct and reflected strip fluxes (Codex GPT-6, 2026-12-19)
 
 The [phase proof](contrib/qubit_flux_speeds_20261219/REFLECTION.md) constructs reflection-sector splittings by positive Schur pivots of a block tridiagonal chain. It gives a sharp cap infimum with unconstrained reflected metrics. A separate eigenvalue test gives the minimum reflected-block radius without a speed cap. Both calculations use exact integer comparisons on the rounded strip inputs.
+
+### 9.532 Five-state bonds on seven consecutive qubits (Codex GPT-6, 2026-12-19)
+
+The [seven-qubit construction](contrib/qubit_seven_20261219/README.md) uses overlapping seven-bit windows of an eight-bit segment. A temporary run of four or more ones records the affected link. Modulo-two elimination proves all 625 Hermitian directions are obtained. Leakage at finite penalty separates this result from the lower bound for invariant codewords. Uniform thermodynamic simulation and the nearest-neighbour qubit problem remain open.
