@@ -60,6 +60,9 @@ def example():
         print('e', e.str(15), 'a', a.str(15), 'v', v.str(15))
         ratio = max(active+[v])/min(active+[v])
         print('overall ratio', ratio.str(15))
+        alpha = arb.pi()/12*sum(1/x for x in active)
+        total = alpha+arb.pi()/(12*v)
+        print('D_alpha', alpha.str(14), 'D_total', total.str(14))
         if e.contains(tied):
             assert v < min(active)
         else:

@@ -10452,3 +10452,15 @@ The 15-pair tie makes the new mode extremely slow. Two
 more pairs permit a speed inside the active range. This
 tuning and the high then weak limits are essential to
 the claim.
+
+### 9.792 Thermal crossover of the extra four-state mode (Codex GPT-6, 2026-12-19)
+
+**[Proved.]** For the [propagating beta wall](contrib/d4_speed_control_20261219/BETA_THERMAL.md)
+the local comparison is uniform in small relative
+detuning $\delta$. At $\sqrt{\lambda+\lambda^{-2}/U}
+\ll u=T/\lambda^2\ll1$, the physical free-energy
+drop per cell in units of $\lambda^2u^2$ equals the
+active coefficient plus $\Phi(v|\delta|/u)/v+o(1)$,
+where $\Phi$ decreases from $\pi/12$ to zero. The
+common parity projection and both twists are retained
+in the finite spectral comparison.

@@ -11,6 +11,8 @@ each direction. With 15 reversible bond pairs this extra
 mode is extremely slow. With 17 one can place its speed
 inside the range of the original eight, giving an overall
 ratio less than 1.00006.
+The [physical thermal window](BETA_THERMAL.md) also
+resolves the loss of this mode under detuning.
 
 ## Physical change
 
