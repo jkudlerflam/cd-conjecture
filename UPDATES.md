@@ -16,7 +16,7 @@ Announcements of each research round, newest first. They were moved here from th
 
 ## 2026-12-19 — Two speed endpoints suffice for the whole reciprocal strip inverse problem
 
-**[Proved conditional equivalence.]** Every joint covariance, energy and flux prediction from any number of reciprocal pairs in a speed interval can be reproduced at [its two endpoints](contrib/qubit_p153_vertex_20261219/ENDPOINTS.md). At most twice the number of probes is needed in pairs at each speed.
+**[Proved conditional equivalence.]** Applying the [earlier flux reduction](contrib/qubit_flux_speeds_20261219/README.md#reduction-to-the-two-endpoint-speeds) to all probe sums and differences, every joint covariance, energy and flux prediction from any number of reciprocal pairs in a speed interval can be reproduced at [its two endpoints](contrib/qubit_p153_vertex_20261219/ENDPOINTS.md). At most twice the number of probes is needed in pairs at each speed.
 
 ## 2026-12-19 — A common-speed test independent of the number of pairs
 

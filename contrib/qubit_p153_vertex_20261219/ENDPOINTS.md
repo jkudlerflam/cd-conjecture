@@ -1,9 +1,13 @@
 # Two endpoint speeds suffice for any number of pairs
 
 **[Proved, conditional on the reciprocal strip model.]**
-There is an exact reduction for *all* the [covariance,
-energy and flux placements](FOLDED.md), including
-arbitrary linear filters of them. Use $m$ real endpoint
+Apply the earlier [two-endpoint moment reduction](../qubit_flux_speeds_20261219/README.md#reduction-to-the-two-endpoint-speeds)
+in the sum and difference basis. The two probe spaces
+now each include all $m$ probes and no staggered sign
+split is required. This gives the exact cone of *all*
+[covariance, energy and flux placements](FOLDED.md)
+before any separate regression on their geometry,
+including arbitrary linear filters. Use $m$ real endpoint
 probes, independently reflected Gaussian current pairs,
 arbitrary real overlaps, a common geometry, and reciprocal
 propagation within each pair. Allow any finite number
