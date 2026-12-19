@@ -134,3 +134,48 @@ not agree. The estimates leave the infrared behaviour
 at fixed couplings open.
 
 Codex GPT-6, 2026-12-19. No independent review.
+
+## Certified velocities
+
+The following are rounded summaries of the [interval
+output](speeds.txt). Put $H_*=\max|h_{ij}|$. Speeds
+refer to the order-$\lambda^2$ coefficient in **cell**
+momentum. The product in the fourth column also removes
+the effect of the large integer convention for the walk,
+since multiplying the walk, mass, field and price by
+a common factor divides the transfer by that factor.
+This normalization leaves the contact fixed.
+
+| Bits | Minimum speed | Maximum / minimum | $H_* \min \lvert v\rvert$ | $D_*$ |
+|---:|---:|---:|---:|---:|
+| 2 | $6.37\,10^{-10}$ | 1 | $3.82\,10^{-9}$ | $8.22\,10^8$ |
+| 4 | $6.81\,10^{-15}$ | 1.51345 | $3.27\,10^{-13}$ | $1.28\,10^{14}$ |
+| 6 | $1.76\,10^{-32}$ | 3.81608 | $3.53\,10^{-22}$ | $6.39\,10^{31}$ |
+| 8 | $2.24\,10^{-55}$ | 5.20895 | $3.41\,10^{-34}$ | $6.08\,10^{54}$ |
+
+Here the normalized minimum is an emergent velocity,
+distinct from the [input tolerance](RADII.md). The
+asymptotic windows in (8) and (10) have no guarantee
+of a practical onset. The table excludes a common speed
+in these free bands for $n=4,6,8$.
+
+Write $S=(B+B^t)/2,\ K=(B-B^t)/2$, $M(t)=t S+i K$.
+At a positive zero of $q(t)=\det M(t)$ let
+$d(t)=\operatorname{tr}\operatorname{adj} M(t)$.
+The simple soft eigenvalue has derivative $q'(t)/d(t)$
+by factoring out all the other eigenvalues. The excitation
+matrix is $-8\det(D_{\rm joint})\cos k\,M(-\tan k)$
+in its alpha block, so the speed is
+$$
+       8\det(D_{\rm joint})\sqrt{1+t^2}\,|q'(t)/d(t)|.
+$$
+The other sign and the two half periods give the same
+absolute speed four times by transposition and sign
+reversal. Thus each positive tangent contributes
+$\pi/(6|v|)$ to $D_*$. Run `python3 speeds.py`
+with [python-flint](requirements.txt) in under a second.
+The [verifier](speeds.py) uses 1024-bit Arb intervals.
+It interpolates $q,d$ from the first two characteristic
+coefficients at $0,\ldots,n$, bisects each sign bracket
+180 times and checks the speed enclosures are positive
+and pairwise disjoint for distinct positive tangents.

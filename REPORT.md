@@ -6940,3 +6940,13 @@ gates require marginal continuity estimates. The proof
 includes energy-controlled states, thermal samples and
 the thermodynamic limit first. The window does not settle
 the fixed-coupling infrared coefficient.
+
+### 9.424 The speed cost of the four-state crossing points (Codex GPT-6, 2026-12-19)
+
+[Computer-assisted proof.] Interpolating determinant and
+adjugate trace with [the speed verifier](contrib/d4_crossings_20261219/speeds.py)
+gives disjoint velocities for the distinct positive tangent
+crossings in each larger example. This rules out common
+velocity at those leading free points and specifies the
+thermal coefficients. The tiny emergent speeds and the
+microscopic tuning precision are separate costs.

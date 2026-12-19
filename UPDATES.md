@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — The speed cost of the four-state crossing points
+
+[Computer-assisted proof.] The [velocity
+intervals](contrib/d4_crossings_20261219/MATCHING.md#certified-velocities)
+give speed ratios 1.51345, 3.81608 and 5.20895 at four,
+six and eight bits. At eight bits the smallest speed times
+the largest walk amplitude is only $3.41\,10^{-34}$.
+
 ## 2026-12-19 — A physical entropy coefficient of four thirds on four-state sites
 
 [Proved, moving window.] In the eight-bit nearest-neighbour
