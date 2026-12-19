@@ -2,6 +2,15 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — A parity-safe positive stress filter for free chains
+
+[Proved.] A [modified inverse moment](contrib/centred_stress_20261219/FILTER.md)
+gives the linear-mode count on arbitrary ground
+sectors of a fixed quadratic Majorana chain when
+$1\ll L|q|\ll L$. A second choice gives a uniform
+dimension-only bound at finite size and the same
+count for $L|q|^3\to\infty$ and $q\to0$.
+
 ## 2026-12-19 — A fixed Ising bond defeats a simultaneous finite-ring stress bound
 
 [Proved.] [Odd antiferromagnetic qubit rings](contrib/centred_stress_20261219/KINK.md)

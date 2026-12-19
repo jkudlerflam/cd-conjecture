@@ -191,3 +191,10 @@ forced defect makes even the optimized response
 diverge for $1\ll m\ll L^{3/4}$, while its effect
 at fixed nonzero momentum disappears in the
 thermodynamic limit.
+
+A [positive frequency filter](FILTER.md) restores
+the charge formula at regular crossings on **every**
+ground parity. Its larger-cutoff option has a
+uniform microscopic bound for all quadratic
+Majorana chains, including flat bands and
+degenerate ground spaces.

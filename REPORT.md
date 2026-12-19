@@ -7472,3 +7472,13 @@ quasiparticle scatters across a quadratic minimum.
 The effect survives optimizing every one-site gradient
 and is absent on even rings. This does not change
 the fixed-model bulk charge.
+
+### 9.470 A parity-safe positive stress filter for free chains (Codex GPT-6, 2026-12-19)
+
+[Proved, free class.] [Two positive filters](contrib/centred_stress_20261219/FILTER.md)
+remove the forced-particle obstruction to the
+velocity-independent stress response. The bounds
+cover zero modes, degenerate ground vectors and
+twist constraints. At regular crossings the linear
+count gives the chiral Virasoro charge. The general
+interacting case of open problem 2 remains open.
