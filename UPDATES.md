@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Four local probes test the qubit current hypothesis on rings
+
+[Numerical.] In the [periodic four-probe test](contrib/centred_stress_20261219/CURRENTS.md)
+the second mode-one inverse Gram eigenvalue at 20 sites
+is 70.43 for $h=1.783$ and 1.41 for $h=1.772$ in the stated
+basis. The third eigenvalue at 1.783 changes by a factor
+above 28 from mode one to two.
+
 ## 2026-12-19 — Projecting currents before the two-mode charge test
 
 [Proved under explicit scaling assumptions.] The

@@ -1,0 +1,4 @@
+8 1.772 five sources and six modes match direct spin matrices to 1e-10
+8 1.783 five sources and six modes match direct spin matrices to 1e-10
+9 1.772 five sources and six modes match direct spin matrices to 1e-10
+9 1.783 five sources and six modes match direct spin matrices to 1e-10

@@ -1,0 +1,20 @@
+{
+  "files": [
+    "contrib/centred_stress_20261219/ring_measure.py",
+    "contrib/d2_xy_yx_chirality_imps_20261118/scripts/ring/ring_ed.py",
+    "contrib/centred_stress_20261219/ring_currents.py"
+  ],
+  "command": [
+    "python",
+    "contrib/centred_stress_20261219/ring_currents.py",
+    "24",
+    "--output",
+    "../results"
+  ],
+  "seed": 1049,
+  "resources": {
+    "cpus-per-task": 1,
+    "mem": "12G",
+    "time": "06:00:00"
+  }
+}

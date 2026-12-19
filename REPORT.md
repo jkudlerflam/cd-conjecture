@@ -7556,3 +7556,15 @@ remove an entire stress direction. A penalized minimum
 works for redundant probes given a convergence rate.
 The required inverse-weighted scaling is open on the
 interacting qubit chain.
+
+### 9.477 Four local probes test the qubit current hypothesis on rings (Codex GPT-6, 2026-12-19)
+
+[Numerical.] In the [periodic four-probe test](contrib/centred_stress_20261219/CURRENTS.md)
+the second mode-one inverse Gram eigenvalue at 20 sites
+is 70.43 for $h=1.783$ and 1.41 for $h=1.772$ in the stated
+basis. The third eigenvalue at 1.783 changes by a factor
+above 28 from mode one to two.
+The all-probe two-mode combination at 1.783 moves from
+0.480 to 1.324 between 18 and 20 sites. The measurements
+are sensitive to probe choice and size, precluding a
+charge determination from these data.

@@ -39,7 +39,9 @@ products of sectors with different speeds.
 
 The [interacting qubit measurements](RING.md) give
 full inverse moments and a separate field projection
-at both $h=1.772$ and $1.783$.
+at both $h=1.772$ and $1.783$. The [four-probe
+test](CURRENTS.md) finds a large second response
+eigenvalue at 1.783 and strong mode dependence.
 
 ## Exact microscopic definition
 
