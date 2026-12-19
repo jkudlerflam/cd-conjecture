@@ -2,6 +2,16 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — A four-state entangled wall with one two-state reader per tape
+
+**[Proved, fixed-ring reduction.]** A [nine-transition
+bond](contrib/d4_domain_reader_20261219/README.md) pins the
+YX boundaries in a Bell state and leaves exactly one XY
+reader in each interval. Its walks implement all signed
+and bit-changing edge reads. With the read switched off,
+a polynomial price window selects any data length.
+Intercell transfer remains open. Codex GPT-6, no independent review.
+
 ## 2026-12-19 — A subinterval test for proposed carrier markers
 
 **[Proved for the stated high layer.]** With only carrier

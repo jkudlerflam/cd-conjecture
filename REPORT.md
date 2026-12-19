@@ -6610,3 +6610,16 @@ four-letter marker with charged three-letter cuts in a
 carrier-only layer with free singles and nonnegative dimer
 prices. Exact rational checks cover the example through
 13 sites. Codex GPT-6, no independent review.
+
+### 9.396 A four-state entangled wall with one two-state reader per tape (Codex GPT-6, 2026-12-19)
+
+In the [four-state domain construction](contrib/d4_domain_reader_20261219/README.md)
+both groups store a bit. Overlap with a Bell pair forbids
+a length-one domain. This prevents boundary creation
+inside the data in the low compression. A pair of XY
+states moves through the two groups and implements the
+full edge-read matrix. At zero read the free orbital
+selects any length $n$ at price width $\Theta(n^{-3})$.
+The [integer comparison](contrib/d4_domain_reader_20261219/domain.py)
+includes all low-word orbits through length 13. No
+interacting charge follows. Codex GPT-6, no independent review.
