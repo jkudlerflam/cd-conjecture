@@ -10503,3 +10503,15 @@ $C(\sqrt t+1/J)^p(\sqrt{e_F/t+e_S}+1/J)$ at any
 $0<p<\min(1,d_F/16)$. The proof keeps the fast packet
 constraints while imposing all slow ones. This applies
 to arbitrary states including parity coherence.
+
+### 9.796 Uniform comparison for the two-rate four-state model (Codex GPT-6, 2026-12-19)
+
+**[Proved.]** A [local reduction and two-density bound](contrib/d4_speed_control_20261219/TWO_RATES_MATCH.md)
+compare the two-rate four-state Hamiltonian with its
+free spin sum. Odd mixed terms are small in form
+relative to centered spin energy, with additive error
+per cell in slow units of order
+$(\lambda^{1/4}+1/J)^{2p}$ at fixed relative tolerance
+for every $0<p<1/8$, plus the local reduction error.
+This permits taking the thermodynamic limit before
+sending the scales apart.

@@ -10,7 +10,9 @@ $\lambda^2$. The active spectrum uses one total parity
 and one twist. The velocities are on different scales.
 This is a result about two successive splittings of an
 unrestricted ring. We make no single-speed or microscopic
-CFT assertion.
+CFT assertion. A [separate uniform comparison](TWO_RATES_MATCH.md)
+controls the physical ring without restricting it to the
+fast vacuum.
 
 ## The bond
 
