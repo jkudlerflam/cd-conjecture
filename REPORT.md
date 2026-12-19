@@ -5955,3 +5955,14 @@ even-length grids have sea parity $(-1)^{nJ/4}$. The
 [arbitrary-offset formula](contrib/small_marker_order_20261219/PACKET.md)
 includes the costs of parity mismatch and the repeated-root
 multiplicities. The period and coupling limits remain linked.
+
+### 9.325 Three-state signed walks select arbitrary payload lengths (Codex GPT-6, 2026-12-19)
+
+**[Proved, finite-ring reduction]** With physical alphabet
+$0,1,C$, a C dimer and an isolated C perform different roles
+under one three-site walk. Opposite guards block dimer transfer
+and the inverse return is a strictly concave function of the
+number of cuts through the data. [Hamiltonian, proof and local
+checks](contrib/d3_range3_20261219/README.md). This reduces the dimension
+needed for this three-site spacing step. A data coupling and
+a growing free mode count have yet to be obtained on three states.
