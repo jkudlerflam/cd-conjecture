@@ -9093,3 +9093,13 @@ place the new tuning in $(58260,58261)$ at $p=1/64$.
 The quotient $g_5^*/p$ has degree at most two in $p^2$.
 Three nodes and interval evaluation exclude zero on
 the entire certified parameter range.
+
+### 9.651 Uniform spin comparison for moving quadratic chains (Codex GPT-6, 2026-12-19)
+
+[Proved] A [uniform comparison](contrib/majorana_even_20261219/MOVING.md)
+separates the needed counts from the old fixed-symbol
+assumptions. An elementary level-count argument for
+algebraic functions gives the variation bounds, including
+the negative eigenvalue sum difference via exterior-power
+generators. The result applies to the thermal, centred
+level and interval estimates for moving references.

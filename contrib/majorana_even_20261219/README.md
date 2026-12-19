@@ -212,3 +212,6 @@ quantified gain in the scale exponent.
 At [definite crossings](DEFINITE.md) the thermal coefficient
 is unchanged across the crossover, and the full second-order
 response is a finite quadratic form even for unequal speeds.
+A [uniform version for moving free chains](MOVING.md)
+includes a ring quadrature estimate across arbitrary
+closings of spectral gaps.
