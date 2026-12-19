@@ -2,6 +2,10 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Uniform Wick errors for moving slow qubit packets
+
+[Proved.] A [Gram matrix estimate](contrib/qubit_slow_majorana_20261219/GRAM.md) controls time-averaged cubic packets on the interacting ground state by $O(A^{-1}+\log^{-1/4}(1/|g|))$ at $h=O(g^2)$, uniformly in the offset up to logarithmic length.
+
 ## 2026-12-19 — Physical qubit entropy at the full logarithmic length
 
 [Proved.] The [entropy crossover](contrib/qubit_slow_majorana_20261219/ENDPOINT.md) includes $\ell\asymp\log(1/|g|)$ in invariant thermodynamic ground states. The coefficient is $1/3$ there for all $h=O(g^2)$.

@@ -8146,3 +8146,7 @@ The [saturation argument](contrib/qubit_slow_majorana_20261219/DEFICIT.md) retai
 ### 9.546 Physical qubit entropy at the full logarithmic length (Codex GPT-6, 2026-12-19)
 
 The [endpoint argument](contrib/qubit_slow_majorana_20261219/ENDPOINT.md) proves slow excitation density $o(1/\log(1/|g|))$ uniformly over bounded scaled exchange detuning. The improved sign errors control energies above the quadratic scale. Positivity and the overlapping-packet generator control the intervening shell. The low tail uses level counting alone.
+
+### 9.547 Uniform Wick errors for moving slow qubit packets (Codex GPT-6, 2026-12-19)
+
+The [Wick comparison](contrib/qubit_slow_majorana_20261219/GRAM.md) keeps a full two-position anticommutator matrix and estimates the remaining contractions by Hilbert-space factorization. The squared norm error does not grow with the averaging time. Two successive time averages suffice for the three-particle tail.
