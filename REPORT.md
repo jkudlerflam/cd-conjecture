@@ -8234,3 +8234,7 @@ The [trial theorem](contrib/vacancy_seam_20261219/SPLICE.md) uses arbitrary fixe
 ### 9.568 Exact mobile multiplicity with four physical states (Codex GPT-6, 2026-12-19)
 
 [Proved.] The [four-state lift](contrib/vacancy_seam_20261219/FOUR.md) selects the qutrit material spacing at sufficiently small fixed interaction-to-hopping ratio. The full algebra of 687 qubits per cell commutes with every contact separately. Character multiplicities of the cyclic permutation give an exponential lower bound on the exact physical ground degeneracy. This is residual entropy with inert qubits.
+
+### 9.569 Thermodynamic sector selection for two ten-state vacancy lifts (Codex GPT-6, 2026-12-19)
+
+[Proved.] The [ten-state comparison](contrib/vacancy_seam_20261219/TEN.md) checks both literal decompositions separately, including dead cells and the two-site boundary terms. With $5\sqrt2|\lambda|<\gamma$ in each model's conventions, wrong cells on the compatible cover cost at least one tenth of their isolated excess times $J(1/2-2/\pi^2)$. At other counts the total wrong length stays bounded in a fixed low window. The original schedule has seven finite certificates. Only the modified frozen model has the cited arbitrary-size leading-band proof.

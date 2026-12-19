@@ -2,6 +2,10 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Thermodynamic sector selection for two ten-state vacancy lifts
+
+[Proved at compatible count.] A [uniform material sector gap](contrib/vacancy_seam_20261219/TEN.md) at half filling holds for the original seven published members and, separately, for the lift of the modified biased clock at each $n$, at sufficiently small fixed $J/t$. Mobile infrared matching remains open.
+
 ## 2026-12-19 — Exact mobile multiplicity with four physical states
 
 [Proved using the static certificate.] In the [one-vacancy lift of the period-1379 qutrit model](contrib/vacancy_seam_20261219/FOUR.md), at half filling and compatible count the selected layout survives. Every energy in this layout retains at least $(D^M-(M-1)D^{M/2})/M$ copies with $D=2^{687}$ and $M$ cells, after the physical cyclic quotient.
