@@ -8,7 +8,9 @@ both have optimal qubit range **eight**. The result includes the real
 and chiral members. This resolves the [fixed-bond question](../qubit_range_shrink_20261211/families/README.md)
 under the nondegeneracies below. No gap is assumed for the lower
 bound. The construction in this note proves invariance, leaving
-selection of the legal sector as a separate question. The existing
+selection of the legal sector as a separate question. A
+[second diagonal prescription](../qubit_tag_gap_20261219/WALL.md)
+now proves a gap for eight states at the same range. The existing
 [uniformly gapped general constructions](../qubit_range_shrink_20261211/gapper/README.md)
 use ranges nine and ten.
 

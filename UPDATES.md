@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — A gapped range-eight qubit encoding of the eight-state wall chain
+
+[New diagonal gap costs](contrib/qubit_tag_gap_20261219/WALL.md) separate the
+whole complement of the eight-state code at fixed couplings.
+The low spectrum consists of five copies of the parent, even
+though different word alignments intersect at high energy.
+The range is optimal in the exact word class.
+
 ## 2026-12-19 — Gap criterion for overlapping word encodings
 
 [A uniform gap criterion](contrib/qubit_tag_gap_20261219/README.md) allows

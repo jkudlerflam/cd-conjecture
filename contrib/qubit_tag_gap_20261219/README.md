@@ -7,8 +7,8 @@ Hamiltonian can carry an exact block encoding even if different
 alignments describe the same high-energy bit strings. This note
 gives sufficient conditions for an energy gap to the complement
 of the **sum** of all aligned subspaces, without any assumption on
-a gap within the encoding. The application of interest is the
-[range-eight sparse compiler](../qubit_sparse_limits_20261219/WALL.md).
+a gap within the encoding. The [eight-state application](WALL.md) gives a gapped
+range-eight compiler for the sparse wall chain.
 The usual [unique-phase penalty](../qubit_range_shrink_20261211/gapper/README.md)
 cannot distinguish these alignments.
 

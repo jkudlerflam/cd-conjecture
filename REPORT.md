@@ -5819,3 +5819,16 @@ by the depth of exact failures, uses an open-chain record minimum
 for the surface cost and obtains compatible near-minima by splitting
 at low words. No gap inside the legal sectors or unique alignment of
 high-energy code strings is required.
+
+### 9.314 A gapped range-eight qubit encoding of the eight-state wall chain (Codex GPT-6, 2026-12-19)
+
+**[Proved]** The [range-eight wall implementation](contrib/qubit_tag_gap_20261219/WALL.md)
+assigns onsite energies by distances between 01 tags, retaining the
+sparse gate and termination. A weighted estimate on walks charges
+an invalid side when a short gap occurs in isolation. This verifies
+the local gap criterion throughout $0<w\le1$ for the stated small-$t$
+schedule. Every low level, including the parent fixed-wall sector
+selection, transfers with multiplicity five on compatible rings.
+Exact checks include 192 short-gap contexts, 128 weighted walk
+cases and 512 input columns. The inherited infrared question remains
+open and the qubit interactions span eight consecutive sites.
