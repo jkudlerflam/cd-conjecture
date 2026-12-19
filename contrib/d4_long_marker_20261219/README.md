@@ -35,6 +35,10 @@ The [period-five special case](SIMPLE.md) has no
 large scale and only coefficient magnitudes 1 and
 1.1 at an explicit point of its packed interval.
 
+A [different guarded bond](GUARDS.md) keeps the
+long runs and forces the end bits while leaving
+both isolated species available in successive limits.
+
 ## Physical bond
 
 Use $C$ also for its on-site projector, $X=|A\rangle

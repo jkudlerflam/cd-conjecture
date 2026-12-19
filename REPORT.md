@@ -7596,3 +7596,15 @@ At the endpoint the four-state version allows arbitrary
 positive bit gaps between length-four markers. It has
 five reversible pairs in the displayed basis and still
 needs data transport.
+
+### 9.480 Long markers with compulsory guards and two isolated species (Codex GPT-6, 2026-12-19)
+
+[Proved, fixed-ring limits.] A [four-state guarded bond](contrib/d4_long_marker_20261219/GUARDS.md)
+selects arbitrary marker lengths $n\ge3$ with bit 1 required
+on both sides, allowing both isolated carrier species.
+The last edge can relax independently, changing the return
+on $k$ carriers to $R_2+R_{k-1}$ for $k\ge2$.
+The full compression follows by eliminating three positive
+squares. Exact checks cover the normal equations on all
+regular words through length ten up to translation. The
+intervening tape length has yet to be selected.

@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Long markers with compulsory guards and two isolated species
+
+[Proved, fixed-ring limits.] A [four-state guarded bond](contrib/d4_long_marker_20261219/GUARDS.md)
+selects arbitrary marker lengths $n\ge3$ with bit 1 required
+on both sides, allowing both isolated carrier species.
+The last edge can relax independently, changing the return
+on $k$ carriers to $R_2+R_{k-1}$ for $k\ge2$.
+
 ## 2026-12-19 — A low-ratio period-five bond
 
 [Computer-assisted proof.] A [period-five marker](contrib/d4_long_marker_20261219/SIMPLE.md)

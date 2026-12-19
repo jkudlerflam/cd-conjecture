@@ -1,0 +1,7 @@
+L regular first second nonzero last return, up to rotations
+5 95 75 67 2
+6 276 207 182 3
+7 775 549 466 7
+8 2330 1572 1304 20
+9 7015 4498 3640 60
+10 21576 13167 10404 188
