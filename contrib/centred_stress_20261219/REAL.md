@@ -173,3 +173,12 @@ entries agree at the same tolerances as above.
 
 The [higher moments](POWERS.md) extend this solver to
 fourth inverse powers and retain the low-level overlaps.
+
+The complex [22-site currents recipe](currents_22.job.json)
+completed separately as allocation 18108479 in 1 hour
+30 minutes 52 seconds, exit code zero. Its largest inverse
+residual is below $1.25\cdot 10^{-10}$. Combine the two
+complex outputs at 22 in one directory and run
+`test_data(Path(DIR),22)`. Both fields pass the partner,
+Gram matrix, energy and channel tests against the real
+solver, with absolute and relative tolerances $10^{-7}$.
