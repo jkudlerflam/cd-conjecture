@@ -2,6 +2,10 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — All even bands in the six-state recorded model
+
+[Proved at leading order] [The two records](contrib/d6_recorded_20261219/BAND.md) select any even $n$ and give $n$ free Majorana modes of each chirality at fixed small readout. The two endpoint profiles differ. A common change of basis proves positivity, with [interval checks](contrib/d6_recorded_20261219/certificates.txt) through $n=16$.
+
 ## 2026-12-19 — A physical nearest-neighbour implementation of the recorded two-species source
 
 **[Proved on fixed rings.]** A [new six-state bond](contrib/d6_recorded_20261219/README.md)

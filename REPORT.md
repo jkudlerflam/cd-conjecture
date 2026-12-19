@@ -6309,3 +6309,7 @@ The order-twelve two-defect correction cancels the nonextensive
 part of the high diagonal. A direct ungauged expansion checked
 372 input columns. The implementation has 14 reversible
 supports and strong tuning. No interacting infrared claim.
+
+### 9.354 All even bands in the six-state recorded model (Codex GPT-6, 2026-12-19)
+
+[Proved] In the [six-letter nearest-neighbour return](contrib/d6_recorded_20261219/BAND.md) a strict spacing margin survives small fixed readout uniformly in large compatible lengths. Dividing reflected row differences by the contact cost makes both profile lists converge to the same independent list. The transfer has positive symmetric part and the order-$t^{14}$ band has free $c_L=c_R=n/2$ for every even $n$. This counts multiplicities and leaves fixed-coupling interacting stability open.

@@ -20,6 +20,13 @@ other mask sectors, with constants allowed to depend on
 ring length. No sector restriction or enlarged cell as a
 microscopic spin is used.
 
+The [spacing and band proof](BAND.md) selects every fixed even
+$n\ge 2$ at this first scale and proves free chiral
+$c_L=c_R=n/2$ at sufficiently small fixed positive $g,\eta$.
+The physical cell has $n+4$ sites. Run `python3 certify.py`
+with [these packages](requirements.txt) for interval checks
+through $n=16$, about two minutes locally.
+
 The construction has a stronger coefficient hierarchy and
 more transition supports than the [other six-state trimer](../d6_trimer_20261218/README.md).
 It uses two mobile species and obtains a quadratic return

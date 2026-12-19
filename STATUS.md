@@ -50,7 +50,14 @@ The price requires high precision and the crossings need no
 separation in momentum. This uses longer range than the
 nearest-neighbour models below.
 
-At **d=6** a [single-species trimer](contrib/d6_trimer_20261218/README.md)
+At **d=6** a [recorded two-species chain](contrib/d6_recorded_20261219/BAND.md)
+now selects any even $n$ and gives free $c_L=c_R=n/2$ at the first
+data-dependent order for sufficiently small fixed readout. Its
+asymmetric transfer has positive symmetric part. The proof allows
+multiple crossings and takes the weak-coupling limit on finite rings
+first. Its term count and hierarchy are substantial.
+
+Also at **d=6** a [single-species trimer](contrib/d6_trimer_20261218/README.md)
 has $2n$ simple leading Majorana crossings with no accidental integer
 momentum relations for almost all controls in its open region. At
 $n=12,16,20$ [rational centers](contrib/d6_trimer_20261218/FINITE.md)
