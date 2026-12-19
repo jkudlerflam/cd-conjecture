@@ -2,6 +2,10 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — The order-two residual on the slow qubit line
+
+[Proved.] In the [projected sum of two neighbouring fast bonds](contrib/qubit_slow_majorana_20261219/GRADIENT.md) the logarithms cancel. The order-$g^2$ residual on a slow packet becomes an absolutely summable combination of odd cubic differences.
+
 ## 2026-12-19 — The physical qubit entropy crossover at shrinking detuning
 
 [Proved.] For $1\ll\ell\ll\log(1/|g|)$ and $|h|=g^2\log(1/|g|)\ell^{-a}$ with $0\le a\le1$, the [entropy coefficient](contrib/qubit_slow_majorana_20261219/CROSSOVER.md) is $(1+a)/6$ in invariant thermodynamic ground states. This is a moving-window result.
