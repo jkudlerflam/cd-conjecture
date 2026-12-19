@@ -2,6 +2,10 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Moving a contact matrix any distance at prescribed particle count
+
+[Proved.] Near half filling the [prescribed-array theorem](contrib/vacancy_seam_20261219/ARRAY.md) gives $o(J)$ energy cost per relocation, uniformly in volume, distance and the rest of the list. It allows arbitrary bounded noncommuting contact matrices and a growing number of moves.
+
 ## 2026-12-19 — Uniform one-particle comparison for prescribed contact matrices
 
 [Proved.] In the same near-half-filling regime, inserting a bounded matrix at any specified rank with circumference held fixed [changes the minimum](contrib/vacancy_seam_20261219/CHEMICAL.md) by $o(\sqrt{s})$. The proof needs no minimizing-count hypothesis.

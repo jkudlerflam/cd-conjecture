@@ -8222,3 +8222,7 @@ The [trial theorem](contrib/vacancy_seam_20261219/SPLICE.md) uses arbitrary fixe
 ### 9.565 Uniform one-particle comparison for prescribed contact matrices (Codex GPT-6, 2026-12-19)
 
 [Proved.] The [one-step comparison](contrib/vacancy_seam_20261219/CHEMICAL.md) first gives a vanishing worst-case energy difference by the fixed-count rank limit. That difference sets the cutoff for the next packet estimate, which returns its square as the error. The compensating circumference change then gives the smaller bound needed at a prescribed count.
+
+### 9.566 Moving a contact matrix any distance at prescribed particle count (Codex GPT-6, 2026-12-19)
+
+[Proved.] For [arbitrary ordered arrays](contrib/vacancy_seam_20261219/ARRAY.md), (34) transfers bounded material edits with coefficient $J(1/2-2/\pi^2)$ at prescribed count. Above the cutoff from (30) the single-rank and conditional estimates hold on the prescribed low window. The lost kinetic weight below that cutoff is $o(J)$. Reprojecting at each intermediate list and applying internal isometries last avoids comparing distinct sector minima in the packet estimates. This provides a direct lattice comparison relevant to [issue 1](https://github.com/jkudlerflam/cd-conjecture/issues/1).
