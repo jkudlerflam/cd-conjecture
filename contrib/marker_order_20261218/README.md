@@ -3,6 +3,8 @@
 The [fixed-coupling six-state theorem](RINGS.md) verifies the two
 hypotheses below using the [carrier bound](CARRIERS.md),
 [local expansion](LOCAL.md) and [excision estimate](EXCISION.md).
+Applying the same argument to cumulative counts gives the
+[material plateau](CHARGE.md).
 
 ## Statement
 

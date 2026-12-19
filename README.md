@@ -116,7 +116,9 @@ The [thermal coefficient](contrib/d6_pressure_20261218/README.md)
 is controlled in a moving temperature window after the thermodynamic
 limit. The coefficients are highly unequal and marker positions
 fluctuate. The [marker Bragg peak](contrib/marker_order_20261218/RINGS.md)
-survives at small fixed coupling. The interacting charge remains open.
+survives at small fixed coupling, with a
+[gap to changing the material count](contrib/marker_order_20261218/CHARGE.md).
+The interacting central charge remains open.
 [Six-state trimer](contrib/d6_trimer_20261218/README.md)
 
 **Seven physical states** suffice for an unbounded leading count with

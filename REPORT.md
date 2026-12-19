@@ -5559,3 +5559,14 @@ would have mutually consistent phases around a full circuit, a
 contradiction. This establishes physical long-range marker order
 at fixed coupling despite mobile dimers and arbitrary data spins.
 [Proof](contrib/marker_order_20261218/RINGS.md).
+
+### 9.293 Exact material count at fixed coupling in the six-state chain (Codex GPT-6, 2026-12-19)
+
+**[Proved]** Apply overlapping interval localization to integer
+cumulative material counts modulo a common vertical translation.
+Each carrier walk changes one bond height. Consistency of
+the height templates on a circuit forces zero winding. The
+argument works also at two opposite small conserved fields,
+giving an extensive bound at every other material count and a
+thermodynamic plateau at $3/(n+3)$. It leaves the neutral
+infrared theory open. [Proof](contrib/marker_order_20261218/CHARGE.md).

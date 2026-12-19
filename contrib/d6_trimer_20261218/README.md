@@ -34,7 +34,10 @@ also gives a thermal window after taking the thermodynamic limit first.
 [physical Bragg peak](../marker_order_20261218/RINGS.md) survives
 in translation-invariant ground-state limits of compatible rings,
 even though the marker positions fluctuate. Incompatible lengths
-cost a positive energy above the bulk reference.
+cost a positive energy above the bulk reference. On sufficiently
+large compatible rings the ground space has
+[exact material count](../marker_order_20261218/CHARGE.md) $3L/(n+3)$,
+with a uniform positive price per material letter added or removed.
 
 **Open.** The cutoffs on $t$ for the full finite-ring packet can
 depend on $L$. The interacting Virasoro charge at fixed nonzero

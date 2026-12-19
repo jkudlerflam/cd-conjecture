@@ -28,7 +28,10 @@ gives the thermal coefficient in the window $\sqrt t\ll T/\Delta\ll1$
 for $\Delta=h^2t^{25}$ and local marker error density $O(t^6)$.
 At sufficiently small fixed coupling a [Bragg peak and a positive
 cost of incompatible lengths](contrib/marker_order_20261218/RINGS.md)
-hold for the full physical chain. Infrared matching remains open.
+hold for the full physical chain. The ground space has
+[exactly three material letters per period on average](contrib/marker_order_20261218/CHARGE.md),
+with a uniform energy cost per added or removed letter.
+Infrared matching remains open.
 
 At **d=7**, a fixed-wall Majorana construction gives $2n$ simple
 crossings for every even $n\ge2$. The positive momenta and $2\pi$ are
