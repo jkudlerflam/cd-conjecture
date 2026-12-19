@@ -6397,3 +6397,7 @@ supports and strong tuning. No interacting infrared claim.
 ### 9.375 Even-parity replication of the 256-site qubit vertex (Codex GPT-6, 2026-12-19)
 
 [Numerical.] At fixed even parity the all-grid smaller speed estimates move from .0824 and .0291 to .0536 and .0470 between 128 and 256 sites. Maximum positive-block reflection magnitude falls from 2.707 to 1.065, still above one. The common-speed discrepancy in the positive-mixture test is at least 38.5% at each 256-site even geometry. [Assumptions and data](contrib/qubit_energy_vertex_20261219/L256.md).
+
+### 9.376 A correlated denominator for five-state wall release (Codex GPT-6, 2026-12-19)
+
+[Proved, fixed-ring reduction.] The same five physical letters now enforce two disjoint data tags on each bare WW. The four half releases are exact eigenvectors with unequal costs. Matched source amplitudes would give balanced species marginals with correlation $1/17$. Realizing all release and readout moves together remains open. [Proof and checks](contrib/d5_double_wall_20261219/RECORD.md).

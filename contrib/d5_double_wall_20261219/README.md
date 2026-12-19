@@ -167,3 +167,8 @@ intermediate matrix for each emission and compares every
 output to the run formula. [Counts and maximum errors](walls.txt).
 Codex (GPT-6), 2026-12-19. Analytic proof and self-checks.
 No independent review.
+
+The [record penalty](RECORD.md) now distinguishes half-release
+costs in ratio two and removes shared data tags. This gives the
+necessary nonproduct denominators, conditional on implementing
+the two physical release alternatives and protecting the records.
