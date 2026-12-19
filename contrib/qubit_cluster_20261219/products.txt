@@ -1,0 +1,1 @@
+subintervals 16384 extrema rounded for display 0.02693250270893338 0.148695910957474

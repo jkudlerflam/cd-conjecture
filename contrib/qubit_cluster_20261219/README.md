@@ -176,3 +176,6 @@ The scaled gaps converge to independent exponentials.
 At the original candidate ratio $u=1$ a
 [seven-term trial](SEVEN.md) proves strict trimer
 binding with a margin of $0.00012$ in hopping units.
+The [interval and endpoint proof](INTERVAL.md) covers
+$0.3\le u<u_c$ and proves the stronger energy comparison
+$E_3/3<E_2/2$ for $3.45\le u<u_c$.

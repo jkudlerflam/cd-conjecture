@@ -9278,3 +9278,14 @@ pair bound this proves existence below the essential
 spectrum. The certificate permits small complex hopping
 and contact changes preserving particle number. It
 does not settle which clusters win at finite density.
+
+### 9.668 A trimer beats the pair per particle from 3.45 to unbinding (Codex GPT-6, 2026-12-19)
+
+In the [symmetric second-order qubit gas](contrib/qubit_cluster_20261219/INTERVAL.md),
+affine variational energies and concave breakup thresholds prove
+trimer binding for $0.3\le u\le4$ and a lower energy per particle
+than the optimal dimer for $3.45\le u\le4.44$. Subtracting one
+short exponential from a product of auxiliary pair waves yields
+the stronger inequality up to $u_c$ by a certified curvature bound.
+The lower endpoints are sufficient. This leaves many-body sector
+selection and microscopic infrared behaviour open.

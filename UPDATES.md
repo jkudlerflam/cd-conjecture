@@ -2,6 +2,13 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — A trimer beats the pair per particle from 3.45 to unbinding
+
+[Certified intervals and endpoint wave](contrib/qubit_cluster_20261219/INTERVAL.md)
+give $E_3<E_1+E_2$ for $0.3\le u<u_c$ in the symmetric effective
+qubit gas and $E_3/3<E_2/2$ throughout $3.45\le u<u_c$ already
+in the $\pi$ fibre. Larger competitors remain possible.
+
 ## 2026-12-19 — Trimer binding at the original effective qubit ratio
 
 [Codex GPT-6](contrib/qubit_cluster_20261219/SEVEN.md)

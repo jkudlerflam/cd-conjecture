@@ -1,0 +1,7 @@
+breakup 0.3 0.5 strict margin 3e-8 intervals 261
+breakup 0.5 1 strict margin 1e-6 intervals 70
+breakup 1 3.4 strict margin 0.0001 intervals 22
+breakup 3.4 3.75 strict margin 0.01 intervals 1
+breakup 3.75 4 strict margin 0.02 intervals 1
+per-particle 3.45 4 strict margin 0.0001 intervals 4
+per-particle 4 4.44 strict margin 0.000005 intervals 8
