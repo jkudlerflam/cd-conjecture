@@ -1,0 +1,7 @@
+rms 4.81613
+sampled leakage 0.207 0.212 4.964e-06
+sampled leakage 0.2 0.22 0.0001406
+sampled leakage 0.75 0.85 0.0002538
+sampled leakage 0.99 1.0 1.072e-06
+parity 0 entries 2025 max_error 1.443e-15
+parity 1 entries 2025 max_error 1.776e-15

@@ -6759,3 +6759,16 @@ three Wick pairings and a normalized third moment.
 The [contraction](contrib/qubit_four_current_20261219/four.py)
 is tested in both parities. This is a conditional
 Gaussian-current test. Codex GPT-6, no independent review.
+
+### 9.409 Testing a single Gaussian phase in the staggered qubit pairs (Codex GPT-6, 2026-12-19)
+
+[Point identities and protocol](contrib/qubit_pair_vertex_20261219/README.md).
+For the physical four-term qubit chain, test the staggered
+$P_2$ quadratures as one vertex $B+i\sqrt t K$. Neutral
+four-point moments must factor into ratios of pairs.
+Linear Gaussian currents additionally give telescoping
+three-point ratios and a second-derivative test. These
+conditional identities permit an arbitrary even independent
+common angle, inhomogeneous amplitudes and arbitrary covariance.
+Smearing, carrier leakage and finite-state errors matter.
+They do not alone identify a compactification or a Virasoro charge.
