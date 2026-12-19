@@ -7437,3 +7437,17 @@ certify eight simple slopes of each sign. The weak
 phase and the small velocities remain substantial
 costs. The claim concerns the leading free band
 and its simultaneous limits.
+
+### 9.467 A positive stress response invariant under bond redistributions (Codex GPT-6, 2026-12-19)
+
+[Proved.] For [open problem 2](README.md#open-problems)
+the [positive response](contrib/centred_stress_20261219/README.md)
+is exactly independent of nearest-neighbour
+telescoping changes. A [finite free-chain estimate](contrib/centred_stress_20261219/BOUND.md)
+uses variation of the occupied projections and
+needs no speed floor. At regular crossings the
+small-momentum coefficient is at most
+$\log_2 d/(24\pi)$ for this class. [Numerical.]
+[Direct spin tests](contrib/centred_stress_20261219/QUBIT.md)
+include a ground parity for which the unconstrained
+sea gives the wrong response.
