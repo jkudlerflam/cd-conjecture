@@ -8581,3 +8581,18 @@ eight dimensions before energy normalization, and the
 gap persists on explicit relative neighborhoods.
 These selectors remove the internal guard hierarchy.
 The read and pair couplings remain in the cell model.
+
+### 9.609 The staggered qubit peak at energies of order $p^3/\lambda^2$ (Codex GPT-6, 2026-12-19)
+
+[Proved.] In the one-qubit three-term line at bounded
+$h/(p^2\lambda)$, $p=|g|\to0$, $\lambda=\log(1/p)$, a
+[smooth sign of a staggered block](contrib/qubit_slow_majorana_20261219/CENTRAL_PEAK.md)
+of length $n\asymp\lambda^6$ has excitation energy at most
+$Cp^2/(\lambda n)$. Localizing both factors in the response
+to blocks with atypically small magnitude saves two powers
+of the logarithm. Averaging over order $\lambda/p$ translates
+and returning to the physical bond gives weight at least
+$d_*^2-\delta$ simultaneously in $|k-\pi|\le K_\delta p/\lambda$
+and $[0,K_\delta p^3/\lambda^2]$. A unique even ground vector
+excludes static weight there. Without uniqueness this allows
+a frozen staggered component. No fixed-coupling CFT follows.

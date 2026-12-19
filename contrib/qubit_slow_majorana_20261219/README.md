@@ -347,3 +347,10 @@ a compression to commuting block observables.
 The [discrete sign comparison](BEYOND.md) extends the
 two-peak staggered order to $1\ll R\ll\log(1/p)/p$ in
 invariant ground states with bounded scaled detuning.
+
+The [joint energy and momentum bound](CENTRAL_PEAK.md)
+puts the two-peak weight of the physical bond within
+$O(p/\lambda)$ of momentum $\pi$ and $O(p^3/\lambda^2)$
+of zero energy, up to any fixed loss. This includes
+static weight and gives a positive even gap upper bound
+on that scale for a unique even ground vector.
