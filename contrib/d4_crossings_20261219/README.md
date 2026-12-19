@@ -248,3 +248,46 @@ to the specification of this witness. Existence of
 arbitrary such counts, stability of the interacting band
 at fixed couplings and microscopic Virasoro charge are
 all separate open questions. [Numerical printout](cross.txt).
+
+## Direct power check
+
+A second [implementation](direct.py) checks the four
+members $n=2,4,6,8$ without using the terminal recurrences
+or plane rotations to produce its matrix. Run `python3 direct.py`
+with the same dependencies in about one second.
+[Output](direct.txt). Both implementations are by the
+same author. This test shares the root bracketing and
+final sign test with the first, and concerns the payload
+transfer after selection.
+
+For each incoming position and species, multiply by the
+literal walk on the left. Each block is an integer sum
+of ordered words in the $\alpha_i$. A fresh left factor
+toggles its bit in the word with the sign given by the
+number of lower indices. These words are orthonormal
+in normalized trace, as their bit-flip patterns differ.
+Thus the empty-word coefficients give all power traces
+divided by $2^n$. Newton identities give a trial monic
+polynomial of degree $2(n+1)$. The script checks directly
+that this polynomial of the matrix annihilates both
+species at position zero. These columns generate the
+whole path by repeated hopping since the hops are
+invertible. The simple real roots then give projections
+by polynomial division and the derivative, as in the
+[two-bit certificate](../d4_domain_reader_20261219/ASYMMETRIC.md#spacing-and-arithmetic-certificate).
+All powers through the required degree are retained on
+the terminal blocks.
+
+For each excited projector and each terminal take the
+normalized trace against $\alpha_i$ of
+$V^\dagger P_{\rm exc}^{jj}(Y_c/i_{\rm im})V$,
+where $V$ is the block of the ground projector from
+the initial species-zero column to that terminal.
+This is an inner product of word coefficients, moving
+$\alpha_i$ to the right of $V$ on the bra side.
+The script checks that the diagonal terminal blocks
+use words of length at most one. After multiplying
+the two profiles with the inverse gap sums, divide by
+the square of the initial species-zero weight. Every
+ball entry overlaps the first calculation and all
+determinant signs repeat.

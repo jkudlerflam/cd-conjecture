@@ -1,0 +1,4 @@
+n 2 overlap yes  direct signs - +
+n 4 overlap yes  direct signs + - +
+n 6 overlap yes  direct signs - + - +
+n 8 overlap yes  direct signs + - + - +
