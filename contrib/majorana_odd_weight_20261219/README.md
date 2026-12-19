@@ -4,6 +4,9 @@ For translation-invariant operators with rationally
 independent angles, [exact momentum separation](MOMENTUM.md)
 applies at **every** even $n$, including those below the
 threshold for the norm bound on spatial sums.
+The [first shared momentum of opposite parities](COLLISION.md)
+occurs at $J^{-n/(n+2)+o(1)}$ above the spin ground at
+almost every point of the [single five-state schedule](CURVE.md).
 
 ## Claim
 

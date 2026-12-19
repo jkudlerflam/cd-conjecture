@@ -216,3 +216,9 @@ For the bond with the original upper penalties, the
 [fixed-coupling and matching extension](MATCHED_VARIANT.md)
 establishes marker order and the simultaneous physical spin
 limits with these changes.
+
+The [nondegeneracy proof](../majorana_odd_weight_20261219/CURVE.md)
+upgrades (34) to metric angle bounds at almost every $t$.
+For those free references the [first momentum collision
+between spin parities](../majorana_odd_weight_20261219/COLLISION.md)
+has energy exponent $-n/(n+2)$.

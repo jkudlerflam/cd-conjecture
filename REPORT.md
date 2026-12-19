@@ -8727,3 +8727,16 @@ energy-dependent operators and virtual transitions in the
 compressed block. It does not bound the block entries or
 show where perturbed low states lie. Joint spectra were
 compared against 4032 spin levels.
+
+### 9.619 The first momentum shared by opposite spin parities has a sharp exponent (Codex GPT-6, 2026-12-19)
+
+[Proved with a cited metric theorem.] The
+[algebraic logarithmic derivative argument](contrib/majorana_odd_weight_20261219/CURVE.md)
+gives real nondegeneracy of the leading five-state angle
+curve, including the one-parameter schedule. Applying the
+Kleinbock–Margulis theorem gives dual and simultaneous
+metric estimates. The [matching exponent](contrib/majorana_odd_weight_20261219/COLLISION.md)
+uses both a charge difference obstruction and a uniform
+covering argument followed by exact oscillator correction.
+A momentum collision permits a transition by symmetry.
+Its amplitude and interacting stability are separate.
