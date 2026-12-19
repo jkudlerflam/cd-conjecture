@@ -8552,3 +8552,12 @@ This bypasses the unprojected record requirement in the
 effective model. An exact test covers the 17 vanishing
 expectations. The required state, source and microscopic
 implementation are distinct from the five-state leg proof.
+
+### 9.606 Sharp boundary size for the coherent Bell read (Codex GPT-6, 2026-12-19)
+
+**[Proved.]** A [three-bit obstruction](contrib/coherent_guard_20261219/MINIMUM.md)
+uses orthogonality of the conditional vectors of a
+one-plus-two boundary state. A vanishing joint parity
+and cancellation of each unwanted string force one
+individual parity mean to vanish. This proves optimality
+of the four-bit example for that termwise requirement.
