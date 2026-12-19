@@ -17,8 +17,9 @@ selects every odd period from 841 through 1049 by varying a single
 site price. At period 1029 the exact ground space has 512 free
 logical qubits per cell. This includes every sector at fixed finite
 couplings on sufficiently long compatible rings. The bond has four
-reversible pairs, with a narrow price window. These finite examples
-leave dynamics of the free qubits and a growing charge open.
+reversible pairs, with a narrow price window. [Quadratic qubit bulks](contrib/d3_flat_wall_20261219/LIMIT.md)
+with static walls have a uniform ceiling on the selected gap's exact
+degeneracy. Dynamics of the free qubits and a growing charge remain open.
 
 At **d=4** a [single attractive wall contact](contrib/d4_boundary_20261219/README.md)
 selects exactly one carrier and any prescribed number of ordered

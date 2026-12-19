@@ -232,3 +232,7 @@ with NumPy in under a second. It compares the complete physical
 spin spectra at 3 through 9 sites and evaluates the path at the
 example price $\mu=-0.57358$. [Script](spin_check.py) and
 [output](spin_check.txt).
+
+The [quadratic-bulk limit](LIMIT.md) proves a uniform
+finite ceiling for this static-wall mechanism even with
+arbitrary boundary fields and quadratic qubit bulk.

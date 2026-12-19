@@ -7803,3 +7803,16 @@ in the stated basis, with four reversible pairs and four bond
 diagonals. The gap is uniform in volume at each point. These
 are finite static selections. The degeneracy alone gives no
 Virasoro charge.
+
+### 9.498 A uniform ceiling for exact qubit labels between static qutrit walls (Codex GPT-6, 2026-12-19)
+
+**[Proved.]** A [quadratic-bulk obstruction](contrib/d3_flat_wall_20261219/LIMIT.md)
+allows arbitrary couplings depending on the selected length. A twisted
+periodic comparison bounds single-particle multiplicities, with at
+most four ground states after the physical parity constraint unless
+there is a flat band. The exceptional symbols give independent spins,
+Ising products or the perpendicular-axis $XY$ interaction. In the
+last case compactness of the two normalized reflection factors
+forces some shorter gap with strictly better density at every
+sufficiently large proposed period. The result concerns exact
+ground labels with static walls.
