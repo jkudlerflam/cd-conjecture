@@ -1,0 +1,3 @@
+7/10 20 output shapes, quadratic correction before b0^2 818/297675
+1 20 output shapes, quadratic correction before b0^2 120464/297675
+2 20 output shapes, quadratic correction before b0^2 519284/297675

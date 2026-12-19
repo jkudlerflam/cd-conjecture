@@ -231,3 +231,8 @@ The [five-hole response](FIVE_HOLES.md) is finite at zero
 energy. Subtracting it with squared amplitude $16/9$ gives
 a combined coefficient between $0.1163268464$ and
 $0.1163268465$ at $u=1$.
+A [local dressing of one hole into five](SHIFT.md)
+transfers the combined shift $\alpha(u)$ to the physical
+pressure. At $z=\epsilon^2 b$ the limiting density
+deficit divided by $|\epsilon|$ is
+$\sqrt{(b-\alpha(u))_+}/(4\pi\sqrt u)$.

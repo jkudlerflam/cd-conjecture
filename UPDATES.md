@@ -2,6 +2,16 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — The physical qubit edge shifts on the fourth-order temperature scale
+
+[Proved.] A [many-hole comparison](contrib/qubit_cluster_20261219/SHIFT.md)
+gives the full shifted pressure and density crossover for
+physical nearest-neighbour qubits. For $z=\epsilon^2 b$
+the zero-temperature density deficit divided by
+$|\epsilon|$ tends to $\sqrt{(b-\alpha(u))_+}/(4\pi\sqrt u)$.
+The shift is positive at $u=1$ and changes sign near
+$0.955881462$.
+
 ## 2026-12-19 — A certified five-hole response and its sign change
 
 [Proved, computer-assisted.] The [zero-momentum

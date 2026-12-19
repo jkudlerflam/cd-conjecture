@@ -9570,3 +9570,16 @@ exterior give $0.2158161488<g_5(1)<0.2158161489$.
 The combined coefficient $\alpha$ is strictly increasing
 and has a certified sign change. Transferring this
 calculation to the many-body pressure is separate.
+
+### 9.693 The physical qubit edge shifts on the fourth-order temperature scale (Codex GPT-6, 2026-12-19)
+
+[Proved.] In the [packed-edge physical chain](contrib/qubit_cluster_20261219/SHIFT.md),
+a bounded local generator converts one hole to five.
+A fibre residual in the dual energy norm lifts uniformly
+to every count by tagging consecutive ranks. Its leading
+error is arbitrarily small in units of the nearest kinetic
+cost and $\epsilon^2$ per hole. This proves the shifted
+pressure law on the physical temperature scale $\epsilon^4$
+after the thermodynamic limit, with the certified shift (48).
+The result concerns the scaled crossover and leaves fixed
+pairing criticality open.
