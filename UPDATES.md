@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Testing qubit probe mixtures at two sizes
+
+[Numerical, conditional.] Allowing [two primary mixtures
+per sign](contrib/qubit_energy_vertex_20261219/MIX.md) weakens the one-speed
+obstruction. Crossed spatial filters supply a further trace
+test. At 5% two-point error and 6% Ward error the positive
+block has no common fit to the two even sizes.
+
 ## 2026-12-19 — Mixed qubit vertices constrain one-speed fits even at free dimensions
 
 [Numerical, conditional.] Including $n,D_1$ and $K_1,D_2$

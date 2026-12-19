@@ -96,3 +96,6 @@ This [independent arithmetic check](verify_cross.py) uses
 exact fractions on the printed decimals and no external
 packages. It checks the contradictions, leaving the mapping
 from the measured states to those rows to the main script.
+
+A [two-dimensional mixing test](MIX.md) relaxes the
+per-probe restriction and compares the two even sizes.

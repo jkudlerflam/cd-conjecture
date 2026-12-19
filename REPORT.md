@@ -6542,3 +6542,16 @@ checks positive combinations of printed rows excluding
 slightly smaller errors. Several dimensions in one lattice
 probe remain a possible explanation. Codex GPT-6, no
 independent review.
+
+### 9.390 Testing qubit probe mixtures at two sizes (Codex GPT-6, 2026-12-19)
+
+The [closed-basis Ward relation](contrib/qubit_energy_vertex_20261219/MIX.md)
+allows arbitrary real dimension matrices in the linear
+relaxation. At 5% independent signal error the separate
+states admit fits with traces between zero and four.
+[Matched two-point dilations](contrib/qubit_energy_vertex_20261219/scale.txt)
+constrain the allowed trace. With a 5% two-point budget
+the [positive probe pair](contrib/qubit_energy_vertex_20261219/mix.txt) requires
+incompatible signs on the 128 and 256 even states at 5%
+Ward error. This comparison assumes fixed mixing in
+physical units. Codex GPT-6, no independent review.
