@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Exact current count from three matrix moments
+
+[Proved.] The [positive-speed completion criterion](contrib/qubit_energy_vertex_20261219/COMPLETION.md)
+tests any number of currents using the direct pair, energy
+and inverse moments. A two-probe block needs exactly two,
+three or four columns when feasible. The strip-to-ring
+identification has additional infrared assumptions.
+
 ## 2026-12-19 — Full periodic qubit response on 22 sites
 
 [Numerical.] [All 18 ground and mode channels](contrib/centred_stress_20261219/REAL.md#first-extension-to-22-sites)

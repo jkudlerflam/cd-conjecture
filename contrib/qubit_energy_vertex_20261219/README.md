@@ -170,3 +170,8 @@ amplitude or assuming Gaussian factorization.
 A [mixed energy-flux vertex](FLUX.md) links the two
 symmetry blocks and tests their mode assignments
 with a physical energy-current insertion.
+
+A [matrix completion theorem](COMPLETION.md)
+combines the strip moments with a periodic inverse
+Gram to test any number of currents, and determines
+the minimum for a two-probe sign block.

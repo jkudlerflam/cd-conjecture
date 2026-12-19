@@ -7675,3 +7675,16 @@ uses a common inverse for energy and the four probes.
 At 1.783 the all-probe diagnostics are 0.704 and 0.546
 compared with 1.324 and 0.954 at 20. No charge follows from
 these sizes. The signed residuals are below $1.35\,10^{-10}$.
+
+### 9.487 Exact current count from three matrix moments (Codex GPT-6, 2026-12-19)
+
+[Proved.] Whiten by the pair metric and call the energy
+and inverse-square moments $P,R$. Then
+$R^{1/2}-P^{-1}\succeq0$ with kernel invariant under
+$R^{1/2}$ is necessary and sufficient for a positive
+finite current realization of these three matrices.
+The [construction](contrib/qubit_energy_vertex_20261219/COMPLETION.md)
+uses at most twice the probe rank and gives the exact
+minimum at rank two. This addresses direct moments
+only, conditional on operator matching for a lattice
+application.
