@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — A quantitative bound on adding a third domain-reader state
+
+**[Proved, direct interior steps.]** A [four-state boundary](contrib/d4_domain_reader_20261219/NEUTRAL.md)
+with a third neutral state misses the independent reading
+table by at least half the combined hop magnitude in
+Frobenius norm. This covers arbitrary complex encodings
+and neutral hopping. Codex GPT-6, no independent review.
+
 ## 2026-12-19 — Gapping the spectator Majoranas with one physical Pauli product
 
 **[Proved, first-order splitting.]** A [same-group bond](contrib/d4_domain_reader_20261219/SPECTATOR.md)

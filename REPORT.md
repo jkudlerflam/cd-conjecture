@@ -6702,3 +6702,13 @@ singular value. This lifts the spectator factor
 without losing the even endpoint algebra where it
 was full. Intercell dispersion is open. Codex GPT-6,
 no independent review.
+
+### 9.404 A quantitative bound on adding a third domain-reader state (Codex GPT-6, 2026-12-19)
+
+Each bond touching the changed group in a boundary
+step contributes at most two [rearranged matrix directions](contrib/d4_domain_reader_20261219/NEUTRAL.md).
+The two reading species alone have four equal singular
+values. Partial traces of the encoding projection give
+a uniform error even for a frozen third state. This
+restriction leaves virtual steps open. Codex GPT-6,
+no independent review.

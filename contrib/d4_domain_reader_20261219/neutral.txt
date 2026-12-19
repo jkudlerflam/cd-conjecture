@@ -1,0 +1,5 @@
+extra/k 0.0 minimum error/k 1.1893762
+extra/k 0.25 minimum error/k 1.1671860
+extra/k 0.5 minimum error/k 1.1925291
+extra/k 1.0 minimum error/k 1.2368646
+extra/k 2.0 minimum error/k 1.4673481

@@ -202,3 +202,7 @@ dimension $2^{\lceil n/2\rceil}$.
 An [additional Pauli product](SPECTATOR.md) gaps the
 spectator Majoranas at first order on even tapes,
 leaving $2^{n/2}$ states and a polynomial gap bound.
+
+A [direct-step bound](NEUTRAL.md) rules out adding a
+neutral third reader on the same two boundary sites
+while retaining the two-state table on one bond step.
