@@ -1,0 +1,6 @@
+0 scaled sums 2 1.1894306
+1 scaled sums 0.62604538 0.21632955
+8 scaled sums 0.35801057 0.06418241
+64 scaled sums 0.32324979 0.052334173
+512 scaled sums 0.31689144 0.053638357
+10 even packet commutators agree to 1e-12

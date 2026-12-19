@@ -8102,3 +8102,7 @@ The [local comparison](contrib/qubit_seven_20261219/LOCAL.md) removes the large 
 ### 9.535 Physical interval entropy on seven consecutive qubits (Codex GPT-6, 2026-12-19)
 
 The [qubit transfer](contrib/qubit_seven_20261219/MATCHING.md) bounds decoded parent excess and sampling error on an arbitrary invariant low-excess state. Applied to the recorded five-state parent and signed four-state members it gives physical entropy, thermal slopes and centred spectral comparisons. All results use moving windows. The origins freeze in the leading limit.
+
+### 9.536 Projected qubit response on growing packets (Codex GPT-6, 2026-12-19)
+
+The [smoothed annihilator proof](contrib/qubit_slow_majorana_20261219/PACKETS.md) separates the two site parities before summing, and keeps the slow anticommutator without reordering. The resulting operator estimate avoids a square-root loss in packet length. Fourier and finite Clifford checks accompany the analytic bounds.
