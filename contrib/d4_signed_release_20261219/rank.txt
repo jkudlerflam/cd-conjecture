@@ -1,0 +1,4 @@
+4 bits, 3 rows, 2 columns, rank 2
+6 bits, 5 rows, 4 columns, rank 4
+8 bits, 7 rows, 6 columns, rank 6
+23 bits, 22 rows, 4 columns, rank 4

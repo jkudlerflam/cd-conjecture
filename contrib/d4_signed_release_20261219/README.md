@@ -167,3 +167,6 @@ The [complete sixth-order operator](QUANTUM.md) also has
 one-tape quantum dynamics. A single scaled right read gives
 connectivity on all bits. Without reads the last bit per tape
 is conserved. In either case commutators spread across a marker.
+The [interaction rank](RANK.md) is at least $k$ for
+$n\ge4k+7$ and generic ordinary hop near the tied value.
+The proof counts shortest walks between two contacts.

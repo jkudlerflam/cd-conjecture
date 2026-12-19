@@ -9430,3 +9430,17 @@ and on the first $n-1$ at zero read (nine pairs). The mixed
 differences across each marker then give nonzero third nested
 commutators with observables on the next tape. This is a
 fixed-layout finite-ring result and gives no velocity estimate.
+
+### 9.682 Linear growth of interaction rank at four physical states (Codex GPT-6, 2026-12-19)
+
+[Proved, fixed rings.] For the [signed four-state
+selector](contrib/d4_signed_release_20261219/RANK.md), vary
+the ordinary hop slightly below $1/4$ at fixed tied stack prices
+and recompute the spacing price. Mixed differences at one
+switch background give an operator Schmidt rank lower bound
+$k$ modulo single-tape terms for $n\ge4k+7$, except at finitely
+many hops per length. The shortest positive return via two
+contacts has a normalized count polynomial after a common
+denominator is cleared. The column degrees increase by two.
+This also works on the nine-pair model with last bits fixed
+to zero. The infrared implications remain open.
