@@ -2,6 +2,13 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — A power beyond the qubit quartet scale
+
+[Proved.] With the moving quartet scalar subtracted, the [physical
+pressure comparison](contrib/qubit_cluster_20261219/PAST_FOUR.md)
+extends to $\epsilon^2\le\lambda^{3/2-d}$ for some $d>0$,
+including the angular threshold and a neighbourhood above it.
+
 ## 2026-12-19 — Uniform power estimates at the moving quartet momentum
 
 [Proved.] A [four-step loop and a phased trace estimate](contrib/qubit_cluster_20261219/MOVING_FOUR.md)

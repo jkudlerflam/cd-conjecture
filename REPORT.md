@@ -10028,3 +10028,14 @@ the three relative gradients. The power localization and
 are uniform, even for logarithmically small tilt, on retaining
 the phase in the common-input test. This yields an energy-dual
 residual with no direct $|k|$ loss.
+
+### 9.756 A power beyond the qubit quartet scale (Codex GPT-6, 2026-12-19)
+
+[Proved.] Use a coarser subcritical scale and the uniform
+moving-fibre estimates to compare physical spin pressure directly
+to the conserving gas. [Equation (42)](contrib/qubit_cluster_20261219/PAST_FOUR.md)
+has error $O(\lambda^{3+a}/B)$ for some $a>0$ even for
+$\sin^2(2k)B\le(1+d/2)q_*$ and $\epsilon^2\le\lambda^{3/2-d}$.
+The physical density, entropy and state conclusions at $q<q_*$
+survive with this larger pairing allowance. At unbounded quartet
+ratios one retains the angle-dependent scalar.
