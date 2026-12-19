@@ -1,0 +1,12 @@
+J=128 max normalized error 0.107175 omitting filled spectator 1.99743
+  no insertion at aspect 1.3, predicted omit/include ratio 1.0000000
+J=129 max normalized error 0.106195 omitting filled spectator 1.9959
+  no insertion at aspect 1.3, predicted omit/include ratio 0.9986121
+J=512 max normalized error 0.024193 omitting filled spectator 1.99982
+  no insertion at aspect 1.3, predicted omit/include ratio 1.0000000
+J=513 max normalized error 0.0241458 omitting filled spectator 1.99523
+  no insertion at aspect 1.3, predicted omit/include ratio 0.9454858
+J=2048 max normalized error 0.00601765 omitting filled spectator 1.99998
+  no insertion at aspect 1.3, predicted omit/include ratio 1.0000000
+J=2049 max normalized error 0.00601474 omitting filled spectator 1.9997
+  no insertion at aspect 1.3, predicted omit/include ratio 0.9410610

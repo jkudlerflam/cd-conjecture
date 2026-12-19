@@ -6239,3 +6239,14 @@ applies to the full selected space with either termination.
 Under the unit-termination selector the thermal bound covers
 all other wall patterns. The reduction is in discrete time
 and requires a separate fermionic universality argument.
+
+### 9.348 Spin trace offsets with an occupied background at eight states (Codex GPT-6, 2026-12-19)
+
+**[Proved for free spin rings.]** The [trace calculation](contrib/d8_torus_20261219/OFFSETS.md)
+uses $2F$ crossings, either slope ordering and arbitrary
+negative rank $r$ at a root-free cut. The integer shift $Jr$
+can change the parity coset even without a charge insertion.
+A three-orbital test with two crossing bands checks the formula
+through $J=2049$. The corresponding extension of the interacting
+fermion input P is open. It would give the low spectral counts
+for the eight-state action of §9.347.

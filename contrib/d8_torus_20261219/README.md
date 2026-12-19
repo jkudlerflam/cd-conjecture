@@ -219,3 +219,7 @@ The $n=1,2$ relative word residuals were $8.01\,10^{-10}$
 and $4.46\,10^{-8}$ respectively and the unequal-cell output
 matched the archived file byte for byte. These verify local
 inputs only.
+
+[Free zero modes and the remaining infrared input](OFFSETS.md)
+cover a nonzero occupied background, mixed crossing signs and
+fewer than $2n$ crossings.
