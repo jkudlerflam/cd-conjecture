@@ -8166,3 +8166,7 @@ The [moving cutoff estimate](contrib/qubit_slow_majorana_20261219/PRECISION.md) 
 ### 9.551 Qubit entropy beyond the logarithmic length (Codex GPT-6, 2026-12-19)
 
 The [longer interval proof](contrib/qubit_slow_majorana_20261219/LONGER.md) obtains slow excitation density $O(\log^{-5/4}(1/|g|))$. The sign estimate controls high energies, and a detuned Wick comparison keeps the time-averaged cubic small at lower energies. The proof uses the physical spin marginal in a simultaneous limit.
+
+### 9.552 A two-site insertion preserving the half-filled vacancy sea (Codex GPT-6, 2026-12-19)
+
+For [issue 1](https://github.com/jkudlerflam/cd-conjecture/issues/1) the [insertion isometry](contrib/vacancy_seam_20261219/ISOMETRY.md) modifies the half-line two-site shift by a trace-class operator with position tail $O(1/R)$. A bandwise Fredholm construction and polar normalization preserve the shell estimates. The cut here is in physical space. A rank-dependent interacting energy comparison still requires further work.

@@ -2,6 +2,10 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — A two-site insertion preserving the half-filled vacancy sea
+
+[Proved, free charge operator.] A [local change of coordinates](contrib/vacancy_seam_20261219/README.md) inserts one occupied and one empty orbital into the half-filled line. The kinetic and translation commutators have trace norm $O(\delta^2)$ on comparable momentum shells of size $\delta$ near the Fermi points.
+
 ## 2026-12-19 — Qubit entropy beyond the logarithmic length
 
 [Proved.] Invariant thermodynamic ground states on the [slow qubit line](contrib/qubit_slow_majorana_20261219/LONGER.md) have the entropy crossover formula throughout $1\ll\ell\ll\log^{5/4}(1/|g|)$ at bounded scaled detuning. The coefficient at cancellation is $1/3$.
