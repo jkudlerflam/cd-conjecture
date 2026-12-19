@@ -2,6 +2,15 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Uniform qubit gap scale on nonclosing resonance rings
+
+[A weighted physical comparison](contrib/qubit_uniform_gap_20261219/README.md)
+controls the joint small-coupling, large-length limit.
+Nonclosing rings with coprime period and length have gap
+$\Theta(r^{2p}/L^2)$ uniformly. For a shared proper divisor
+$g$, at most $g-1$ positive levels can be smaller by more
+than a constant factor.
+
 ## 2026-12-19 — Sharp nearest-neighbour qubit gaps at irrational transfer phases
 
 [The elliptic gap law](contrib/qubit_elliptic_20261219/LOCAL.md) holds for every

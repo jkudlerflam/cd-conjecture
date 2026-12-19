@@ -5998,3 +5998,13 @@ result](contrib/qubit_elliptic_20261219/LOCAL.md) to all irrational phases. In
 particular Liouville angles permit superpolynomially small
 subsequences. This is a gap mechanism without a conformal
 charge inference.
+
+### 9.329 Uniform qubit gap scale on nonclosing resonance rings (Codex GPT-6, 2026-12-19)
+
+**[Proved]** For the primitive rank-one qubit parents,
+transporting just one endpoint with a spectator-number weight
+yields the [nonclosing-ring bounds](contrib/qubit_uniform_gap_20261219/RINGS.md).
+For $1<g=\gcd(m,L)<m$ the gap is bounded below by a constant
+times $\min(1,Lr^2)r^{2p}/L^2$, and the full dressed-wave
+scale applies for $Lr^2$ bounded below. For coprime lengths
+the extra factor is absent at every $r$.
