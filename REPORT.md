@@ -8804,3 +8804,16 @@ missing realigned step by $(1+2\sqrt2)$ times the exterior
 error. The bound covers the specified successive high
 limits and sources. It leaves other virtual routes open.
 Complex five-site contractions check the physical signs.
+
+### 9.625 All square-root bond sources in the pure-wall four-state hierarchy (Codex GPT-6, 2026-12-19)
+
+[Proved.] Removing scalar and gradient terms reduces the
+intermediate bond to the former virtual paths with two
+new singleton corrections and direct shifts. The
+[uniform estimate](contrib/d4_neutral_transport_20261219/TRADEOFF.md) bounds the
+second singular value of the projected shift by 500 times
+the spectator error, independently of invertible test
+conditioning. The proof splits by the two singleton
+cost ratios. Five-site contractions include all intermediate
+group patterns and both extra sources. The theorem leaves
+different hierarchies and non-scalar selection open.

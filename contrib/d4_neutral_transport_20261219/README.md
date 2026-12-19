@@ -224,3 +224,8 @@ additional paths through temporary singleton runs.
 A uniform spectator cost still precludes a decoupled
 unitary neutral hop together with the full read table
 for this class, including limits of singular encodings.
+
+The [full-source theorem](ALL_SOURCES.md) extends the
+tradeoff to every square-root-order bond leaving all
+regular states degenerate in the pure-wall hierarchy,
+including interference through the wrong head.

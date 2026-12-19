@@ -1,0 +1,5 @@
+ratio 1.0 largest missing direction 2 / leakage 0.0
+ratio 0.6 largest missing direction 2 / leakage 0.29861
+ratio 0.2 largest missing direction 2 / leakage 0.339163
+ratio 0.04 largest missing direction 2 / leakage 0.108105
+200 tests including 12 all-mask checks
