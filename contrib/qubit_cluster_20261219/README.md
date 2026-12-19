@@ -313,3 +313,9 @@ A [circulation estimate](CIRCULATION.md) on the tilted
 resonance proves global nonbinding through particle
 counts of order $1/|\sin 2k|$. The estimate includes
 the imaginary hopping and is uniform over momenta.
+At that same tilted resonance a [complex ordered wave](FIRST_CLUSTER.md)
+binds at a count of order $1/|\sin 2k|$. Thus the
+first binding count diverges, and open sets can be
+found where any prescribed finite list of small
+clusters passes the global nonbinding test yet a
+larger cluster binds.

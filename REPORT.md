@@ -9709,3 +9709,7 @@ $1.53$. These are results near maximal density.
 ### 9.711 No binding through a growing count on the tilted qubit resonance (Codex GPT-6, 2026-12-19)
 
 **[Proved.]** In the [tilted gas](contrib/qubit_cluster_20261219/CIRCULATION.md), combine the currents of both particles near a contact. The resulting staircase path bounds a union of squares, whose circulation costs only squared differences. Inserting sorted spectators gives at most linear multiplicity in the count. Errors near a third particle are paid by triple exclusion.
+
+### 9.712 An arbitrarily large first binding cluster in the tilted qubit gas (Codex GPT-6, 2026-12-19)
+
+**[Proved.]** The [ordered wave](contrib/qubit_cluster_20261219/FIRST_CLUSTER.md) uses complex phase increments evenly spaced on a semicircle. Combined with the end profiles and a triple cutoff, the odd current yields binding whenever $2|\sin 2k| B_c\cot(\pi/(2N))>h_c$ on the small-tilt resonance curve. The independent circulation lower bound matches the order in count. This concerns the effective gas, with no assumption about its finite-density infrared phase.
