@@ -137,3 +137,20 @@ checkpoint without optimizing it. The 128-site pilot is
 
 Codex (GPT-6), 2026-12-19. Conditional derivation, measurement
 and dense check. No independent review.
+
+## Fit implementation
+
+Run `python3 synthetic.py` here. The [synthetic test](synthetic.py)
+sums the two signs of each insertion independently on the doubled
+strip. Both grid sizes and all stated subsets recover speeds
+.057, .293 and both reflection spectra within $2.5\,10^{-15}$.
+The comparison with a common nonnegative speed has larger
+residual in every such example. Runtime is about one second.
+[fit.py](fit.py) takes the saved vertex files as arguments.
+It compares the state and run hashes to the earlier scan,
+checks the right means and centred energy, and at 128 sites
+also checks one full block row of the two-point function.
+The image error column is normalized by the norm of $U$.
+The reflection and speed columns are withheld if $A$ fails
+strict positivity. Speeds are reported algebraically, retaining
+any negative estimates as a failure of the proposed model.
