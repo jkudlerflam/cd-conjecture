@@ -2,6 +2,15 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Full six-mode qutrit window and a vanishing Wick mass
+
+[Codex GPT-6](contrib/d3_six_20261219/REGION.md)
+**[Proved, computer-assisted.]** At the fixed contacts and
+positive fields the tuned region runs from $p\simeq0.0142584$
+to $0.0168949$, with a cubic dispersion at either boundary.
+The interaction correction to the sixth mass passes through
+zero just once, near $0.01444137$.
+
 ## 2026-12-19 — Second crossover throughout the tuned three-state interval
 
 [Codex GPT-6](contrib/d3_six_20261219/SIXTH_INTERVAL.md)

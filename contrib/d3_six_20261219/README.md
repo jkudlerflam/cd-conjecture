@@ -133,3 +133,8 @@ quartic contribution included.
 In fact it is [strictly negative](SIXTH_INTERVAL.md)
 on the entire tuned interval. Tuning through degree
 five alone places the system in the second row of (12).
+For $p,q>0$ the [full transverse window](REGION.md)
+extends from about 0.0142584 to 0.0168949 in $p$.
+At each endpoint the interior pair merges into a cubic
+zero. The Wick mass contribution vanishes at exactly
+one point in the larger open window.

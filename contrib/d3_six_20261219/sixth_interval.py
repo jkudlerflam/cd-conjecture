@@ -16,11 +16,12 @@ def generate():
             small(P[i], pure)
 
 
-def closed(z):
+def closed(z, *, continuation=False):
     c, d, f, h = (z[key] for key in "CDFH")
     b = 2*c*h
     x = (d*f-c*c-h*h)/b
-    assert -1<x and x<1 and d+f<0 and b<0
+    if not continuation:
+        assert -1<x and x<1 and d+f<0 and b<0
     y0 = (((d-f)/2)**2+(h-c)**2).sqrt()
     y1 = -(f+d)/2
     r = (1+x)/(y0+y1)
@@ -38,7 +39,8 @@ def closed(z):
             else:
                 v = -h*sine[k]-c*sine[k+(-1)**i]
             cov[i,j] = v/arb.pi()
-            assert abs(cov[i,j])<1
+            if not continuation:
+                assert abs(cov[i,j])<1
     return cov
 
 
@@ -57,12 +59,14 @@ def poly(values):
     return at
 
 
-def test():
+def family(verbose=False):
     z, rows = zip(*(read(name) for name in NAMES))
     extra = pure_mass()
     for p, name, s, data in zip(P, NAMES, z, rows):
         assert arb(next(t[2:] for t in Path(name).read_text().splitlines()
                         if t.startswith("p "))).overlaps(p)
+        if not verbose:
+            continue
         c = closed(s)
         assert all(c[w].overlaps(v) for w,v in contractions(s).items())
         term = wick(data,c)
@@ -89,6 +93,11 @@ def test():
         m, a = coeffs(p)
         assert all(m[key].overlaps(s[key]) for key in m)
         assert all(a[w].overlaps(v[w]) for w in a)
+    return q2, c0, d, f, h, bare, coeffs
+
+
+def test():
+    *_, bare, coeffs = family(verbose=True)
     values = []
     count = 1024
     for i in range(count):

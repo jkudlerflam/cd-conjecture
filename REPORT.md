@@ -9147,3 +9147,14 @@ on 1024 closed intervals proves $1500<\Delta_{\rm Wick}<23900$
 and $-66782800<g_6^*<-66763200$ throughout the original
 tuned interval. The physical implications use
 [(12)–(14)](contrib/d3_six_20261219/SIXTH.md).
+
+### 9.656 Full six-mode qutrit window and a vanishing Wick mass (Codex GPT-6, 2026-12-19)
+
+For the [three-state family](contrib/d3_six_20261219/REGION.md)
+the two endpoint determinants are quadratic in $p^2$ and
+have one positive root apiece. The previous simultaneous
+limits apply at every fixed interior point. The fifth and
+sixth cancellation coefficients have opposite signs there.
+Differentiating the elementary expressions gives one Wick
+zero and one minimum of the sixth tuning, both just below
+the previously studied interval.
