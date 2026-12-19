@@ -130,3 +130,6 @@ the original bond are given by (13) and (14).
 The [sixth-order interval calculation](SIXTH_BOUNDS.md)
 gives $-66770950<g_6^*(1/64)<-66770949$ with the
 quartic contribution included.
+In fact it is [strictly negative](SIXTH_INTERVAL.md)
+on the entire tuned interval. Tuning through degree
+five alone places the system in the second row of (12).

@@ -9136,3 +9136,14 @@ At $p=1/64$ the Wick contribution to the mass lies between
 This establishes row two of [(12)](contrib/d3_six_20261219/SIXTH.md)
 at $g_5=g_5^*,g_6=0$. The physical comparison uses simultaneous
 limits.
+
+### 9.655 Second crossover throughout the tuned three-state interval (Codex GPT-6, 2026-12-19)
+
+The [four-node interpolation](contrib/d3_six_20261219/SIXTH_INTERVAL.md)
+uses the even grading of the degree-six mass and removes
+$pq$ from the odd quartics. A substitution in the three
+Fourier integrals gives elementary formulas. Ball evaluation
+on 1024 closed intervals proves $1500<\Delta_{\rm Wick}<23900$
+and $-66782800<g_6^*<-66763200$ throughout the original
+tuned interval. The physical implications use
+[(12)–(14)](contrib/d3_six_20261219/SIXTH.md).

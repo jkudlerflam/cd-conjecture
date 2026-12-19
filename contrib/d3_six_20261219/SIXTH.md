@@ -65,8 +65,8 @@ $1/3$ continuing after the shorter logarithm stops.
 Tuning only through degree five keeps the full coefficient
 $1/2$ for $\ell\ll t^{-2}$, and tuning through degree six
 keeps it through $\ell\ll t^{-11/5}$. These are asymptotic
-coefficients on moving lengths. The [ball evaluation](SIXTH_BOUNDS.md) gives $g_6^*<0$
-at $p=1/64$.
+coefficients on moving lengths. The [interval calculation](SIXTH_INTERVAL.md) gives $g_6^*<0$
+throughout the certified interval.
 
 ## Which coefficients to keep
 

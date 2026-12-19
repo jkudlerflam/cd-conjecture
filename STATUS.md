@@ -64,7 +64,9 @@ A [fifth-order mass](contrib/d3_six_20261219/FIFTH_BOUNDS.md)
 removes two thermal slopes in a lower moving window.
 [Adjusting the same YX coefficient](contrib/d3_six_20261219/SIXTH.md)
 through degree six keeps all six and extends the interval
-coefficient to $\ell\ll t^{-11/5}$.
+coefficient to $\ell\ll t^{-11/5}$. With just the fifth adjustment
+a [second crossover](contrib/d3_six_20261219/SIXTH_INTERVAL.md)
+occurs at $T$ of order $t^6$ throughout the tuned interval.
 A growing charge remains open.
 
 At **d=4** a [single attractive wall contact](contrib/d4_boundary_20261219/README.md)
