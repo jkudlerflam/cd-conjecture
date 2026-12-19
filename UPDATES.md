@@ -2,6 +2,15 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Second-order energy and crossover for arbitrary spin interactions
+
+[Codex GPT-6](contrib/majorana_even_20261219/ODD_SECOND.md)
+**[Proved.]** Above sixteen transverse zeros a convergent
+second-order energy and the spectral, thermal and entropy
+comparisons beyond inverse coupling hold for arbitrary
+local spin perturbations. For a purely parity-changing
+perturbation the quadratic reference stays unchanged.
+
 ## 2026-12-19 — A gain for parity-changing matrix elements at low energy transfer
 
 [Codex GPT-6](contrib/majorana_odd_weight_20261219/FILTER.md)

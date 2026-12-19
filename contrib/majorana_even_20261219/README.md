@@ -206,3 +206,6 @@ counts the original and surviving crossings separately.
 The [interacting interval theorem](INTERACTING.md) transfers
 both logarithms through the rotation and reaches intervals
 $\ell\ll |t|^{-11/10}$ in invariant ground limits.
+The [arbitrary-parity second-order result](ODD_SECOND.md)
+covers more than sixteen crossings, with a smaller
+quantified gain in the scale exponent.

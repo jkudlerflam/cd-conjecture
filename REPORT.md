@@ -9036,3 +9036,14 @@ to $p^{1/50}$. A high packet on the target side is
 inaccessible from the opposite mesh minimum. A local
 probe bound and a separate occupancy bound retain this
 gain for general states, with no angle assumption.
+
+### 9.646 Second-order energy and crossover for arbitrary spin interactions (Codex GPT-6, 2026-12-19)
+
+[Proved] The [general spin comparison](contrib/majorana_even_20261219/ODD_SECOND.md)
+uses the original quadratic chain to filter the odd terms
+and the Wick-corrected chain for the even terms. It gives
+a per-cell error $O(p^\sigma(\mathcal E+p^2))$ for some
+$\sigma>0$. Comparing nearby cutoffs in the same
+thermodynamic ground state problem proves convergence
+of the second-order coefficient without a separate
+nonresonance assumption.
