@@ -8198,3 +8198,7 @@ The [kinetic comparison](contrib/vacancy_seam_20261219/KINETIC.md) pairs the hop
 ### 9.559 The contact law after moving a vacancy boundary (Codex GPT-6, 2026-12-19)
 
 The [output calculation](contrib/vacancy_seam_20261219/OUTPUT.md) resolves the count change on each component of a finite physical test. The input cut theorem gives the same weight to each changed rank. Summation restores the free covariance identity for insertion or deletion. The occupied-site conditioning then gives the material contact law.
+
+### 9.560 Periodic qubit moments through 24 sites (Codex GPT-6, 2026-12-19)
+
+Typhon allocation 18108641 completed successfully. The [24-site data](contrib/centred_stress_20261219/POWERS.md#ring-length-24) pass comparison with the earlier stress and current matrices. The [joint test](contrib/qubit_joint_moments_20261219/README.md) now has 72 exact intervals on rounded inputs. The even-strip joint correction falls from about 36% at 22 to 32% at 24 in mode one but is still about 51% in mode three. These are conditional finite-size consistency tests.

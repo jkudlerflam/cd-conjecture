@@ -153,3 +153,26 @@ bound there. The two-current comparison is more consistent
 at the neighboring 1.772 in the first mode. The latter is
 also the single-liquid control. A low correction cost
 alone does not identify two asymptotic modes.
+
+## Ring length 24
+
+The [24-site run](powers_24.job.json), Typhon allocation
+18108641, completed in 1 hour 57 minutes 32 seconds
+with exit code zero. The largest residuals for the
+two solves are below $3\times10^{-10}$ and
+$2.5\times10^{-9}$. The saved level headers use the
+same amplitude prefixes as the earlier tables.
+
+| $L$ | $h$ | $m$ | positive minimum | negative minimum | shared-speed bound |
+|---:|---:|---:|---:|---:|---:|
+| 24 | 1.772 | 1 | .0251 | .0155 | .0436 |
+| 24 | 1.772 | 2 | .0597 | .0433 | .1072 |
+| 24 | 1.772 | 3 | .0618 | .0356 | .0999 |
+| 24 | 1.783 | 1 | .0809 | .0629 | .1100 |
+| 24 | 1.783 | 2 | .1999 | .1184 | .1686 |
+| 24 | 1.783 | 3 | .1351 | .0699 | .2939 |
+
+The first-mode bound at 1.783 changes from .1175
+at 22 to .1100 at 24, while the third-mode bound
+rises from .2392 to .2939. The [joint test](../qubit_joint_moments_20261219/README.md)
+also compares with two direct strip moments.

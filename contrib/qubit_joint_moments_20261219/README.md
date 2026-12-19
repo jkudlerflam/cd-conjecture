@@ -12,11 +12,11 @@ the periodic cross correlations and require a single
 positive-speed model on all four probes. Any finite
 number of independent current pairs is allowed.
 
-At 22 sites, mode one and the even 256-site strip,
+At 24 sites, mode one and the even 256-site strip,
 the joint minimum relative correction lies in
-**[0.35646, 0.35648]**. The two pairs taken separately
-give about 30% and 22%. At length 20 the joint result
-is 53%. All tests here compare exact oscillator
+**[0.31762, 0.31764]**. The two pairs taken separately
+give about 24% and 27%. At lengths 20 and 22 the joint
+results were about 53% and 36%. All tests here compare exact oscillator
 identities with finite data of different lengths,
 boundaries and sectors. They give no bound on the
 actual size of the lattice corrections or on the
@@ -30,6 +30,10 @@ infrared Virasoro charge.
 | 22 | 1 | odd  | .29147 | .19458 | .34275 |
 | 22 | 2 | even | .49491 | .07510 | .49567 |
 | 22 | 3 | even | .54074 | .29923 | .55780 |
+| 24 | 1 | even | .24154 | .27478 | .31763 |
+| 24 | 1 | odd  | .22970 | .25095 | .30267 |
+| 24 | 2 | even | .34667 | .12949 | .34876 |
+| 24 | 3 | even | .44861 | .25378 | .50746 |
 
 Values in this table are midpoints, with half-width
 $10^{-5}$ on the rounded input problem. [All intervals](certificate.txt)

@@ -66,7 +66,7 @@ def generate(label):
 
 
 if __name__ == "__main__":
-    lengths = [18, 20, 22]
+    lengths = [18, 20, 22, 24]
     items = [generate([L, mode, parity, geo])
              for L in lengths for mode in [1, 2, 3] for parity in ("even", "odd")
              for geo in ("positive", "negative", "joint")]

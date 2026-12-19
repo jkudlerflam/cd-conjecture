@@ -182,3 +182,10 @@ complex outputs at 22 in one directory and run
 `test_data(Path(DIR),22)`. Both fields pass the partner,
 Gram matrix, energy and channel tests against the real
 solver, with absolute and relative tolerances $10^{-7}$.
+
+The separate [24-site higher-power job](powers_24.job.json)
+also saved stress and current tables. On the fetched output
+both fields pass `test_data(Path(DIR),24)` against the
+earlier real solve, including signs, channels and energies.
+The [higher moments](POWERS.md#ring-length-24) include the
+second solve and its residuals.
