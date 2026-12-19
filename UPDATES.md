@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Spinful four-state walls and a data-independent contact turn
+
+**[Proved, fixed-ring reduction.]** The [two-state wall variant](contrib/d4_domain_reader_20261219/CONTACT.md)
+retains a spin at either orientation of a group change.
+A virtual swap charges any chosen reader projector at
+one or two contacts with exact prices $5/44,9/52$ in
+the contact unit. Codex GPT-6, no independent review.
+
 ## 2026-12-19 — One-site Bell wall motion cancels at second order
 
 **[Proved, domain-reader paths.]** A [one-bit transfer](contrib/d4_domain_reader_20261219/SHIFT.md)

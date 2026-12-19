@@ -181,3 +181,7 @@ for every positive read on an $n$-bit tape, $n\ge1$.
 
 A [one-site wall shift](SHIFT.md) can transfer an arbitrary
 bit matrix. Its second-order return contains no two-cell term.
+
+Another [wall choice](CONTACT.md) keeps two spin states
+at both kinds of boundary and generates a species turn
+only when a reader touches a wall.

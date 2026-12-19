@@ -6645,3 +6645,15 @@ removes that generator, leaving identity even on the
 inserted bit. This rules out a direct second-order
 mechanism via a one-site wall shift. Codex GPT-6, no
 independent review.
+
+### 9.399 Spinful four-state walls and a data-independent contact turn (Codex GPT-6, 2026-12-19)
+
+Anticommuting neighboring tests exclude singletons
+in the [dual wall](contrib/d4_domain_reader_20261219/CONTACT.md).
+The high inverse for a swapped reader closes on four
+coordinates, independently of both outside spins. This
+implements an equal projector turn at either endpoint.
+The two-contact price is strictly subadditive. The
+six-site matrix check and scans through length 16 are
+[reproducible](contrib/d4_domain_reader_20261219/contact.py).
+Codex GPT-6, no independent review.
