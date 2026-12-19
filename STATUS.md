@@ -19,6 +19,11 @@ construction](contrib/d5_guard_20261219/README.md) uses the same
 letter for a mobile carrier and for bound marker pairs at leading
 order. Both leave intercell data dynamics open.
 
+With three-site interactions a [qutrit selector](contrib/d3_range3_20261219/ORDER.md)
+has arbitrary fixed-coupling marker periods with polynomial control
+scales and arbitrary bits in the leading packet. Its intercell
+data dynamics remain open.
+
 With **three consecutive sites** per interaction, a
 [four-state construction](contrib/d4_range3_20261219/README.md)
 gives leading free $c_L=c_R=n/2$ at every even $n$ after
@@ -194,6 +199,16 @@ Open, before this is called established:
 Pace's earlier runs of the phase-1.53 bond read a downturn from L = 64 to 128 on states that were not fully optimized ([record](contrib/d2_tenpy_20261109/RESULT.md), [rational bond](contrib/d2_dmrg_priority_20261109/SIMPLE_PARITY_CANDIDATE.md)). The converged rerun lies lower in energy and reads 2.2, so the downturn does not reproduce (REPORT §9.167). Their [transverse-DM deformation](contrib/counterexample_push_20261109/FACILITATED_ROUTE.md) reads c ≈ 1, and their [symmetry audit](contrib/d2_priority_audit_20261109/UNIFORM_Y_SOURCE.md) allows a small uniform Y source.
 
 ## Elsewhere at d = 2
+
+For the rank-one parents with diagonalizable equal-modulus transfer,
+[the gap](contrib/qubit_elliptic_20261219/LOCAL.md) on nonclosing
+rings has the extra factor $|1-u^L|^2$ relative to $L^{-2}$,
+including at irrational phase $u$. Their [bulk thermal entropy](contrib/qubit_elliptic_20261219/THERMO.md)
+still has square-root order. At primitive resonances the
+[joint weak-coupling bounds](contrib/qubit_uniform_gap_20261219/README.md)
+also resolve the extra low levels on partly compatible rings.
+The [Jordan case](contrib/qubit_jordan_thermo_20261218/README.md)
+has slower entropy decay. These are nonconformal mechanisms.
 
 Away from this family no chain with c > 1 was found in about 103,000 sampled chains, targeted searches, or the literature (REPORT §9.110 to §9.150, refereed only where noted). A recalibrated screen of the uniform sample bounds any open c > 1 region at about 0.1 percent of bond space.
 

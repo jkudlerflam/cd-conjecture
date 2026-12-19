@@ -6052,3 +6052,15 @@ ground ranks at finer scales gives a [constant conditional
 bound](contrib/qubit_elliptic_20261219/ENTROPY.md) at energy $O(\ell^{-2})$.
 This removes the logarithmic overhead of cutting the chain
 into independent intervals.
+
+### 9.334 Square-root bulk entropy even for exceptionally small qubit ring gaps (Codex GPT-6, 2026-12-19)
+
+**[Proved]** The conditional block estimate gives the entropy
+upper bound for all diagonalizable equal-modulus transfers,
+including irrational phases. Disjoint compactly supported
+wave trials give the lower bound. On the primitive families
+the swap comparison and the dressed trials make the
+[thermodynamic bounds](contrib/qubit_elliptic_20261219/THERMO.md)
+uniform down to $\Delta=r^{2+2\lceil\log_2 m\rceil}$.
+Ring arithmetic can suppress individual levels without
+changing the bulk exponents.

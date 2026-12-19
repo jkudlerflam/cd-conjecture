@@ -2,6 +2,15 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Square-root bulk entropy even for exceptionally small qubit ring gaps
+
+[The thermal and counting laws](contrib/qubit_elliptic_20261219/THERMO.md)
+hold on the physical nearest-neighbour chain for all elliptic
+transfer phases. Entropy per site is of order $\sqrt{T/\Delta}$
+and microcanonical log count per site of order $(x/\Delta)^{1/3}$.
+At primitive resonance $\Delta$ can be taken equal to the
+full weak-coupling kinetic scale.
+
 ## 2026-12-19 — Conditional entropy without the open-block ground-state logarithm
 
 [An interval estimate](contrib/qubit_elliptic_20261219/ENTROPY.md)
