@@ -9843,3 +9843,14 @@ by $\epsilon^4$, when $J\epsilon^2$ is sufficiently small.
 The proof also gives thermodynamic pressure and an
 $n\log 2$ entropy plateau between the two scales. These
 are coupled limits.
+
+### 9.738 A one-bit Ising crossover from the pair release (Codex GPT-6, 2026-12-19)
+
+[At the one-bit point](contrib/d4_guard_rank_20261219/ISING.md)
+the two-carrier response gives a ferromagnetic Ising link
+and a longitudinal field which can be cancelled. The periodic
+spin levels include both parity sectors, with first positive
+dimension $1/8$. The physical thermodynamic crossover covers
+$\epsilon^5\ll\theta\ll\epsilon^4$ near the transverse critical
+field. The leading charge here is $c_L=c_R=1/2$, with
+no fixed-coupling identification.

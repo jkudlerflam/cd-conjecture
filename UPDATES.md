@@ -2,6 +2,13 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — A one-bit Ising crossover from the pair release
+
+[Two rational fields](contrib/d4_guard_rank_20261219/ISING.md)
+give the leading Ising spectrum for one bit on seven sites,
+with an explicit thermodynamic crossover. The effective
+coupling is of order $10^{-10}$ before the weak scale.
+
 ## 2026-12-19 — Uniform free energy and finite-size levels of the four-state pair release
 
 [A local rotation](contrib/d4_guard_rank_20261219/UNIFORM.md)

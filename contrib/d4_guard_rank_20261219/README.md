@@ -149,3 +149,7 @@ has full rank $n$ for every tape length $n$.
 [Uniform control](UNIFORM.md) transfers the fourth-order
 free energy and finite-size levels to the physical bond with
 finite upper scales, including transverse and longitudinal fields.
+
+For one payload bit the [Ising point](ISING.md) has
+an exact field cancellation and a physical thermal
+crossover in the moving window.
