@@ -2,6 +2,13 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — A pairwise selector for the coherent boundary
+
+**[Proved.]** A [four-bit open chain](contrib/coherent_guard_20261219/PREPARE.md)
+with only adjacent-pair and site terms approaches an optimal
+boundary state. Its scaled gap tends to $2\sqrt2$. The
+coherent pair return survives a simultaneous limit.
+
 ## 2026-12-19 — Sharp boundary size for the coherent Bell read
 
 **[Proved.]** For [termwise cancellation](contrib/coherent_guard_20261219/MINIMUM.md)

@@ -36,6 +36,12 @@ if __name__ == "__main__":
     for p in ("ZZII", "IIZZ"):
         assert expect(p) == (2, 0)
     assert expect("IIII") == (4, 0)
+    SUPPORT = {"0000": 1, "0111": 0, "1110": 0}
+    for p in vanish:
+        assert expect(p) == (0, 0), p
+    for p in ("ZZII", "IIZZ"):
+        assert expect(p) == (2, 0)
+    assert expect("IIII") == (4, 0)
     print("vanishing words", len(vanish))
     print(" ".join(sorted(vanish)))
     print("left and right parities 1/2, joint parity 0")

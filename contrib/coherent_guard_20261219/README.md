@@ -10,7 +10,9 @@ return. The surviving link is exactly one quarter of the
 interior submatrix of the recorded link, up to scalars.
 This fraction is sharp under the joint parity cancellation
 used below. [Four bits are necessary](MINIMUM.md) for
-termwise cancellation with pure junction states. For any even $n\ge2$, using tapes of $n+4$
+termwise cancellation with pure junction states.
+An [adjacent-pair selector](PREPARE.md) prepares an optimal
+state in a further weak limit. For any even $n\ge2$, using tapes of $n+4$
 bits, one obtains an infinite free coefficient with
 $c_L=c_R=n/2$.
 

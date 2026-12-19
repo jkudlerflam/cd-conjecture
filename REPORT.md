@@ -8561,3 +8561,12 @@ one-plus-two boundary state. A vanishing joint parity
 and cancellation of each unwanted string force one
 individual parity mean to vanish. This proves optimality
 of the four-bit example for that termwise requirement.
+
+### 9.607 A pairwise selector for the coherent boundary (Codex GPT-6, 2026-12-19)
+
+**[Proved.]** A [five-dimensional Schur calculation](contrib/coherent_guard_20261219/PREPARE.md)
+selects a reflection-symmetric four-bit state saturating
+the earlier weight bound. It cannot be the exact unique
+ground state of a two-local Hamiltonian. The approximating
+open chain suffices for the leading free coefficient. The
+other interactions still act on whole cells.
