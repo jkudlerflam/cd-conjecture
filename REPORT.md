@@ -9713,3 +9713,7 @@ $1.53$. These are results near maximal density.
 ### 9.712 An arbitrarily large first binding cluster in the tilted qubit gas (Codex GPT-6, 2026-12-19)
 
 **[Proved.]** The [ordered wave](contrib/qubit_cluster_20261219/FIRST_CLUSTER.md) uses complex phase increments evenly spaced on a semicircle. Combined with the end profiles and a triple cutoff, the odd current yields binding whenever $2|\sin 2k| B_c\cot(\pi/(2N))>h_c$ on the small-tilt resonance curve. The independent circulation lower bound matches the order in count. This concerns the effective gas, with no assumption about its finite-density infrared phase.
+
+### 9.713 Exact leading first binding count at small hopping tilt (Codex GPT-6, 2026-12-19)
+
+**[Proved.]** The [many-pair estimate](contrib/qubit_cluster_20261219/CROWDING.md) makes the crowded part of the current lower order. The two corner terms in each square of the circulation combine into a Hermitian angular matrix with norm $\cot(\pi/(2N))$. Uniform gradient control on isolated indices [matches the trial coefficient](contrib/qubit_cluster_20261219/SHARP_COUNT.md) as $N\to\infty$ and tilt vanishes. This yields the sharp asymptotic for the first count. The optimum binding per particle is a separate question.

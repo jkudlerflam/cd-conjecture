@@ -319,3 +319,7 @@ first binding count diverges, and open sets can be
 found where any prescribed finite list of small
 clusters passes the global nonbinding test yet a
 larger cluster binds.
+The [exact leading first count](SHARP_COUNT.md) satisfies
+$|\sin 2k| n_*(k)\to0.56947883629\ldots$. A
+[three-gap estimate](CROWDING.md) controls simultaneous
+pair contacts uniformly in the count.
