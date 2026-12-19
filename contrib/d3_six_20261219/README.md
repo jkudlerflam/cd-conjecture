@@ -1,11 +1,11 @@
-# Six candidate Majorana crossings at three physical states
+# Six leading Majorana crossings at three physical states
 
-**[Proved reduction, numerical crossing test.]** A weak uniform
+**[Proved, computer-assisted.]** A weak uniform
 field and a second spin coupling give an extra direction of
 intercell propagation in the [mobile wall](../d3_flat_wall_20261219/MOVING.md).
-At the tuned point below the resulting fourth-order spin chain
-numerically has **six simple linear modes** counting multiplicity,
-three with each sign of velocity. The corresponding leading free
+On [the tuned interval](CERTIFICATE.md) the fourth-order spin chain
+has **six simple linear modes** counting multiplicity,
+three with each sign of velocity. The leading free
 charges are $c_L=c_R=3/2$. The endpoints require exact tuning.
 There is no claim about the infrared theory at fixed nonzero
 hopping.
@@ -26,11 +26,11 @@ $$
 \end{aligned}                                                    \tag{1}
 $$
 In the sum for $V$, $j$ runs over the ring and $s$ over the
-two spins. Use $-0.481\le\mu\le-0.477$, $p=1/64$ and take
+two spins. Use $-0.481\le\mu\le-0.477$, $0.0145\le p\le0.016$ and take
 $t\downarrow0$ at fixed sufficiently large $L=5J$.
 The exact definitions of $q,g_3,g_4$ use
 [the finite matrices below](REDUCTION.md). Approximate values
-for orientation only are $0.31991703,-3.07918912,17044.294$.
+at $p=1/64$ for orientation only are $0.31991703,-3.07918912,17044.294$.
 
 In matrix units before sharing site costs there are four
 reversible pairs, four diagonal bond positions and the two
@@ -85,7 +85,7 @@ $-2\sin k(H'+C e^{-ik})$. The determinant before doubling is
 $$
         4\sin^2 k\,[DF-C^2-(H')^2-2CH'\cos k].                   \tag{3}
 $$
-[The calculation](series.txt) gives approximately
+At $p=1/64$ [the certificate](CERTIFICATE.md) gives approximately
 $C=-40.28,H'=3.495,D=-59.64,F=-28.18$.
 The bracket is positive at zero and negative at $\pi$.
 Thus both slopes at zero are positive, while at $\pi$
@@ -99,8 +99,9 @@ scale**, with different velocities.
 ## Checks
 
 Codex GPT-6, 2026-12-19. No independent review.
-Run `python3 static.py` and `python3 series.py` in this folder
-with [the listed dependencies](requirements.txt), a few seconds.
+Run `python3 static.py`, `python3 series.py` and `python3 bounds.py`
+here with [the listed dependencies](requirements.txt), about
+20 seconds. [Verified signs](bounds.txt).
 The [spin calculation](series.py) works in all spin columns
 and tests the remainder after removing the six allowed terms.
 [Reduction and cancellation proof](REDUCTION.md).

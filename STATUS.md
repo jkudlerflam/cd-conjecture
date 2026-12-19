@@ -50,6 +50,13 @@ free $c_L=c_R=1$. [Wall order](contrib/d3_flat_wall_20261219/ORDER.md)
 persists at sufficiently small fixed hopping. All four leading slopes
 have [equal magnitude](contrib/d3_flat_wall_20261219/MATCHING.md),
 with physical entropy coefficient $1/3$ in a simultaneous limit.
+[Two wall exchanges](contrib/d3_flat_wall_20261219/EXCHANGE.md)
+give the same count with the bulk exactly $XY$ and
+[exact momentum independence](contrib/d3_flat_wall_20261219/RATIONAL.md)
+at relative hop $1+2i$. A [different tuned period-five
+bond](contrib/d3_six_20261219/README.md) reaches leading free
+$c_L=c_R=3/2$ with unequal velocities. It adds a weak longitudinal
+field and $XX$ coupling and adjusts $YX$ through fourth order.
 A growing charge remains open.
 
 At **d=4** a [single attractive wall contact](contrib/d4_boundary_20261219/README.md)

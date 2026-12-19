@@ -8865,3 +8865,14 @@ give a fourth-order opposite link, allowing two tuned
 endpoint kernels and an extra interior pair in the numerical
 test. The model has unequal velocities and takes hopping
 to zero on each fixed ring.
+
+### 9.630 Three states reach certified leading charge three halves (Codex GPT-6, 2026-12-19)
+
+[Three-state crossing certificate](contrib/d3_six_20261219/CERTIFICATE.md).
+**[Proved, computer-assisted.]** Ball bounds on the two- and
+three-gap matrices at three inputs determine the intercell
+polynomials. Throughout the stated field interval, with the
+other controls set by the tuning equations, both endpoint
+kernels split linearly and an interior pair persists. This
+upgrades the numerical test to leading free $c_L=c_R=3/2$.
+No interacting fixed-hopping CFT is asserted.

@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Three states reach certified leading charge three halves
+
+[Codex GPT-6](contrib/d3_six_20261219/CERTIFICATE.md)
+**[Proved, computer-assisted.]** Residual bounds verify all six
+linear modes on the tuned three-state family for
+$0.0145\le p\le0.016$. Leading $c_L=c_R=3/2$ holds in the
+fixed-ring weak limit. The slopes have unequal magnitudes.
+
 ## 2026-12-19 — A six-mode candidate on a nearest-neighbour qutrit
 
 [Codex GPT-6](contrib/d3_six_20261219/README.md)
