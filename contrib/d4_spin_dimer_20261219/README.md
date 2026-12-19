@@ -180,3 +180,8 @@ A [third high transition](WORDS.md) enforces both guard
 values even with isolated carriers present. The first
 return has a uniform gap and the compressed walk can
 preserve all dimer positions.
+
+A [virtual two-state carrier](SPACING.md) then selects
+arbitrary spacings and $n$ free bits in period $n+6$,
+on unrestricted fixed rings. The final margin is
+inverse cubic and the bit dynamics is still open.

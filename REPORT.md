@@ -7059,3 +7059,18 @@ dimer guards. The resulting nearest-neighbour constraint
 keeps isolated carriers and yields a two-state walk
 on their invariant single-head intervals. Selection
 of those intervals remains open.
+
+### 9.435 Arbitrary tapes from a four-state virtual carrier (Codex GPT-6, 2026-12-19)
+
+[Proved.] In [the virtual-carrier bond](contrib/d4_spin_dimer_20261219/SPACING.md)
+the high-word variance enforces guard values, blocks
+short spacings and releases one carrier inside a gap.
+A terminal resolvent on $2(j+1)$ sites gives the full
+energy per gap of length $j+5$. Strict concavity at
+the band edge and an explicit mass displacement
+select every target $j=n+1$, against arbitrary mixed
+gaps and all-bit words. There are sixteen reversible bond
+entries and a site flip, with substantial coefficient
+separation. This selects a tape without a sector
+hypothesis at fixed length. Intercell readout and
+thermodynamic stability remain open for this bond.

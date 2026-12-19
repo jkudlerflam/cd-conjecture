@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Arbitrary tapes from a four-state virtual carrier
+
+[Proved, fixed rings.] A [four-state bond](contrib/d4_spin_dimer_20261219/SPACING.md)
+selects every prescribed period $n+6$ with $n$ free
+bits, in successive limits. A virtual two-state carrier
+runs the length of the tape and gives a spacing margin
+of order $n^{-3}$. Data dynamics remains open.
+
 ## 2026-12-19 — A uniform grammar gap with both guards and free carriers
 
 [Proved.] A [four-state three-transition

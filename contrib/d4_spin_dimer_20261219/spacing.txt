@@ -1,0 +1,5 @@
+L regular guarded zero_singles one_single templates
+7 4888 3656 191 1064 142 error < 1e-10
+8 16448 11796 404 2576 288 error < 1e-10
+9 55352 38087 857 6138 584 error < 1e-10
+10 186272 122952 1814 14440 1189 error < 1e-10
