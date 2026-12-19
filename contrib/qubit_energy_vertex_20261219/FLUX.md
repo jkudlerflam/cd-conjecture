@@ -112,3 +112,44 @@ the [even](flux_even256.job.json) and
 Codex GPT-6, 2026-12-19. No independent review.
 No dynamical spectral function or thermodynamic
 speed is assumed measured by this protocol.
+
+## Reproduction and an arbitrary-rank bound
+
+The [fitter](flux_fit.py) divides the flux observations
+and model by the filtered $p$, combines both signs in
+one regression and uses the same subsets of the energy
+and two-point measurements as in the [energy analysis](fit.py).
+For each of $M,N$, let $D$ be its matrix after normalizing
+the $A$ metrics and diagonalizing the two $U$ matrices
+in increasing-speed order. The reported diagnostics are
+the sorted square roots of singular values of $D$, the
+sorted singular values in $U$ metrics, the relative
+Frobenius norm of the off-diagonal entries of $D$ and
+the relative norm of
+$\operatorname{diag}(v_+)D-D\operatorname{diag}(v_-)$
+divided also by the largest absolute fitted energy speed.
+The final four entries are $|D_{ij}|$ in row order.
+These use separate energy speed estimates for the two
+signs, without forcing agreement.
+
+Even for additional currents with positive definite
+metrics, each larger singular-value speed estimate is
+bounded above by the largest sector speed under the
+exact hypothesis. The normalized factors on the two
+sides then have orthonormal rows and the middle diagonal
+matrix has operator norm $v_{\max}^2$ or $v_{\max}$.
+The argument includes the signed image matrix. A small
+singular value has no corresponding lower estimate in
+this generality because of possible cancellations.
+
+Run `python3 test_flux_fit.py` here with NumPy
+and SciPy, under a second. The [synthetic test](test_flux_fit.py)
+constructs all Wick contractions directly for two
+different reflection signs and checks both length grids,
+all subsets, both normalizations, mode matching and
+the CSV round trip. It recovers speeds $0.059,0.303$
+with absolute errors below $10^{-10}$. These are
+test inputs. To export a measured tensor, run
+`python3 flux_fit.py FLUX.npz VERTEX.npz FILE.csv`
+with the flux and energy files from the same checkpoint.
+Subsequent fits need only `python3 flux_fit.py FILE.csv`.

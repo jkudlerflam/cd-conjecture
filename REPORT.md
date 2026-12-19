@@ -7332,3 +7332,13 @@ eigenbases with prescribed magnitudes. The 14-site validation
 uses separate commutator actions on dense vectors, with
 maximum error below $2\,10^{-15}$. This is an equal-time
 conditional test on the four-term qubit chain.
+
+### 9.457 Testing qubit mode assignments against a mixed flux tensor (Codex GPT-6, 2026-12-19)
+
+For [the mixed flux diagnostic](contrib/qubit_energy_vertex_20261219/FLUX.md#reproduction-and-an-arbitrary-rank-bound)
+the normalized rectangular overlap factors have orthonormal
+rows, bounding the measured singular values by the appropriate
+maximum speed moment in the model. The contraction, filter,
+fit and export pipeline recovers two known speeds on both
+synthetic length grids to better than $10^{-10}$. The smaller
+singular value lacks a general bound from below in higher rank.
