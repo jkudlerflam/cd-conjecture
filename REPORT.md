@@ -7632,3 +7632,16 @@ strictly concave scalar return even with both end turns.
 The estimate includes shared guards, the one-marker case
 and the all-data ring. Intercell data transport and a
 growing charge are still open.
+
+### 9.483 Carrier passage with a two-site marker displacement (Codex GPT-6, 2026-12-19)
+
+[Proved, fixed-ring limits.] A [two-sided guard](contrib/d4_long_marker_20261219/COHERENT.md)
+on four states gives a passage amplitude $87uv/2870$
+through five carriers, moving the run by two sites.
+The same contact connects both arrangements to a
+seven-run with amplitudes $-16u/41$ and $16v/41$.
+An alternating guard correction gives the matrix elements
+by a projected tridiagonal inverse. Without the contacts
+the same bond selects five-runs with a gap of at least
+$1/5$ in the limiting operator. The contact entries alone
+do not establish fixed-layout intercell data transfer.

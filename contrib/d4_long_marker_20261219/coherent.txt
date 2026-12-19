@@ -1,0 +1,23 @@
+L 5 regular 463 guarded 323
+L 6 regular 1585 guarded 1028
+L 7 regular 5407 guarded 3244
+L 8 regular 18465 guarded 10295
+length 3 diagonal 0 release 0 pass 0
+length 4 diagonal 3/20 release -1/3 pass -3/20
+length 5 diagonal 27/175 release -2/7 pass 9/350
+length 6 diagonal 63/352 release -5/11 pass -117/1760
+length 7 diagonal 264/1435 release -16/41 pass 87/2870
+length 8 diagonal 7749/40420 release -21/43 pass -1557/40420
+length 9 diagonal 6063/31025 release -94/219 pass 1671/62050
+m 116/63 p 1/3
+k 1 reward 0 cost 116/63
+k 2 reward 10/9 cost 67/63
+k 3 reward 20/9 cost 2/7
+k 4 reward 70/27 cost 47/189
+k 5 reward 200/63 cost 0
+k 6 reward 310/99 cost 29/77
+k 7 reward 140/41 cost 1102/2583
+k 8 reward 1270/387 cost 2419/2709
+k 9 reward 6800/1971 cost 14596/13797
+k 10 reward 5110/1539 cost 16385/10773
+k 11 reward 34100/9909 cost 120226/69363

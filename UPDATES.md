@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Carrier passage with a two-site marker displacement
+
+[Proved, fixed-ring limits.] A [two-sided guard](contrib/d4_long_marker_20261219/COHERENT.md)
+on four states gives a passage amplitude $87uv/2870$
+through five carriers, moving the run by two sites.
+The same contact connects both arrangements to a
+seven-run with amplitudes $-16u/41$ and $16v/41$.
+
 ## 2026-12-19 — Selecting any tape length with two active reading species
 
 [Proved, fixed-ring limits.] A [one-sided release](contrib/d4_long_marker_20261219/SPACING.md)

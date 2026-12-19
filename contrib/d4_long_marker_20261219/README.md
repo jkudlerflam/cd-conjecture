@@ -42,6 +42,9 @@ both isolated species available in successive limits.
 preserve the selected markers. A [one-sided
 release](SPACING.md) selects arbitrary bit counts
 with both reads active at the spacing order.
+An [alternative guard](COHERENT.md) allows a
+carrier to pass a five-run while displacing it
+by two sites.
 
 ## Physical bond
 
