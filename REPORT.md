@@ -9006,3 +9006,13 @@ the thermal coefficient below the coupling scale, including
 the zero answer when none remain. At $h=16g/(3\pi)$ on
 the interacting qubit example, $J|g|$ may diverge provided
 $J|g|^{11/10}\to0$. Fixed-coupling criticality remains open.
+
+### 9.643 The interval logarithm across splitting and gapping scales (Codex GPT-6, 2026-12-19)
+
+[Proved] The [two-scale calculation](contrib/majorana_even_20261219/TWO_SCALES.md)
+splits each boundary Hankel matrix at distance $1/|t|$.
+The two regions use the old jump matrices and the new
+pencil jumps respectively. Oscillatory products cost
+lower order even at separation proportional to $|t|$.
+The proof includes a uniform trace bound, finite meshes
+and an [Ising illustration](contrib/majorana_even_20261219/ising_intervals.txt).

@@ -201,3 +201,5 @@ The [thermal and spectral crossover](CROSSOVER.md)
 is determined by the velocity and the Wick quadratic
 matrices at the old crossings. With transverse pencils
 the thermal comparison reaches $T\gg |t|^{11/10}$.
+The [two-scale entropy calculation](TWO_SCALES.md)
+counts the original and surviving crossings separately.

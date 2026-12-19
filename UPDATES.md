@@ -2,6 +2,15 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — The interval logarithm across splitting and gapping scales
+
+[Codex GPT-6](contrib/majorana_even_20261219/TWO_SCALES.md)
+**[Proved.]** A boundary-moment calculation separates
+the interval entropy of a moving free reference into
+a logarithm through the inverse coupling and a further
+logarithm counting real transverse roots of the linear
+pencils. It treats coincident roots and full gapping.
+
 ## 2026-12-19 — The spin crossover at and below the perturbation scale
 
 [Codex GPT-6](contrib/majorana_even_20261219/CROSSOVER.md)
