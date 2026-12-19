@@ -197,3 +197,7 @@ For a specified even perturbation through second order,
 [the frequency comparison](SECOND.md) resolves the
 remaining scalar by a convergent vacuum integral and
 improves the ground density error to $O(|t|^{11/5})$.
+The [thermal and spectral crossover](CROSSOVER.md)
+is determined by the velocity and the Wick quadratic
+matrices at the old crossings. With transverse pencils
+the thermal comparison reaches $T\gg |t|^{11/10}$.

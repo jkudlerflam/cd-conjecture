@@ -8996,3 +8996,13 @@ expectation bounded by $C(p+\sqrt{\mathcal E})^{6/5}$.
 The rotated form estimate (15) is uniform in ring size
 and the energy correction (17) uses the unperturbed
 vacuum spectral measure.
+
+### 9.642 The spin crossover at and below the perturbation scale (Codex GPT-6, 2026-12-19)
+
+[Proved] The [crossover calculation](contrib/majorana_even_20261219/CROSSOVER.md)
+compresses the slope and Wick perturbation to each original
+zero space. Real transverse roots of those pencils give
+the thermal coefficient below the coupling scale, including
+the zero answer when none remain. At $h=16g/(3\pi)$ on
+the interacting qubit example, $J|g|$ may diverge provided
+$J|g|^{11/10}\to0$. Fixed-coupling criticality remains open.
