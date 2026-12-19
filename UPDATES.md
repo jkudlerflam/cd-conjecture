@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Equal qutrit speeds and physical entropy in a moving window
+
+**[Proved.]** The [period-five mobile chain](contrib/d3_flat_wall_20261219/MATCHING.md)
+has four leading slopes of exactly equal magnitude throughout its
+coefficient interval. The physical interval entropy has logarithmic
+coefficient $1/3$ for $1\ll\ell\ll |t|^{-1}$. Thermal response and
+finite levels match the free reference in simultaneous limits.
+
 ## 2026-12-19 — Uniform fifth-order comparison for mobile qutrit walls
 
 **[Proved.]** A [local rotation on the period-five chain](contrib/d3_flat_wall_20261219/LOCAL.md)

@@ -7889,3 +7889,16 @@ The wall-position sign removes odd orders in the selected
 space. The unrestricted lower bound retains the cut spin
 Hamiltonian in units $t^4/1600$, a positive cost per uncovered
 site and a volume-uniform remainder $O(t^6 L)$.
+
+### 9.505 Equal qutrit speeds and physical entropy in a moving window (Codex GPT-6, 2026-12-19)
+
+**[Proved.]** In the [period-five qutrit chain](contrib/d3_flat_wall_20261219/MATCHING.md)
+the Bloch determinant is quadratic in $\cos k$ while its trace is
+proportional to $\sin k$. Differentiation gives a single speed from
+the discriminant, between 150 and 315 in spin units. The physical
+free energy drop per cell is $(\pi/(6v)+o(1))T^2/\Delta$ when
+$|t|\ll T/\Delta\ll1$ with $\Delta=t^4/1600$. The rescaled spectrum
+and trace match on $J$ cells for $J|t|\to0$, and the physical interval
+entropy coefficient is $1/3$ in a simultaneous limit. The entropy
+argument uses translation agreement of the small gates up to order
+$t^2$ in a local marginal. The microscopic infrared limit remains open.

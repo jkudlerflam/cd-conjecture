@@ -262,3 +262,7 @@ order and exponential momentum copies for (11).
 A [local fifth-order rotation](LOCAL.md) supplies an
 extensive $O(t^6L)$ error for comparison to this spin
 chain across the full Hilbert space.
+
+In fact the four roots have a [common speed](MATCHING.md).
+The physical thermal coefficient and interval entropy
+match the spin calculation in simultaneous limits.

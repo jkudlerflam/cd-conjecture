@@ -21,7 +21,11 @@ reversible pairs, with a narrow price window. [Quadratic qubit bulks](contrib/d3
 with static walls have a uniform ceiling on the selected gap's exact
 degeneracy. A [mobile period-five member](contrib/d3_flat_wall_20261219/MOVING.md)
 couples the encoded qubits across cells at fourth order with leading
-free $c_L=c_R=1$. A growing charge remains open.
+free $c_L=c_R=1$. [Wall order](contrib/d3_flat_wall_20261219/ORDER.md)
+persists at sufficiently small fixed hopping. All four leading slopes
+have [equal magnitude](contrib/d3_flat_wall_20261219/MATCHING.md),
+with physical entropy coefficient $1/3$ in a simultaneous limit.
+A growing charge remains open.
 
 At **d=4** a [single attractive wall contact](contrib/d4_boundary_20261219/README.md)
 selects exactly one carrier and any prescribed number of ordered
