@@ -10345,3 +10345,15 @@ speeds about $\pm .05856,\pm .29542$. The bound concerns
 finite corrected arrays under the stated transport and
 stationarity equations. It implies no bound on lattice
 errors and no infrared charge.
+
+### 9.783 Velocity intervals for every near-optimal qubit transport fit (Codex GPT-6, 2026-12-19)
+
+The [transport projection argument](contrib/qubit_p153_vertex_20261219/TRANSPORT_RANGES.md)
+subtracts a four-row Gram factor before bounding the
+eigenvalue tail. This puts every allowable matrix in
+a convex quadratic region. At 1.25% error jointly on
+the two 256-site states it forces both signs in each
+magnitude interval $(.04538,.07444)$ and $(.28747,.30395)$.
+At the tighter shared budget .01238176 these shrink
+to $(.05850,.05862)$ and $(.29538,.29546)$. This controls
+the finite minimax problem only.

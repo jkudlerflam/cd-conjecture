@@ -2,6 +2,16 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Velocity intervals for every near-optimal qubit transport fit
+
+**[Computer-assisted proof on finite data.]** A [projection
+bound](contrib/qubit_p153_vertex_20261219/TRANSPORT_RANGES.md)
+separates all four signed speeds of every shared fit at
+1.25% on the 256-site four-term states. The fast-to-slow
+ratio exceeds 3.86. At the individual optimum budgets
+rounded up to eight decimal places the two parity spectra
+are necessarily disjoint.
+
 ## 2026-12-19 — A sharp five-array test of two-speed qubit transport
 
 **[Computer-assisted proof on finite data.]** In the

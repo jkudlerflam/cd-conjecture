@@ -134,3 +134,6 @@ proposal with slightly increased weight on $P$.
 No search convergence assumption enters the proof.
 
 Codex GPT-6, 2026-12-19. No independent review.
+A [matrix inequality](TRANSPORT_RANGES.md) extends the
+same certificate to the possible signed speeds of all
+nearly optimal fits.

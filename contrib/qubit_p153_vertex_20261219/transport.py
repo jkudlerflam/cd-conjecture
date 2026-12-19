@@ -80,8 +80,7 @@ def bound(data, T, weights, r, q):
             shift.extend(blockrows(F[i]*h.sqrt()-N1, F[i+1]*(r*h.sqrt())-N2))
     Y = arb_mat(shift)
     gram = Y.transpose()*Y
-    eig = list(eigen_lower(gram))
-    return const+sum(eig[:4]), gram, factors
+    return const, gram, factors
 
 
 def check(key):
@@ -99,7 +98,8 @@ def check(key):
     r, q = (2.554288726872896, .47881) if key == "even128" else (4, .6)
     M = mat(sol.get("lower", sol["T"]))
     w = sol.get("lower_weights", sol["weights"])
-    lower = bound(data, M, w, r, q)[0].sqrt()
+    cost, gram, _ = bound(data, M, w, r, q)
+    lower = (cost+sum(list(eigen_lower(gram))[:4])).sqrt()
     print("bounds", lower.str(12), upper.str(12))
     t = arb(THRESHOLDS[key])
     assert lower > t/10**8 and upper < (t+1)/10**8
