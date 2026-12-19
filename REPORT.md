@@ -6772,3 +6772,14 @@ conditional identities permit an arbitrary even independent
 common angle, inhomogeneous amplitudes and arbitrary covariance.
 Smearing, carrier leakage and finite-state errors matter.
 They do not alone identify a compactification or a Virasoro charge.
+
+### 9.410 Separated four-current measurements on the 128-site qubit (Codex GPT-6, 2026-12-19)
+
+[Selected 128-site moments and analysis](contrib/qubit_four_current_20261219/README.md#even-128).
+On the preselected windows the same $n,K_1$ that gave
+different conditional speed bounds each have small diagonal
+Wick errors. The two other probes have consistent deviations
+of opposite sign. In order $K_1,n,n,K_1$ at least one
+centered signal needs a 4.16% correction on the worst
+geometry. A finite-state diagnostic, without a truncation
+or scaling-limit error bound.

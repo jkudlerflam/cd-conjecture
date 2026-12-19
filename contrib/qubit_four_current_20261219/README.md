@@ -110,3 +110,37 @@ observable and run `python3 analyse.py FILE_four.npz`
 here with NumPy, under one second per file.
 [Analysis](analyse.py). Codex GPT-6, 2026-12-19.
 No independent review.
+
+## Even 128
+
+**[Numerical.]** Run `cd-wick-even128-20261219a`, Slurm
+18108119, completed with exit 0:0 in 12m06s on four CPUs.
+The [output](even128.txt) includes errors and both hashes.
+The [exporter](moments.py) checks the latter against the
+[earlier pair data](../qubit_pair_matrix_20261219/README.md)
+and requires an exact round trip of the measured diagnostics.
+Run `python3 moments.py even128.csv` on the
+[432 centered moments](even128.csv) here, under one second
+with NumPy. Indices zero are identity, 1–4 follow the
+probe order at the first location, 5–8 at the second.
+The CSV includes even the small mixed $n,K_1$ pairs.
+The maximum forbidden entry in the full tensor can exceed
+that on these selected entries. To regenerate, supply the
+fetched NPZ path before the CSV path.
+
+Over the sixteen geometries the absolute four-point
+discrepancies in units of $A$ are at most 1.13% for $n$
+and 0.77% for $K_1$. The signs are consistently positive
+for $D_1$ (2.78–6.16%) and negative for $D_2$
+(2.57–3.53% in magnitude, rounded outward). The two mixed
+orders with adjacent $n$ at one edge have discrepancies
+below 0.25%. In contrast $K_1,n,n,K_1$ has negative
+discrepancy on every geometry and reaches 12.18% in
+magnitude, requiring a correction of at least 4.16% in
+some centered entry on the worst geometry. Its reference
+Wick signal is only $4.30\,10^{-10}$ compared with
+$1.88\,10^{-8}$ for $n,n,K_1,K_1$.
+The normalized third moments reach 0.115 and 0.257
+for $n,D_1$. The two odd probes stay below $7\,10^{-7}$.
+These are checks on the one saved finite state, with no
+bound on physical truncation errors.
