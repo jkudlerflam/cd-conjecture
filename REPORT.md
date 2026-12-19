@@ -6726,3 +6726,15 @@ magnitude by $t^6/(5\cdot10^{6(n+1)})$. This gives
 explicit leading $c_L=c_R=n/2$ choices on five states,
 with the prior microscopic qualifications. Codex GPT-6,
 no independent review.
+
+### 9.406 Exact five-state transfer certificates up to charge ten (Codex GPT-6, 2026-12-19)
+
+The [exact transfer algorithm](contrib/d5_recorded_20261219/TRANSFER.md)
+combines linear-degree terminal polynomials, a common
+modular inverse and a Hankel pairing. Integer pivots
+with a conservative rounding allowance certify the
+matrix sign at larger reads than the general bound.
+At $n=20$ the first diagonal numerator uses 1,082,372
+bits. The [script](contrib/d5_recorded_20261219/transfer.py)
+checks the original two-tape inverse on small examples.
+Codex GPT-6, no independent review.

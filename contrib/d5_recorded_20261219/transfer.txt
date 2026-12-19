@@ -1,0 +1,21 @@
+literal 2 1 250 matched
+literal 2 2 25 matched
+literal 3 2 25 matched
+n exponent matrix_bits definite
+2 28 3723 yes
+4 44 16236 yes
+6 60 43122 yes
+8 76 89608 yes
+10 92 161023 yes
+12 108 263039 yes
+14 124 400750 yes
+16 140 579476 yes
+18 156 805043 yes
+20 172 1082372 yes
+n larger_read_exponent pivots smaller_read_exponent pivots
+2 7 1 8 2
+4 16 3 17 4
+6 25 5 26 6
+8 34 7 35 8
+10 44 9 45 10
+12 53 11 54 12

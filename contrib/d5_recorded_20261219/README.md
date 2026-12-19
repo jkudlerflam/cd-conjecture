@@ -176,3 +176,6 @@ The [thermodynamic comparison](MATCHING.md) includes the
 whole physical trace, finite-size levels, and interval entropy
 with logarithmic coefficient $n/6$ in a moving window.
 It keeps $t$ fixed while the scale separation improves.
+
+The [integer transfer calculation](TRANSFER.md) also
+certifies every even size through 20 at $t=2^{-8n-12}$.
