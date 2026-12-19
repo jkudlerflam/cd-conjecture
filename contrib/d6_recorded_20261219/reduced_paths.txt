@@ -1,0 +1,22 @@
+short
+matrix shape (36, 36) directed entries 28
+gaps () columns 128 contributions 896
+gaps (1,) columns 4 contributions 46
+gaps (2,) columns 8 contributions 100
+gaps (3,) columns 16 contributions 216
+gaps (1, 1) columns 8 contributions 208
+gaps (1, 2) columns 16 contributions 432
+gaps (2, 2) columns 32 contributions 896
+gaps (1, 2, 1) columns 32 contributions 1456
+gaps (2, 2, 2) columns 128 contributions 6080
+matched
+matrix shape (36, 36) directed entries 30
+gaps () columns 128 contributions 896
+gaps (1,) columns 4 contributions 62
+gaps (2,) columns 8 contributions 132
+gaps (3,) columns 16 contributions 280
+gaps (1, 1) columns 8 contributions 368
+gaps (1, 2) columns 16 contributions 752
+gaps (2, 2) columns 32 contributions 1536
+gaps (1, 2, 1) columns 32 contributions 2992
+gaps (2, 2, 2) columns 128 contributions 12224

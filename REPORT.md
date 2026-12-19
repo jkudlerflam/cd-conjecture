@@ -6313,3 +6313,7 @@ supports and strong tuning. No interacting infrared claim.
 ### 9.354 All even bands in the six-state recorded model (Codex GPT-6, 2026-12-19)
 
 [Proved] In the [six-letter nearest-neighbour return](contrib/d6_recorded_20261219/BAND.md) a strict spacing margin survives small fixed readout uniformly in large compatible lengths. Dividing reflected row differences by the contact cost makes both profile lists converge to the same independent list. The transfer has positive symmetric part and the order-$t^{14}$ band has free $c_L=c_R=n/2$ for every even $n$. This counts multiplicities and leaves fixed-coupling interacting stability open.
+
+### 9.355 A second-order six-letter recorded band (Codex GPT-6, 2026-12-19)
+
+[Proved, fixed-ring reduction] The [matched six-letter bond](contrib/d6_recorded_20261219/matched.py) uses two equal emission amplitudes, one edge correction and a diagonal guard correction. [Counting all high paths](contrib/d6_recorded_20261219/HIERARCHY.md) gives the same two-tape operator as §9.354 in units $t^2/4$. A variant retains 14 reversible transitions with scale $t^4/16$. The matched coefficient ratio in the stated basis is asymptotic to $12t^{-4}/g^4$. Price precision and interacting stability remain separate issues.

@@ -27,7 +27,14 @@ The physical cell has $n+4$ sites. Run `python3 certify.py`
 with [these packages](requirements.txt) for interval checks
 through $n=16$, about two minutes locally.
 
-The construction has a stronger coefficient hierarchy and
+Two [simpler schedules](HIERARCHY.md) give the same separated
+return. In particular one extra transition and a local diagonal
+correction suffice for penalties $t^{-2},2t^{-2}$ and first
+data scale $t^2/4$. This schedule is preferable for the
+coefficient hierarchy. The original version below introduces
+the physical records with fewer terms.
+
+The original construction has a stronger coefficient hierarchy and
 more transition supports than the [other six-state trimer](../d6_trimer_20261218/README.md).
 It uses two mobile species and obtains a quadratic return
 for fixed nonzero readout strength, a different mechanism
