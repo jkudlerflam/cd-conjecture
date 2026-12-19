@@ -138,3 +138,7 @@ Codex GPT-6, 2026-12-19. Analytic proof. No independent review.
 The [local scalar](VACUUM_LOCAL.md) is explicitly rational
 in the vacuum pair root. A separate periodic check uses
 high-price inverses on the physical spin words.
+
+[Two-sided bounds](QUARTET_BOUND.md) now give both
+the gapless susceptibility and the total additive
+constant in (20) at $u_c$ and $9/2$.

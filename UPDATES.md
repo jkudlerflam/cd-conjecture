@@ -2,6 +2,13 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Bounding the gapless quartet pressure at the qubit threshold
+
+[Proved, computer-assisted.] At $u_c$ the infinite four-particle
+susceptibility is $0.0003488484254$ and the combined additive
+coefficient of the scaled qubit pressure is $80.1681695807304$,
+both within $1.5\times10^{-11}$. [Bounds and script](contrib/qubit_cluster_20261219/QUARTET_BOUND.md).
+
 ## 2026-12-19 — The local sixth-order qubit vacuum energy is explicit
 
 [Exact directed paths and pair sums](contrib/qubit_cluster_20261219/VACUUM_LOCAL.md)

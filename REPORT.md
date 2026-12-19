@@ -9945,3 +9945,16 @@ The local part depends on the shifted chemical potential alone.
 The full correction still requires the gapless quartet inverse.
 An independent physical-word calculation at 24 sites agrees
 within $8\,10^{-7}$ at $u_c$ and $9/2$.
+
+### 9.748 Bounding the gapless quartet pressure at the qubit threshold (Codex GPT-6, 2026-12-19)
+
+[Proved, computer-assisted.] At the symmetric empty edge the
+two interior particles control a quartet on each fixed-span
+triangle. Minimizing outer-line extensions then gives a
+convergent upper bound at zero energy opposite the Dirichlet
+lower bound. At $u_c$ the coefficient $\chi_0(F_0)-c_0$ in
+[(20)](contrib/qubit_cluster_20261219/FOUR_SPIN.md) is
+$80.1681695807304\pm1.5\times10^{-11}$. At $u=9/2$ it is
+$82.9621165405560\pm3.5\times10^{-13}$. The
+[residual and tail certificate](contrib/qubit_cluster_20261219/QUARTET_BOUND.md)
+uses no positive gap. Finite-density locking is separate.
