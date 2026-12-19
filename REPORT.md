@@ -5667,3 +5667,15 @@ separation-two pair by its chirality probe is stable in sign and
 size. This supports a common overlap at finite size. The phase-1.53
 comparison violates that block separation, as allowed by its different
 symmetries. No identification of the continuum primary is assumed.
+
+### 9.303 Separating the staggered qubit pairs from a nearby oscillation (Codex GPT-6, 2026-12-19)
+
+**[Numerical]** At 128 sites the [harmonic fits](contrib/qubit_pair_matrix_20261219/FITS.md)
+work directly on the connected qubit observables. On the four-term
+chain the staggered chirality and matched pair components have
+finite-window slopes 0.811–0.830 and 0.855–0.872 on the two
+quarter-anchor windows. Fits with bare distance and other anchors
+can cross one. In the separate phase-1.53 model, using the one-body
+valley sum reduces the later-window relative residual of both normal
+pairs from about 0.071 to 0.009. This comparison uses distinct
+states and momenta for the two models.
