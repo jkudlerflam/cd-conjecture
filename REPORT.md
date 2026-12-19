@@ -6337,3 +6337,7 @@ supports and strong tuning. No interacting infrared claim.
 ### 9.360 A trace formula uniform through merged crossings (Codex GPT-6, 2026-12-19)
 
 [Proved] For signed positive symmetric part $S$ and normalized Hermitian skew pencil $D$, the [uniform free coefficient](contrib/uniform_pencil_20261219/README.md) is $\pi\,\operatorname{tr}(S^{-1}(I+D^2)^{-1/2})/48$ in the stated excitation convention. The remainder is $O(x^4)$ even with coalescing roots. Numerical integration tests the normalization in four examples. The extension to physical pressure uses the full-space comparisons in a moving window.
+
+### 9.361 A uniform interval entropy theorem through merging crossings (Codex GPT-6, 2026-12-19)
+
+[Proved] The [uniform filled-sea bound](contrib/uniform_pencil_20261219/ENTROPY.md) compares complex interval entropy to $n$ scalar half-filled bands up to $O(1)$ at fixed matrix bounds. A rotation generator can be supported on boundedly many spectral scales despite arbitrarily small crossing separations. Consequently the physical recorded ground-state entropy is $(n/6+o(1))\log\ell$ for $\ell(\sqrt{t}/g^2+1/J)\to0$, including arbitrary variation in the small readout window.

@@ -141,3 +141,8 @@ $5\,10^{-7}$ in absolute value. At zero amplitude a coarser
 $2^{15}$ grid missed by $2.88\,10^{-5}$, so resolving the
 thermal integral matters even without nearby distinct
 crossings. [Results](check.txt)
+
+The [uniform entropy comparison](ENTROPY.md) gives bounded
+additive error from scalar half-filled seas for all momentum
+separations. It removes the extra $\ell g\to0$ condition for
+readout tending to zero in the physical interval reductions.

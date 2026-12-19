@@ -154,3 +154,8 @@ operator on every correct run. It gives the physical pressure,
 ordered levels, centred trace and interval entropy in the
 stated simultaneous limits. The spectral comparison follows
 the actual readout even when that parameter varies.
+
+The [uniform thermal](../uniform_pencil_20261219/README.md)
+and [interval entropy](../uniform_pencil_20261219/ENTROPY.md)
+bounds allow arbitrary variation within the small readout
+window, including simultaneous merging of free crossings.

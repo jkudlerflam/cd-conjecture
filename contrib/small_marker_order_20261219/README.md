@@ -152,3 +152,8 @@ The [fixed-radius refinement](FIXED.md) removes the logarithmic
 losses above and in the thermal, entropy, spectral and momentum
 results at fixed $n$. One can take $\delta(z)=Cz,\xi=t$ and a
 constant minimum length for the uniform comparisons.
+
+The [uniform thermal](../uniform_pencil_20261219/README.md)
+and [interval entropy](../uniform_pencil_20261219/ENTROPY.md)
+bounds allow arbitrary variation within the small readout
+window, including simultaneous merging of free crossings.
