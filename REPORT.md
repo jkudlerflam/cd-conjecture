@@ -8498,3 +8498,14 @@ admissible price interval has polynomial width. There are
 seven physical states and 82 literal matrix units after fixing
 a reference state. This alternative to the smaller five-state
 chain still lacks fixed-coupling infrared control.
+
+### 9.601 Enforcing equal record bits with one virtual letter (Codex GPT-6, 2026-12-19)
+
+**[Proved.]** A [four-site equality test](contrib/d5_matching_20261219/README.md)
+comes from a single auxiliary W on five physical letters.
+The one-W returns cancel all species mixing and compensate
+for the data-dependent two-W inverse around BA. The two
+matched records and one ordered long marker have zero cost.
+All other nonsingleton runs have a positive gap uniform in
+length in this coefficient. The rule still allows a dimer
+to split into isolated carriers under ordinary hops.

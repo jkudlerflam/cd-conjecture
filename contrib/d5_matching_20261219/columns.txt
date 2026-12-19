@@ -1,0 +1,7 @@
+length input-orbits zero-orbits max-vanishing-entry
+4 54 34 1.39e-16
+5 148 80 2.22e-16
+6 465 229 9.59e-16
+7 1444 618 1.55e-15
+8 4734 1801 1.55e-15
+9 15620 5248 2e-15
