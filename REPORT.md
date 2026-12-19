@@ -8323,3 +8323,12 @@ subtracting a same-parity site gives one extra sine factor on
 a pure cubic. Its integrated norm grows only logarithmically in
 the bond offset, summable by (150). The linear primitive is
 bounded uniformly in that offset and detuning.
+
+### 9.584 A near-quadratic logarithmic distance for slow qubit fields (Codex GPT-6, 2026-12-19)
+
+**[Proved.]** In the [qubit generator estimate](contrib/qubit_slow_majorana_20261219/NEAR_SQUARE.md)
+overlapping packet factors now cost $O(R^{-1/2})$ in the cubic
+bound via normal quadratics and the measured occupation estimate.
+This gives (163) for the positive spin gap, allowing degeneracy,
+and (164) for the multi-time continuum and even spectral limits.
+The fixed-coupling charge remains open.

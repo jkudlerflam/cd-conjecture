@@ -311,3 +311,7 @@ $O((1+\log\lambda)^2/\lambda)$.
 
 A [bounded primitive](PRIMITIVE.md) of the pure fields
 saves a logarithm in the projected cubic estimate.
+
+The [stronger generator estimate](NEAR_SQUARE.md) gives
+a positive spin-gap upper bound $O(g^2(1+\log\lambda)/\lambda+|h|)$
+and the continuum limit through $1\ll R\ll\lambda^2/(1+\log\lambda)$.
