@@ -9,8 +9,9 @@ a tape of $n$ bits per $n+6$ sites at the first data order.
 The resulting infinite free theory has Virasoro charges
 $c_L=c_R=n/2$. The layout comparison at this order is uniform
 on sufficiently large compatible rings. The microscopic
-Schur reduction is at fixed length. Fixed-coupling order
-and the interacting infrared theory require additional work.
+Schur reduction is at fixed length. The [original bond has physical marker order](ORDER.md)
+at sufficiently separated finite couplings. Its interacting
+infrared theory remains open.
 No independent review.
 
 1. Use (1) below with [low terms (3)](SOURCE.md) and

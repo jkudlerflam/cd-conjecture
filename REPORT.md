@@ -6517,3 +6517,16 @@ The [joint minimax test](contrib/qubit_energy_vertex_20261219/common_odd.txt)
 needs a dimension cap of 3.586 at 5% or 1.670 at 10%.
 These are finite-state tests with conditional probe
 identifications. Codex GPT-6, no independent review.
+
+### 9.388 Fixed-coupling order on five physical nearest-neighbour states (Codex GPT-6, 2026-12-19)
+
+The [local price proof](contrib/d5_recorded_20261219/ORDER.md)
+uses the full active inverse on adjacent matched tapes.
+All truncated returns are paid at nearby spacing defects.
+A detector of complete cells commutes with the unallocated
+large positive matrices. This gives the compatible surface
+bound, incompatible energy cost and physical W order, then
+exponential momentum replication. The proof is for the
+original five-state bond only. It requires fixed $n$, small
+$t$ and successive finite scale choices. Codex GPT-6,
+no independent review.
