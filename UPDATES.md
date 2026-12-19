@@ -2,6 +2,10 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Second free-energy coefficient through the qubit thermal curve
+
+[Proved.] The [thermal expansion](contrib/qubit_slow_majorana_20261219/FREE.md) holds through order $g^2$ on compact sets of positive scaled temperature. At cancellation, $\eta$ below $2/\pi$, the gain coefficient is $1/2-1/\pi+(\eta/4)\log(1/\eta)+O(\eta)$.
+
 ## 2026-12-19 — Thermal qubit marginals, including the critical curve
 
 [Proved.] On the [slow thermal scale](contrib/qubit_slow_majorana_20261219/GIBBS.md) every fixed spin interval converges to the active vacuum times the alternating Gibbs mixture. The even slow algebra has trace-norm control on intervals $o(\log(1/p))$ off the curve and $o(\sqrt{\log(1/p)})$ on it.

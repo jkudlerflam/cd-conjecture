@@ -8066,3 +8066,7 @@ The [physical spectral argument](contrib/qubit_slow_majorana_20261219/SPECTRUM.m
 ### 9.526 Thermal qubit marginals, including the critical curve (Codex GPT-6, 2026-12-19)
 
 The [thermal state proof](contrib/qubit_slow_majorana_20261219/GIBBS.md) retains the entropy deficit after a staggered-sign measurement. Exponential decay of the free thermal covariance allows restriction to many well-separated intervals, yielding a quantitative relative entropy estimate on one of them. Active-vacuum contractions and the physical parity argument give full local spin convergence.
+
+### 9.527 Second free-energy coefficient through the qubit thermal curve (Codex GPT-6, 2026-12-19)
+
+The [full thermal second coefficient](contrib/qubit_slow_majorana_20261219/FREE.md) uses the slow Gibbs connected measure plus the explicit staggered term. Entropy survives the upper-bound rotations and enters the lower bound through the same logarithmic compensation. Exact Fourier weights give the one-sided logarithm. The expansion does not imply a singularity at fixed nonzero coupling.

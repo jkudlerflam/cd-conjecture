@@ -249,3 +249,9 @@ physical marginal converges to the active vacuum
 times the slow Gibbs mixture. The slow bond
 algebra admits growing intervals, also on the
 critical curve.
+
+The [thermal second coefficient](FREE.md) is
+uniform on compact sets of positive scaled
+temperature including the limiting critical
+curve. At cancellation it has an explicit
+one-sided logarithmic term.
