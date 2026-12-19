@@ -10039,3 +10039,13 @@ $\sin^2(2k)B\le(1+d/2)q_*$ and $\epsilon^2\le\lambda^{3/2-d}$.
 The physical density, entropy and state conclusions at $q<q_*$
 survive with this larger pairing allowance. At unbounded quartet
 ratios one retains the angle-dependent scalar.
+
+### 9.757 The angular endpoint has a complete interval of pressure limits (Codex GPT-6, 2026-12-19)
+
+[Proved.] A drifting packet gives the lower bound in
+[(43)](contrib/qubit_cluster_20261219/ANGULAR_ENDPOINT.md).
+Diagonal approaches from below and above and continuity at
+fixed scale realize every intervening value for the gas
+and physical spins. For $\beta<0$ or $\beta=0,w>0$ every
+approach diverges. When the lower endpoint is finite,
+the exact equality trajectory is a finer question.

@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — The angular endpoint has a complete interval of pressure limits
+
+[Proved.] At $\sin^2(2k)\log(1/\lambda)\to q_*$, the [exact set of
+normalized pressure limits](contrib/qubit_cluster_20261219/ANGULAR_ENDPOINT.md)
+after the moving scalar subtraction is
+$[\sup_{p\ge0}(wp-2b\beta p^2),+\infty]$. The leading logarithmic
+condition alone can give nonuniqueness.
+
 ## 2026-12-19 — A power beyond the qubit quartet scale
 
 [Proved.] With the moving quartet scalar subtracted, the [physical
