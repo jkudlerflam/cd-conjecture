@@ -2,6 +2,10 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Real-time continuum qubit packets at quadratic energies
+
+[Proved.] For $h/g^2\to m$, [slow packets](contrib/qubit_slow_majorana_20261219/CONTINUUM.md) at distances of order $\log(1/|g|)$ and times of order $1/g^2$ converge to a mixture of two free Majorana vacua. Every fixed open interval above $8|m|$ in those energy units eventually sees even spin spectrum.
+
 ## 2026-12-19 — The positive qubit gap is smaller than quadratic at cancellation
 
 [Proved.] In invariant thermodynamic ground representations of $XY+((2/\pi)g+h)YX+gZZ$, the [positive spin gap](contrib/qubit_slow_majorana_20261219/GENERATOR.md) is $o(g^2)$ for $h=o(g^2)$. The witnesses are even spin vectors. This does not determine the gap at any fixed $g$.

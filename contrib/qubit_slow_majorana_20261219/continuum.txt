@@ -1,0 +1,5 @@
+R  16  generator 0.0352777  propagator 0.0617399
+R  32  generator 0.00883067  propagator 0.0154669
+R  64  generator 0.00220837  propagator 0.0038686
+R 128  generator 0.000552136  propagator 0.000967266
+R 256  generator 0.000138037  propagator 0.000241824

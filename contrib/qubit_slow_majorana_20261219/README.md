@@ -271,3 +271,10 @@ one-sided logarithmic term.
 through the thermal scaling curve for equilibrium
 states. At cancellation above the curve, the slow
 dynamics freezes on the indicated scale.
+
+At distances $R\to\infty$ up to order $\log(1/|g|)$
+and times of order $R/\gamma$ the [continuum packet
+limit](CONTINUUM.md) gives two equally weighted free
+Majorana vacua with dispersion $4\sqrt{m^2+16 k^2/\pi^4}$
+when $hR/\gamma\to m$, $\gamma=g^2\log(1/|g|)$. The same sign persists at all
+measurement times.

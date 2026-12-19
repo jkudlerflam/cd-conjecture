@@ -8134,3 +8134,7 @@ The [overlap proof](contrib/qubit_slow_majorana_20261219/OVERLAP.md) controls th
 ### 9.543 The positive qubit gap is smaller than quadratic at cancellation (Codex GPT-6, 2026-12-19)
 
 The [projected qubit generator](contrib/qubit_slow_majorana_20261219/GENERATOR.md) agrees to leading order on words of slow packets with an alternating free generator in each distant sign. First recombining the two placements of a symmetric interaction preserves the exact product rule. The remaining projected cubic vanishes. Using two even vectors at arbitrary fixed multiples of the logarithmic length gives a strictly positive spectral test below any fixed multiple of $g^2$ at cancellation.
+
+### 9.544 Real-time continuum qubit packets at quadratic energies (Codex GPT-6, 2026-12-19)
+
+The [continuum theorem](contrib/qubit_slow_majorana_20261219/CONTINUUM.md) propagates products in the two signs separately and identifies all equal-time moments by positivity and the CAR. The limiting energy is $4\sqrt{m^2+16k^2/\pi^4}$. It also covers shorter diverging scales with the corresponding detuning. The pair threshold gives an upper bound only on the microscopic gap.
