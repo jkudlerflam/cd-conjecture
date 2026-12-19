@@ -202,3 +202,31 @@ The estimates from the other two modes move substantially.
 The ground labels also changed. The [test including direct
 strip moments](../qubit_joint_moments_20261219/README.md)
 now needs a much larger first-mode correction.
+## Ring length 26 at field 1.772
+
+The [paired recipe](paired_26_1772.job.json), Typhon
+allocation 18108989, completed in 4 hours 48 minutes
+22 seconds with exit code zero on six CPUs. The source
+snapshot is at `be2d1d8e`. For $(p,m_0)=(0,8)$ six
+independent signed solves gave maximum residuals below
+$2.55\times10^{-10}$ and $1.40\times10^{-9}$.
+The other ground at $(0,18)$ uses [symmetry
+transport](REAL.md). Exact partner agreement is by
+construction. The [test](power_test.txt) still checks
+Gram moments, resolved levels and positive remainders.
+
+| $L$ | $h$ | $m$ | positive minimum | negative minimum | shared-speed lower bound |
+|---:|---:|---:|---:|---:|---:|
+| 26 | 1.772 | 1 | .0227 | .0379 | .0283 |
+| 26 | 1.772 | 2 | .0678 | .0428 | .0859 |
+| 26 | 1.772 | 3 | .1562 | .0576 | .1473 |
+
+For mode one the positive estimates are .3137 and
+.3848 from powers two and three, and .2911 and
+.3611 from powers three and four. The corresponding
+negative estimates are .3052 and .4044, then .2857
+and .3638. The first-mode shared-speed lower bound
+is small at **both** fields (.0283 and .0343),
+including this single-liquid control. The bound is
+only one necessary test, with no implication that
+there are two limiting speeds.

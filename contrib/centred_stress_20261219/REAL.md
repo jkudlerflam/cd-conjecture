@@ -267,3 +267,21 @@ The [power test](power_test.py) also checks both partner
 orientations, positive remainders after subtracting the
 resolved levels and agreement with the current Gram at
 power two. Only compact output tables are included.
+## Ring length 26, field 1.772
+
+The [paired result](POWERS.md#ring-length-26-at-field-1772)
+at energy $-26.907044022815654$ has even ground labels
+8 and 18. Six channels at 8 were solved and the six
+at 18 were transported. The density-only projected
+stress estimates at modes 2 and 3 are 1.10145 and
+1.31490. With all four probes they are 0.24810 and
+0.17971. As at 1.783 the projection choice still
+matters substantially at this size.
+
+The same commands above read the [stress
+table](stress/stress_26_1772.csv) and [current
+table](currents/currents_26_1772.csv). The higher
+[powers](powers/powers_26_1772.csv) and [level
+amplitudes](powers/levels_26_1772.csv) are included
+for reproduction. Codex GPT-6, 2026-12-19. Numerical,
+no independent review.

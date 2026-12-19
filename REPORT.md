@@ -9673,3 +9673,7 @@ $1.53$. These are results near maximal density.
 ### 9.702 Repulsive Bose pressure from a microscopic qubit bond (Codex GPT-6, 2026-12-19)
 
 **[Proved.]** In the [repulsive crossover](contrib/qubit_cluster_20261219/BOSE.md) local entropy compactness and the tagged residual estimate give the sharp kinetic lower bound and both contact traces in the limit. Profiled trial states suppress triple collisions at vanishing cost. Neumann and Dirichlet continuum pressures agree by a one-body partition of unity, so no integrability assumption is required. A [finite pair calculation](contrib/qubit_cluster_20261219/bose_pair.txt) checks the normalization independently. This is a pressure limit, with no fixed-coupling CFT inference.
+
+### 9.703 26-site single-liquid control for the qubit current test (Codex GPT-6, 2026-12-19)
+
+**[Numerical.]** Typhon allocation 18108989 completed six signed inverse channels at field 1.772 and ground label $(0,8)$ on the 26-site ring. The [partner](contrib/centred_stress_20261219/REAL.md#ring-length-26-field-1772) at $(0,18)$ uses the proved transformation. Both inverse residuals are below $1.4\times10^{-9}$. The two projected stress estimates fall from 1.101 and 1.315 to .248 and .180 when all four currents are removed. These finite data do not count infrared modes.
