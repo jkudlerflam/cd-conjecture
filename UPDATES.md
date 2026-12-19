@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Fixed-coupling marker order on four and five states
+
+[Uniform selection](contrib/small_marker_order_20261219/README.md) holds in both
+three-site models at sufficiently small couplings fixed before
+the thermodynamic limit. Four states give a physical Bragg peak
+with fluctuating markers. Five states give exact periodic W sectors
+and a linear price for defects. The interacting charges remain open.
+
 ## 2026-12-19 — Uniform local carrier rotations on four and five states
 
 [Two local circuits](contrib/small_marker_order_20261219/ROTATIONS.md)

@@ -33,6 +33,10 @@ has nearest-neighbour range and its own stronger control of
 physical marker order. The [five-state dimer](../d5_guard_20261219/README.md)
 has nearest-neighbour range and a different spacing mechanism.
 
+**[Proved, fixed-coupling marker order]** The [uniform argument](../small_marker_order_20261219/README.md)
+selects the exact periodic W sectors on long compatible rings.
+The fixed-ring restriction above still applies to the entire payload packet.
+
 ## Literal interaction
 
 Use $0,1,A,B,W$, with $D=\{0,1\}$ and $C=\{A,B\}$.

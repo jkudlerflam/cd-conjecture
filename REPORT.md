@@ -5879,3 +5879,17 @@ preserve the five-state W indicators and commute with the local
 high costs in the second step. The estimates use physical
 unitaries, including their Taylor remainders. They do not on
 their own prove an interacting infrared limit.
+
+### 9.319 Fixed-coupling marker order on four and five states (Codex GPT-6, 2026-12-19)
+
+**[Proved]** The [four- and five-state theorem](contrib/small_marker_order_20261219/README.md)
+combines local carrier rotations with a positive split of the
+asymmetric spacing return. With $z=t+g^2$ small, compatible ring
+surface energies are $O(t^4 z (1+|\log z|)^p)$ and incompatible
+lengths cost at least $c t^4$ above bulk. On four states the full
+microscopic carrier indicator has period-$n+6$ order in compatible
+ground-state limits. On five the W positions have exactly period
+$n+4$ in compatible ground sectors and every wrong window costs
+a fixed multiple of $t^4$. Both chains act on three consecutive
+sites. This controls the physical marker pattern at fixed couplings
+while leaving the microscopic conformal theory open.

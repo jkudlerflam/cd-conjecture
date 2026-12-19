@@ -24,14 +24,18 @@ With **three consecutive sites** per interaction, a
 gives leading free $c_L=c_R=n/2$ at every even $n$ after
 unrestricted finite-ring selection. Its two additional letters
 serve both as markers in runs and as carriers when isolated.
+At small fixed couplings their joint occupation indicator has
+a [physical Bragg peak](contrib/small_marker_order_20261219/README.md)
+at the target period on compatible-ring ground-state limits.
 [Positive symmetric-part certificates](contrib/d4_range3_20261219/certificates.txt)
 reach $n=16$, with leading $c=8$. Scaling dimensions and
 stability at fixed microscopic coupling remain open.
 
 A separate [five-state model on three consecutive sites](contrib/d5_range3_20261219/README.md)
 achieves an unrestricted finite-ring selection and leading free
-$c_L=c_R=n/2$ at every even $n$. A tag next to the wall records
-the two possible carrier emissions. At fixed small mixing the leading
+$c_L=c_R=n/2$ at every even $n$. At small fixed couplings the [exact wall mask](contrib/small_marker_order_20261219/README.md)
+is periodic in every compatible ground sector. A tag next to the
+wall records the two possible carrier emissions. At fixed small mixing the leading
 data operator is a Majorana bilinear plus a scalar.
 The price requires high precision and the crossings need no
 separation in momentum. This uses longer range than the

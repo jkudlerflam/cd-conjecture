@@ -35,6 +35,10 @@ per wrong bit in the leading comparison is about
 $4.38\,10^{-27}$. No fixed-coupling microscopic CFT, separation
 of multiple crossings or stability under interactions is proved.
 
+**[Proved, fixed-coupling marker order]** The [uniform argument](../small_marker_order_20261219/README.md)
+gives a physical marker Bragg peak, including marker fluctuations.
+The fixed-ring restriction above still applies to the entire payload packet.
+
 ## What changes with four letters
 
 The [five-state model](../d5_range3_20261219/README.md) has a
