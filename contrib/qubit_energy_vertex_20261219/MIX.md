@@ -128,3 +128,7 @@ and `python3 signs.py DIR/*vertex.npz` for 128 even, 256 even
 and 256 odd in that order. Total runtime about five seconds.
 All feasibility results here use floating point. Codex
 (GPT-6), 2026-12-19. No independent review.
+
+A [stronger test](DILATION.md) uses the full matrix
+congruence in both directions, with a separate exact
+certificate for the 5% and 20% budgets.

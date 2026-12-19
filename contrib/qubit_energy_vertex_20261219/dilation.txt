@@ -1,0 +1,28 @@
+four_L128_P0_rand7000 old discrepancy 1.998e-15 opposite sign abs 2.363e-12 1.515e-13 checks 1.709743457922741e-14 2.4424999562201538e-15
+Ward consistency 1.4901681234455455e-16 checks 1.709743457922741e-14 5.13049282772732e-16
+four_L256_P0_rand7100 old discrepancy 3.331e-15 opposite sign abs 1.464e-13 7.587e-15 checks 2.609024107869118e-14 4.2188474944244904e-15
+Ward consistency 1.9412131678584604e-16 checks 2.609024107869118e-14 6.778974167620099e-16
+radius 2 two point tolerance 0.02 trace 1.51 2.08
+ward 0.1 signs []
+ward 0.15 signs []
+ward 0.2 signs []
+ward 0.25 signs []
+ward 0.3 signs []
+radius 2 two point tolerance 0.05 trace 0.94 2.57
+ward 0.1 signs []
+ward 0.15 signs []
+ward 0.2 signs []
+ward 0.25 signs [(1, 1, -1, -1)]
+ward 0.3 signs [(-1, -1, 1, 1), (1, -1, 1, 1), (1, 1, -1, -1), (1, 1, -1, 1), (1, 1, 1, 1)]
+radius 3 two point tolerance 0.02 trace 1.51 2.08
+ward 0.1 signs []
+ward 0.15 signs []
+ward 0.2 signs []
+ward 0.25 signs []
+ward 0.3 signs []
+radius 3 two point tolerance 0.05 trace 0.94 2.57
+ward 0.1 signs []
+ward 0.15 signs []
+ward 0.2 signs []
+ward 0.25 signs [(1, 1, -1, -1)]
+ward 0.3 signs [(-1, -1, 1, 1), (1, -1, 1, 1), (1, 1, -1, -1), (1, 1, -1, 1), (1, 1, 1, 1)]

@@ -2,6 +2,13 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — An exact finite contradiction for the mixed qubit strip fit
+
+[Computer-assisted, conditional.] The common-speed two-primary
+fit of $n,D_1$ fails on the two even states even with 5%
+matched two-point corrections and 20% errors in the Ward
+signals. [Proof with rational witnesses](contrib/qubit_energy_vertex_20261219/DILATION.md)
+
 ## 2026-12-19 — Testing qubit probe mixtures at two sizes
 
 [Numerical, conditional.] Allowing [two primary mixtures

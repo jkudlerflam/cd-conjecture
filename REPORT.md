@@ -6555,3 +6555,15 @@ the [positive probe pair](contrib/qubit_energy_vertex_20261219/mix.txt) requires
 incompatible signs on the 128 and 256 even states at 5%
 Ward error. This comparison assumes fixed mixing in
 physical units. Codex GPT-6, no independent review.
+
+### 9.391 An exact finite contradiction for the mixed qubit strip fit (Codex GPT-6, 2026-12-19)
+
+The [full dilation test](contrib/qubit_energy_vertex_20261219/DILATION.md)
+uses both directions of the two-point congruence generated
+by the real dimension matrix. Each of 16 sign choices has a
+contradiction from at most seven inequalities. The [fraction
+checker](contrib/qubit_energy_vertex_20261219/verify_dilation.py)
+starts at printed finite inputs and verifies every multiplier,
+determinant, chord and directional bound. The interpretation
+still requires the same boundary state, closure and the stated
+budgets. Codex GPT-6, no independent review.
