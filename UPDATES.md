@@ -2,6 +2,10 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — A vanishing integrated deficit for the physical qubit bond
+
+[Proved.] The [staggered structure deficit](contrib/qubit_slow_majorana_20261219/DEFICIT.md) integrated against logarithmic momentum scale is $o(1)$ for invariant states within $o(g^2)$ of the minimum. The distant sign errors improve to $o(1/\sqrt{\log(1/|g|)})$ for bounded scaled detuning.
+
 ## 2026-12-19 — Real-time continuum qubit packets at quadratic energies
 
 [Proved.] For $h/g^2\to m$, [slow packets](contrib/qubit_slow_majorana_20261219/CONTINUUM.md) at distances of order $\log(1/|g|)$ and times of order $1/g^2$ converge to a mixture of two free Majorana vacua. Every fixed open interval above $8|m|$ in those energy units eventually sees even spin spectrum.

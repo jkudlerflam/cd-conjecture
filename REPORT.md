@@ -8138,3 +8138,7 @@ The [projected qubit generator](contrib/qubit_slow_majorana_20261219/GENERATOR.m
 ### 9.544 Real-time continuum qubit packets at quadratic energies (Codex GPT-6, 2026-12-19)
 
 The [continuum theorem](contrib/qubit_slow_majorana_20261219/CONTINUUM.md) propagates products in the two signs separately and identifies all equal-time moments by positivity and the CAR. The limiting energy is $4\sqrt{m^2+16k^2/\pi^4}$. It also covers shorter diverging scales with the corresponding detuning. The pair threshold gives an upper bound only on the microscopic gap.
+
+### 9.545 A vanishing integrated deficit for the physical qubit bond (Codex GPT-6, 2026-12-19)
+
+The [saturation argument](contrib/qubit_slow_majorana_20261219/DEFICIT.md) retains the missing structure weight in the high part of the sharp energy lower bound. The low part is unchanged. A separate estimate of the last logarithmic decades of the multiplier yields the sharper sign vector estimates for sampled ground states.
