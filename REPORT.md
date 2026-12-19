@@ -10069,3 +10069,14 @@ show that the zero-momentum kernel used in (18) is generically
 empty simultaneously for all even $n$. This includes fixed
 positive exponential mixtures. Exceptional fine tuning,
 asymmetric hopping and signed channels remain separate.
+
+### 9.760 Exactly n/2 separate charge-one intervals in the signed mirror family (Codex GPT-6, 2026-12-19)
+
+[Proved.] In the signed reflected walk, a strictly oriented
+system of exponential sums gives simple half-size Gram thresholds.
+[Equation (23)](contrib/d4_domain_reader_20261219/MIRROR_SIGNED.md)
+gives each interval width to leading order. One double-zero
+weight and two quadratic boundaries occur per interval. The
+interior has leading free $c_L=c_R=1$, with a common absolute
+speed away from the double zeros. This covers the whole
+nonnegative signed-weight range in the stated order of parameters.

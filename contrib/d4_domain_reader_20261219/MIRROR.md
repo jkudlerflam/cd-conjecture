@@ -184,3 +184,7 @@ illustrations. The proof uses independence rather
 than floating-point rank tests.
 
 Codex GPT-6, 2026-12-19. No independent review.
+
+For the [signed reflected transfer](MIRROR_SIGNED.md)
+there are exactly $n/2$ separate charge-one intervals
+in the large-separation, weak-read regime.

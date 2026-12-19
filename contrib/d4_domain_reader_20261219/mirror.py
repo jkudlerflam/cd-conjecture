@@ -9,11 +9,11 @@ def sine(n):
         np.pi*np.outer(x, x)/(n+2))
 
 
-def gram(t, modes):
-    return modes @ (1/(t[:, None]+t[None, :])) @ modes.T
+def gram(t, modes, shift=0.):
+    return modes @ (1/(t[:, None]+t[None, :]+shift)) @ modes.T
 
 
-def derivative(n, d):
+def derivative(n, d, shift=0.):
     """Gram of the derivative coordinates of f_0, scaled row i by d^i."""
     assert d > 4
     x, v = sine(n)
@@ -39,13 +39,13 @@ def derivative(n, d):
         c = r[0]/p
         r = np.r_[r-c*u[0], cross(hi)+c*u[0]]
         cols.append(d**i*p*r[1:])
-    return gram(np.r_[x, x+d][1:]-x[0], np.array(cols))
+    return gram(np.r_[x, x+d][1:]-x[0], np.array(cols), shift)
 
 
-def limit(n):
+def limit(n, shift=0.):
     x, v = sine(n)
     z = (v[1:]-v[1:, 0, None]/v[0, 0]*v[0])*v[0]
-    return gram(x[1:]-x[0], -v[0, 0]**2*z[:, 1:])
+    return gram(x[1:]-x[0], -v[0, 0]**2*z[:, 1:], shift)
 
 
 def check(n, d, g):

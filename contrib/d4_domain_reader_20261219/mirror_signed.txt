@@ -1,0 +1,28 @@
+n 2 D 1000 wall gap 1.0
+  limit 1.263361  D*halfwidth 0.06540887 predicted 0.06521681  zero 1.265282983  D*offset -5.96e-05
+n 2 D 10000 wall gap 1.0
+  limit 1.263361  D*halfwidth 0.06523588 predicted 0.06521681  zero 1.263554156  D*offset -5.94e-06
+n 4 D 1000 wall gap 1.0
+  limit 1.145963  D*halfwidth 0.02663459 predicted 0.02657468  zero 1.147658764  D*offset -3.82e-05
+  limit 2.470999  D*halfwidth 0.4534876 predicted 0.4527139  zero 2.474443834  D*offset -0.000586
+n 4 D 10000 wall gap 1.0
+  limit 1.145963  D*halfwidth 0.02658053 predicted 0.02657468  zero 1.146133019  D*offset -3.81e-06
+  limit 2.470999  D*halfwidth 0.4527911 predicted 0.4527139  zero 2.47134709  D*offset -5.86e-05
+n 6 D 1000 wall gap 1.0
+  limit 1.103915  D*halfwidth 0.01487491 predicted 0.01484768  zero 1.1055358  D*offset -2.77e-05
+  limit 1.788231  D*halfwidth 0.1609713 predicted 0.1607373  zero 1.790639318  D*offset -0.000288
+  limit 6.572976  D*halfwidth 2.119331 predicted 2.117417  zero 6.579500095  D*offset -0.00339
+n 6 D 10000 wall gap 1.0
+  limit 1.103915  D*halfwidth 0.01485025 predicted 0.01484768  zero 1.104077959  D*offset -2.77e-06
+  limit 1.788231  D*halfwidth 0.1607606 predicted 0.1607373  zero 1.788474565  D*offset -2.88e-05
+  limit 6.572976  D*halfwidth 2.11761 predicted 2.117417  zero 6.57364268  D*offset -0.000339
+n 8 D 1000 wall gap 1.0
+  limit 1.081667  D*halfwidth 0.009625265 predicted 0.00960965  zero 1.083250336  D*offset -2.19e-05
+  limit 1.555308  D*halfwidth 0.08469379 predicted 0.08458788  zero 1.557395465  D*offset -0.000188
+  limit 3.509131  D*halfwidth 0.6178855 predicted 0.6174028  zero 3.51275714  D*offset -0.00131
+  limit 22.32426  D*halfwidth 9.951793 predicted 9.95107  zero 22.33208461  D*offset -0.0188
+n 8 D 10000 wall gap 1.0
+  limit 1.081667  D*halfwidth 0.009611059 predicted 0.00960965  zero 1.081827037  D*offset -2.17e-06
+  limit 1.555308  D*halfwidth 0.08459828 predicted 0.08458788  zero 1.555520278  D*offset -1.88e-05
+  limit 3.509131  D*halfwidth 0.6174515 predicted 0.6174028  zero 3.509501985  D*offset -0.00013
+  limit 22.32426  D*halfwidth 9.951161 predicted 9.95107  zero 22.32510813  D*offset -0.00188
