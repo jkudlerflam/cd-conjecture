@@ -2,6 +2,10 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Algebraic resonance in the moving atomic gauge
+
+**[Proved.]** A [single cubic equation](contrib/qubit_cluster_20261219/RESONANT_ANGLE.md) fixes a tilted hopping curve where the real part of the symmetric gas excess remains positive in every count and admits an exact nondecaying two-body profile.
+
 ## 2026-12-19 — Angle detuning restores the number circle in a qubit scaling limit
 
 **[Proved.]** At critical dilution, [hopping angle shifts](contrib/qubit_cluster_20261219/SLIDING.md) of order at least $\lambda$ but $o(\sqrt{\lambda/\log(1/\lambda)})$ preserve the leading pressure and force a number-diagonal limiting physical interval state. Its entropy equals the entropy of the Poisson or mixed Poisson count.

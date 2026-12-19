@@ -9701,3 +9701,7 @@ $1.53$. These are results near maximal density.
 ### 9.709 Angle detuning restores the number circle in a qubit scaling limit (Codex GPT-6, 2026-12-19)
 
 **[Proved.]** In the [detuned critical window](contrib/qubit_cluster_20261219/SLIDING.md), the odd part of the dispersion is bounded using the two end profiles, and the physical source involves both separation parities. Covariance under translating a scaled interval implements arbitrary phase rotations in the limit. The entropy law here comes from the count statistics and gives no finite-density Virasoro charge.
+
+### 9.710 Algebraic resonance in the moving atomic gauge (Codex GPT-6, 2026-12-19)
+
+**[Proved.]** In the [atomic momentum gauge](contrib/qubit_cluster_20261219/RESONANT_ANGLE.md) the real gradient matrix changes by a bulk Laplacian coefficient and an end diagonal. A two-site elimination fixes its half-line resonance and gives profile and triple bounds uniform in the particle count for small tilts. The imaginary hopping requires a separate estimate.

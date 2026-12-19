@@ -306,3 +306,6 @@ least order $\lambda$ but $o(\sqrt{\lambda/\log(1/\lambda)})$
 at critical dilution, sliding a physical interval enforces
 the full number circle on the limiting states. Their
 entropy then equals the Shannon entropy of the count law.
+Centred on the moving atomic valley, the real part of
+the tilted excess has an [algebraic resonance curve](RESONANT_ANGLE.md)
+with uniform profile bounds through every count.
