@@ -115,3 +115,46 @@ effects. The data at one bond dimension per size have no
 extrapolation to zero truncation. None of these fitted parameters
 alone identifies a scaling dimension, a charge-four locking
 operator, or a Virasoro central charge.
+
+## 256 sites, even four-term sector and odd phase-1.53 sector
+
+The even four-term state is the higher of the two recorded
+energy branches at this length. Treat it separately. Using the
+same estimator, the largest raw forbidden cross-block correlation
+is below $2.5\,10^{-11}$. The projected ratios of second to
+first singular value are below 0.00042 for $K$ and 0.00164 for
+$B$. The right replacement ratios in the chirality block are
+1.107–1.113 for $X'_{P_3}$ and 0.534–0.536 for $Y'_{R_2}$.
+
+| Window at quarter anchors | P2 | P3 | Y2 | X3 | YR | X2 | Y3 |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| 0.10–0.30 | .888 | .874 | .853 | .854 | .855 | .949 | .953 |
+| 0.15–0.38 | .910 | .891 | .868 | .869 | .869 | .984 | .984 |
+
+For each window, anchor set and estimator variant separately form
+$$
+ \Delta=\min(p_{X2},p_{Y3})-\max(p_{Y2},p_{X3},p_{YR}).
+$$
+Across the six rows the range for the primary fit is 0.0845–0.1146,
+compared with $-0.0338$ to 0.0134 in the even 128-site state.
+All six estimator variants give a positive difference at 256 even.
+The smallest among them is 0.0626, with linear background.
+This diagnostic was chosen after seeing the slopes. The raw
+separation-two opposite quadrature X2 peaks near $0.79\pi$ and
+the relative residuals of the opposite-block fits reach 0.063.
+Thus these are separations between *fitted* staggered components.
+
+For the phase-1.53 odd state over both pair distances and six
+averages, the free frequency is $-0.997008\pi$ to $-0.996980\pi$.
+The relative residual ranges are 0.1215–0.1540 for fixed $\pi$,
+0.00051–0.00616 for the valley sum and 0.00029–0.00123 for the
+individual free pair peaks. The latter fits give slopes from
+0.6267 to 0.6326. The disagreement with a single complex phase
+at fixed $\pi$ grows from the first size. The chain length and
+the optimal parity both changed.
+
+Run `python3 split.py` on [the table](fits.csv) for a
+[matched summary](split.py). The first four tags available here
+can be reproduced by passing the two 128-site tags and
+`four_L256_P0_rand7100 p153c_L256_P1_rand1561` to
+the fit script, in the order of the table.

@@ -2,7 +2,7 @@
 
 ## Question and status
 
-**[Numerical protocol in progress]** Which physical momentum and
+**[Numerical]** Which physical momentum and
 Hermitian quadrature carry the pair signal? This targets the first
 question in [the operator matching list](../qubit_ir_cft_team_20261123/TODO.md).
 The primary open-chain Hamiltonian, in physical Pauli axes, is
@@ -110,7 +110,9 @@ $(-1)^r$ over the window, without symmetrizing the two ends.
 | Recipe | IAS allocation | State | Elapsed | Max entropy error | Max old row or mean error |
 |---|---:|---|---:|---:|---:|
 | [four128](four128.job.json) | 18107050 | completed 0:0 | 4m49s | $1.71\,10^{-14}$ | $1.48\,10^{-14}$ |
+| [four256p0](four256p0.job.json) | 18107055 | completed 0:0 | 16m59s | $2.61\,10^{-14}$ | $1.94\,10^{-14}$ |
 | [p153c128](p153c128.job.json) | 18107052 | completed 0:0 | 4m16s | $1.12\,10^{-14}$ | $5.10\,10^{-15}$ |
+| [p153c256](p153c256.job.json) | 18107054 | completed 0:0 | 16m49s | $1.60\,10^{-14}$ | $5.89\,10^{-15}$ |
 
 Run names use the recipe stem between `cd-pair-` and `-20261219a`.
 In the four-term 128-site even state, the largest forbidden

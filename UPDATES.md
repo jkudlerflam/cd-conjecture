@@ -2,6 +2,15 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — The 256-site qubit pair fits separate the quadratures in the even state
+
+**[Numerical]** In the [four-term 256-site even sector](contrib/qubit_pair_matrix_20261219/FITS.md#256-sites-even-four-term-sector-and-odd-phase-153-sector),
+the chirality block has lower staggered slopes in every matched
+anchor/window fit. The separation persists under changes of
+geometry and harmonic envelope. This is the higher-energy parity
+branch. In the separate phase-1.53 chain the one-body valley sum
+predicts the phase drift of both complex pair rows closely.
+
 ## 2026-12-19 — Exact quadratic closure of the two-species return
 
 **[Proved, conditional]** The [full two-tape inverse](contrib/two_rail_turn_20261219/EXACT.md)

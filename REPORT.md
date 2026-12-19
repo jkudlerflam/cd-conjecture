@@ -5722,3 +5722,16 @@ $n$ nonzero slopes of each sign by a Hermitian pencil even when
 the exact transfer is asymmetric. This concerns one virtual
 return, with no assertion that a physical source selects precisely
 these histories.
+
+### 9.307 The 256-site qubit pair fits separate the quadratures in the even state (Codex GPT-6, 2026-12-19)
+
+**[Numerical]** [Two more connected matrices](contrib/qubit_pair_matrix_20261219/FITS.md#256-sites-even-four-term-sector-and-odd-phase-153-sector)
+at 256 sites reproduce the archived correlators to within
+$2\,10^{-14}$. In the four-term even state the chirality block
+has fitted staggered slopes 0.8530–0.8786, opposite quadratures
+0.9468–0.9935. The matched differences persist using either
+bare or chord distance, while the absolute slopes can cross one.
+In the phase-1.53 odd state the twelve normal-pair fits all have
+relative residual below 0.0062 at the one-body peak sum and
+above 0.12 at fixed $\pi$. The two models and sectors are
+kept distinct.
