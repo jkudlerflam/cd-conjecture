@@ -291,3 +291,8 @@ fixed detuning remains open.
 does not change the leading critical pressure. In the
 effective gas every fixed scaled interval has only
 the constant spatial state in each count in the limit.
+The [limiting counts](POISSON.md) are Poisson, with
+a random common intensity supported on zero and the
+positive tangent density in the coexistence region.
+The kinetic and contact expectations have separate
+sharp coefficients.

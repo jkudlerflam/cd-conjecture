@@ -9689,3 +9689,7 @@ $1.53$. These are results near maximal density.
 ### 9.706 Temperature leaves the critical qubit pressure unchanged to leading order (Codex GPT-6, 2026-12-19)
 
 **[Proved.]** With $B=\log(1/\lambda)$, $u-u_c=O(\lambda/B)$ and scaled temperature and chemical excess $O(\lambda^2/B)$, the [thermal entropy per site](contrib/qubit_cluster_20261219/CRITICAL_HEAT.md) is $o(\lambda)$. Three-particle exclusion controls the high modes, and vanishing rescaled critical energy forces constant functions on each ordered chamber. Taking the box length large after the local limit removes the leading entropy contribution.
+
+### 9.707 Poisson counts and the two intensities at qubit coexistence (Codex GPT-6, 2026-12-19)
+
+**[Proved.]** Consistency of the constant spatial modes forces a common random Poisson intensity on all intervals. Measuring the spans between flanking particles before applying the [block lower bound](contrib/qubit_cluster_20261219/POISSON.md#a-lower-bound-sensitive-to-fluctuations) bounds energy by the expectation of the original cubic at that intensity. Equality fixes its support and gives separate kinetic and contact limits.
