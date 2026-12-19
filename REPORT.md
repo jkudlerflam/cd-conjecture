@@ -7568,3 +7568,18 @@ The all-probe two-mode combination at 1.783 moves from
 0.480 to 1.324 between 18 and 20 sites. The measurements
 are sensitive to probe choice and size, precluding a
 charge determination from these data.
+
+### 9.478 Arbitrary marker lengths with two carrier letters (Codex GPT-6, 2026-12-19)
+
+[Proved.] A [two-carrier nearest-neighbour marker](contrib/d4_long_marker_20261219/README.md)
+at physical $d=4$ selects every prescribed run length
+$n\ge2$ at finite couplings, leaving arbitrary intervening bits.
+The gap is uniform in volume. A price interval of width at
+least $1/(256n)$ selects packed period $n+1$, also at $d=3$
+with one data letter.
+A directed endpoint flip and the one-B resolvent give a
+strictly concave return. A positive singleton energy allows
+the length test, with sufficient scale $O(n^6)$. The four-state
+bond has five reversible matrix-unit pairs. Carrier positions
+are exactly conserved, so tape traversal and growing charge
+remain open.

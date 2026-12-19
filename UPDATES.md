@@ -2,6 +2,15 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Arbitrary marker lengths with two carrier letters
+
+[Proved.] A [two-carrier nearest-neighbour marker](contrib/d4_long_marker_20261219/README.md)
+at physical $d=4$ selects every prescribed run length
+$n\ge2$ at finite couplings, leaving arbitrary intervening bits.
+The gap is uniform in volume. A price interval of width at
+least $1/(256n)$ selects packed period $n+1$, also at $d=3$
+with one data letter.
+
 ## 2026-12-19 — Four local probes test the qubit current hypothesis on rings
 
 [Numerical.] In the [periodic four-probe test](contrib/centred_stress_20261219/CURRENTS.md)
