@@ -156,8 +156,8 @@ The latter also gives open parameter intervals.
 ## Reproduction
 
 Run `python3 independent.py > independent.txt` with
-[python-flint](requirements.txt) here, about a few seconds
-through $n=128$. The [verifier](independent.py) checks
+[python-flint](requirements.txt) here, a few seconds
+through $n=200$. The [verifier](independent.py) checks
 both reductions and the exact denominator increment.
 At $n=2,4,6$ it also compares every modular transfer
 entry with the result of the full rational integration.

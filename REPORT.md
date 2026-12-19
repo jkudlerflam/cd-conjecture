@@ -8654,3 +8654,18 @@ momenta together with $2\pi$. The leading charges
 are respectively 50 and 64. This keeps the same
 unit carrier walk, fixed-ring high limits and
 very small rational read strengths.
+
+### 9.614 The first orientation-dependent coefficient and a 200-bit certificate (Codex GPT-6, 2026-12-19)
+
+[Proved.] Varying the common carrier energy in the
+[interchanged profile calculation](contrib/d5_recorded_20261219/PROFILES.md)
+gives explicit large-energy powers for the two families of
+Chebyshev rows. The derivative of their orientation difference
+has an odd-row coefficient $8(2j+1-n)$ after removing the
+first profile. A two-extra-step count and exact polynomial
+jets agree for every even length through 64.
+[Computer-assisted proof.] The [200-bit test](contrib/d5_recorded_20261219/independent.txt)
+at $t=1/(2^{2220}+70898)$ uses primes 401 and 409. This
+verifies a leading free charge of 100 with rationally independent
+positive angles together with $2\pi$, keeping the original
+carrier energy and the modified internal data transition.

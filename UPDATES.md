@@ -2,6 +2,15 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — The first orientation-dependent coefficient and a 200-bit certificate
+
+[Proved, partly computer-assisted.] The [orientation
+derivative](contrib/d5_recorded_20261219/PROFILES.md) of the five-state
+transfer separates a term along the first profile and a second
+term two powers lower. An exact recurrence checks both through
+64 bits. The [finite nonresonance test](contrib/d5_recorded_20261219/INDEPENDENT.md)
+now includes $n=200$ with leading free charge 100.
+
 ## 2026-12-19 — Exact five-state momentum tests at 100 and 128 bits
 
 [Computer-assisted proof.] The [rational

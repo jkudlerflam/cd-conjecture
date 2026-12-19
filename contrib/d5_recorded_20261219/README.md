@@ -190,4 +190,4 @@ count. It has simple leading crossings with no accidental
 integer momentum relations at the [listed rational
 points](independent.txt) and for almost every allowed $t$
 at each listed length. This includes every even length
-through 32 and a length-128 example with leading charge 64.
+through 32 and a length-200 example with leading charge 100.
