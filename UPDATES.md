@@ -2,6 +2,10 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — A single-rank vacancy packet bound linear in the interaction
+
+[Proved.] On the unrestricted labelled cover the [one-annihilator sum](contrib/vacancy_seam_20261219/LINEAR.md) weighted by squared shell widths is $O(J/t)$ with a vanishing relative low-energy tail. Each localized positive kinetic square saves every fixed inverse power of $\log(t/J)$ over order $J$ in physical units.
+
 ## 2026-12-19 — Vacancy contact control conditional on the entire distant environment
 
 [Proved.] In unrestricted labelled cover ground states at zero chemical potential, [conditional contact errors](contrib/vacancy_seam_20261219/CONDITIONAL.md) decay faster than every fixed inverse power of the logarithm of the smaller of rank separation and $t/J$. The same saving holds for maximal matrix-weighted interval fluctuations.
