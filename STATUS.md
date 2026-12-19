@@ -36,9 +36,12 @@ and [interval entropy](contrib/d4_crossings_20261219/ENTROPY.md)
 match the spin reference in simultaneous limits. The eight-bit
 point gives a $4/3$ logarithmic coefficient on physical intervals
 in that window. A [ten-bit signed wall channel](contrib/d4_crossings_20261219/TEN.md)
-now reaches **leading free $c_L=c_R=5$** in period 14, with
+reaches **leading free $c_L=c_R=5$** in period 14, with
 very close tuning and a minimum normalized speed of order
-$10^{-49}$. A growing count and the microscopic conformal
+$10^{-49}$. A [twelve-bit example](contrib/d4_crossings_20261219/TWELVE.md)
+with an additional group field reaches **leading free $c_L=c_R=6$**
+in period 16. Its minimum normalized speed is about
+$2.62\times 10^{-72}$. A growing count and the microscopic conformal
 limits remain open.
 
 With three-site interactions a [qutrit selector](contrib/d3_range3_20261219/ORDER.md)

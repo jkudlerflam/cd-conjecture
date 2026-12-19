@@ -7189,3 +7189,16 @@ position contractions and mixed terms. Full matrix checks for
 two, four and six bits supplement the general proof. Selection
 uses the same even lengths, high limit first and fixed-ring
 weak expansion. No fixed-coupling continuum theorem is implied.
+
+### 9.445 Four states and leading free charge six (Codex GPT-6, 2026-12-19)
+
+The [signed two-wall transfer with a group field](contrib/d4_crossings_20261219/TWELVE.md)
+at $\eta=27/20$ has leading $c_L=c_R=6$ after the high
+and weak limits in that order. A wall price $1.6836$ and
+comparison slope $0.007$ select exactly twelve bits per
+sixteen sites. Two implementations enclose alternating
+determinant signs on seven nonnegative tangent values at
+1,792 bits. The speed ratio is about 11.97. Spectators
+split at first order and the six velocities concern the
+second-order coefficient. The construction is finite,
+strongly hierarchical and finely specified.

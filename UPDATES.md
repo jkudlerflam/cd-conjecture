@@ -2,6 +2,15 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Four states and leading free charge six
+
+[Computer-assisted proof, finite member.] A [twelve-bit
+nearest-neighbour model](contrib/d4_crossings_20261219/TWELVE.md) selects
+period 16 and has twelve simple Majorana slopes per direction
+in the leading free band. The very fine tuning, smallest speed
+near $2.62\,10^{-72}$ and fixed-ring order of limits matter.
+The microscopic conformal limit remains open.
+
 ## 2026-12-19 — A single weak scale after high projection for the signed four-state chain
 
 [Proved, fixed rings.] The [spectator term](contrib/d4_crossings_20261219/EARLY.md)
