@@ -1,5 +1,10 @@
 # Local parity changes at a many-crossing Majorana sea
 
+For translation-invariant operators with rationally
+independent angles, [exact momentum separation](MOMENTUM.md)
+applies at **every** even $n$, including those below the
+threshold for the norm bound on spatial sums.
+
 ## Claim
 
 **[Proved, free spin chains.]** Consider $J$ periodic cells

@@ -8714,3 +8714,16 @@ matrix elements approaches $n/8$ from below. This gives
 a first-order test on the five-state free reference without
 a microscopic parity hypothesis. Virtual transitions and
 fixed-coupling infrared stability remain open.
+
+### 9.618 Translation separates every free charge vector at all even five-state sizes (Codex GPT-6, 2026-12-19)
+
+[Proved.] The [exact momentum](contrib/majorana_odd_weight_20261219/MOMENTUM.md)
+on both meshes has the signed quadratic charge term,
+signed oscillator count and the physical endpoint parity
+at $\pi$. The difference near the seas gives an integer
+angle test after doubling. This separates the five-state
+nonresonant leading windows at every even size, allowing
+energy-dependent operators and virtual transitions in the
+compressed block. It does not bound the block entries or
+show where perturbed low states lie. Joint spectra were
+compared against 4032 spin levels.

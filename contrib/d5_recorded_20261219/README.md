@@ -15,7 +15,10 @@ entropy window](MATCHED_VARIANT.md) survive the changes.
 The [parity-changing norm estimate](../majorana_odd_weight_20261219/README.md)
 makes even spatial sums of bounded odd local terms
 $o(1/J)$ within the leading $O(1/J)$ spin window
-for $n\ge18$. This controls first-order matrix elements.
+for $n\ge18$. With the full angle independence, an
+[exact translation rule](../majorana_odd_weight_20261219/MOMENTUM.md)
+separates every free charge vector at **all** even $n$.
+Every translation-invariant odd compression then vanishes.
 
 ## Leading-band result
 
