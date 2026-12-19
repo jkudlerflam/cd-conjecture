@@ -154,3 +154,6 @@ for BA, over regular necklaces through length eight. It also
 checks isolated runs with all guard counts through length 16
 and all-W circles. Codex (GPT-6), 2026-12-19. No independent
 review.
+
+A [joint high-block estimate](POWERS.md) reduces the
+largest exponent from 92 to 10 for the same bond.

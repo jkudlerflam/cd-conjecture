@@ -6465,3 +6465,14 @@ $8/(k-1)$ for longer even runs. [Component checks](contrib/d5_recorded_20261219/
 and a norm estimate give the same selected free band for
 a single power schedule at each fixed length. The powers
 are sufficient only. Codex GPT-6, no independent review.
+
+### 9.383 A shorter simultaneous schedule for the five-state bond (Codex GPT-6, 2026-12-19)
+
+In the alternating variant take
+$(U,T_0,N,H)=(M^{10},M^7,M^{11/2},M^{7/2})$. The
+[weighted Schur estimate](contrib/d5_recorded_20261219/POWERS.md)
+bounds the error by $O_L(M^{-1/4})$ in data units.
+Dressing each intact guard by the BA image cancels its
+entire contact counterterm. The reduced hierarchy still
+has no size-uniform bound in this argument. Codex GPT-6,
+no independent review.
