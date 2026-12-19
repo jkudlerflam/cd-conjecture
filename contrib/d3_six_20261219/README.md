@@ -127,3 +127,6 @@ $1\ll\ell\ll t^{-11/5}$. With just the fifth tuning
 this is guaranteed through $\ell\ll t^{-2}$. The
 two logarithms and the actual thermal crossover of
 the original bond are given by (13) and (14).
+The [sixth-order interval calculation](SIXTH_BOUNDS.md)
+gives $-66770950<g_6^*(1/64)<-66770949$ with the
+quartic contribution included.

@@ -9125,3 +9125,14 @@ difference of pure returns supplies the four-gap part.
 The [calculation](contrib/d3_six_20261219/sixth.txt) includes the
 bulk Wick correction, with the sign convention checked
 against the vacuum energy integral.
+
+### 9.654 Certified negative sixth tuning in the three-state model (Codex GPT-6, 2026-12-19)
+
+The [ball proof](contrib/d3_six_20261219/SIXTH_BOUNDS.md)
+reduces the large pure-hop mass to two columns and encloses
+the other open coefficients by independent residuals.
+At $p=1/64$ the Wick contribution to the mass lies between
+20734 and 20735 and $g_6^*=-66770949.5348916157\ldots$.
+This establishes row two of [(12)](contrib/d3_six_20261219/SIXTH.md)
+at $g_5=g_5^*,g_6=0$. The physical comparison uses simultaneous
+limits.

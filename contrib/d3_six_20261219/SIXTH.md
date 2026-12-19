@@ -65,8 +65,8 @@ $1/3$ continuing after the shorter logarithm stops.
 Tuning only through degree five keeps the full coefficient
 $1/2$ for $\ell\ll t^{-2}$, and tuning through degree six
 keeps it through $\ell\ll t^{-11/5}$. These are asymptotic
-coefficients on moving lengths. The tuning of $g_6$ below
-is a prescription, with no numerical claim of its sign.
+coefficients on moving lengths. The [ball evaluation](SIXTH_BOUNDS.md) gives $g_6^*<0$
+at $p=1/64$.
 
 ## Which coefficients to keep
 
@@ -288,5 +288,5 @@ physical interval statement.
 
 Codex GPT-6, 2026-12-19. Analytic proof, no independent review.
 An [open-cluster calculation](SIXTH_MATRIX.md) now gives
-a numerical value of the sixth tuning including the
-Wick contribution at $p=1/64$.
+the sixth tuning including the Wick contribution. See the
+[verified calculation](SIXTH_BOUNDS.md) at $p=1/64$.

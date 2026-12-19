@@ -38,7 +38,7 @@ class Refined(Proof):
                 data[key] = data.get(key, ZERO)+coeff
         return data
 
-    def terms(self, p, q, full):
+    def terms(self, p, q, full, sixth=None):
         self.worst = 0.
         g2 = -p**2
         v, o = self.P, self.zero
@@ -83,6 +83,22 @@ class Refined(Proof):
         if not full:
             return [self.bilinear(m4)]
         nx = inner(x, x)
+        if sixth is not None:
+            g3, g4, g5 = sixth
+            m3 += ty*g3
+            m4 += ty*g4-sx*g3
+            source3 = {s:-f for s,f in apply_u(z).items()}
+            for s, a in gx.items():
+                source3[s] -= a
+            source3[o] += yv*g3
+            m6 = (-sx*g5+(inner(x,yx)-sym(adj(z[o])@yv))*g4
+                  +sym(inner(yx,z))*g3
+                  -sym(nx@m4)/2-sym(sym(inner(x,z))@m3)/2)
+            for s, a in z.items():
+                m6 += adj(a)@(y(s,a)*g2-a*e2)
+            for s, a in source3.items():
+                m6 -= adj(a)@self.inverse_column(s,a)
+            return m6
         m5 = sym(inner(gx, z))+inner(z, apply_u(z))-sym(nx@m3)/2
         dy = inner(x, yx)-sym(adj(z[o])@yv)-sym(nx@ty)/2
         return [self.bilinear(k) for k in (m3, m4, sx, m5, dy)]

@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Certified negative sixth tuning in the three-state model
+
+[Codex GPT-6](contrib/d3_six_20261219/SIXTH_BOUNDS.md)
+**[Proved, computer-assisted.]** At $p=1/64$ the sixth tuning
+is between $-66770950$ and $-66770949$, including the
+quartic contraction. Tuning through fifth order alone gives
+the second crossover at this point.
+
 ## 2026-12-19 — Numerical sixth tuning on the six-mode qutrit
 
 [Codex GPT-6](contrib/d3_six_20261219/SIXTH_MATRIX.md)
