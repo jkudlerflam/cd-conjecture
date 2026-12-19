@@ -2,6 +2,13 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Full physical comparison for the two-label four-state chains
+
+[Proved.] The [second-order bound](contrib/d4_crossings_20261219/TWO_BLOCKS.md)
+includes all physical sectors. The early signed model has
+error $O(\lambda^3+1/U)$ per site with $n/2$ active spins
+per selected cell. Its residual parity sign is $(-1)^{n/2}$.
+
 ## 2026-12-19 — Four-state wall periods fourteen and sixteen at fixed couplings
 
 [Proved.] [Order for both two-label walls](contrib/d4_crossings_20261219/WALLS.md)

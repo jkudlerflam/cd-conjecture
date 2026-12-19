@@ -187,3 +187,7 @@ Neither the internal price nor any velocity enters a
 denominator in this pattern argument.
 
 Codex GPT-6, 2026-12-19. No independent review.
+
+Resolving [the next coefficient](TWO_BLOCKS.md)
+gives a comparison on the full physical space with
+an explicit spin chain on retained cells.

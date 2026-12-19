@@ -7240,3 +7240,15 @@ $k$ observations in translation-invariant compatible ground
 states. This covers the period 14 and 16 examples at fixed
 couplings and also the positive two-label channel through its
 quadratic touching.
+
+### 9.449 Full physical comparison for the two-label four-state chains (Codex GPT-6, 2026-12-19)
+
+A [full-space bound](contrib/d4_crossings_20261219/TWO_BLOCKS.md)
+resolves path, wall and spectator excitations separately.
+Paying one-ended second-order entries across the on-cell gap
+$\nu$ costs $O(\lambda^4/\nu)$ per site. This keeps the
+cubic remainder for the earlier signed schedule, and
+gives $O(\lambda^{5/2}+1/U)$ for the original schedule.
+The positive second channel retains the full spectator
+term at order two. The sign of the signed spin link
+follows by deforming the open beta chain to disjoint pairs.
