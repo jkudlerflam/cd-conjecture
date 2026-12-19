@@ -1,0 +1,13 @@
+L 8 J 1 128 levels passed
+L 9 J 1 288 levels passed
+L 9 J 2 18 levels passed
+L 10 J 2 60 levels passed
+L 11 J 2 176 levels passed
+L 12 J 2 480 levels passed
+L 13 J 3 26 levels passed
+L 14 J 3 112 levels passed
+L 15 J 3 400 levels passed
+L 16 J 3 1280 levels passed
+L 17 J 4 34 levels passed
+L 18 J 4 180 levels passed
+L 19 J 4 760 levels passed

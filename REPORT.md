@@ -10617,3 +10617,13 @@ The resulting hard rods carry an order-six unitary
 on each passing bit. The high hierarchy persists.
 This is a fixed-ring leading operator with many
 spin degrees of freedom.
+
+### 9.805 The full spectrum and spin multiplicity of the four-state rod gas (Codex GPT-6, 2026-12-19)
+
+**[Proved.]** For $J$ [unitary rods](contrib/d4_bidirectional_20261219/RING.md)
+on $L$ sites the exact leading spectrum is a sum
+of momentum-restricted hopping problems on
+$L-3J$ slots. Each includes a boundary phase from
+the ordered spins. Balanced spin orbits attain the
+untwisted minimum on even rings. Thirteen direct
+spectral comparisons include multiplicities.

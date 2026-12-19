@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — The full spectrum and spin multiplicity of the four-state rod gas
+
+**[Proved.]** The [ring reduction](contrib/d4_bidirectional_20261219/RING.md)
+keeps both physical momentum and spin winding.
+At fixed positive data density on even rings the
+leading ground entropy is one bit per data site
+up to logarithmic error.
+
 ## 2026-12-19 — Unitary qubit transport by a moving four-site rod
 
 **[Proved.]** A [four-state nearest-neighbor bond](contrib/d4_bidirectional_20261219/RODS.md)

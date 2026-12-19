@@ -140,3 +140,6 @@ unused free case, and the entire unitary hop against
 a five-site solve.
 
 Codex GPT-6, 2026-12-19. No independent review.
+The [full ring spectrum](RING.md) gives the
+winding phases and the extensive ground spin
+entropy at fixed positive data density on even rings.
