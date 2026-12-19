@@ -9179,3 +9179,14 @@ Momentum concentration gains a summable factor in the
 energy estimate. The resulting occupation bound in
 near-ground states applies beyond lengths $1/t$ and
 the thermal comparison resolves drops large against $t^4$.
+
+### 9.659 Physical qutrit thermal crossover at the lower cubic point (Codex GPT-6, 2026-12-19)
+
+The [cubic thermal result](contrib/d3_six_20261219/CUBIC_THERMAL.md)
+gives the complete middle scaling function and both power
+laws for $t^{13/2}\ll T\ll t^4$. The interacting spin comparison
+and the record trace inequalities give the result over all
+sectors. On $5J$ sites with $J\sqrt t\gtrsim1$ and
+$Jt^{3/2}\to0$, ordered levels and exponential traces
+relative to the respective ring minima agree with five
+copies of the corrected free chain.

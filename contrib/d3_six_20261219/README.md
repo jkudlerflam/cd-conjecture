@@ -138,3 +138,6 @@ extends from about 0.0142584 to 0.0168949 in $p$.
 At each endpoint the interior pair merges into a cubic
 zero. The Wick mass contribution vanishes at exactly
 one point in the larger open window.
+At the lower boundary the [four slow roots](CUBIC.md)
+from the original bond give a [cubic to linear crossover](CUBIC_THERMAL.md)
+at physical temperature of order $t^{11/2}$.

@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Physical qutrit thermal crossover at the lower cubic point
+
+[Codex GPT-6](contrib/d3_six_20261219/CUBIC_THERMAL.md)
+**[Proved.]** The unrestricted physical free drop changes
+from a cubic-band $T^{4/3}$ law to a linear-band $T^2$ law
+near $T\asymp t^{11/2}$. The lower window resolves four
+equal leading speeds. The slow spectral scale is $t^5/J$.
+
 ## 2026-12-19 — Spin comparison at a cubic crossing
 
 [Codex GPT-6](contrib/majorana_even_20261219/CUBIC.md)

@@ -116,3 +116,6 @@ The [script](cubic.py) propagates the ball for $p_0$ into
 the full fifth calculation and tests the strict inequalities.
 
 Codex GPT-6, 2026-12-19. No independent review.
+The [physical thermal calculation](CUBIC_THERMAL.md)
+gives the crossover function at $T\asymp t^{11/2}$
+and matches low levels in units of $t^5/J$.
