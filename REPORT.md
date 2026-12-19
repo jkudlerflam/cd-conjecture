@@ -8841,3 +8841,15 @@ the leading four simple crossings have equal speed and almost
 every choice gives independent angles with $2\pi$. The all-sector
 local comparison transfers wall order at weak fixed hopping and
 physical entropy and thermal coefficients in simultaneous limits.
+
+### 9.628 Exact momentum independence for rational three-state wall hops (Codex GPT-6, 2026-12-19)
+
+[Rational hop test](contrib/d3_flat_wall_20261219/RATIONAL.md).
+**[Proved, computer-assisted.]** The leading four-spin gap
+energy generates a quartic field. Conjugating the return
+coefficients places first the angle difference, then the sum,
+off the unit circle in exponential coordinates. For all relative
+hops in both rectangles whose coordinates generate a field of
+degree at most three, leading momentum independence holds
+exactly off the imaginary axis. In particular $1+2i$ works
+and $2i$ has just the sum relation.

@@ -266,3 +266,7 @@ maxima of 21, 30 and 126 logical qubits, respectively.
 common-speed crossings on two parameter rectangles. The
 bulk term stays exactly $XY$. Almost every relative hop
 in either rectangle gives independent positive momenta.
+
+For [every rational hop](RATIONAL.md) in those rectangles with
+nonzero real part, including $1+2i$, the leading momenta are
+independent with $2\pi$. Pure imaginary hops give a relation.

@@ -25,7 +25,7 @@ class Terms:
             H = H+kron(np.eye(2**j),X,Y,np.eye(2**(l-2-j)))
         return np.linalg.eigh(H)
 
-    def resolvent(self,word,q,regular=False):
+    def resolvent(self,word,q,regular=False,signed=False):
         l = [self.n+a-b for a,b in zip((*word,0),(0,*word))]
         R = q.reshape([2**k for k in l]+[-1])
         w = -len(l)*self.e
@@ -37,7 +37,7 @@ class Terms:
             R = np.moveaxis(np.tensordot(u.conj().T,R,axes=(1,i)),0,i)
         if not any(word):
             w[np.abs(w)<1.e-8] = 1 if regular else np.inf
-        assert np.min(w)>0
+        assert np.min(np.abs(w) if signed else w)>0
         R = R/w
         for i,u in enumerate(columns):
             R = np.moveaxis(np.tensordot(u,R,axes=(1,i)),0,i)

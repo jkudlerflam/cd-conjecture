@@ -1,6 +1,6 @@
 """Arb residual and Pauli coefficient checks for qutrit wall exchange."""
 from functools import lru_cache
-from itertools import combinations
+from itertools import combinations, product
 from flint import acb, arb, acb_mat, ctx
 import numpy as np
 from moves import Terms, I, X, Y, Z, kron
@@ -11,15 +11,17 @@ ball = np.vectorize(acb,otypes=[object])
 adj = lambda x:x.conj().T
 
 
-def spin4():
-    """Construct a verified ground doublet of the length-four spin gap."""
+@lru_cache(None)
+def spin4(level=0):
+    """Construct a verified doublet of the length-four spin gap."""
     h = ball(kron(Z,I,I,I))-ball(kron(I,I,I,Z))*d
     for j in range(3):
         h += ball(kron(*([I]*j+[X,Y]+[I]*(2-j))))
     even = [j for j in range(16) if j.bit_count()%2 == 0]
     ev,Q = acb_mat(h[np.ix_(even,even)].tolist()).eig(right=True,algorithm="rump")
-    i = min(range(len(ev)),key=lambda k:float(ev[k].real))
-    assert all(v.real>ev[i].real for k,v in enumerate(ev) if k!=i)
+    order = sorted(range(len(ev)),key=lambda k:float(ev[k].real))
+    assert all(ev[i].real<ev[j].real for i,j in zip(order,order[1:]))
+    i = order[level]
     u = ball(np.zeros(16))
     u[even] = [Q[k,i] for k in range(8)]
     u /= sum(abs(t)**2 for t in u).sqrt()
@@ -43,7 +45,16 @@ for m in range(2,7):
     e0[m] = -sum(freq)
     if m==4:
         assert E.overlaps(e0[m]) and min(freq)*2>arb("0.4")
-T = Terms(4,1.,.4,I+1j*Z)
+
+
+@lru_cache(None)
+def trial(level):
+    T = Terms(4,1.,.4,I+1j*Z)
+    if level:
+        T.e = float(spin4(level)[1])
+    return T
+
+
 U = (acb(1,1),acb(1,-1))
 
 
@@ -61,7 +72,8 @@ def step(v,x,y,hop=U):
 
 
 @lru_cache(None)
-def permutations(x):
+def permutations(x,level):
+    _,energy = spin4(level)
     gaps = lengths(x)
     n = sum(gaps)
     idx = np.arange(2**n)
@@ -78,11 +90,11 @@ def permutations(x):
             # Output bit k+1 is 0 for -i and 1 for +i.
             flips.append((idx^(3*a),[acb(0,1 if i&a else -1) for i in range(len(idx))]))
         j += l
-    return np.array([[acb(t-len(gaps)*E)] for t in diag],dtype=object),flips
+    return np.array([[acb(t-len(gaps)*energy)] for t in diag],dtype=object),flips
 
 
-def apply(x,v,p):
-    diag,flips = permutations(x)
+def apply(x,v,p,level):
+    diag,flips = permutations(x,level)
     ans = v*diag
     for j,s in flips:
         ans += v[j]*np.array(s,dtype=object)[:,None]
@@ -95,18 +107,43 @@ def frob(x):
     return sum(abs(y)**2 for y in x.flat).sqrt()
 
 
-def solve(x,f,p):
-    if any(x):
+@lru_cache(None)
+def spectrum(n):
+    freq = frequencies(n)
+    assert len(freq)==(n+2)//2
+    return [sum(a*b for a,b in zip(freq,s))
+            for s in product((-1,1),repeat=len(freq))]
+
+
+@lru_cache(None)
+def check_distance(x,level):
+    energy = spin4(level)[1]
+    zeros = 0
+    for values in product(*(spectrum(n) for n in lengths(x))):
+        gap = sum(values)-len(values)*energy
+        if not any(x) and all(v.overlaps(energy) for v in values):
+            zeros += 1
+        else:
+            assert abs(gap)>arb("0.006"), (x,level,gap)
+    assert zeros==int(not any(x))
+
+
+def solve(x,f,p,level):
+    if level:
+        check_distance(x,level)
+        gap = arb("0.006")
+    elif any(x):
         gap = sum(e0[n]-E for n in lengths(x))
         assert gap>arb("0.006")
     else:
         gap = arb("0.4")
-    q = T.resolvent(x,f.astype(complex),regular=True)
+    q = trial(level).resolvent(x,f.astype(complex),regular=True,signed=bool(level))
     v = ball(q)
-    return v,frob(apply(x,v,p)-f)/gap,gap
+    return v,frob(apply(x,v,p,level)-f)/gap,gap
 
 
-def block(k,hop=U):
+def block(k,hop=U,level=0):
+    P,_ = spin4(level)
     assert all(u.real**2+u.imag**2 <= 2 for u in hop)
     norm = arb(2).sqrt()
     p = kron(*([P]*k))
@@ -115,7 +152,7 @@ def block(k,hop=U):
     for i in range(k-1):
         for s in (1,-1):
             x = tuple(s*int(r==i) for r in range(k-1))
-            V[x] = solve(x,step(p,zero,x,hop),p)
+            V[x] = solve(x,step(p,zero,x,hop),p,level)
     for x,(u,r,g) in V.items():
         for y in V:
             z = tuple(a+b for a,b in zip(x,y))
@@ -124,7 +161,7 @@ def block(k,hop=U):
     M = np.zeros((2**k,2**k),dtype=object)
     error = arb(0)
     for z,(F,delta) in mids.items():
-        v,r,g = solve(z,F,p)
+        v,r,g = solve(z,F,p,level)
         M -= adj(F)@v
         error += delta*frob(v)+(frob(F)+delta)*(r+delta/g)
     print("gaps",k,"Frobenius error upper bound",error.upper(),flush=True)
@@ -132,7 +169,8 @@ def block(k,hop=U):
     return M,error
 
 
-def labels(k):
+def labels(k,level=0):
+    P,_ = spin4(level)
     z = adj(P)@ball(kron(Z,Z,Z,Z))@P
     a = adj(P)@ball(kron(Z,X,I,I))@P
     c = adj(P)@ball(kron(Z,Z,X,I))@P

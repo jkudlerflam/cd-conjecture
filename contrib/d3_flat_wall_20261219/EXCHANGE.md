@@ -129,3 +129,6 @@ Codex GPT-6, 2026-12-19. No independent review. Run
 `python3 exchange.py` and `python3 boxes.py` here with the
 [listed libraries](requirements.txt), about half a minute.
 [Interpolation output](exchange.txt) and [box output](boxes.txt).
+
+[The arithmetic test](RATIONAL.md) settles every rational pair
+in both rectangles. Independence holds exactly when $x\ne0$.

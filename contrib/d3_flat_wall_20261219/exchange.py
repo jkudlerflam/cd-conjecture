@@ -11,15 +11,15 @@ def basis(x,y):
     return [1,x,y,x*x,y*y,x*y,x*r,y*r,r*r]
 
 
-def evaluate(x,y):
+def evaluate(x,y,level=0):
     hop = (acb(1),acb(x,y))
-    M,e = block(2,hop)
-    N,f = block(3,hop)
+    M,e = block(2,hop,level)
+    N,f = block(3,hop,level)
     N = N-np.kron(M,ball(I))-np.kron(ball(I),M)
     f += 2*arb(2).sqrt()*e
 
     def project(L,error,i,j):
-        ops = labels(2 if len(L)==4 else 3)
+        ops = labels(2 if len(L)==4 else 3,level)
         v = np.trace(adj(acb(0,1)*ops[i]@ops[j])@L)/len(L)
         assert v.imag.contains(0) or abs(v.imag)<error
         return v.real+arb(0,error.upper())
