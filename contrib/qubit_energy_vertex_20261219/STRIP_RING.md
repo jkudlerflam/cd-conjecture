@@ -195,3 +195,25 @@ correction even with arbitrarily many pairs. The change
 from 22 to 24 in the negative block, dependence on mode
 and inconsistency between signs prevent interpreting
 the finite minimum count as a count in the continuum.
+
+## Ring length 26
+
+**[Numerical.]** At 1.783 use both [26-site real
+ground sectors](../centred_stress_20261219/REAL.md#ring-length-26-field-1783).
+For the all-placement 256-site strip fits the updated
+[even](strip_even.txt) and [odd](strip_odd.txt) budgets are
+
+| Strip parity | Mode | Positive probes | Negative probes |
+|---|---:|---:|---:|
+| even | 1 | .4921–.4963 | .3269–.3277 |
+| even | 2 | .3847–.3848 | .2730–.2741 |
+| even | 3 | .4997–.5025 | .2108 |
+| odd | 1 | .4855–.4895 | .3143 |
+| odd | 2 | .3773 | .2598–.2613 |
+| odd | 3 | .4932–.4958 | .1978 |
+
+These are nearest rounded endpoints. At the second
+mode the negative triples no longer admit the uncorrected
+fit found at 24. The [joint moment comparison](../qubit_joint_moments_20261219/README.md)
+also includes two higher inverse powers and the four-probe
+cross correlations.

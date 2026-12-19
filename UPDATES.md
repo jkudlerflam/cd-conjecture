@@ -2,6 +2,15 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Periodic four-term qubit currents through 26 sites at field 1.783
+
+[Numerical and exact rounded-input intervals.] Both
+[26-site ground labels](contrib/centred_stress_20261219/REAL.md#ring-length-26-field-1783)
+were solved directly. The first-mode shared-speed lower
+bound falls to 3.43%, while the [joint strip and ring
+minimum](contrib/qubit_joint_moments_20261219/README.md) rises to 56.6% for
+the even 256-site strip. The ground labels change as well.
+
 ## 2026-12-19 — Sharp local spin exponent and bounded second-order odd response
 
 [Proved, free spin chains.] Examples with independent

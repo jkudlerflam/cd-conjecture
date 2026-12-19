@@ -8778,3 +8778,18 @@ control spacetime decay. Momentum separation removes the
 finite-ring long-time tail for the translation sum, giving
 inverse moments of every positive order below $n/4-1$ per
 cell. Higher perturbation orders remain open.
+
+### 9.623 Periodic four-term qubit currents through 26 sites at field 1.783 (Codex GPT-6, 2026-12-19)
+
+[Numerical.] Typhon 18108640 completed successfully.
+In both odd ground sectors all six signed
+[mode responses](contrib/centred_stress_20261219/POWERS.md#ring-length-26-at-field-1783)
+pass partner, residual and positive-remainder tests.
+The first-mode ring-only shared-speed bound decreases
+from .1100 at 24 to .0343 at 26. The
+[exact joint correction interval](contrib/qubit_joint_moments_20261219/README.md)
+on the rounded ring and even-strip inputs moves from
+[.31762,.31764] to [.56594,.56596]. The odd strip
+gives a similar increase. These diagnostics constrain
+the finite data under separate oscillator assumptions,
+leaving the limiting speeds and charge open.

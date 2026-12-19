@@ -12,11 +12,15 @@ the periodic cross correlations and require a single
 positive-speed model on all four probes. Any finite
 number of independent current pairs is allowed.
 
-At 24 sites, mode one and the even 256-site strip,
+At 26 sites, mode one and the even 256-site strip,
 the joint minimum relative correction lies in
-**[0.31762, 0.31764]**. The two pairs taken separately
-give about 24% and 27%. At lengths 20 and 22 the joint
-results were about 53% and 36%. All tests here compare exact oscillator
+**[0.56594, 0.56596]**. At length 24 it was about 32%.
+The odd strip gives a similar rise, from 30% to 56%.
+The [ring-only shared-speed lower bound](../centred_stress_20261219/POWERS.md#ring-length-26-at-field-1783)
+decreases at this mode while the joint minimum increases.
+Those tests have different data and assumptions. The ring
+ground also changes from one even label to two odd labels.
+All tests here compare exact oscillator
 identities with finite data of different lengths,
 boundaries and sectors. They give no bound on the
 actual size of the lattice corrections or on the
@@ -34,6 +38,10 @@ infrared Virasoro charge.
 | 24 | 1 | odd  | .22970 | .25095 | .30267 |
 | 24 | 2 | even | .34667 | .12949 | .34876 |
 | 24 | 3 | even | .44861 | .25378 | .50746 |
+| 26 | 1 | even | .49236 | .41090 | .56595 |
+| 26 | 1 | odd  | .48577 | .39188 | .55661 |
+| 26 | 2 | even | .38475 | .29921 | .39148 |
+| 26 | 3 | even | .49989 | .21388 | .49993 |
 
 Values in this table are midpoints, with half-width
 $10^{-5}$ on the rounded input problem. [All intervals](certificate.txt)

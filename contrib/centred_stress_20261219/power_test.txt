@@ -17,3 +17,4 @@ dense and deflated powers with and without a removed zero checked
 22 1783 6 residual 4.79e-11 6.67e-10 partner 2.56e-11
 24 1772 6 residual 1.38e-10 6.33e-10 partner 1.97e-11
 24 1783 6 residual 2.94e-10 2.48e-09 partner 1.09e-10
+26 1783 12 residual 2.47e-10 2.16e-09 partner 6.75e-11

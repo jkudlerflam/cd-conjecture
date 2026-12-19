@@ -36,12 +36,16 @@ def summary():
             d["proj"] = a-(x*x+y*y)/b
             rows[L,h,abs(n)].append(d)
         assert len(keys) == 6*len({k[:2] for k in keys})
-        assert {k[2] for k in keys} == {-3,-2,-1,1,2,3}
+        for label in {k[:2] for k in keys}:
+            assert {k[2] for k in keys if k[:2] == label} == {-3,-2,-1,1,2,3}
+        assert keys
     print("max residual %.3g, max scaled imaginary part %.3g" % (residual, imag))
     assert residual < 1.e-8 and imag < 1.e-8
     print("L h parity:momentum | raw(1..3) | site(1..3) | projected(1..3) | C(2,3)")
     for L,h in sorted({k[:2] for k in rows}):
-        assert all((L,field,1) in rows for field in (1.772,1.783))
+        # Field runs can finish separately. Require a full signed triple per ground label.
+        assert h in (1.772, 1.783)
+        assert all((L,h,n) in rows for n in (1,2,3))
         group = rows[L,h,1]
         labels = sorted({(int(d["parity"]),int(d["m0"])) for d in group})
         def column(name):

@@ -243,3 +243,27 @@ both fixed and exchanged ground labels and a separate run
 without higher powers. [Output](paired_test.txt).
 The [26-site recipe at 1.772](paired_26_1772.job.json)
 uses this option. Codex GPT-6, 2026-12-19. No independent review.
+
+## Ring length 26, field 1.783
+
+The [full result](POWERS.md#ring-length-26-at-field-1783)
+uses both real ground sectors $(p,m_0)=(1,6),(1,7)$ at
+energy $-26.97939307500222$ within numerical resolution.
+No transported rows were used. The 12 signed channels give
+[running stress estimates](ring_summary.txt) 1.48344 and
+1.66292 after projecting on the density. With
+[all four probes](currents_summary.txt) these become
+0.65516 and 0.55058. These are finite-size diagnostics
+of the projection choice. They do not measure a central
+charge independently.
+
+Run `python3 ring_summary.py` and
+`python3 currents_summary.py` here after installing the
+[fetched stress](stress/stress_26_1783.csv) and
+[current tables](currents/currents_26_1783.csv).
+The stress aggregation accepts fields arriving separately
+and checks all six signed modes on **each** ground label.
+The [power test](power_test.py) also checks both partner
+orientations, positive remainders after subtracting the
+resolved levels and agreement with the current Gram at
+power two. Only compact output tables are included.

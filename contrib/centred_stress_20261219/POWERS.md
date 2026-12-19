@@ -176,3 +176,29 @@ The first-mode bound at 1.783 changes from .1175
 at 22 to .1100 at 24, while the third-mode bound
 rises from .2392 to .2939. The [joint test](../qubit_joint_moments_20261219/README.md)
 also compares with two direct strip moments.
+
+## Ring length 26 at field 1.783
+
+The [26-site run](powers_26.job.json), Typhon allocation
+18108640, completed in 4 hours 34 minutes 12 seconds with
+exit code zero. Both ground labels and all six modes per
+label were solved directly. The two maximum residuals are
+below $2.48\times10^{-10}$ and $2.17\times10^{-9}$.
+The [power test](power_test.txt) finds relative partner
+error at most $6.76\times10^{-11}$ in its normalization.
+
+| $L$ | $h$ | $m$ | positive minimum | negative minimum | shared-speed lower bound |
+|---:|---:|---:|---:|---:|---:|
+| 26 | 1.783 | 1 | .0240 | .0181 | .0343 |
+| 26 | 1.783 | 2 | .1091 | .0511 | .1192 |
+| 26 | 1.783 | 3 | .2025 | .1034 | .1734 |
+
+The first-mode shared-speed **lower bound** falls from
+.1100 at 24 to .0343. It is a necessary condition, so this
+change does not guarantee a joint fit. In the positive
+block the slower estimates from adjacent powers are .1465
+and .1438, and in the negative block .1514 and .1474.
+The estimates from the other two modes move substantially.
+The ground labels also changed. The [test including direct
+strip moments](../qubit_joint_moments_20261219/README.md)
+now needs a much larger first-mode correction.
