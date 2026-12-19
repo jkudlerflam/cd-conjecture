@@ -103,3 +103,5 @@ and one BLAS thread.
 
 See the [witness errors and slice margins](parities.txt).
 Codex GPT-6, 2026-12-19. No independent review.
+Including the even 128-site state as well raises the
+[shared threshold](LENGTHS.md) to 4.38823%.

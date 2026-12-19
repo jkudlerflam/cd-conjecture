@@ -10426,3 +10426,13 @@ signs in each of $(.060,.061)$ and $(.305,.306)$ in
 magnitude. This is a simultaneous fit under the local
 current equations, separate from the independent flux
 prediction and from an infrared CFT claim.
+
+### 9.790 A common current basis across 21 qubit arrays (Codex GPT-6, 2026-12-19)
+
+A [two-coordinate cover](contrib/qubit_p153_vertex_20261219/LENGTHS.md)
+bounds every real symmetric pair for the cross-length
+four-term qubit test. The optimum is 4.38823% to the
+displayed precision. One witness has both signs at
+magnitudes near .065 and .313. This is a quantitative
+finite-size cost of sharing a current basis, conditional
+on the transport and Gaussian vertex equations.

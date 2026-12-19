@@ -2,6 +2,15 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — A common current basis across 21 qubit arrays
+
+**[Computer-assisted proof on finite data.]** The
+[global threshold](contrib/qubit_p153_vertex_20261219/LENGTHS.md)
+to share both forms and the transport across the even
+128-site state and both 256-site states lies between
+.04388233 and .04388234. The middle covariances remain
+fixed.
+
 ## 2026-12-19 — One qubit current basis fits both parities at a sharp 2.94738%
 
 **[Computer-assisted proof on finite data.]** On the

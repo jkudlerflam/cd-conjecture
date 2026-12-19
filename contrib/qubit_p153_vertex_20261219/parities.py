@@ -6,13 +6,15 @@ from seven import symmetric, project, norm, positive, PAIRS
 from seven_lower import gram, dual, sliced, column, dot
 
 
-def witness(data, center, weights, upper):
+def witness(data, center, weights, upper, endpoints=(60,61,305,306)):
     G,D = symmetric(center.entries()[:10]),symmetric(center.entries()[10:])
     assert positive(G)
     for s in (-1,1):
-        for i,x in enumerate([60,61,305,306]):
+        for i,x in enumerate(endpoints):
             assert (D-G*(arb(x*s)/1000)).det()*(1,-1,-1,1)[i] > 0
+    assert len(data) == len(weights)
     for (Z,L,h,f,hh,ff),w in zip(data,weights):
+        assert len(w) >= 5 and min(w) > 0
         F,_ = project(Z,D*G.inv(),w[:5])
         err = [norm(x-z)/norm(z) for x,z in zip(F,Z)]
         for t,u,v in ((center.entries()[:10],h,hh),(center.entries()[10:],f,ff)):
@@ -27,7 +29,7 @@ def triple(zero, G, D):
             (zero,-G,D),(zero,zero,-G)]
 
 
-def multipliers(proposals, sign):
+def multipliers(proposals, sign, scale=None):
     """Make three more test matrices, with no optimality assumption."""
     def compute(Z,c,P,Q,S):
         gram = arb_mat(12,12)
@@ -46,7 +48,7 @@ def multipliers(proposals, sign):
         out = []
         for i,Y in enumerate((P,Q,S)):
             K = arb_mat([row[4*i:4*i+4] for row in coeff])
-            out.append((21*K+4*Y)/arb(25))
+            out.append((21*K+4*Y)/arb(25) if scale is None else K*scale)
         return out
     return compute
 
