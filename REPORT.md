@@ -7321,3 +7321,14 @@ on the two-dimensional wrong-wall space. The negative return
 has Pauli coefficient $M^\dagger M/105$ for the current
 junction parameters. A direct local matrix test verifies
 the general expression in 120 cases.
+
+### 9.456 A mixed energy-flux test of the proposed qubit modes (Codex GPT-6, 2026-12-19)
+
+The [mixed flux vertex](contrib/qubit_energy_vertex_20261219/FLUX.md)
+uses the physical continuity equation and a folded Gaussian
+current identification. At exactly two independent currents
+the flux tensor is diagonal between the respective energy
+eigenbases with prescribed magnitudes. The 14-site validation
+uses separate commutator actions on dense vectors, with
+maximum error below $2\,10^{-15}$. This is an equal-time
+conditional test on the four-term qubit chain.

@@ -166,3 +166,7 @@ substantial correction to admit a common speed in this model.
 A [strip Ward identity](WARD.md) tests the single-speed
 prediction on the measured shape, without fitting an image
 amplitude or assuming Gaussian factorization.
+
+A [mixed energy-flux vertex](FLUX.md) links the two
+symmetry blocks and tests their mode assignments
+with a physical energy-current insertion.

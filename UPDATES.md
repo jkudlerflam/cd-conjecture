@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — A mixed energy-flux test of the proposed qubit modes
+
+[Conditional identities and measurement plan.] A
+[physical energy-current insertion](contrib/qubit_energy_vertex_20261219/FLUX.md)
+links opposite antiunitary signs. Two normalizations predict
+singular values equal to squared and ordinary speeds, respectively.
+The full dense contraction test passes in both small-chain parities.
+
 ## 2026-12-19 — An unavoidable two-bit return in the reverse four-state source
 
 [Proved.] A [reverse virtual swap](contrib/d4_crossings_20261219/OPPOSITE.md)

@@ -141,7 +141,7 @@ def vertex(m, W, verbose=True):
     return bonds, [y.real for y in out], check
 
 
-def main(plan, tag):
+def main(plan, tag, *, measure=vertex, suffix='vertex'):
     start = monotonic()
     spec, = [r for r in json.loads(Path(plan).read_text())["runs"] if r["tag"] == tag]
     assert spec["model"] == dict(name="fourterm", delta=0.1875, hfield=1.783)
@@ -168,11 +168,11 @@ def main(plan, tag):
     assert err < 1e-8
     print("Schmidt check", err, "elapsed", monotonic()-start, flush=True)
     xs, width, W = weight(m.L)
-    bonds, (a, b, c, h, v), check = vertex(m, W)
+    bonds, (a, b, c, h, v), check = measure(m, W)
     meta = dict(tag=tag, run=spec, probes=NAMES[:4], source_sha256=digest, entropy_err=err,
                 record_sha256=hashlib.sha256(raw).hexdigest(), timing=monotonic()-start,
                 internal_err=check)
-    np.savez_compressed(Path("../results")/(tag+"_vertex.npz"),
+    np.savez_compressed(Path("../results")/(tag+"_"+suffix+".npz"),
                         xs=xs, width=width, W=W, bonds=bonds, a=a, b=b, c=c, h=h, v=v,
                         extra=json.dumps(meta))
     print("Completed", tag, "error", check, "elapsed", monotonic()-start, flush=True)

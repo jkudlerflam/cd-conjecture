@@ -2,6 +2,7 @@
 import numpy as np
 from vertex import Z, vertex, weight, MAT
 from test import dense
+from flux import flux
 
 
 def pauli(x, i, word):
@@ -12,14 +13,14 @@ def pauli(x, i, word):
     return y.ravel()
 
 
-def test(p):
+def test(p,measure=vertex):
     L = 14
     m = Z.MPS.random(L, p, 19, np.random.default_rng(781+p))
     m.schmidt_form()
     psi = dense(m)
     W = np.zeros((2, L))
     W[:, 1:4] = [[.1, .5, .4], [.3, -.1, .6]]
-    bonds, (a, b, c, h, v), check = vertex(m, W, False)
+    bonds, (a, b, c, h, v), check = measure(m, W, False)
 
     def obs(W):
         out = []
@@ -43,9 +44,13 @@ def test(p):
     corr = x.conj()@y.T
     err = max(check, np.max(abs(a-a0)), np.max(abs(b-b0)), np.max(abs(corr-c)))
     for j, i in enumerate(bonds):
-        def energy(s):
+        def term(s, i):
             return (19/32*pauli(s, i, 'XY')+13/32*pauli(s, i, 'YX')+pauli(s, i, 'ZZ')
                     -1.783/2*(pauli(s, i, 'Z')+pauli(s, i+1, 'Z')))
+        def energy(s):
+            if measure is vertex:
+                return term(s,i)
+            return 1j*(term(term(s,i),i-1)-term(term(s,i-1),i))
         h0 = np.vdot(psi, energy(psi))
         est = x.conj()@np.stack([energy(s) for s in y]).T-h0*corr
         err = max(err, abs(h0-h[j]), np.max(abs(est-v[j])))
@@ -60,3 +65,4 @@ if __name__ == '__main__':
         np.testing.assert_allclose(W.sum(axis=1), 1.)
     for p in (0, 1):
         test(p)
+        test(p,flux)

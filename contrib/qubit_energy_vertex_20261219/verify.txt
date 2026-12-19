@@ -1,0 +1,4 @@
+parity 0 bonds [5 6 7] worst abs error 1.11e-15
+parity 0 bonds [6 7] worst abs error 1.111e-15
+parity 1 bonds [5 6 7] worst abs error 6.661e-16
+parity 1 bonds [6 7] worst abs error 1.11e-15
