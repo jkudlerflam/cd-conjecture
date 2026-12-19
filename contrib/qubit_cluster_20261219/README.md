@@ -211,3 +211,7 @@ At the opposite edge an [eight-site positive decomposition](HOLES.md)
 proves the exact saturation line $\mu=4u-14/3$ for
 $u\ge139/200$, including the candidate hopping ratio one.
 No cluster of holes preempts the one-hole threshold there.
+The [saturation crossover](HOLE_EDGE.md) has an exact
+free-fermion pressure integral. In particular
+$1/2-\rho\sim\sqrt{z}/(4\pi\sqrt u)$ for $z$ equal
+to half the chemical distance below that line.

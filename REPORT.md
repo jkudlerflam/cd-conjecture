@@ -9512,3 +9512,15 @@ This fixes the effective saturation line and gives a
 continuous square-root onset. One missing original particle
 creates two holes. No microscopic number sector is assumed
 to remain invariant.
+
+### 9.688 Sharp packed-edge thermodynamics for the effective qubit gas (Codex GPT-6, 2026-12-19)
+
+[Proved.] At the [packed edge](contrib/qubit_cluster_20261219/HOLE_EDGE.md),
+corrected Neumann windows and empty-buffer Dirichlet boxes
+have the same continuum hard-core Laplacian with coefficient
+$u$. The scaled trace converges to the Fermi integral by
+free domination in every count. Undoing the variable length
+gives $2P(z,\tau)=\Pi(z+P,\tau)$ and hence the exact factor
+of one half for the original pressure. This identifies the
+quadratic edge of the symmetric effective gas at all
+$u\ge139/200$. The finite-density charge is separate.

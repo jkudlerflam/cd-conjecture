@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Sharp packed-edge thermodynamics for the effective qubit gas
+
+[Proved.] A [finite-box limit](contrib/qubit_cluster_20261219/HOLE_EDGE.md)
+determines the full pressure crossover at $u\ge139/200$.
+At zero temperature the deficit below density $1/2$ is
+asymptotic to $\sqrt z/(4\pi\sqrt u)$, with $z$ half the
+chemical distance below saturation.
+
 ## 2026-12-19 — Exact saturation boundary in the qubit blockade model
 
 [Proved, computer-assisted.] For $u\ge139/200$ including
