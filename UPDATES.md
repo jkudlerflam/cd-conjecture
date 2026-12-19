@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — A longer physical qubit entropy window and a sharper energy remainder
+
+**[Proved.]** [Comparing cutoffs in the energy bound](contrib/qubit_slow_majorana_20261219/CUTOFFS.md)
+and using the measured occupations extends the physical entropy
+law to $1\ll\ell\ll\lambda^2/(1+\log\lambda)^2$,
+$\lambda=\log(1/|g|)$. The second energy coefficient has
+error $O((1+\log\lambda)^2/\lambda)$ for bounded scaled detuning.
+
 ## 2026-12-19 — Slow density controlled by the remote sign error
 
 **[Proved.]** [Summing the projected resolvent](contrib/qubit_slow_majorana_20261219/RESOLVENT.md)

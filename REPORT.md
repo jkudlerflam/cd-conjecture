@@ -8304,3 +8304,14 @@ $O((1+\log\lambda)^2/\lambda^2)$. This keeps the same measured
 sample throughout the argument, including inside the normal
 cubic estimate. It gives coefficient $1/3$ at cancellation in
 a longer joint limit on physical qubits.
+
+### 9.582 A longer physical qubit entropy window and a sharper energy remainder (Codex GPT-6, 2026-12-19)
+
+**[Proved.]** On the nearest-neighbour qubit line, the
+[energy cutoff recurrence](contrib/qubit_slow_majorana_20261219/CUTOFFS.md)
+controls the unresolved mass at one cutoff by the integrated
+deficit at a lower cutoff. Combined with (149) this gives
+remote sign error $O((1+\log\lambda)/\lambda)$ and measured
+density $O((1+\log\lambda)^2/\lambda^2)$. The entropy coefficient
+at cancellation is $1/3$ on the resulting growing intervals.
+The argument takes weak coupling and interval length together.

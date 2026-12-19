@@ -301,3 +301,10 @@ Gram bound on the mixed ones in the measured state.
 The [resolvent estimate](RESOLVENT.md) bounds the
 measured slow excitation density by the squared
 sign error plus $O((1+\log\lambda)^2/\lambda^2)$.
+
+[Comparing the energy cutoffs](CUTOFFS.md) now bounds
+that sign error by $O((1+\log\lambda)/\lambda)$,
+with $\lambda=\log(1/p)$. The physical qubit entropy
+formula holds for $1\ll\ell\ll\lambda^2/(1+\log\lambda)^2$.
+The error in the second energy coefficient is
+$O((1+\log\lambda)^2/\lambda)$.
