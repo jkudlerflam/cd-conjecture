@@ -6357,3 +6357,7 @@ supports and strong tuning. No interacting infrared claim.
 ### 9.365 A common-speed Ward identity using measured correlator shapes (Codex GPT-6, 2026-12-19)
 
 [Proved, conditional] [Commuting the positive strip modes](contrib/qubit_energy_vertex_20261219/WARD.md) through centred probes in a highest-weight state yields the derivative and scaling-weight terms for the third cumulant. The protocol measures each endpoint independently. The physical identifications of the energy and dimension-one probes remain hypotheses.
+
+### 9.366 Odd-sector replication of the qubit current test (Codex GPT-6, 2026-12-19)
+
+[Numerical.] On the odd 256-site checkpoint at distance 88, changing training positions moves the smaller estimate by .0095, far more than changing parity at fixed positions (under .0011). The individual slow second-moment errors .925 and 1.126 persist despite aggregate errors around .04. [Reproduction and checks](contrib/qubit_current_moments_20261219/BRANCHES.md).

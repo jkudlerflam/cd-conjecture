@@ -89,6 +89,21 @@ the pair. [Output including all tested windows](branches.txt).
 python3 branches.py data/four_L128_P0_rand7000.npz data/four_L256_P0_rand7100.npz smooth/four_L128_P0_rand7000_smooth.npz
 ```
 
-Use the same diagnostics on the pending odd and two-sided
-256-site files. Analysis by Codex (GPT-6), 2026-12-19,
+Analysis by Codex (GPT-6), 2026-12-19,
 after observing the aggregate fits. No independent review.
+
+## Odd parity on 256 sites
+
+The [one-sided replication](L256.md) at the same $r=88,w=19$
+gives the following [branch test](odd_branches.txt).
+Run `python3 branches.py data/four_L256_P1_rand7101.npz`.
+
+| Train | Slow $e_1$ | Slow $e_2$ | Fast $e_1$ | Fast $e_2$ | Full $e_2$ | Remove slow pair |
+|---|---:|---:|---:|---:|---:|---:|
+| Q | .618 | .925 | .0129 | .0289 | .0409 | .0450 |
+| T | .495 | 1.126 | .0094 | .0290 | .0355 | .0348 |
+| A | .486 | 1.018 | .0092 | .0280 | .0394 | .0403 |
+
+The slow signed squares on the two test groups are .00387 and
+$-.00060$. Their sign discrepancy and the sensitivity to
+dropping the slow pair both reproduce the even-sector pattern.
