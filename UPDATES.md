@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Halving the periodic qubit response solves
+
+**[Proved symmetry, numerical tests.]** An optional [paired
+calculation](contrib/centred_stress_20261219/REAL.md#one-solve-per-staggered-pair)
+reconstructs signed momenta, level overlaps and all four
+inverse powers. Both fields agree with separate solves
+on every even length from 8 through 16.
+
 ## 2026-12-19 — Classifying and selecting doubled four-state levels
 
 **[Proved.]** The [full multiplicity rule](contrib/d4_crossings_20261219/DOUBLE.md)

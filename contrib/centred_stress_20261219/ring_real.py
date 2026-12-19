@@ -170,7 +170,30 @@ def worker(args):
     return current,frames,sums,modes
 
 
-def run(L,h,count,save,dispatch,powers=False):
+def conjugate(result):
+    """Transport one real solution, choosing the transported target eigenbasis."""
+    current,frames,*extra = result
+    L,h,p,m,E0,n = current[:6]
+    prefix = [L,h,p,partner(L,p,m),E0,-n]
+    signs = [1,1,1,-1,-1]
+    pairs = [signs[i]*signs[j] for i,j in PAIRS]
+    assert len(current)==7+2*len(pairs)
+    data = [value*pairs[i//2]*(-1 if i%2 else 1)
+            for i,value in enumerate(current[7:])]
+    new = prefix+[current[6]]+data
+    # Both stress columns are even and all overlaps are real in this basis.
+    mapped = [prefix+row[6:] for row in frames]
+    if not extra:
+        return new,mapped
+    sums,modes = extra
+    def transport(rows,k,factors):
+        assert all(len(row)==k+len(factors) for row in rows)
+        return [prefix+row[6:k]+[a*b for a,b in zip(row[k:],factors)]
+                for row in rows]
+    return new,mapped,transport(sums,9,pairs),transport(modes,8,signs)
+
+
+def run(L,h,count,save,dispatch,powers=False,paired=False):
     start = perf_counter()
     scan = [(L,h,p,m,0,None,None,1,powers)
             for p in (0,1) for m in range(L) if m<=partner(L,p,m)]
@@ -186,14 +209,25 @@ def run(L,h,count,save,dispatch,powers=False):
     parent = Work(L)
     tasks = []
     for p,m in labels:
+        other = partner(L,p,m)
+        if paired and m>other:
+            continue
         H,U,ids = block(parent.use(p,h),parent.reflection,m)
         E,v = lowest(H,3,1101+m+L*p)
         assert abs(E[0]-E0)<1.e-8 and E[1]-E0>1.e-8
         psi = ids,U@v[:,0]
         del H,U,v
         for n in (1,-1,2,-2,3,-3):
+            if paired and m==other and n<0:
+                continue
             tasks.append((L,h,p,m,n,E0,psi,count,powers))
     del parent
+    assert len(tasks)*(2 if paired else 1)==6*len(labels)
+    def responses():
+        for result in dispatch(worker,tasks):
+            yield "mode",result
+            if paired:
+                yield "transport",conjugate(result)
     short = str(round(h*1000))
     with ExitStack() as files, open(save/f"currents_{L}_{short}.csv","w",newline="") as cf, \
          open(save/f"stress_{L}_{short}.csv","w",newline="") as sf:
@@ -211,7 +245,7 @@ def run(L,h,count,save,dispatch,powers=False):
             pw = writer("powers","L h parity m0 E0 n residual residual2 r".split()+
                         [NAMES[i]+"_"+NAMES[j] for i,j in PAIRS])
             lw = writer("levels","L h parity m0 E0 n index gap".split()+["amp_"+s for s in NAMES])
-        for result in dispatch(worker,tasks):
+        for kind,result in responses():
             if powers:
                 current,frames,sums,modes = result
                 pw.writerows(sums)
@@ -220,7 +254,7 @@ def run(L,h,count,save,dispatch,powers=False):
                 current,frames = result
             cw.writerow(current)
             sw.writerows(frames)
-            print("mode",current[:7],"elapsed",round(perf_counter()-start,1),flush=True)
+            print(kind,current[:7],"elapsed",round(perf_counter()-start,1),flush=True)
     print("done",L,h,round(perf_counter()-start,1),flush=True)
 
 
@@ -232,9 +266,11 @@ if __name__=="__main__":
     parser.add_argument("--output",type=Path,default=Path("."))
     parser.add_argument("--fields",type=float,nargs="+",default=list(FIELDS))
     parser.add_argument("--powers",action="store_true")
+    parser.add_argument("--paired",action="store_true",
+                        help="compute one response in each staggered-conjugate pair")
     args = parser.parse_args()
     assert args.length>=8 and args.length%2==0
     assert 1<=args.workers<=int(os.getenv("SLURM_CPUS_PER_TASK",os.cpu_count()))
     with ProcessPoolExecutor(max_workers=args.workers) as pool:
         for field in args.fields:
-            run(args.length,field,args.count,args.output,pool.map,args.powers)
+            run(args.length,field,args.count,args.output,pool.map,args.powers,args.paired)

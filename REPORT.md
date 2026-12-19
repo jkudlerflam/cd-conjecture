@@ -8441,3 +8441,14 @@ double root at even length. A [length-selecting family](contrib/d4_crossings_202
 at the first resonance keeps $2^{n+1}$ states per tape. The
 first contact uses at most four Clifford directions. The usual
 simple-ground velocity certificates do not apply to this space.
+
+### 9.596 Halving the periodic qubit response solves (Codex GPT-6, 2026-12-19)
+
+**[Proved symmetry, numerical tests.]** The [staggered
+antiunitary](contrib/centred_stress_20261219/REAL.md#one-solve-per-staggered-pair)
+acts on the real eigenbases after a parity-dependent phase.
+One representative per response pair suffices for the
+windowed stress, currents, powers and level tables. The
+new option marks transported rows in the log. Independent
+solves remain the default. Both types of ground labels
+pass comparison with stored data.

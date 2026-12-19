@@ -201,3 +201,45 @@ fields, signed modes, energies, window counts and complex Gram
 entries. As above, the test omits the extra spectral edge and
 checks the inverse residual separately. The largest residual is
 below $3.90\cdot10^{-11}$ at 1.772 and $1.02\cdot10^{-10}$ at 1.783.
+
+## One solve per staggered pair
+
+**[Proved symmetry, numerical tests.]** The optional
+`--paired` switch in the [solver](ring_real.py) computes
+one channel per pair $(p,m,n),(p,\bar m,-n)$ and writes
+both. Nonzero $n$ means no channel is fixed, even when
+the ground label itself is fixed. Use all six signed
+modes on the smaller of two distinct labels, or the
+three positive modes on a fixed label. Keep the original
+sector scan. The default continues to solve both sides
+and can check the relation independently.
+
+The staggered transformation above commutes with taking
+a reduced inverse and any real spectral window function
+of $H-E_0$. This includes removing all zero modes.
+So the same sign conjugation works on [every inverse
+moment](POWERS.md), while the two stress columns both
+have sign one. The real convention for individual level
+overlaps also works. In parity $(-1)^p$ we have
+$\Theta\Xi=(-1)^p\Xi\Theta$ by $U^2=\prod_j Z_j$
+and reflection preserving the odd sublattice. Therefore
+$i^p\Xi$ carries a $\Theta$-fixed eigenbasis to another
+one. Choose the transported ground and target bases.
+The level amplitudes pick up the five column signs and
+the norms of both inverse residuals are preserved.
+
+Log rows marked `transport` carry the computed partner's
+residual and eigenvalue ordering. They supply no
+independent convergence or symmetry check. With
+degenerate target levels compare sums of outer products
+over each multiplet, with complete windows at the edge.
+
+Run `python3 paired_test.py --through 16` with NumPy
+and SciPy, around ten seconds. The [test](paired_test.py)
+compares both fields against the stored separate solves,
+including spectra, grouped amplitude products, all five
+powers, both stress columns and all currents. It includes
+both fixed and exchanged ground labels and a separate run
+without higher powers. [Output](paired_test.txt).
+The [26-site recipe at 1.772](paired_26_1772.job.json)
+uses this option. Codex GPT-6, 2026-12-19. No independent review.

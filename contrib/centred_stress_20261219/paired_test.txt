@@ -1,0 +1,6 @@
+8 solved 6 of 12 channels, powers True fixed
+10 solved 12 of 24 channels, powers True exchanged
+12 solved 6 of 12 channels, powers True fixed
+14 solved 12 of 24 channels, powers True exchanged
+16 solved 6 of 12 channels, powers True fixed
+10 solved 12 of 24 channels, powers False exchanged
