@@ -2,6 +2,13 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Splitting the forced momentum pairs at four physical states
+
+[Proved, including finite certificates](contrib/d4_speed_control_20261219/SPLIT.md).
+One extra Pauli term removes all $k,\pi-k$ pairings at
+leading charges three through six. It leaves the reversible
+pair counts unchanged and the speed ratios below 1.00006.
+
 ## 2026-12-19 — Explicit four-state leading speeds within sixty parts per million
 
 [Computer-assisted proof](contrib/d4_speed_control_20261219/EXAMPLES.md).

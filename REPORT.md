@@ -10191,3 +10191,15 @@ nearest-neighbour bonds with the earlier unrestricted
 fixed-ring limits. Their precision and small emergent
 velocities remain severe costs. The claim is separate
 from the one-speed moving limit.
+
+### 9.770 Splitting the forced momentum pairs at four physical states (Codex GPT-6, 2026-12-19)
+
+The [in-cell skew matrix](contrib/d4_speed_control_20261219/SPLIT.md)
+is a weighted sum of transported path bivectors with
+the edge across the head removed. The $Y\otimes X$
+coefficient at order $\lambda^2$ changes existing data
+transitions at very high relative precision. All $n$
+positive roots are simple at each of the four explicit
+choices, and no two cosines sum to zero. The charge
+statements retain the full high and weak limit hypotheses
+on unrestricted compatible rings.
