@@ -301,3 +301,8 @@ have those same limits without selecting a parity or
 number sector. In the staggered gauge the limiting
 interval states are mixtures of coherent states, with
 a quarter-turn-invariant phase law.
+If the [hopping angle](SLIDING.md) is detuned by at
+least order $\lambda$ but $o(\sqrt{\lambda/\log(1/\lambda)})$
+at critical dilution, sliding a physical interval enforces
+the full number circle on the limiting states. Their
+entropy then equals the Shannon entropy of the count law.

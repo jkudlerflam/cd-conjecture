@@ -9697,3 +9697,7 @@ $1.53$. These are results near maximal density.
 ### 9.708 Physical qubit interval states at the critical vacuum edge (Codex GPT-6, 2026-12-19)
 
 **[Proved.]** A [state-level transfer](contrib/qubit_cluster_20261219/SPIN_COUNTS.md) controls failed bonds by the unrestricted free energy and compares interval entropies up to local unitaries. In the critical window and $0<|\epsilon|\ll\lambda/\sqrt{\log(1/\lambda)}$, consistency of the constant modes gives a coherent mixture. Physical translation imposes quarter-turn invariance, which alone does not decide phase locking.
+
+### 9.709 Angle detuning restores the number circle in a qubit scaling limit (Codex GPT-6, 2026-12-19)
+
+**[Proved.]** In the [detuned critical window](contrib/qubit_cluster_20261219/SLIDING.md), the odd part of the dispersion is bounded using the two end profiles, and the physical source involves both separation parities. Covariance under translating a scaled interval implements arbitrary phase rotations in the limit. The entropy law here comes from the count statistics and gives no finite-density Virasoro charge.
