@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Thermal crossover at a four-state quadratic touching
+
+[Proved, simultaneous limits.] At the [two-label transition](contrib/d4_crossings_20261219/MERGER.md)
+the scaled physical free energy drop has both a $u^{3/2}$
+term and a $u^2$ term for $u=T/\lambda^2$. The first coefficient
+is a crossover integral in the squared-amplitude detuning divided
+by $u$.
+
 ## 2026-12-19 — Sharp input tolerances for four-state leading charges five and six
 
 [Computer-assisted proof.] [Worst-case relative boxes](contrib/d4_crossings_20261219/SIGNED_RADII.md)

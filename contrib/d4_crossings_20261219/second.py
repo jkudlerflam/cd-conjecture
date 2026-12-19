@@ -41,6 +41,7 @@ def run():
             r=mid
     root=l.union(r)
     print("w critical",root.str(25),"r critical",root.sqrt().str(25))
+    return root,q0,q2,q4,d3,u[0],u[1]-u[0]
 
 
 if __name__=="__main__":

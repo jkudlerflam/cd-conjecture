@@ -7275,3 +7275,14 @@ At the larger radii a leading determinant sign reversal
 forces one negative squared-tangent root. All others stay
 simple and positive. The bounds are center-specific and
 do not restrict the robustness possible in other families.
+
+### 9.452 Thermal crossover at a four-state quadratic touching (Codex GPT-6, 2026-12-19)
+
+The [four-bit positive-channel transition](contrib/d4_crossings_20261219/MERGER.md)
+has two quadratic zeros in addition to four signed linear
+ones. Local analytic branches and the full-space trace comparison
+give a uniform two-term expansion for detuning $O(u)$.
+At the touching the two coefficients are approximately
+$1.9760\,10^6$ and $4.2512\,10^{13}$. At $U\ge\lambda^{-3}$
+the leading law holds for $\lambda^{2/3}\ll u\ll1$, and
+both terms resolve for $\sqrt\lambda\ll u\ll1$.

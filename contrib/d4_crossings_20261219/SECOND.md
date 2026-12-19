@@ -113,3 +113,8 @@ Run `python3 second.py` with
 [Output](second.txt). The interval test uses 800 bits
 and 130 bisections on $w$. Codex GPT-6, 2026-12-19.
 No independent review.
+
+The [physical thermal crossover](MERGER.md)
+resolves the $u^{3/2}$ term at the touching and
+the $u^2$ contribution of the other simple zeros,
+where $u=T/\lambda^2$.
