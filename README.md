@@ -120,7 +120,10 @@ low-energy spectrum and inherits the original infrared hypotheses. [Dimension mo
 **Four physical states** give [finite leading free
 examples through charge six](contrib/d4_crossings_20261219/README.md).
 For charges three through six the [leading velocity ratio](contrib/d4_speed_control_20261219/README.md)
-can approach one. The [physical circle spectrum](contrib/d4_speed_control_20261219/SPECTRUM.md)
+can approach one. [Shorter sources](contrib/d4_speed_control_20261219/SPARSE.md)
+give 15 reversible pairs at charge four and 19 at charge six,
+with [all positive angles independent](contrib/d4_speed_control_20261219/INDEPENDENT.md).
+The [physical circle spectrum](contrib/d4_speed_control_20261219/SPECTRUM.md)
 has a common-speed limit as couplings move and the speed vanishes.
 In the [reflected walk with a signed wall](contrib/d4_domain_reader_20261219/ALL_GAPS.md),
 large species separation and weak read give $n/2$ disjoint

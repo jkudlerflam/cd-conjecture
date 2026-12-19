@@ -10240,3 +10240,14 @@ everywhere at fixed walk or in the full boxes. Below this
 scale by any fixed power every translation-invariant operator
 preserves charge and signed oscillator level on compression.
 The argument concerns the free coefficient.
+
+### 9.774 Fifteen reversible pairs at leading charge four, nineteen at six (Codex GPT-6, 2026-12-19)
+
+On the two allowed wall states the bras of 00 and 01 times
+$\sqrt2$ already give the exact dual coordinates. The
+[replacement](contrib/d4_speed_control_20261219/SPARSE.md) changes only
+entries away from the high ground inputs. This cuts two reversible
+pairs for ordinary walls and four for signed walls. The explicit
+independence and near-equal speeds persist with 15 pairs at leading
+charges three and four and 19 pairs at five and six, with the earlier
+coefficient hierarchies.

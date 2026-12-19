@@ -163,7 +163,14 @@ change. For $c_L=c_R=3,4,5,6$ the
 [crossing angles](contrib/d4_speed_control_20261219/README.md) vary independently
 up to the reflection and half-period identities.
 [Explicit points](contrib/d4_speed_control_20261219/EXAMPLES.md) have speed ratios
-below 1.00006. A [one-speed circle spectrum](contrib/d4_speed_control_20261219/SPECTRUM.md)
+below 1.00006. [One more data coefficient](contrib/d4_speed_control_20261219/SPLIT.md)
+keeps the speed bounds with [all positive angles independent](contrib/d4_speed_control_20261219/INDEPENDENT.md).
+[Shorter sources](contrib/d4_speed_control_20261219/SPARSE.md) need only 15
+reversible pairs with the tie at six and eight bits, and 19
+at ten and twelve. The [first shared momentum](contrib/d4_speed_control_20261219/METRIC.md)
+of opposite parities occurs at $J^{-n/(n+2)+o(1)}$ for almost every
+nearby split coefficient in the free reference.
+A [one-speed circle spectrum](contrib/d4_speed_control_20261219/SPECTRUM.md)
 including both spin parities and the Casimir shift holds in a
 joint limit with size-dependent controls and vanishing velocity.
 A growing count and the fixed-coupling conformal limits remain open.
