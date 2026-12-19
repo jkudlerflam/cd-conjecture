@@ -8274,3 +8274,14 @@ The [trial theorem](contrib/vacancy_seam_20261219/SPLICE.md) uses arbitrary fixe
 ### 9.578 Qubit spin gap and continuum through the four-thirds window (Codex GPT-6, 2026-12-19)
 
 [Proved.] Combining the [closed occupation estimate](contrib/qubit_slow_majorana_20261219/CLOSED.md) with the [overlapping packet bound](contrib/qubit_slow_majorana_20261219/FOUR_THIRDS.md) controls the projected generator on whole words. It extends the positive-spectrum test and the continuum propagation at small detuning. No fixed-coupling gaplessness claim follows.
+
+### 9.579 Uniform response on the bounded-degree qubit algebra (Codex GPT-6, 2026-12-19)
+
+**[Proved.]** For the three-term qubit line the
+[response error](contrib/qubit_slow_majorana_20261219/BANDWIDTH.md)
+in slow units is at most $C\log(2+\lambda)/\lambda$ times the
+operator norm on bounded degree and polynomial support, with
+$\lambda=\log(1/|g|)$. Disjoint even terms have bounded energy
+differences on such polynomials. A Fourier multiplier gives the
+commutator bound, and an integration by parts prevents accumulation
+of the remote sign error under time averaging on $G/\gamma\le1/A$.

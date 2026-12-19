@@ -286,3 +286,10 @@ limit](CONTINUUM.md) gives two equally weighted free
 Majorana vacua with dispersion $4\sqrt{m^2+16 k^2/\pi^4}$
 when $hR/\gamma\to m$, $\gamma=g^2\log(1/|g|)$. The same sign persists at all
 measurement times.
+
+The [energy bandwidth estimate](BANDWIDTH.md) controls
+the response in operator norm for every bounded-degree
+slow polynomial on polynomially growing supports.
+Keeping the excitation phase in the double time average
+permits a slow spectral cutoff of order the reciprocal
+averaging time.
