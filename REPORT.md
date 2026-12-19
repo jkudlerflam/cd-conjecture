@@ -8964,3 +8964,14 @@ $O(M^{-s})$ uniformly in length, giving interval and ring
 windows $o(M^{s/2})$ in the respective comparisons.
 The [arithmetic and component check](contrib/d5_recorded_20261219/power_checks.py)
 includes block lengths through 14.
+
+### 9.639 Which spin perturbations give a logarithmic ground-energy response (Codex GPT-6, 2026-12-19)
+
+[Proved] The [response formula](contrib/majorana_even_20261219/RESPONSE.md)
+extracts the quadratic logarithm from the Wick symbol of
+an even perturbation, or an arbitrary spin perturbation
+above sixteen transverse zeros, with quadratic density
+error. It also controls one-sided slopes. The five-state
+ground density responds to an arbitrary small physical
+bond with quadratic precision when the remaining
+comparison errors meet the stated bounds.

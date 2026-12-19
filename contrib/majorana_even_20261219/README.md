@@ -187,3 +187,6 @@ review. No numerical inputs or external software.
 [General spin perturbations](ARBITRARY.md) obey the
 same conclusions at more than sixteen crossings, with
 weaker bounds proved at smaller counts.
+The [logarithmic response tensor](RESPONSE.md) gives the
+coefficient of the nonanalytic energy term, with a
+nearest-neighbour qubit example and a five-state application.
