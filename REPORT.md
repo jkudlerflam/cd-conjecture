@@ -6296,3 +6296,16 @@ sites improves the slower first moment, while restricting both
 insertions to the slower subspace still gives 39–56% second
 errors at width 7. Aggregate improvement over a scalar fit
 does not show two propagating modes.
+
+### 9.353 A physical nearest-neighbour implementation of the recorded two-species source (Codex GPT-6, 2026-12-19)
+
+**[Proved at the first splitting on fixed rings.]** The
+[recorded six-state mechanism](contrib/d6_recorded_20261219/REDUCTION.md)
+uses only nearest-neighbour terms. A and B serve as pinned
+guards and as signed or unsigned mobile heads. Two different
+paths leave a physical record without additional states.
+The unwanted guard walk is scalar by equal costs on $P0,P1$.
+The order-twelve two-defect correction cancels the nonextensive
+part of the high diagonal. A direct ungauged expansion checked
+372 input columns. The implementation has 14 reversible
+supports and strong tuning. No interacting infrared claim.

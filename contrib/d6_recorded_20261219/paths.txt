@@ -1,0 +1,10 @@
+matrix shape (36, 36) directed entries 28
+gaps () columns 128 contributions 896
+gaps (1,) columns 4 contributions 36
+gaps (2,) columns 8 contributions 80
+gaps (3,) columns 16 contributions 176
+gaps (1, 1) columns 8 contributions 168
+gaps (1, 2) columns 16 contributions 352
+gaps (2, 2) columns 32 contributions 736
+gaps (1, 2, 1) columns 32 contributions 1216
+gaps (2, 2, 2) columns 128 contributions 5120
