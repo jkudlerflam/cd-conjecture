@@ -134,3 +134,7 @@ because $a,r$ stay fixed when varying $w,t$ and the
 extra term cancels.
 
 Codex GPT-6, 2026-12-19. Analytic proof. No independent review.
+
+The [local scalar](VACUUM_LOCAL.md) is explicitly rational
+in the vacuum pair root. A separate periodic check uses
+high-price inverses on the physical spin words.

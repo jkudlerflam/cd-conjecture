@@ -9935,3 +9935,13 @@ where the fourth power of pairing is comparable with the
 scaled gas pressure. The extra offset is independent of
 the scaled chemical excess and temperature, preserving the
 density and entropy limits down to this scale.
+
+### 9.747 The local sixth-order qubit vacuum energy is explicit (Codex GPT-6, 2026-12-19)
+
+[The linked local calculation](contrib/qubit_cluster_20261219/VACUUM_LOCAL.md)
+counts directed paths for the penalty rotations through physical
+degree six on 56 sites and sums the infinite pairing tails.
+The local part depends on the shifted chemical potential alone.
+The full correction still requires the gapless quartet inverse.
+An independent physical-word calculation at 24 sites agrees
+within $8\,10^{-7}$ at $u_c$ and $9/2$.
