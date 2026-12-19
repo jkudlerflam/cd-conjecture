@@ -9749,3 +9749,7 @@ The [directly evaluated witnesses](contrib/qubit_p153_vertex_20261219/FOUR.md) a
 ### 9.721 A common-speed test independent of the number of pairs (Codex GPT-6, 2026-12-19)
 
 A [two-column least-squares relaxation](contrib/qubit_p153_vertex_20261219/COMMON.md) eliminates all probe overlaps without a multiplicity limit. Bernstein subdivision and ball arithmetic enclose the best relaxed error over all positive common speeds. The raw floors are .18781, .16085 and .15951 for the even 128, even 256 and odd 256 four-term states. The excluded models assume reciprocal speeds and the stated smooth Gaussian strip kernels.
+
+### 9.722 Two speed endpoints suffice for the whole reciprocal strip inverse problem (Codex GPT-6, 2026-12-19)
+
+The [endpoint theorem](contrib/qubit_p153_vertex_20261219/ENDPOINTS.md) separately matches the two diagonal moments and the mixed second moment by shrinking the off-diagonal block of a positive matrix. It gives an exact convex test for a prescribed finite reciprocal speed interval and both half-line closures. Arbitrary multiplicity is essential. The three smooth channels alone can never require a third distinct speed under these assumptions.

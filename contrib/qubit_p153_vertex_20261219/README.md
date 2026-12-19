@@ -92,3 +92,6 @@ about 3.2%, with larger deviations across lengths.
 A [quartic certificate](COMMON.md) excludes a single
 common reciprocal speed below 15.95% raw error on the
 four-term 256-site data, for any number of pairs.
+For arbitrary multiplicity the [endpoint theorem](ENDPOINTS.md)
+reduces an entire reciprocal speed interval to two
+positive matrices, including the mixed flux channel.
