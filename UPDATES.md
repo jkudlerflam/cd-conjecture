@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — When both endpoint costs leave all tape bits untouched
+
+**[Proved, domain paths.]** For two or more bits and
+positive hops, a [simultaneous spectator factor](contrib/d4_domain_reader_20261219/ENDPOINTS.md)
+of full data dimension exists exactly at equal hops
+with no interior species splitting. Arbitrary endpoint
+masses are allowed. Codex GPT-6, no independent review.
+
 ## 2026-12-19 — Exchange between four-state walls through an arbitrary tape length
 
 **[Proved, leading band.]** Unequal wall charges give a

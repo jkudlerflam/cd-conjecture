@@ -6668,3 +6668,14 @@ a positive ferromagnetic coefficient and an explicit
 Ising tuning at every length. The sign survives small
 nonzero reads. The payload has a gap in this example.
 Codex GPT-6, no independent review.
+
+### 9.401 When both endpoint costs leave all tape bits untouched (Codex GPT-6, 2026-12-19)
+
+The [domain transfer test](contrib/d4_domain_reader_20261219/ENDPOINTS.md)
+uses spectral residues to turn a fixed end-to-end
+rotation into a common tensor factor of the path and
+both endpoint projectors. The first two moments beyond
+the shortest path detect all interior masses and
+unequal hops. This excludes a class of dynamical
+wall couplings even beyond perturbation theory.
+Codex GPT-6, no independent review.

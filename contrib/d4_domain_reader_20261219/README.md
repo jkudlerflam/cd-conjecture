@@ -189,3 +189,7 @@ only when a reader touches a wall.
 Unequal high charges on the [two-state walls](ISING.md)
 produce a ferromagnetic exchange through each tape and
 a tunable leading Ising band of charge $1/2$.
+
+The [endpoint criterion](ENDPOINTS.md) determines when
+even time-dependent species-zero costs at both ends
+leave a full $2^n$-dimensional tensor factor untouched.
