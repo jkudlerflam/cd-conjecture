@@ -8158,3 +8158,7 @@ The [quantitative projection](contrib/qubit_slow_majorana_20261219/RATE.md) uses
 ### 9.549 A variable-range trial for the second qubit energy coefficient (Codex GPT-6, 2026-12-19)
 
 The [trial estimate](contrib/qubit_slow_majorana_20261219/TRIAL.md) works on the active bilinear coefficient space to keep the rotation norms polynomial in its range. The missing connected fluctuation weight is $O(n^{-1/2})$ at filter order $n$. This is a one-sided variational estimate.
+
+### 9.550 A rate for the second qubit energy coefficient (Codex GPT-6, 2026-12-19)
+
+The [moving cutoff estimate](contrib/qubit_slow_majorana_20261219/PRECISION.md) fixes the low comparison mass using the current structure weight. This cancels the cutoff logarithm before the comparison with the ideal staggered value. A capped Fourier kernel and the sample occupation bound control the connected coefficient. Comparing with the quantitative trial also bounds the remaining integrated deficit.

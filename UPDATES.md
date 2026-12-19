@@ -2,6 +2,10 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — A rate for the second qubit energy coefficient
+
+[Proved.] For bounded scaled detuning the [second energy expansion](contrib/qubit_slow_majorana_20261219/PRECISION.md) has error $O(g^2(1+\log\lambda)^2/\sqrt\lambda)$ with $\lambda=\log(1/|g|)$. The distant sign errors are $O((1+\log\lambda)/\lambda^{3/4})$ in norm.
+
 ## 2026-12-19 — A variable-range trial for the second qubit energy coefficient
 
 [Proved.] On the [slow qubit line](contrib/qubit_slow_majorana_20261219/TRIAL.md), the second-order trial energy at the running detuning has error bounded above by $O(g^2/\log^a(1/|g|))$ for each fixed $a>0$ on compact scaled detuning sets.
