@@ -7,6 +7,8 @@ Applying the same argument to cumulative counts gives the
 [material plateau](CHARGE.md) and the [odd carrier gap](PARITY.md).
 The [momentum comparison](MOMENTA.md) gives translated copies
 of the entire low spectrum and distinct periodic ground states.
+[Interval statistics](STRINGS.md) control physical counts and Bragg
+weights uniformly in length and separation.
 
 ## Statement
 

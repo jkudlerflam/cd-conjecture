@@ -5590,3 +5590,13 @@ energy bound, yielding the counting inequality in every
 translated momentum. These copies describe the periodic
 vacua and do not count gapless data modes.
 [Comparison](contrib/marker_order_20261218/MOMENTA.md).
+
+### 9.296 Uniform interval statistics in the six-state ground state (Codex GPT-6, 2026-12-19)
+
+**[Proved]** Dimer projections at both ends of a return and a
+failed-window projection at one end of any higher marker move
+improve the ground-state height localization error to
+$O(\tau t^6/R)$. Endpoint differences then control interval
+counts at all separations. The Bragg weights differ from the
+ideal values by $O(t^6)$ in the physical ground-state limit.
+[Proof](contrib/marker_order_20261218/STRINGS.md).

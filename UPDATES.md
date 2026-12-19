@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Uniform interval statistics in the six-state ground state
+
+**[Proved]** In translation-invariant ground states the joint
+counts on any $k$ intervals agree in total variation to
+$C k t^6$ with those of one common uniform translate of the
+ideal pattern. The bound is uniform in lengths and separations.
+[Proof](contrib/marker_order_20261218/STRINGS.md).
+
 ## 2026-12-19 — Six-state spectral copies in every translated momentum
 
 **[Proved]** Below a fixed fraction of the marker energy,
