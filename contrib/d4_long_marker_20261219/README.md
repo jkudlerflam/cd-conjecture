@@ -44,6 +44,9 @@ release](SPACING.md) selects arbitrary bit counts
 with both reads active at the spacing order. Its
 [physical carrier pattern](FINITE.md) has period
 $N+6$ at fixed finite couplings for every $N$.
+A [three-pair guard](TIED.md) reduces the full bond
+to 12 reversible pairs and ties the two fast prices
+while preserving the same physical order.
 An [alternative guard](COHERENT.md) allows a
 carrier to pass a five-run while displacing it
 by two sites.

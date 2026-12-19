@@ -7774,3 +7774,16 @@ exact endpoint inverse. Long releases are paid by local
 bulk shares independently of size. The result uses a
 strong hierarchy and does not transfer to the two-sided
 bond without a separate reduction.
+
+### 9.496 Three reversible guard pairs suffice for four-state tape order (Codex GPT-6, 2026-12-19)
+
+**[Proved.]** The [simpler four-state bond](contrib/d4_long_marker_20261219/TIED.md)
+uses three charged outputs with one source each. Orthogonal projection
+subtracts the mean on each output word. Minimizing over all one-hole
+inputs at once leaves cost zero at lengths two and three and
+$1/4+2(k-4)/7$ at $k\ge4$. Its corner selects four-runs with enough
+margin for the local defect prices and the same two-read spacing proof.
+The full interaction has 12 reversible pairs, six bond diagonals and
+two equal site costs with eight real controls before scheduling.
+The physical carrier order and momentum estimates are at fixed
+couplings for each member. No infrared theory of the bits follows.

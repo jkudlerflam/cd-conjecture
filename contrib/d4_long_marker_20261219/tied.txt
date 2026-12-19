@@ -1,0 +1,7 @@
+3 5 min 0.50000 residual 0
+4 6 min 0.50000 residual 1/4
+5 7 min 0.50000 residual 15/28
+6 8 min 0.50000 residual 23/28
+7 9 min 0.50000 residual 31/28
+8 10 min 0.50000 residual 39/28
+short prices N=1..200, long shares at 32..63 edges OK
