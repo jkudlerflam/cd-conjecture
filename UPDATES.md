@@ -2,6 +2,10 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Compulsory cell remainders in the literal 24-state vacancy lift
+
+[Proved, near the absolute minimum.] At occupied chemical potential zero and sufficiently small fixed $J/t$, [all large rings](contrib/vacancy_seam_20261219/D24.md) exclude mismatches and extra wrong cells within $10^{-5}J$. If $N=24m+r$ with $|r|\le12$, only $|r|$ cells of length $24+\operatorname{sgn}r$ can differ from 24, allowing either sign at a tie.
+
 ## 2026-12-19 — Two separated changes of vacancy rank on a common ring
 
 [Proved, near the unrestricted minimum.] A [finite sequence of insertions and deletions](contrib/vacancy_seam_20261219/SPLICE.md) transfers material energy differences with coefficient $J(1/2-2/\pi^2)$ and error $o(J)$ uniform in all separations. Net zero rank change keeps the physical circumference.

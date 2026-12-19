@@ -74,3 +74,13 @@ the kinetic and displacement errors using the same
 shell weights. Run `python3 fock.py` here with
 NumPy in under a second for [sign tests](fock.py).
 [Output](fock.txt).
+## Transferring ranks and applying the estimate
+
+For a direct entry point see [the bounded-edit theorem](SPLICE.md)
+and its [24-state application](D24.md). The proof proceeds from
+[low spectral windows](WINDOW.md) to [finite cuts](CUT.md),
+[kinetic cost](KINETIC.md), [output contacts](OUTPUT.md)
+and [interaction cost](INTERACTION.md). The last estimate
+cancels the unchanged material exterior. This yields a
+selection rule near the absolute minimum including the
+case of a nonintegral number of nominal cells.

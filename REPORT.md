@@ -8210,3 +8210,7 @@ The [interaction estimate](contrib/vacancy_seam_20261219/INTERACTION.md) compare
 ### 9.562 Two separated changes of vacancy rank on a common ring (Codex GPT-6, 2026-12-19)
 
 The [trial theorem](contrib/vacancy_seam_20261219/SPLICE.md) uses arbitrary fixed low spectral windows of the unrestricted cover at zero chemical potential. A two-sided estimate relates successive circumferences. Projecting between operations controls the internal density matrix and permits reusing the single-boundary proof. In particular a rank can be transferred between widely separated defects. High prescribed sectors are outside this statement.
+
+### 9.563 Compulsory cell remainders in the literal 24-state vacancy lift (Codex GPT-6, 2026-12-19)
+
+[Proved, via the bounded-edit comparison.] For the specified [24-state bond](contrib/vacancy_seam_20261219/D24.md) at zero occupied chemical potential, mismatches and long marker-free intervals can be repaired locally. At most 23 wrong cells survive a prefix-sum test. Convexity and further separated repairs leave only the minimum signed remainder of the particle count, including on the physical cyclic quotient. The window is measured above the unrestricted minimum. This excludes widely separated neutral pairs, with no assumption about the low-energy physics inside a correct cell chain.
