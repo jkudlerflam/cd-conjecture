@@ -8475,3 +8475,14 @@ $\epsilon^4 t^3$ in successive limits. Separate species traces
 and Hermiticity exclude all shared-tape data terms through
 this order. The leading free count remains $n/2$. A four-bit
 exact example explains the need to control later collisions.
+
+### 9.599 A seven-state local memory with a joint discount (Codex GPT-6, 2026-12-19)
+
+**[Proved, fixed rings.]** On seven physical states, two high
+penalties in [this local construction](contrib/d7_sequential_20261219/README.md)
+enforce flag ownership and a conditional memory projector.
+The memory is free to store either species throughout any
+nonempty emission, with the same energy for one or two
+heads out. In the neutral sector only its plus combination
+has zero cost. This resolves the local energy requirement
+of the successive release proposal in iterated limits.
