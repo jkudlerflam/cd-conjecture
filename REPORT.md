@@ -9969,3 +9969,14 @@ left after subtracting the shift costs $O(d+\sqrt{\rho m})$
 per site by the real insertion profiles. See
 [(26)–(28)](contrib/qubit_cluster_20261219/MOVING_ATOM.md)
 for the unrestricted comparison after the penalty reduction.
+
+### 9.750 Tilted qubit pressure through the quartet scale (Codex GPT-6, 2026-12-19)
+
+[Proved.] With $q=\lim\sin^2(2k)\log(1/\lambda)<q_*$,
+recenter by the moving atom shift. The unrestricted
+[pressure (29)](contrib/qubit_cluster_20261219/ANGULAR_SPIN.md)
+combines the reduced cubic cost $C_3(1-q/q_*)$ with the same
+additive pressure coefficient as at zero tilt, up to
+$\epsilon^2/\sqrt{\lambda^3/B}\to r<\infty$. The modulated
+annihilator response uses the zero-momentum limiting fibre
+even at diverging $|k|/\lambda$. The endpoint remains open.

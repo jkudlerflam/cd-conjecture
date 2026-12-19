@@ -2,6 +2,13 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Tilted qubit pressure through the quartet scale
+
+[Proved.] The [angular pressure law](contrib/qubit_cluster_20261219/ANGULAR_SPIN.md)
+now includes the full pairing boundary $\epsilon^4=O(\lambda^3/B)$
+at the moving atom shift. At the bare atomic potential the density
+prefactor increases by $(1-q/q_*)^{-1/2}$ for $0\le q<q_*$.
+
 ## 2026-12-19 — The atom shift at an angular qubit resonance
 
 [Proved.] A [moving-minimum formula](contrib/qubit_cluster_20261219/MOVING_ATOM.md)
