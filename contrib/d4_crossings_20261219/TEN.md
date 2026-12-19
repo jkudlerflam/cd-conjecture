@@ -102,3 +102,8 @@ field and set the weight to $-3/2$. Only the strict
 interval tests above enter the proof. Exact equality
 with the search polynomial is unnecessary and is
 not claimed.
+
+The [first-order spectator variant](EARLY.md) uses
+$\lambda$ in place of $\lambda^{3/2}$ on the
+spectator bond and has the same certified active
+coefficient. It also works with $e=1$.

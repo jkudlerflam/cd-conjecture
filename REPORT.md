@@ -7176,3 +7176,16 @@ out all mixed four-point ratios gives a maximum
 discrepancy below 1.012% from the separately calibrated
 two-point prediction. Operator proportionality and a
 Gaussian vertex law are different tests.
+
+### 9.444 A single weak scale after high projection for the signed four-state chain (Codex GPT-6, 2026-12-19)
+
+In the [signed model](contrib/d4_crossings_20261219/EARLY.md), moving the
+spectator gap to first order retains exactly the active second-order
+operator modulo a scalar. An even open spectator path has a
+real unique ground projection in a suitable basis, so the
+noncommuting spectator contractions have symmetric expectations.
+Polarization of the path multiplicity identity handles their
+position contractions and mixed terms. Full matrix checks for
+two, four and six bits supplement the general proof. Selection
+uses the same even lengths, high limit first and fixed-ring
+weak expansion. No fixed-coupling continuum theorem is implied.

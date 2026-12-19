@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — A single weak scale after high projection for the signed four-state chain
+
+[Proved, fixed rings.] The [spectator term](contrib/d4_crossings_20261219/EARLY.md)
+can enter at order $\lambda$, alongside the wall interaction.
+Mixed returns and the two-spectator return are scalar after
+compression. This gives the same leading charge five in the
+ten-bit example with a simpler scale choice.
+
 ## 2026-12-19 — At 128 sites one pair amplitude per quadrature predicts mixed four-point data
 
 [Numerical.] On the [even four-term qubit state](contrib/qubit_pair_vertex_20261219/SPANS.md#128-sites-even-sector),
