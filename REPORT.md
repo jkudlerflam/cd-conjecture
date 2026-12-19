@@ -10227,3 +10227,16 @@ everywhere in open sets with arbitrarily small relative
 speed spread. The signed cases keep their earlier
 spectator schedule and 23 pairs. All statements are in
 the unrestricted fixed-ring reduction and leading free band.
+
+### 9.773 First shared momentum for the four-state split bands (Codex GPT-6, 2026-12-19)
+
+The [angle series test](contrib/d4_speed_control_20261219/METRIC.md)
+uses one irreducible reduction at each $n=6,8,10,12$.
+The first $n$ derivatives in a single data coefficient
+span the full angle space. Kleinbock–Margulis and the spin
+collision theorem then give exponents $3/4,4/5,5/6,6/7$
+for the first momentum shared by the two parities almost
+everywhere at fixed walk or in the full boxes. Below this
+scale by any fixed power every translation-invariant operator
+preserves charge and signed oscillator level on compression.
+The argument concerns the free coefficient.

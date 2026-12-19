@@ -31,7 +31,9 @@ retains those speed bounds and gives
 positive angles with $\pi$ at explicit parameters.
 [A tie at six and eight bits](TIED.md) keeps only 17
 reversible pairs but substantially lowers the spectator gap.
-With controls moving with
+The [first shared spin momentum](METRIC.md) of opposite
+parities occurs at energy $J^{-n/(n+2)+o(1)}$ at almost
+every nearby split parameter. With controls moving with
 ring size, the [entire centered spectrum](SPECTRUM.md)
 including both parities converges to a single-speed
 limit on physical rings.

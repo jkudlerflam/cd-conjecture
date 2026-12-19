@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — First shared momentum for the four-state split bands
+
+**[Computer-assisted proof.]** The [angle derivative matrices](contrib/d4_speed_control_20261219/METRIC.md)
+have full rank at the explicit six- through twelve-bit examples.
+At almost every nearby split coefficient, the first shared
+cell momentum of opposite spin parities costs $J^{-n/(n+2)+o(1)}$
+in the free reference. The 17-pair tie is included.
+
 ## 2026-12-19 — Seventeen reversible pairs at leading charge four
 
 [Proved](contrib/d4_speed_control_20261219/TIED.md). Tying the spectator amplitude

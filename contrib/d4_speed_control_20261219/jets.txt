@@ -1,0 +1,4 @@
+n 6 p 163 path root 3 jet determinant 30
+n 8 p 113 path root 82 jet determinant 71
+n 10 p 271 path root 133 jet determinant 25
+n 12 p 409 path root 43 jet determinant 84
