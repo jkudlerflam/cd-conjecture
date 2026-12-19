@@ -2,6 +2,15 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Exact full-read degeneracy and polynomial spacing at four states
+
+**[Proved, compressed paths.]** The [domain reader spectrum](contrib/d4_domain_reader_20261219/SPECTRUM.md)
+has a characteristic polynomial of degree $2(n+1)$
+raised to the power $2^n$. Both reads can be active
+while selecting any length with a polynomial price
+window and retaining $2^n$ ground states per tape.
+Intercell dynamics are open. Codex GPT-6, no independent review.
+
 ## 2026-12-19 — A four-state entangled wall with one two-state reader per tape
 
 **[Proved, fixed-ring reduction.]** A [nine-transition

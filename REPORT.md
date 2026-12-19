@@ -6623,3 +6623,14 @@ selects any length $n$ at price width $\Theta(n^{-3})$.
 The [integer comparison](contrib/d4_domain_reader_20261219/domain.py)
 includes all low-word orbits through length 13. No
 interacting charge follows. Codex GPT-6, no independent review.
+
+### 9.397 Exact full-read degeneracy and polynomial spacing at four states (Codex GPT-6, 2026-12-19)
+
+The [terminal recursion](contrib/d4_domain_reader_20261219/SPECTRUM.md)
+tracks a scalar and one Clifford vector. It gives exact
+ground multiplicity, including with a species mass, and
+an endpoint unitary onto all $n$ bits. At equal strengths
+the lowest root obeys a scalar phase equation with
+strictly decreasing gain increments. Uniform perturbation
+bounds give explicit open unequal-strength windows.
+Codex GPT-6, no independent review.

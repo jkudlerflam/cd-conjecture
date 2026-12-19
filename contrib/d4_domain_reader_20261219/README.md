@@ -173,3 +173,8 @@ integer arithmetic. It compares every column with the
 path table on one representative of every low orbit
 through length 13, including patterns with several walls
 and uniform patterns. [Counts](domain.txt).
+
+The [full spectrum](SPECTRUM.md) extends spacing to
+equal read and ordinary strengths and to explicit unequal
+windows. The lowest orbital keeps exactly $2^n$ states
+for every positive read on an $n$-bit tape, $n\ge1$.
