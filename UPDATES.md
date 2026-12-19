@@ -2,6 +2,13 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Exponential pairing of the low spectrum across physical momenta
+
+A [multiscale estimate](contrib/marker_exponential_20261219/README.md)
+bounds the splitting between translated copies by an exponential
+in the ring length. It applies at fixed coupling to three- and
+four-state three-site chains. In five states the copies are exact.
+
 ## 2026-12-19 — Energy and flux on the open qubit chain
 
 An [independent stress test](contrib/qubit_current_moments_20261219/STRESS.md)

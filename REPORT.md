@@ -6078,3 +6078,20 @@ the required reflection sign. Other contamination and even the
 stress identification remain open. The double-filter scan agrees
 with individual contractions on random states in both parities
 to $8.14\,10^{-16}$.
+
+### 9.336 Exponential pairing of the low spectrum across physical momenta (Codex GPT-6, 2026-12-19)
+
+[Proof](contrib/marker_exponential_20261219/README.md) and
+[physical applications](contrib/marker_exponential_20261219/SMALL.md).
+Assume a local absolute form bound for moves changing the marker
+and an additive energy cost in compression on simultaneous
+disjoint base-scale errors. Rounding sublattice averages on a
+binary tree bounds the entire absolute matrix sum on moves
+visible to the root by a constant times excess energy plus
+one. A linear number of localization ramps then controls a
+whole low spectral subspace. Projection restores physical
+momentum when the local rotations break translation symmetry.
+The energy windows have order $t^2/n^3$ at three states and
+$t^4$ at four and five. The inverse rate can grow polynomially
+in $n$ and $1+|\log t|$ in the qutrit case. No internal mode
+gap is assumed.

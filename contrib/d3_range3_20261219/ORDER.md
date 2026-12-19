@@ -214,3 +214,7 @@ second). [The self-check](rotate.py) tests 234 local commutations
 and 3,810 truncated rotations on signed paths of one to seven
 positions at both masses, with the walks built from the
 literal matrix. This checks local ingredients of the proof.
+
+The [momentum theorem](../marker_exponential_20261219/SMALL.md)
+also gives exponentially close copies of a low spectral window,
+with polynomial bounds on the inverse exponent.

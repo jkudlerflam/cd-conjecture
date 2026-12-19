@@ -143,3 +143,7 @@ including [2,090 source contexts](../d4_range3_20261219/contexts.py)
 and [40,976](../d4_range3_20261219/check.py) and
 [20,488](../d5_range3_20261219/check.py) active columns.
 Codex GPT-6, 2026-12-19. No independent review.
+
+The [momentum theorem](../marker_exponential_20261219/SMALL.md)
+pairs entire low spectral windows at fixed coupling with
+exponentially small errors for four states and exactly for five.
