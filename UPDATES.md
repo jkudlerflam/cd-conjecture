@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Projecting currents before the two-mode charge test
+
+[Proved under explicit scaling assumptions.] The
+[current projection](contrib/centred_stress_20261219/QUOTIENT.md)
+removes derivative improvements in a measured span.
+A two-mode difference then cancels all remaining primary
+weights, even for a product with different speeds.
+
 ## 2026-12-19 — Two fixed circle modes cancel the ground-sector correction
 
 [Proved.] The [two-mode stress formula](contrib/centred_stress_20261219/FIXED_MODES.md)

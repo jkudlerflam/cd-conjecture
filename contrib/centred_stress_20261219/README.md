@@ -33,6 +33,10 @@ A [two-mode formula](FIXED_MODES.md) recovers the
 free charge from fixed circle modes, even for
 parity-forced particles and varying grid offsets.
 
+A [conditional current projection](QUOTIENT.md) cancels
+derivative improvements and primary weights for
+products of sectors with different speeds.
+
 The [interacting qubit measurements](RING.md) give
 full inverse moments and a separate field projection
 at both $h=1.772$ and $1.783$.

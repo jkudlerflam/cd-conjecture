@@ -7542,3 +7542,17 @@ symbol has the same formula with zero count if a flat minimum
 is separated from nonconstant bands. This includes all gapped
 quadratic qubit symbols. No uniform finite-size bound for the
 difference or interacting identification is assumed.
+
+### 9.476 Projecting currents before the two-mode charge test (Codex GPT-6, 2026-12-19)
+
+[Proved under explicit scaling assumptions.] The
+[current projection](contrib/centred_stress_20261219/QUOTIENT.md)
+removes derivative improvements in a measured span.
+A two-mode difference then cancels all remaining primary
+weights, even for a product with different speeds.
+The normalized probe Gram must approach the same matrix
+at both modes. A vanishing probe column can spuriously
+remove an entire stress direction. A penalized minimum
+works for redundant probes given a convergence rate.
+The required inverse-weighted scaling is open on the
+interacting qubit chain.
