@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Physical interval entropy through a quadratic touching
+
+[Proved, simultaneous limits.] In the [four-state crossover](contrib/d4_crossings_20261219/MERGER_ENTROPY.md)
+the leading interval entropy is
+$\tfrac13\log\ell+\tfrac13\log(1+\ell\sqrt{(w_*-w)_+})$
+on $8\ell$ physical sites. The law allows the squared source
+ratio $w$ to vary with the sample.
+
 ## 2026-12-19 — Uniform entropy comparison for shrinking occupied intervals
 
 [Proved.] A [short Fermi interval of width $h$](contrib/d4_crossings_20261219/ARCS.md)

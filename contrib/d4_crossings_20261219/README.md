@@ -383,3 +383,11 @@ bound the worst-case relative boxes around the ten-
 and twelve-bit inputs at about $4.10\,10^{-35}$ and
 $2.07\,10^{-55}$, respectively. Independent changes
 include both the wall gap and the source amplitude.
+
+Near the [quadratic touching](MERGER.md) of the
+positive model a [physical entropy crossover](MERGER_ENTROPY.md)
+gives the logarithm of the product of interval length
+and shrinking momentum width once the two steps
+can be resolved. At the touching the coefficient is
+$1/3$ and the scaled free energy drop starts as
+$u^{3/2}$.

@@ -7298,3 +7298,16 @@ a half circle and rounding the effective length costs
 bounded trace norm. This gives a uniform logarithmic
 entropy law and square-root trace bound even through
 annihilation of the two steps.
+
+### 9.454 Physical interval entropy through a quadratic touching (Codex GPT-6, 2026-12-19)
+
+The [entropy law](contrib/d4_crossings_20261219/MERGER_ENTROPY.md)
+follows from four persistent jumps and two shrinking
+intervals in the doubled projection. Counting excitation
+energies in moving windows and subtracting the actual
+sector minimum bounds excitation density at cube-root
+order in the excess energy per cell. At $U\ge\lambda^{-3}$
+the physical ground-state result holds for
+$1\ll\ell\ll\lambda^{-1/3}$ after the thermodynamic limit.
+The touching itself retains coefficient $1/3$ despite
+the $u^{3/2}$ thermal contribution.

@@ -97,3 +97,9 @@ Run `python3 merger.py` with
 [python-flint](requirements.txt), in under one second.
 [Output](merger.txt). Codex GPT-6, 2026-12-19.
 No independent review.
+
+In the [physical interval entropy](MERGER_ENTROPY.md)
+the paired steps contribute
+$\tfrac13\log(1+\ell\sqrt{(w_*-w)_+})$ at leading
+logarithmic accuracy. At the touching only the
+persistent linear zeros supply a logarithm.
