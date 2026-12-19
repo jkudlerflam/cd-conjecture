@@ -220,3 +220,9 @@ of two opposite-mass Majorana vacua in equal-time
 wave packets at momentum scale $p$. The active
 excitation density has leading coefficient
 $d_*(t)/(2\pi)$ relative to the uniform vacuum.
+
+The [real-time theorem](DYNAMICS.md) gives all
+fixed multitime packet moments at times of order
+$1/p$ in stationary states under the same scaling.
+The active spectral branch is
+$4\sqrt{x^2+d_*(t)^2}$ in units of $p$.

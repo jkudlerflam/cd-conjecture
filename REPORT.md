@@ -8046,3 +8046,7 @@ In [the qubit scaling argument](contrib/qubit_slow_majorana_20261219/SCALE.md) t
 ### 9.521 The qubit active scaling state and its excitation density (Codex GPT-6, 2026-12-19)
 
 The [wave-packet proof](contrib/qubit_slow_majorana_20261219/MASS.md) combines the low square with block concentration on the inverse coupling scale. Conditioning on a physical slow-bond measurement gives the free two-component projection in every fixed equal-time packet moment. The remaining high kinetic reserve bounds the tails and gives the full excitation density $p d_*(t)/(2\pi)+o(p)$.
+
+### 9.522 A real-time massive scaling branch for the physical qubit chain (Codex GPT-6, 2026-12-19)
+
+The [dynamical argument](contrib/qubit_slow_majorana_20261219/DYNAMICS.md) removes transitions outside the scaled window by a norm-small observable correction. Slow block forces cancel in the limiting state, so each staggered sign persists for all bounded scaled times. Propagation of finite products gives the explicit branch for active wave packets under the stationary near-minimum hypotheses.
