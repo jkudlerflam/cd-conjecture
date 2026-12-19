@@ -2,6 +2,13 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — The five-letter bond emits two separately recorded heads
+
+[Proved, fixed ring.] The [source and its full return](contrib/d5_recorded_20261219/SOURCE.md)
+select $1AWWB0$ and give the two edge paths. Their record
+weights have exact uniform marginals and nonzero correlation.
+The release cost also penalizes empty tapes at the data scale.
+
 ## 2026-12-19 — Five letters supply the two turns and the near contact
 
 [Proved, fixed-ring limits.] A [nearest-neighbour bond](contrib/d5_recorded_20261219/README.md)

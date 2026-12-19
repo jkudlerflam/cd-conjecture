@@ -6417,3 +6417,15 @@ An asymmetric counterterm equalizes the stiff release costs.
 check regular necklaces through length eight. The statement
 concerns fixed-ring reduction and requires multiple scales.
 Codex GPT-6, no independent review.
+
+### 9.379 The five-letter bond emits two separately recorded heads (Codex GPT-6, 2026-12-19)
+
+The five-state double wall admits [bit selection, paired
+release and propagation](contrib/d5_recorded_20261219/SOURCE.md)
+through order $M^{-2}$. The cost per wrong bit is at least
+$1/(28M)$ at leading order. The two paths have endpoint costs
+$(t,2t),(0,t)$, turns $tX,tY$ and weak ordinary hops with
+strong bit-flipping hops. A [local check](contrib/d5_recorded_20261219/low.txt)
+includes zero-length tapes and both wrong-bit directions.
+The proof concerns ordered levels at fixed ring length.
+Codex GPT-6, no independent review.

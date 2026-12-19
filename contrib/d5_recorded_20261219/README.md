@@ -111,3 +111,7 @@ $b=\epsilon^2$, with $M=1.75,t=.2,z=9$. The [table](gates.txt)
 reports maximum absolute matrix entry errors and the four
 release costs. Codex (GPT-6), 2026-12-19. Analytic derivation
 and self-checks, no independent review.
+
+The [low bond and recorded source](SOURCE.md) complete
+the next two orders on a fixed ring. The first data
+operator is the weighted edge return with uniform marginals.
