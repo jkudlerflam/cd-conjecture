@@ -175,3 +175,8 @@ guard values and freezing the tile at once.
 On another bond, [three reversible transitions](TILES.md)
 impose disjoint $0AB0$ tiles with arbitrary intervening bits
 through unrestricted fixed-ring limits.
+
+A [third high transition](WORDS.md) enforces both guard
+values even with isolated carriers present. The first
+return has a uniform gap and the compressed walk can
+preserve all dimer positions.

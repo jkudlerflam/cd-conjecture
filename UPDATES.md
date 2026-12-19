@@ -2,6 +2,15 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — A uniform grammar gap with both guards and free carriers
+
+[Proved.] A [four-state three-transition
+bond](contrib/d4_spin_dimer_20261219/WORDS.md)
+fixes both guard bits of every dimer while allowing
+single carriers. Its first return has gap at least
+$1/15$. A subsequent alternating walk preserves all
+dimer locations.
+
 ## 2026-12-19 — Disjoint four-state tiles from three reversible transitions
 
 [Proved, unrestricted fixed rings.] A [nearest-neighbour

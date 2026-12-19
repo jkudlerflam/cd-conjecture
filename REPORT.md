@@ -7049,3 +7049,13 @@ two-single image and exact inverse cost one half.
 The remaining diagonal term counts all shared guards.
 A cyclic enumeration through length eleven checks
 the kernel and shifted preimages.
+
+### 9.434 A uniform grammar gap with both guards and free carriers (Codex GPT-6, 2026-12-19)
+
+[Proved.] Adding a $B1$ to $BA$ emission supplies
+a [charged pair with no legal erasure](contrib/d4_spin_dimer_20261219/WORDS.md)
+on the image of each forbidden triple $B1A$. This directly pays $B1A$ and then both wrong
+dimer guards. The resulting nearest-neighbour constraint
+keeps isolated carriers and yields a two-state walk
+on their invariant single-head intervals. Selection
+of those intervals remains open.
