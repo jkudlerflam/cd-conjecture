@@ -314,3 +314,9 @@ High faults keep a positive price of order $U$.
 A [bounded-range decomposition](CELLS.md) of the order-one
 walk then gives a positive local price on all sites outside
 good cells, including on gaps of unbounded length.
+
+The [full-space comparison](BLOCKS.md) retains the free
+spin operator on good cells while pricing the rest. Its
+per-site error is $O(\lambda^3+\sqrt{\lambda/U}+1/U)$,
+one order smaller than the leading data scale when
+$U\ge\lambda^{-5}$.

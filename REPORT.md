@@ -6891,3 +6891,14 @@ the field margin funds the two possible moves of the unique
 head from a fixed number of sites. Uniform groups enter the
 same comparison. All high fault prices retain a positive
 fraction.
+
+### 9.420 The four-state band on the unrestricted physical space (Codex GPT-6, 2026-12-19)
+
+[Proved.] In the [full-space comparison](contrib/d4_crossings_20261219/BLOCKS.md)
+for the four-state members, a symmetric finite-depth circuit
+removes first-order transitions out of a pair of perfect
+cells. The diagram with one excited cell is scalar. Two
+excited cells recover the asymmetric transfer. The proof
+both lower bounds the full chain and estimates the compression
+to every perfect origin. Constants depend on the chosen
+member and need not be small.
