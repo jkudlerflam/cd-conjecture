@@ -6902,3 +6902,16 @@ excited cells recover the asymmetric transfer. The proof
 both lower bounds the full chain and estimates the compression
 to every perfect origin. Constants depend on the chosen
 member and need not be small.
+
+### 9.421 Physical order and momentum copies for the four-state crossings (Codex GPT-6, 2026-12-19)
+
+[Proved.] At the four-state two-, four-, six- and eight-bit
+points the [local comparison and pattern
+argument](contrib/d4_crossings_20261219/ORDER.md) gives
+a common physical YX phase with sample error
+$O(k(\lambda^2+\sqrt{\lambda/U}+1/U))$ at $k$ specified
+bonds, a positive surface cost on incompatible rings and
+exponential replication of the low spectrum in physical
+momentum. The potentially large coding rotations preserve
+every YX test, so only the first small circuit is needed
+for the momentum transfer.

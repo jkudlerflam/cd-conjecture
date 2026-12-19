@@ -320,3 +320,8 @@ spin operator on good cells while pricing the rest. Its
 per-site error is $O(\lambda^3+\sqrt{\lambda/U}+1/U)$,
 one order smaller than the leading data scale when
 $U\ge\lambda^{-5}$.
+
+At fixed sufficiently separated couplings, [physical wall
+order](ORDER.md) survives, with period $n+4$, a constant
+incompatible-ring cost and exponentially accurate momentum
+copies. This includes period twelve in the eight-bit model.

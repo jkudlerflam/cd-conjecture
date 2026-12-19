@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Physical order and momentum copies for the four-state crossings
+
+[Proved.] The [four-state order proof](contrib/d4_crossings_20261219/ORDER.md)
+gives long-range YX order and exponentially accurate physical
+momentum copies at sufficiently separated **fixed** couplings.
+The eight-bit example has period twelve. Its fixed-coupling
+central charge remains open.
+
 ## 2026-12-19 — The four-state band on the unrestricted physical space
 
 [Proved, finite members.] A [local two-cell
