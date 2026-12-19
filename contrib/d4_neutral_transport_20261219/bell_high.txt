@@ -1,0 +1,13 @@
+15 by 13 minor degree 3 constant sign +
+5 by 5 minor degree 1 constant sign +
+1 by 1 minor degree 0 constant sign +
+29 by 25 minor degree 9 constant sign -
+40 by 36 minor degree 18 constant sign -
+40 by 36 minor degree 18 constant sign -
+29 by 25 minor degree 11 constant sign +
+15 by 13 minor degree 4 constant sign -
+5 by 5 minor degree 1 constant sign -
+1 by 1 minor degree 0 constant sign +
+leading tensor rank before/after mean tests: 8, 8
+two-block rank modulo 1000003: 240
+full rank for every real ratio z >= 0 after clearing the common denominator

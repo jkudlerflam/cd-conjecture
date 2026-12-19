@@ -229,3 +229,8 @@ The [full-source theorem](ALL_SOURCES.md) extends the
 tradeoff to every square-root-order bond leaving all
 regular states degenerate in the pure-wall hierarchy,
 including interference through the wrong head.
+
+For [simultaneous high penalties](SIMULTANEOUS.md) a
+separate test handles every Bell penalty ratio uniformly
+and generic unequal tests at fixed parameters. There the
+entire missing part of the read has a spectator cost.

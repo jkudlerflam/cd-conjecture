@@ -8817,3 +8817,16 @@ conditioning. The proof splits by the two singleton
 cost ratios. Five-site contractions include all intermediate
 group patterns and both extra sources. The theorem leaves
 different hierarchies and non-scalar selection open.
+
+### 9.626 A four-state obstruction for every simultaneous Bell penalty ratio (Codex GPT-6, 2026-12-19)
+
+[Computer-assisted proof.] In the three-label domain
+reader an exact local redundancy removes the extra
+singleton erasure through a wrong head. The remaining
+[bilinear leakage test](contrib/d4_neutral_transport_20261219/SIMULTANEOUS.md)
+has full rank after multiplication by quadratic monomials
+at all Bell ratios. Exact integer minors and a separate
+rank check at infinity control the whole residual with
+one finite constant. This allows all intermediate sources
+acting as scalars on the regular space. Exceptional
+non-Bell tests and other programs remain open.
