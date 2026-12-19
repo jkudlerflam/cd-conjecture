@@ -8070,3 +8070,7 @@ The [thermal state proof](contrib/qubit_slow_majorana_20261219/GIBBS.md) retains
 ### 9.527 Second free-energy coefficient through the qubit thermal curve (Codex GPT-6, 2026-12-19)
 
 The [full thermal second coefficient](contrib/qubit_slow_majorana_20261219/FREE.md) uses the slow Gibbs connected measure plus the explicit staggered term. Entropy survives the upper-bound rotations and enters the lower bound through the same logarithmic compensation. Exact Fourier weights give the one-sided logarithm. The expansion does not imply a singularity at fixed nonzero coupling.
+
+### 9.528 Both qubit time scales through the thermal crossover (Codex GPT-6, 2026-12-19)
+
+The [thermal multitime proof](contrib/qubit_slow_majorana_20261219/THERMAL_TIME.md) uses the saturated free-energy bound for the active vacuum and an exponential negative-frequency bound for the slow projected commutator. It includes the zero-mass case. Translation-averaged open Gibbs limits satisfy the stated hypotheses. No inference is made at unbounded scaled times.

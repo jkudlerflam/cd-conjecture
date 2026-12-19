@@ -2,6 +2,10 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Both qubit time scales through the thermal crossover
+
+[Proved.] In [thermal equilibrium](contrib/qubit_slow_majorana_20261219/THERMAL_TIME.md) the active packets have a vacuum scaling branch and the slow observables have the alternating free Gibbs dynamics. At cancellation on and above the curve, the slow generator vanishes on this scale.
+
 ## 2026-12-19 — Second free-energy coefficient through the qubit thermal curve
 
 [Proved.] The [thermal expansion](contrib/qubit_slow_majorana_20261219/FREE.md) holds through order $g^2$ on compact sets of positive scaled temperature. At cancellation, $\eta$ below $2/\pi$, the gain coefficient is $1/2-1/\pi+(\eta/4)\log(1/\eta)+O(\eta)$.

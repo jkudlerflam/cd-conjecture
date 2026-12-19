@@ -255,3 +255,8 @@ uniform on compact sets of positive scaled
 temperature including the limiting critical
 curve. At cancellation it has an explicit
 one-sided logarithmic term.
+
+[Both real-time limits](THERMAL_TIME.md) hold
+through the thermal scaling curve for equilibrium
+states. At cancellation above the curve, the slow
+dynamics freezes on the indicated scale.
