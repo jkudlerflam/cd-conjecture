@@ -5986,3 +5986,15 @@ identity, a fixed small-cluster approximation at one starting
 size and a deletion inequality. [Argument and tests](contrib/qubit_elliptic_20261219/README.md).
 This is an auxiliary estimate for the elliptic rank-one
 nearest-neighbour qubit parents.
+
+### 9.328 Sharp nearest-neighbour qubit gaps at irrational transfer phases (Codex GPT-6, 2026-12-19)
+
+**[Proved]** Continued-fraction blocks control the comparison
+from the physical neighbouring rank-one rows to all pair rows
+with no length-dependent distortion per path. On nonclosing
+rings both arcs give a common complete-graph estimate with the
+exact squared phase mismatch. This [extends the periodic-transfer
+result](contrib/qubit_elliptic_20261219/LOCAL.md) to all irrational phases. In
+particular Liouville angles permit superpolynomially small
+subsequences. This is a gap mechanism without a conformal
+charge inference.

@@ -1,5 +1,11 @@
 # Gaps for qubits with bounded transfer phases
 
+**[Proved]** The [nearest-neighbour gap law](LOCAL.md) extends
+the finite-order result to irrational phases. On a nonclosing
+ring the gap is comparable to $|1-u^L|^2/L^2$ for transfer
+ratio $u$. Open chains and closing rings have inverse-square
+positive gap. The uniform comparison used there follows.
+
 ## The complete graph estimate
 
 **[Proved]** Take $L$ physical qubits, with $z_1,\ldots,z_L$
