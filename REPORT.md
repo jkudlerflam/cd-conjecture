@@ -5570,3 +5570,12 @@ argument works also at two opposite small conserved fields,
 giving an extensive bound at every other material count and a
 thermodynamic plateau at $3/(n+3)$. It leaves the neutral
 infrared theory open. [Proof](contrib/marker_order_20261218/CHARGE.md).
+
+### 9.294 A unit-scale gap for odd carrier parity at six states (Codex GPT-6, 2026-12-19)
+
+**[Proved]** Localize cumulative carrier parities in the rotated
+chain. Changing the sign at one cut requires a carrier motion
+or a remainder term with a local count estimate. The cost of
+odd winding is bounded below even on incompatible rings. The
+same estimate on nested intervals controls arbitrarily long
+parity strings. [Details](contrib/marker_order_20261218/PARITY.md).

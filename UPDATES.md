@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — A unit-scale gap for odd carrier parity at six states
+
+**[Proved]** Odd carrier parity costs at least a constant
+independent of $t$ on all sufficiently long rings. In any
+physical ground state every interval has odd carrier count
+with probability at most $Ct^{20}$ uniformly in its length.
+[Proof](contrib/marker_order_20261218/PARITY.md).
+
 ## 2026-12-19 — Exact material count at fixed coupling in the six-state chain
 
 **[Proved]** For all sufficiently long compatible rings the
