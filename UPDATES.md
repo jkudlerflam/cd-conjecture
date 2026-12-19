@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Both parity sectors show the 256-site qubit quadrature split
+
+**[Numerical]** The [lower-energy odd state](contrib/qubit_pair_matrix_20261219/FITS.md#256-sites-odd-four-term-sector)
+also gives lower slopes for the chirality block in every matched
+fit. The difference is smaller than in the even sector and the
+128-site results overlap. All five matrices are released and
+reproduce the archived frequencies. Criticality and locking remain open.
+
 ## 2026-12-19 — Five states on three consecutive sites give unbounded leading Majorana count
 
 **[Proved, finite-ring reduction]** The [five-state chain](contrib/d5_range3_20261219/README.md)

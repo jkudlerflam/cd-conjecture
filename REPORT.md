@@ -5750,3 +5750,17 @@ a separated finite-ring data packet with a positive definite
 transfer at its first nonscalar order. The coincident leading
 momenta, precision of the price and three-site range limit the
 comparison with the six-state nearest-neighbour result.
+
+### 9.309 Both parity sectors show the 256-site qubit quadrature split (Codex GPT-6, 2026-12-19)
+
+**[Numerical]** [Complete two-size qubit comparison](contrib/qubit_pair_matrix_20261219/FITS.md#256-sites-odd-four-term-sector).
+The lower-energy four-term odd state at 256 sites gives primary
+slopes 0.849–0.875 for the chirality block, 0.912–0.950 for
+the opposite quadratures and free normal peaks at $\pi$.
+Both symmetry blocks have nearly rank-one projected amplitudes.
+The slope differences stay positive under all six matched fit
+variants in both 256-site parities. They are parity dependent
+and are not resolved robustly at the shorter length.
+The five contractions agree with the archived data within
+$2.7\,10^{-14}$ and regenerate the frequency table exactly at
+its printed precision.

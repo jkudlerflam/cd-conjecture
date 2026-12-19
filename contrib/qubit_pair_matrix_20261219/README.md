@@ -29,6 +29,10 @@ at bond dimensions 1024 and 1536 respectively. No conclusion
 about an asymptotic Virasoro charge or a locking dimension
 follows from these checks alone.
 
+All five contractions are complete. [The matched fits](FITS.md#256-sites-odd-four-term-sector) compare the parity sectors.
+The [frequency table](peaks.txt) is reproduced from the released
+matrices by running `python3 peaks.py data matrix` in this folder.
+
 ## Measurements
 
 Write $b=(X+iY)/2$, $P_d(j)=b_jb_{j+d}$,
@@ -110,6 +114,7 @@ $(-1)^r$ over the window, without symmetrizing the two ends.
 | Recipe | IAS allocation | State | Elapsed | Max entropy error | Max old row or mean error |
 |---|---:|---|---:|---:|---:|
 | [four128](four128.job.json) | 18107050 | completed 0:0 | 4m49s | $1.71\,10^{-14}$ | $1.48\,10^{-14}$ |
+| [four256](four256.job.json) | 18107051 | completed 0:0 | 27m24s | $2.69\,10^{-14}$ | $2.30\,10^{-14}$ |
 | [four256p0](four256p0.job.json) | 18107055 | completed 0:0 | 16m59s | $2.61\,10^{-14}$ | $1.94\,10^{-14}$ |
 | [p153c128](p153c128.job.json) | 18107052 | completed 0:0 | 4m16s | $1.12\,10^{-14}$ | $5.10\,10^{-15}$ |
 | [p153c256](p153c256.job.json) | 18107054 | completed 0:0 | 16m49s | $1.60\,10^{-14}$ | $5.89\,10^{-15}$ |

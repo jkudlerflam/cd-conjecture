@@ -102,8 +102,7 @@ establish an incommensurate limit.
 
 Codex (GPT-6), 2026-12-19. [Python script](fit.py), Python
 3.10+, NumPy and SciPy, a few seconds locally. In this folder run
-`python3 fit.py four_L128_P0_rand7000 p153c_L128_P0_rand1540`
-to write the first-size table. Synthetic tests inject a complex
+`python3 fit.py` to write all five tables to one CSV file. Synthetic tests inject a complex
 or real power with the open-chain shape and large backgrounds
 of the specified form. The recovered amplitudes and slopes
 agree within $10^{-7}$. This checks implementation only.
@@ -154,7 +153,41 @@ at fixed $\pi$ grows from the first size. The chain length and
 the optimal parity both changed.
 
 Run `python3 split.py` on [the table](fits.csv) for a
-[matched summary](split.py). The first four tags available here
-can be reproduced by passing the two 128-site tags and
-`four_L256_P0_rand7100 p153c_L256_P1_rand1561` to
-the fit script, in the order of the table.
+[matched summary](split.py).
+
+## 256 sites, odd four-term sector
+
+The lower-energy odd state at $L=256$ has the same direction of
+the quadrature split as the even state. It has a smaller split.
+The [raw block test](blocks.txt) gives maximum cross-block
+correlation below $2\,10^{-10}$. For the two primary windows
+the fixed-$\pi$ fits are
+
+| Window at quarter anchors | P2 | P3 | Y2 | X3 | YR | X2 | Y3 |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| 0.10–0.30 | .873 | .864 | .849 | .851 | .850 | .913 | .916 |
+| 0.15–0.38 | .893 | .881 | .866 | .867 | .865 | .938 | .938 |
+
+Over all six averages the primary chirality-block fits span
+0.8489–0.8745, while X2 and Y3 give 0.9125–0.9499.
+In a like-for-like comparison $\Delta$ runs from 0.0542 to
+0.0728, with minimum 0.0377 over the six estimator variants.
+The largest second/first singular value ratios after harmonic
+projection are 0.00042 and 0.00119 for $K$ and $B$ respectively.
+The right replacement ratios for X3 and YR are 1.108–1.114
+and 0.534–0.536. These are very close to the even-sector ratios.
+Both normal pairs have free peak at $\pi$ for every anchor set
+and window. Their fitted slopes lie between the two blocks
+on the primary anchors, consistent with the two components
+contributing differently to the normal correlations.
+[All matched ranges](split.txt).
+
+Together the 256-site measurements support two symmetry-resolved
+finite-distance profiles. Their splitting depends on parity
+and is much smaller or absent at 128 sites. One possible
+interpretation is a scale-dependent anisotropy of the pair
+quadratures. These data cannot distinguish that explanation
+from boundary effects, corrections to scaling, or finite bond
+dimension. In particular, treating a single normal-pair slope
+as the exponent of an undressed Gaussian field would skip the
+[operator identification problem](../qubit_ir_cft_team_20261123/TODO.md).
