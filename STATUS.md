@@ -122,7 +122,9 @@ bond with finite carrier parameters gives exactly $n$ simple leading
 Fermi pairs in its selected finite-ring limiting code. The construction
 uses 15 reversible transition supports and large coefficient ratios.
 One extra imaginary exchange splits all pair-sum resonances at every
-$n$ on the fixed ratio $\chi/e=\pi/3$. A 32-bit member with equal
+$n$ on any fixed nonzero ratio, including equal magnitudes. For
+almost every small field at suitable fixed hoppings there are
+[no nonzero neutral resonances](contrib/d7_equal_trimer_20261219/README.md) at any order. A 32-bit member with equal
 weak coefficients certifies 64 simple crossings and 2,080 distinct
 sums. At the same fixed microscopic couplings, a packet-energy and
 word comparison forces a positive density of three consecutive markers

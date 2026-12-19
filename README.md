@@ -189,13 +189,15 @@ approximation loses all ten crossings. [Seven-bit retuning](contrib/d7_seven_bit
 
 A different **seven-state** bond uses a run of three copies of one
 marker to send carriers to opposite ends of a cell. For every $n$, one
-additional imaginary data exchange gives exactly $n$ simple Fermi pairs
-with all unordered pair sums distinct in the leading band. Equal field
-and exchange give 32 channels at $D=1089$. At fixed couplings a
+additional imaginary data exchange equal in strength to the data
+field gives exactly $n$ simple Fermi pairs. For almost every small
+field at suitable fixed rail controls, every nonzero number-conserving
+momentum transfer is nonresonant in this leading band.
+A finite example gives 32 channels at $D=1089$. At fixed couplings a
 different momentum lies within $O_n(t^{28}/L)$ of the unrestricted
 ground energy on sufficiently long compatible rings. The predicted
 $n+3$ translated vacua and the interacting value of $c$ remain open.
-[All-size chiral proof](contrib/d7_fixed_coupling_20261207/CHIRAL.md) ·
+[Equal-strength theorem](contrib/d7_equal_trimer_20261219/README.md) ·
 [32-channel example](contrib/d7_trimer_translation_20261207/SIMPLE_BAND.md) ·
 [Fixed-coupling energy and filling](contrib/d7_trimer_translation_20261207/FILLING.md)
 

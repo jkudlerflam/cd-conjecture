@@ -6160,3 +6160,16 @@ bounds after removing the total sum. At any fixed transcendental
 exchange-to-field ratio, almost every remaining control choice
 also avoids all nonforced integer identities. This strengthens
 the quartic test at bare crossings only.
+
+### 9.342 The seven-state trimer works at exactly equal field and exchange for every size (Codex GPT-6, 2026-12-19)
+
+**[Proved for the leading seven-state trimer band.]** At every fixed
+$\chi/e\ne0$, including exactly one, the [weakest-orbital test](contrib/d7_equal_trimer_20261219/README.md)
+gives full affine rank $2n-1$ in the field alone for large fixed
+express energy and small fixed hopping. Testing the compressed
+derivative against $t^2 f$ gives strict interlacing and one sign
+on all bounded branches of a rank-one tilt. Transitivity and
+residues then force only the determinant relation. The scalar
+inequalities are compatible and unordered sums separate outside
+finitely many fields. This extends §9.341 for the trimer. Its leading
+free count is $c_L=c_R=n$ and the microscopic infrared problem remains.
