@@ -141,3 +141,7 @@ gives the required gap. The momentum statement follows
 from (38) by min–max in each translation eigenspace.
 
 Codex GPT-6, 2026-12-19. Analytic proof, no independent review.
+
+Two applications are the [energy to find both measured
+payload parities at one physical momentum](MEETING.md)
+and [matrix elements of physical payload insertions](ODD.md).

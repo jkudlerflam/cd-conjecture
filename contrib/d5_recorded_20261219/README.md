@@ -19,6 +19,10 @@ for $n\ge18$. With the full angle independence, an
 [exact translation rule](../majorana_odd_weight_20261219/MOMENTUM.md)
 separates every free charge vector at **all** even $n$.
 Every translation-invariant odd compression then vanishes.
+For finite upper controls improving with size, the
+[physical parity measurement](MEETING.md) has a sharp
+momentum threshold and [physical odd payload insertions](ODD.md)
+obey explicit error bounds.
 
 ## Leading-band result
 

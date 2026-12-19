@@ -8752,3 +8752,17 @@ and changes low states by $o(1)$ when $J^2\xi/t^4\to0$.
 The proof applies with the original upper penalties and
 either set of lower controls. It gives no fixed-precision
 infrared limit.
+
+### 9.621 Transfer the parity threshold and odd insertions to physical five-state rings (Codex GPT-6, 2026-12-19)
+
+[Proved.] A [reverse estimate for spin eigenvectors](contrib/d5_recorded_20261219/MEETING.md)
+and exact translation of all perfect origins give the
+physical threshold exponent $-n/(n+2)$ at almost every
+parameter on the single schedule when the precision
+error is smaller than that threshold. The test uses
+spectral subspaces and literal parity measurements.
+[Dyadic spin projection](contrib/d5_recorded_20261219/ODD.md) bounds the
+compressed average of local odd detected insertions by
+$O(J\xi/t^4)$ for even $n\ge10$ at independent angles.
+No exact microscopic parity or fixed-precision limit
+is inferred.

@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Transfer the parity threshold and odd insertions to physical five-state rings
+
+[Proved, simultaneous limit.] At one physical momentum,
+the first spectral window with substantial weights of both
+measured payload parities [matches the spin meeting energy](contrib/d5_recorded_20261219/MEETING.md)
+within $O(J\xi/t^4)$ in spin units. [Odd payload averages](contrib/d5_recorded_20261219/ODD.md)
+also satisfy a sharper bound than direct state comparison.
+
 ## 2026-12-19 — Match physical states and translations through the five-state spin limit
 
 [Proved, simultaneous limit.] A [unitary comparison](contrib/d5_recorded_20261219/STATES.md)
