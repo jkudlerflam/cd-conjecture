@@ -9115,3 +9115,13 @@ is added. The original bond has a shorter logarithm
 through inverse hopping, the fifth tuning alone guarantees
 the full coefficient through inverse squared hopping,
 and the sixth tuning through $o(t^{-11/5})$.
+
+### 9.653 Numerical sixth tuning on the six-mode qutrit (Codex GPT-6, 2026-12-19)
+
+[Proved reduction, numerical evaluation] The [sixth matrix](contrib/d3_six_20261219/SIXTH_MATRIX.md)
+uses a third graph column and the metric corrections
+with the two lower nonscalar cluster matrices. A second
+difference of pure returns supplies the four-gap part.
+The [calculation](contrib/d3_six_20261219/sixth.txt) includes the
+bulk Wick correction, with the sign convention checked
+against the vacuum energy integral.

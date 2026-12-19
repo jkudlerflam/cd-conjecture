@@ -287,3 +287,6 @@ boundary costs are $o(1)$ under (13). This proves the
 physical interval statement.
 
 Codex GPT-6, 2026-12-19. Analytic proof, no independent review.
+An [open-cluster calculation](SIXTH_MATRIX.md) now gives
+a numerical value of the sixth tuning including the
+Wick contribution at $p=1/64$.

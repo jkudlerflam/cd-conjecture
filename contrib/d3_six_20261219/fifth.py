@@ -12,7 +12,7 @@ def sym(b):
     return b+b.conj().T
 
 
-def fifth(c, p, q, g3, g4):
+def fifth(c, p, q, g3, g4, g5=None):
     # Subtract e1,t and e2,t^2. The trial columns are P-t X-t^2 Z.
     v, o = c.P0, c.zero
     g2 = -p*p
@@ -54,10 +54,21 @@ def fifth(c, p, q, g3, g4):
     m4 = g4*yproj-g3*sxy+inner(x, gx)-inner(source, z)
     m5 = (-g4*sxy-g3*sym(z[o].conj().T @ yv)+g3*inner(x, yx)
           +sym(inner(gx, z))+inner(z, apply_u(z))-0.5*sym(inner(x, x) @ m3))
-    return m3, m4, m5
+    if g5 is None:
+        return m3, m4, m5
+    q3 = {s:-f for s,f in apply_u(z).items()}
+    for s, f in gx.items():
+        q3[s] -= f
+    q3[o] += g3*yv
+    m6 = (-g5*sxy+g4*(inner(x, yx)-sym(z[o].conj().T @ yv))
+          +g3*sym(inner(yx,z))
+          +sum(f.conj().T @ (g2*y(s, f)-e2*f) for s,f in z.items())
+          -sum(f.conj().T @ c.resolvent(s, f) for s,f in q3.items())
+          -0.5*sym(inner(x, x)@m4)-0.5*sym(sym(inner(x,z))@m3))
+    return m3, m4, m5, m6
 
 
-def words(c, matrix):
+def words(c, matrix, atol=3e-5):
     # Word i^m gamma_1 ... gamma_2m, canonicalized by cell translation.
     out = defaultdict(float)
     rest = matrix - np.eye(len(matrix))*c.mean(matrix)
@@ -68,7 +79,7 @@ def words(c, matrix):
             rest -= value*word
             shift = (indices[0]//2)*2
             out[tuple(i-shift for i in indices)] += value
-    assert np.linalg.norm(rest) < 3e-5, np.linalg.norm(rest)
+    assert np.linalg.norm(rest) < atol, np.linalg.norm(rest)
     return out
 
 
@@ -76,7 +87,7 @@ def pi_mass(data):
     return sum(c*(-1)**(b//2+a) for (a,b), c in data.items() if (a+b)%2)
 
 
-def solve(p, verbose=True):
+def tune(p):
     clusters = [Cluster(j) for j in (2,3)]
 
     def inf(q, g3=0, g4=0):
@@ -88,6 +99,11 @@ def solve(p, verbose=True):
     q = np.sqrt(-x/(y-x))
     g3 = -inf(q)[1,0]
     g4 = np.diff(inf(q, g3)[-1,[0,2]])[0]
+    return clusters, q, g3, g4
+
+
+def solve(p, verbose=True):
+    clusters, q, g3, g4 = tune(p)
     data = defaultdict(float)
     values = 0
     for c in clusters:
