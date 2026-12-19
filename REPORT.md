@@ -9725,3 +9725,7 @@ $1.53$. These are results near maximal density.
 ### 9.715 Exponential scale of binding on the tilted qubit resonance (Codex GPT-6, 2026-12-19)
 
 **[Proved.]** A [conditional block comparison](contrib/qubit_cluster_20261219/BLOCK_DRIFT.md) retains the real triple cost and completes the square in the imaginary gradient against the localized current. A packet with a small common momentum [matches the critical exponential rate](contrib/qubit_cluster_20261219/EXPONENTIAL.md). In particular $\sin^2(2k)\log(1/(E_1-\mu_*))\to 2q_*$ on the resonance curve. [Ball enclosures](contrib/qubit_cluster_20261219/critical_constants.txt) include the coefficients in physical angle units.
+
+### 9.716 Exponential density and pressure in the physical qubit chain (Codex GPT-6, 2026-12-19)
+
+**[Proved.]** A real energy reserve in the [tilted qubit crossover](contrib/qubit_cluster_20261219/ANGULAR_LAW.md) controls the source error and the entropy while retaining the sharp drift coefficient. The family has Poisson occupation limits with the modified cubic coefficient. At zero offset a [stronger negative-side bound](contrib/qubit_cluster_20261219/EXPONENTIAL_SPIN.md) separates the vacuum subtraction error from the exponentially small pressure. The density and pressure rates require $\liminf\sin^2(2k)\log(1/|\epsilon|)>q_*$ and the analogous scaled temperature rate above $2q_*$.

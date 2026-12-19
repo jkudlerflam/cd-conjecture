@@ -333,3 +333,10 @@ exponential rates. With $\sigma=\sin 2k$ the limit
 of $\sigma^2\log(1/\rho_0)$ at the atomic chemical
 potential is $q_*\simeq0.23839913$, from competition
 between [the angular current and triple cost](BLOCK_DRIFT.md).
+The [tilted critical law](ANGULAR_LAW.md) gives the
+renormalized cubic coefficient $C_3(1-q/q_*)$ up to
+$q=\sin^2(2k)\log(1/\lambda)<q_*$ in the scaling
+limit. The [density and pressure rates](EXPONENTIAL_SPIN.md)
+at the atomic chemical potential survive in the
+unrestricted physical chain with exponentially small
+pairing and temperature.

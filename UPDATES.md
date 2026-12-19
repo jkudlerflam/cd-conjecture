@@ -2,6 +2,10 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Exponential density and pressure in the physical qubit chain
+
+**[Proved.]** The [tilted pressure law](contrib/qubit_cluster_20261219/ANGULAR_LAW.md) on the resonance side $q<q_*$ has cubic coefficient $C_3(1-q/q_*)$. At the atomic chemical potential, [unrestricted microscopic density](contrib/qubit_cluster_20261219/EXPONENTIAL_SPIN.md) satisfies $\sin^2(2k)\log(1/\rho_{\rm spin})\to q_*$ under explicit exponential hierarchies of pairing and temperature.
+
 ## 2026-12-19 — Exponential scale of binding on the tilted qubit resonance
 
 **[Proved.]** The [binding per particle, density, pressure and instability width](contrib/qubit_cluster_20261219/EXPONENTIAL.md) of the gas have respective inverse logarithmic rates $2q_*,q_*,3q_*,q_*$ in $\sin^2(2k)$, where $q_*=\pi h^2/(4\sqrt3 B_1^2)\simeq0.23839913$. These rates describe the resonance curve at small tilt.
