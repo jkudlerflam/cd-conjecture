@@ -8396,3 +8396,15 @@ fields. All tested energies, sector labels, window counts and
 Gram entries agree at absolute and relative tolerances $10^{-7}$.
 This checks the finite-ring implementation. The strong dependence
 on field, length and mode still prevents a charge extraction.
+
+### 9.592 A common zero mode in the four-state walk (Codex GPT-6, 2026-12-19)
+
+**[Proved.]** For a uniform invertible real hop outside the
+monomial and scaled orthogonal exceptions, each endpoint has
+[span dimension](contrib/d4_crossings_20261219/MASS.md) $n$ at
+nonzero mass and $n-1$ at zero mass under the path hypotheses.
+A position-dependent involution identifies the same missing
+direction at both ends, even with arbitrary scalar potentials.
+An exterior correction can restore full rank at zero mass only
+if both hop Gram matrices have nonzero off-diagonal and unequal
+diagonal entries. The determinant formula gives the exact test.

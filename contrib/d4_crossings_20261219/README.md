@@ -413,3 +413,7 @@ remainder for that change. The positive family admits
 pairs. All three modifications have [physical wall
 order and thermodynamic comparisons](AXIS_LIMITS.md)
 under the indicated scale and path hypotheses.
+
+At zero species mass the two ends [miss the same
+Majorana](MASS.md), for every group field. The exterior
+term has an explicit determinant test in that case.

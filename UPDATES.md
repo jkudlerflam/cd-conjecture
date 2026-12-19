@@ -2,6 +2,13 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — A common zero mode in the four-state walk
+
+**[Proved.]** At zero species mass [the same direction](contrib/d4_crossings_20261219/MASS.md)
+is absent from both endpoint responses. All pure heat transfers,
+including signed weights and arbitrary group fields, leave a flat
+zero Majorana. The exterior correction has a separate rank test.
+
 ## 2026-12-19 — Complex stress check on 24 qubits
 
 **[Numerical.]** Both fields pass a [separate complex solve](contrib/centred_stress_20261219/REAL.md#extension-to-24-sites)
