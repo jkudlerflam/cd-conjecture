@@ -391,3 +391,7 @@ and shrinking momentum width once the two steps
 can be resolved. At the touching the coefficient is
 $1/3$ and the scaled free energy drop starts as
 $u^{3/2}$.
+
+Adding an [opposite source](OPPOSITE.md) to tune
+the endpoint prices necessarily couples both data
+bits around an interior head in this class.

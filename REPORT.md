@@ -7311,3 +7311,13 @@ the physical ground-state result holds for
 $1\ll\ell\ll\lambda^{-1/3}$ after the thermodynamic limit.
 The touching itself retains coefficient $1/3$ despite
 the $u^{3/2}$ thermal contribution.
+
+### 9.455 An unavoidable two-bit return in the reverse four-state source (Codex GPT-6, 2026-12-19)
+
+In the [reverse-contact calculation](contrib/d4_crossings_20261219/OPPOSITE.md)
+a change to equality flags and exterior spin signs gives a
+strictly concave response. Its mixed difference is a scalar
+on the two-dimensional wrong-wall space. The negative return
+has Pauli coefficient $M^\dagger M/105$ for the current
+junction parameters. A direct local matrix test verifies
+the general expression in 120 cases.

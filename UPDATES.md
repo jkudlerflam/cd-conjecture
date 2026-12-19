@@ -2,6 +2,13 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — An unavoidable two-bit return in the reverse four-state source
+
+[Proved.] A [reverse virtual swap](contrib/d4_crossings_20261219/OPPOSITE.md)
+on the head has a nonzero interior Pauli coefficient for every
+nonzero source. Independent endpoint prices alone cannot be added
+this way with bounded nearest-neighbour counterterms.
+
 ## 2026-12-19 — Physical interval entropy through a quadratic touching
 
 [Proved, simultaneous limits.] In the [four-state crossover](contrib/d4_crossings_20261219/MERGER_ENTROPY.md)
