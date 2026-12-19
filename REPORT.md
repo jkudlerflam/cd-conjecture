@@ -6361,3 +6361,7 @@ supports and strong tuning. No interacting infrared claim.
 ### 9.366 Odd-sector replication of the qubit current test (Codex GPT-6, 2026-12-19)
 
 [Numerical.] On the odd 256-site checkpoint at distance 88, changing training positions moves the smaller estimate by .0095, far more than changing parity at fixed positions (under .0011). The individual slow second-moment errors .925 and 1.126 persist despite aggregate errors around .04. [Reproduction and checks](contrib/qubit_current_moments_20261219/BRANCHES.md).
+
+### 9.367 A five-state bond constraint for two marker lengths (Codex GPT-6, 2026-12-19)
+
+[Proved, sequential penalty limits on fixed rings.] The five-letter Hermitian bond construction enforces isolated A/B, BA and BBAA runs with neither B0A nor B1A. One- and two-letter virtual images have different roles, followed by a second elimination with unique returns. This addresses the marker and walker constraints for a smaller nearest-neighbour recorded construction. It gives no payload band by itself. [Details](contrib/d5_bond_marker_20261219/README.md).

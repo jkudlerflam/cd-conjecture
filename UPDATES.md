@@ -2,6 +2,10 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — A five-state bond constraint for two marker lengths
+
+[Proved, fixed-ring reduction.] One high letter plus four reversible bond entries impose two inert marker lengths and permit ordinary signed and unsigned head walks. The two split-dimer patterns both acquire positive costs. [Proof and enumeration](contrib/d5_bond_marker_20261219/README.md).
+
 ## 2026-12-19 — Odd-sector replication of the qubit current test
 
 [Numerical.] On 256 sites both parities give similar fitted speeds, but the held-out slow second moment still misses by 92–113% in the odd sector. The fast error is about 3%. [Data and analysis](contrib/qubit_current_moments_20261219/L256.md).
