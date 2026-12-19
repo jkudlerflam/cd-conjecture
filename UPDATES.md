@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Where equal velocities force trace zeros
+
+**[Proved.]** A [sign test](contrib/d4_crossings_20261219/TRACE_SIGN.md)
+forces at least $m-1-\deg D$ sign changes between successive
+nodes in a full $2m$-direction band with common speed.
+One node sign requires a sharp trace coefficient ratio
+strictly above one.
+
 ## 2026-12-19 — Four-state transfers from the ground energy
 
 **[Proved.]** A [polynomial formula](contrib/d4_crossings_20261219/BEZOUT.md)

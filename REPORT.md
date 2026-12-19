@@ -8419,3 +8419,14 @@ with strict interlacing under adding an excited gap.
 Restriction to two different terminal spaces still requires
 a separate crossing test. Three repeated-root cases also
 pass an independent Clifford power calculation.
+
+### 9.594 Where equal velocities force trace zeros (Codex GPT-6, 2026-12-19)
+
+**[Proved.]** The [common velocity obstruction](contrib/d4_crossings_20261219/TRACE_SIGN.md)
+uses the cumulative signed residues to locate forced zeros
+of the adjugate trace polynomial. When every node has the
+same trace sign, the top-to-constant ratio must exceed one.
+This excludes an open coefficient region containing the
+ordinary four-, six- and eight-bit members and the signed
+ten- and twelve-bit members. Two coefficients also give
+a quantitative speed ratio bound.

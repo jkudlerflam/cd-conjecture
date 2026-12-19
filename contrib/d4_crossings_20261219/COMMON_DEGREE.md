@@ -139,3 +139,6 @@ checks the velocity spread. No new common-speed
 microscopic member follows from sharpness here.
 
 Codex GPT-6, 2026-12-19. No independent review.
+
+The [sign tests](TRACE_SIGN.md) locate forced trace zeros and
+give a sharper condition when the trace has one sign at all nodes.
