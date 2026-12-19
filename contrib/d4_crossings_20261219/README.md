@@ -325,3 +325,9 @@ At fixed sufficiently separated couplings, [physical wall
 order](ORDER.md) survives, with period $n+4$, a constant
 incompatible-ring cost and exponentially accurate momentum
 copies. This includes period twelve in the eight-bit model.
+
+The [unrestricted thermal and finite-size comparison](MATCHING.md)
+gives the physical free energy drop for
+$\sqrt\lambda\ll T/\lambda^2\ll1$ and rescaled low
+levels for $J^2\lambda\to0$, when $U\ge\lambda^{-5}$.
+The spin reference uses its actual velocities and twists.

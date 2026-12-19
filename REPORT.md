@@ -6915,3 +6915,15 @@ exponential replication of the low spectrum in physical
 momentum. The potentially large coding rotations preserve
 every YX test, so only the first small circuit is needed
 for the momentum transfer.
+
+### 9.422 Thermal and spectral matching for the nearest-neighbour four-state models (Codex GPT-6, 2026-12-19)
+
+[Proved.] For each certified four-state nearest-neighbour
+member, [the unrestricted pressure](contrib/d4_crossings_20261219/MATCHING.md)
+agrees with the spin reference through per-cell error
+$O(\lambda^3+\sqrt{\lambda/U}+1/U+T e^{-c/T})$ after the
+specified scalar shifts. Joining defective blocks costs
+only $O(\lambda^2)$ per uncovered site against a fixed
+positive price. The simultaneous limit retains the
+parity-dependent momentum offsets and all $n+4$ wall
+origins. No interacting CFT conclusion is used.
