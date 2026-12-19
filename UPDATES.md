@@ -2,6 +2,13 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — A single-column reflected four-bit certificate
+
+[Computer-assisted proof](contrib/d4_crossings_20261219/MIRROR_FOUR.md).
+The tied reflected walk with hops $-5,2$ and mass $-2$
+attains leading charge two with one source column.
+Its exterior phase needs an exact Pfaffian tuning.
+
 ## 2026-12-19 — Attaining reflected charge two at every even length above two
 
 [Proved, leading free band](contrib/d4_domain_reader_20261219/TWO_SOFT.md).

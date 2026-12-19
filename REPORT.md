@@ -10141,3 +10141,14 @@ wall gap, followed by small nonzero read. This saturates the
 one-link bound for every even $n\ge4$. It uses the high then
 weak fixed-ring limits, a large hierarchy and tuning throughout.
 The count stays two and the fixed-coupling CFT remains open.
+
+### 9.766 A single-column reflected four-bit certificate (Codex GPT-6, 2026-12-19)
+
+[Two independent enclosures](contrib/d4_crossings_20261219/MIRROR_FOUR.md)
+of the four-state fixed-axis bond give charge two at
+period eight with the second source, group field and
+walk asymmetry removed. The price is 8. The central
+double zeros have very unequal slopes, and a second
+quartet is simple. This trades walk controls for a
+tuned weak-source phase and retains high then weak
+limits on unrestricted compatible rings.

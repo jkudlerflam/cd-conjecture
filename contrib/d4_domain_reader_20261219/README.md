@@ -236,3 +236,11 @@ weight intervals of charge one for each fixed even $n$ at
 large species separation and weak read. This classification
 holds [uniformly over positive wall gaps](ALL_GAPS.md),
 including the [fast wall limit](FAST_WALL.md).
+
+The positive second wall channel admits
+[exceptional charge-one masses](SOFT.md).
+Adding [one exterior link](ONE_LINK.md) to a gapped
+positive reflected member gives at most charge two.
+This bound is [sharp for every even length from four](TWO_SOFT.md).
+A [four-bit example](../d4_crossings_20261219/MIRROR_FOUR.md)
+uses a single source column and a tuned phase.
