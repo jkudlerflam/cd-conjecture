@@ -2,6 +2,10 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Uniform density control for the short qubit simulations
+
+[Proved.] A [weighted penalty and local rotation](contrib/qubit_seven_20261219/LOCAL.md) control the full pressure at supports five, six and seven. For a normalized parent and high cost $U$, the error per qubit is $O(U^{-1/2}+T e^{-U/(3T)})$ uniformly in volume.
+
 ## 2026-12-19 — Qubit support six for four states and five for three
 
 [Proved, computer-assisted.] Two [shorter compilers](contrib/qubit_seven_20261219/SHORT.md) reproduce arbitrary four- and three-state bonds in one high limit. The twelve-bit four-state example therefore gives a finite leading free $c=6$ on six consecutive qubits.

@@ -1,6 +1,6 @@
 """Exact support and rank certificates. Optional independent floating reconstruction."""
 from itertools import product
-from seven import DATA, WORDS, PAIRS, LEFT, RIGHT, MID, FIXED, OUT, factors, rows
+from seven import DATA, WORDS, PAIRS, LEFT, RIGHT, MID, FIXED, OUT, factors, rows, COSTS, RAISED
 
 
 def phase():
@@ -16,6 +16,9 @@ def phase():
 
 
 def high():
+    good = factors(7)
+    assert good.isdisjoint(RAISED)
+    assert len(MID) == len(COSTS)
     assert all(s[2:4] == '11' and '1111' in s for s in MID)
     assert all('1111' in w for w in OUT)
     assert len(set(OUT)) == 15
@@ -32,6 +35,9 @@ def high():
         for l, r in product(WORDS, repeat=2):
             z = l+w+'01'+r
             assert sum(z[j:j+5] == '01111' for j in range(len(z)-4)) == 1
+            q = sum(RAISED.get(z[i:i+7], int(z[i:i+7] not in good))
+                    for i in range(len(z)-6))
+            assert q == COSTS[MID.index(w[1:-1])]
     print('emitted patterns', len(outputs), 'distinct surroundings checked', len(outputs)*25)
 
 
@@ -58,13 +64,13 @@ def ranks():
     assert len(pivots) == 325
 
 
-def independent():
+def independent(weighted=False):
     import numpy as np
     from seven import compile_bond
     rng = np.random.default_rng(20261219)
     X = rng.normal(size=(25, 25)) + 1j*rng.normal(size=(25, 25))
     H = X+X.conj().T
-    Q, G, F = compile_bond(H)
+    Q, G, F = compile_bond(H, weighted=weighted)
     for M in (Q, G, F):
         assert np.allclose(M, M.conj().T)
     ids = [int(s, 2) for s in PAIRS]
@@ -75,9 +81,13 @@ def independent():
     Y = embed(G)[:, ids]
     assert np.max(abs(Y[ids])) < 1e-12
     assert all(format(i, '08b')[3:5] == '11' for i in np.flatnonzero(np.linalg.norm(Y, axis=1)))
+    if weighted:
+        for i in np.flatnonzero(np.linalg.norm(Y, axis=1)):
+            m = MID.index(format(i, '08b')[1:-1])
+            Y[i] /= np.sqrt(COSTS[m])
     projected = embed(F)[np.ix_(ids, ids)] - Y.conj().T @ Y
     err = np.max(np.abs(projected-H))
-    print('literal eight-bit maximum error below 1e-10', bool(err < 1e-10))
+    print('weighted' if weighted else 'run count', 'literal eight-bit maximum error below 1e-10', bool(err < 1e-10))
     assert err < 1e-10
 
 
@@ -88,3 +98,4 @@ if __name__ == '__main__':
     ranks()
     if '--literal' in sys.argv:
         independent()
+        independent(True)

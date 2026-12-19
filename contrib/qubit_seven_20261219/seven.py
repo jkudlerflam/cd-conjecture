@@ -39,8 +39,12 @@ def index(w):
     return int(w, 2)
 
 
-def compile_bond(h):
-    """Return Q, P + V + V*, F for the bond U Q + sqrt(U) (P+V+V*) + F."""
+COSTS = (9, 7, 10, 11, 11, 8, 11, 10)
+RAISED = {'0100100': 2, '0111011': 2, '1100001': 4, '1100101': 2, '1111001': 4}
+
+
+def compile_bond(h, weighted=False):
+    """Return coefficients of U, sqrt(U), 1. Use weighted=True for the local bound."""
     import numpy as np
     h = np.asarray(h, complex)
     if h.shape != (25, 25) or not np.allclose(h, h.conj().T):
@@ -70,4 +74,12 @@ def compile_bond(h):
     good = factors(7)
     Q = np.diag([float(format(k, '07b').startswith('01111')) for k in range(128)])
     P = np.diag([float(format(k, '07b') not in good) for k in range(128)])
+    if weighted:
+        weights = np.array([RAISED.get(format(i, '07b'), P[i, i]) for i in range(128)])
+        for s, cost in zip(MID, COSTS):
+            for a in '01':
+                A[index(a+s)] *= np.sqrt(cost)
+                T[index(s+a)] *= np.sqrt(cost)
+        V = A-T
+        return np.diag(weights), V + V.conj().T, F
     return Q, P + V + V.conj().T, F

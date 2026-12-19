@@ -2,4 +2,5 @@ phase sizes [10, 9, 10, 5, 5] good windows 55
 emitted patterns 30 distinct surroundings checked 750
 rank mod 2 off diagonal 300
 rank mod 2 including diagonal 325
-literal eight-bit maximum error below 1e-10 True
+run count literal eight-bit maximum error below 1e-10 True
+weighted literal eight-bit maximum error below 1e-10 True

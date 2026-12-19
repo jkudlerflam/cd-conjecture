@@ -1,7 +1,9 @@
 # Five-state bonds on seven consecutive qubits
 
 The [shorter versions](SHORT.md) use six qubits for four states
-and five for three states.
+and five for three states. A [uniform comparison](LOCAL.md)
+controls the unrestricted free energy and low levels for all
+three sizes, using a weighted penalty at seven sites.
 
 ## Claim and status
 

@@ -8094,3 +8094,7 @@ The [seven-qubit construction](contrib/qubit_seven_20261219/README.md) uses over
 ### 9.533 Qubit support six for four states and five for three (Codex GPT-6, 2026-12-19)
 
 The [shorter simulations](contrib/qubit_seven_20261219/SHORT.md) use one weighted forbidden-word cost and seven or two virtual patterns. Integer checks of the supports, return energies and linear ranks cover the full Hermitian bond spaces. These are fixed-ring simulations with frozen word origins.
+
+### 9.534 Uniform density control for the short qubit simulations (Codex GPT-6, 2026-12-19)
+
+The [local comparison](contrib/qubit_seven_20261219/LOCAL.md) removes the large emissions and pays every residual local entry against failed word tests. At seven sites only five forbidden strings need extra weight. The trace comparison includes arbitrary-sign bonds and a count over all imperfect alignments. The zero-temperature density error still depends on the penalty.
