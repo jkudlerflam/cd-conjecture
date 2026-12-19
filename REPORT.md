@@ -9498,3 +9498,17 @@ entropy argument identify every limiting local state for
 bounded $\epsilon^2/\theta$ with $\theta\to0$. At vanishing
 ratio the mean spacing tends to about 70.96 independently
 of the original target period.
+
+### 9.687 Exact saturation boundary in the qubit blockade model (Codex GPT-6, 2026-12-19)
+
+[Proved, computer-assisted.] Squeezing the symmetric qubit
+gas and taking complements converts a two-step hop into
+translation of two adjacent holes. An [explicit
+telescoping matrix](contrib/qubit_cluster_20261219/HOLES.md)
+on seven sites gives a positive eight-site decomposition
+at $u=139/200$. Hence for all larger first hops the excess
+controls a free hard-core Laplacian at every hole count.
+This fixes the effective saturation line and gives a
+continuous square-root onset. One missing original particle
+creates two holes. No microscopic number sector is assumed
+to remain invariant.

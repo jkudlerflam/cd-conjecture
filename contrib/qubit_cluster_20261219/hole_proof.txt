@@ -1,0 +1,9 @@
+0 holes, dimension 1 positive leading minors 0
+1 holes, dimension 8 positive leading minors 7
+2 holes, dimension 28 positive leading minors 28
+3 holes, dimension 56 positive leading minors 56
+4 holes, dimension 70 positive leading minors 70
+5 holes, dimension 56 positive leading minors 56
+6 holes, dimension 28 positive leading minors 28
+7 holes, dimension 8 positive leading minors 8
+8 holes, dimension 1 positive leading minors 1

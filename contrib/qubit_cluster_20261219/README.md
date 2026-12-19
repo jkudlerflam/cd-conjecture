@@ -207,3 +207,7 @@ gives open regions with $E_2=2E_1$ but $E_3<3E_1$.
 The [weak tilt expansion](SPLIT.md) proves this separation
 for arbitrarily small real hopping, with a certified interval
 of imaginary hopping of order at least the eighth power.
+At the opposite edge an [eight-site positive decomposition](HOLES.md)
+proves the exact saturation line $\mu=4u-14/3$ for
+$u\ge139/200$, including the candidate hopping ratio one.
+No cluster of holes preempts the one-hole threshold there.
