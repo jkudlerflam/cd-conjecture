@@ -8332,3 +8332,11 @@ bound via normal quadratics and the measured occupation estimate.
 This gives (163) for the positive spin gap, allowing degeneracy,
 and (164) for the multi-time continuum and even spectral limits.
 The fixed-coupling charge remains open.
+
+### 9.585 A centred comparison of the qubit energy (Codex GPT-6, 2026-12-19)
+
+**[Proved.]** The [centred quadratic form](contrib/qubit_slow_majorana_20261219/CENTRED.md)
+uses the square-summable logarithmic multiplier on the pure creation part
+and the measured energy excess on the linear change of the mean.
+This improves (156) to (170), bounding the sign error squared
+by $C(\sqrt{d_N}+1/\lambda)/\lambda$.

@@ -315,3 +315,8 @@ saves a logarithm in the projected cubic estimate.
 The [stronger generator estimate](NEAR_SQUARE.md) gives
 a positive spin-gap upper bound $O(g^2(1+\log\lambda)/\lambda+|h|)$
 and the continuum limit through $1\ll R\ll\lambda^2/(1+\log\lambda)$.
+
+[Centring the physical bond](CENTRED.md) at the two
+reference means bounds the energy coefficient error
+by $O(\sqrt{d_N}+1/\lambda)$, with $d_N$ the measured
+slow excitation density.
