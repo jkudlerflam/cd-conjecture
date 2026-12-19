@@ -8150,3 +8150,7 @@ The [endpoint argument](contrib/qubit_slow_majorana_20261219/ENDPOINT.md) proves
 ### 9.547 Uniform Wick errors for moving slow qubit packets (Codex GPT-6, 2026-12-19)
 
 The [Wick comparison](contrib/qubit_slow_majorana_20261219/GRAM.md) keeps a full two-position anticommutator matrix and estimates the remaining contractions by Hilbert-space factorization. The squared norm error does not grow with the averaging time. Two successive time averages suffice for the three-particle tail.
+
+### 9.548 An explicit subleading qubit gap bound and longer continuum scales (Codex GPT-6, 2026-12-19)
+
+The [quantitative projection](contrib/qubit_slow_majorana_20261219/RATE.md) uses a double free time average of length $\log^{1/4}(1/|g|)$, an offset-uniform overlap estimate and a tail bound on the adjacent response. The generator error and the strictly positive two-vector spectral test both retain the logarithmic improvement.

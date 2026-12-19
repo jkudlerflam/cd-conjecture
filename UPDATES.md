@@ -2,6 +2,10 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — An explicit subleading qubit gap bound and longer continuum scales
+
+[Proved.] The [positive spin gap](contrib/qubit_slow_majorana_20261219/RATE.md) is bounded by $C(g^2/\log^{1/4}(1/|g|)+|h|)$ uniformly in $h$. The slow continuum packet result extends to distances $1\ll R\ll\log^{5/4}(1/|g|)$.
+
 ## 2026-12-19 — Uniform Wick errors for moving slow qubit packets
 
 [Proved.] A [Gram matrix estimate](contrib/qubit_slow_majorana_20261219/GRAM.md) controls time-averaged cubic packets on the interacting ground state by $O(A^{-1}+\log^{-1/4}(1/|g|))$ at $h=O(g^2)$, uniformly in the offset up to logarithmic length.

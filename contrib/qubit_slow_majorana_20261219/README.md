@@ -256,7 +256,9 @@ $O(g^2)$ at cancellation. The [two-bond response](GRADIENT.md),
 [cubic cancellation](CUBIC.md) and [overlap estimate](OVERLAP.md)
 give a [projected generator](GENERATOR.md) on the quadratic
 scale. In particular the positive spin gap is $o(g^2)$
-whenever $h=o(g^2)$.
+whenever $h=o(g^2)$. A [uniform Wick estimate](GRAM.md)
+gives the [quantitative bound](RATE.md)
+$O(g^2/\log^{1/4}(1/|g|)+|h|)$.
 
 On the [thermal scale](GIBBS.md) the fixed
 physical marginal converges to the active vacuum
@@ -275,7 +277,7 @@ through the thermal scaling curve for equilibrium
 states. At cancellation above the curve, the slow
 dynamics freezes on the indicated scale.
 
-At distances $R\to\infty$ up to order $\log(1/|g|)$
+At distances $1\ll R\ll\log^{5/4}(1/|g|)$ by [the rate estimate](RATE.md)
 and times of order $R/\gamma$ the [continuum packet
 limit](CONTINUUM.md) gives two equally weighted free
 Majorana vacua with dispersion $4\sqrt{m^2+16 k^2/\pi^4}$

@@ -29,7 +29,8 @@ have free real-time scaling limits on distinct time scales.
 The [positive spin gap](contrib/qubit_slow_majorana_20261219/GAP.md)
 is $O(g^2+|h|)$ for exchange detuning $h$. A [projected generator
 limit](contrib/qubit_slow_majorana_20261219/GENERATOR.md) improves this to $o(g^2)$
-for $h=o(g^2)$, including exact cancellation. At $h/g^2\to m$
+for $h=o(g^2)$. A [quantitative version](contrib/qubit_slow_majorana_20261219/RATE.md)
+gives $O(g^2/\log^{1/4}(1/|g|)+|h|)$. At $h/g^2\to m$
 the [slow continuum limit](contrib/qubit_slow_majorana_20261219/CONTINUUM.md)
 puts positive even spin spectrum in every fixed open interval
 above $8|m|$ in units of $g^2$ for sufficiently small $|g|$.

@@ -92,7 +92,7 @@ At both points the pseudospin Luttinger parameter exceeds one (K_s ≈ 1.4 to 1.
 
 Away from this corner no c > 1 has been found, in about 103,000 sampled qubit chains or in targeted searches, and c ≤ 1 is derived at generic points of the symmetric classes, with one time-reversal sheet still open.
 
-On a separate [zero-field qubit line](contrib/qubit_slow_majorana_20261219/INTERVAL.md) the physical interval entropy has logarithmic coefficient $1/3$ at slow-exchange cancellation and $1/6$ at fixed nonzero scaled detuning in a simultaneous weak-coupling limit. At cancellation the [positive spin gap](contrib/qubit_slow_majorana_20261219/GENERATOR.md) is $o(g^2)$. The fixed-coupling charge remains open.
+On a separate [zero-field qubit line](contrib/qubit_slow_majorana_20261219/INTERVAL.md) the physical interval entropy has logarithmic coefficient $1/3$ at slow-exchange cancellation and $1/6$ at fixed nonzero scaled detuning in a simultaneous weak-coupling limit. At cancellation the [positive spin gap](contrib/qubit_slow_majorana_20261219/RATE.md) is $O(g^2/\log^{1/4}(1/|g|))$. The fixed-coupling charge remains open.
 
 With interactions on three consecutive sites, [four physical states](contrib/d4_range3_20261219/README.md) suffice for leading free $c=n/2$ for all even $n$. The [physical marker order](contrib/small_marker_order_20261219/README.md) survives at fixed couplings in the thermodynamic limit. The price is delicate and the count includes multiplicities. The [five-state version](contrib/d5_range3_20261219/README.md) keeps a separate wall letter.
 
