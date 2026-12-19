@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — The extra interval logarithm stops at inverse detuning
+
+**[Proved, simultaneous limits.]** The [physical entropy](contrib/d4_speed_control_20261219/BETA_ENTROPY.md)
+in the eight-bit model has a leading term
+$(4/3)\log\ell+(1/6)\log\min(\ell,1/|\delta|)$ for
+$12\ell$ sites. The proof allows arbitrary ratios of
+the interval to the inverse relative detuning.
+
 ## 2026-12-19 — Thermal crossover of the extra four-state mode
 
 **[Proved, simultaneous limits.]** The [physical free

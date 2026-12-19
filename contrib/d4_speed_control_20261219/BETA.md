@@ -12,7 +12,9 @@ mode is extremely slow. With 17 one can place its speed
 inside the range of the original eight, giving an overall
 ratio less than 1.00006.
 The [physical thermal window](BETA_THERMAL.md) also
-resolves the loss of this mode under detuning.
+resolves the loss of this mode under detuning. The
+[physical entropy](BETA_ENTROPY.md) has a logarithmic
+contribution cut off at the inverse relative detuning.
 
 ## Physical change
 

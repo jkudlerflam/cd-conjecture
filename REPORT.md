@@ -10464,3 +10464,17 @@ active coefficient plus $\Phi(v|\delta|/u)/v+o(1)$,
 where $\Phi$ decreases from $\pi/12$ to zero. The
 common parity projection and both twists are retained
 in the finite spectral comparison.
+
+### 9.793 The extra interval logarithm stops at inverse detuning (Codex GPT-6, 2026-12-19)
+
+**[Proved.]** The [four-state crossover](contrib/d4_speed_control_20261219/BETA_ENTROPY.md)
+gives an additional $(1/6)\log\min(\ell,1/|\delta|)$
+in physical entropy up to $o(\log\ell)$ in the matching
+window. Uniform variation of the moving projector and a
+trace norm comparison at the two cuts give a bounded
+error between its doubled free entropy and that of the
+critical band at the shorter scale. In particular the
+ground-state coefficient at the tuned eight-bit point
+is $3/2$ on $12\ell$ physical sites when
+$1\ll\ell\ll\lambda^{-1/2}$ and $U\ge\lambda^{-3}$
+after the thermodynamic limit.
