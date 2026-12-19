@@ -2,6 +2,10 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — The angular coefficient in the qubit triple exclusion bound
+
+**[Proved lower bound.]** At $u_c$ the [cost of a triple coincidence](contrib/qubit_cluster_20261219/CAPACITY.md) gives a lower coefficient $\pi(u_c-4)/\sqrt3$ for the canonical $\rho^3/\log(1/\rho)$ law. A second estimate controls detuning down to the vacuum slope, uniformly in particle count.
+
 ## 2026-12-19 — 26-site single-liquid control for the qubit current test
 
 **[Numerical.]** The [1.772 control](contrib/centred_stress_20261219/POWERS.md#ring-length-26-at-field-1772) gives a first-mode shared-speed lower bound of .0283 compared with .0343 at 1.783. Both are small. The control also has a strong dependence of stress estimates on projected currents. The Typhon run finished with exit zero and passed the moment checks.

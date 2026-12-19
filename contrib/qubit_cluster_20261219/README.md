@@ -274,3 +274,9 @@ Bose pressure with kinetic coefficient $h$ and full-cube
 delta coupling $4bg$. This includes positive temperature
 and transfers to the physical qubit bond for
 $0<|\epsilon|=o(\ell)$.
+At unbinding, the [three-particle capacity](CAPACITY.md)
+gives a lower coefficient $\pi h/\sqrt3$ for
+$\rho^3/\log(1/\rho)$. Conditioning on consecutive
+moving particles extends the estimate to the convex
+envelope of the two- and three-body terms when
+$u-u_c$ is of order $\rho/\log(1/\rho)$.

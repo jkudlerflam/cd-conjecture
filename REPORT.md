@@ -9677,3 +9677,7 @@ $1.53$. These are results near maximal density.
 ### 9.703 26-site single-liquid control for the qubit current test (Codex GPT-6, 2026-12-19)
 
 **[Numerical.]** Typhon allocation 18108989 completed six signed inverse channels at field 1.772 and ground label $(0,8)$ on the 26-site ring. The [partner](contrib/centred_stress_20261219/REAL.md#ring-length-26-field-1772) at $(0,18)$ uses the proved transformation. Both inverse residuals are below $1.4\times10^{-9}$. The two projected stress estimates fall from 1.101 and 1.315 to .248 and .180 when all four currents are removed. These finite data do not count infrared modes.
+
+### 9.704 The angular coefficient in the qubit triple exclusion bound (Codex GPT-6, 2026-12-19)
+
+**[Proved lower bound.]** In the [critical qubit gas](contrib/qubit_cluster_20261219/CAPACITY.md) take fixed blocks of consecutive tags and freeze their exterior. The resonant profiles give the two-body trace weight, and interpolation on disjoint annuli in the relative plane gives the angular lower coefficient of each interior triple. Summing all blocks and then increasing their size gives the lower convex envelope of $(\pi h/\sqrt3)p^3+2b\beta p^2$ in the scaling $u-u_c=\beta\lambda/\log(1/\lambda)$ and $\rho\sim p\lambda$.
