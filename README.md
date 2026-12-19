@@ -94,7 +94,7 @@ At both points the pseudospin Luttinger parameter exceeds one (K_s ≈ 1.4 to 1.
 
 On the four-term chain, [two reflected current pairs](contrib/qubit_p153_vertex_20261219/FOUR.md) with speeds near .054 and .317 fit covariance, energy and energy flux together within 2.07% raw error in both 256-site parities. Under the strip hypotheses, [a 5% correction still requires more than a threefold spread](contrib/qubit_p153_vertex_20261219/TILT.md) even allowing nonreciprocal propagation. The [128-site phase-1.53 flux](contrib/qubit_p153_vertex_20261219/PHASE128.md) fails a reflection test. Thermodynamic velocities remain open.
 
-In the symmetric [second-order blockade gas](contrib/qubit_cluster_20261219/README.md), dimers and trimers unbind together at hopping ratio $u_c\simeq4.44743$. Near that point [larger clusters](contrib/qubit_cluster_20261219/PACKETS.md) preempt any fixed particle count at the vacuum threshold. Along a [tilted resonance](contrib/qubit_cluster_20261219/SHARP_COUNT.md) the first binding count grows as $0.02864616\ldots/|\theta|$ at small physical phase shift $\theta$. The [sharp dilute law](contrib/qubit_cluster_20261219/DROPLET.md) determines the leading vacuum shift and the limiting density jump near unbinding. The [repulsive crossover](contrib/qubit_cluster_20261219/BOSE.md) gives the continuum contact Bose pressure also for physical qubits in a joint scaling limit. At the opposite density edge a [shifted pressure law for physical qubits](contrib/qubit_cluster_20261219/SHIFT.md) holds up to the fourth-order temperature scale, including at hopping ratio one. The finite-density charge remains open.
+In the symmetric [second-order blockade gas](contrib/qubit_cluster_20261219/README.md), dimers and trimers unbind together at hopping ratio $u_c\simeq4.44743$. Near that point [larger clusters](contrib/qubit_cluster_20261219/PACKETS.md) preempt any fixed particle count at the vacuum threshold. Along a [tilted resonance](contrib/qubit_cluster_20261219/SHARP_COUNT.md) the first binding count grows as $0.02864616\ldots/|\theta|$ at small physical phase shift $\theta$. The [sharp dilute law](contrib/qubit_cluster_20261219/DROPLET.md) determines the leading vacuum shift and the limiting density jump near unbinding. The [repulsive crossover](contrib/qubit_cluster_20261219/BOSE.md) gives the continuum contact Bose pressure also for physical qubits in a joint scaling limit. At $u_c$ and zero chemical excess the [physical ground density](contrib/qubit_cluster_20261219/ATOM_PRESSURE.md) is asymptotic to $4.25415944\ldots|\epsilon|\sqrt{\log(1/|\epsilon|)}$ in the pairing ratio $\epsilon$. A [four-particle calculation](contrib/qubit_cluster_20261219/QUARTET_BOUND.md) fixes the next pressure correction near the shifted edge. At the opposite density edge a [shifted pressure law for physical qubits](contrib/qubit_cluster_20261219/SHIFT.md) holds up to the fourth-order temperature scale, including at hopping ratio one. The finite-density charge remains open.
 
 Away from this corner no c > 1 has been found, in about 103,000 sampled qubit chains or in targeted searches, and c ≤ 1 is derived at generic points of the symmetric classes, with one time-reversal sheet still open.
 
@@ -124,7 +124,11 @@ has physical period $N+6$ at fixed couplings for every
 $N\ge1$. With a [signed release](contrib/d4_signed_release_20261219/PASSAGE.md),
 the first data splitting gives [quantum communication](contrib/d4_signed_release_20261219/QUANTUM.md)
 between tapes for every $N\ge3$. Its [interaction rank](contrib/d4_signed_release_20261219/ENDPOINT.md)
-grows without bound even with nine reversible pairs. Its charge is open.
+grows without bound even with nine reversible pairs.
+A [different release of two carriers](contrib/d4_guard_rank_20261219/PAIR.md)
+has a [full-rank response](contrib/d4_guard_rank_20261219/FULL.md)
+between all $N$ bits on adjacent tapes at fourth order for every $N$.
+Whether the number of gapless modes grows is open.
 
 **Five physical states** now give a [nearest-neighbour
 construction](contrib/d5_recorded_20261219/README.md) with

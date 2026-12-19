@@ -24,7 +24,13 @@ $C_3=\pi(u_c-4)/\sqrt3$. The
 has density asymptotic to $\sqrt{z\log(1/z)/(6C_3)}$
 for $\epsilon^2\ll z\ll1$ and scaled temperature $O(z)$ at $u_c$,
 with pairing ratio $\epsilon$ and scaled chemical excess $z$.
-The mode count
+The [shifted empty-edge law](contrib/qubit_cluster_20261219/ATOM_PRESSURE.md)
+also covers $z=0$. At $u_c$ the shift is
+$-44.0622127996\ldots\epsilon^2$ and the zero-temperature density
+is asymptotic to $4.25415944\ldots|\epsilon|\sqrt{\log(1/|\epsilon|)}$.
+The [next pressure scale](contrib/qubit_cluster_20261219/FOUR_SPIN.md)
+includes a [bounded quartet correction](contrib/qubit_cluster_20261219/QUARTET_BOUND.md)
+which cancels from leading density increments. The mode count
 at the candidate filling remains open.
 
 At **d=2** on the [zero-field slow-Majorana line](contrib/qubit_slow_majorana_20261219/README.md)
@@ -107,7 +113,11 @@ version](contrib/d4_long_marker_20261219/BOTH.md) selects
 $N$ bits in successive limits. With [a signed release and scaled reads](contrib/d4_signed_release_20261219/PASSAGE.md)
 the one-sided selector produces a diagonal interaction between
 neighbouring tapes at sixth order, including a nonzero term
-on $2n-2$ bits for every $n\ge3$. Its infrared theory remains open.
+on $2n-2$ bits for every $n\ge3$. A [different release](contrib/d4_guard_rank_20261219/PAIR.md)
+couples all $2n$ bits at fourth order, with [rank $n$](contrib/d4_guard_rank_20261219/FULL.md)
+of the mixed bit responses and a [uniform local comparison](contrib/d4_guard_rank_20261219/UNIFORM.md)
+at finite upper scales. For one free bit the [Ising limit](contrib/d4_guard_rank_20261219/ISING.md)
+requires a delicate field cancellation. The large-$n$ infrared theory remains open.
 A separate [four-state nearest-neighbor wall](contrib/d4_domain_reader_20261219/PAYLOAD.md)
 selects every even tape length at leading order and now
 couples its data through a full-rank quadratic Majorana transfer.
