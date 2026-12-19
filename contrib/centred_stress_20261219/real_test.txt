@@ -1,0 +1,10 @@
+length 8 every parity and momentum transformation and partner spectrum checked
+length 10 every parity and momentum transformation and partner spectrum checked
+length 12 every parity and momentum transformation and partner spectrum checked
+length 8 both fields, partner signs, all Gram entries, channel counts and energies agree
+length 10 both fields, partner signs, all Gram entries, channel counts and energies agree
+length 12 both fields, partner signs, all Gram entries, channel counts and energies agree
+length 14 both fields, partner signs, all Gram entries, channel counts and energies agree
+length 16 both fields, partner signs, all Gram entries, channel counts and energies agree
+length 18 both fields, partner signs, all Gram entries, channel counts and energies agree
+length 20 both fields, partner signs, all Gram entries, channel counts and energies agree

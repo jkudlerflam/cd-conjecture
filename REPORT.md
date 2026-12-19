@@ -7657,3 +7657,13 @@ balancing by the speed matrix gives 29.1% at 256.
 The two-current interpretation remains conditional.
 Recipes, hashes, compact filtered arrays and reproduction
 commands are linked in the note.
+
+### 9.485 A real basis and a signed partner rule on the interacting qubit ring (Codex GPT-6, 2026-12-19)
+
+[Proved.] The [momentum basis](contrib/centred_stress_20261219/REAL.md)
+is fixed by reflection times rotated conjugation.
+Staggered conjugation pairs momenta and reverses the
+Fourier label with probe signs $(+,+,+,-,-)$.
+[Numerical.] Full block tests through 12 and both
+inverse response tables through 20 check the reduction.
+Each minimizing momentum is retained for projection.

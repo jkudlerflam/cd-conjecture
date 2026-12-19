@@ -212,3 +212,8 @@ ground parity. Its larger-cutoff option has a
 uniform microscopic bound for all quadratic
 Majorana chains, including flat bands and
 degenerate ground spaces.
+
+The [real momentum bases](REAL.md) use two
+antiunitary symmetries of the interacting ring.
+They give an exact pairing check on all five
+columns of the inverse Gram.
