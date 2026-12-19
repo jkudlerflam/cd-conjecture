@@ -9635,3 +9635,15 @@ The symmetric all-count threshold lies strictly above
 $0.6824099$ by an integer trimer trial and at most at
 $0.695$. Its exact location remains open. These are
 effective-gas assertions near maximal packing.
+
+### 9.698 The physical packed gap persists under general bond perturbations (Codex GPT-6, 2026-12-19)
+
+[Proved.] The [angular positive
+decomposition](contrib/qubit_cluster_20261219/ANGLE_GAP.md)
+embeds with local relative position phases. A degree-two
+reference and orbit stability yield the alternating
+doublet at general hopping phase, including $1.53$ at
+ratio one on the fixed packed side. Small perturbations
+need only preserve translation for the doublet, gap
+and occupation order. The string and individual parity
+gap estimates use parity conservation as well.

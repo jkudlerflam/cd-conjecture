@@ -250,3 +250,7 @@ real hopping. At the symmetric point three holes
 bind without a globally bound pair throughout
 $2/3\le u\le0.6824099$. The sharp effective pressure
 law holds also at physical phase $1.53$ and $u=1$.
+The [fixed-coupling gap and occupation order](ANGLE_GAP.md)
+extend to the certified angular range, and to open balls
+of translation-invariant perturbations even if they break
+particle parity.

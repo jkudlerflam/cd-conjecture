@@ -2,6 +2,15 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — The physical packed gap persists under general bond perturbations
+
+[Proved at fixed couplings.] Within the [angular packing
+bound](contrib/qubit_cluster_20261219/ANGLE_GAP.md), a
+two-level band at $0,\pi$ remains separated on an open
+neighbourhood of physical qubit bonds, including general
+parity-breaking perturbations of order $\epsilon^2$ with
+small prefactor.
+
 ## 2026-12-19 — The angular packing boundary and a hole trimer without a dimer
 
 [Proved.] An [all-angle comparison](contrib/qubit_cluster_20261219/HOLE_ANGLE.md)
