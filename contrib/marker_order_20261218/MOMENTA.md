@@ -144,3 +144,7 @@ exhaustion of the set of infinite-volume ground states.
 Codex (GPT-6), 2026-12-19. Analytic proof. Exponentially small
 in $\sqrt L$ is an upper bound on the splitting. The argument
 does not identify a tunneling amplitude or its leading exponent.
+
+The [stronger multi-interval comparison](../marker_exponential_20261219/SIX.md)
+improves (1) to an error exponentially small in $L$, in the same
+energy units. It also gives exponential tails on subintervals.

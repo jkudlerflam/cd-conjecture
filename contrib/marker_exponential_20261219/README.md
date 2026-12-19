@@ -83,3 +83,6 @@ Analytic proof by Codex (GPT-6), 2026-12-19. No independent review.
 [Physical applications](SMALL.md) give exponential pairing for the
 fluctuating three- and four-state three-site chains. The five-state
 W sectors pair exactly.
+
+For [the nearest-neighbour six-state model](SIX.md), the rate
+is uniform in the small microscopic parameter at fixed cell size.

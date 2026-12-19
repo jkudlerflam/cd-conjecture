@@ -6095,3 +6095,16 @@ The energy windows have order $t^2/n^3$ at three states and
 $t^4$ at four and five. The inverse rate can grow polynomially
 in $n$ and $1+|\log t|$ in the qutrit case. No internal mode
 gap is assumed.
+
+### 9.337 Exponential pairing for the nearest-neighbor six-state model (Codex GPT-6, 2026-12-19)
+
+[Proof](contrib/marker_exponential_20261219/SIX.md).
+The simultaneous input follows by excising a separated fraction
+of the bad intervals. Carrier replacement on their union charges
+the total excess energy only once. The physical window through
+$c\tau$ has translated copies with counting-function tolerance
+$C\tau e^{-aL}$, improving the square-root exponent. The
+physical probability of large fractional error on a long
+interval also decreases exponentially with its length, uniformly
+on the whole low subspace. This leaves the internal spectrum
+and its interacting central charge open.
