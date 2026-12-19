@@ -2,6 +2,16 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — An exact fixed-step action on the eight-state wall including charge insertion
+
+**[Proved.]** The [eight-state reduction](contrib/d8_torus_20261219/README.md)
+sums out the excited links at fixed small coupling, for all
+large space and time sizes independently. The plane fermion
+interaction is neutral and $O_s(t^2)$ with exponential weights.
+The charge twist on the code has twice the physical angle.
+This solves a trace version of defect elimination. The interacting
+infrared theorem and an instantaneous reduction remain open.
+
 ## 2026-12-19 — More low momenta than the translated copies in the seven-state trimer
 
 **[Proved.]** A [half-charge twist](contrib/d7_trimer_order_20261219/TWIST.md)

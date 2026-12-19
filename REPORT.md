@@ -6225,3 +6225,17 @@ exponents arbitrarily close to this. The charge twist, unlike
 the material twist, resolves low momenta beyond the crystal
 translates. The argument is compatible with a single gapless
 liquid.
+
+### 9.347 An exact fixed-step action on the eight-state wall including charge insertion (Codex GPT-6, 2026-12-19)
+
+**[Proved.]** For the original endpoint pin of the eight-state
+model, the [two-gap transfer and actions](contrib/d8_torus_20261219/README.md)
+use times $s/t^{12}$, with excited inputs costing $O(t^5)$
+after the forest integration. Exact integer charge balance
+gives a neutral plane action, including the continuation
+rule for a physical charge insertion and an exponentially
+small winding remainder in the interaction norm. The result
+applies to the full selected space with either termination.
+Under the unit-termination selector the thermal bound covers
+all other wall patterns. The reduction is in discrete time
+and requires a separate fermionic universality argument.
