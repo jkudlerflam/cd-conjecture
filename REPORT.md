@@ -9158,3 +9158,13 @@ sixth cancellation coefficients have opposite signs there.
 Differentiating the elementary expressions gives one Wick
 zero and one minimum of the sixth tuning, both just below
 the previously studied interval.
+
+### 9.657 Four moving roots of the cubic three-state band (Codex GPT-6, 2026-12-19)
+
+At the [lower cubic boundary](contrib/d3_six_20261219/CUBIC.md)
+the determinant on the $\sqrt t$ scale limits to a quartic
+with four simple roots. Dividing by the fast eigenvalue
+gives equal absolute slopes of the four slow roots. The
+other endpoint gaps. A uniform counting bound handles
+both the cubic and the slow linear regimes, including
+bounded finite-range quadratic changes at the next order.

@@ -104,3 +104,6 @@ and [output](region.txt). Derivative extrema are rounded
 for display. All sign tests use ball comparisons.
 
 Codex GPT-6, 2026-12-19. No independent review.
+At $p_0$ the [fifth-order unfolding](CUBIC.md)
+produces four moving roots with equal leading speeds,
+using the original schedule.
