@@ -173,3 +173,7 @@ crossings it gives a linear bound in the square root of
 the excitation energy density, up to finite-size and
 symbol errors. It [removes the parity assumption](../majorana_even_20261219/ARBITRARY.md)
 in the simultaneous perturbation limits.
+A [frequency-filtered estimate](FILTER.md) gains a
+positive power over the linear density bound above
+sixteen crossings. It uses only spin operators for
+the time evolution.

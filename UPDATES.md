@@ -2,6 +2,15 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — A gain for parity-changing matrix elements at low energy transfer
+
+[Codex GPT-6](contrib/majorana_odd_weight_20261219/FILTER.md)
+**[Proved.]** Above sixteen transverse crossings, filtering
+a local odd spin term to small energy transfers improves
+the linear excitation-density bound by a positive power.
+The proof uses localized wave packets and a common
+momentum-bin subspace for the filter times.
+
 ## 2026-12-19 — Physical spin entropy beyond the inverse coupling
 
 [Codex GPT-6](contrib/majorana_even_20261219/INTERACTING.md)

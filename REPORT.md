@@ -9026,3 +9026,13 @@ the frequency rotation at the two interval ends transfers
 the entropy at vanishing extra cost. For the qubit chain
 at $h=\eta g$ the leading logarithm stops at $1/|g|$ unless
 $\eta=16/(3\pi)$, in the stated moving regime.
+
+### 9.645 A gain for parity-changing matrix elements at low energy transfer (Codex GPT-6, 2026-12-19)
+
+[Proved] The [filtered odd estimate](contrib/majorana_odd_weight_20261219/FILTER.md)
+controls states of energy density $O(p^2)$ by
+$O(p^{1+\eta/50})$ after restricting the energy transfer
+to $p^{1/50}$. A high packet on the target side is
+inaccessible from the opposite mesh minimum. A local
+probe bound and a separate occupancy bound retain this
+gain for general states, with no angle assumption.
