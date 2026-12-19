@@ -7513,3 +7513,16 @@ The independent control count is unchanged. The physical entropy
 coefficient is two in the simultaneous window
 $1\ll\ell\ll\lambda^{-1/4}$ with $U\ge\lambda^{-5/2}$.
 Fixed-coupling conformality and a growing count at $d=4$ remain open.
+
+### 9.474 Full stress response on the interacting qubit rings (Codex GPT-6, 2026-12-19)
+
+[Numerical.] [Full inverse moments](contrib/centred_stress_20261219/RING.md)
+for both qubit fields through $L=20$ show large sensitivity
+to placement of the energy density. At $h=1.783$, $L=20$,
+mode two, the site response 77.21 becomes 1.247 after projecting
+out the field. The field ordering reverses at mode three.
+[Proved.] A reflection antiunitary implies the equally shared
+bond already minimizes over Hermitian one-site gradients for
+a simple ground line in each symmetry block. The projection
+allows a complex coefficient. Size and mode fluctuations
+preclude a charge assignment from these measurements.

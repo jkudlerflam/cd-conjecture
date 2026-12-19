@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Full stress response on the interacting qubit rings
+
+[Numerical.] [Full inverse moments](contrib/centred_stress_20261219/RING.md)
+for both qubit fields through $L=20$ show large sensitivity
+to placement of the energy density. At $h=1.783$, $L=20$,
+mode two, the site response 77.21 becomes 1.247 after projecting
+out the field. The field ordering reverses at mode three.
+
 ## 2026-12-19 — A second four-state charge-six point removes the group field
 
 [Computer-assisted proof, finite member.] The

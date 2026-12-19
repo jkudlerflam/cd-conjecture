@@ -29,6 +29,10 @@ unbounded finite-size response even after optimizing
 the raw bond over all one-site gradients. This includes
 a sequence of varying bonds with $1\ll Lq\ll L$.
 
+The [interacting qubit measurements](RING.md) give
+full inverse moments and a separate field projection
+at both $h=1.772$ and $1.783$.
+
 ## Exact microscopic definition
 
 Let $h$ be the bond and $\tau$ the normalized one-site

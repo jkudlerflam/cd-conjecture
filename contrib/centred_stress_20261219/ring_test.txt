@@ -1,0 +1,8 @@
+7 1.772 1 direct ground blocks and all six sources checked
+8 1.772 1 direct ground blocks and all six sources checked
+9 1.772 1 direct ground blocks and all six sources checked
+14 1.772 sparse solves with 4 and 20 deflated levels agree to 1e-8
+7 1.783 1 direct ground blocks and all six sources checked
+8 1.783 1 direct ground blocks and all six sources checked
+9 1.783 1 direct ground blocks and all six sources checked
+14 1.783 sparse solves with 4 and 20 deflated levels agree to 1e-8
