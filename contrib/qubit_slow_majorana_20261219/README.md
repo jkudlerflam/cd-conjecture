@@ -308,3 +308,6 @@ with $\lambda=\log(1/p)$. The physical qubit entropy
 formula holds for $1\ll\ell\ll\lambda^2/(1+\log\lambda)^2$.
 The error in the second energy coefficient is
 $O((1+\log\lambda)^2/\lambda)$.
+
+A [bounded primitive](PRIMITIVE.md) of the pure fields
+saves a logarithm in the projected cubic estimate.

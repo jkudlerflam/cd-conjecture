@@ -8315,3 +8315,11 @@ remote sign error $O((1+\log\lambda)/\lambda)$ and measured
 density $O((1+\log\lambda)^2/\lambda^2)$. The entropy coefficient
 at cancellation is $1/3$ on the resulting growing intervals.
 The argument takes weak coupling and interval length together.
+
+### 9.583 A bounded integral of the pure qubit fields (Codex GPT-6, 2026-12-19)
+
+**[Proved.]** In the [integrated pure fields](contrib/qubit_slow_majorana_20261219/PRIMITIVE.md),
+subtracting a same-parity site gives one extra sine factor on
+a pure cubic. Its integrated norm grows only logarithmically in
+the bond offset, summable by (150). The linear primitive is
+bounded uniformly in that offset and detuning.
