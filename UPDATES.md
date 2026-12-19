@@ -2,6 +2,13 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Physical pattern control with small on-cell gaps
+
+[Proved, conditional criterion.] [Internal decoration prices](contrib/small_marker_order_20261219/DECORATIONS.md)
+may tend to zero without a loss in the wall order or surface bounds.
+The cut only tests the shape of a cell and preserves its internal price
+in expectation.
+
 ## 2026-12-19 — Four states and leading free charge six
 
 [Computer-assisted proof, finite member.] A [twelve-bit

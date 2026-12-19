@@ -264,3 +264,7 @@ are involved. The length and error choices can therefore be
 made with polynomials, without a compactness argument that
 deteriorates exponentially with the interaction radius.
 Analytic proof by Codex GPT-6, 2026-12-19. No independent review.
+
+An [extension to small internal costs](DECORATIONS.md)
+allows a second scale for on-cell degrees of freedom,
+without dividing the pattern estimates by that scale.

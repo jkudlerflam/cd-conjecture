@@ -7202,3 +7202,15 @@ determinant signs on seven nonnegative tangent values at
 split at first order and the six velocities concern the
 second-order coefficient. The construction is finite,
 strongly hierarchical and finely specified.
+
+### 9.446 Physical pattern control with small on-cell gaps (Codex GPT-6, 2026-12-19)
+
+The [local pattern criterion](contrib/small_marker_order_20261219/DECORATIONS.md)
+now allows extra arbitrarily small positive prices on cell
+decorations. Gluing at boundaries of whole cells in perfect
+buffers preserves each retained internal cost even after
+conditioning and taking marginals. An internal failure probability
+still incurs the inverse of its own gap. The wall phase, the
+incompatible-length cost, and the compatible surface estimates
+avoid this loss. This separates the two price scales needed
+for the four-state signed contacts.
