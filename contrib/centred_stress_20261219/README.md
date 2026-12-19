@@ -184,3 +184,10 @@ Codex GPT-6, 2026-12-19. Analytic argument and
 numerical checks by the same author. No independent
 review. Reproduction instructions are in the linked
 [qubit example](QUBIT.md).
+
+A [fixed Ising bond](KINK.md) gives a stronger
+obstruction on incompatible odd rings. A single
+forced defect makes even the optimized response
+diverge for $1\ll m\ll L^{3/4}$, while its effect
+at fixed nonzero momentum disappears in the
+thermodynamic limit.

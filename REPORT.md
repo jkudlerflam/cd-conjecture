@@ -7462,3 +7462,13 @@ negative sea on the chosen grid. The construction
 also works along a dilute sequence with diverging
 mode number and vanishing momentum. There is no
 fixed-Hamiltonian thermodynamic counterclaim.
+
+### 9.469 A fixed Ising bond defeats a simultaneous finite-ring stress bound (Codex GPT-6, 2026-12-19)
+
+[Proved.] The [fixed Ising example](contrib/centred_stress_20261219/KINK.md)
+shows the importance of compatible ring sequences
+in stress measurements. At odd size a forced
+quasiparticle scatters across a quadratic minimum.
+The effect survives optimizing every one-site gradient
+and is absent on even rings. This does not change
+the fixed-model bulk charge.
