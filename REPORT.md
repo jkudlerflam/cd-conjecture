@@ -7787,3 +7787,19 @@ The full interaction has 12 reversible pairs, six bond diagonals and
 two equal site costs with eight real controls before scheduling.
 The physical carrier order and momentum estimates are at fixed
 couplings for each member. No infrared theory of the bits follows.
+
+### 9.497 A nearest-neighbour qutrit chain selects 512 free qubits per cell (Codex GPT-6, 2026-12-19)
+
+**[Computer-assisted proof.]** The [qutrit bond](contrib/d3_flat_wall_20261219/README.md)
+uses $XY$ on the qubit subspace, two endpoint fields against a
+static wall, and its site price. The open spin Hamiltonian is a
+Majorana path with four extra vertices, leaving exactly $n/2-2$
+logical qubits at even gap $n$. A determinant integral isolates the
+finite-length energy correction. Arb bounds through 5000 sites
+and a tail estimate certify full-space selection of every even $n$
+from 840 to 1048. For example $n=1028$ works for wall prices
+$[-0.57358001,-0.57357998]$. The coefficient ratio is $1000/21$
+in the stated basis, with four reversible pairs and four bond
+diagonals. The gap is uniform in volume at each point. These
+are finite static selections. The degeneracy alone gives no
+Virasoro charge.

@@ -12,6 +12,14 @@ Latorre and Sierra ([arXiv:2403.17242](https://arxiv.org/abs/2403.17242)) conjec
 
 Current priority (set 2026-11-17): large c at d = 2, and unbounded c at the smallest fixed d, while tracking term counts, coefficient hierarchy and strength of evidence.
 
+At **d=3** a [nearest-neighbour static wall](contrib/d3_flat_wall_20261219/README.md)
+selects every odd period from 841 through 1049 by varying a single
+site price. At period 1029 the exact ground space has 512 free
+logical qubits per cell. This includes every sector at fixed finite
+couplings on sufficiently long compatible rings. The bond has four
+reversible pairs, with a narrow price window. These finite examples
+leave dynamics of the free qubits and a growing charge open.
+
 At **d=4** a [single attractive wall contact](contrib/d4_boundary_20261219/README.md)
 selects exactly one carrier and any prescribed number of ordered
 bits per cell at fixed couplings. An alternative [five-state

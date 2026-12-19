@@ -1,0 +1,11 @@
+1 S -0.387953329115
+2 S 0.059301039613
+3 multiplicity 1 error 8.88e-16
+4 multiplicity 1 error 2.11e-15
+5 multiplicity 2 error 4.44e-15
+6 multiplicity 2 error 7.99e-15
+7 multiplicity 4 error 1.51e-14
+8 multiplicity 4 error 2.93e-14
+9 multiplicity 8 error 3.02e-14
+1028 active gap 0.002714652 bits 512
+mu -0.57358000 density -0.63661977395449 margin 1.58690716e-09
