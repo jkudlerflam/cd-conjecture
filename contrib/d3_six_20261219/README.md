@@ -1,0 +1,106 @@
+# Six candidate Majorana crossings at three physical states
+
+**[Proved reduction, numerical crossing test.]** A weak uniform
+field and a second spin coupling give an extra direction of
+intercell propagation in the [mobile wall](../d3_flat_wall_20261219/MOVING.md).
+At the tuned point below the resulting fourth-order spin chain
+numerically has **six simple linear modes** counting multiplicity,
+three with each sign of velocity. The corresponding leading free
+charges are $c_L=c_R=3/2$. The endpoints require exact tuning.
+There is no claim about the infrared theory at fixed nonzero
+hopping.
+
+## Physical bond
+
+Use the three letters $0,1,W$, ordinary Pauli matrices extended
+by zero on W, and $P=|W\rangle\langle W|$. Take the same
+Hermitian nearest-neighbour bond on every edge, with site
+terms split equally,
+$$
+\begin{aligned}
+ H_0 &= \mu N_W+\sum_j [XY+\tfrac34 P Z-\tfrac7{25} Z P]_j ,\\
+ V &= \sum_{j,s=0,1} (|sW\rangle\langle Ws|+\mathrm{h.c.})_j ,
+   & W_1 &=p\sum_j Z_j+q\sum_j(XX)_j ,\\
+ H &= H_0+t(V+W_1)+(-p^2 t^2+g_3t^3+g_4t^4)Y_* ,
+   & Y_* &=\sum_j (YX)_j .
+\end{aligned}                                                    \tag{1}
+$$
+In the sum for $V$, $j$ runs over the ring and $s$ over the
+two spins. Use $-0.481\le\mu\le-0.477$, $p=1/64$ and take
+$t\downarrow0$ at fixed sufficiently large $L=5J$.
+The exact definitions of $q,g_3,g_4$ use
+[the finite matrices below](REDUCTION.md). Approximate values
+for orientation only are $0.31991703,-3.07918912,17044.294$.
+
+In matrix units before sharing site costs there are four
+reversible pairs, four diagonal bond positions and the two
+site fields $P,Z$. The $XX,XY,YX$ components share two
+double-flip pairs. In this Pauli and wall basis at a single
+$t$, the independent inputs allowing both contacts and all
+other coefficients to vary are the two contacts, two fields,
+one hop, $XX$ and $YX$, fixing $XY$ to one. With the schedule
+fixed only $\mu,t$ vary. At small $t$ the ratio of bulk double
+flip to wall hop is $(1+O(t^2))/t$, surviving constants and
+gradients since both change both letters. There is a more
+delicate hierarchy in the separate Pauli coefficients, with
+$YX$ of order $t^2/4096$ as $t\to0$ and additional exact
+cancellations through order four.
+
+The [static comparison](../d3_flat_wall_20261219/AXIAL.md)
+with the [new inputs](static.py) checks every wall spacing
+through 500, the remaining tail and the wall-free competitor.
+The [two margins](static.txt) exceed $0.00017$. Thus the
+bottom $5\cdot2^J$ levels in the fixed-ring limit come from
+all translates of repeated W and four spins with one qubit
+per cell. No symmetry sector is imposed.
+
+## Fourth-order chain and tuning
+
+In the [ordered Majorana convention](../d3_flat_wall_20261219/AXIAL.md#factorization)
+use $L_j=x_2,R_j=x_3$ in gap $j$, with the strings extended
+through earlier gaps. The leading spin chain in units of $t^4$
+after scalar subtraction has the form
+$$
+ i\sum_j\left(A L_jR_j+B R_jL_{j+1}+C R_jL_{j+2}
+       +D R_jR_{j+1}+F L_jL_{j+1}+H' L_jR_{j+1}\right).           \tag{2}
+$$
+The ring cut translates the local spin terms, with the usual
+parity twist in fermion coordinates. The new coefficient
+$H'$ connects the two more distant inactive positions in
+a neighbouring pair. The earlier four-crossing bound used
+$H'=0$.
+
+First use $g_3$ to cancel the order-three on-cell coefficient.
+Compute $B-H'=u+v q^2$ in (2) using its values at $q=0,1$.
+Use $q=\sqrt{-u/v}$ and then choose $g_4$ to make $A=C$,
+by adding $C-A|_{g_4=0}$ to the coefficient of $Y_*$.
+These are definitions by real operations on finite matrices.
+Rounding the inputs can spoil lower-order cancellations.
+
+The excitation symbol is twice the Hermitian matrix with
+diagonal entries $-2F\sin k,-2D\sin k$ and upper right
+$i(A-B e^{-ik}-C e^{-2ik}+H'e^{ik})$.
+With $A=C,B=H'$ the upper right becomes
+$-2\sin k(H'+C e^{-ik})$. The determinant before doubling is
+$$
+        4\sin^2 k\,[DF-C^2-(H')^2-2CH'\cos k].                   \tag{3}
+$$
+[The calculation](series.txt) gives approximately
+$C=-40.28,H'=3.495,D=-59.64,F=-28.18$.
+The bracket is positive at zero and negative at $\pi$.
+Thus both slopes at zero are positive, while at $\pi$
+there is one of each sign. The two interior simple zeros
+have negative slopes, by differentiating the determinant
+and dividing by the trace. This gives three real modes
+in each chirality, including the two-dimensional kernels
+at zero and $\pi$. The result concerns the common **energy
+scale**, with different velocities.
+
+## Checks
+
+Codex GPT-6, 2026-12-19. No independent review.
+Run `python3 static.py` and `python3 series.py` in this folder
+with [the listed dependencies](requirements.txt), a few seconds.
+The [spin calculation](series.py) works in all spin columns
+and tests the remainder after removing the six allowed terms.
+[Reduction and cancellation proof](REDUCTION.md).

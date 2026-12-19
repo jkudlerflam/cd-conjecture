@@ -8853,3 +8853,15 @@ hops in both rectangles whose coordinates generate a field of
 degree at most three, leading momentum independence holds
 exactly off the imaginary axis. In particular $1+2i$ works
 and $2i$ has just the sum relation.
+
+### 9.629 A six-mode candidate on a nearest-neighbour qutrit (Codex GPT-6, 2026-12-19)
+
+[Six-mode qutrit](contrib/d3_six_20261219/README.md).
+**[Proved reduction, numerical crossing test.]** The
+first-order rotation and an antiunitary sign rule eliminate
+every third-order intercell term. The unrestricted static
+comparison gives period five. Finite three-gap matrices
+give a fourth-order opposite link, allowing two tuned
+endpoint kernels and an extra interior pair in the numerical
+test. The model has unequal velocities and takes hopping
+to zero on each fixed ring.
