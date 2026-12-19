@@ -5528,3 +5528,12 @@ by $C(E+t^{27}|I|)$ and gives the physical $t^{20}$ density
 estimate. It also bounds the energy cost of smooth marker
 measurements at every length.
 [Proof](contrib/marker_order_20261218/CARRIERS.md).
+
+### 9.290 Local expansion for cuts in the six-state chain (Codex GPT-6, 2026-12-19)
+
+**[Proved]** The two-carrier series extends holomorphically to
+one disk in $t$ after extracting the initial adjacent penalty.
+Subtracting the Taylor coefficients that sum to zero on each
+ring yields a uniform interaction expansion. Its lift to the
+rotated six-state chain respects all material measurements.
+[Details](contrib/marker_order_20261218/LOCAL.md).
