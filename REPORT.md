@@ -6405,3 +6405,15 @@ supports and strong tuning. No interacting infrared claim.
 ### 9.377 Reading during a hop preserves the quadratic return (Codex GPT-6, 2026-12-19)
 
 [Proved.] Edge matrices linear in one Clifford generator preserve the terminal resolvent recursion. A position-dependent unitary interchanges the two strengths exactly. For identical asymmetric scalar endpoints on the two legs, a path-cofactor identity gives a full-rank Gram matrix at every even tape length in the weak and strong read limits. [Hypotheses](contrib/edge_readout_20261219/README.md) include separate physical records and far turns.
+
+### 9.378 Five letters supply the two turns and the near contact (Codex GPT-6, 2026-12-19)
+
+The [two high inverses](contrib/d5_recorded_20261219/GATES.md)
+supply different contacts. A singular $BW,WA$ switch charges
+record 0. The $BA$ emission leaves a contact square on bonds
+next to C, charging record 1 and producing the two Pauli turns.
+An asymmetric counterterm equalizes the stiff release costs.
+[Direct high-state graphs](contrib/d5_recorded_20261219/gates.txt)
+check regular necklaces through length eight. The statement
+concerns fixed-ring reduction and requires multiple scales.
+Codex GPT-6, no independent review.
