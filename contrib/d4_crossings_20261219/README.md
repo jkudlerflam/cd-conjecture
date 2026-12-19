@@ -377,3 +377,9 @@ On $14\ell$ and $16\ell$ physical sites respectively
 the ten- and twelve-bit ground examples give logarithmic
 coefficients $5/3$ and $2$ for $1\ll\ell\ll\lambda^{-1/2}$
 with early spectator splitting and $U\ge\lambda^{-3}$.
+
+The [signed tolerance certificates](SIGNED_RADII.md)
+bound the worst-case relative boxes around the ten-
+and twelve-bit inputs at about $4.10\,10^{-35}$ and
+$2.07\,10^{-55}$, respectively. Independent changes
+include both the wall gap and the source amplitude.

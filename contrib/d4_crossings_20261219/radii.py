@@ -28,8 +28,8 @@ def stencil(a):
             for b in product(*(range(i+1) for i in a))]
 
 
-def bounds(n):
-    data,mu,s,points=CASES[n]
+def bounds(n,spec=None):
+    data,mu,s,points=CASES[n] if spec is None else spec
     h=data[:4]
     ref=max(map(abs,h))
     m=data[4]
@@ -90,8 +90,10 @@ def tail(U,r,R,p):
     return U*x**(p+1)/(1-x)
 
 
-def errors(n,p,N,tab):
-    d=len(CASES[n][0])
+def errors(n,p,N,tab,*,points=None,ceiling=100):
+    d=len(next(iter(tab)))
+    if points is None:
+        points=CASES[n][3]
     B,base=tab[(0,)*d]
     L=[max(abs(x).upper() for x in B.entries())]
     H=[[a] for a in base]
@@ -120,11 +122,11 @@ def errors(n,p,N,tab):
             for j,z in enumerate(f):
                 H[j][k]+=abs(z)*N**k/fac
         e.append(norm)
-        L.append(max(z.upper() for z in P)+norm*err(k,arb(1)/1000,100))
+        L.append(max(z.upper() for z in P)+norm*err(k,arb(1)/1000,ceiling))
     weights=[]
     S=(B+B.transpose())/2
     K=(B-B.transpose())/2
-    for pt in CASES[n][3]:
+    for pt in points:
         x=arb(pt)
         M=(acb_mat(S*x)+acb_mat(K)*1j)/(1+x)
         g=(M*M).charpoly()
@@ -133,7 +135,7 @@ def errors(n,p,N,tab):
 
     def margins(R,r):
         # A second Cauchy disk. Bound all minors of the center by Cauchy-Binet.
-        sup=sum(L[k]*R**k for k in range(1,p+1))+tail(100,R,arb(1)/1000,p)
+        sup=sum(L[k]*R**k for k in range(1,p+1))+tail(ceiling,R,arb(1)/1000,p)
         res=[]
         for j,v in enumerate(base):
             M=sum(a*sup**k for k,a in enumerate(weights[j]))

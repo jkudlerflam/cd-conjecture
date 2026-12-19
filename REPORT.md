@@ -7264,3 +7264,14 @@ twelve bits the leading thermal constants per cell are
 about $1.0253\,10^{49}$ and $6.7904\,10^{71}$. The
 full-space comparison also applies to the positive channel.
 No infrared conclusion at fixed couplings follows.
+
+### 9.451 Sharp input tolerances for four-state leading charges five and six (Codex GPT-6, 2026-12-19)
+
+The [two-label tolerance audit](contrib/d4_crossings_20261219/SIGNED_RADII.md)
+includes independent changes to the walk entries, mass,
+nonzero field, wall gap, physical source ratio and price.
+First differences with two analytic remainder bounds suffice.
+At the larger radii a leading determinant sign reversal
+forces one negative squared-tangent root. All others stay
+simple and positive. The bounds are center-specific and
+do not restrict the robustness possible in other families.
