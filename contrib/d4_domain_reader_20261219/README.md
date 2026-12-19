@@ -193,3 +193,8 @@ a tunable leading Ising band of charge $1/2$.
 The [endpoint criterion](ENDPOINTS.md) determines when
 even time-dependent species-zero costs at both ends
 leave a full $2^n$-dimensional tensor factor untouched.
+
+The [terminal rotations](SWEEP.md) generate every
+Majorana pair at equal strengths and nonzero species
+splitting. The common untouched factor then has
+dimension $2^{\lceil n/2\rceil}$.

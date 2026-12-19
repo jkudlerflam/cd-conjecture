@@ -6679,3 +6679,14 @@ the shortest path detect all interior masses and
 unequal hops. This excludes a class of dynamical
 wall couplings even beyond perturbation theory.
 Codex GPT-6, no independent review.
+
+### 9.402 Exact Majorana algebra of the four-state endpoint response (Codex GPT-6, 2026-12-19)
+
+Equal-amplitude hops factor through isometries whose
+overlaps are [ordered adjacent Majorana rotations](contrib/d4_domain_reader_20261219/SWEEP.md).
+Their logarithmic derivative separates all first-to-site
+bilinears. This gives the even algebra on the terminal
+and a matching spectator upper bound. A commuting
+Clifford family gives the lower bound, also for arbitrary
+mass profiles. The algebra result does not implement
+a particular static band. Codex GPT-6, no independent review.

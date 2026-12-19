@@ -1,0 +1,22 @@
+n 2 sweep_error 2.2e-16
+n 3 sweep_error 2.2e-16
+n 4 sweep_error 1.7e-16
+n 5 sweep_error 2.8e-16
+n 6 sweep_error 1.7e-16
+n 2 function_rank 1 spectator 2
+n 3 function_rank 3 spectator 4
+n 4 function_rank 5 spectator 4
+n 5 function_rank 7 spectator 8
+n 6 function_rank 9 spectator 8
+n 7 function_rank 11 spectator 16
+n 8 function_rank 13 spectator 16
+n 9 function_rank 15 spectator 32
+n 10 function_rank 17 spectator 32
+n 11 function_rank 19 spectator 64
+n 12 function_rank 21 spectator 64
+n 13 function_rank 23 spectator 128
+n 14 function_rank 25 spectator 128
+n 15 function_rank 27 spectator 256
+n 16 function_rank 29 spectator 256
+n 17 function_rank 31 spectator 512
+n 18 function_rank 33 spectator 512
