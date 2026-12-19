@@ -8026,3 +8026,7 @@ The [conditional hop](contrib/d4_relay_20261219/README.md) follows by eliminatin
 ### 9.516 Four physical letters implement the two-species edge walk (Codex GPT-6, 2026-12-19)
 
 Eliminating one letter and suppressing adjacent C's gives [the edge walk](contrib/d4_relay_20261219/EDGE.md) on every tiling by single bits and two-site head tiles. One virtual pairing leaks into a high sector and the other unwanted pairing vanishes by scaling. The resulting open legs have the known conditional definite transfer at every even length. No transfer of the five-state marker construction is assumed.
+
+### 9.517 Fixed four-state walls compatible with the full edge walk (Codex GPT-6, 2026-12-19)
+
+One- and two-letter excitations of W give [three positive tests](contrib/d4_relay_20261219/WALL.md) excluding long C runs and one-bit separations. The remaining full-rank contact row cancels from the surviving walk, which is the recorded reader on every one-head tape. Its mass gives a uniform gap in the limiting operator. The spacing and source hypotheses of the arbitrary-length charge count remain unproved for this bond.

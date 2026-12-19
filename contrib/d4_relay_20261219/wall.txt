@@ -1,0 +1,5 @@
+L inputs low with_wall half_power_entries
+5 243 122 10 90
+6 729 328 24 324
+7 2187 884 84 1134
+8 6561 2308 260 3888

@@ -2,6 +2,10 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Fixed four-state walls compatible with the full edge walk
+
+[Proved, unrestricted high limits.] A [single bond](contrib/d4_relay_20261219/WALL.md) selects disjoint $0CC0$ walls with arbitrary free bits in between. A head $Cs$ moves with the two-species edge amplitudes, conserving the dimers. Uniform injection and spacing are open.
+
 ## 2026-12-19 — Four physical letters implement the two-species edge walk
 
 [Proved, finite-ring bulk.] [Two virtual paths](contrib/d4_relay_20261219/EDGE.md) implement eight independent amplitudes for a two-site head passing a bit. They include the recorded reader with an arbitrary-length crossing theorem under its source and endpoint hypotheses. Uniform sourcing and marker selection remain open here.

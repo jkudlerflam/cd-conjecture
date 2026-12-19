@@ -138,3 +138,7 @@ A [second bond](EDGE.md) implements the two-species
 edge walk on every allowed tiling. It gives the
 unbounded leading count under the recorded-source
 and endpoint hypotheses of the edge theorem.
+
+The [guarded bond](WALL.md) also selects fixed
+walls with no restriction on the sector. On the
+intervening tapes the very same edge walk is available.
