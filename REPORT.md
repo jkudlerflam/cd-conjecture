@@ -7427,3 +7427,13 @@ four-point data. Odd-only pair calibration has
 maximum anchored deviations 0.51059% on the odd
 state and 1.19116% on the even state. The neutral
 Gaussian test is separate.
+
+### 9.466 Charge four without a group field at physical dimension four (Codex GPT-6, 2026-12-19)
+
+[Computer-assisted proof.] The [field-free eight-bit member](contrib/d4_crossings_20261219/FIXED_EIGHT.md)
+of the fixed-axis family keeps just one source column.
+Independent frame and Clifford-word calculations
+certify eight simple slopes of each sign. The weak
+phase and the small velocities remain substantial
+costs. The claim concerns the leading free band
+and its simultaneous limits.

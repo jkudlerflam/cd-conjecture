@@ -2,6 +2,15 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Charge four without a group field at physical dimension four
+
+[Computer-assisted proof, finite member.]
+[A 19-pair chain](contrib/d4_crossings_20261219/FIXED_EIGHT.md)
+at period twelve has leading free charge four,
+no group field and $h_{01}=h_{11}$. It requires
+a source phase with slope about $5.35\,10^{-12}$.
+The uniform physical entropy window has coefficient $4/3$.
+
 ## 2026-12-19 — A common pair calibration across both 256-qubit parity sectors
 
 [Numerical.] [Sharing the two span ratios](contrib/qubit_pair_vertex_20261219/SPANS.md#one-calibration-across-both-parity-sectors)

@@ -13,6 +13,10 @@ The [eight-bit certificate](#eight-bits-and-leading-charge-four)
 exceeds $d-1$ in the leading free band. Its field and
 coupling precisions matter. No interacting CFT is proved.
 
+A [field-free eight-bit example](FIXED_EIGHT.md) keeps
+19 reversible pairs and ties two walk amplitudes.
+It uses a weak-scale-dependent source phase.
+
 **[Computer-assisted proof, finite members.]** Use the
 [asymmetric four-state bond](../d4_domain_reader_20261219/ASYMMETRIC.md)
 at the parameters below. For $L=(n+4)J,\ J\ge3$, take its
