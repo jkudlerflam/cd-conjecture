@@ -72,6 +72,9 @@ the original bond has a thermal crossover at $T$ of order $t^{11/2}$.
 The [physical interval entropy](contrib/d3_six_20261219/CUBIC_ENTROPY.md)
 has slopes $1/3,2/3,1/3$ on successive moving length ranges.
 The middle slope gives no fixed-hopping charge identification.
+The [slow spectrum](contrib/d3_six_20261219/CUBIC_TORUS.md)
+converges on aligned sequences to five copies of the compact
+free boson energy list with first positive dimension $1/4$.
 A growing charge remains open.
 
 At **d=4** a [single attractive wall contact](contrib/d4_boundary_20261219/README.md)

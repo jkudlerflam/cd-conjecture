@@ -9201,3 +9201,15 @@ and physical sampling give the logarithms in the
 unrestricted model. For differences on powers
 $\ell=t^{-\alpha}$ with both exponents strictly between
 $1/2$ and $1$, the entropy slope tends to $2/3$.
+
+### 9.661 Compact free-boson energy list on the slow qutrit scale (Codex GPT-6, 2026-12-19)
+
+The [slow trace](contrib/d3_six_20261219/CUBIC_TORUS.md)
+uses even $J$, $Jt/\log(1/t)\to\infty$ and $Jt^{3/2}\to0$.
+The fast sea is analytic in a shrinking strip. Only
+the slow windows contribute to the leading mesh error.
+Opposite self-inverse mass signs give even charge sum
+on both meshes. Along an explicit recurrence sequence
+the ground shift is $-\pi s_* t^5/(6J)+o(t^5/J)$.
+The proof gives energy levels and a rectangular trace
+in the joint limit, with no fixed-hopping CFT assertion.

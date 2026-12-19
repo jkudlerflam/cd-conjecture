@@ -146,3 +146,7 @@ logarithmic slopes $1/3,2/3,1/3$ on widening ranges
 separated by $t^{-1/2}$ and $t^{-1}$. The proof runs
 to $\ell\ll t^{-3/2}$. The intermediate slope alone
 does not give an infrared central charge.
+On the [slow finite-size scale](CUBIC_TORUS.md) the
+bulk-centred spectrum has two oscillator factors and an
+explicit shifted charge lattice. Along aligned sequences
+its first positive scaling dimension is $1/4$.
