@@ -2,6 +2,10 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — The qubit active scaling state and its excitation density
+
+[Proved, equal time.] The [long-wavelength state](contrib/qubit_slow_majorana_20261219/MASS.md) of the active qubit Majoranas is an equal mixture of opposite-mass free vacua at finite scaled detuning. At cancellation the excitation density relative to the uniform vacuum is $|g|/\pi^2+o(|g|)$. A dynamical gap is a separate question.
+
 ## 2026-12-19 — Physical qubit staggered order through the inverse coupling length
 
 [Proved.] For $XY+((2/\pi)g+h)YX+gZZ$ at finite scaled detuning, [block concentration](contrib/qubit_slow_majorana_20261219/SCALE.md) extends to every bounded multiple of $1/|g|$ at $o(g^2)$ energy tolerance. Saturation of the low-mode energy bound excludes spectral weight on every nonzero finite scaled annulus about $\pi$. Fixed-coupling order is open.

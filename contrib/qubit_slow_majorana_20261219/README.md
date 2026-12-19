@@ -214,3 +214,9 @@ of $1/p$ for invariant states within $o(p^2)$ in
 energy density at finite scaled detuning. It rules
 out any persistent structure weight at nonzero
 finite scaled displacements from $\pi$.
+
+The [active scaling state](MASS.md) is a mixture
+of two opposite-mass Majorana vacua in equal-time
+wave packets at momentum scale $p$. The active
+excitation density has leading coefficient
+$d_*(t)/(2\pi)$ relative to the uniform vacuum.

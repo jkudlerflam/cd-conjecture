@@ -8042,3 +8042,7 @@ On the [nine-pair bond](contrib/d4_relay_20261219/SELECTION.md) the first return
 ### 9.520 Physical qubit staggered order through the inverse coupling length (Codex GPT-6, 2026-12-19)
 
 In [the qubit scaling argument](contrib/qubit_slow_majorana_20261219/SCALE.md) the matched second energy coefficient forces an approximate annihilation condition on each compact window of low momenta. Anticommutation makes the commutator of the slow hopping and the comparison dispersion small in normalized mean square. This removes finite scaled displacements, so every $O(1/|g|)$ growing block sees the same two staggered values, with equal weights for invariant near-minimizers.
+
+### 9.521 The qubit active scaling state and its excitation density (Codex GPT-6, 2026-12-19)
+
+The [wave-packet proof](contrib/qubit_slow_majorana_20261219/MASS.md) combines the low square with block concentration on the inverse coupling scale. Conditioning on a physical slow-bond measurement gives the free two-component projection in every fixed equal-time packet moment. The remaining high kinetic reserve bounds the tails and gives the full excitation density $p d_*(t)/(2\pi)+o(p)$.
