@@ -130,3 +130,41 @@ states and measures sampled filter leakage. Use the
 and [even 128](even128.job.json), [even 256](even256.job.json)
 and [odd 256](odd256.job.json) recipes on the named read-only
 checkpoints. Codex GPT-6, 2026-12-19. No independent review.
+
+## Global search over the relative normalization
+
+[Calibration](calibrate.py) forms the quartics $P_r(t),Q_r(t)$
+on the left and right of (1) for every row $r$. On the domain
+where all products are positive, minimize
+$$
+           \lambda=\max_r\max\{P_r/Q_r,Q_r/P_r\}.
+$$
+Its logarithm is the maximum absolute log discrepancy. The input
+numbers are the exact binary64 observations, with the symmetry-odd
+terms set to zero. Inference from approximate states remains numerical.
+
+For $z=t/(1+t)$, multiplying a quartic $\sum_k c_k t^k$
+by $(1-z)^4$ gives Bernstein coefficients $c_k/{4\choose k}$.
+Clear a common positive denominator for both rows in a pair.
+At each bisection de Casteljau averages with weights $1/2,1/2$,
+scaling all outputs by 16 to keep integers. The nonnegative
+Bernstein basis sums to one, so nonpositive coefficients of $P_r$
+or $Q_r$ exclude a positive solution on that whole interval.
+For a target $s$, nonpositive coefficients of $sP_r-Q_r$ or
+$sQ_r-P_r$ exclude a strictly better fit than $s$.
+Take $s$ equal to the best feasible midpoint value minus $10^{-9}$.
+It can only decrease during the search, so exclusions remain valid.
+Subdivision until all intervals are excluded, or an upper bound
+within $10^{-9}$ of one, proves a bracket of width $10^{-9}$
+for the infimum. Abort explicitly at the node or depth limit.
+The returned midpoint supplies a feasible calibration, without
+a uniqueness or precision guarantee on $t$ itself.
+
+[Current residuals](response.py) and [synthetic check](test_phase.py).
+Run `python3 test_phase.py` here in under a second with NumPy.
+[Output](test_phase.txt). Test an analytic minimax example
+and direct Gaussian characteristic functions for a pinned
+phase and a common random sign times 0.61 radians. After a
+20% change in just the four-$B$ moment, reoptimizing the
+calibration still requires $\lambda>1.047$ and $1.134$
+respectively on these synthetic examples.
