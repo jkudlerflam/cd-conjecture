@@ -9,9 +9,10 @@ almost all controls in the stated window. A single
 schedule suffices at each prescribed finite resonance
 order. This reduces the reversible-pair count to 38 for
 the original upper penalties or 37 for the alternating
-ones. It retains a severe hierarchy. With the original
-upper penalties, [physical marker order and the moving
-entropy window](MATCHED_VARIANT.md) survive the changes.
+ones. It retains a severe hierarchy. [Physical marker order and the moving entropy window](MATCHED_VARIANT.md)
+survive the changes with the original upper penalties and
+[also with the alternating switches](ALTERNATING_LIMITS.md)
+by a separate uniform high rotation.
 The [parity-changing norm estimate](../majorana_odd_weight_20261219/README.md)
 makes even spatial sums of bounded odd local terms
 $o(1/J)$ within the leading $O(1/J)$ spin window

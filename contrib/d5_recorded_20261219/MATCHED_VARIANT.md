@@ -24,9 +24,8 @@ adjusted $D_*$. The following statements hold.
   small fixed $t$. The stated independence properties
   apply only under the parameter qualifications there.
 
-The proof below concerns the 38-pair bond. It does not
-transfer these claims to the 37-pair alternating upper
-penalties. Marker order and a simultaneous limit of
+The proof below concerns the 38-pair bond. For the 37-pair alternating upper penalties see
+[the separate proof](ALTERNATING_LIMITS.md). Marker order and a simultaneous limit of
 the low spectra still leave the interacting charge at
 fixed coupling open.
 

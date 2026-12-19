@@ -45,7 +45,7 @@ $$
 This controls the period and replication of low levels.
 It leaves the fixed-coupling interacting central charge open.
 The [alternative bond](ALTERNATING.md) has different upper
-penalties and is outside this theorem.
+penalties and has its [own order proof](ALTERNATING_LIMITS.md).
 
 ## The remaining active inverse
 

@@ -8928,3 +8928,15 @@ precision.
 ### 9.635 Uniform control of the alternating five-state penalties (Codex GPT-6, 2026-12-19)
 
 [Proved] On [bond (8)](contrib/d5_recorded_20261219/ALTERNATING.md) use one joint high inverse on short outputs and the local AB inverse on all longer outputs. Two adjacent AA emissions sum to three penalized switch vectors with signs $+,-,+$. Completing these squares removes the extensive long-run obstruction, including on an all-W circle. The [local estimate](contrib/d5_recorded_20261219/ALTERNATING_LOCAL.md) leaves $R$ at $z=1$, $J_\infty$ and a bounded-range modification of the bare run price. Its finite ratios are chosen successively. The fixed-size power estimate alone would not justify this step.
+
+### 9.636 Marker order and spin matching on the 37-pair five-state bond (Codex GPT-6, 2026-12-19)
+
+[Proved] A [separate transfer](contrib/d5_recorded_20261219/ALTERNATING_LIMITS.md)
+uses the alternating upper penalties with either lower bond.
+The two lower generators can exclude every run of four W's
+and retain all clean columns. Longer runs cover the remaining
+high payments locally. This proves the physical order,
+thermodynamic matching, spectral subspace and general small
+bond perturbation estimates with zero record discrepancy.
+The 37-pair version uses the hypotheses of (33)–(34).
+The hierarchy and the fixed-coupling interacting CFT question remain.
