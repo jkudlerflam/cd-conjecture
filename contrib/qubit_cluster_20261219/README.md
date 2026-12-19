@@ -182,3 +182,6 @@ $E_3/3<E_2/2$ for $3.45\le u<u_c$.
 The [weak hopping proof](WEAK.md) completes the equivalence
 $E_3<E_1+E_2\iff E_2<2E_1\iff 0<u<u_c$ for positive hopping.
 The trimer binding is greater than $u^8/10000$ for $0<u\le0.3$.
+[Three-particle exclusion](EXCLUSION.md) gives a critical
+energy cost per particle at least of order $\rho^2/\log(e/\rho)$
+and an upper bound on the binding per particle uniform in $N$.

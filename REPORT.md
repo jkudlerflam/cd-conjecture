@@ -9300,3 +9300,13 @@ A rational series certificate with a Cauchy remainder proves a
 binding of at least $u^8/10000$ through $u=0.3$. Thus for positive
 hopping trimer binding is equivalent to dimer binding. The
 coefficient describes the trial state only.
+
+### 9.670 A uniform bound for clusters of arbitrary size near qubit unbinding (Codex GPT-6, 2026-12-19)
+
+A [local three-particle estimate](contrib/qubit_cluster_20261219/EXCLUSION.md)
+removes at most four resonant pair factors at a time. A point
+trace on a two-dimensional Neumann square controls the probability
+of close triples by the critical lattice form. Dyadic summation
+then bounds the binding per particle by $C\delta^2\log(1/\delta)$
+independently of particle count in the symmetric effective gas.
+The argument also quantifies strict exclusion at positive density.

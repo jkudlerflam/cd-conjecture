@@ -1,0 +1,6 @@
+two matrix comparisons passed at lengths 1 to 160 with tolerance 1e-11
+4 corner Green function divided by log q 0.515248
+16 corner Green function divided by log q 0.571297
+64 corner Green function divided by log q 0.592877
+256 corner Green function divided by log q 0.603803
+1024 corner Green function divided by log q 0.610366
