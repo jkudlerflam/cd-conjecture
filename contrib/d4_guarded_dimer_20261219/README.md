@@ -126,3 +126,7 @@ per orbit.
 A [further bond term](TURNS.md) gives independent X and
 Y turn strengths on the same paths with a common scalar
 endpoint shift.
+
+There is also a [restriction on long markers](RUNS.md)
+made solely through charged carrier bonds, with the
+open-run kernel computed for a one-pair example.

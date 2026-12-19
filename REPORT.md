@@ -6599,3 +6599,14 @@ diagonals exactly. The two turn strengths are free and
 the common endpoint price is their Euclidean norm.
 Selection and the simultaneous-turn return remain separate.
 Codex GPT-6, no independent review.
+
+### 9.395 A subinterval test for proposed carrier markers (Codex GPT-6, 2026-12-19)
+
+The [long-marker test](contrib/d4_guarded_dimer_20261219/RUNS.md)
+uses the variational characterization of the first Schur
+return. Allowing independent high corrections on separate
+edge sets lowers the minimum. This excludes isolating a
+four-letter marker with charged three-letter cuts in a
+carrier-only layer with free singles and nonnegative dimer
+prices. Exact rational checks cover the example through
+13 sites. Codex GPT-6, no independent review.
