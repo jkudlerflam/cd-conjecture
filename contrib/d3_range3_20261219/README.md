@@ -21,6 +21,11 @@ Compare the [five-state nearest-neighbour selector](../d5_guard_20261219/README.
 and the [four-state three-site chain](../d4_range3_20261219/README.md)
 with a leading free band.
 
+**[Proved, fixed-coupling marker order]** The [uniform argument](ORDER.md)
+gives a physical Bragg peak with the same period and a positive
+incompatible-length cost, with polynomial control scales in $n$
+on the near-threshold schedule.
+
 ## Physical Hamiltonian
 
 The alphabet is $0,1,C$. Use cyclic counts and set

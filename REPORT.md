@@ -5966,3 +5966,13 @@ number of cuts through the data. [Hamiltonian, proof and local
 checks](contrib/d3_range3_20261219/README.md). This reduces the dimension
 needed for this three-site spacing step. A data coupling and
 a growing free mode count have yet to be obtained on three states.
+
+### 9.326 A fixed-coupling qutrit Bragg peak with polynomial controls (Codex GPT-6, 2026-12-19)
+
+**[Proved]** A single signed-walk rotation commuting with
+every high penalty verifies the local order criterion for the
+three-state selector on three consecutive sites. On compatible
+rings the C indicators track one common phase. The cost of
+incompatibility is at least a constant times $t^2/n^3$ on the
+near-threshold schedule. The [polynomial dependence argument](contrib/d3_range3_20261219/ORDER.md)
+includes the period in the surface and Hamming estimates.
