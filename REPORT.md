@@ -9761,3 +9761,7 @@ The [half-line certificates](contrib/qubit_p153_vertex_20261219/THRESHOLD.md) us
 ### 9.724 A fourfold speed separation survives 5% joint corrections (Codex GPT-6, 2026-12-19)
 
 An [adaptive interval cover](contrib/qubit_p153_vertex_20261219/SPREAD.md) excludes every possible absolute speed scale by positive matrix tests at two band endpoints and a single upper half-line. Matching primal witnesses bracket the best ratios and the common-speed error. At 10% raw correction the separate 256-site states still require speed ratios above 3.17 and 3.10. All bounds assume the reciprocal folded model.
+
+### 9.725 Holding out each entire qubit strip channel (Codex GPT-6, 2026-12-19)
+
+The [support formulas](contrib/qubit_p153_vertex_20261219/HOLDOUT.md) recover a missing diagonal moment from flux and the other moment for any full-column pair model. The inverse needed to predict covariance is particularly sensitive. On both 256-site states, after determining the discrete orientations from one flux matrix, the remaining flux placements are predicted within 5.7% raw error from covariance and energy.

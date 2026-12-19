@@ -1,0 +1,24 @@
+even128
+raw predict flux training 0.0364619 speeds 0.05690621 0.3339307 prediction 0.113806 0.1241933 1.93286 1.938239
+one matrix calibration 0.1142999
+raw predict energy training 0.0504731 speeds 0.03757286 0.3400988 prediction 0.09207485
+unit predict flux training 0.0376566 speeds 0.05686971 0.3338486 prediction 0.133355 0.1748746 1.923597 1.935815
+one matrix calibration 0.1336983
+unit predict energy training 0.0543704 speeds 0.03757282 0.3400988 prediction 0.06652258
+raw predict C training 0.0504545 speeds 0.03155085 0.3362143 prediction 0.6112919
+even256
+raw predict flux training 0.0134035 speeds 0.05603768 0.312907 prediction 0.05428961 0.06800468 1.956362 1.962256
+one matrix calibration 0.05450956
+raw predict energy training 0.0216342 speeds 0.06323133 0.3120256 prediction 0.0624672
+unit predict flux training 0.0251027 speeds 0.05567818 0.3140303 prediction 0.06440071 0.1148868 1.954067 1.973614
+one matrix calibration 0.0645604
+unit predict energy training 0.0331165 speeds 0.06323133 0.3120256 prediction 0.02535761
+raw predict C training 0.0226106 speeds 0.07393225 0.3161407 prediction 0.2556125
+odd256
+raw predict flux training 0.0136546 speeds 0.05821016 0.3121361 prediction 0.05658176 0.07272025 1.95463 1.961193
+one matrix calibration 0.05682404
+raw predict energy training 0.0213094 speeds 0.06748617 0.3107136 prediction 0.07377481
+unit predict flux training 0.0258101 speeds 0.05791599 0.313135 prediction 0.06975867 0.126084 1.951411 1.972896
+one matrix calibration 0.06995442
+unit predict energy training 0.0333259 speeds 0.06748617 0.3107136 prediction 0.02748398
+raw predict C training 0.0222326 speeds 0.07961949 0.3145407 prediction 0.2770303

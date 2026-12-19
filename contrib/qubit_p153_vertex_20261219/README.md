@@ -103,3 +103,7 @@ The [joint ratio bounds](SPREAD.md) locate the smallest
 admissible speed ratio to within .02. At 5% raw error
 the two 256-site states require ratios above 4.34
 and 4.22 respectively.
+The [channel holdouts](HOLDOUT.md) test what the
+other two observables predict. Both energy and flux
+are better predicted than covariance. The latter
+uses a noise-sensitive inverse on the slow support.
