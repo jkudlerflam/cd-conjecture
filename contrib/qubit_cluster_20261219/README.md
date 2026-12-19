@@ -169,3 +169,7 @@ The [matching trial and binding proof](CLUSTERS.md)
 give the exact leading energy and a bound state
 below every breakup threshold at each fixed $N$ for
 $u\uparrow u_c$. The typical gap scale is $1/(u_c-u)$.
+The [moving cluster band](BAND.md) is
+[simple with a unique minimum](SHAPE.md) at total
+momentum $N\pi$ modulo $2\pi$ in this gauge.
+The scaled gaps converge to independent exponentials.

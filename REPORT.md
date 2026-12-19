@@ -9257,3 +9257,14 @@ boxes proves strict binding below all partitions and
 bounds the typical distances above and below on the
 scale $(u_c-u)^{-1}$. The threshold neighbourhood
 may depend on $N$.
+
+### 9.666 Cluster momentum, mass and limiting gap distribution (Codex GPT-6, 2026-12-19)
+
+The [momentum estimate](contrib/qubit_cluster_20261219/BAND.md)
+controls the translation component of the discrete gradients
+as well as particle contacts. [Saturation](contrib/qubit_cluster_20261219/SHAPE.md)
+gives compactness of the relative eigenfunctions and fixes
+their limiting shape. This separates the lowest level by
+order $(u_c-u)^2$ on bounded rescaled momentum windows.
+Uniform analytic perturbation then gives positive limiting
+curvature and the exact symmetry-pinned minimum.
