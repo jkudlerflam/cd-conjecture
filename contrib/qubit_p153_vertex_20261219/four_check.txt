@@ -1,0 +1,63 @@
+even128
+128 directional derivatives pass, largest interpolation check 2.839e-14
+witness count 16 largest score difference 5.55e-17
+symmetry projection all raw 2.77e-06 0.04732679
+symmetry projection all unit 5.93e-07 0.05032588
+symmetry projection inner raw 7.02e-06 0.03193046
+symmetry projection inner unit 2.13e-06 0.03454773
+symmetry projection central raw 2.58e-06 0.04472150
+symmetry projection central unit 3.79e-07 0.04679560
+holdout inner raw balanced 0.08045135
+holdout inner raw free 0.08045135
+holdout inner unit balanced 0.09204798
+holdout inner unit free 0.09204798
+holdout central raw balanced 0.0546266
+holdout central raw free 0.05512061
+holdout central unit balanced 0.05812557
+holdout central unit free 0.05812557
+predict even256 raw 0.1829093
+predict even256 unit 0.2161044
+predict odd256 raw 0.1771236
+predict odd256 unit 0.1941998
+even256
+256 directional derivatives pass, largest interpolation check 1.827e-14
+witness count 16 largest score difference 2.43e-17
+symmetry projection all raw 5.72e-06 0.02068681
+symmetry projection all unit 4.63e-06 0.02922362
+symmetry projection inner raw 7.71e-06 0.01709646
+symmetry projection inner unit 6.62e-06 0.02171350
+symmetry projection central raw 3.55e-06 0.02010756
+symmetry projection central unit 3.93e-06 0.02830369
+holdout inner raw balanced 0.02713734
+holdout inner raw free 0.02713734
+holdout inner unit balanced 0.04609278
+holdout inner unit free 0.04609278
+holdout central raw balanced 0.02392488
+holdout central raw free 0.02392488
+holdout central unit balanced 0.0287086
+holdout central unit free 0.0287086
+predict even128 raw 0.1934351
+predict even128 unit 0.2033468
+predict odd256 raw 0.03159827
+predict odd256 unit 0.04585868
+odd256
+256 directional derivatives pass, largest interpolation check 1.838e-14
+witness count 16 largest score difference 3.47e-17
+symmetry projection all raw 1.06e-05 0.02061743
+symmetry projection all unit 2.2e-06 0.02955345
+symmetry projection inner raw 1.11e-05 0.01679108
+symmetry projection inner unit 3.74e-06 0.02176464
+symmetry projection central raw 1.04e-05 0.02061530
+symmetry projection central unit 2.01e-06 0.02903193
+holdout inner raw balanced 0.02763574
+holdout inner raw free 0.02763574
+holdout inner unit balanced 0.04695621
+holdout inner unit free 0.04695621
+holdout central raw balanced 0.02333849
+holdout central raw free 0.02333849
+holdout central unit balanced 0.0282623
+holdout central unit free 0.0282623
+predict even128 raw 0.1896058
+predict even128 unit 0.1910993
+predict even256 raw 0.03205551
+predict even256 unit 0.04696901

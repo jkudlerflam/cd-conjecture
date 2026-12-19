@@ -9741,3 +9741,7 @@ $1.53$. These are results near maximal density.
 ### 9.719 A global one-pair correction bound on the four-term qubit (Codex GPT-6, 2026-12-19)
 
 **[Proved for rounded inputs.]** A [quadratic certificate on traceless symmetric matrices](contrib/qubit_p153_vertex_20261219/SUPPORT.md) bounds the global best common rank-two support over all orthogonal projectors. Intervals of width $2\cdot10^{-8}$ cover both 256-site sectors and 128 even, all three geometry subsets and both normalizations. They measure finite-data corrections under fixed linear overlaps.
+
+### 9.720 A single two-speed fit across qubit covariances, energy and flux (Codex GPT-6, 2026-12-19)
+
+The [directly evaluated witnesses](contrib/qubit_p153_vertex_20261219/FOUR.md) attain raw errors of 4.73%, 2.07% and 2.06% on the even 128, even 256 and odd 256 strips. At 256 the two speeds lie near .054 and .317. Both pairs recover the staggered symmetry sign without imposing it. Projecting onto this symmetry retains the scores with only ten parameters. This is finite-size evidence conditional on the separately reflected current model.

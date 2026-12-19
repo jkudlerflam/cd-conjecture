@@ -85,3 +85,7 @@ A [sharp common-subspace bound](SUPPORT.md) allows
 a general two-by-two matrix at every geometry. On
 the separate four-term qubit it requires at least
 27.7% correction on the full 256-site raw arrays.
+The [two-pair fits](FOUR.md) attain 2.07% raw joint
+error in both 256-site parities of the four-term qubit.
+Transferring the parameters between parities costs
+about 3.2%, with larger deviations across lengths.

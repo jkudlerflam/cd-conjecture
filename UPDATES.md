@@ -2,6 +2,10 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — A single two-speed fit across qubit covariances, energy and flux
+
+**[Numerical.]** On the four-term qubit [two reciprocal pairs](contrib/qubit_p153_vertex_20261219/FOUR.md) fit all three observables within 2.07% raw error on both 256-site states. Exchanging the fitted parameters between parities gives about 3.2% error. Transfer between lengths costs 18–19%.
+
 ## 2026-12-19 — A global one-pair correction bound on the four-term qubit
 
 **[Proved matrix bounds, numerical physics.]** At 256 sites a [single two-dimensional probe support](contrib/qubit_p153_vertex_20261219/SUPPORT.md) for the four-term strip covariances, energy and flux requires relative corrections of 27.71% even and 28.01% odd in the raw joint metric. This allows arbitrary propagation kernels on that support.
