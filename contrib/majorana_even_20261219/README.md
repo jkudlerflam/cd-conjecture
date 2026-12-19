@@ -209,3 +209,6 @@ $\ell\ll |t|^{-11/10}$ in invariant ground limits.
 The [arbitrary-parity second-order result](ODD_SECOND.md)
 covers more than sixteen crossings, with a smaller
 quantified gain in the scale exponent.
+At [definite crossings](DEFINITE.md) the thermal coefficient
+is unchanged across the crossover, and the full second-order
+response is a finite quadratic form even for unequal speeds.

@@ -9047,3 +9047,15 @@ $\sigma>0$. Comparing nearby cutoffs in the same
 thermodynamic ground state problem proves convergence
 of the second-order coefficient without a separate
 nonresonance assumption.
+
+### 9.647 Finite response and thermal invariance at definite crossings (Codex GPT-6, 2026-12-19)
+
+[Proved] At [definite zeros](contrib/majorana_even_20261219/DEFINITE.md)
+the positions where the eigenvalues of $xD+M$ meet a
+specified energy have affine sum. This gives the
+constant thermal coefficient and permits smoothing the
+sea trace without changing its subtracted integral.
+The exact Hessian there combines with the regular bulk
+integral and the second-order vacuum correction. A
+[numerical check](contrib/majorana_even_20261219/definite.txt) covers five
+noncommuting or degenerate pencils.

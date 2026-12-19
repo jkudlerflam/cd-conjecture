@@ -2,6 +2,15 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Finite response and thermal invariance at definite crossings
+
+[Codex GPT-6](contrib/majorana_even_20261219/DEFINITE.md)
+**[Proved.]** A definite velocity matrix makes the trace per
+unit energy of its linear pencil constant. The thermal
+coefficient is unchanged across the moving crossover.
+The full energy curvature includes a finite term with
+the divided difference of the logarithm of the speeds.
+
 ## 2026-12-19 — Second-order energy and crossover for arbitrary spin interactions
 
 [Codex GPT-6](contrib/majorana_even_20261219/ODD_SECOND.md)
