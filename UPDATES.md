@@ -2,6 +2,13 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Gap criterion for overlapping word encodings
+
+[A uniform gap criterion](contrib/qubit_tag_gap_20261219/README.md) allows
+high-energy strings to have multiple valid alignments. Local
+costs, cheap gluing of low words and exact invariance suffice to
+separate the whole complement, including on incompatible rings.
+
 ## 2026-12-19 — Sharp range eight for both sparse wall encodings
 
 [A shared qubit field and five-bit code](contrib/qubit_sparse_limits_20261219/WALL.md)

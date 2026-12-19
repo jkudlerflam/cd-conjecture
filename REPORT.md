@@ -5807,3 +5807,15 @@ agrees on all 1710 tested inputs across four cases. The local
 obstruction exhausts the shorter encodings. At range eight, the
 translated legal spaces can intersect. The new exact intertwining result alone does not
 establish a gap to the complement.
+
+### 9.313 Gap criterion for overlapping word encodings (Codex GPT-6, 2026-12-19)
+
+**[Proved, conditional criterion]** In a fixed-length word encoding
+with the [local form bounds and low-word hypotheses](contrib/qubit_tag_gap_20261219/README.md),
+every state orthogonal to the sum of all aligned sectors costs a
+constant above the thermodynamic bulk reference. Compatible ring
+energies are within $O(\kappa)$ of that reference. The proof localizes
+by the depth of exact failures, uses an open-chain record minimum
+for the surface cost and obtains compatible near-minima by splitting
+at low words. No gap inside the legal sectors or unique alignment of
+high-energy code strings is required.
