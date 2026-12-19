@@ -417,3 +417,7 @@ under the indicated scale and path hypotheses.
 At zero species mass the two ends [miss the same
 Majorana](MASS.md), for every group field. The exterior
 term has an explicit determinant test in that case.
+
+The [Bézout formula](BEZOUT.md) uses just the lowest
+spectral root for the transfer and handles repeated
+excited levels with two positive systems per channel.

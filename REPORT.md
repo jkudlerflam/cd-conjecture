@@ -8408,3 +8408,14 @@ direction at both ends, even with arbitrary scalar potentials.
 An exterior correction can restore full rank at zero mass only
 if both hop Gram matrices have nonzero off-diagonal and unequal
 diagonal entries. The determinant formula gives the exact test.
+
+### 9.593 Four-state transfers from the ground energy (Codex GPT-6, 2026-12-19)
+
+**[Proved.]** Each [four-state heat channel](contrib/d4_crossings_20261219/BEZOUT.md)
+reduces to positive Bézout systems of orders $n+1,n$.
+In the full exponential space the signed weight loses
+one positive direction at a time as its amplitude grows,
+with strict interlacing under adding an excited gap.
+Restriction to two different terminal spaces still requires
+a separate crossing test. Three repeated-root cases also
+pass an independent Clifford power calculation.

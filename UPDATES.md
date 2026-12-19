@@ -2,6 +2,13 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Four-state transfers from the ground energy
+
+**[Proved.]** A [polynomial formula](contrib/d4_crossings_20261219/BEZOUT.md)
+handles repeated excited levels and needs only the lowest
+spectral root. It reproduces all crossing signs in the ten-bit
+and both twelve-bit examples.
+
 ## 2026-12-19 — A common zero mode in the four-state walk
 
 **[Proved.]** At zero species mass [the same direction](contrib/d4_crossings_20261219/MASS.md)

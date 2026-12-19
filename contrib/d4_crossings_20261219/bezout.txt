@@ -1,0 +1,6 @@
+n 2 repeated excited root, square-free Clifford powers agree
+n 4 repeated excited root, square-free Clifford powers agree
+n 6 repeated excited root, square-free Clifford powers agree
+ten residues agree, signs - + - + - +
+twelve residues agree, signs + - + - + - +
+one_twelve residues agree, signs + - + - + - +
