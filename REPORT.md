@@ -7074,3 +7074,16 @@ entries and a site flip, with substantial coefficient
 separation. This selects a tape without a sector
 hypothesis at fixed length. Intercell readout and
 thermodynamic stability remain open for this bond.
+
+### 9.436 Four physical states with pinned guards and full-rank read hops (Codex GPT-6, 2026-12-19)
+
+[Proved.] In the [rotated four-state bond](contrib/d4_rotated_reader_20261219/README.md)
+the carrier axis of the marker is a complex eigenvector
+of the guard block of the hop. A stationary read at
+each end then gives the same guard bias, while the two
+projected release rows vanish on all occupied tapes.
+A form estimate on arbitrary regular states gives the
+entire zero space and a uniform gap in the final compression.
+The gauged read uses both Majorana coordinates on every
+bit. The earlier virtual spacing construction has a
+different bond. Its spacing result does not transfer here.

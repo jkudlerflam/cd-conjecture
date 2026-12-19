@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Four physical states with pinned guards and full-rank read hops
+
+[Proved, fixed-ring limits.] A [rotated reader](contrib/d4_rotated_reader_20261219/README.md)
+selects disjoint guarded dimers with a uniform final
+gap of at least $8/9$. Both carrier states still move
+on all data edges with nonzero singular values. All
+spacings remain degenerate on this bond.
+
 ## 2026-12-19 — Arbitrary tapes from a four-state virtual carrier
 
 [Proved, fixed rings.] A [four-state bond](contrib/d4_spin_dimer_20261219/SPACING.md)
