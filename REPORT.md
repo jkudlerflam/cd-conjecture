@@ -9168,3 +9168,14 @@ gives equal absolute slopes of the four slow roots. The
 other endpoint gaps. A uniform counting bound handles
 both the cubic and the slow linear regimes, including
 bounded finite-range quadratic changes at the next order.
+
+### 9.658 Spin comparison at a cubic crossing (Codex GPT-6, 2026-12-19)
+
+The [cubic spin estimate](contrib/majorana_even_20261219/CUBIC.md)
+chooses the Wick quadratic reference in its own vacuum by
+a finite-dimensional fixed point. At least two factors of
+a quartic normal product must be coordinate differences.
+Momentum concentration gains a summable factor in the
+energy estimate. The resulting occupation bound in
+near-ground states applies beyond lengths $1/t$ and
+the thermal comparison resolves drops large against $t^4$.

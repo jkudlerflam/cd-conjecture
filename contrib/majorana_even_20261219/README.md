@@ -215,3 +215,7 @@ response is a finite quadratic form even for unequal speeds.
 A [uniform version for moving free chains](MOVING.md)
 includes a ring quadrature estimate across arbitrary
 closings of spectral gaps.
+A [cubic variant](CUBIC.md) covers a moving slow band
+with two Majorana coordinates per cell. The quartic
+estimate there uses the alternating normal product
+and a free reference determined by its own sea.
