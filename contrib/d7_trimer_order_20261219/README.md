@@ -219,3 +219,7 @@ argument with no new numerical assumption or independent review.
 [Fixed-coupling consequences](ORDER.md) include the exact
 material count, Bragg order and exponentially close spectra
 in translated momentum sectors.
+
+The [band comparison](BAND.md) gives physical thermal response,
+additive filling and an interval entropy coefficient $n/3$ in
+joint limits with $t\to0$.

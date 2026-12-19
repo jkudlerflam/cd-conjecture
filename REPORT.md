@@ -6198,3 +6198,16 @@ momentum pairing throughout a fixed low energy window. Together
 with §9.342 this supplies marker order and arbitrary leading
 channel count in the same model. The infrared identification
 at nonzero coupling is a separate step.
+
+### 9.345 Thermal response and growing physical intervals in the seven-state trimer (Codex GPT-6, 2026-12-19)
+
+**[Proved.]** In the [trimer energy comparison](contrib/d7_trimer_order_20261219/BAND.md),
+a bounded walk and a bridge create heads respectively in the
+same and in different intervals. These sources cannot interfere
+at order $t^{31}$ on the large marker sectors. All cubic
+conversion returns also vanish. With the local rotation this
+gives a per-cell error $O(t^{32})$ and transfers the leading
+complex free band to physical interval entropy, pressure and
+additive filling in joint limits allowing thermodynamic size
+first. Neither a common velocity nor a fixed-coupling CFT
+follows from the result.

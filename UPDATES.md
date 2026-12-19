@@ -2,6 +2,16 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Thermal response and growing physical intervals in the seven-state trimer
+
+**[Proved in joint limits.]** At $2n$ simple leading crossings
+the [physical trimer](contrib/d7_trimer_order_20261219/BAND.md) has interval
+entropy $(n/3+o(1))\log\ell$ on $(n+3)\ell$ sites for
+translation-invariant ground states with $\ell(t+1/J)\to0$.
+The unrestricted thermal law holds when
+$t\ll T/(t^{30}/4)\ll1$. The additive filling differs from
+the free one by $O(t+1/J)$ in payload units.
+
 ## 2026-12-19 — Fixed-coupling marker order and exact filling in the seven-state trimer
 
 **[Proved.]** On long compatible rings every absolute ground state
