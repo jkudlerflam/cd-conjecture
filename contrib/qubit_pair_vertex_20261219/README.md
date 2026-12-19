@@ -168,3 +168,58 @@ phase and a common random sign times 0.61 radians. After a
 20% change in just the four-$B$ moment, reoptimizing the
 calibration still requires $\lambda>1.047$ and $1.134$
 respectively on these synthetic examples.
+
+## Even 128
+
+**[Numerical, certified optimization on the printed data.]**
+The run `cd-pvmixed-even128-20261219a` (Slurm 18108131)
+completed with exit 0:0 in 5m04s on four CPUs.
+Both checkpoint hashes agree with the [pair matrices](../qubit_pair_matrix_20261219/README.md).
+The filtered means agree within $3.8\,10^{-11}$.
+The largest symmetry-odd entry is $1.4\,10^{-10}$ in
+absolute value, before imposing zero. This alone gives
+no error bound on the retained even entries.
+
+[Computed statistics](even128.txt),
+[144 selected moments](even128.csv). With Python and NumPy
+run `python3 inspect_phase.py even128.csv` in under a second.
+To regenerate, place the fetched NPZ path before the CSV.
+[The script](inspect_phase.py) checks both input hashes,
+compares the pair means and checks that the selected entries
+reproduce the neutral polynomials and current tests. A zero
+index denotes identity. Each group of four indices denotes
+$B,K,K_1,D_2$ at a window. Use 1–4 for the original position
+and 5–8 for a shifted one if available.
+
+For this one geometry $u/v$ spans 0.68534–0.73794.
+The neutral product minimax witness has $t=0.784803876$,
+with $1.10822874<\inf\lambda<1.10822875$. In particular
+the measured neutral products cannot all match exactly
+at any calibration. This is a product discrepancy.
+For example, allowing each measured $F,G$ at a fixed $t$
+a change up to $\epsilon<1$ times its absolute value,
+one needs
+$$
+        \inf\lambda\le (1+\epsilon)^3/(1-\epsilon)^4.
+$$
+Both sides of (1) must be positive here since every $u,v$
+is positive, so zero or negative $F$ cannot help. At most
+three numerator and four denominator factors vary in one
+direction, four and three in the other. The displayed
+bound is the larger. It requires some change above 1.466%,
+an example of how much smaller a moment error can be than
+an error in the product ratio.
+
+At the witness, the four $D_2$ cycles have absolute
+residuals 0.0086–0.0121, with sums of absolute terms
+0.00213–0.0148. The $K_1$ cycles give 0.153–0.709, on
+sums only 0.0000277–0.000354. For two $D_2$ insertions
+the four placements with the vertex pair at $(0,2),(0,3),
+(1,2),(1,3)$ have residuals below 0.027, while $(0,1)$
+and $(2,3)$ give 1 (terms of the same sign). Here positions
+start at zero. For two $K_1$ insertions all six residuals
+exceed 0.9998. The $tD_aD_b$ terms in that case are
+below $2.1\,10^{-15}$ in magnitude. A small leading
+overlap can make such a test uninformative. These results
+neither establish nor exclude a scaling-limit Gaussian
+phase or a relevant locking operator.

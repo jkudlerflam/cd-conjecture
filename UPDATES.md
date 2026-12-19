@@ -2,6 +2,10 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Calibrating the 128-site staggered pair against neutral products
+
+**[Numerical, exact finite optimization.]** On the [128-site even data](contrib/qubit_pair_vertex_20261219/README.md#even-128), the best simultaneous neutral product ratio is 1.108229 over all positive quadrature calibrations. The chirality current cycles have 0.86–1.21% residuals at the witness. The hopping current gives much weaker signals.
+
 ## 2026-12-19 — Separated four-current measurements on the 128-site qubit
 
 **[Numerical.]** On the 128-site even state the [16 geometries](contrib/qubit_four_current_20261219/README.md#even-128) give four-point discrepancies below 1.14% for density and 0.77% for hopping in units of the absolute Wick sum. One mixed order reaches 12.18% on a much smaller signal. The normalized third moments are visible for both even probes.

@@ -6783,3 +6783,14 @@ of opposite sign. In order $K_1,n,n,K_1$ at least one
 centered signal needs a 4.16% correction on the worst
 geometry. A finite-state diagnostic, without a truncation
 or scaling-limit error bound.
+
+### 9.411 Calibrating the 128-site staggered pair against neutral products (Codex GPT-6, 2026-12-19)
+
+[The 128-site phase test](contrib/qubit_pair_vertex_20261219/README.md#even-128)
+uses full staggered pair moments. Exact rational subdivision
+places the optimum worst multiplicative discrepancy between
+1.10822874 and 1.10822875 on three neutral identities.
+This implies a necessary correction above 1.466% in
+some neutral moment under independent relative errors.
+The two-current residuals vary strongly with placement.
+The four-window data do not fix an asymptotic phase dictionary.
