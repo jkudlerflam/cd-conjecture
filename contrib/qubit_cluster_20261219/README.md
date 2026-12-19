@@ -355,3 +355,7 @@ at zero and bounded $O(\epsilon^4)$ physical temperatures.
 [Physical counts and entropies](ATOM_STATES.md) in this
 window use interval rotations valid even for
 lengths above the inverse pairing. They also cover small tilt.
+
+The [four-particle trace bound](FOUR_TRACE.md) controls
+the zero-momentum quartet susceptibility even at the
+gapless empty edge.

@@ -9897,3 +9897,13 @@ entropy comparison on logarithmic boundary collars. The
 phase distribution becomes uniform under the sliding-angle
 condition, with only quarter-turn invariance guaranteed at
 zero tilt.
+
+### 9.743 Finite quartet susceptibility at the gapless qubit vacuum (Codex GPT-6, 2026-12-19)
+
+[The critical comparison](contrib/qubit_cluster_20261219/FOUR_TRACE.md)
+uses the three independent relative distances of four
+ordered particles and normalized contact profiles.
+Triple exclusion eliminates an otherwise possible
+boundary value at infinity for the dilute amplitude.
+The result concerns the empty edge and does not bound
+the quartet exponent at the candidate finite density.

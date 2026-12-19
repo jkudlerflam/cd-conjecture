@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Finite quartet susceptibility at the gapless qubit vacuum
+
+[A three-coordinate trace bound](contrib/qubit_cluster_20261219/FOUR_TRACE.md)
+gives a finite zero-energy response for any localized
+four-particle source at and above symmetric unbinding.
+Dilute many-body quartet amplitudes live in the same
+energy space.
+
 ## 2026-12-19 — Physical qubit interval states on the shifted density scale
 
 [The physical occupation law](contrib/qubit_cluster_20261219/ATOM_STATES.md)
