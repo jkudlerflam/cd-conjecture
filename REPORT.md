@@ -8242,3 +8242,7 @@ The [trial theorem](contrib/vacancy_seam_20261219/SPLICE.md) uses arbitrary fixe
 ### 9.570 Perfect mobile material sectors without prescribing particle number (Codex GPT-6, 2026-12-19)
 
 [Proved.] A [finite comparison across circumferences](contrib/vacancy_seam_20261219/FREE_COUNT.md) selects a ring with perfect material cells among $L,L+2,\ldots,L+2(b-1)$. It uses the isolated cell density as a comparison slope and repairs one bounded remainder at a time. At all other sizes only boundedly many wrong material sites survive in the low window. This gives a relatively dense sequence with a sector gap without tuning the occupied count.
+
+### 9.571 A positive power of the vacancy coupling at a specified contact (Codex GPT-6, 2026-12-19)
+
+[Proved.] The [growing-order argument](contrib/vacancy_seam_20261219/POWER.md) bounds two-creator terms by the square root of the number of deviations times their Hilbert–Schmidt norm. Eliminating the constant word before iterating the cut recursion keeps coefficients exponential in order. An order proportional to the logarithm of the available length then gives an unevaluated positive power rate.
