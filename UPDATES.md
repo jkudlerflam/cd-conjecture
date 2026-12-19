@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — A two-site run translates by a pair of virtual swaps
+
+**[Proved.]** A [four-state bond with six reversible pairs](contrib/d4_bidirectional_20261219/README.md)
+moves a length-two run and transfers a bit at each
+end with amplitude $-2\sqrt2\lambda/11$. The
+other virtual terms give explicit endpoint prices.
+This is a fixed-ring high-limit rule.
+
 ## 2026-12-19 — An analytic classification for all anisotropic four-state wall costs
 
 **[Proved.]** The [nearest-neighbor classification](contrib/d4_crossings_20261219/CONTRAST.md)

@@ -1,0 +1,8 @@
+four single-bond inversions and the full dimer hop passed
+8 sites 46 words 96 returns 32 directed hops
+9 sites 74 words 180 returns 72 directed hops
+10 sites 122 words 340 returns 160 directed hops
+11 sites 200 words 616 returns 308 directed hops
+12 sites 324 words 1080 returns 528 directed hops
+13 sites 522 words 1872 returns 884 directed hops
+14 sites 842 words 3248 returns 1512 directed hops

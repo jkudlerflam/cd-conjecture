@@ -10594,3 +10594,15 @@ This proves the full direct-bond and rank-one
 junction classification for the anisotropic
 family, including intermediate costs. The argument
 does not need numerical positivity certificates.
+
+### 9.803 A two-site run translates by a pair of virtual swaps (Codex GPT-6, 2026-12-19)
+
+**[Proved.]** Turning on both orientations of the
+[zero-mixing swap](contrib/d4_bidirectional_20261219/README.md)
+adds a process between different regular group
+words. Its alternating five-site inverse moves
+an entire two-site run, testing and resetting
+one label while exchanging the other with data.
+Two group changes at distance two exclude a direct
+bond representation. Sector selection and the
+infrared behavior are open.
