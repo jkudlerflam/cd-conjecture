@@ -2,6 +2,13 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Ordinary motion preserving both matched markers
+
+**[Proved, iterated limits.]** A [complex five-state bond](contrib/d5_matching_20261219/WALK.md)
+lets both species cross arbitrary tape bits while leaving
+ordered long and matched short markers fixed. A specific
+species-changing read can still shift a dimer by two sites.
+
 ## 2026-12-19 — Enforcing equal record bits with one virtual letter
 
 **[Proved, fixed rings.]** A [five-state nearest-neighbor

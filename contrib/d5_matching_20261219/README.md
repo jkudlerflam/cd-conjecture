@@ -21,7 +21,8 @@ bond](../d5_bond_marker_20261219/README.md). That bond allows
 independent dimer records and rules out $B d A$ for each bit $d$.
 Here $B d A$ is allowed, so a generic hopping term could split a
 dimer. No spacing or central charge follows from the constraint
-alone. The motivation is to store a perfectly correlated pair
+alone. A [modified bond](WALK.md) now prevents splitting
+under ordinary hops. The motivation is to store a perfectly correlated pair
 of species without additional physical letters for either record.
 
 ## Physical interaction

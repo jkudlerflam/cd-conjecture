@@ -8509,3 +8509,13 @@ matched records and one ordered long marker have zero cost.
 All other nonsingleton runs have a positive gap uniform in
 length in this coefficient. The rule still allows a dimer
 to split into isolated carriers under ordinary hops.
+
+### 9.602 Ordinary motion preserving both matched markers (Codex GPT-6, 2026-12-19)
+
+**[Proved.]** The [matched-record modification](contrib/d5_matching_20261219/WALK.md)
+uses an auxiliary amplitude with a relative phase. A second
+source cancels a hop that would split a short marker while
+retaining the full bulk table. The resulting factor is one
+minus the number of exterior carriers. Ordinary motion can
+never see two such carriers in a legal transition. Both
+can occur for one direction of species change.
