@@ -2,6 +2,12 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — A fixed-time transfer estimate for the seven-state chain
+
+The [two-gap expansion](contrib/d7_torus_20261219/TRANSFER.md)
+controls all excited inputs and outputs at fixed couplings on
+a selected seven-state wall mask, uniformly in ring length.
+
 ## 2026-12-19 — Exponential pairing for the nearest-neighbor six-state model
 
 The [six-state comparison](contrib/marker_exponential_20261219/SIX.md)

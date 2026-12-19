@@ -6108,3 +6108,16 @@ physical probability of large fractional error on a long
 interval also decreases exponentially with its length, uniformly
 on the whole low subspace. This leaves the internal spectrum
 and its interacting central charge open.
+
+### 9.338 A fixed-time transfer estimate for the seven-state chain (Codex GPT-6, 2026-12-19)
+
+[Proof](contrib/d7_torus_20261219/README.md).
+For a time step $s/t^{10}$ the exact connected transfer tiles
+differ from the Majorana reference by $O_{k,s}(t^2)$ in an
+exponentially weighted interaction norm. Choose one incoming
+excited leg per event, preferring the gap of order one. With
+only slow incoming legs the leading interaction vanishes on
+input, paying for the $t^{-4}$ time integral. The resulting
+forest can be summed before grouping by spatial overlap.
+This is a fixed-coupling matching step. The infrared theorem
+for weakly interacting parity-preserving fermions remains open.
