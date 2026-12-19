@@ -2,6 +2,15 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Four-window qubit vertex tests at 256 in both parities
+
+[Numerical.] Both [IAS pair and current runs](contrib/qubit_pair_vertex_20261219/README.md#both-256-site-parities)
+passed the checkpoint and contraction checks. Worst
+neutral product discrepancies drop from 10.82% even
+at 128 to 4.45% even and 4.04% odd at 256. A shared
+256 calibration costs 6.23%. Current tests depend
+strongly on placement.
+
 ## 2026-12-19 — Independent endpoint turns and a necessary two-turn correction
 
 [Proved.] On the [rotated four-letter reader](contrib/d4_rotated_reader_20261219/ENDS.md)

@@ -223,3 +223,86 @@ below $2.1\,10^{-15}$ in magnitude. A small leading
 overlap can make such a test uninformative. These results
 neither establish nor exclude a scaling-limit Gaussian
 phase or a relevant locking operator.
+
+## Both 256-site parities
+
+**[Numerical, rational optimization on observed moments.]**
+Each 256-site state uses all sixteen placements, hence
+48 neutral identities and 64 cycles per current. The
+computations were read-only on the archived four-term
+states. Both allocations had eight CPUs and exit
+code 0:0.
+
+| Typhon run | Slurm | Time | Selected moments | Contraction and fit |
+|---|---:|---:|---|---|
+| cd-pvmixed-even256-20261219a | 18108142 | 32m26s | [even 256](even256.csv) | [output](even256.txt) |
+| cd-pvmixed-odd256-20261219a | 18108143 | 29m35s | [odd 256](odd256.csv) | [output](odd256.txt) |
+
+Both tensor and record hashes match the corresponding
+[pair measurements](../qubit_pair_matrix_20261219/README.md).
+The filtered means agree to within $2.5\,10^{-11}$ and
+the largest absolute symmetry-odd term is below that
+threshold, before imposing the symmetry. Each CSV retains
+1,432 moments. The same [inspection script](inspect_phase.py)
+as at 128 reads each CSV or validates and exports the
+fetched array. Use Python 3.11 with NumPy and run
+`python3 compare.py even128.csv even256.csv odd256.csv`
+in under one second. [Comparison code](compare.py),
+[output](compare.txt).
+
+| State or joint constraint | Witness $t$ | Best worst ratio $\lambda$ | Some $F,G$ correction above |
+|---|---:|---:|---:|
+| Even 128 | .784804 | 1.10822875 | 1.466% |
+| Even 256 | .702201 | 1.04446695 | .621% |
+| Odd 256 | .551164 | 1.04041340 | .565% |
+| Both 256, shared $t$ | .706487 | 1.06226828 | .862% |
+| All three, shared $t$ | .717523 | 1.11041282 | 1.494% |
+
+The ratios are quoted to within $10^{-8}$, including
+subdivision tolerance. The last column uses the earlier
+seven-factor bound since all measured $u,v$ are positive.
+At just the original 0000 placement the 256 ratios are
+1.022069 and 1.024092 respectively. Even the largest
+of the individually calibrated ratios among the sixteen
+placements is below 1.036 in each parity. Thus at these
+sizes neutral products agree better at 256 under this
+test. The optimizing calibrations vary considerably.
+Neither parity-independent normalization nor approach
+to an exact point identity is established.
+
+At the per-state witnesses, all $D_2$ cycle residuals
+are below 0.00581 even and 0.00618 odd. The $K_1$
+medians are 0.0891 and 0.0963 on smaller signals.
+For two $D_2$ insertions the vertex pair **across**
+the middle cut gives median residuals 0.00695 and
+0.00975, maxima 0.03792 and 0.05075. For the two
+vertices on the **same** side the medians are 0.505
+and 0.516, maxima one. The same-side median absolute
+term sums are only about $2\,10^{-13}$ versus
+$1.3$–$1.4\,10^{-12}$ across. The two-$K_1$ residuals
+have median one in both parities. This is mixed evidence
+for the derivative identities. A numerical floor on the
+even signal cannot be inferred from a vanishing odd
+channel.
+
+## Two pair spans in the same windows
+
+The [additional contraction](spans.py) reuses the
+[window driver](mixed.py), with the two currents
+replaced by $B_3=-i(-1)^b(P_3-P_3^\dagger)$ and
+$K_3=(-1)^b(P_3+P_3^\dagger)$, $P_3=b_b b_{b+3}$
+with starting site $b$. The odd separation changes
+the antiunitary sign, so this ordering retains the
+even and odd quadrature convention. For a filter
+weight at site $j$ average spans starting at $j-2$
+and $j-1$, each with its own staggering. This keeps
+the center fixed. The four supports remain disjoint.
+
+Run `python3 test_spans.py` here with NumPy and
+SciPy in under a second. The [dense six-site test](test_spans.py)
+compares the entire 6,561-entry result on random
+24-site states in each parity. [Output](test_spans.txt).
+The read-only recipes for [128](spans_even128.job.json),
+[256 even](spans_even256.job.json) and
+[256 odd](spans_odd256.job.json) use the original
+three checkpoints.

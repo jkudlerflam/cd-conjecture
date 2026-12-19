@@ -7098,3 +7098,16 @@ closes on scalar and Clifford vector terms with at most
 one turn. Two turns require additional products of their
 two matrices and a bivector, as an explicit large-shift
 commutator on a one-bit tape shows.
+
+### 9.438 Four-window qubit vertex tests at 256 in both parities (Codex GPT-6, 2026-12-19)
+
+[Numerical.] On the four-term qubit, [both 256
+parities](contrib/qubit_pair_vertex_20261219/compare.txt)
+give smaller neutral product discrepancies than at 128,
+under an exact one-parameter minimax fit to the observed
+moments. Some neutral moment must still change by over
+.621% even and .565% odd for the point identities.
+All $D_2$ cycles close within .0062, but the two-current
+test has median residual near .51 when the two vertices
+are on the same side. These filtered measurements provide
+no asymptotic locking or Virasoro charge conclusion.

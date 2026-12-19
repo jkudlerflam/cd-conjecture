@@ -78,24 +78,25 @@ def sweep(m,base,start,end,W,left):
     return [base]+result
 
 
-def side(m,outer,inner,left,start,verbose):
+def side(m,outer,inner,left,start,verbose,sweeper,width):
     ix=np.flatnonzero(np.any(outer,axis=0))
-    lo,cut=ix[0]-1,ix[-1]+2
+    lo,cut=ix[0]-width,ix[-1]+width+1
+    assert 0<=lo<cut<=m.L
     if not left:
         lo,cut=cut,lo
-    first=sweep(m,identity(m,lo,left),lo,cut,outer,left)
+    first=sweeper(m,identity(m,lo,left),lo,cut,outer,left)
     rows=[]
     for j,base in enumerate(first):
-        rows.extend(sweep(m,base,cut,m.L//2,inner,left))
+        rows.extend(sweeper(m,base,cut,m.L//2,inner,left))
         if verbose:
             print("left" if left else "right",j,"elapsed",monotonic()-start,flush=True)
     return rows
 
 
-def compute(m,outer,inner,verbose=True):
+def compute(m,outer,inner,verbose=True,sweeper=sweep,width=1):
     start=monotonic()
-    l=side(m,outer,inner,True,start,verbose)
-    r=side(m,outer[:,::-1],inner[:,::-1],False,start,verbose)
+    l=side(m,outer,inner,True,start,verbose,sweeper,width)
+    r=side(m,outer[:,::-1],inner[:,::-1],False,start,verbose,sweeper,width)
     a,b=4*len(outer)+1,4*len(inner)+1
     table=matrix(l,r).reshape(a,b,a,b).swapaxes(2,3)
     err=max(abs(table[(0,)*4]-1),np.max(abs(table.imag)))
@@ -103,7 +104,7 @@ def compute(m,outer,inner,verbose=True):
     return table.real,float(err)
 
 
-def main(plan,tag):
+def main(plan,tag,*,sweeper=sweep,width=1,probes=PROBES,suffix="mixed"):
     start=monotonic()
     spec,=[r for r in json.loads(Path(plan).read_text())["runs"] if r["tag"]==tag]
     assert spec["model"]==dict(name="fourterm",delta=.1875,hfield=1.783)
@@ -130,11 +131,11 @@ def main(plan,tag):
     assert err<1.e-8
     print("entropy",err,"elapsed",monotonic()-start,flush=True)
     a,b=windows(m.L)
-    table,check=compute(m,a,b)
-    meta=dict(tag=tag,run=spec,probes=PROBES,source_sha256=digest,entropy_err=err,
+    table,check=compute(m,a,b,sweeper=sweeper,width=width)
+    meta=dict(tag=tag,run=spec,probes=probes,source_sha256=digest,entropy_err=err,
               record_sha256=hashlib.sha256(raw).hexdigest(),internal_err=check,
               elapsed=monotonic()-start)
-    np.savez_compressed(Path("../results")/(tag+"_mixed.npz"),table=table,
+    np.savez_compressed(Path("../results")/(tag+"_"+suffix+".npz"),table=table,
                         outer=a,inner=b,extra=json.dumps(meta))
     print("completed",tag,check,meta["elapsed"],flush=True)
 
