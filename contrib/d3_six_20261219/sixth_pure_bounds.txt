@@ -1,0 +1,8 @@
+first max radius 6.33e-60 seconds 22
+second max radius 1.26e-53 seconds 86
+third-10 max radius 7.45e-49 seconds 114
+third-20 max radius 7.45e-49 seconds 134
+third-30 max radius 7.45e-49 seconds 154
+third-40 max radius 7.90e-49 seconds 175
+final max radius 1.06e-48 seconds 183
+mass [393605511.511593569284517078430 +/- 1.91e-22]

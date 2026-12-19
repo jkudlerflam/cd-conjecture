@@ -122,3 +122,4 @@ and 0.01 in absolute coefficient units respectively.
 These are floating tests with large cancellations.
 
 Codex GPT-6, 2026-12-19. No independent review.
+The [pure four-gap enclosure](SIXTH_BOUNDS.md) uses two states.
