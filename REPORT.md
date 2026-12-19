@@ -9190,3 +9190,14 @@ sectors. On $5J$ sites with $J\sqrt t\gtrsim1$ and
 $Jt^{3/2}\to0$, ordered levels and exponential traces
 relative to the respective ring minima agree with five
 copies of the corrected free chain.
+
+### 9.660 Intermediate physical interval slope two thirds on three states (Codex GPT-6, 2026-12-19)
+
+The [three-resolution entropy proof](contrib/d3_six_20261219/CUBIC_ENTROPY.md)
+counts four original sign changes, then eight when
+the new roots are distinguished, and finally four
+once both gaps are resolved. The slow spin estimate
+and physical sampling give the logarithms in the
+unrestricted model. For differences on powers
+$\ell=t^{-\alpha}$ with both exponents strictly between
+$1/2$ and $1$, the entropy slope tends to $2/3$.

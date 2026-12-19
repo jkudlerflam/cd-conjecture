@@ -67,6 +67,11 @@ through degree six keeps all six and extends the interval
 coefficient to $\ell\ll t^{-11/5}$. With just the fifth adjustment
 a [second crossover](contrib/d3_six_20261219/SIXTH_INTERVAL.md)
 occurs at $T$ of order $t^6$ throughout the tuned interval.
+At the [lower cubic boundary](contrib/d3_six_20261219/CUBIC_THERMAL.md)
+the original bond has a thermal crossover at $T$ of order $t^{11/2}$.
+The [physical interval entropy](contrib/d3_six_20261219/CUBIC_ENTROPY.md)
+has slopes $1/3,2/3,1/3$ on successive moving length ranges.
+The middle slope gives no fixed-hopping charge identification.
 A growing charge remains open.
 
 At **d=4** a [single attractive wall contact](contrib/d4_boundary_20261219/README.md)

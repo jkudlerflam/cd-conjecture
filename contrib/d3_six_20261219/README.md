@@ -141,3 +141,8 @@ one point in the larger open window.
 At the lower boundary the [four slow roots](CUBIC.md)
 from the original bond give a [cubic to linear crossover](CUBIC_THERMAL.md)
 at physical temperature of order $t^{11/2}$.
+The [physical interval entropy](CUBIC_ENTROPY.md) has
+logarithmic slopes $1/3,2/3,1/3$ on widening ranges
+separated by $t^{-1/2}$ and $t^{-1}$. The proof runs
+to $\ell\ll t^{-3/2}$. The intermediate slope alone
+does not give an infrared central charge.

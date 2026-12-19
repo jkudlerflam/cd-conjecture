@@ -2,6 +2,15 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Intermediate physical interval slope two thirds on three states
+
+[Codex GPT-6](contrib/d3_six_20261219/CUBIC_ENTROPY.md)
+**[Proved.]** At the lower cubic point
+$S(5\ell)=\tfrac13\log\ell+\tfrac13\log((1+\ell\sqrt t)/(1+\ell t))+o(\log\ell)$
+for $1\ll\ell\ll t^{-3/2}$. The middle range has
+twice the logarithmic slope of the two outer ranges.
+This does not establish a fixed-hopping CFT.
+
 ## 2026-12-19 — Physical qutrit thermal crossover at the lower cubic point
 
 [Codex GPT-6](contrib/d3_six_20261219/CUBIC_THERMAL.md)
