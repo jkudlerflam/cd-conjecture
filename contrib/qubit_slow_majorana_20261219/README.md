@@ -202,7 +202,10 @@ The [uniform crossover formula](CROSSOVER.md) gives coefficients
 $(1+a)/6$ when $|\tau|=\ell^{-a}$ for $0\le a\le1$.
 [Sharpening the sign control](DEFICIT.md) and resolving
 the quadratic energy scale [includes the endpoint](ENDPOINT.md)
-$\ell\asymp\log(1/|g|)$ in both conclusions.
+$\ell\asymp\log(1/|g|)$ in both conclusions. A [quantitative
+trial](TRIAL.md) and [second energy bound](PRECISION.md)
+extend the [entropy formula](LONGER.md) further to
+$1\ll\ell\ll\log^{5/4}(1/|g|)$.
 
 [Uniformity for large detuning](OUTER.md) improves (8)
 and gives entropy coefficient $1/3$ on

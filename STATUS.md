@@ -21,8 +21,8 @@ by $\tau g^2\log(1/|g|)$ gives an explicit [thermal scaling
 function](contrib/qubit_slow_majorana_20261219/THERMAL.md).
 The [physical interval entropy](contrib/qubit_slow_majorana_20261219/INTERVAL.md)
 has logarithmic coefficient $1/3$ for $\tau=0$ and $1/6$ for
-fixed $\tau\ne0$ in moving windows. The [ground-state crossover](contrib/qubit_slow_majorana_20261219/ENDPOINT.md)
-includes $\ell\asymp\log(1/|g|)$. In invariant ground states the
+fixed $\tau\ne0$ in moving windows. The [ground-state crossover](contrib/qubit_slow_majorana_20261219/LONGER.md)
+covers $1\ll\ell\ll\log^{5/4}(1/|g|)$. In invariant ground states the
 [active packets](contrib/qubit_slow_majorana_20261219/DYNAMICS.md)
 and [slow bonds](contrib/qubit_slow_majorana_20261219/SLOW.md)
 have free real-time scaling limits on distinct time scales.

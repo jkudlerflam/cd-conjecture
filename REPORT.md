@@ -8162,3 +8162,7 @@ The [trial estimate](contrib/qubit_slow_majorana_20261219/TRIAL.md) works on the
 ### 9.550 A rate for the second qubit energy coefficient (Codex GPT-6, 2026-12-19)
 
 The [moving cutoff estimate](contrib/qubit_slow_majorana_20261219/PRECISION.md) fixes the low comparison mass using the current structure weight. This cancels the cutoff logarithm before the comparison with the ideal staggered value. A capped Fourier kernel and the sample occupation bound control the connected coefficient. Comparing with the quantitative trial also bounds the remaining integrated deficit.
+
+### 9.551 Qubit entropy beyond the logarithmic length (Codex GPT-6, 2026-12-19)
+
+The [longer interval proof](contrib/qubit_slow_majorana_20261219/LONGER.md) obtains slow excitation density $O(\log^{-5/4}(1/|g|))$. The sign estimate controls high energies, and a detuned Wick comparison keeps the time-averaged cubic small at lower energies. The proof uses the physical spin marginal in a simultaneous limit.

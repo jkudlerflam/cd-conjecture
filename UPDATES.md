@@ -2,6 +2,10 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Qubit entropy beyond the logarithmic length
+
+[Proved.] Invariant thermodynamic ground states on the [slow qubit line](contrib/qubit_slow_majorana_20261219/LONGER.md) have the entropy crossover formula throughout $1\ll\ell\ll\log^{5/4}(1/|g|)$ at bounded scaled detuning. The coefficient at cancellation is $1/3$.
+
 ## 2026-12-19 — A rate for the second qubit energy coefficient
 
 [Proved.] For bounded scaled detuning the [second energy expansion](contrib/qubit_slow_majorana_20261219/PRECISION.md) has error $O(g^2(1+\log\lambda)^2/\sqrt\lambda)$ with $\lambda=\log(1/|g|)$. The distant sign errors are $O((1+\log\lambda)/\lambda^{3/4})$ in norm.
