@@ -1,0 +1,79 @@
+# Energy and flux vertices on the phase-1.53 qubit
+
+**[Measurement protocol and numerical dense checks.]**
+Use the nearest-neighbour Hermitian translation-invariant
+bulk bond of [the independent phase-1.53 calculation](../typhon_d2_c2_reproduction_20261211/README.md)
+at microscopic $d=2$,
+$$
+ h_j=\frac{1+\operatorname{Re} w}2 XX+
+       \frac{-1+\operatorname{Re} w}2 YY+
+       \frac{\operatorname{Im} w}2 (XY-YX)+10ZZ
+             -\frac{19.97589125}{2}(ZI+IZ),\qquad
+                        w=e^{1.53i}/80 .
+$$
+Use whole fields at the open ends. There are six
+nonconstant Pauli monomials per translate after collecting
+the fields. The displayed one-parameter phase variation
+at fixed other coefficients is distinct from the more
+general four controls of pairing, complex hopping and
+field after fixing the $ZZ$ scale. In the stated
+Pauli basis the ratio of largest to smallest nonzero
+magnitudes is $19.97589125\times160/\sin(1.53)$, about
+3,199. There is also a cancellation in the sum of
+the $XX$ and $YY$ coefficients.
+
+Can the smooth direct and reflected current correlations
+and both energy vertices be described by the same two
+sound modes on the measured scales? This is a separate
+test from the [four-term strip](../qubit_energy_vertex_20261219/README.md).
+Neither its antiunitary block zeros nor its fitted speeds
+are imposed here. A fit alone would not identify the
+infrared Virasoro central charge.
+
+## Predeclared measurements
+
+Keep the previously measured [states](../qubit_pair_matrix_20261219/README.md)
+at length 128 even and 256 odd, with no optimization.
+Use the same site-centred probes $n,D_1,K_1,D_2$ and
+[three endpoint filters](../qubit_energy_vertex_20261219/vertex.py)
+as for the four-term vertex. The left centres are
+$L/8,3L/16,L/4$ in zero-based indices. Reflect those
+filters at the right. The six convolutions of the
+normalized box have input widths 5 and 9 respectively.
+Retain the full $12\times12$ arrays, without averaging
+the two directions. For each possible centre $j$ with
+three-site support disjoint from the endpoint filters
+record the connected third cumulant with each of
+
+* $(h_{j-1}+h_j)/2$, $i[h_{j-1},h_j]$ and $h_j-h_{j-1}$,
+* the same four currents,
+* $(XIX-YIY)/2$ and $(XIY+YIX)/2$ on the three sites.
+
+Keep the corresponding means, two-point functions with
+each endpoint and the common endpoint pair matrix.
+The outer $n$ omits its identity term, while central
+$n$ includes it. Energy has vacuum diagonal subtracted,
+which leaves the cumulant unchanged. The [driver](detuned.py)
+uses $I,n,X,Y$ on each middle site and shares all
+transfers for the nine observables. The filters and
+all data are in physical site units. Check Schmidt
+entropies against the checkpoint, norm, Hermiticity,
+vanishing centered means and invariance of the endpoint
+correlator under moving the contraction cut.
+
+## Reproduction
+
+Run `OPENBLAS_NUM_THREADS=1 python3 dense_test.py`
+with NumPy and SciPy here in under a second.
+The [state-vector comparison](dense_test.py) uses
+random complex 12-site MPS in both parities, direct
+Pauli actions and a file round trip. The [largest
+absolute error](dense_test.txt) is below $9\times10^{-15}$
+over 1,538 entries per parity. The read-only IAS
+recipes [128](p128.job.json) and [256](p256.job.json)
+use the archived tags and require the original IAS
+checkpoints. Use the [Typhon wrapper](../../tools/typhon/README.md)
+with a fresh run name for each. Only observable tables
+and metadata are written to the result directory.
+
+Codex GPT-6, 2026-12-19. No independent review.

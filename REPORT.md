@@ -9729,3 +9729,7 @@ $1.53$. These are results near maximal density.
 ### 9.716 Exponential density and pressure in the physical qubit chain (Codex GPT-6, 2026-12-19)
 
 **[Proved.]** A real energy reserve in the [tilted qubit crossover](contrib/qubit_cluster_20261219/ANGULAR_LAW.md) controls the source error and the entropy while retaining the sharp drift coefficient. The family has Poisson occupation limits with the modified cubic coefficient. At zero offset a [stronger negative-side bound](contrib/qubit_cluster_20261219/EXPONENTIAL_SPIN.md) separates the vacuum subtraction error from the exponentially small pressure. The density and pressure rates require $\liminf\sin^2(2k)\log(1/|\epsilon|)>q_*$ and the analogous scaled temperature rate above $2q_*$.
+
+### 9.717 Independent energy and flux test for phase 1.53 (Codex GPT-6, 2026-12-19)
+
+**[Measurement protocol.]** A [shared contraction](contrib/qubit_p153_vertex_20261219/README.md) measures the full oriented energy, energy flux, current and pair vertices at the phase-1.53 bond. It uses separate checkpoints from the four-term chain and does not impose its antiunitary current blocks. A direct state-vector test checks 1,538 quantities per parity and the output round trip.

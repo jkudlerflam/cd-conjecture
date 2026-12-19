@@ -2,6 +2,10 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Independent energy and flux test for phase 1.53
+
+**[Measurement protocol and dense checks.]** The [phase-1.53 qubit driver](contrib/qubit_p153_vertex_20261219/README.md) contracts nine centre probes between the same current windows on the archived 128- and 256-site states. Both parities pass an independent 12-site test to below $9\times10^{-15}$ absolute error.
+
 ## 2026-12-19 — Exponential density and pressure in the physical qubit chain
 
 **[Proved.]** The [tilted pressure law](contrib/qubit_cluster_20261219/ANGULAR_LAW.md) on the resonance side $q<q_*$ has cubic coefficient $C_3(1-q/q_*)$. At the atomic chemical potential, [unrestricted microscopic density](contrib/qubit_cluster_20261219/EXPONENTIAL_SPIN.md) satisfies $\sin^2(2k)\log(1/\rho_{\rm spin})\to q_*$ under explicit exponential hierarchies of pairing and temperature.

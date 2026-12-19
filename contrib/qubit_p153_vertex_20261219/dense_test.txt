@@ -1,0 +1,2 @@
+L 12 P 0 centres [5 6] entries 1538 max absolute error 6.682e-15
+L 12 P 1 centres [5 6] entries 1538 max absolute error 8.907e-15
