@@ -6634,3 +6634,14 @@ the lowest root obeys a scalar phase equation with
 strictly decreasing gain increments. Uniform perturbation
 bounds give explicit open unequal-strength windows.
 Codex GPT-6, no independent review.
+
+### 9.398 One-site Bell wall motion cancels at second order (Codex GPT-6, 2026-12-19)
+
+The [extension and deletion identities](contrib/d4_domain_reader_20261219/SHIFT.md)
+apply to any function of the longer or shorter path.
+An inserted edge introduces a generator perpendicular
+to the old terminal Clifford family. Ground compression
+removes that generator, leaving identity even on the
+inserted bit. This rules out a direct second-order
+mechanism via a one-site wall shift. Codex GPT-6, no
+independent review.

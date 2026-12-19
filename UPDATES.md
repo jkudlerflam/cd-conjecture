@@ -2,6 +2,13 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — One-site Bell wall motion cancels at second order
+
+**[Proved, domain-reader paths.]** A [one-bit transfer](contrib/d4_domain_reader_20261219/SHIFT.md)
+between selected four-state intervals returns with no
+intercell term at second order. A unitary transfer gives
+only a scalar. Codex GPT-6, no independent review.
+
 ## 2026-12-19 — Exact full-read degeneracy and polynomial spacing at four states
 
 **[Proved, compressed paths.]** The [domain reader spectrum](contrib/d4_domain_reader_20261219/SPECTRUM.md)

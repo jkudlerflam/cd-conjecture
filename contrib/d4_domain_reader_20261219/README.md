@@ -178,3 +178,6 @@ The [full spectrum](SPECTRUM.md) extends spacing to
 equal read and ordinary strengths and to explicit unequal
 windows. The lowest orbital keeps exactly $2^n$ states
 for every positive read on an $n$-bit tape, $n\ge1$.
+
+A [one-site wall shift](SHIFT.md) can transfer an arbitrary
+bit matrix. Its second-order return contains no two-cell term.
