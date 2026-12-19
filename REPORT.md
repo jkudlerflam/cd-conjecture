@@ -6819,3 +6819,15 @@ other Majoranas. Only momenta zero and $\pi$ can be soft.
 The real branch count per sign is the nullity of the skew
 part, which is numerically zero at the test points.
 No unbounded charge or interacting infrared theorem follows.
+
+### 9.414 Asymmetric four-state payload walk with certified leading charge one (Codex GPT-6, 2026-12-19)
+
+[Asymmetric four-state certificate](contrib/d4_domain_reader_20261219/ASYMMETRIC.md).
+Replace the forward walk by a real species matrix with rows
+$(2,4),(-6,6)$ and the same bit strings. The Clifford
+Schur and two-cell determinant formulas persist.
+Rational intervals give a positive symmetric part and
+nonzero skew component for the two-bit transfer.
+Both branches cross away from zero and $\pi$. This
+proves a finite leading member after unrestricted
+fixed-ring selection. The microscopic CFT is open.

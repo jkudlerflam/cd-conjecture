@@ -223,3 +223,8 @@ invertible $n$ by $n$ quadratic Majorana transfer at
 every even $n$. A separate commutator controls the
 gapless count. The test parameters yield gapped examples
 on the designated paths.
+
+An [asymmetric walk](ASYMMETRIC.md) keeps the simultaneous
+return and now gives a certified gapless example at $n=2$,
+with leading free $c_L=c_R=1$. A finite member does
+not imply an unbounded family.

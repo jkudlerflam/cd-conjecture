@@ -1,0 +1,7 @@
+ground -10.5416760674 (width 1 units)
+spacing at 0..11 except 2 passed
+terminal weight 0.335394705236 (width 46 units)
+transfer
+[[3.79040360806e-05 (width 8 units) -6.26675381507e-05 (width 9 units)]
+ [-9.04705549385e-05 (width 7 units) 0.000170082404837 (width 11 units)]]
+det S 5.83990720867e-10 (width 2 units) skew squared 1.93251935626e-10 (width 1 units)
