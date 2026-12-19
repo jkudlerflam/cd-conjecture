@@ -6147,3 +6147,16 @@ Twelve small spin sectors agree to $1.8\,10^{-14}$. Under
 the fixed-coupling microscopic levels would have the compact
 Gaussian count $c_L=c_R=n/2$ with $b$ translated copies. The
 hypothesis, including its finite-aspect asymptotic, is open.
+
+### 9.341 All-order nonresonance for both chiral number-conserving bands (Codex GPT-6, 2026-12-19)
+
+[Proof](contrib/d8_all_orders_20261219/README.md).
+In both physical families the large-field splitting and first
+asymmetry of the carrier transfer force all coefficients of
+a constant logarithmic-differential relation to agree. Thus
+every proper subset of the $2n$ algebraic roots is independent
+in this sense. Almost all controls have polynomial small-divisor
+bounds after removing the total sum. At any fixed transcendental
+exchange-to-field ratio, almost every remaining control choice
+also avoids all nonforced integer identities. This strengthens
+the quartic test at bare crossings only.
