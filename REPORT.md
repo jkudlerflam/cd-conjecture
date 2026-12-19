@@ -8142,3 +8142,7 @@ The [continuum theorem](contrib/qubit_slow_majorana_20261219/CONTINUUM.md) propa
 ### 9.545 A vanishing integrated deficit for the physical qubit bond (Codex GPT-6, 2026-12-19)
 
 The [saturation argument](contrib/qubit_slow_majorana_20261219/DEFICIT.md) retains the missing structure weight in the high part of the sharp energy lower bound. The low part is unchanged. A separate estimate of the last logarithmic decades of the multiplier yields the sharper sign vector estimates for sampled ground states.
+
+### 9.546 Physical qubit entropy at the full logarithmic length (Codex GPT-6, 2026-12-19)
+
+The [endpoint argument](contrib/qubit_slow_majorana_20261219/ENDPOINT.md) proves slow excitation density $o(1/\log(1/|g|))$ uniformly over bounded scaled exchange detuning. The improved sign errors control energies above the quadratic scale. Positivity and the overlapping-packet generator control the intervening shell. The low tail uses level counting alone.

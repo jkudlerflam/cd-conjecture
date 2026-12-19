@@ -2,6 +2,10 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Physical qubit entropy at the full logarithmic length
+
+[Proved.] The [entropy crossover](contrib/qubit_slow_majorana_20261219/ENDPOINT.md) includes $\ell\asymp\log(1/|g|)$ in invariant thermodynamic ground states. The coefficient is $1/3$ there for all $h=O(g^2)$.
+
 ## 2026-12-19 — A vanishing integrated deficit for the physical qubit bond
 
 [Proved.] The [staggered structure deficit](contrib/qubit_slow_majorana_20261219/DEFICIT.md) integrated against logarithmic momentum scale is $o(1)$ for invariant states within $o(g^2)$ of the minimum. The distant sign errors improve to $o(1/\sqrt{\log(1/|g|)})$ for bounded scaled detuning.
