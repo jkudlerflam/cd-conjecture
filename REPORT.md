@@ -5976,3 +5976,13 @@ rings the C indicators track one common phase. The cost of
 incompatibility is at least a constant times $t^2/n^3$ on the
 near-threshold schedule. The [polynomial dependence argument](contrib/d3_range3_20261219/ORDER.md)
 includes the period in the surface and Hamming estimates.
+
+### 9.327 A linear complete-graph gap for arbitrary qubit transfer phases (Codex GPT-6, 2026-12-19)
+
+**[Proved]** Pair bras $(0,-1,1,z_i-z_j)$ with $z_i$ on a
+common curve of bounded length have gap $\Theta(L)$ on the
+complete graph. The proof combines an exact symmetric-centre
+identity, a fixed small-cluster approximation at one starting
+size and a deletion inequality. [Argument and tests](contrib/qubit_elliptic_20261219/README.md).
+This is an auxiliary estimate for the elliptic rank-one
+nearest-neighbour qubit parents.
