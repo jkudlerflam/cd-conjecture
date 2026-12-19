@@ -2,6 +2,13 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Parity-changing expectations with widely separated speeds
+
+**[Proved.]** A [two-stage packet bound](contrib/majorana_odd_weight_20261219/TWO_SPEEDS.md)
+controls odd spin expectations by fast and slow
+excitation densities. Its constants stay bounded as the
+ratio of speeds tends to zero.
+
 ## 2026-12-19 — A fast critical chain coexists with twelve slow Majoranas
 
 **[Proved, two successive coefficients.]** A [modified

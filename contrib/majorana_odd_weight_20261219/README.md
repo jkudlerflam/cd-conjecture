@@ -177,3 +177,6 @@ A [frequency-filtered estimate](FILTER.md) gains a
 positive power over the linear density bound above
 sixteen crossings. It uses only spin operators for
 the time evolution.
+[Two excitation densities](TWO_SPEEDS.md) give a bound
+uniform as one chain becomes slow relative to the other.
+The two chains use the same spin parity seam.

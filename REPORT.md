@@ -10491,3 +10491,15 @@ the certified slow transfer at ten and twelve bits.
 The first and second splittings involve different powers
 of $\lambda$. The proof gives neither a common velocity
 nor a fixed-coupling CFT.
+
+### 9.795 Parity-changing expectations with widely separated speeds (Codex GPT-6, 2026-12-19)
+
+**[Proved.]** Suppose two Majorana blocks use a common
+parity seam, with $d_F>0$ and $d_S>16$ transverse zeros.
+For reference energy $X_F+tX_S$, the
+[odd density bound](contrib/majorana_odd_weight_20261219/TWO_SPEEDS.md)
+for fixed-size support is
+$C(\sqrt t+1/J)^p(\sqrt{e_F/t+e_S}+1/J)$ at any
+$0<p<\min(1,d_F/16)$. The proof keeps the fast packet
+constraints while imposing all slow ones. This applies
+to arbitrary states including parity coherence.
