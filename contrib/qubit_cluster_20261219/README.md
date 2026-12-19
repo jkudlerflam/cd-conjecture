@@ -340,3 +340,7 @@ limit. The [density and pressure rates](EXPONENTIAL_SPIN.md)
 at the atomic chemical potential survive in the
 unrestricted physical chain with exponentially small
 pairing and temperature.
+
+At the empty edge the [dressed one-particle coefficient](ATOM.md)
+has a negative shift through fourth order in the physical
+pairing, with an explicit positive three-particle inverse.

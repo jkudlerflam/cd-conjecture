@@ -9854,3 +9854,15 @@ dimension $1/8$. The physical thermodynamic crossover covers
 $\epsilon^5\ll\theta\ll\epsilon^4$ near the transverse critical
 field. The leading charge here is $c_L=c_R=1/2$, with
 no fixed-coupling identification.
+
+### 9.739 The dressed qubit atom has a negative fourth-order shift (Codex GPT-6, 2026-12-19)
+
+[At the empty edge of the symmetric qubit](contrib/qubit_cluster_20261219/ATOM.md)
+the physical fourth-order atom minus vacuum difference
+has bare part $26-16u+8z$ in scaled coefficient units.
+A three-body inverse at momentum $\pi$ has gap at least
+$3u-13-2z$. It gives the connected dressing and an
+exponentially local generator with zero order-one output
+on the vacuum and the constant atom. This is a coefficient
+identity, including on the binding side where the atom
+need not select the phase.
