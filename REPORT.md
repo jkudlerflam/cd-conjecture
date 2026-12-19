@@ -8186,3 +8186,7 @@ The [phase proof](contrib/vacancy_seam_20261219/FOCK.md) compares the physical s
 ### 9.556 Vacancy estimates on a full spectral window (Codex GPT-6, 2026-12-19)
 
 The [window argument](contrib/vacancy_seam_20261219/WINDOW.md) takes the supremum on the incoming spectral subspace throughout both gap compressions and the packet semigroup. The latter only pays exponential growth on a scale below all retained packet energies. This makes it possible to project and reuse a low trial vector.
+
+### 9.557 Putting the charge insertion at a moving particle (Codex GPT-6, 2026-12-19)
+
+The [anchored construction](contrib/vacancy_seam_20261219/CUT.md) uses output position pairs and averages the physical origin, also for odd rings. A one-body trace-norm tail bound and degree truncation estimate allow finite-support use of the line identities in the low spectral window. An interacting energy comparison still requires the matrix element estimates.
