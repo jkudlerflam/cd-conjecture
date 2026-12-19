@@ -9958,3 +9958,14 @@ $80.1681695807304\pm1.5\times10^{-11}$. At $u=9/2$ it is
 $82.9621165405560\pm3.5\times10^{-13}$. The
 [residual and tail certificate](contrib/qubit_cluster_20261219/QUARTET_BOUND.md)
 uses no positive gap. Finite-density locking is separate.
+
+### 9.749 The atom shift at an angular qubit resonance (Codex GPT-6, 2026-12-19)
+
+[Proved.] In the moving gauge the dressed atom shift is the
+local neutral row after the pair rotation minus a positive
+three-particle inverse at momentum $\pi-2k$. The column is
+exponentially localized. The complex one-particle kernel
+left after subtracting the shift costs $O(d+\sqrt{\rho m})$
+per site by the real insertion profiles. See
+[(26)–(28)](contrib/qubit_cluster_20261219/MOVING_ATOM.md)
+for the unrestricted comparison after the penalty reduction.

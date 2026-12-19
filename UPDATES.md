@@ -2,6 +2,12 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — The atom shift at an angular qubit resonance
+
+[Proved.] A [moving-minimum formula](contrib/qubit_cluster_20261219/MOVING_ATOM.md)
+computes the even analytic physical atom shift near the tilted
+resonance. A current bound controls the resulting complex hopping.
+
 ## 2026-12-19 — Bounding the gapless quartet pressure at the qubit threshold
 
 [Proved, computer-assisted.] At $u_c$ the infinite four-particle
