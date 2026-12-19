@@ -34,6 +34,12 @@ data scale $t^2/4$. This schedule is preferable for the
 coefficient hierarchy. The original version below introduces
 the physical records with fewer terms.
 
+**[Proved at fixed couplings]** [Physical marker order](ORDER.md)
+holds on sufficiently long rings in all three schedules. In
+particular the P indicator has a Bragg peak, incompatible sizes
+have a positive cost and low momenta are replicated with an
+exponentially small energy error.
+
 The original construction has a stronger coefficient hierarchy and
 more transition supports than the [other six-state trimer](../d6_trimer_20261218/README.md).
 It uses two mobile species and obtains a quadratic return

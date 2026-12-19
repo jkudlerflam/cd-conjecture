@@ -2,6 +2,10 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Order and momentum copies at fixed couplings for the six-state records
+
+[Proved] [All three schedules](contrib/d6_recorded_20261219/ORDER.md) have physical marker order. At fixed target $n$ the matched model has a cost of order at least $t^2$ on incompatible lengths and exponentially close levels under momentum shifts of $2\pi/(n+4)$.
+
 ## 2026-12-19 — A fixed-radius improvement for the recorded chains
 
 [Proved] [Using the exact inverse only on matched tapes](contrib/small_marker_order_20261219/FIXED.md) removes the logarithmic losses from the four- and five-state three-site results at fixed target length. The physical four-state momentum error is bounded by $C t^4 e^{-cL}$.

@@ -55,7 +55,10 @@ now selects any even $n$ and gives free $c_L=c_R=n/2$ at the first
 data-dependent order for sufficiently small fixed readout. Its
 asymmetric transfer has positive symmetric part. The proof allows
 multiple crossings and takes the weak-coupling limit on finite rings
-first. Its term count and hierarchy are substantial.
+first. [At fixed small couplings](contrib/d6_recorded_20261219/ORDER.md)
+the markers have a physical Bragg peak and low momentum copies
+with exponentially small energy differences. The [matched bond](contrib/d6_recorded_20261219/HIERARCHY.md)
+has spacing scale $t^2/4$ with 15 reversible transitions.
 
 Also at **d=6** a [single-species trimer](contrib/d6_trimer_20261218/README.md)
 has $2n$ simple leading Majorana crossings with no accidental integer

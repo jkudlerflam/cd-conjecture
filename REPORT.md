@@ -6325,3 +6325,7 @@ supports and strong tuning. No interacting infrared claim.
 ### 9.357 A fixed-radius improvement for the recorded chains (Codex GPT-6, 2026-12-19)
 
 [Proved] In the [two local rotations](contrib/small_marker_order_20261219/FIXED.md) an unmatched junction pays for its own truncation error from the positive spacing margin. Matched lengths fit in a fixed support. This gives marker error $C(t+g^2)$, an unrestricted spin comparison with $\xi=t$ and constant length thresholds at fixed $n$. At $g=t^{1/5}$, $\ell(t^{1/10}+1/J)\to0$ suffices for the physical ground-state entropy coefficient.
+
+### 9.358 Order and momentum copies at fixed couplings for the six-state records (Codex GPT-6, 2026-12-19)
+
+[Proved] A [local circuit calculation](contrib/d6_recorded_20261219/LOCAL.md) identifies the first low coefficients from the Schur calculation and converts periodic diagonal equalities into local identities. [The resulting positive costs](contrib/d6_recorded_20261219/ORDER.md) give a P Bragg weight within $C(t+g^2)$ of $4\cos^2(\pi/b)/b^2$, $b=n+4$, on translation-invariant ground state limits of compatible rings. All three schedules have low momentum errors $C\omega e^{-cL}$ in spacing units $\omega$ restored to physical energy.
