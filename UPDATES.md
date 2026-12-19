@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — A calibration-free four-pair test and the role of the boundary means
+
+[Numerical and conditional.] For the [qubit pair quadratures](contrib/qubit_pair_vertex_20261219/ROTATIONS.md),
+global rotations of the even moments require a 6.67%
+correction at 128 and 2.33% even or 1.83% odd at
+the matched 256 placement. Including all shifted
+placements at 256 raises these to 8.01% and 4.41%.
+
 ## 2026-12-19 — Four-window qubit vertex tests at 256 in both parities
 
 [Numerical.] Both [IAS pair and current runs](contrib/qubit_pair_vertex_20261219/README.md#both-256-site-parities)

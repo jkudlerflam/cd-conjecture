@@ -7111,3 +7111,17 @@ All $D_2$ cycles close within .0062, but the two-current
 test has median residual near .51 when the two vertices
 are on the same side. These filtered measurements provide
 no asymptotic locking or Virasoro charge conclusion.
+
+### 9.439 A calibration-free four-pair test and the role of the boundary means (Codex GPT-6, 2026-12-19)
+
+[Proved conditional criteria, numerical.] For four
+[staggered vertex windows](contrib/qubit_pair_vertex_20261219/ROTATIONS.md),
+quarter-turn symmetry exchanges the mixed moments at
+complementary position pairs independently of the relative
+normalization. Exact interval feasibility gives matching
+minimum errors for quarter turns and continuous rotations
+of these even tensors. A separate Gaussian common-phase
+constraint incorporating the boundary means requires
+at least 2.67% even and 2.14% odd changes over all
+256 placements. The latter point test can be affected
+by smearing.

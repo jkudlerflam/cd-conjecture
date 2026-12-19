@@ -306,3 +306,8 @@ The read-only recipes for [128](spans_even128.job.json),
 [256 even](spans_even256.job.json) and
 [256 odd](spans_odd256.job.json) use the original
 three checkpoints.
+
+A [separate rotation analysis](ROTATIONS.md) fits the
+even tensors before Gaussian factorization and tests
+the nonzero one-point functions under the common-phase
+Gaussian assumption.
