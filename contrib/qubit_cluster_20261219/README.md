@@ -376,3 +376,8 @@ center at fixed $u>u_c$.
 extend the shifted physical result through the quartet scale
 for all $q<q_*$. An [additional local rotation](DRESS_STATES.md)
 transfers the Poisson and interval-entropy conclusions throughout.
+
+[Thermal phase averaging](THERMAL_PHASE.md) determines the entire
+physical interval state and its entropy even on the symmetric
+line at positive scaled temperature. At zero temperature and
+very small tilt the phase question remains.

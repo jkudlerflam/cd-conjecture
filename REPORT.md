@@ -10007,3 +10007,14 @@ response. [Two variational tests (34)–(37)](contrib/qubit_cluster_20261219/FOU
 give a power error relative to the actual number-conserving gas
 pressure, without assuming a rate in its continuum limit.
 The correcting unitary is small on scaled intervals.
+
+### 9.754 Full thermal interval state on the symmetric qubit line (Codex GPT-6, 2026-12-19)
+
+[Proved.] Local twists with independent signs give (38), a bound
+on the phase sensitivity of a pressure near optimizer. The power
+comparison to the conserving gas suffices on blocks longer than
+the observation interval. Thus [the physical interval state](contrib/qubit_cluster_20261219/THERMAL_PHASE.md)
+is the number-diagonal Poisson mixture also at zero tilt
+for $t\ge\lambda^\eta$ with some $\eta>0$ in (29), including
+bounded nonzero quartet ratios. The zero-temperature question
+at very small angles remains open.

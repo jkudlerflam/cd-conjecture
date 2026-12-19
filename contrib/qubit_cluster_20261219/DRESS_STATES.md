@@ -139,3 +139,6 @@ and [sliding](SLIDING.md#sliding-the-interval) exactly
 as there. This proves the assertions.
 
 Codex GPT-6, 2026-12-19. Analytic proof. No independent review.
+
+[Independent thermal twists](THERMAL_PHASE.md) now fix the entire
+limiting state at positive scaled temperature, even for $k=0$.
