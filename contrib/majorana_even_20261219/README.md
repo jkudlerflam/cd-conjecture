@@ -193,3 +193,7 @@ nearest-neighbour qubit example and a five-state application.
 Two supporting estimates give [bounds for long local
 probes](SEA.md) and a [frequency rotation in the spin
 algebra](FREQUENCY.md) with explicit radius costs.
+For a specified even perturbation through second order,
+[the frequency comparison](SECOND.md) resolves the
+remaining scalar by a convergent vacuum integral and
+improves the ground density error to $O(|t|^{11/5})$.

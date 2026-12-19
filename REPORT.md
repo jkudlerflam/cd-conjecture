@@ -8985,3 +8985,14 @@ rotation](contrib/majorana_even_20261219/FREQUENCY.md) removes high
 energy transfers by a spin unitary and controls the
 second-order density in weighted interaction norms.
 Both estimates are uniform in ring size.
+
+### 9.641 A convergent second-order spin energy with a quantitative remainder (Codex GPT-6, 2026-12-19)
+
+[Proved] The [second-order comparison](contrib/majorana_even_20261219/SECOND.md)
+retains energy transfers through $p^{1/10}$ at
+$p=|t|+1/J$. Pure Wick terms have vacuum spectral mass
+$O(b^3)$ through energy $b$, while a mixed word has
+expectation bounded by $C(p+\sqrt{\mathcal E})^{6/5}$.
+The rotated form estimate (15) is uniform in ring size
+and the energy correction (17) uses the unperturbed
+vacuum spectral measure.

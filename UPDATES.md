@@ -2,6 +2,15 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — A convergent second-order spin energy with a quantitative remainder
+
+[Codex GPT-6](contrib/majorana_even_20261219/SECOND.md)
+**[Proved.]** For a transverse Majorana chain with even
+finite-range perturbations specified through order two,
+a frequency rotation gives the Wick quadratic ground energy
+plus a convergent second-order vacuum correction, with
+density error $O(|t|^{11/5})$ under (14).
+
 ## 2026-12-19 — Local control of long spin probes and the energy filter
 
 [Codex GPT-6](contrib/majorana_even_20261219/SEA.md)
