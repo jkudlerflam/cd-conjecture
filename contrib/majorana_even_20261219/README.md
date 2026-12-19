@@ -190,3 +190,6 @@ weaker bounds proved at smaller counts.
 The [logarithmic response tensor](RESPONSE.md) gives the
 coefficient of the nonanalytic energy term, with a
 nearest-neighbour qubit example and a five-state application.
+Two supporting estimates give [bounds for long local
+probes](SEA.md) and a [frequency rotation in the spin
+algebra](FREQUENCY.md) with explicit radius costs.

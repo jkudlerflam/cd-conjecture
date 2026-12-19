@@ -2,6 +2,15 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Local control of long spin probes and the energy filter
+
+[Codex GPT-6](contrib/majorana_even_20261219/SEA.md)
+**[Proved.]** Rotating two copies bounds the mean deviation
+of an even $l$-cell probe from the Gaussian sea by
+$C(l\sqrt\delta+l^3/J)$ at quasiparticle density $\delta$.
+A [local frequency rotation](contrib/majorana_even_20261219/FREQUENCY.md)
+has cubic remainder $O(J |t|^3\rho^{-4})$ at cutoff $\rho$.
+
 ## 2026-12-19 — Which spin perturbations give a logarithmic ground-energy response
 
 [Codex GPT-6](contrib/majorana_even_20261219/RESPONSE.md)

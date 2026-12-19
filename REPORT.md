@@ -8975,3 +8975,13 @@ error. It also controls one-sided slopes. The five-state
 ground density responds to an arbitrary small physical
 bond with quadratic precision when the remaining
 comparison errors meet the stated bounds.
+
+### 9.640 Local control of long spin probes and the energy filter (Codex GPT-6, 2026-12-19)
+
+[Proved] A [two-copy estimate](contrib/majorana_even_20261219/SEA.md)
+works for non-Gaussian states and long local probes without
+expanding in exponentially many monomials. The [frequency
+rotation](contrib/majorana_even_20261219/FREQUENCY.md) removes high
+energy transfers by a spin unitary and controls the
+second-order density in weighted interaction norms.
+Both estimates are uniform in ring size.
