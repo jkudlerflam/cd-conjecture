@@ -1,0 +1,3 @@
+root counts and 80 quartic determinants checked
+80 generated speed models and ten oversized cross blocks checked
+120 simultaneous nuclear norm decompositions checked

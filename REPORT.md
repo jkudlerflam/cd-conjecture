@@ -8078,3 +8078,7 @@ The [thermal multitime proof](contrib/qubit_slow_majorana_20261219/THERMAL_TIME.
 ### 9.529 An exact five-moment test on the four qubit probes (Codex GPT-6, 2026-12-19)
 
 [Two Hankel matrices](contrib/qubit_joint_moments_20261219/README.md) encode the direct strip blocks and the periodic powers two through four with the inverse first power missing. Equal kernels are necessary for exact realization and unnecessary for the infimum over correction budgets. Primal and dual integer witnesses bound the joint fit and both separate fits. The bounds measure mismatch between finite data and oscillator identities, without a bound on physical corrections.
+
+### 9.530 Exact current speed ranges from the qubit strip flux (Codex GPT-6, 2026-12-19)
+
+The [bounded-speed completion](contrib/qubit_flux_speeds_20261219/README.md) splits every interior velocity over the interval endpoints while attenuating its cross block. A simultaneous nuclear-norm decomposition proves rank-one tests are sufficient. Exact quartics check nine strip fits. The bound pertains to the given direct-moment identities, with arbitrary multiplicities and no estimate of lattice errors.
