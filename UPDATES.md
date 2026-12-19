@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — A low-ratio period-five bond
+
+[Computer-assisted proof.] A [period-five marker](contrib/d4_long_marker_20261219/SIMPLE.md)
+uses only coefficient magnitudes 1 and 1.1 at physical
+$d=3$ or $4$. Integer elimination on at most 64 dimensions
+and a positive tail bound give a gap of at least 0.0066
+on all compatible rings.
+
 ## 2026-12-19 — Arbitrary marker lengths with two carrier letters
 
 [Proved.] A [two-carrier nearest-neighbour marker](contrib/d4_long_marker_20261219/README.md)

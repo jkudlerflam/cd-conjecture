@@ -7583,3 +7583,16 @@ the length test, with sufficient scale $O(n^6)$. The four-state
 bond has five reversible matrix-unit pairs. Carrier positions
 are exactly conserved, so tape traversal and growing charge
 remain open.
+
+### 9.479 A low-ratio period-five bond (Codex GPT-6, 2026-12-19)
+
+[Computer-assisted proof.] A [period-five marker](contrib/d4_long_marker_20261219/SIMPLE.md)
+uses only coefficient magnitudes 1 and 1.1 at physical
+$d=3$ or $4$. Integer elimination on at most 64 dimensions
+and a positive tail bound give a gap of at least 0.0066
+on all compatible rings.
+The selection holds on an interval of carrier prices.
+At the endpoint the four-state version allows arbitrary
+positive bit gaps between length-four markers. It has
+five reversible pairs in the displayed basis and still
+needs data transport.

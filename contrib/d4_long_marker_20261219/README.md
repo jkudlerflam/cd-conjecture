@@ -31,6 +31,10 @@ central charge. Using the same two letters for long
 markers and for individual mobile carriers is a key
 ingredient in [the three-site model](../d4_range3_20261219/README.md).
 
+The [period-five special case](SIMPLE.md) has no
+large scale and only coefficient magnitudes 1 and
+1.1 at an explicit point of its packed interval.
+
 ## Physical bond
 
 Use $C$ also for its on-site projector, $X=|A\rangle
