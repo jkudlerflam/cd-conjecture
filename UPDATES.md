@@ -2,6 +2,15 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Alternating order and a physical qubit parity gap
+
+[Proved at fixed couplings.] For $u\ge139/200$ and fixed
+$\mu>4u-14/3$ the [physical qubit
+chain](contrib/qubit_cluster_20261219/PACKED_ORDER.md)
+has alternating and string order at sufficiently small pairing.
+On even rings the ground parity is $(-1)^{L/2}$ and changing
+parity costs order $\epsilon^2$.
+
 ## 2026-12-19 — The physical qubit edge shifts on the fourth-order temperature scale
 
 [Proved.] A [many-hole comparison](contrib/qubit_cluster_20261219/SHIFT.md)

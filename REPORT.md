@@ -9583,3 +9583,16 @@ pressure law on the physical temperature scale $\epsilon^4$
 after the thermodynamic limit, with the certified shift (48).
 The result concerns the scaled crossover and leaves fixed
 pairing criticality open.
+
+### 9.694 Alternating order and a physical qubit parity gap (Codex GPT-6, 2026-12-19)
+
+[Proved.] Embedding the [eight-site positive
+certificate](contrib/qubit_cluster_20261219/PACKED_ORDER.md)
+on variable-length token words gives local costs for $11$
+and $00$ in the rotated physical model. Occupation tests
+give the two-phase law and momentum replication. The signs
+obtained by multiplying successive occupation parities
+have primitive period four on perfect words. Applying the
+interval estimates to them gives a uniform wrong-parity gap
+and even-length string order with error $O(\epsilon^4)$.
+This leaves the neutral gap above the doublet open.

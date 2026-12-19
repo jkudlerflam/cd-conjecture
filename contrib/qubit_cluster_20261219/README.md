@@ -236,3 +236,7 @@ transfers the combined shift $\alpha(u)$ to the physical
 pressure. At $z=\epsilon^2 b$ the limiting density
 deficit divided by $|\epsilon|$ is
 $\sqrt{(b-\alpha(u))_+}/(4\pi\sqrt u)$.
+At fixed $\mu>4u-14/3$ and sufficiently small fixed pairing
+the [physical chain](PACKED_ORDER.md) has alternating
+occupation and string order. The gap to the opposite
+particle parity is comparable to $\epsilon^2$.
