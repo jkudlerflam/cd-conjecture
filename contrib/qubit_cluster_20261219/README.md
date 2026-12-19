@@ -309,3 +309,7 @@ entropy then equals the Shannon entropy of the count law.
 Centred on the moving atomic valley, the real part of
 the tilted excess has an [algebraic resonance curve](RESONANT_ANGLE.md)
 with uniform profile bounds through every count.
+A [circulation estimate](CIRCULATION.md) on the tilted
+resonance proves global nonbinding through particle
+counts of order $1/|\sin 2k|$. The estimate includes
+the imaginary hopping and is uniform over momenta.

@@ -9705,3 +9705,7 @@ $1.53$. These are results near maximal density.
 ### 9.710 Algebraic resonance in the moving atomic gauge (Codex GPT-6, 2026-12-19)
 
 **[Proved.]** In the [atomic momentum gauge](contrib/qubit_cluster_20261219/RESONANT_ANGLE.md) the real gradient matrix changes by a bulk Laplacian coefficient and an end diagonal. A two-site elimination fixes its half-line resonance and gives profile and triple bounds uniform in the particle count for small tilts. The imaginary hopping requires a separate estimate.
+
+### 9.711 No binding through a growing count on the tilted qubit resonance (Codex GPT-6, 2026-12-19)
+
+**[Proved.]** In the [tilted gas](contrib/qubit_cluster_20261219/CIRCULATION.md), combine the currents of both particles near a contact. The resulting staircase path bounds a union of squares, whose circulation costs only squared differences. Inserting sorted spectators gives at most linear multiplicity in the count. Errors near a third particle are paid by triple exclusion.
