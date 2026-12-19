@@ -105,3 +105,9 @@ here with [the listed dependencies](requirements.txt), about
 The [spin calculation](series.py) works in all spin columns
 and tests the remainder after removing the six allowed terms.
 [Reduction and cancellation proof](REDUCTION.md).
+
+[Physical comparison](PHYSICAL.md) proves period-five wall
+order at weak fixed hopping. On compatible invariant ground
+limits $S(5\ell)=(1/2+o(1))\log\ell$ for $1\ll\ell\ll1/t$.
+It also matches the six-slope thermal coefficient and
+centred levels in simultaneous limits.

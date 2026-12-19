@@ -8888,3 +8888,13 @@ old quasiparticle density is $O(\sqrt\varepsilon+|t|+1/J)$
 at excess density $\varepsilon$. This improves simultaneous
 thermal, entropy and finite-level windows. A fixed-coupling
 interacting CFT does not follow.
+
+### 9.632 The six-mode qutrit has physical entropy coefficient one half in a moving window (Codex GPT-6, 2026-12-19)
+
+[All-sector qutrit comparison](contrib/d3_six_20261219/PHYSICAL.md).
+**[Proved.]** The weak spin perturbations preserve the local
+wall payment after subtraction of their cell mean. A fifth-order
+local rotation and even perturbation control give ground-state
+entropy coefficient $1/2$, the six-slope thermal coefficient
+and five copies of the centred finite spectrum at $Jt\to0$.
+The microscopic infrared limit at fixed hopping remains open.

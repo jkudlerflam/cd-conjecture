@@ -2,6 +2,15 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — The six-mode qutrit has physical entropy coefficient one half in a moving window
+
+[Codex GPT-6](contrib/d3_six_20261219/PHYSICAL.md)
+**[Proved.]** Period-five wall order persists at small fixed
+hopping. Retaining the full parity-even fifth coefficient
+gives $S(5\ell)=(1/2+o(1))\log\ell$ for $1\ll\ell\ll1/t$
+in compatible invariant ground limits, and six-slope free
+energy for $t^5\ll T\ll t^4$.
+
 ## 2026-12-19 — Even interactions keep free scaling beyond the extensive norm estimate
 
 [Codex GPT-6](contrib/majorana_even_20261219/README.md)

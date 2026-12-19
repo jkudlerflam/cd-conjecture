@@ -57,6 +57,9 @@ at relative hop $1+2i$. A [different tuned period-five
 bond](contrib/d3_six_20261219/README.md) reaches leading free
 $c_L=c_R=3/2$ with unequal velocities. It adds a weak longitudinal
 field and $XX$ coupling and adjusts $YX$ through fourth order.
+[Physical wall order](contrib/d3_six_20261219/PHYSICAL.md)
+holds at small fixed hopping, and the physical interval
+entropy coefficient is $1/2$ for $1\ll\ell\ll1/t$.
 A growing charge remains open.
 
 At **d=4** a [single attractive wall contact](contrib/d4_boundary_20261219/README.md)
