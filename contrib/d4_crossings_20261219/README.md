@@ -370,3 +370,10 @@ thermal and entropy windows to $U\ge\lambda^{-3}$.
 [Fixed-coupling wall order](WALLS.md) also holds
 for both two-label modifications, including periods
 14 and 16 for the ten- and twelve-bit examples.
+
+The [two-label spin comparison](TWO_BLOCKS.md) gives
+[physical thermal and entropy windows](TWO_LIMITS.md).
+On $14\ell$ and $16\ell$ physical sites respectively
+the ten- and twelve-bit ground examples give logarithmic
+coefficients $5/3$ and $2$ for $1\ll\ell\ll\lambda^{-1/2}$
+with early spectator splitting and $U\ge\lambda^{-3}$.

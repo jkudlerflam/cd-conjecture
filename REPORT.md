@@ -7252,3 +7252,15 @@ gives $O(\lambda^{5/2}+1/U)$ for the original schedule.
 The positive second channel retains the full spectator
 term at order two. The sign of the signed spin link
 follows by deforming the open beta chain to disjoint pairs.
+
+### 9.450 Physical entropy coefficients five thirds and two on four states (Codex GPT-6, 2026-12-19)
+
+The [two-label matching argument](contrib/d4_crossings_20261219/TWO_LIMITS.md)
+pays for missing retained cells at scale $\nu$. This changes
+the thermal error to $O(\rho+T e^{-c\nu/T})$ and the
+sample defect bound by the inverse of $\nu$. Both costs
+are small in the stated simultaneous limits. At ten and
+twelve bits the leading thermal constants per cell are
+about $1.0253\,10^{49}$ and $6.7904\,10^{71}$. The
+full-space comparison also applies to the positive channel.
+No infrared conclusion at fixed couplings follows.

@@ -1,0 +1,2 @@
+bits 10 period 14 thermal constant [1.02530008882312e+49 +/- 1.55e+34]
+bits 12 period 16 thermal constant [6.79036085880992e+71 +/- 1.30e+56]

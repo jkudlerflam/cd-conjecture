@@ -44,7 +44,9 @@ in period 16. Its minimum normalized speed is about
 $2.62\times 10^{-72}$. [Both signed examples](contrib/d4_crossings_20261219/WALLS.md)
 have wall order at sufficiently separated fixed couplings, with
 positive incompatible-ring costs and exponentially accurate
-momentum copies. A growing count and the microscopic conformal
+momentum copies. Their [physical interval entropies](contrib/d4_crossings_20261219/TWO_LIMITS.md)
+have logarithmic coefficients $5/3$ and $2$ in simultaneous
+limits with the earlier spectator splitting. A growing count and the microscopic conformal
 limits remain open.
 
 With three-site interactions a [qutrit selector](contrib/d3_range3_20261219/ORDER.md)
