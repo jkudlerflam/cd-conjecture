@@ -1,0 +1,7 @@
+m=4 L=10 mode=1 through 10, 2560 rows, max predicted zero 9.93e-16, hits 773, scaled leading sum 20.697
+m=4 L=14 mode=1 through 14, 57344 rows, max predicted zero 1.6e-15, hits 19548, scaled leading sum 16.418
+m=4 L=18 mode=1 through 6, 45306 rows, max predicted zero 1.99e-15, hits 2308, scaled leading sum 14.655
+m=4 L=26 mode=1 through 5, 60450 rows, max predicted zero 1.99e-15, hits 551, scaled leading sum 12.85
+m=6 L=20 mode=1 through 6, 80960 rows, max predicted zero 4.08e-15, hits 528, scaled leading sum 310.28
+m=6 L=21 mode=1 through 6, 105756 rows, max predicted zero 7.14e-15, hits 802, scaled leading sum 526.28
+m=6 L=21 mode=2 through 6, 105756 rows, max predicted zero 2.84e-15, hits 802, scaled leading sum 276.74

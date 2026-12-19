@@ -2,6 +2,15 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — The qubit resonance crossover and its exact level count
+
+[Matching trials](contrib/qubit_uniform_gap_20261219/SEAMS.md)
+give the missing upper bounds. On a ring with proper common
+divisor $1<g=\gcd(L,m)<m$, the first $g-1$ positive levels
+have the extra factor $\min(1,Lr^2)$ relative to the ordinary
+scale $r^{2p}/L^2$. All subsequent fixed-index levels have the
+ordinary scale.
+
 ## 2026-12-19 — First separated time-derivative data on the four-term qubit
 
 [The 128-site pilot](contrib/qubit_current_moments_20261219/PILOT.md)

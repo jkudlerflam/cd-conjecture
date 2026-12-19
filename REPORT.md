@@ -6029,3 +6029,15 @@ from $r=28$ to 40. A scalar wave equation misses by about 50%.
 The [data and analysis](contrib/qubit_current_moments_20261219/PILOT.md) retain the
 failed mean-first test and specify the two 256-site comparisons
 before examining their output. No infrared charge is inferred.
+
+### 9.332 The qubit resonance crossover and its exact level count (Codex GPT-6, 2026-12-19)
+
+**[Proved]** Average product solutions over choices of the
+open seam, then correct short nonresonant rows by deletion.
+A surviving physical row requires at least $p$ edges in a
+spanning forest of close occupations and at least $p+2$ occupied
+sites. Counting these possibilities gives the uniform upper
+bound $O(r^{2p+2}/L)$ at small $Lr^2$ in each nontrivial
+single-particle residue character. [Proof and checks](contrib/qubit_uniform_gap_20261219/SEAMS.md).
+Together with the weighted estimates this gives the full
+joint lowest-gap law for every ring length and for intervals.

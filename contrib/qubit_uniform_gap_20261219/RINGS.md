@@ -21,6 +21,9 @@ In particular once $Lr^2$ is bounded below by a positive
 constant the extra power in the fixed-size perturbation theory
 is absent from the uniform gap scale.
 
+The [cut average](SEAMS.md) sharpens the second upper bound
+to include the same factor as the lower bound.
+
 ## Reduction on the class-symmetric space
 
 Use (1) of the weighted comparison and restrict its row sum

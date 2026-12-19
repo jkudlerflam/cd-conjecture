@@ -21,7 +21,9 @@ uniform gap is comparable to $r^{2p}/L^2$.
 On [nonclosing rings](RINGS.md) with $g=\gcd(m,L)<m$, the gap
 is comparable to $r^{2p}/L^2$ if $g=1$ or $Lr^2$ stays bounded
 below. For $1<g<m$ only $g-1$ positive levels can fall beneath
-a small fixed multiple of this scale.
+a small fixed multiple of this scale. The [matching upper
+bounds](SEAMS.md) show that these $g-1$ levels have exactly
+the extra factor $\min(1,L r^2)$ up to uniform constants.
 
 ## A weighted comparison for all boundary conditions
 
