@@ -9797,3 +9797,14 @@ The [uncapped inverse problem](contrib/qubit_p153_vertex_20261219/ALL.md) reduce
 ### 9.733 A mobile four-state trimer with exact contact cancellation (Codex GPT-6, 2026-12-19)
 
 The [trimer construction](contrib/d4_guard_rank_20261219/RODS.md) uses the newly classified guard direction. Expansion gives a four-run or a seven-run at a shared guard. Their exact returns and a flip on unguarded sites leave just hopping and an adjustable price. Full regular-word checks through ten sites agree. Intervening data are pinned and this is a marker-motion result.
+
+### 9.734 Periodic trimer levels and the charge creation threshold (Codex GPT-6, 2026-12-19)
+
+[Compressing the periodic rod coordinates](contrib/d4_guard_rank_20261219/SPECTRUM.md)
+gives twisted exterior powers with a total momentum congruence.
+The low-level enumeration is exhaustive on compatible rings
+at rational interior filling. Above $(1-1/\sqrt8)/3$ and below
+close packing all allowed nontrivial vertex dimensions exceed
+two. This concerns the single $c_L=c_R=1$ band of the successive
+limits. Fixed-coupling stability and a growing mode count remain
+separate.

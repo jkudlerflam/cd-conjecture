@@ -134,3 +134,7 @@ The surviving four-site direction gives a [mobile
 trimer](RODS.md). A weak flip of the unguarded data
 cancels its contact energy, giving pure hopping with
 distance-four exclusion at the first active order.
+Its [periodic spectrum](SPECTRUM.md) gives every leading
+compact-boson level and the high-density range in which
+both charge creation and commensurate locking have
+dimension above two.
