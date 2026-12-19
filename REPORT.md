@@ -9224,3 +9224,14 @@ $3x^3+8x^2-8x-32=0$. At $u=1$ the global dimer energy
 is between $-4.51952654$ and $-4.51952653$. The earlier
 bound state calculation fixed one momentum. Many-particle
 stability requires further tests.
+
+### 9.663 Exact no-binding threshold for every cluster size (Codex GPT-6, 2026-12-19)
+
+Fix all but one particle in the [blocked gas](contrib/qubit_cluster_20261219/THRESHOLD.md)
+and share each attraction between its two endpoints.
+The insertion interval form is a quadratic polynomial
+in the Dirichlet Laplacian with two attractive end terms.
+The two-by-two Green matrix is strictly below its
+half-line critical value at every finite length.
+Summing proves $E_N=N(2-2u)$ at $u\ge u_c$ on the line.
+The lower side binds already for two particles.

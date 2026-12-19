@@ -159,3 +159,6 @@ Run `python3 convex.py` from this directory with
 four sign tests and the quoted endpoint enclosures
 by exact arithmetic. [Output](convex.txt).
 Codex GPT-6, 2026-12-19. No independent review.
+The [all-particle comparison](THRESHOLD.md) shows
+$E_N=N E_1$ on the line at and above $u_c$, with a
+strict excess per site at every fixed positive density.

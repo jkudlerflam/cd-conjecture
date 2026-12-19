@@ -1,0 +1,9 @@
+verified the cubic identities and tested 20 Dirichlet matrices
+ring 7 configurations 21
+ring 8 configurations 38
+ring 9 configurations 66
+ring 10 configurations 112
+ring 11 configurations 187
+ring 12 configurations 309
+ring 13 configurations 507
+ring 14 configurations 828
