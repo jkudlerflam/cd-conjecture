@@ -8295,3 +8295,12 @@ after any incomplete cross contraction has an annihilation
 estimate at both ends. This bounds the squared error by $C d_N$.
 The proof uses the measured sign throughout and allows bounded
 detuning. A 12-site calculation checks the Wick split and signs.
+
+### 9.581 Slow density controlled by the remote sign error (Codex GPT-6, 2026-12-19)
+
+**[Proved.]** An [improved kernel tail and dyadic resolvent estimate](contrib/qubit_slow_majorana_20261219/RESOLVENT.md)
+bound the excitation density by the squared sign error plus
+$O((1+\log\lambda)^2/\lambda^2)$. This keeps the same measured
+sample throughout the argument, including inside the normal
+cubic estimate. It gives coefficient $1/3$ at cancellation in
+a longer joint limit on physical qubits.

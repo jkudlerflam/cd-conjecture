@@ -297,3 +297,7 @@ averaging time.
 The [separate creation and annihilation estimates](BALANCED.md)
 use decaying evolution on the pure terms and a sharper
 Gram bound on the mixed ones in the measured state.
+
+The [resolvent estimate](RESOLVENT.md) bounds the
+measured slow excitation density by the squared
+sign error plus $O((1+\log\lambda)^2/\lambda^2)$.
