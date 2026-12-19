@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — How far the mixed qubit arrays are from a product of two pairs
+
+[Numerical.] Including all four probes, the [free-pair
+fit](contrib/qubit_four_current_20261219/FACTOR.md) still
+requires some four-point correction above 2.44% even
+and 2.27% odd at 256. All six minima decrease between
+the two even sizes.
+
 ## 2026-12-19 — Four-current qubit measurements at 256 in both parity sectors
 
 [Numerical.] At physical $d=2$ the [256-site

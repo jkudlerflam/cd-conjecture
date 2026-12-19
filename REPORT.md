@@ -7016,3 +7016,15 @@ probes. The weak $K_1 n n K_1$ pattern requires some
 centered-entry correction exceeding 3.60% even and 3.35%
 odd. These finite measurements do not establish the
 infrared operator assignments.
+
+### 9.431 How far the mixed qubit arrays are from a product of two pairs (Codex GPT-6, 2026-12-19)
+
+[Numerical with exact finite-array witnesses.] The
+[mixed array test](contrib/qubit_four_current_20261219/FACTOR.md)
+flattens two antiunitary-even and two odd insertions at
+six placements, on three saved qubit states. Rational
+cycle obstructions and feasible node values bracket
+the smallest relative entry changes needed for
+factorization. At 256 including the actual pair measurements
+raises the worst minimum to 4.19% even and 3.96% odd.
+These are shape tests of the given finite tensors.

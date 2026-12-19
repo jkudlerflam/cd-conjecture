@@ -201,3 +201,8 @@ a parity comparison at just the larger size do not
 establish asymptotic Gaussianity. The states are saved
 finite-bond-dimension open-chain approximations. Actual
 convergence and off-window corrections remain unbounded.
+
+A [follow-up using all four probes](FACTOR.md) fits
+the entire mixed arrays, including an option to
+let the pair vectors vary freely. It tests whether
+the measured four-point functions can factor at all.
