@@ -2,6 +2,15 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — The single-hole correction to the packed qubit edge
+
+[Proved.] The [isolated fourth-order
+row](contrib/qubit_cluster_20261219/HOLE_ROW.md) after
+subtracting the perfect background equals $u^2/2+2u/3-2/3$
+at saturation. A form estimate controls other fourth-order
+entries at low hole density. The virtual five-hole channel
+is a separate term.
+
 ## 2026-12-19 — A missing sixth-order term on the packed qubit side
 
 [Proved.] Two [exactly cancelled

@@ -224,3 +224,6 @@ On the packed side a [sixth-order cancellation](PACKED_CANCEL.md)
 improves the physical energy error to $O(\epsilon^8)$ in
 penalty units and the fixed-detuning density error to
 $O(\epsilon^6)$.
+The [one-hole fourth-order row](HOLE_ROW.md) at
+the edge is $u^2/2+2u/3-2/3$ in scaled units. A
+separate five-hole correction must be included.

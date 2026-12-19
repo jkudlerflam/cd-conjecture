@@ -9548,3 +9548,13 @@ word and the sixth-order diagonal is zero. Combining this
 with the hole estimate gives an $O(\epsilon^6)$ density
 error at fixed positive detuning for $u\ge139/200$ on
 the packed side. The estimate is uniform in length.
+
+### 9.691 The single-hole correction to the packed qubit edge (Codex GPT-6, 2026-12-19)
+
+[Proved.] A [direct Schur calculation](contrib/qubit_cluster_20261219/HOLE_ROW.md)
+around a single $00$ wall gives the bulk fourth-order
+coefficient $u^2/2+2u/3-2/3+4z/9$ in the staggered
+negative-hop gauge. Counting nearby walls and telescoping
+isolated shifts bounds the difference of the full form from
+this coefficient times the hole count. This does not yet
+include second order in the alternating pair source.
