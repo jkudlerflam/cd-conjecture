@@ -2,6 +2,10 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — A common cap for direct and reflected strip fluxes
+
+[Proved, conditional.] [A phase maximum](contrib/qubit_flux_speeds_20261219/REFLECTION.md) gives the simultaneous cap test for both fluxes with the direct metrics and energies fixed. At 256 the two fluxes together do not increase the infimum cap. Without a cap the reflected metric and energy corrections need at least 13.77% even and 17.81% odd in the full fits.
+
 ## 2026-12-19 — Exact current speed ranges from the qubit strip flux
 
 [Proved criterion, rounded finite data.] A [two-endpoint reduction](contrib/qubit_flux_speeds_20261219/README.md) decides when any number of currents can match both probe metrics, both energy moments and the mixed flux. For the even 256-site fit at cap .3131833 the slowest speed must be below .0366747, versus .0469619 without flux.

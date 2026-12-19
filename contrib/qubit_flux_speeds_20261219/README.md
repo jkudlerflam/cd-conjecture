@@ -216,3 +216,8 @@ Run from here with assertions enabled.
   [output](checks.txt).
 
 All three scripts take a few seconds in total.
+
+The [reflection extension](REFLECTION.md)
+keeps both fluxes under a speed cap. It gives
+a separate exact correction radius for the
+reflected metrics and energies without a cap.

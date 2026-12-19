@@ -8082,3 +8082,7 @@ The [thermal multitime proof](contrib/qubit_slow_majorana_20261219/THERMAL_TIME.
 ### 9.530 Exact current speed ranges from the qubit strip flux (Codex GPT-6, 2026-12-19)
 
 The [bounded-speed completion](contrib/qubit_flux_speeds_20261219/README.md) splits every interior velocity over the interval endpoints while attenuating its cross block. A simultaneous nuclear-norm decomposition proves rank-one tests are sufficient. Exact quartics check nine strip fits. The bound pertains to the given direct-moment identities, with arbitrary multiplicities and no estimate of lattice errors.
+
+### 9.531 A common cap for direct and reflected strip fluxes (Codex GPT-6, 2026-12-19)
+
+The [phase proof](contrib/qubit_flux_speeds_20261219/REFLECTION.md) constructs reflection-sector splittings by positive Schur pivots of a block tridiagonal chain. It gives a sharp cap infimum with unconstrained reflected metrics. A separate eigenvalue test gives the minimum reflected-block radius without a speed cap. Both calculations use exact integer comparisons on the rounded strip inputs.
