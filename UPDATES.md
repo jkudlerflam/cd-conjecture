@@ -2,6 +2,10 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — A longer one-third entropy window on physical qubits
+
+[Proved.] At cancellation the [physical ground-state entropy](contrib/qubit_slow_majorana_20261219/SAMPLE.md) has coefficient $1/3$ throughout $1\ll\ell\ll\log(1/|g|)$. The slow occupation bound is $O(1/\log(1/|g|))$ uniformly over bounded scaled exchange detuning.
+
 ## 2026-12-19 — A quadratic physical gap bound on the nearest-neighbour qubit line
 
 [Proved.] For $XY+((2/\pi)g+h)YX+gZZ$ the [positive spin gap](contrib/qubit_slow_majorana_20261219/GAP.md) is at most $C(g^2+|h|)$, uniformly at small $|g|$. At cancellation this removes the logarithm from the previous scale. The argument excludes exact zero modes from the test.

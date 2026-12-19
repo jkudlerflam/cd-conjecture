@@ -1,0 +1,8 @@
+4 folded spectra and derivative bounds pass
+16 folded spectra and derivative bounds pass
+64 folded spectra and derivative bounds pass
+128 folded spectra and derivative bounds pass
+16 scaled occupation envelope 1.770980
+32 scaled occupation envelope 1.770797
+64 scaled occupation envelope 1.779420
+128 scaled occupation envelope 1.782486

@@ -196,6 +196,8 @@ response across a curve in the scaled variables.
 to an equal mixture of two explicit free states. The
 entropy divided by $\log\ell$ tends to $1/3$ at $\tau=0$
 and $1/6$ at fixed $\tau\ne0$ in stated moving windows.
+For invariant ground states the [stronger occupation bound](SAMPLE.md)
+extends the cancellation window to $1\ll\ell\ll\log(1/|g|)$.
 
 [Uniformity for large detuning](OUTER.md) improves (8)
 and gives entropy coefficient $1/3$ on
