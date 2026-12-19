@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — The physical pair peak in the archived qubit rows
+
+**[Numerical]** Both normal pair distances peak at $\pi$ in
+both fitting windows on the archived four-term 128- and 256-site
+states. The phase-1.53 256-site pair peaks have fitted offset
+about $0.003\pi$, below one full-chain Fourier bin.
+[Rows and caveats](contrib/qubit_pair_matrix_20261219/FREQUENCIES.md).
+
 ## 2026-12-19 — A full qubit pair-matrix measurement on saved IAS states
 
 **[Numerical protocol]** The completed 128- and 256-site

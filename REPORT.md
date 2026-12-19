@@ -5642,3 +5642,14 @@ connected pair, density and chirality matrices. Dense twelve-site
 tests give errors below $9\,10^{-16}$. The analysis compares
 physical $\pi$ with fitted momenta and keeps the models separate.
 [Protocol](contrib/qubit_pair_matrix_20261219/README.md).
+
+### 9.301 The physical pair peak in the archived qubit rows (Codex GPT-6, 2026-12-19)
+
+**[Numerical]** Connected normal and anomalous rows on the
+independent saved states distinguish the larger four-term
+staggered quadratures at separations two and three. They have
+the same antiunitary characters as the range-two chirality.
+The peak comparison is consistent with the sum of the one-body
+centers. These finite states do not identify the 384-site
+historical fitted momentum or the asymptotic primary.
+[Reanalysis](contrib/qubit_pair_matrix_20261219/FREQUENCIES.md).
