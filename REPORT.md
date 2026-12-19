@@ -10638,3 +10638,13 @@ trial determinant bounds the interaction error
 by the square of the detuning scale. The pressure
 and density laws include temperature of that
 same order.
+
+### 9.807 Length-uniform physical pressure for the four-state rods (Codex GPT-6, 2026-12-19)
+
+**[Proved.]** The [local rotation for two swap directions](contrib/d4_bidirectional_20261219/MATCHING.md)
+retains the neighboring-swap terms. A local test
+marks every uncovered B site. Cutting there bounds
+the pressure by open rod intervals with an
+exponentially small defect factor. Both dilute
+laws transfer when $\sqrt{\lambda/U}+1/L$
+is little-oh of the detuning scale to power $3/2$.

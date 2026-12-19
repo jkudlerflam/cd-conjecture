@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Length-uniform physical pressure for the four-state rods
+
+**[Proved.]** Both [density onsets](contrib/d4_bidirectional_20261219/MATCHING.md)
+hold on the unrestricted physical chain in a joint
+limit. The pressure error in units of $\lambda$
+is $O(\sqrt{\lambda/U}+1/L)$ uniformly down to
+zero temperature.
+
 ## 2026-12-19 — The two exact density thresholds of the unitary rod gas
 
 **[Proved.]** The [leading pressure](contrib/d4_bidirectional_20261219/PRESSURE.md)
