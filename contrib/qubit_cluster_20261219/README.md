@@ -344,3 +344,10 @@ pairing and temperature.
 At the empty edge the [dressed one-particle coefficient](ATOM.md)
 has a negative shift through fourth order in the physical
 pairing, with an explicit positive three-particle inverse.
+
+The [gradient estimate](ATOM_FORM.md) transfers that
+shift to [the unrestricted spin pressure](ATOM_PRESSURE.md)
+on the pairing scale and beyond. At $u_c$ and unshifted
+$\mu=2-2u_c$ the physical density is asymptotic to
+$4.25415944\ldots\,|\epsilon|\sqrt{\log(1/|\epsilon|)}$
+at zero and bounded $O(\epsilon^4)$ physical temperatures.

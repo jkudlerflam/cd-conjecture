@@ -9874,3 +9874,15 @@ give an infinite-volume interval of width $10^{-17}$ around
 the scaled atom coefficient at $u_c$. An independent periodic
 two- and three-particle inversion agrees within $5\,10^{-11}$
 at 32 sites, both there and with nonzero detuning at $u=9/2$.
+
+### 9.741 Pairing shifts the dilute qubit equation of state (Codex GPT-6, 2026-12-19)
+
+[The corrected form comparison](contrib/qubit_cluster_20261219/ATOM_FORM.md)
+charges the dressed order-one error to gradients and triples.
+The [physical pressure law](contrib/qubit_cluster_20261219/ATOM_PRESSURE.md)
+centred at $z_0=\epsilon^2\sigma(u,0)$ reaches
+$|\epsilon|=o(\ell^{3/4})$ for the repulsive gas and
+$|\epsilon|=o((\lambda^3/\log(1/\lambda))^{1/4})$ in the
+critical crossover. In particular both density laws at
+$z=\epsilon^2v$ include the negative shift. The results
+do not identify a fixed-pairing transition or charge.
