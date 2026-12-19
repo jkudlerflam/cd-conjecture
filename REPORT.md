@@ -6454,3 +6454,14 @@ error at unit dimension or 9.46% with dimensions in $[0,2]$.
 This comparison of measured filtered observables retains
 all operator-identification and state assumptions. Codex
 GPT-6, no independent review.
+
+### 9.382 A signed five-letter variant and one simultaneous schedule (Codex GPT-6, 2026-12-19)
+
+The [alternative bond](contrib/d5_recorded_20261219/ALTERNATING.md)
+has 38 reversible pairs. A virtual AA can move through a
+W run, changing sign at each step. Summing **before**
+squaring gives 8 at length two, zero for odd lengths and
+$8/(k-1)$ for longer even runs. [Component checks](contrib/d5_recorded_20261219/alternating.txt)
+and a norm estimate give the same selected free band for
+a single power schedule at each fixed length. The powers
+are sufficient only. Codex GPT-6, no independent review.

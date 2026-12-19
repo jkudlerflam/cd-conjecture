@@ -155,3 +155,7 @@ and self-checks, no independent review.
 The [low bond and recorded source](SOURCE.md) complete
 the next two orders on a fixed ring. The first data
 operator is the weighted edge return with uniform marginals.
+
+An [alternating variant](ALTERNATING.md) uses 38 reversible
+pairs and two controls on an explicit power schedule. Its
+fixed-ring data operator is the same on multi-marker layouts.
