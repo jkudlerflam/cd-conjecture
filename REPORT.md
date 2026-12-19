@@ -10606,3 +10606,14 @@ one label while exchanging the other with data.
 Two group changes at distance two exclude a direct
 bond representation. Sector selection and the
 infrared behavior are open.
+
+### 9.804 Unitary qubit transport by a moving four-site rod (Codex GPT-6, 2026-12-19)
+
+**[Proved.]** The [coherent two-swap rod](contrib/d4_bidirectional_20261219/RODS.md)
+uses twelve reversible pairs and three equal
+intermediate magnitudes. The constraint counts
+excess B sites and pins both boundary labels.
+The resulting hard rods carry an order-six unitary
+on each passing bit. The high hierarchy persists.
+This is a fixed-ring leading operator with many
+spin degrees of freedom.

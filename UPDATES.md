@@ -2,6 +2,15 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Unitary qubit transport by a moving four-site rod
+
+**[Proved.]** A [four-state nearest-neighbor bond](contrib/d4_bidirectional_20261219/RODS.md)
+selects all tilings by rods and qubits on the
+unrestricted ring. Each hop transmits a full qubit
+with a fixed unitary and magnitude $2\lambda/11$.
+Only a chemical potential and a contact repulsion
+remain on the diagonal.
+
 ## 2026-12-19 — A two-site run translates by a pair of virtual swaps
 
 **[Proved.]** A [four-state bond with six reversible pairs](contrib/d4_bidirectional_20261219/README.md)
