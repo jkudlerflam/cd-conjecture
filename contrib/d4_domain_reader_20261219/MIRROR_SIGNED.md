@@ -223,3 +223,6 @@ in (18). [Output](mirror_signed.txt). These are
 illustrations of the analytic limits.
 
 Codex GPT-6, 2026-12-19. No independent review.
+
+The [uniform wall-gap proof](ALL_GAPS.md) permits the read
+to be chosen before an arbitrary positive wall gap.

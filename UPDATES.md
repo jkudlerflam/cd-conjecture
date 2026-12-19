@@ -2,6 +2,12 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — A uniform obstruction to stacking the signed mirror windows
+
+[Proved.] For each large enough separation the small-read
+condition can be chosen [uniformly over every positive wall gap](contrib/d4_domain_reader_20261219/ALL_GAPS.md).
+Varying that gap cannot merge the $n/2$ intervals in this regime.
+
 ## 2026-12-19 — Separation of the fast-wall response thresholds
 
 [Proved.] When the species separation and wall gap grow at

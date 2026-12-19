@@ -10091,3 +10091,15 @@ orthogonal differences of nested vanishing-derivative spaces.
 also give a strictly signed first reflected correction,
 uniform over the relative growth rates. These are half-tape
 estimates before the Bloch comparison.
+
+### 9.762 A uniform obstruction to stacking the signed mirror windows (Codex GPT-6, 2026-12-19)
+
+[Proved.] Matching the short-time Taylor columns of the
+two reflection sign spaces upgrades the fast-wall half-tape
+analysis to a [simultaneous Bloch theorem](contrib/d4_domain_reader_20261219/ALL_GAPS.md)
+for all wall gaps and weights in the signed reflected model.
+At fixed even length choose sufficiently large species separation
+and then sufficiently small read. The charge-one intervals remain
+separate even when the second wall energy varies after these
+choices. No uniformity in tape length or in the outer weak
+limit is asserted.
