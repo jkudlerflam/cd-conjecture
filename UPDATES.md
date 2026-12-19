@@ -2,6 +2,15 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Exponential parity-twist pairing in four small-dimension chains
+
+**[Proved.]** A [two-sign representation](contrib/parity_flux_20261219/README.md)
+compares all levels in a fixed low window across a parity
+twist with exponentially small errors. It applies to the
+mobile six- and seven-state trimers and the periodic seven-
+and eight-state wall sectors. In the two models with integer
+charge the compared fluxes differ by $\pi$.
+
 ## 2026-12-19 — Two-sided qubit correlations improve the transport test while stress estimates drift
 
 **[Numerical.]** In the [128-site even four-term state](contrib/qubit_current_moments_20261219/SMOOTH.md)

@@ -6261,3 +6261,16 @@ roots. Folded energy and flux fits give a faster estimate
 around .33 compared to .30 for transport, while the smaller
 stress estimate changes sharply with fitting range. Data,
 checks and every preselected row are included.
+
+### 9.350 Exponential parity-twist pairing in four small-dimension chains (Codex GPT-6, 2026-12-19)
+
+**[Proved.]** The [parity comparison](contrib/parity_flux_20261219/MODELS.md)
+lifts each even word to the two choices of cumulative signs.
+Reversal separates the two seam spectra. Local odd-cell costs
+and control of parity-changing matrix elements give a uniform
+odd-sector gap and exponential comparison of the two even
+spectra, including multiplicities and conserved charges.
+This is a discrete twist for the six-state trimer and seven-state
+Majorana wall. For the additive seven-state trimer and eight-state
+wall it gives exponential $\pi$ periodicity of low levels.
+The wall assertions are inside a periodic wall mask.
