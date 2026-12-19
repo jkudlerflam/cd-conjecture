@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Thermodynamic and interval matching on five physical states
+
+[Proved in joint limits.] The [five-state full-space
+comparison](contrib/d5_recorded_20261219/MATCHING.md) transfers the free
+response, ordered finite-size levels, centred trace and
+physical interval entropy with log coefficient $n/6$. The
+length limit can precede the temperature and entropy windows.
+
 ## 2026-12-19 — An exact finite contradiction for the mixed qubit strip fit
 
 [Computer-assisted, conditional.] The common-speed two-primary

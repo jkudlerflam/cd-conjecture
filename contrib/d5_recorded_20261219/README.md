@@ -170,3 +170,8 @@ on rings of unbounded length.
 
 A [bounded-range wall rotation](WALL.md) then produces
 the paired source and the local wrong-bit price.
+
+The [thermodynamic comparison](MATCHING.md) includes the
+whole physical trace, finite-size levels, and interval entropy
+with logarithmic coefficient $n/6$ in a moving window.
+It keeps $t$ fixed while the scale separation improves.

@@ -114,7 +114,10 @@ become moving heads and bits by a double wall record their initial
 species. The proof selects the period $n+6$ at the data order.
 Its [physical marker order](contrib/d5_recorded_20261219/ORDER.md)
 persists at fixed couplings, with exponentially close copies of
-low levels at the translated momenta. It uses many couplings
+low levels at the translated momenta. [Thermal and entropy
+comparisons](contrib/d5_recorded_20261219/MATCHING.md) give
+the leading free response, including interval entropy with
+coefficient $n/6$, in moving windows. It uses many couplings
 with a severe hierarchy.
 
 **Six physical states** suffice for an unbounded leading count with

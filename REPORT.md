@@ -6567,3 +6567,15 @@ starts at printed finite inputs and verifies every multiplier,
 determinant, chord and directional bound. The interpretation
 still requires the same boundary state, closure and the stated
 budgets. Codex GPT-6, no independent review.
+
+### 9.392 Thermodynamic and interval matching on five physical states (Codex GPT-6, 2026-12-19)
+
+At fixed sufficiently small $t$ the [original five-state
+schedule](contrib/d5_recorded_20261219/MATCHING.md) retains the ideal
+mixed return on correctly tiled intervals. The finite record
+shift can be made arbitrarily small independently of length.
+An uncovered site costs a positive fraction of the spacing
+unit after joining and filling. This controls the unrestricted
+pressure and transfers the definite-pencil entropy calculation.
+The window moves with the Hamiltonian and does not establish
+the fixed-coupling CFT. Codex GPT-6, no independent review.
