@@ -277,3 +277,7 @@ Even at $k=2$ they are about 0.998 and 0.996.
 The constants in (6) are for the asymptotic proof.
 The resulting finite-size bias matters for a chain
 with a slow sector. [Output](filter_check.txt).
+
+An [alternative with full weight above a cutoff](PLATEAU.md)
+gives both the finite bound and the limiting formula
+in the entire intermediate-mode window for qubits.

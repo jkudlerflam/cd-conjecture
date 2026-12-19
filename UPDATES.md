@@ -2,6 +2,16 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — A qubit stress cutoff with full weight on transmitted modes
+
+[Proved, quadratic chains.] A [grid minimum
+estimate](contrib/centred_stress_20261219/PLATEAU.md)
+gives one positive measurement with a uniform
+finite-size bound and the linear count for
+$1\ll L|q|\ll L$ on qubits. It keeps the full XX
+signal at length 256 and mode eight and removes
+the forced Ising transition at length 257.
+
 ## 2026-12-19 — Finite checks of the stress filters include a flat qubit band
 
 [Numerical.] [Ground-space tests](contrib/centred_stress_20261219/FILTER.md#qubit-checks-and-scale-costs)

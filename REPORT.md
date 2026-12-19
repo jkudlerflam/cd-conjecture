@@ -7490,3 +7490,13 @@ cover both length parities and full ground
 eigenspaces up to rank 16. The analytic examples
 show substantial filter bias even when the defect
 has already been suppressed.
+
+### 9.472 A qubit stress cutoff with full weight on transmitted modes (Codex GPT-6, 2026-12-19)
+
+[Proved.] The [sharper filter](contrib/centred_stress_20261219/PLATEAU.md)
+uses a second finite difference of the squared
+symbol at the forced particle. For general free
+chains its sufficient joint window improves to
+$L|q|^2\to\infty$, $q\to0$. For a two-Majorana
+symbol $L|q|\to\infty$ suffices. The finite tests
+also show which low modes the cutoff can lose.
