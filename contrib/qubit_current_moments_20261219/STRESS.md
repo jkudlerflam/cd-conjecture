@@ -117,3 +117,44 @@ $8.14\,10^{-16}$. The [128-site job](four128s.job.json) uses left
 centres $L/4,3L/8$ with six convolutions of widths 4, 5 and 7.
 The two 256-site recipes use widths 5, 7 and 11. Scripts and
 derivation by Codex (GPT-6), 2026-12-19. No independent review.
+
+## Analysis grid fixed before retrieving the two-sided scans
+
+[The analysis](smoothfit.py) uses the same box width on the two
+sides and centres the right filter at $x+r$ when the left centre
+is $x$. For 128 sites take $r=28,32,\ldots,56$ and for 256 sites
+$r=32,40,\ldots,112$. Require $r\ge6(w-1)+8$ to include all
+seven right derivative positions with disjoint supports. Filter
+the inverse-power moments with **both** windows as well. Report
+separate Q and T positions (quarter and three eighths). The
+columns give the smallest eigenvalue of $M_0$, smallest and
+largest absolute velocities from $B,\sqrt Q,T,\sqrt S$, and
+$4\pi^2 C_{ee}/K_4^+$ and $4\pi^2 C_{jj}/K_4^-$ after filtering.
+An invalid metric suppresses the $B,Q$ estimates. A nonreal
+spectrum (imaginary part above $10^{-6}$) suppresses its minimum.
+The A row uses the [stacked fit](PILOT.md) with the two filtered
+left positions and the same columns from slow through pairing
+error as in that pilot.
+
+For each width regress each of the last two normalized stress
+columns on the constant and the corresponding ratio of filtered
+$-4k^2K_2^\pm$ to filtered $K_4^\pm$. Use unweighted least
+squares on the ratios, reporting $A,B$ and the residual norm
+relative to the normalized observations. Check each left position
+separately, both together and both restricted to the farthest
+half of separations (round the number retained up). No positivity
+constraint. Consistency of signs, magnitudes and position
+dependence should be checked before any velocity interpretation.
+
+**[Numerical, synthetic test.]** Run `python3 test_fit.py` here,
+NumPy only, under one second. The [test](test_fit.py) builds
+line correlations with signed speeds $\pm0.07,\pm0.31$ and
+an independent doubled-strip stress sum with unit charges and
+weights $0.2,0.03$. Both lengths recover the stress regression
+to absolute error below $5\cdot10^{-16}$. The worst relative
+stencil error in $T,S$ on the synthetic grid is below
+$1.7\cdot10^{-6}$. These are implementation checks, with no
+estimate of the physical scaling corrections. Use
+`python3 smoothfit.py smooth/FILE.npz` to run the measurements
+alongside the matching unsmoothed file in `data`. Both files
+must have matching tensor and record hashes.
