@@ -5709,3 +5709,16 @@ a companion block. It evades the direct reflected-readout
 hypothesis. The source record and selective switches are real
 requirements for a physical construction, and no new microscopic
 dimension is claimed.
+
+### 9.306 Exact quadratic closure of the two-species return (Codex GPT-6, 2026-12-19)
+
+**[Proved, conditional]** [Exact finite-mixing calculation](contrib/two_rail_turn_20261219/EXACT.md).
+In the parity gauge each far turn is a commuting involution for
+the Clifford rungs. Schur recursion closes on a scalar plus a
+Clifford vector in each involution sector. Averaging matched
+terminal species cancels the two single-tape vectors and leaves
+only their integrated product. The positive symmetric part gives
+$n$ nonzero slopes of each sign by a Hermitian pencil even when
+the exact transfer is asymmetric. This concerns one virtual
+return, with no assertion that a physical source selects precisely
+these histories.

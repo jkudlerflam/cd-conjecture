@@ -184,3 +184,7 @@ below $4\,10^{-19}$ at coefficient sizes $5\,10^{-9}$
 and $2\,10^{-11}$ respectively. It also checks the distinct
 polynomial degrees with integer coefficients at all even
 $n\le64$ for $a=1,b=0$. No independent review.
+
+The [exact extension](EXACT.md) proves quadratic closure and
+the mode count at fixed sufficiently small nonzero mixing for
+the specified return itself.

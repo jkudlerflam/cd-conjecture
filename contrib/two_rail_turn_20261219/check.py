@@ -28,7 +28,7 @@ def gram(n):
     return full[np.ix_(out, out)]
 
 
-def literal(n):
+def literal(n, g=None):
     """Construct signed walks and Pauli flips in the original tape basis."""
     d = 2**n
     h = 2*(n+1)*d
@@ -54,17 +54,19 @@ def literal(n):
 
     kl, vl = tape(True)
     kr, vr = tape(False)
-    solve = splu((kron(kl, eye(h))+kron(eye(h), kr)).tocsc()).solve
+    base = kron(kl, eye(h))+kron(eye(h), kr)
     v = (kron(vl, eye(h))+kron(eye(h), vr)).tocsr()
-    orders = np.zeros((6, d*d, d*d), complex)
+    solve = splu((base if g is None else base+g*v).tocsc()).solve
+    count = 6 if g is None else 1
+    orders = np.zeros((count, d*d, d*d), complex)
     for s in [0, 1]:
         starts = [entry(n, s, x)*h+entry(0, s, y) for x in range(d) for y in range(d)]
         inject = np.zeros((h*h, d*d), complex)
         inject[starts] = np.eye(d*d)
         x = solve(inject)
-        for p in range(6):
+        for p in range(count):
             orders[p] -= x[starts]/2
-            if p < 5:
+            if p+1 < count:
                 x = -solve(v@x)
     return orders
 

@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Exact quadratic closure of the two-species return
+
+**[Proved, conditional]** The [full two-tape inverse](contrib/two_rail_turn_20261219/EXACT.md)
+at finite mixing gives only a scalar and Majorana bilinears.
+Its transfer can be asymmetric. A positive symmetric part preserves
+the $n$ chiral modes in each direction at small mixing for every
+even $n$, under the same source and switch assumptions.
+
 ## 2026-12-19 — Two mobile species and a full-rank conditional transfer
 
 **[Proved, effective return]** A [far-end switch on each tape](contrib/two_rail_turn_20261219/README.md)
