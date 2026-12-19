@@ -154,3 +154,7 @@ The image error column is normalized by the norm of $U$.
 The reflection and speed columns are withheld if $A$ fails
 strict positivity. Speeds are reported algebraically, retaining
 any negative estimates as a failure of the proposed model.
+
+The [128-site pilot](PILOT.md) finds a consistent faster
+estimate near .33, incompatible smaller estimates and a
+large failure of the reflection test in the positive block.

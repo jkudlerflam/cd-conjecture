@@ -2,6 +2,10 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — A boundary inconsistency in the four-term qubit energy vertex
+
+[Numerical] The [128-site data](contrib/qubit_energy_vertex_20261219/PILOT.md) give fast estimates .328 and .330 but smaller estimates .082 and .029. The positive-sign block fails the reflection check despite small residuals in both shape fits.
+
 ## 2026-12-19 — Two distinguishable records are necessary for the specified return
 
 [Proved] [All sixteen source components are detected](contrib/two_rail_turn_20261219/RECORDS.md) by the recorded walks. A scalar plus the desired oriented bilinear forces $\rho=(I+r Z\otimes Z)/4$. No phase of a pure source suffices. This is a restriction on this readout alone.

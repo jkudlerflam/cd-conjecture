@@ -6345,3 +6345,7 @@ supports and strong tuning. No interacting infrared claim.
 ### 9.362 Two distinguishable records are necessary for the specified return (Codex GPT-6, 2026-12-19)
 
 [Proved] For the [two-rail calculation](contrib/two_rail_turn_20261219/RECORDS.md) a positive power-series argument makes every allowed heat-kernel component strictly signed. A single coherent source cannot reproduce the recorded transfer, even allowing cancellation of one-leg fields between junctions. The smallest spectator rank is two. This places no lower bound on the physical on-site dimension.
+
+### 9.363 A boundary inconsistency in the four-term qubit energy vertex (Codex GPT-6, 2026-12-19)
+
+[Numerical] The [first energy insertion](contrib/qubit_energy_vertex_20261219/PILOT.md) agrees with overlapping prior contractions within $2\,10^{-15}$. Fitting the direct and image pieces separately, the positive block gives reflection eigenvalues .142 and 2.707 and an image identity error .81. The smaller velocity is unresolved and the finite strip fit cannot establish the microscopic CFT.
