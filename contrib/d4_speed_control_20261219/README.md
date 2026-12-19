@@ -41,7 +41,8 @@ critical too, giving $c_L=c_R=9/2$ with 15 reversible pairs
 or with 17 and speed ratio below 1.00006.
 [A different source and order of limits](TWO_RATES.md) give
 one fast real Majorana in addition to ten or twelve slower
-ones per chirality.
+ones per chirality. The [physical entropy coefficients](TWO_RATES_LIMITS.md)
+are $11/6$ and $13/6$ in a simultaneous limit.
 The [first shared spin momentum](METRIC.md) of opposite
 parities occurs at energy $J^{-n/(n+2)+o(1)}$ at almost
 every nearby split parameter. With controls moving with

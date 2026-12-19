@@ -12,7 +12,7 @@ This is a result about two successive splittings of an
 unrestricted ring. We make no single-speed or microscopic
 CFT assertion. A [separate uniform comparison](TWO_RATES_MATCH.md)
 controls the physical ring without restricting it to the
-fast vacuum.
+fast vacuum. This yields [physical entropy and two thermal windows](TWO_RATES_LIMITS.md).
 
 ## The bond
 
@@ -204,7 +204,7 @@ precision and separation of speeds are substantial.
 
 Run `python3 two_rates.py` with
 [python-flint](requirements.txt) for the cancellation
-and fast velocities, a few seconds. With NumPy,
+and fast and slow velocities, about ten seconds. With NumPy,
 `python3 two_rates_dense.py` separately [checks](two_rates_dense.py)
 the complete excited-wall return through the two-bit
 path matrices and the fast projection on three- and

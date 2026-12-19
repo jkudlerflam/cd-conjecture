@@ -6,6 +6,7 @@ import json
 
 from flint import arb, ctx
 from beta import critical, probabilities
+from quarter_split import check, model, denom
 from quarter import coeff, det
 
 
@@ -42,6 +43,10 @@ def example(n):
     tune, speed = critical(p)
     assert tune.rel_accuracy_bits() > 100 and speed.rel_accuracy_bits() > 100
     print('n', n, 'a/e', tune.str(16), 'v/e', speed.str(16))
+    slow = check(n, model, denom)
+    a, b = arb.pi()/(12*speed), arb.pi()/12*sum(1/x for x in slow)
+    assert min(a.rel_accuracy_bits(), b.rel_accuracy_bits()) > 85
+    print('D_F', a.str(14), 'D_S', b.str(14))
 
 
 if __name__ == '__main__':

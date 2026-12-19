@@ -10515,3 +10515,17 @@ $(\lambda^{1/4}+1/J)^{2p}$ at fixed relative tolerance
 for every $0<p<1/8$, plus the local reduction error.
 This permits taking the thermodynamic limit before
 sending the scales apart.
+
+### 9.797 A physical entropy coefficient of 13/6 at four states (Codex GPT-6, 2026-12-19)
+
+**[Proved.]** The [two-rate entropy theorem](contrib/d4_speed_control_20261219/TWO_RATES_LIMITS.md)
+gives $11/6$ and $13/6$ in the logarithm of a growing
+physical interval for the ten- and twelve-bit signed
+models with a critical beta chain. These windows
+include compatible thermodynamic limits of unrestricted
+translation-invariant ground states. At low scaled
+temperature the slow slopes give the pressure
+coefficient. At higher temperature a slow-spin
+degeneracy term and the fast cone are resolved.
+The two scales diverge in ratio and the theorem
+does not identify a fixed-coupling CFT.

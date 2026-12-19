@@ -2,6 +2,17 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — A physical entropy coefficient of 13/6 at four states
+
+**[Proved, simultaneous limits.]** In a [four-state
+period-sixteen model](contrib/d4_speed_control_20261219/TWO_RATES_LIMITS.md),
+physical ground-state interval entropy is
+$(13/6+o(1))\log\ell$ on $16\ell$ sites for
+$1\ll\ell\ll\lambda^{-\gamma}$, $0<\gamma<1/32$,
+$U\ge\lambda^{-5/2}$ after the thermodynamic limit.
+Two temperature windows separate the slow and fast
+signals.
+
 ## 2026-12-19 — Uniform comparison for the two-rate four-state model
 
 **[Proved.]** The [two-rate spin comparison](contrib/d4_speed_control_20261219/TWO_RATES_MATCH.md)
