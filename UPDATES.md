@@ -2,6 +2,10 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Reading during a hop preserves the quadratic return
+
+[Proved, effective interaction.] Swapping the strengths of ordinary and bit-flipping hops conjugates the transfer by alternating signs up to a global sign. Both limits give the growing leading free count under the stated common endpoint assumption. [Proof and tests](contrib/edge_readout_20261219/README.md).
+
 ## 2026-12-19 — A correlated denominator for five-state wall release
 
 [Proved.] Three additional reversible bond entries make the two half releases cost exactly $p$ and $2p$ while the whole released wall has zero penalty. Both guards may store bits separately. [Uniform penalty gap and conditional source calculation](contrib/d5_double_wall_20261219/RECORD.md).

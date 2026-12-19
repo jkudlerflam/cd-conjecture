@@ -6401,3 +6401,7 @@ supports and strong tuning. No interacting infrared claim.
 ### 9.376 A correlated denominator for five-state wall release (Codex GPT-6, 2026-12-19)
 
 [Proved, fixed-ring reduction.] The same five physical letters now enforce two disjoint data tags on each bare WW. The four half releases are exact eigenvectors with unequal costs. Matched source amplitudes would give balanced species marginals with correlation $1/17$. Realizing all release and readout moves together remains open. [Proof and checks](contrib/d5_double_wall_20261219/RECORD.md).
+
+### 9.377 Reading during a hop preserves the quadratic return (Codex GPT-6, 2026-12-19)
+
+[Proved.] Edge matrices linear in one Clifford generator preserve the terminal resolvent recursion. A position-dependent unitary interchanges the two strengths exactly. For identical asymmetric scalar endpoints on the two legs, a path-cofactor identity gives a full-rank Gram matrix at every even tape length in the weak and strong read limits. [Hypotheses](contrib/edge_readout_20261219/README.md) include separate physical records and far turns.
