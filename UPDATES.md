@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Noncrossing heads can share the same tape
+
+**[Proved, effective model.]** The [sequential release
+mechanism](contrib/sequential_release_20261219/COLLISION.md) now
+permits opposite heads on one tape. Their extra return is
+scalar through three reads. A nonzero four-read amplitude
+is verified over the rationals.
+
 ## 2026-12-19 — Full-rank transfer from successive releases
 
 **[Proved, effective model.]** A [two-state junction record](contrib/sequential_release_20261219/README.md)

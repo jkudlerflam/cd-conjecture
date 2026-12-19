@@ -202,3 +202,7 @@ also have to justify the allowed multi-head sectors and
 record dynamics on the whole chain.
 
 Codex GPT-6, 2026-12-19. No independent review.
+
+The [noncrossing variant](COLLISION.md) allows heads from
+opposite ends to share a tape. A separate read scale
+keeps their first nonscalar collision at higher order.

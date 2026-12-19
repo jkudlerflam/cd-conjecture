@@ -8465,3 +8465,13 @@ strength. A [phase or surcharge](contrib/sequential_release_20261219/PHASE.md)
 also gives full rank in a further limit. The cell dimension
 is $2^{n+1}(4n+5)$ and the single-head exclusion on each
 tape is an explicit hypothesis.
+
+### 9.598 Noncrossing heads can share the same tape (Codex GPT-6, 2026-12-19)
+
+**[Proved, effective cell chain.]** In the [noncrossing
+version](contrib/sequential_release_20261219/COLLISION.md) with
+read $t$ and far turn $\sqrt t$, the first signal is of order
+$\epsilon^4 t^3$ in successive limits. Separate species traces
+and Hermiticity exclude all shared-tape data terms through
+this order. The leading free count remains $n/2$. A four-bit
+exact example explains the need to control later collisions.
