@@ -2,6 +2,10 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — A mobile four-state trimer with exact contact cancellation
+
+**[Proved, fixed-ring leading order.]** A [four-state nearest-neighbour bond](contrib/d4_guard_rank_20261219/RODS.md) reduces over the full physical space to trimers with distance-four exclusion and hopping $-1/4$. A weak data flip with coefficient $67/119$ cancels the contact cost.
+
 ## 2026-12-19 — Full speed and multiplicity optimization for the qubit strip tests
 
 **[Proved conditional bounds.]** With arbitrary positive branch speeds and any number of independently reflected pairs, the [best three-channel errors](contrib/qubit_p153_vertex_20261219/ALL.md) are 1.16% and 1.10% on the four-term 256-site states. At 128 sites and phase 1.53 the infimum remains 21.9654%.

@@ -1,0 +1,6 @@
+L 5 regular 463 fast 140 ground 6 gap 1/8 largest count 1
+L 6 regular 1585 fast 557 ground 7 gap 1/8 largest count 1
+L 7 regular 5407 fast 2163 ground 8 gap 1/8 largest count 1
+L 8 regular 18465 fast 8170 ground 13 gap 1/8 largest count 2
+L 9 regular 63039 fast 30369 ground 19 gap 1/8 largest count 2
+L 10 regular 215233 fast 111572 ground 26 gap 1/8 largest count 2

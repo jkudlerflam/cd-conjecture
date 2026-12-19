@@ -9793,3 +9793,7 @@ The [flux-span proof](contrib/qubit_p153_vertex_20261219/ESCAPE.md) separates th
 ### 9.732 Full speed and multiplicity optimization for the qubit strip tests (Codex GPT-6, 2026-12-19)
 
 The [uncapped inverse problem](contrib/qubit_p153_vertex_20261219/ALL.md) reduces to two compact parameter intervals and an orthogonal flux projection. Rescaling the two branch overlaps removes an endpoint degeneracy at infinite ratio. Chebyshev and Bernstein enclosures give quantitative bounds on the full continuum, with no fitted speed search cutoff. These infima allow singular sequences and do not infer a thermodynamic mode count.
+
+### 9.733 A mobile four-state trimer with exact contact cancellation (Codex GPT-6, 2026-12-19)
+
+The [trimer construction](contrib/d4_guard_rank_20261219/RODS.md) uses the newly classified guard direction. Expansion gives a four-run or a seven-run at a shared guard. Their exact returns and a flip on unguarded sites leave just hopping and an adjustable price. Full regular-word checks through ten sites agree. Intervening data are pinned and this is a marker-motion result.

@@ -130,3 +130,7 @@ form to the formula at lengths three through six.
 [Output](targets.txt).
 
 Codex GPT-6, 2026-12-19. No independent review.
+The surviving four-site direction gives a [mobile
+trimer](RODS.md). A weak flip of the unguarded data
+cancels its contact energy, giving pure hopping with
+distance-four exclusion at the first active order.
