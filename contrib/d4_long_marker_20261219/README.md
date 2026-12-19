@@ -39,7 +39,9 @@ A [different guarded bond](GUARDS.md) keeps the
 long runs and forces the end bits while leaving
 both isolated species available in successive limits.
 [Signed traversal and two stationary reads](WALKS.md)
-preserve the selected markers.
+preserve the selected markers. A [one-sided
+release](SPACING.md) selects arbitrary bit counts
+with both reads active at the spacing order.
 
 ## Physical bond
 

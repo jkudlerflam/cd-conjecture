@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Selecting any tape length with two active reading species
+
+[Proved, fixed-ring limits.] A [one-sided release](contrib/d4_long_marker_20261219/SPACING.md)
+on physical $d=4$ selects $N$ free bits per $N+6$ sites
+for every $N\ge1$, with both carrier species and both
+stationary reads present. The second-order coefficient
+has a price window of width $\Omega(N^{-2})$.
+
 ## 2026-12-19 — Both carriers can walk past all data without releasing a marker
 
 [Proved, fixed-ring limits.] [Two carrier species](contrib/d4_long_marker_20261219/WALKS.md)

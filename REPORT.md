@@ -7619,3 +7619,16 @@ Both end turns anticommute with the bulk read generators.
 A complete terminal return with the same species is scalar
 on all data even with both turns. Intercell data transport
 is still needed.
+
+### 9.482 Selecting any tape length with two active reading species (Codex GPT-6, 2026-12-19)
+
+[Proved, fixed-ring limits.] A [one-sided release](contrib/d4_long_marker_20261219/SPACING.md)
+on physical $d=4$ selects $N$ free bits per $N+6$ sites
+for every $N\ge1$, with both carrier species and both
+stationary reads present. The second-order coefficient
+has a price window of width $\Omega(N^{-2})$.
+Monotone interpolation of the endpoint inverse gives a
+strictly concave scalar return even with both end turns.
+The estimate includes shared guards, the one-marker case
+and the all-data ring. Intercell data transport and a
+growing charge are still open.
