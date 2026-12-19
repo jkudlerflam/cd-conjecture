@@ -7214,3 +7214,16 @@ still incurs the inverse of its own gap. The wall phase, the
 incompatible-length cost, and the compatible surface estimates
 avoid this loss. This separates the two price scales needed
 for the four-state signed contacts.
+
+### 9.447 Weaker high-penalty requirement in the four-state chain (Codex GPT-6, 2026-12-19)
+
+The [four-state high elimination](contrib/d4_crossings_20261219/SCALES.md)
+has one potentially larger mixed commutator. A single walk
+cannot reverse the group swap, so its matrix entries vanish
+between locally perfect wall configurations. A local mixed
+form bound pays its square. The energy comparison now costs
+$O(\lambda^3+1/U)$ per site and physical anchor events
+recover $O(\lambda^2+1/U)$ wall errors by comparing norms
+of projected vectors. This reduces the sufficient hierarchy
+for the established $O(\lambda)$ scaled-error windows from
+$U\ge\lambda^{-5}$ to $U\ge\lambda^{-3}$.

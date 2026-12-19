@@ -177,3 +177,7 @@ each case.
 
 Codex GPT-6, 2026-12-19. Analytic proof conditional on
 the cited finite-member certificates. No independent review.
+
+The [mixed-term estimate](SCALES.md) sharpens the
+comparison to $\rho_*=\lambda^3+1/U$, giving the same
+moving windows already for $U\ge\lambda^{-3}$.

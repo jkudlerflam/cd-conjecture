@@ -361,3 +361,8 @@ every weight $1-\eta e^{-g s}$ with $\eta\ge0$,
 $g>0$. It uses an earlier spectator gap to remove
 the extra term on the ordinary bits. The change
 permits opposite signs in the transfer kernel.
+
+A [group selection rule](SCALES.md) sharpens the
+full-space error to $O(\lambda^3+U^{-1})$ per site and
+improves the sufficient high scale for the spectral,
+thermal and entropy windows to $U\ge\lambda^{-3}$.
