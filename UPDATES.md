@@ -2,6 +2,15 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Thermodynamics of the signed four-state tapes
+
+[Proved.] The [physical free energy](contrib/d4_signed_release_20261219/THERMAL.md)
+matches the interacting tape chain on the sixth-order scale
+after the thermodynamic limit. Between that scale and the
+spacing cost the entropy tends to $n\log2$ per cell. At fixed
+small coupling the carrier pattern has Bragg masses within
+$O(\epsilon^2)$ of the ideal ones.
+
 ## 2026-12-19 — A volume-independent reduction of the four-state signed chain
 
 [Proved.] A [local comparison](contrib/d4_signed_release_20261219/LOCAL.md)

@@ -9471,3 +9471,17 @@ identifies the sixth compression, and the remaining leaks
 can be paid by spacing and coarse prices with $O(\epsilon^8)$
 cost per site. The comparison is on the full physical chain
 and requires no spectral hypothesis on the tape dynamics.
+
+### 9.685 Thermodynamics of the signed four-state tapes (Codex GPT-6, 2026-12-19)
+
+[Proved.] The [unrestricted trace
+comparison](contrib/d4_signed_release_20261219/THERMAL.md)
+counts all misplaced cells and retains the entire activated
+tape Hamiltonian. At temperature $\theta$ through a constant
+times $\epsilon^2$ the free energy error per cell is
+$O(\epsilon^8+\theta e^{-c\epsilon^2/\theta})$. The complete
+low packet matches even at inverse-size resolution when
+$J\epsilon\to0$. The local order criterion yields a common
+physical phase on prescribed sites to $O(k\epsilon^2)$ in
+invariant ring ground states. The interacting tape charge
+and the fixed-coupling infrared theory are open.

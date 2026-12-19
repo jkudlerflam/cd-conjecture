@@ -177,3 +177,7 @@ A [bounded-depth comparison](LOCAL.md) controls the
 full physical model through sixth order with error
 $O(\epsilon^8)$ per site for sufficiently large finite
 upper scales, uniformly in the number of tapes.
+The [thermodynamic limit](THERMAL.md) gives the interacting
+tape free energy on the sixth-order scale, an intermediate
+$n\log 2$ entropy per cell and physical marker order at
+sufficiently separated fixed finite couplings.
