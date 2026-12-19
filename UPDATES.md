@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — The second qubit energy coefficient, including the two-term chain
+
+**[Proved expansion, numerical decimals.]** For [the two-term qubit bond](contrib/qubit_slow_majorana_20261219/SECOND.md)
+$XY+gZZ$ the energy is $-2/\pi-4|g|/\pi^2-Cg^2+o(g^2)$
+with $C=0.249147033597\ldots$. On the slow-hopping cancellation
+line the coefficient after the logarithm is $0.187158860022\ldots$.
+[Exact integrals and finite checks](contrib/qubit_slow_majorana_20261219/COEFFICIENTS.md).
+
 ## 2026-12-19 — A power-law entropy window for two qubit monomials
 
 **[Proved.]** For [the two-term bond](contrib/qubit_slow_majorana_20261219/OUTER.md)

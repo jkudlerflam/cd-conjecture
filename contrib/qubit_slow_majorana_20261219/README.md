@@ -200,3 +200,10 @@ and $1/6$ at fixed $\tau\ne0$ in stated moving windows.
 [Uniformity for large detuning](OUTER.md) improves (8)
 and gives entropy coefficient $1/3$ on
 $1\ll\ell\ll |g|^{-1/2}$ for the two-term $XY+gZZ$ chain.
+
+[The second energy coefficient](SECOND.md) sharpens
+the error to $o(g^2)$ for $h\to0$ and convergent scaled
+detuning, including infinite limits. The [closed integrals](COEFFICIENTS.md)
+give $-0.249147033597\,g^2$ after the cusp for $XY+gZZ$
+and $-0.187158860022\,g^2$ after the log on $h=0$
+(numerical coefficients).

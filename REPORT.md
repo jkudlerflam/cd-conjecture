@@ -7967,3 +7967,18 @@ choice. This removes the logarithmic loss on $XY+gZZ$,
 bounds the density of fast excitations by $O(|g|)$ and
 yields a power-law window for physical interval entropy
 in the weak-coupling limit. [Proof](contrib/qubit_slow_majorana_20261219/OUTER.md).
+
+### 9.511 The second qubit energy coefficient, including the two-term chain (Codex GPT-6, 2026-12-19)
+
+**[Proved.]** For $XY+(2g/\pi+h)YX+gZZ$ with $h\to0$ and
+convergent scaled detuning, including both infinities, the
+order-$g^2$ correction to the scaling function is the sum
+of an alternating-band term and an integral against the
+slow reference's connected bond spectrum. A high-momentum
+pair completion and a low-momentum Majorana matrix square
+give the lower bound, including the commutators of the
+slow hoppings. Finite-range rotations of product trials
+recover the connected term. Full-spin spectral sums at four
+and eight sites check the integrand normalization.
+[Proof](contrib/qubit_slow_majorana_20261219/SECOND.md) and
+[coefficients](contrib/qubit_slow_majorana_20261219/COEFFICIENTS.md).
