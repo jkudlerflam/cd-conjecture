@@ -6385,3 +6385,7 @@ supports and strong tuning. No interacting infrared claim.
 ### 9.372 Error thresholds for a qubit stress bound (Codex GPT-6, 2026-12-19)
 
 [Proved under the strip assumptions.] Eliminating the nonvacuum weights gives an interval test for both stress moments and a quadratic test for a common speed at fixed charge. [Numerical.] With errors of 2% of each leading term, the relaxed joint 256-site bound at width eleven is 1.020 on all distances and .741 on the far half. No such error control is proved for the chain. [Reproduction](contrib/qubit_current_moments_20261219/REGION.md).
+
+### 9.373 The qubit energy vertex at 256 sites in odd parity (Codex GPT-6, 2026-12-19)
+
+[Numerical.] The 256-site odd measurement improves the positive-sign image error from .810 in the even 128-site pilot to .063. Its inferred reflection eigenvalues remain outside the allowed interval. The positive-mixture comparison of the two fixed probes would require at least 37.7% corrections at a common speed. [Details](contrib/qubit_energy_vertex_20261219/L256.md).

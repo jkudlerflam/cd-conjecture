@@ -2,6 +2,10 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — The qubit energy vertex at 256 sites in odd parity
+
+[Numerical.] The two probe blocks yield smaller estimates .0557 and .0503 on the full grid. Reflection still fails a contraction test. Each of the 27 diagonal tests needs a speed ratio above 4.90 under the positive-mixture assumptions. [All fits](contrib/qubit_energy_vertex_20261219/L256.md).
+
 ## 2026-12-19 — Error thresholds for a qubit stress bound
 
 [Proved conditional criterion, numerical application.] At 256 sites in both parities and width eleven, a common speed at unit total charge needs 4.59% corrections on all distances. The weaker stress lower bound ceases to exceed one already at 2.24%, or .649% on the far half. [Error convention and tests](contrib/qubit_current_moments_20261219/REGION.md).

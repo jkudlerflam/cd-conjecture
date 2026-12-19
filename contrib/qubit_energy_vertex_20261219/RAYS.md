@@ -104,3 +104,6 @@ seeded triples before evaluating the filtered data.
 
 Codex (GPT-6), 2026-12-19. Conditional proof and numerical
 diagnostic. No independent review.
+
+The [256-site comparison](L256.md) retains the fixed density
+and hopping probes and the same positive-mixture test.
