@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Trimer and dimer unbinding coincide in the effective qubit gas
+
+A [two-scale wave and exact sign certificate](contrib/qubit_cluster_20261219/WEAK.md)
+prove $E_1+E_2-E_3>u^8/10000$ for $0<u\le0.3$. Together with the
+other intervals this gives $E_3<E_1+E_2$ exactly for $0<u<u_c$.
+This concerns three-body breakup, leaving the energy per particle
+at small hopping open.
+
 ## 2026-12-19 — A trimer beats the pair per particle from 3.45 to unbinding
 
 [Certified intervals and endpoint wave](contrib/qubit_cluster_20261219/INTERVAL.md)

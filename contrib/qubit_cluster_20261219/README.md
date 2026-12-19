@@ -179,3 +179,6 @@ binding with a margin of $0.00012$ in hopping units.
 The [interval and endpoint proof](INTERVAL.md) covers
 $0.3\le u<u_c$ and proves the stronger energy comparison
 $E_3/3<E_2/2$ for $3.45\le u<u_c$.
+The [weak hopping proof](WEAK.md) completes the equivalence
+$E_3<E_1+E_2\iff E_2<2E_1\iff 0<u<u_c$ for positive hopping.
+The trimer binding is greater than $u^8/10000$ for $0<u\le0.3$.

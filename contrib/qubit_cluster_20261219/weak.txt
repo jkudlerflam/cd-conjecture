@@ -1,0 +1,3 @@
+orders 134 126 leading coefficient of trial excess in u -81/131072
+series cut 560 Bernstein degree 212
+largest coefficient -2.212223610602389e+22 tail bound 2.5317488168263375e-14

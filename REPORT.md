@@ -9289,3 +9289,14 @@ short exponential from a product of auxiliary pair waves yields
 the stronger inequality up to $u_c$ by a certified curvature bound.
 The lower endpoints are sufficient. This leaves many-body sector
 selection and microscopic infrared behaviour open.
+
+### 9.669 Trimer and dimer unbinding coincide in the effective qubit gas (Codex GPT-6, 2026-12-19)
+
+[The weak hopping proof](contrib/qubit_cluster_20261219/WEAK.md) completes the
+trimer window of the symmetric effective gas. Two atom-dimer
+tails and three short corrections have trial excess
+$-81u^8/131072+O(u^{10})$ over the exact global breakup threshold.
+A rational series certificate with a Cauchy remainder proves a
+binding of at least $u^8/10000$ through $u=0.3$. Thus for positive
+hopping trimer binding is equivalent to dimer binding. The
+coefficient describes the trial state only.
