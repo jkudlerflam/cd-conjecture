@@ -203,3 +203,8 @@ paired against all final input columns as well.
 [Output](guards.txt).
 
 Codex GPT-6, 2026-12-19. No independent review.
+
+The [finite-scale local rotation](LOCAL_ROWS.md)
+retains the same short-run energies with uniform
+control of the error and of the high prices in
+the configuration basis.

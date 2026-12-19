@@ -7751,3 +7751,13 @@ and conversely under the stated crossing hypotheses.
 [Signed root moments](contrib/d4_crossings_20261219/COMMON_DEGREE.md)
 give the degree obstruction and show it is optimal.
 No new microscopic realization is claimed here.
+
+### 9.494 Uniform local control of the four-state guard penalties (Codex GPT-6, 2026-12-19)
+
+[Proved.] The [one-sided guard square](contrib/d4_long_marker_20261219/LOCAL_ROWS.md)
+at finite couplings can be split by output carrier runs,
+with a bounded-size average for long intervals. Two
+local rotations and the charged-edge witnesses give
+a volume-uniform local lower and absolute matrix bound.
+The estimates concern the original one-sided rule,
+before resolving the smaller release energy.

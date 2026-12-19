@@ -1,0 +1,7 @@
+all edge and adjacent-pair coverages at lengths 65 through 399
+3 5 fast minimum 0.12606123 lambda -1.11111111 residual 0.00000000
+4 6 fast minimum 0.16700226 lambda -1.55555556 residual 0.22222222
+5 7 fast minimum 0.16931659 lambda -1.85185185 residual 0.74074074
+6 8 fast minimum 0.16959099 lambda -2.02614379 residual 1.50326797
+7 9 fast minimum 0.16962878 lambda -2.12121212 residual 2.42424242
+8 10 fast minimum 0.16963426 lambda -2.17094017 residual 3.43589744
