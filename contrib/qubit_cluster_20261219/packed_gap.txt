@@ -1,0 +1,12 @@
+8 leading odd relative parity and next even 2.22991677 5.0
+0.08 2.23973974 4.87951444 split below 0.01
+0.04 2.23238591 4.97006852 split below 0.01
+error ratios 3.9783 4.02538
+10 leading odd relative parity and next even 2.0015551 4.7516804
+0.08 2.00673847 4.6812285 split below 0.01
+0.04 2.00286701 4.73420721 split below 0.01
+error ratios 3.95102 4.032
+12 leading odd relative parity and next even 1.66861393 4.46486722
+0.08 1.67340994 4.39508678 split below 0.01
+0.04 1.66981772 4.44756098 split below 0.01
+error ratios 3.98412 4.0321

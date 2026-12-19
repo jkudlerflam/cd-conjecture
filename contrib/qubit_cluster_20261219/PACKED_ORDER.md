@@ -31,8 +31,8 @@ grows. Constants may depend on $u,\mu$.
   multiplicity as in the [momentum criterion](../marker_exponential_20261219/README.md#statement)
   for energies through $c\epsilon^2$ above the minimum.
 
-The parity gap does not bound the gap above the lowest
-doublet **within** its parity sector. The statement does
+A [further spectral-flow argument](PACKED_GAP.md)
+bounds the gap above the doublet within the same parity. The statement does
 not extend to a detuning approaching zero on the scale
 of the [shifted crossover](SHIFT.md).
 

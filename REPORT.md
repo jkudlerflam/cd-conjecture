@@ -9609,3 +9609,17 @@ along a small translation-invariant perturbation, with
 commuting large terms treated in the interaction picture.
 The spectral separation bootstraps uniformly on compatible
 rings. No claim is made for gapless spins inside cells.
+
+### 9.696 A fixed-coupling gap above the physical qubit doublet (Codex GPT-6, 2026-12-19)
+
+[Proved.] Apply the [periodic product gap
+criterion](contrib/periodic_product_gap_20261219/README.md)
+to the translation-invariant rotation through physical
+degree four. The [resulting physical
+doublet](contrib/qubit_cluster_20261219/PACKED_GAP.md)
+is isolated at fixed small coupling and has exponentially
+small width on even rings. Two- and four-hole trials match
+the lower bounds in their respective parity sectors to
+$O(\epsilon^4+\epsilon^2/L^2)$ in penalty units. This
+settles the neutral gap on the fixed packed side and
+leaves the intermediate filling open.

@@ -2,6 +2,15 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — A fixed-coupling gap above the physical qubit doublet
+
+[Proved.] At $u\ge139/200$ and fixed $a=(\mu-4u+14/3)/2>0$
+the [packed qubit phase](contrib/qubit_cluster_20261219/PACKED_GAP.md)
+has exactly two lowest levels at momenta $0,\pi$.
+The gaps to the other parity and to the next same-parity
+state are $\epsilon^2 a$ and $2\epsilon^2 a$ to leading
+order, uniformly at large even lengths.
+
 ## 2026-12-19 — A gap criterion for one orbit of periodic product states
 
 [Proved.] A [spectral-flow argument](contrib/periodic_product_gap_20261219/README.md)

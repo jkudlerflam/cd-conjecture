@@ -240,3 +240,7 @@ At fixed $\mu>4u-14/3$ and sufficiently small fixed pairing
 the [physical chain](PACKED_ORDER.md) has alternating
 occupation and string order. The gap to the opposite
 particle parity is comparable to $\epsilon^2$.
+There are [exactly two low levels](PACKED_GAP.md)
+at fixed couplings there. The first excitation in the
+same parity outside that doublet has twice the leading
+gap of the first excitation in the opposite parity.
