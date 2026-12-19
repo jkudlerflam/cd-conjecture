@@ -9103,3 +9103,15 @@ algebraic functions gives the variation bounds, including
 the negative eigenvalue sum difference via exterior-power
 generators. The result applies to the thermal, centred
 level and interval estimates for moving references.
+
+### 9.652 Qutrit entropy and thermal crossover through the second mass scale (Codex GPT-6, 2026-12-19)
+
+[Proved] The [sixth-order tuning](contrib/d3_six_20261219/SIXTH.md)
+uses the Wick correction of a finite-range cell interaction
+at the original vacuum. A second pencil test and three
+boundary index ranges prove the physical interval and
+thermal formulas on the longer window. No new operator
+is added. The original bond has a shorter logarithm
+through inverse hopping, the fifth tuning alone guarantees
+the full coefficient through inverse squared hopping,
+and the sixth tuning through $o(t^{-11/5})$.

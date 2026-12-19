@@ -60,6 +60,11 @@ field and $XX$ coupling and adjusts $YX$ through fourth order.
 [Physical wall order](contrib/d3_six_20261219/PHYSICAL.md)
 holds at small fixed hopping, and the physical interval
 entropy coefficient is $1/2$ for $1\ll\ell\ll1/t$.
+A [fifth-order mass](contrib/d3_six_20261219/FIFTH_BOUNDS.md)
+removes two thermal slopes in a lower moving window.
+[Adjusting the same YX coefficient](contrib/d3_six_20261219/SIXTH.md)
+through degree six keeps all six and extends the interval
+coefficient to $\ell\ll t^{-11/5}$.
 A growing charge remains open.
 
 At **d=4** a [single attractive wall contact](contrib/d4_boundary_20261219/README.md)

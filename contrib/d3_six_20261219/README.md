@@ -121,3 +121,9 @@ The [fifth coefficient is quadratic](QUADRATIC.md).
 $g_5^*(1/64)\in(58260,58261)$ and $g_5^*>0$ on the
 whole parameter interval. Thus (1) without the extra
 tuning has the six-to-four crossover.
+The [sixth-order tuning](SIXTH.md) on the same bond
+keeps the full coefficient $1/2$ on intervals
+$1\ll\ell\ll t^{-11/5}$. With just the fifth tuning
+this is guaranteed through $\ell\ll t^{-2}$. The
+two logarithms and the actual thermal crossover of
+the original bond are given by (13) and (14).

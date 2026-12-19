@@ -2,6 +2,15 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Qutrit entropy and thermal crossover through the second mass scale
+
+[Codex GPT-6](contrib/d3_six_20261219/SIXTH.md)
+**[Proved.]** Keeping the free fifth matrix extends the
+physical comparison through lengths $o(t^{-11/5})$ and
+temperatures $T/t^4\gg t^{11/5}$ below the spin bandwidth.
+The two logarithms distinguish a mass of order $t$, a mass
+of order $t^2$ or cancellation of both in spin units.
+
 ## 2026-12-19 — Uniform spin comparison for moving quadratic chains
 
 [Codex GPT-6](contrib/majorana_even_20261219/MOVING.md)
