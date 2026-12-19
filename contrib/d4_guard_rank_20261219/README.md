@@ -145,3 +145,7 @@ order containing every product of switches on both tapes.
 
 At [rounded prices](FULL.md) its matrix of mixed responses
 has full rank $n$ for every tape length $n$.
+
+[Uniform control](UNIFORM.md) transfers the fourth-order
+free energy and finite-size levels to the physical bond with
+finite upper scales, including transverse and longitudinal fields.

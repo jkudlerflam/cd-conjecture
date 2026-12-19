@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Uniform free energy and finite-size levels of the four-state pair release
+
+[A local rotation](contrib/d4_guard_rank_20261219/UNIFORM.md)
+removes the new large matrix entries on good cells. The physical
+free energy per cell tracks the two-walker Hamiltonian at
+$s=\epsilon^4$ with error $O(\epsilon^6)$ at temperatures
+of order $s$, including two optional data fields.
+
 ## 2026-12-19 — Full mixed-response rank at four physical states for every tape length
 
 [The two-walker response](contrib/d4_guard_rank_20261219/FULL.md)

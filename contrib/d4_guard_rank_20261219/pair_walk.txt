@@ -1,0 +1,7 @@
+n 1 tape pairs 4 physical vertices 72
+n 2 tape pairs 16 physical vertices 512
+n 3 tape pairs 64 physical vertices 3200
+n 4 tape pairs 256 physical vertices 18432
+L 8 fast corrections 16
+L 9 fast corrections 54
+L 10 fast corrections 170

@@ -9831,3 +9831,15 @@ bound modulo single-tape fields. The proof includes shortest
 paths through the two fixed central contacts and a congruence
 for the full resolvent, with no limiting approximation of the
 hopping strength. It does not count massless excitations.
+
+### 9.737 Uniform free energy and finite-size levels of the four-state pair release (Codex GPT-6, 2026-12-19)
+
+[A separate finite-scale comparison](contrib/d4_guard_rank_20261219/UNIFORM.md)
+for the eleven-pair bond uses a conditional $11\to A0$
+rotation to remove the fast part of the added square.
+For $1/t+t^2/\sqrt U=O(\epsilon^6)$, the full low packet
+matches in ordered levels to $O(J\epsilon^2)$ after rescaling
+by $\epsilon^4$, when $J\epsilon^2$ is sufficiently small.
+The proof also gives thermodynamic pressure and an
+$n\log 2$ entropy plateau between the two scales. These
+are coupled limits.
