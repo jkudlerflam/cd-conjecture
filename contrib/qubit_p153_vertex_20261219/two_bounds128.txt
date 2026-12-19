@@ -1,0 +1,16 @@
+raw any reciprocal 0.04131941 0.04131943
+common 0.1888 0.189 witness 0.01476822 pieces 96 depth 13
+ratio 0.06 2.02 2.04 witness 0.01125837 pieces 17 depth 10
+0.06 slow 0.011937 0.011938 fast 0.021729 0.02173
+ratio 0.1 1.54 1.56 witness 0.01241444 pieces 22 depth 10
+0.1 slow 0.013777 0.013778 fast 0.017971 0.017972
+unit any reciprocal 0.04608776 0.04608778
+common 0.1651 0.1653 witness 0.01895972 pieces 81 depth 13
+ratio 0.06 2.14 2.16 witness 0.0113645 pieces 19 depth 10
+0.06 slow 0.012567 0.012568 fast 0.022689 0.02269
+ratio 0.1 1.46 1.48 witness 0.01456725 pieces 23 depth 10
+0.1 slow 0.016028 0.016029 fast 0.019276 0.019277
+global spread 1.5 at 0.1 pieces depth 13 7
+global spread 2 at 0.051 pieces depth 13 9
+global spread 2.25 at 0.033 pieces depth 14 9
+within-pair spread 1.1 at 0.033

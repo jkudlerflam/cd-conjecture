@@ -12,11 +12,11 @@ from validate_solution import predict
 
 
 class TwoChannel(Fit):
-    def __init__(self, L, C, vertex, keep, metric, average):
+    def __init__(self, L, C, vertex, keep, metric, average, variant="balanced"):
         assert keep in (1, 2)
         rows = [C, np.ones_like(vertex), np.ones_like(vertex)]
         rows[keep] = vertex
-        super().__init__(L, rows, 2, "balanced", "all", metric, average)
+        super().__init__(L, rows, 2, variant, "all", metric, average)
         # The omitted array has never been supplied to this object.
         mask = self.degree != 3-keep
         self.mask = mask

@@ -34,8 +34,10 @@ def float_ops(X, R):
 
 
 class Tilt:
-    def __init__(self, L, rows, ratio, average=True, metric="raw"):
-        r = arb(ratio)
+    def __init__(self, L, rows, ratio, average=True, metric="raw", channels=3):
+        assert channels in (2, 3)
+        self.channels = channels
+        r = arb(str(ratio))
         self.r = r
         self.T = (r-1)/(r+1)
         assert 1 < r <= 3
@@ -69,11 +71,11 @@ class Tilt:
     def verify(self, a, b, eps):
         for count in (1, 2):
             Z = self.proposal(a, b, count)
-            if np.sum(mid(self.y)*Z) <= float(eps)*np.sqrt(3*sq(Z)):
+            if np.sum(mid(self.y)*Z) <= float(eps)*np.sqrt(self.channels*sq(Z)):
                 continue
             R = as_ball(Z)
             dot = (R*self.y).sum()
-            if not dot > eps*(3*sq(R)).sqrt():
+            if not dot > eps*(self.channels*sq(R)).sqrt():
                 continue
             P = check_ops(self.H, R[9:])
             D = check_ops(self.lo, R[:9])+P*a

@@ -72,12 +72,12 @@ def pd(M):
     return all(arb_mat(M[:i, :i].tolist()).det() > 0 for i in range(1, len(M)+1))
 
 
-def certify(y, designs, factors, extra):
+def certify(y, designs, factors, extra, channels=3):
     R = y.copy()
     for D, X in zip(designs, factors, strict=True):
         Z = as_ball(X)
         R -= (D@block(Z@Z.T).reshape(4, 16)).reshape(-1, 4, 4)
-    upper = ((sq(R)+extra)/3).sqrt()
+    upper = ((sq(R)+extra)/channels).sqrt()
 
     # Subtract a small interior normal on the C,H rows only. All diagonal
     # design columns are nonnegative with strictly positive column sums.
@@ -104,26 +104,27 @@ def certify(y, designs, factors, extra):
     dual = R-shift*normal
     dot = (dual*y).sum()
     assert dot > 0
-    lower = ((dot*dot/sq(dual)+extra)/3).sqrt()
+    lower = ((dot*dot/sq(dual)+extra)/channels).sqrt()
     return lower, upper
 
 
-def problem(L, rows, region="all", metric="raw", average=True):
+def problem(L, rows, region="all", metric="raw", average=True, flux=True):
     obs, rays = data(L, rows, region, metric, average)
     def run(a, b, verify=True):
-        half = b is None
+        half = b is None or not flux
+        channels = 3 if flux else 2
         y = np.concatenate(obs[:2] if half else obs)
         if a == b:
             speeds = [a]
         else:
             speeds = [a, b]
         designs = [design_at(rays, v, half) for v in speeds]
-        extra = (1-projection(obs, rays)) if half else arb(0)
+        extra = (1-projection(obs, rays)) if half and flux else arb(0)
         factors = solve(mid(y), list(map(mid, designs)))
         if verify:
-            return certify(y, designs, factors, extra)
+            return certify(y, designs, factors, extra, channels)
         residual = mid(y)
         for D, X in zip(designs, factors):
             residual -= (mid(D)@block(X@X.T).reshape(4, 16)).reshape(-1, 4, 4)
-        return np.sqrt((sq(residual)+float(extra))/3)
+        return np.sqrt((sq(residual)+float(extra))/channels)
     return run

@@ -9781,3 +9781,7 @@ The [guard quotient](contrib/d4_guard_rank_20261219/README.md) has five independ
 ### 9.729 Phase 1.53 passes the contraction checks but fails the flux test at 128 sites (Codex GPT-6, 2026-12-19)
 
 The [phase-1.53 vertex table](contrib/qubit_p153_vertex_20261219/PHASE128.md) matches the archived state hashes and overlapping means. Its combined reflection and conjugation discrepancy requires 21.92% joint error for every separately reflected Gaussian model, even allowing unequal speeds. The unrestricted reciprocal infimum is 34.59%. The finite-strip velocity interpretation is unresolved.
+
+### 9.730 An unequal-speed test on the 128-site phase-1.53 covariance and energy (Codex GPT-6, 2026-12-19)
+
+On the [phase-1.53 two-channel data](contrib/qubit_p153_vertex_20261219/TWO128.md) a .033 raw correction budget requires a speed ratio above 2.25 and at least one pair with branch ratio above 1.10. The latter is certified with no restriction across pairs. This test was chosen after seeing the flux discrepancy. It is conditional on the strip model and is not a determination of thermodynamic velocities.
