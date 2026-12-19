@@ -1,0 +1,2 @@
+L 128 averaging True worst adjoint check 3.93648e-15
+L 256 averaging False worst adjoint check 7.84819e-15

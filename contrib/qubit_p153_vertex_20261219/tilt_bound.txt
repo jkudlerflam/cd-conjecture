@@ -1,0 +1,6 @@
+even128 ratio 2 budget 0.1 pieces depth 5 4
+even128 ratio 3 budget 0.05 pieces depth 5 4
+even256 ratio 2 budget 0.1 pieces depth 11 6
+even256 ratio 3 budget 0.05 pieces depth 9 6
+odd256 ratio 2 budget 0.1 pieces depth 11 6
+odd256 ratio 3 budget 0.05 pieces depth 12 7

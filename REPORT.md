@@ -9765,3 +9765,7 @@ An [adaptive interval cover](contrib/qubit_p153_vertex_20261219/SPREAD.md) exclu
 ### 9.725 Holding out each entire qubit strip channel (Codex GPT-6, 2026-12-19)
 
 The [support formulas](contrib/qubit_p153_vertex_20261219/HOLDOUT.md) recover a missing diagonal moment from flux and the other moment for any full-column pair model. The inverse needed to predict covariance is particularly sensitive. On both 256-site states, after determining the discrete orientations from one flux matrix, the remaining flux placements are predicted within 5.7% raw error from covariance and energy.
+
+### 9.726 The qubit speed separation survives unequal right and left speeds (Codex GPT-6, 2026-12-19)
+
+For unequal velocities the geometry varies with the branch ratio. The [continuous dual check](contrib/qubit_p153_vertex_20261219/TILT.md) encloses the analytic strip kernels uniformly by Chebyshev interpolation and proves the separator sign via positive matrix tests on Bernstein coefficients. This gives factor-three and factor-two exclusions at 5% and 10% raw error without any flux assignment. The two extremes can be opposite branches of one pair. The earlier support test separately excludes a single pair on all three channels.

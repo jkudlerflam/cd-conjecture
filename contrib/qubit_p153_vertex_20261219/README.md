@@ -133,3 +133,7 @@ weight. Independent direct summation tests both lengths.
 Pass a length and optional data directory to the checker
 to inspect the table, the source and record hashes, and
 the combined reflection and conjugation discrepancies.
+With [independent branch speeds](TILT.md) and any
+multiplicity, covariance and energy already force a
+greater than threefold speed spread at 5% raw budget
+on the four-term states.

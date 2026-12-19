@@ -2,6 +2,10 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — The qubit speed separation survives unequal right and left speeds
+
+**[Proved conditional bound.]** At 5% raw joint error all three [four-term strip states](contrib/qubit_p153_vertex_20261219/TILT.md) require a greater than threefold speed spread even allowing arbitrary nonreciprocity and multiplicity. At 10% they still require more than a factor of two. The proof uses covariance and energy alone.
+
 ## 2026-12-19 — Holding out each entire qubit strip channel
 
 **[Proved identities, numerical application.]** On the 256-site four-term states [covariance and flux predict energy](contrib/qubit_p153_vertex_20261219/HOLDOUT.md) within 6.25% and 7.38%. In reverse the two vertices alone miss covariance by 25.6% and 27.7%, revealing a sensitive slow weight.
