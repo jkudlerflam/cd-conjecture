@@ -35,7 +35,10 @@ $2\pi/(n+4)$. The [thermal response](contrib/d4_crossings_20261219/MATCHING.md)
 and [interval entropy](contrib/d4_crossings_20261219/ENTROPY.md)
 match the spin reference in simultaneous limits. The eight-bit
 point gives a $4/3$ logarithmic coefficient on physical intervals
-in that window. A growing count and the microscopic conformal
+in that window. A [ten-bit signed wall channel](contrib/d4_crossings_20261219/TEN.md)
+now reaches **leading free $c_L=c_R=5$** in period 14, with
+very close tuning and a minimum normalized speed of order
+$10^{-49}$. A growing count and the microscopic conformal
 limits remain open.
 
 With three-site interactions a [qutrit selector](contrib/d3_range3_20261219/ORDER.md)

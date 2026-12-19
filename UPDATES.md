@@ -2,6 +2,15 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Four physical states reach leading free charge five
+
+[Computer-assisted proof, finite member.] The [ten-bit signed wall](contrib/d4_crossings_20261219/TEN.md)
+selects period fourteen without a group field. Both
+transfer calculations certify ten simple crossings
+of each slope sign, hence $c_L=c_R=5$ in the leading
+free band. The slowest normalized velocity is about
+$1.64\,10^{-49}$. The microscopic CFT remains open.
+
 ## 2026-12-19 — An arbitrary negative wall channel on four physical states
 
 [Proved, fixed-ring leading order.] The [signed wall construction](contrib/d4_crossings_20261219/SIGNED.md)

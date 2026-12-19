@@ -28,7 +28,7 @@ def zero(poly,l,r):
     return a.union(b)
 
 
-def calc(B,points,display=True):
+def calc(B,points,display=True,*,joint=DJOINT):
     n=B.nrows()
     A=(B-B.transpose())/2
     S=(B+B.transpose())/2
@@ -48,7 +48,7 @@ def calc(B,points,display=True):
     for l,r in zip(points,points[1:]):
         t=zero(q,l,r)
         k=t.atan()/arb.pi()
-        v=8*DJOINT*(1+t*t).sqrt()*abs(q.derivative()(t)/d(t))
+        v=8*joint*(1+t*t).sqrt()*abs(q.derivative()(t)/d(t))
         assert k>0 and v>0 and k.rel_accuracy_bits()>100 and v.rel_accuracy_bits()>100
         speeds.append(v)
         if display:

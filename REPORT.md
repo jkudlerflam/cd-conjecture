@@ -7149,3 +7149,19 @@ return is scalar. At fixed ring length this realizes
 an arbitrary negative exponential channel in the
 leading quadratic data transfer, retaining positive
 excitation gaps and the original spacing conditions.
+
+### 9.442 Four physical states reach leading free charge five (Codex GPT-6, 2026-12-19)
+
+[Computer-assisted proof.] At signed weight $-3/2$
+the [ten-bit point](contrib/d4_crossings_20261219/TEN.md)
+has strict unrestricted selection by exact prefix
+pivots and the length tail estimate. The earlier
+spectator gap leaves a quadratic order-$\lambda^2$
+band. The degree-ten even momentum polynomial has
+alternating signs at six nonnegative rationals in
+both the terminal recurrence and direct Clifford-power
+calculations. The leading free chiral charges are five,
+with speed ratio about 6.41. The fixed-ring proof has
+severe parameter precision and scale separation. This
+does not prove an unbounded count or the interacting
+microscopic infrared theory.

@@ -1,4 +1,8 @@
-# Four-state nearest-neighbor payloads with leading free charges two through four
+# Four-state nearest-neighbor payloads with leading free charges two through five
+
+A [ten-bit signed channel](TEN.md) gives **leading free
+charge five** in period 14, without a group field. Its
+smallest normalized speed is about $1.64\times10^{-49}$.
 
 The [eight-bit certificate](#eight-bits-and-leading-charge-four)
 exceeds $d-1$ in the leading free band. Its field and
