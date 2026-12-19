@@ -9596,3 +9596,16 @@ have primitive period four on perfect words. Applying the
 interval estimates to them gives a uniform wrong-parity gap
 and even-length string order with error $O(\epsilon^4)$.
 This leaves the neutral gap above the doublet open.
+
+### 9.695 A gap criterion for one orbit of periodic product states (Codex GPT-6, 2026-12-19)
+
+[Proved.] For [undecorated periodic product
+states](contrib/periodic_product_gap_20261219/README.md),
+a quasi-local sum preserving the orbit span is form-bounded
+relative to local failures after subtracting its vacuum value.
+Group changed intervals and use the common clean collars to
+cancel outgoing columns. Spectral flow transports this bound
+along a small translation-invariant perturbation, with
+commuting large terms treated in the interaction picture.
+The spectral separation bootstraps uniformly on compatible
+rings. No claim is made for gapless spins inside cells.

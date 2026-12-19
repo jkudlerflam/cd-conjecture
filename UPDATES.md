@@ -2,6 +2,15 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — A gap criterion for one orbit of periodic product states
+
+[Proved.] A [spectral-flow argument](contrib/periodic_product_gap_20261219/README.md)
+keeps a uniform gap above a primitive product orbit for
+small translation-invariant perturbations if the initial
+Hamiltonian pays a positive energy per local failure.
+Commuting penalties can have arbitrarily large strengths.
+The criterion requires no internal payloads.
+
 ## 2026-12-19 — Alternating order and a physical qubit parity gap
 
 [Proved at fixed couplings.] For $u\ge139/200$ and fixed
