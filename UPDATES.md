@@ -2,6 +2,10 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Perfect mobile material sectors without prescribing particle number
+
+[Proved.] In the [four-, ten- and 24-state lifts](contrib/vacancy_seam_20261219/FREE_COUNT.md), at least one of every $b$ consecutive ring sizes of either parity has only correct cells in a fixed $cJ$ window above the unrestricted minimum. This works at zero occupied chemical potential.
+
 ## 2026-12-19 — Thermodynamic sector selection for two ten-state vacancy lifts
 
 [Proved at compatible count.] A [uniform material sector gap](contrib/vacancy_seam_20261219/TEN.md) at half filling holds for the original seven published members and, separately, for the lift of the modified biased clock at each $n$, at sufficiently small fixed $J/t$. Mobile infrared matching remains open.

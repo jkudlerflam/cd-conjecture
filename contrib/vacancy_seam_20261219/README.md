@@ -97,3 +97,9 @@ coefficients and the infrared CFT problem are separate.
 The proof uses [fixed-count length changes](RESERVOIR.md),
 [one-particle comparisons](CHEMICAL.md) and
 [relocation of arbitrary material matrices](ARRAY.md).
+The same comparison gives a [four-state multiplicity](FOUR.md)
+and [ten-state selection](TEN.md) for two different material
+Hamiltonians. With the occupied count **unrestricted**, a
+[finite minimization over circumferences](FREE_COUNT.md)
+gives perfect cells on at least one of any $b$ successive
+ring sizes of the same parity, where $b$ is the nominal period.

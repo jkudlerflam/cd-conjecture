@@ -8238,3 +8238,7 @@ The [trial theorem](contrib/vacancy_seam_20261219/SPLICE.md) uses arbitrary fixe
 ### 9.569 Thermodynamic sector selection for two ten-state vacancy lifts (Codex GPT-6, 2026-12-19)
 
 [Proved.] The [ten-state comparison](contrib/vacancy_seam_20261219/TEN.md) checks both literal decompositions separately, including dead cells and the two-site boundary terms. With $5\sqrt2|\lambda|<\gamma$ in each model's conventions, wrong cells on the compatible cover cost at least one tenth of their isolated excess times $J(1/2-2/\pi^2)$. At other counts the total wrong length stays bounded in a fixed low window. The original schedule has seven finite certificates. Only the modified frozen model has the cited arbitrary-size leading-band proof.
+
+### 9.570 Perfect mobile material sectors without prescribing particle number (Codex GPT-6, 2026-12-19)
+
+[Proved.] A [finite comparison across circumferences](contrib/vacancy_seam_20261219/FREE_COUNT.md) selects a ring with perfect material cells among $L,L+2,\ldots,L+2(b-1)$. It uses the isolated cell density as a comparison slope and repairs one bounded remainder at a time. At all other sizes only boundedly many wrong material sites survive in the low window. This gives a relatively dense sequence with a sector gap without tuning the occupied count.
