@@ -8030,3 +8030,7 @@ Eliminating one letter and suppressing adjacent C's gives [the edge walk](contri
 ### 9.517 Fixed four-state walls compatible with the full edge walk (Codex GPT-6, 2026-12-19)
 
 One- and two-letter excitations of W give [three positive tests](contrib/d4_relay_20261219/WALL.md) excluding long C runs and one-bit separations. The remaining full-rank contact row cancels from the surviving walk, which is the recorded reader on every one-head tape. Its mass gives a uniform gap in the limiting operator. The spacing and source hypotheses of the arbitrary-length charge count remain unproved for this bond.
+
+### 9.518 Four-state release with nine reversible pairs (Codex GPT-6, 2026-12-19)
+
+The [new release bond](contrib/d4_relay_20261219/RELEASE.md) admits $C0C$ as a high intermediate after two reductions. It retains the $10CC$ to $C0CC$ transition and a separate contact through $CCC$ with the exact erasure multiplicity. The wall remains intact under the ordinary walk. This is a different gate from the recorded reader.

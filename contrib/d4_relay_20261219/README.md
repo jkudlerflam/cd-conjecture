@@ -142,3 +142,7 @@ and endpoint hypotheses of the edge theorem.
 The [guarded bond](WALL.md) also selects fixed
 walls with no restriction on the sector. On the
 intervening tapes the very same edge walk is available.
+
+A [nine-pair variant](RELEASE.md) has a virtual
+emission from the left of an intact dimer with
+an exact finite-ring reduction.

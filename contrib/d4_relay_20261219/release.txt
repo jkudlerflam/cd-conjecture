@@ -1,0 +1,5 @@
+L columns regular allowed_1CC blocked_1CC
+5 243 147 15 15
+6 729 405 42 42
+7 2187 1094 140 112
+8 6561 2974 440 376
