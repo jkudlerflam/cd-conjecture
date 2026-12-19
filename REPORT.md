@@ -8254,3 +8254,7 @@ The [trial theorem](contrib/vacancy_seam_20261219/SPLICE.md) uses arbitrary fixe
 ### 9.573 Trace-norm decoupling of fast vacancy charge (Codex GPT-6, 2026-12-19)
 
 [Proved.] For translation-invariant states at a definite count, (54) of [the fast charge estimate](contrib/vacancy_seam_20261219/CHARGE.md) needs only the excess in free hopping density. The auxiliary copy direction anticommutes with the whole tested charge algebra even after band projection. This gives an estimate uniform in the dimension of the material register.
+
+### 9.574 Adding the vacancy entropy on physical intervals (Codex GPT-6, 2026-12-19)
+
+[Proved, using the XX entropy and conditional continuity bounds.] A [long buffer](contrib/vacancy_seam_20261219/ENTROPY.md) reduces the mutual information between interval charge and the ordered material window to $O(\log\log\ell)$. Counting fluctuations then cost $O(\sqrt{\log\ell})$ in entropy. The weak-coupling, low-window statement adds the fast contribution to the actual uniformly rooted material entropy. It does not assume that the latter is an equilibrium state of the isolated Hamiltonian.
