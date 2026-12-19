@@ -1,0 +1,12 @@
+det_pp [1.896682214014809477268e-5 +/- 2.16e-27]
+det_qp [-1.790124478218906772225e-6 +/- 1.69e-28]
+ratio [-0.09438188775069777229500 +/- 6.7e-26]
+exterior_qp [0.2170080119526981693921 +/- 3.52e-23]
+inverse 0 0 pp error < 1e-12
+inverse 0 0 qp error < 1e-12
+inverse 0 1 pp error < 1e-12
+inverse 0 1 qp error < 1e-12
+inverse 1 0 pp error < 1e-12
+inverse 1 0 qp error < 1e-12
+inverse 1 1 pp error < 1e-12
+inverse 1 1 qp error < 1e-12

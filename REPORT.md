@@ -7135,3 +7135,17 @@ scales gives half-plane constraints, with a dual optimum
 supported on at most three directions. Sign conflicts
 are detected before optimization. This checks common
 operators independently of Gaussian vertex factorization.
+
+### 9.441 An arbitrary negative wall channel on four physical states (Codex GPT-6, 2026-12-19)
+
+[Proved with interval signs.] A [four-state nearest-neighbour
+bond](contrib/d4_crossings_20261219/SIGNED.md) uses
+different wrong-pair directions for the two wall labels.
+The diagonal contact determinant is positive and the
+transition determinant negative. The extra exterior
+piece flips spectator parity in both adjacent cells.
+It drops out against the other terms, and its own
+return is scalar. At fixed ring length this realizes
+an arbitrary negative exponential channel in the
+leading quadratic data transfer, retaining positive
+excitation gaps and the original spacing conditions.

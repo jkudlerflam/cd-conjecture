@@ -346,3 +346,9 @@ A [second wall channel](SECOND.md) admits a second
 positive time weight in the transfer. An explicit four-bit
 transition from two to one units of leading charge
 has a quadratic touching at its boundary.
+
+A [signed second wall channel](SIGNED.md) supplies
+every weight $1-\eta e^{-g s}$ with $\eta\ge0$,
+$g>0$. It uses an earlier spectator gap to remove
+the extra term on the ordinary bits. The change
+permits opposite signs in the transfer kernel.

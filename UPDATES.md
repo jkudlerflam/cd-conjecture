@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — An arbitrary negative wall channel on four physical states
+
+[Proved, fixed-ring leading order.] The [signed wall construction](contrib/d4_crossings_20261219/SIGNED.md)
+gives every time weight $1-\eta e^{-g s}$ with
+$\eta\ge0,\ g>0$. Projecting the unused Majoranas
+one order earlier removes an otherwise unwanted
+interaction on the bits. Crossing growth remains open.
+
 ## 2026-12-19 — A simultaneous matching test for the two qubit pair separations
 
 [Proved, criterion.] The [two-span test](contrib/qubit_pair_vertex_20261219/SPANS.md)
