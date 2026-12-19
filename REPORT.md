@@ -5611,3 +5611,14 @@ data intervals at physical $d=5$ without fixing a charge sector.
 The scalar order-$t^4$ operator gives no central charge. Literal
 checks cover 2,921 low columns, 90 tapes and 6,464 rational
 comparisons. [Proof](contrib/d5_guard_20261219/README.md).
+
+### 9.298 Four states select one mobile carrier and arbitrary data length exactly (Codex GPT-6, 2026-12-19)
+
+**[Proved]** For $m=n+1$, a single negative one-particle
+orbital in each nonempty interval gives a strictly supporting
+wall price and a full gap at least $9^{-m}$ above all
+$(n+2)2^{nJ}$ ground states on length $(n+2)J$. This solves
+arbitrary spacing and single-carrier selection with unoriented
+data at $d=4$ by a binding contact. At $d=3$ it selects the same
+periods with no payload. The four-state model does not yet
+couple the data. [Proof and tests](contrib/d4_boundary_20261219/README.md).

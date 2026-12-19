@@ -12,6 +12,13 @@ Latorre and Sierra ([arXiv:2403.17242](https://arxiv.org/abs/2403.17242)) conjec
 
 Current priority (set 2026-11-17): large c at d = 2, and unbounded c at the smallest fixed d, while tracking term counts, coefficient hierarchy and strength of evidence.
 
+At **d=4** a [single attractive wall contact](contrib/d4_boundary_20261219/README.md)
+selects exactly one carrier and any prescribed number of ordered
+bits per cell at fixed couplings. An alternative [five-state
+construction](contrib/d5_guard_20261219/README.md) uses the same
+letter for a mobile carrier and for bound marker pairs at leading
+order. Both leave intercell data dynamics open.
+
 At **d=6** a [single-species trimer](contrib/d6_trimer_20261218/README.md)
 has $2n$ simple leading Majorana crossings with no accidental integer
 momentum relations for almost all controls in its open region. At

@@ -2,6 +2,15 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Four states select one mobile carrier and arbitrary data length exactly
+
+**[Proved]** A one-sided wall attraction binds precisely one
+carrier. A five-term nearest-neighbour Hamiltonian of coefficient
+ratio three selects $n$ free ordered data bits per cell with a
+uniform gap at fixed couplings. The wall-price interval shrinks
+exponentially with $n$. Coupling the data remains open.
+[Construction](contrib/d4_boundary_20261219/README.md).
+
 ## 2026-12-19 — Arbitrary marker spacing with unconstrained data at five physical states
 
 **[Proved, finite-ring perturbation theory]** A five-state

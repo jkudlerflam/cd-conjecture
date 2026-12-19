@@ -1,0 +1,6 @@
+literal orbitals and all payloads: 1092 levels, max error 7.11e-15
+rational selector comparisons: 65536
+n=1 mu=29/27 price>=1/81
+n=2 mu=944/729 price>=1/729
+n=4 mu=26230/19683 price>=1/59049
+n=8 mu=516560582/387420489 price>=1/387420489
