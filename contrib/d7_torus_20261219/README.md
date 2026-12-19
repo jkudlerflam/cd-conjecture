@@ -62,3 +62,8 @@ link and gives an even fermion action within $O_s(t^2)$ of the
 pairing reference, with exponentially small winding terms.
 It applies to the full physical partition function up to the
 $b$ translates and [the thermal bound on wrong masks](../d7_scaling_20261218/README.md).
+
+The [free zero-mode formula](OFFSETS.md) includes endpoint
+Pfaffian shifts at odd ring lengths. A [precise remaining
+fermion question](INFRARED.md) would give the fixed-coupling
+spectral count at seven states. It is unproved.

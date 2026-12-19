@@ -71,7 +71,7 @@ hold for the full physical chain. The ground space has
 with a uniform energy cost per added or removed letter. There
 are $n+3$ distinct [periodic ground states](contrib/marker_order_20261218/MOMENTA.md)
 in infinite volume and translated copies of low levels within
-$C\tau e^{-a\sqrt L}$ on the ring. Infrared matching remains open.
+[$C\tau e^{-aL}$ on the ring](contrib/marker_exponential_20261219/SIX.md). Infrared matching remains open.
 
 At **d=7**, a fixed-wall Majorana construction gives $2n$ simple
 crossings for every even $n\ge2$. The positive momenta and $2\pi$ are
@@ -85,6 +85,10 @@ Finite certificates give leading $c=7,8$ with a severe coefficient hierarchy.
 [Growing-interval entropy and spectral comparison](contrib/d7_scaling_20261218/README.md)
 give physical $S/\log\ell\to n/6$ when $\ell\to\infty$ and
 $\ell/J+\ell t^2\to0$.
+At fixed coupling an [exact torus reduction](contrib/d7_torus_20261219/README.md)
+leaves a weak even fermion action with pairing. The remaining
+[infrared question](contrib/d7_torus_20261219/INFRARED.md) includes
+an odd-size shift determined by the endpoint Pfaffians.
 [Physical bond](contrib/d7_majorana_20261218/README.md) ·
 [Band proof](contrib/d7_majorana_20261218/BAND.md) ·
 [Sector proof](contrib/d7_majorana_20261218/SELECTOR.md)

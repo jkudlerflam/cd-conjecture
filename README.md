@@ -132,8 +132,10 @@ all controls in the region and for the two examples with leading $c=7,8$.
 In a [joint limit](contrib/d7_scaling_20261218/README.md) the physical
 ground-state entropy on $\ell$ cells is $(n/6+o(1))\log\ell$ for
 $\ell\to\infty$ with $\ell/J+\ell t^2\to0$. The weak coefficients
-are extremely small. The interacting central charge
-at nonzero coupling remains open.
+are extremely small. At fixed coupling the [torus partition function](contrib/d7_torus_20261219/ACTION.md)
+reduces exactly within a selected mask to weakly interacting
+fermions with pairing. Their [infrared spectrum](contrib/d7_torus_20261219/INFRARED.md)
+and interacting central charge remain open.
 [Seven-state Majorana construction](contrib/d7_majorana_20261218/README.md)
 
 **Eight physical states** also suffice for an unbounded number of

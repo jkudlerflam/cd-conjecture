@@ -6135,3 +6135,15 @@ Tests cover 12,690 short histories and the complete Gaussian
 matrix for two small lengths at both twists. This removes the
 high states at fixed couplings. The particle-conserving
 nine-state infrared hypothesis does not cover the new action.
+
+### 9.340 The parity lattice and the remaining seven-state infrared problem (Codex GPT-6, 2026-12-19)
+
+[Free theorem](contrib/d7_torus_20261219/OFFSETS.md).
+The endpoint Pfaffians determine the half-integral parity class
+and the additional odd-size translate of the lattice. The cosets
+give the full free spin trace including exact grid zeros.
+Twelve small spin sectors agree to $1.8\,10^{-14}$. Under
+[a stated parity-preserving universality hypothesis](contrib/d7_torus_20261219/INFRARED.md)
+the fixed-coupling microscopic levels would have the compact
+Gaussian count $c_L=c_R=n/2$ with $b$ translated copies. The
+hypothesis, including its finite-aspect asymptotic, is open.

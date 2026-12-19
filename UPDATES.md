@@ -2,6 +2,13 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — The parity lattice and the remaining seven-state infrared problem
+
+The [free spectrum](contrib/d7_torus_20261219/OFFSETS.md) has
+a zero-mode shift on odd lengths that depends on the $\pi$
+Pfaffian. A [fermion-only hypothesis](contrib/d7_torus_20261219/INFRARED.md)
+would transfer the Gaussian count to fixed couplings.
+
 ## 2026-12-19 — Exact seven-state reduction to weakly interacting fermions
 
 The [finite-torus identity](contrib/d7_torus_20261219/ACTION.md)

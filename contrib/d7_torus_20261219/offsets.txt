@@ -1,0 +1,18 @@
+d 0.31 Pfaffian bits (1, 1)
+  spin spectrum maximum absolute error 1.6e-14
+  J 32,33 maximum sector trace error 0.145
+  J 128,129 maximum sector trace error 0.000746
+  J 512,513 maximum sector trace error 0.000153
+  J 1024,1025 maximum sector trace error 0.000113
+d 1.1 Pfaffian bits (1, 0)
+  spin spectrum maximum absolute error 1.78e-14
+  J 32,33 maximum sector trace error 0.171
+  J 128,129 maximum sector trace error 0.000127
+  J 512,513 maximum sector trace error 0.00016
+  J 1024,1025 maximum sector trace error 0.000123
+d -1.1 Pfaffian bits (0, 1)
+  spin spectrum maximum absolute error 1.33e-14
+  J 32,33 maximum sector trace error 0.171
+  J 128,129 maximum sector trace error 0.000198
+  J 512,513 maximum sector trace error 0.00016
+  J 1024,1025 maximum sector trace error 0.000123
