@@ -6064,3 +6064,17 @@ the swap comparison and the dressed trials make the
 uniform down to $\Delta=r^{2+2\lceil\log_2 m\rceil}$.
 Ring arithmetic can suppress individual levels without
 changing the bulk exponents.
+
+### 9.335 Energy and flux on the open qubit chain (Codex GPT-6, 2026-12-19)
+
+[Conditional proof and contraction check](contrib/qubit_current_moments_20261219/STRESS.md).
+For separately reflected Virasoro highest weight sectors, the
+physical energy and flux tails have direct and image fourth powers
+with opposite image signs and distinct second-power nonvacuum
+corrections. The two central coefficients are $\sum c_a v_a^2$
+and $\sum c_a v_a^4$ in the indicated normalization. The four
+current probes cannot give a first-derivative improvement with
+the required reflection sign. Other contamination and even the
+stress identification remain open. The double-filter scan agrees
+with individual contractions on random states in both parities
+to $8.14\,10^{-16}$.

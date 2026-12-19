@@ -129,3 +129,7 @@ argument, implementation and direct-state test. No independent review.
 The [128-site physical pilot](PILOT.md) includes both the original
 open benchmark estimator and an exploratory fit retaining the
 anchors separately, with held-out second derivatives.
+
+The [energy and flux test](STRESS.md) gives a conditional second
+and fourth speed moment comparison, with open-boundary and
+nonvacuum terms, and a scan that filters both spatial coordinates.
