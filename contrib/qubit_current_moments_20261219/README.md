@@ -139,3 +139,6 @@ one-speed fits and the independent folded stress test.
 
 [256-site measurements](L256.md) test the same one-sided
 protocol at larger distances and matched fractions.
+
+[Testing the two velocity pairs separately](BRANCHES.md) shows why
+the aggregate prediction error cannot establish a second mode.

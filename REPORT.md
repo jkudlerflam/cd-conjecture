@@ -6285,3 +6285,14 @@ fast estimates .2928 and .2924, and smaller estimates .0633
 and .0542. Second-moment inversion still has a negative root
 in one mean-first test. The matrix comparison alone cannot
 resolve the slower mode.
+
+### 9.352 The small aggregate qubit error misses a large slow-component error (Codex GPT-6, 2026-12-19)
+
+**[Numerical.]** The [branch tests](contrib/qubit_current_moments_20261219/BRANCHES.md)
+use orthonormal bases of the two right invariant subspaces.
+The 256-site even state has small second-moment errors only
+in the faster subspace. Two-sided spatial averaging at 128
+sites improves the slower first moment, while restricting both
+insertions to the slower subspace still gives 39–56% second
+errors at width 7. Aggregate improvement over a scalar fit
+does not show two propagating modes.
