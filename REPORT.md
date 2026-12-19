@@ -8669,3 +8669,20 @@ at $t=1/(2^{2220}+70898)$ uses primes 401 and 409. This
 verifies a leading free charge of 100 with rationally independent
 positive angles together with $2\pi$, keeping the original
 carrier energy and the modified internal data transition.
+
+### 9.615 Nonresonant leading Majorana modes at every even size on five states (Codex GPT-6, 2026-12-19)
+
+[Proved.] In the [five-state construction](contrib/d5_recorded_20261219/ALL_EVEN.md)
+an independent small change of the free-carrier price and
+the single data transition split the paired momenta at
+every even length. The proof separates the arcsine branches
+with a rescaled skew path. The derivatives of the sums
+of paired angles are [independent over the rationals](contrib/d5_recorded_20261219/SLOPES.md)
+by distinct large-mass powers and an odd power of two
+in a four-row Gram determinant. This excludes every
+accidental integer relation for almost all allowed controls.
+One continuous schedule excludes any prescribed finite
+order at sufficiently small read strength. The same
+fixed-ring result holds for the alternating upper scales.
+The leading count is $c_L=c_R=n/2$. The proof does not
+control renormalization or infer a microscopic CFT.

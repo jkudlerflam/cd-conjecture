@@ -2,6 +2,16 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Nonresonant leading Majorana modes at every even size on five states
+
+[Proved.] A [nearest-neighbour five-state variant](contrib/d5_recorded_20261219/ALL_EVEN.md)
+has $2n$ simple leading crossings with the positive angles
+and $2\pi$ rationally independent for almost all controls
+at **every even $n$**. It keeps one reversible data transition
+and varies the existing carrier price. The unrestricted
+fixed-ring leading reduction has $c_L=c_R=n/2$. Interacting
+criticality at fixed microscopic couplings remains open.
+
 ## 2026-12-19 — The first orientation-dependent coefficient and a 200-bit certificate
 
 [Proved, partly computer-assisted.] The [orientation

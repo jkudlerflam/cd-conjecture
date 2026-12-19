@@ -1,5 +1,16 @@
 # Recorded hops with five physical letters
 
+## Nonresonance at every even size
+
+The [modified data term and carrier price](ALL_EVEN.md)
+give $2n$ simple leading crossings with no accidental
+integer momentum relations at **every even $n\ge2$** for
+almost all controls in the stated window. A single
+schedule suffices at each prescribed finite resonance
+order. This reduces the reversible-pair count to 38 for
+the original upper penalties or 37 for the alternating
+ones. It retains a severe hierarchy.
+
 ## Leading-band result
 
 **[Proved, unrestricted fixed-ring reduction and leading

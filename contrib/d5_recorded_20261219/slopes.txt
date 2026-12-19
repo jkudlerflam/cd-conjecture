@@ -1,0 +1,11 @@
+exact determinant verified, paths checked at even n=2..64
+n 2 a 1000 max relative error 8.57661e-6
+n 2 a 100000 max relative error 8.57664e-10
+n 4 a 1000 max relative error 1.65036e-5
+n 4 a 100000 max relative error 1.65037e-9
+n 6 a 1000 max relative error 2.43673e-5
+n 6 a 100000 max relative error 2.43676e-9
+n 8 a 1000 max relative error 5.41238e-5
+n 8 a 100000 max relative error 5.41236e-9
+n 10 a 1000 max relative error 9.60601e-5
+n 10 a 100000 max relative error 9.60593e-9
