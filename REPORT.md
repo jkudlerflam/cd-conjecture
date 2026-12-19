@@ -8596,3 +8596,19 @@ $d_*^2-\delta$ simultaneously in $|k-\pi|\le K_\delta p/\lambda$
 and $[0,K_\delta p^3/\lambda^2]$. A unique even ground vector
 excludes static weight there. Without uniqueness this allows
 a frozen staggered component. No fixed-coupling CFT follows.
+
+### 9.610 Which four-state boundaries can carry a neutral walker and two active species? (Codex GPT-6, 2026-12-19)
+
+[Proved.] At physical $d=4$ take three allowed XY labels with
+a decoupled neutral state and an active doublet. A direct
+shift proportional to a unitary in each sector forces a
+[particular normal form](contrib/d4_neutral_transport_20261219/README.md).
+The neutral state is maximally entangled and the active step
+writes the old memory, takes the next bit and supplies a
+diagonal phase. The magnitudes have ratio $\sqrt2$.
+A fourteen-pair bond attains this form for arbitrary
+prescribed $n\ge2$, with $n$ free data bits per $n+4$ sites
+after unrestricted fixed-ring selection in the high limit.
+A stationary memory read reaches at most two slots in the
+path gauge, ruling out the relay string mechanism in this
+class. No claim of criticality.

@@ -2,6 +2,15 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Which four-state boundaries can carry a neutral walker and two active species?
+
+[Proved.] A [direct-hop classification](contrib/d4_neutral_transport_20261219/README.md)
+fixes the ratio $\sqrt2$ between active and neutral hopping
+magnitudes when each is proportional to a unitary. An explicit
+four-letter nearest-neighbour bond selects any desired neutral
+length in the high limit. The active walk has bounded depth,
+which blocks a string of anticommuting stationary reads.
+
 ## 2026-12-19 — The staggered qubit peak at energies of order $p^3/\lambda^2$
 
 [Proved.] For $p=|g|$, $\lambda=\log(1/p)$ and bounded scaled detuning, a

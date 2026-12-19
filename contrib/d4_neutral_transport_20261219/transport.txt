@@ -1,0 +1,12 @@
+reversible pairs, diagonal positions 14 8
+singleton minimum 0.1339745962
+singleton minimum 0.1339745962
+column Gram [1. 1. 2. 2. 2. 2.]
+bits 0 orbital multiplicities 1 2
+bits 1 orbital multiplicities 2 4
+bits 2 orbital multiplicities 4 8
+bits 3 orbital multiplicities 8 16
+bits 4 orbital multiplicities 16 32
+bits 5 orbital multiplicities 32 64
+bits 6 orbital multiplicities 64 128
+spacing checked at n=2..128 against k=0..512
