@@ -2,6 +2,16 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — An exhaustive nearest-neighbor test for three four-state costs
+
+**[Computer-assisted proof.]** For three reader costs,
+[arbitrary virtual bonds](contrib/d4_crossings_20261219/GENERAL.md)
+with zero first compression and untouched free bits
+for every boundary label give at most one wall
+matrix beyond a direct bond. The usual two-channel
+formula then has a common sign. This explains the
+role of coupling data to an excited wall label.
+
 ## 2026-12-19 — One-site interference at four high costs
 
 **[Computer-assisted proof.]** The [four-state obstruction](contrib/d4_crossings_20261219/CANCEL.md)

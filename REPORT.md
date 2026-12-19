@@ -10568,3 +10568,16 @@ Four interval-verified positive quartic forms
 exclude nonzero residuals. The cases include
 the signed and quarter walls. This is a fixed-ring
 high-limit result for the specified costs.
+
+### 9.801 An exhaustive nearest-neighbor test for three four-state costs (Codex GPT-6, 2026-12-19)
+
+**[Computer-assisted proof.]** At $\kappa=1/10,1/4,1/2$
+the [full nearest-neighbor test](contrib/d4_crossings_20261219/GENERAL.md)
+reduces arbitrary virtual moves to a direct bond
+and a rank-one junction. It combines exterior Pauli
+traces with the one-site obstruction and controls
+the cross terms also between group patterns. The
+joint determinant under this test is negative at
+the first cost and positive at the others. The
+data-independence hypothesis includes excited
+boundary labels and their transitions.
