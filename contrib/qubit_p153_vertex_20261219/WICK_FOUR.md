@@ -43,6 +43,42 @@ They leave open other matrices, corrections to the
 two-point inputs and finite-size effects. No limiting
 current count or Virasoro charge is inferred.
 
+## 256 sites
+
+Use the identical operators in both parity sectors.
+The primary degree-zero measurements give the following.
+
+| State | Condition | Separate energy | Separate flux | Pencil magnitudes | Held-out covariance error |
+|---|---:|---:|---:|---|---:|
+| [Even](combined_even256.txt) | 1023 | .00805 | .02904 | .0747, .3169 | .05687 |
+| [Odd](combined_odd256.txt) | 952 | .00797 | .02828 | .0803, .3153 | .05888 |
+
+The final column holds out both middle covariances
+from the existing raw balanced three-channel fit.
+The [cross-state test](wick_transfer.txt) transports
+the two fitted forms without refitting to the opposite
+parity, keeping the receiving covariances. Energy and
+flux errors respectively are (.02619,.02933) going
+from even to odd and (.02577,.02998) in reverse.
+Transporting instead from 128 to 256 gives about 8.7%
+energy and 4.0% flux error.
+
+| Sector | Matrix source | Predicted flux | Joint positive energy | Joint positive flux |
+|---|---|---:|---:|---:|
+| [Even](wick_joint_even256.txt) | First derivative | .08246 | .04321 | .05208 |
+| Even | Five arrays | .07614 | .04815 | .05320 |
+| Even | Both parities | .07923 | .04178 | .04901 |
+| [Odd](wick_joint_odd256.txt) | First derivative | .08414 | .04367 | .05206 |
+| Odd | Five arrays | .07797 | .04817 | .05333 |
+| Odd | Both parities | .07892 | .05119 | .05500 |
+
+At filter degrees 2 and 4 the five-array predictions
+miss flux by 7.8–8.1%. This is much larger than the
+smoothing bias on the ideal strip control, which
+decreases rapidly with degree. The figures test
+specific fixed transports. The two covariances are
+held fixed also in the positive refit.
+
 ## Checks and reproduction
 
 Typhon job 18113311 completed in 17:46, exit 0:0,
@@ -54,13 +90,23 @@ the internal two-sided cut error is below $6\,10^{-16}$,
 and common endpoint means and correlations agree to
 $1.5\,10^{-16}$. There was no state optimization.
 
-The [table](wick_even128.csv) and [metadata](wick_even128.json)
+Typhon jobs 18113326 and 18113331 used the [even](arms_even256.job.json)
+and [odd](arms_odd256.job.json) recipes at 256 sites.
+Both completed with exit 0:0, in 30:17 and 30:13.
+The two earlier state and record hashes match in each
+sector. Schmidt discrepancies are below $2.7\,10^{-14}$,
+cut errors below $1.2\,10^{-15}$ and endpoint discrepancies
+below $1.7\,10^{-16}$. The [even table](wick_even256.csv)
+and [metadata](wick_even256.json), [odd table](wick_odd256.csv)
+and [metadata](wick_odd256.json) follow the same format.
+
+The [128 table](wick_even128.csv) and [metadata](wick_even128.json)
 combine new [two-point measurements](arms_measure.py)
 and earlier connected vertices. With [the dependencies](requirements.txt)
 and one BLAS thread, run in this folder in about two seconds.
 
-    python3 wick_four.py even128
-    python3 wick_joint.py even128
+    python3 wick_four.py even128 even256 odd256
+    python3 wick_joint.py even128 even256 odd256
 
 For reconstruction only, add the flag `--combine`
 to the [first script](wick_four.py) with the fetched

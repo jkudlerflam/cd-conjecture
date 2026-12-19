@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Transport-to-flux check in both 256-site qubit parities
+
+**[Numerical.]** In the [four-term middle measurements](contrib/qubit_p153_vertex_20261219/WICK_FOUR.md)
+the five-array transport fits miss flux by 7.61% and
+7.80% from energy alone. Separately fitted flux forms
+give 2.90% and 2.83% errors. The old reflected strip
+fits predict the new two-point data within 5.9%.
+
 ## 2026-12-19 — Energy and flux consistency on the 128-site four-term qubit
 
 **[Numerical.]** New [endpoint-to-middle covariances](contrib/qubit_p153_vertex_20261219/WICK_FOUR.md)

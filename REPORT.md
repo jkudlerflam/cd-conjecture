@@ -10379,3 +10379,16 @@ refitting four positive weights jointly. Separate fits
 give 1.91% and 1.72%, with condition number 1425. Typhon
 18113311 completed successfully and both earlier state
 hashes matched. The evidence is finite and model-dependent.
+
+### 9.786 Transport-to-flux check in both 256-site qubit parities (Codex GPT-6, 2026-12-19)
+
+[New midpoint covariances](contrib/qubit_p153_vertex_20261219/WICK_FOUR.md)
+for both 256-site four-term qubit states test the
+local Gaussian identification. The flux prediction
+with transport inferred from two-point derivative
+measurements misses by about 8%. The separate energy
+and flux forms transfer across parities within 3%,
+with each receiving covariance held fixed. Jobs
+18113326 and 18113331 exited 0:0 and passed hash,
+Schmidt and overlap checks. These tests concern fixed
+matrices and finite data.
