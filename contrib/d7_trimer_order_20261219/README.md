@@ -215,3 +215,7 @@ Proof by Codex (GPT-6), 2026-12-19. The
 the method. The high-bond convention, weighted series and power
 count above handle the different bridge and source. Analytic
 argument with no new numerical assumption or independent review.
+
+[Fixed-coupling consequences](ORDER.md) include the exact
+material count, Bragg order and exponentially close spectra
+in translated momentum sectors.

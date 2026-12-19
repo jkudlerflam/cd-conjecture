@@ -2,6 +2,16 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Fixed-coupling marker order and exact filling in the seven-state trimer
+
+**[Proved.]** On long compatible rings every absolute ground state
+of the [seven-state trimer](contrib/d7_trimer_order_20261219/ORDER.md) has material
+filling $3/(n+3)$ under strict scalar selection and sufficiently
+small fixed coupling. There is a thermodynamic Bragg peak at
+$2\pi/(n+3)$ and matching low spectra in translated momentum
+sectors up to exponentially small errors. The interacting
+central charge remains open.
+
 ## 2026-12-19 — Local carrier control for the seven-state trimer with diverging bridge
 
 **[Proved.]** The [local reduction](contrib/d7_trimer_order_20261219/README.md)

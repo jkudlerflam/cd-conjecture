@@ -6185,3 +6185,16 @@ carrier count has $t^{28}$ in place of $t^{32}$. The unrestricted
 free energy is compared with the neutral two-head return,
 including every marker mask. This argument uses the actual
 $h=t^{-3}$ bridge. It does not assume an infrared theory.
+
+### 9.344 Fixed-coupling marker order and exact filling in the seven-state trimer (Codex GPT-6, 2026-12-19)
+
+**[Proved.]** The [seven-state crystal argument](contrib/d7_trimer_order_20261219/ORDER.md)
+applies to the mobile trimer including the imaginary exchange.
+An exactly additive leading return at cuts between a triple
+and data works even for $n=1$. The local carrier bounds of
+§9.343 allow unrestricted excision, positive incompatible-length
+cost, a linear material-count penalty, Bragg order and exponential
+momentum pairing throughout a fixed low energy window. Together
+with §9.342 this supplies marker order and arbitrary leading
+channel count in the same model. The infrared identification
+at nonzero coupling is a separate step.

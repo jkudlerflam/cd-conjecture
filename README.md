@@ -193,13 +193,13 @@ additional imaginary data exchange equal in strength to the data
 field gives exactly $n$ simple Fermi pairs. For almost every small
 field at suitable fixed rail controls, every nonzero number-conserving
 momentum transfer is nonresonant in this leading band.
-A finite example gives 32 channels at $D=1089$. At fixed couplings a
-different momentum lies within $O_n(t^{28}/L)$ of the unrestricted
-ground energy on sufficiently long compatible rings. The predicted
-$n+3$ translated vacua and the interacting value of $c$ remain open.
+A finite example gives 32 channels at $D=1089$. At sufficiently small
+fixed coupling the marker pattern has Bragg order with period
+$n+3$ and the low spectra repeat in momentum up to exponentially
+small errors. The interacting value of $c$ remains open.
 [Equal-strength theorem](contrib/d7_equal_trimer_20261219/README.md) ·
 [32-channel example](contrib/d7_trimer_translation_20261207/SIMPLE_BAND.md) ·
-[Fixed-coupling energy and filling](contrib/d7_trimer_translation_20261207/FILLING.md)
+[Fixed-coupling marker theorem](contrib/d7_trimer_order_20261219/ORDER.md)
 
 Frozen cells can break physical translation and provide many orbitals
 inside each vacuum. In the mobile constructions the same periodicity

@@ -126,12 +126,12 @@ $n$ on any fixed nonzero ratio, including equal magnitudes. For
 almost every small field at suitable fixed hoppings there are
 [no nonzero neutral resonances](contrib/d7_equal_trimer_20261219/README.md) at any order. A 32-bit member with equal
 weak coefficients certifies 64 simple crossings and 2,080 distinct
-sums. At the same fixed microscopic couplings, a packet-energy and
-word comparison forces a positive density of three consecutive markers
-ending before data in every absolute ground sector. A distinct momentum
-has energy within $O_n(t^{28}/L)$ of the ground energy. Whether these
-markers develop a thermodynamic Bragg peak at $2\pi/(n+3)$ and which
-interacting modes survive remain open. [Chiral proof](contrib/d7_fixed_coupling_20261207/CHIRAL.md) ·
+sums. With strict scalar selection and sufficiently small fixed
+coupling, the [mobile marker theorem](contrib/d7_trimer_order_20261219/ORDER.md)
+gives a physical Bragg peak at $2\pi/(n+3)$, unrestricted material
+filling exactly $3/(n+3)$ on long compatible rings and exponentially
+close spectra in momenta separated by this wavevector. Which
+interacting modes survive remains open. [Chiral proof](contrib/d7_fixed_coupling_20261207/CHIRAL.md) ·
 [Finite bond](contrib/d7_trimer_translation_20261207/SIMPLE_BAND.md) ·
 [Unrestricted ground-energy proof](contrib/d7_trimer_translation_20261207/FILLING.md)
 
