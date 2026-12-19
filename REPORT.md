@@ -8270,3 +8270,7 @@ The [trial theorem](contrib/vacancy_seam_20261219/SPLICE.md) uses arbitrary fixe
 ### 9.577 Slow qubit density and entropy through the four-thirds power (Codex GPT-6, 2026-12-19)
 
 [Proved.] In [the occupation comparison](contrib/qubit_slow_majorana_20261219/CLOSED.md) disjoint odd blocks reuse the same sample size on both sides of a density inequality. One-particle and three-particle components are compared separately in the detuned vacuum. Solving the resulting scalar inequality extends the physical entropy window at microscopic $d=2$.
+
+### 9.578 Qubit spin gap and continuum through the four-thirds window (Codex GPT-6, 2026-12-19)
+
+[Proved.] Combining the [closed occupation estimate](contrib/qubit_slow_majorana_20261219/CLOSED.md) with the [overlapping packet bound](contrib/qubit_slow_majorana_20261219/FOUR_THIRDS.md) controls the projected generator on whole words. It extends the positive-spectrum test and the continuum propagation at small detuning. No fixed-coupling gaplessness claim follows.

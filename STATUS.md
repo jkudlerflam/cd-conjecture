@@ -21,16 +21,16 @@ by $\tau g^2\log(1/|g|)$ gives an explicit [thermal scaling
 function](contrib/qubit_slow_majorana_20261219/THERMAL.md).
 The [physical interval entropy](contrib/qubit_slow_majorana_20261219/INTERVAL.md)
 has logarithmic coefficient $1/3$ for $\tau=0$ and $1/6$ for
-fixed $\tau\ne0$ in moving windows. The [ground-state crossover](contrib/qubit_slow_majorana_20261219/LONGER.md)
-covers $1\ll\ell\ll\log^{5/4}(1/|g|)$. In invariant ground states the
+fixed $\tau\ne0$ in moving windows. The [ground-state crossover](contrib/qubit_slow_majorana_20261219/CLOSED.md)
+covers $1\ll\ell\ll\log^{4/3}(1/|g|)$. In invariant ground states the
 [active packets](contrib/qubit_slow_majorana_20261219/DYNAMICS.md)
 and [slow bonds](contrib/qubit_slow_majorana_20261219/SLOW.md)
 have free real-time scaling limits on distinct time scales.
 The [positive spin gap](contrib/qubit_slow_majorana_20261219/GAP.md)
 is $O(g^2+|h|)$ for exchange detuning $h$. A [projected generator
 limit](contrib/qubit_slow_majorana_20261219/GENERATOR.md) improves this to $o(g^2)$
-for $h=o(g^2)$. A [quantitative version](contrib/qubit_slow_majorana_20261219/RATE.md)
-gives $O(g^2/\log^{1/4}(1/|g|)+|h|)$. At $h/g^2\to m$
+for $h=o(g^2)$. A [quantitative version](contrib/qubit_slow_majorana_20261219/FOUR_THIRDS.md)
+gives $O(g^2/\log^{1/3}(1/|g|)+|h|)$. At $h/g^2\to m$
 the [slow continuum limit](contrib/qubit_slow_majorana_20261219/CONTINUUM.md)
 puts positive even spin spectrum in every fixed open interval
 above $8|m|$ in units of $g^2$ for sufficiently small $|g|$.
