@@ -6856,3 +6856,15 @@ determinant. Thus the free leading count reaches four
 on four physical letters with nearest-neighbor bonds.
 This uses extreme precision in ratios and iterated limits,
 and does not resolve the microscopic conjecture.
+
+### 9.417 Quantified tuning of the four-state leading bands (Codex GPT-6, 2026-12-19)
+
+[Perturbation bounds for four-state walks](contrib/d4_crossings_20261219/RADII.md).
+A two-cell inverse on a complex disk bounds the analytic
+transfer without normalizing the terminal weights.
+Rigorous multivariate differences and minor bounds protect
+the crossing signs for simultaneous relative errors in
+walk, mass, field when present, and price. Nearby
+counterexamples to preservation give leading charges
+one, one and two respectively. These tolerances refer
+to the displayed points and restricted family only.

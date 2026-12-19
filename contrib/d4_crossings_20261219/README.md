@@ -291,3 +291,14 @@ the two profiles with the inverse gap sums, divide by
 the square of the initial species-zero weight. Every
 ball entry overlaps the first calculation and all
 determinant signs repeat.
+
+## How much coefficient precision is needed
+
+The [uniform perturbation proof](RADII.md) brackets the largest
+relative box preserving these leading counts at the three
+specified points. The guaranteed radii for independent
+variations of walk, mass, price and any nonzero group field
+are $9\,10^{-6},2\,10^{-12},2\,10^{-21}$ respectively.
+Explicit nearby changes already reduce the count at
+$1.03\,10^{-5},2.1\,10^{-12},2.12\,10^{-21}$. This concerns
+the prescribed contact and hierarchy throughout.

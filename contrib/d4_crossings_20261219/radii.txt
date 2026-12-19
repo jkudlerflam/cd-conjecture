@@ -1,0 +1,6 @@
+n 4 samples 2002 radius 9/1000000 relative bounds 0.164909 0.380263 0.945394
+counter 103/10000000 (-1, -1, 1, 1, 1) discriminant 0.927759 positive roots in t^2 1
+n 6 samples 126 radius 1/500000000000 relative bounds 3.55347e-05 0.0449573 0.960057 0.188737
+counter 21/10000000000000 (1, -1, 1, -1, 1) discriminant -8.84625e-05 positive roots in t^2 1
+n 8 samples 84 radius 1/500000000000000000000 relative bounds 3.76507e-09 0.131116 0.418164 0.968724 0.819451
+counter 53/25000000000000000000000 (-1, -1, 1, 1, -1, -1) discriminant -2.56032e-07 positive roots in t^2 2
