@@ -5679,3 +5679,18 @@ can cross one. In the separate phase-1.53 model, using the one-body
 valley sum reduces the later-window relative residual of both normal
 pairs from about 0.071 to 0.009. This comparison uses distinct
 states and momenta for the two models.
+
+### 9.304 The six-state material response vanishes at fixed coupling (Codex GPT-6, 2026-12-19)
+
+**[Proved]** [Material flux comparison](contrib/marker_order_20261218/FLUX.md)
+for the six-state trimer on long compatible rings at fixed small
+couplings. Interpolating between integer fluxes transfers the height
+compression and carrier bounds to arbitrary flux. Subtracting the
+closest periodic height gives a translation-invariant diagonal
+polarization. Its exponential cancels the flux on all walks within
+the ordered region, including the seam. This gives a fixed-momentum
+min-max comparison with multiplicities below $E_\phi+c\tau$,
+current bounds and a one-sided second difference estimate with
+error scale $C\tau e^{-a\sqrt L}$. The stiffness at flux minima
+vanishes in the thermodynamic limit. This constrains material
+transport without identifying the neutral infrared theory.

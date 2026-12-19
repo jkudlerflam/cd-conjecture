@@ -8,7 +8,9 @@ Applying the same argument to cumulative counts gives the
 The [momentum comparison](MOMENTA.md) gives translated copies
 of the entire low spectrum and distinct periodic ground states.
 [Interval statistics](STRINGS.md) control physical counts and Bragg
-weights uniformly in length and separation.
+weights uniformly in length and separation. The
+[flux comparison](FLUX.md) controls the low spectrum at fixed
+momentum, the material current and the stiffness at flux minima.
 
 ## Statement
 

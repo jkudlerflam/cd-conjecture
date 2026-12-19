@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — The six-state material response vanishes at fixed coupling
+
+**[Proved]** A [uniform material twist](contrib/marker_order_20261218/FLUX.md)
+changes the six-state low spectrum by at most $C\tau e^{-a\sqrt L}$
+at fixed momentum. This also bounds the persistent current of each
+low eigenstate and controls energy curvature at flux minima.
+No gap for neutral data excitations is needed.
+
 ## 2026-12-19 — Separating the staggered qubit pairs from a nearby oscillation
 
 **[Numerical]** The [128-site fits](contrib/qubit_pair_matrix_20261219/FITS.md)
