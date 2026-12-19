@@ -2,6 +2,10 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Exponential scale of binding on the tilted qubit resonance
+
+**[Proved.]** The [binding per particle, density, pressure and instability width](contrib/qubit_cluster_20261219/EXPONENTIAL.md) of the gas have respective inverse logarithmic rates $2q_*,q_*,3q_*,q_*$ in $\sin^2(2k)$, where $q_*=\pi h^2/(4\sqrt3 B_1^2)\simeq0.23839913$. These rates describe the resonance curve at small tilt.
+
 ## 2026-12-19 — A local spacing formula for the tilted current
 
 **[Proved.]** A [weighted square sum](contrib/qubit_cluster_20261219/LOCAL_CURRENT.md) converts the odd hopping into a current with a coefficient determined by finitely many neighbouring tags, plus an error bounded by the critical energy independently of total count. Its squared block average has a sharp limit.

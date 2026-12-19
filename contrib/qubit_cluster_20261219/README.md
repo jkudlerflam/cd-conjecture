@@ -327,3 +327,9 @@ For a bulk comparison the [odd hopping](LOCAL_CURRENT.md)
 can instead be represented by a local current with a
 coefficient given by nearby spacings. Its [squared
 mean](CURRENT_AVERAGE.md) has a sharp large-block limit.
+On the same curve the [optimal binding, pressure,
+density and hopping width](EXPONENTIAL.md) have exact
+exponential rates. With $\sigma=\sin 2k$ the limit
+of $\sigma^2\log(1/\rho_0)$ at the atomic chemical
+potential is $q_*\simeq0.23839913$, from competition
+between [the angular current and triple cost](BLOCK_DRIFT.md).

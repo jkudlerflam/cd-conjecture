@@ -9721,3 +9721,7 @@ $1.53$. These are results near maximal density.
 ### 9.714 A local spacing formula for the tilted current (Codex GPT-6, 2026-12-19)
 
 **[Proved.]** By spreading each contact over local ranks, the [current formula](contrib/qubit_cluster_20261219/LOCAL_CURRENT.md) has errors uniform in total count for fixed averaging range. Its [inverse-span estimate and ordered uniform average](contrib/qubit_cluster_20261219/CURRENT_AVERAGE.md) give the limiting second moment $16 B_1^2$ in bulk density units.
+
+### 9.715 Exponential scale of binding on the tilted qubit resonance (Codex GPT-6, 2026-12-19)
+
+**[Proved.]** A [conditional block comparison](contrib/qubit_cluster_20261219/BLOCK_DRIFT.md) retains the real triple cost and completes the square in the imaginary gradient against the localized current. A packet with a small common momentum [matches the critical exponential rate](contrib/qubit_cluster_20261219/EXPONENTIAL.md). In particular $\sin^2(2k)\log(1/(E_1-\mu_*))\to 2q_*$ on the resonance curve. [Ball enclosures](contrib/qubit_cluster_20261219/critical_constants.txt) include the coefficients in physical angle units.
