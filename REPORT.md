@@ -7853,3 +7853,17 @@ comparison](contrib/qubit_energy_vertex_20261219/STRIP_RING.md#ring-length-24)
 at mode two admits an exact negative-sign fit for either strip parity,
 requiring four columns on these finite inputs. The positive sign
 disagrees for any count. No continuum inference follows.
+
+### 9.502 A sharp two-current test using four periodic inverse powers (Codex GPT-6, 2026-12-19)
+
+**[Proved criterion, numerical measurements.]** The [qubit ring solver](contrib/centred_stress_20261219/POWERS.md)
+now measures all powers through four and overlaps with low
+states. For positive definite moments $X,Y,Z$ of orders two
+through four the square oscillator fit is equivalent to
+$Y=X\# Z$ with the matrix geometric mean. The least relative
+Loewner correction is $(1-b)/(1+b)$ for the smallest generalized
+eigenvalue of $Y$ against that mean. Both fields pass the
+numerical checks through 22. Sharing speeds across both signs
+requires at least 11.7% correction in the first mode at 1.783
+and 3.6% at 1.772 there. The large mode and size dependence
+limits infrared interpretation.

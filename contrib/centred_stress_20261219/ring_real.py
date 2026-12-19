@@ -2,6 +2,7 @@
 from ring_currents import NAMES, PAIRS, DELTA, R, sources
 from ring_measure import FIELDS
 import argparse
+from contextlib import ExitStack
 from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 from time import perf_counter
@@ -66,28 +67,42 @@ def lowest(H,k,seed):
     return E,U
 
 
-def inverse(H,E0,V,count,seed):
+def inverse(H,E0,V,count,seed,powers=False):
     E,U = lowest(H,count,seed)
     gap = E-E0
     assert gap.min()>-1.e-8
     keep = gap>1.e-8
-    amp = U.T@V
-    parts = amp[keep]/gap[keep,None]
-    W = U[:,keep]@parts
     if len(E)<H.shape[0]:
         def apply(x):
             return H@x-E0*x+U@((1-gap)*(U.T@x))
         M = LinearOperator(H.shape,matvec=apply,dtype=float)
-        rhs = V-U@amp
-        for i in range(V.shape[1]):
-            x,flag = cg(M,rhs[:,i],atol=2.e-12,rtol=5.e-12,maxiter=3500)
-            assert flag==0
-            W[:,i] += x-U@(U.T@x)
-    res = H@W-E0*W-V+U[:,~keep]@amp[~keep]
-    err = np.linalg.norm(res)
+
+    def solve(B):
+        amp = U.T@B
+        parts = amp[keep]/gap[keep,None]
+        W = U[:,keep]@parts
+        if len(E)<H.shape[0]:
+            rhs = B-U@amp
+            for i in range(B.shape[1]):
+                x,flag = cg(M,rhs[:,i],atol=2.e-12,rtol=5.e-12,maxiter=3500)
+                assert flag==0
+                W[:,i] += x-U@(U.T@x)
+        res = H@W-E0*W-B+U[:,~keep]@amp[~keep]
+        return W,parts,np.linalg.norm(res)
+
+    W,parts,err = solve(V)
     assert err<1.e-8
     edge = gap[-1] if len(E)<H.shape[0] else np.inf
-    return gap[keep],parts,W,err,edge
+    out = (gap[keep],parts,W,err,edge)
+    if not powers:
+        return out
+    Z,_,err2 = solve(W)
+    assert err2<1.e-8*max(1,np.linalg.norm(W))
+    # The matrices contain the raw source Gram and powers 1 through 4
+    # of the reduced inverse. Low-level amplitudes are V overlaps.
+    mats = [V.T@V,V.T@W,W.T@W,W.T@Z,Z.T@Z]
+    mats = [(m+m.T)/2 for m in mats]
+    return out,(mats,err2,parts*gap[keep,None])
 
 
 class Work:
@@ -109,7 +124,7 @@ cache = None
 
 def worker(args):
     global cache
-    L,h,p,m,n,E0,psi,count = args
+    L,h,p,m,n,E0,psi,count,powers = args
     if cache is None or cache.o.L!=L:
         cache = Work(L)
     b = cache.use(p,h)
@@ -123,7 +138,10 @@ def worker(args):
     real = U.getH()@V
     assert np.linalg.norm(real.imag)<1.e-9
     del U,V
-    gaps,parts,W,err,edge = inverse(H,E0,real.real.copy(),count,seed)
+    out = inverse(H,E0,real.real.copy(),count,seed,powers)
+    if powers:
+        out,(mats,err2,amps) = out
+    gaps,parts,W,err,edge = out
     q = 2*np.pi*abs(n)/L
     G = W.T@W
     data = [a for i,j in PAIRS for a in (G[i,j],0.)]
@@ -145,12 +163,16 @@ def worker(args):
         raw = (12/abs(n))*np.linalg.norm(w@np.array([1.,c]))**2
         frames.append([L,h,p,m,E0,n,vmax,levels,H.shape[0],edge,gaps[0],err,
                        P[0,0],P[1,1],P[0,1],0.,site,raw])
-    return current,frames
+    if not powers:
+        return current,frames
+    sums = [[L,h,p,m,E0,n,err,err2,r]+[Q[i,j] for i,j in PAIRS] for r,Q in enumerate(mats)]
+    modes = [[L,h,p,m,E0,n,index,gap,*v] for index,(gap,v) in enumerate(zip(gaps,amps))]
+    return current,frames,sums,modes
 
 
-def run(L,h,count,save,dispatch):
+def run(L,h,count,save,dispatch,powers=False):
     start = perf_counter()
-    scan = [(L,h,p,m,0,None,None,1)
+    scan = [(L,h,p,m,0,None,None,1,powers)
             for p in (0,1) for m in range(L) if m<=partner(L,p,m)]
     levels = []
     for p,m,e in dispatch(worker,scan):
@@ -170,17 +192,32 @@ def run(L,h,count,save,dispatch):
         psi = ids,U@v[:,0]
         del H,U,v
         for n in (1,-1,2,-2,3,-3):
-            tasks.append((L,h,p,m,n,E0,psi,count))
+            tasks.append((L,h,p,m,n,E0,psi,count,powers))
     del parent
     short = str(round(h*1000))
-    with open(save/f"currents_{L}_{short}.csv","w",newline="") as cf, \
+    with ExitStack() as files, open(save/f"currents_{L}_{short}.csv","w",newline="") as cf, \
          open(save/f"stress_{L}_{short}.csv","w",newline="") as sf:
         cw = csv.writer(cf,lineterminator="\n")
         sw = csv.writer(sf,lineterminator="\n")
         header = [NAMES[i]+"_"+NAMES[j]+"_"+t for i,j in PAIRS for t in ("re","im")]
         cw.writerow("L h parity m0 E0 n residual".split()+header)
         sw.writerow("L h parity m0 E0 n vmax count size edge gap residual BB FF ReBF ImBF site raw".split())
-        for current,frames in dispatch(worker,tasks):
+        if powers:
+            def writer(stem,header):
+                f = files.enter_context(open(save/f"{stem}_{L}_{short}.csv","w",newline=""))
+                w = csv.writer(f,lineterminator="\n")
+                w.writerow(header)
+                return w
+            pw = writer("powers","L h parity m0 E0 n residual residual2 r".split()+
+                        [NAMES[i]+"_"+NAMES[j] for i,j in PAIRS])
+            lw = writer("levels","L h parity m0 E0 n index gap".split()+["amp_"+s for s in NAMES])
+        for result in dispatch(worker,tasks):
+            if powers:
+                current,frames,sums,modes = result
+                pw.writerows(sums)
+                lw.writerows(modes)
+            else:
+                current,frames = result
             cw.writerow(current)
             sw.writerows(frames)
             print("mode",current[:7],"elapsed",round(perf_counter()-start,1),flush=True)
@@ -194,9 +231,10 @@ if __name__=="__main__":
     parser.add_argument("--workers",type=int,default=1)
     parser.add_argument("--output",type=Path,default=Path("."))
     parser.add_argument("--fields",type=float,nargs="+",default=list(FIELDS))
+    parser.add_argument("--powers",action="store_true")
     args = parser.parse_args()
     assert args.length>=8 and args.length%2==0
     assert 1<=args.workers<=int(os.getenv("SLURM_CPUS_PER_TASK",os.cpu_count()))
     with ProcessPoolExecutor(max_workers=args.workers) as pool:
         for field in args.fields:
-            run(args.length,field,args.count,args.output,pool.map)
+            run(args.length,field,args.count,args.output,pool.map,args.powers)

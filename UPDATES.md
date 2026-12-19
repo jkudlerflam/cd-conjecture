@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — A sharp two-current test using four periodic inverse powers
+
+**[Proved criterion, numerical measurements.]** The [higher inverse moments](contrib/centred_stress_20261219/POWERS.md)
+give an exact minimum correction for a square oscillator fit
+within each sign. At 22 sites, field 1.783 and mode one the two
+minimum changes are 8.6% and 7.0%. Sharing both speeds requires
+at least 11.7%. These figures concern finite data.
+
 ## 2026-12-19 — Qubit stress and current inverses through 24 sites
 
 **[Numerical.]** The [24-site data](contrib/centred_stress_20261219/REAL.md#extension-to-24-sites)

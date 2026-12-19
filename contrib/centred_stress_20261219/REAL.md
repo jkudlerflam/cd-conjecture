@@ -170,3 +170,6 @@ completed as allocation 18108450 in 1 hour 24 minutes
 from the test with that complex output. Both fields,
 all available spectral windows, labels, counts and stress
 entries agree at the same tolerances as above.
+
+The [higher moments](POWERS.md) extend this solver to
+fourth inverse powers and retain the low-level overlaps.

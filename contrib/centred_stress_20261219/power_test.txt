@@ -1,0 +1,17 @@
+dense and deflated powers with and without a removed zero checked
+8 1772 6 residual 5.06e-13 6.69e-12 partner 2.39e-13
+8 1783 6 residual 6.17e-13 8.8e-12 partner 1.62e-13
+10 1772 12 residual 1.51e-13 1.35e-12 partner 1.74e-13
+10 1783 12 residual 2.32e-13 7.6e-12 partner 1.98e-13
+12 1772 6 residual 2.64e-13 1.24e-12 partner 7.38e-14
+12 1783 6 residual 2.57e-13 5.09e-12 partner 1.67e-13
+14 1772 12 residual 2.32e-11 2.72e-11 partner 4.59e-12
+14 1783 12 residual 2.23e-11 1.82e-09 partner 8.88e-12
+16 1772 6 residual 3.23e-11 7.39e-11 partner 6.26e-12
+16 1783 6 residual 2.23e-11 1.58e-10 partner 1.03e-11
+18 1772 12 residual 1.56e-10 4.76e-10 partner 1.31e-11
+18 1783 6 residual 1.34e-10 4.09e-10 partner 6.75e-12
+20 1772 6 residual 9.4e-11 2.99e-10 partner 1.17e-11
+20 1783 6 residual 1.19e-10 4.65e-10 partner 1.25e-11
+22 1772 12 residual 1.34e-10 5.61e-10 partner 2.81e-11
+22 1783 6 residual 4.79e-11 6.67e-10 partner 2.56e-11
