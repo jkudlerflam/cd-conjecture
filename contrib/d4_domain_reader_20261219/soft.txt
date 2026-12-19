@@ -1,0 +1,19 @@
+n 2 signed delta 3
+n 4 signed delta -10
+n 6 signed delta 49/2
+n 8 signed delta -14346/247
+n 10 signed delta 1768877/12895
+n 12 signed delta -22576636758/69552475
+n 14 signed delta 25371240790565/32930904276
+n 16 signed delta -23154941033004305570/12623661846655943
+n 18 signed delta 456477444734996394384557/104238660917956053753
+n 20 signed delta -74285140934440774318828229125114/7087720409682578267623527465
+n 2 gap 20.0 bracket determinants -1.37594 1.64871
+n 2 gap 40.0 bracket determinants -2.00818 2.19632
+n 2 gap 80.0 bracket determinants -2.44631 2.55765
+n 4 gap 20.0 bracket determinants -38.4392 -72.0338
+n 4 gap 40.0 bracket determinants -79.6586 -141.552
+n 4 gap 80.0 bracket determinants -118.294 -203.844
+n 6 gap 20.0 bracket determinants 73.1537 1467
+n 6 gap 40.0 bracket determinants -804.575 4519.38
+n 6 gap 80.0 bracket determinants -3296.6 7667.95

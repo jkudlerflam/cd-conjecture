@@ -10103,3 +10103,16 @@ and then sufficiently small read. The charge-one intervals remain
 separate even when the second wall energy varies after these
 choices. No uniformity in tape length or in the outer weak
 limit is asserted.
+
+### 9.763 Exceptional masses for the positive four-state walk (Codex GPT-6, 2026-12-19)
+
+The [small separation calculation](contrib/d4_domain_reader_20261219/SOFT.md)
+takes wall gap $b$ large, source ratio $b^{3n}$ and species
+gap $\delta b^{1-n}$ before a sufficiently weak read. The
+two reflection lists reduce to polynomial moments sharing
+all but one direction. At $n=2\bmod4$ the remaining cross
+term has a unique simple zero near a positive rational
+$\delta$, giving nullity two at $0,\pi$. At $n=0\bmod4$
+the limiting root has the wrong sign for this scaling.
+This uses unrestricted fixed-ring selection and high then
+weak limits. The hierarchy and tuning remain severe.

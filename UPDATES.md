@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Exceptional masses for the positive four-state walk
+
+[Proved for the leading free band](contrib/d4_domain_reader_20261219/SOFT.md). For every
+$n=2\bmod 4$ the reflected walk with a positive second wall
+channel has a simple mass tuning giving $c_L=c_R=1$. The
+limiting location is a rational moment ratio. The mode count
+stays fixed as the length grows.
+
 ## 2026-12-19 — A uniform obstruction to stacking the signed mirror windows
 
 [Proved.] For each large enough separation the small-read
