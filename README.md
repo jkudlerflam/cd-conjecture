@@ -111,7 +111,8 @@ low-energy spectrum and inherits the original infrared hypotheses. [Dimension mo
 construction](contrib/d5_recorded_20261219/README.md) with
 leading free $c_L=c_R=n/2$ at every even $n$. Two guard letters
 become moving heads and bits by a double wall record their initial
-species. The proof selects the period $n+6$ at the data order.
+species. The [explicit window](contrib/d5_recorded_20261219/CUTOFF.md)
+$0<t\le 2^{-11n-20}$ selects the period $n+6$ at the data order.
 Its [physical marker order](contrib/d5_recorded_20261219/ORDER.md)
 persists at fixed couplings, with exponentially close copies of
 low levels at the translated momenta. [Thermal and entropy

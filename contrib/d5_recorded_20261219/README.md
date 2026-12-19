@@ -16,7 +16,8 @@ No independent review.
 
 1. Use (1) below with [low terms (3)](SOURCE.md) and
    [the price and bit coefficient](BAND.md#marker-spacing).
-   Fix $t>0$ sufficiently small for the target $n$.
+   Use the [explicit window](CUTOFF.md)
+   $0<t\le 2^{-11n-20}$ for the target $n$.
 2. Set $z=M^3$ and perform the high limits below, followed
    by $M\to\infty$. Resolve the kernel at order one and
    the bit constraints at order $1/M$. The surviving energy

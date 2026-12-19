@@ -6712,3 +6712,17 @@ values. Partial traces of the encoding projection give
 a uniform error even for a frozen third state. This
 restriction leaves virtual steps open. Codex GPT-6,
 no independent review.
+
+### 9.405 An explicit all-length read window on five physical states (Codex GPT-6, 2026-12-19)
+
+Reflecting the denominator of the limiting heat transforms
+gives a [uniform conditioning bound](contrib/d5_recorded_20261219/CUTOFF.md)
+in terms of Chebyshev orthogonality. Relative perturbation
+of the two profile lists, before taking their product,
+yields a sufficient read window exponential in $n$.
+The same cutoff controls the layout comparison and
+the normalized symmetric transfer is bounded below in
+magnitude by $t^6/(5\cdot10^{6(n+1)})$. This gives
+explicit leading $c_L=c_R=n/2$ choices on five states,
+with the prior microscopic qualifications. Codex GPT-6,
+no independent review.
