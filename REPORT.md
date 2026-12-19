@@ -7227,3 +7227,16 @@ recover $O(\lambda^2+1/U)$ wall errors by comparing norms
 of projected vectors. This reduces the sufficient hierarchy
 for the established $O(\lambda)$ scaled-error windows from
 $U\ge\lambda^{-5}$ to $U\ge\lambda^{-3}$.
+
+### 9.448 Four-state wall periods fourteen and sixteen at fixed couplings (Codex GPT-6, 2026-12-19)
+
+In the [two-label four-state comparison](contrib/d4_crossings_20261219/WALLS.md)
+the central wall participates in a local two-path rotation.
+The other allowed label is an excitation of cost $g$. After the
+rotation, the spectator price in the signed model depends only
+on one cell and can be as small as order $\lambda^{3/2}$. The
+physical wall law still has $O(k(\lambda^2+1/U))$ error for
+$k$ observations in translation-invariant compatible ground
+states. This covers the period 14 and 16 examples at fixed
+couplings and also the positive two-label channel through its
+quadratic touching.

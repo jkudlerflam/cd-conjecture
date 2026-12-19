@@ -366,3 +366,7 @@ A [group selection rule](SCALES.md) sharpens the
 full-space error to $O(\lambda^3+U^{-1})$ per site and
 improves the sufficient high scale for the spectral,
 thermal and entropy windows to $U\ge\lambda^{-3}$.
+
+[Fixed-coupling wall order](WALLS.md) also holds
+for both two-label modifications, including periods
+14 and 16 for the ten- and twelve-bit examples.
