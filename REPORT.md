@@ -5694,3 +5694,18 @@ current bounds and a one-sided second difference estimate with
 error scale $C\tau e^{-a\sqrt L}$. The stiffness at flux minima
 vanishes in the thermodynamic limit. This constrains material
 transport without identifying the neutral infrared theory.
+
+### 9.305 Two mobile species and a full-rank conditional transfer (Codex GPT-6, 2026-12-19)
+
+**[Proved, conditional]** The [two-species calculation](contrib/two_rail_turn_20261219/README.md)
+uses equal walks, unequal endpoint potentials and a far switch
+on each tape. Each returning head both traverses and reads.
+A matching source record cancels all lower-order spin terms.
+The fourth-order transfer is an identical-profile Gram matrix
+on the two sides. Paired differences of its path cofactors give
+$n$ distinct polynomial degrees for every even $n$. This yields
+$n$ leading Majorana chains with common zero momenta after gapping
+a companion block. It evades the direct reflected-readout
+hypothesis. The source record and selective switches are real
+requirements for a physical construction, and no new microscopic
+dimension is claimed.
