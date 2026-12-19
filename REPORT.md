@@ -10627,3 +10627,14 @@ $L-3J$ slots. Each includes a boundary phase from
 the ordered spins. Balanced spin orbits attain the
 untwisted minimum on even rings. Thirteen direct
 spectral comparisons include multiplicities.
+
+### 9.806 The two exact density thresholds of the unitary rod gas (Codex GPT-6, 2026-12-19)
+
+**[Proved.]** A [length generating series](contrib/d4_bidirectional_20261219/PRESSURE.md)
+reduces the leading pressure to a scalar equation
+with a repulsive hopping gas. The exact prices
+are $-111/143$ and $18/11$. At both ends a free
+trial determinant bounds the interaction error
+by the square of the detuning scale. The pressure
+and density laws include temperature of that
+same order.

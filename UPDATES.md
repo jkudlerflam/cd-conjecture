@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — The two exact density thresholds of the unitary rod gas
+
+**[Proved.]** The [leading pressure](contrib/d4_bidirectional_20261219/PRESSURE.md)
+has positive densities of rods and data sites for
+$-111/143<\mu<18/11$. The two dilute limits have
+different spin-entropy shifts, including factors
+of four from the physical rod length.
+
 ## 2026-12-19 — The full spectrum and spin multiplicity of the four-state rod gas
 
 **[Proved.]** The [ring reduction](contrib/d4_bidirectional_20261219/RING.md)
