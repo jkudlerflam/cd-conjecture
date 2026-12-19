@@ -7526,3 +7526,19 @@ bond already minimizes over Hermitian one-site gradients for
 a simple ground line in each symmetry block. The projection
 allows a complex coefficient. Size and mode fluctuations
 preclude a charge assignment from these measurements.
+
+### 9.475 Two fixed circle modes cancel the ground-sector correction (Codex GPT-6, 2026-12-19)
+
+[Proved.] The [two-mode stress formula](contrib/centred_stress_20261219/FIXED_MODES.md)
+recovers the linear free charge from two fixed circle modes,
+with error $O(1/L)$ for each fixed quadratic symbol with a
+zero. It covers every ground parity, including forced particles,
+coherent zero modes and changing offsets.
+The normalized positive response with cutoff proportional to
+$|q|^{3/2}$ is $S_m=c(1-1/m^2)+b_L/m^2+O_m(1/L)$ at regular
+linear crossings. The signed combination $(4S_2-S_1)/3$
+removes $b_L$. The branch count allows higher zeros. A gapped
+symbol has the same formula with zero count if a flat minimum
+is separated from nonconstant bands. This includes all gapped
+quadratic qubit symbols. No uniform finite-size bound for the
+difference or interacting identification is assumed.

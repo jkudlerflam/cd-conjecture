@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Two fixed circle modes cancel the ground-sector correction
+
+[Proved.] The [two-mode stress formula](contrib/centred_stress_20261219/FIXED_MODES.md)
+recovers the linear free charge from two fixed circle modes,
+with error $O(1/L)$ for each fixed quadratic symbol with a
+zero. It covers every ground parity, including forced particles,
+coherent zero modes and changing offsets.
+
 ## 2026-12-19 — Full stress response on the interacting qubit rings
 
 [Numerical.] [Full inverse moments](contrib/centred_stress_20261219/RING.md)

@@ -29,6 +29,10 @@ unbounded finite-size response even after optimizing
 the raw bond over all one-site gradients. This includes
 a sequence of varying bonds with $1\ll Lq\ll L$.
 
+A [two-mode formula](FIXED_MODES.md) recovers the
+free charge from fixed circle modes, even for
+parity-forced particles and varying grid offsets.
+
 The [interacting qubit measurements](RING.md) give
 full inverse moments and a separate field projection
 at both $h=1.772$ and $1.783$.
