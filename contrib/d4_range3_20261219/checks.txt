@@ -1,0 +1,13 @@
+neutral length-15 contexts checked 2090
+walk 64
+mix 12
+contact 4
+source 8
+beta 16
+diagonal 37
+5 432
+6 1458
+7 4916
+8 16552
+9 55748
+neutral 321 active 40976

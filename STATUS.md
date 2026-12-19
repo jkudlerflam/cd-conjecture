@@ -19,6 +19,15 @@ construction](contrib/d5_guard_20261219/README.md) uses the same
 letter for a mobile carrier and for bound marker pairs at leading
 order. Both leave intercell data dynamics open.
 
+With **three consecutive sites** per interaction, a
+[four-state construction](contrib/d4_range3_20261219/README.md)
+gives leading free $c_L=c_R=n/2$ at every even $n$ after
+unrestricted finite-ring selection. Its two additional letters
+serve both as markers in runs and as carriers when isolated.
+[Positive symmetric-part certificates](contrib/d4_range3_20261219/certificates.txt)
+reach $n=16$, with leading $c=8$. Scaling dimensions and
+stability at fixed microscopic coupling remain open.
+
 A separate [five-state model on three consecutive sites](contrib/d5_range3_20261219/README.md)
 achieves an unrestricted finite-ring selection and leading free
 $c_L=c_R=n/2$ at every even $n$. A tag next to the wall records

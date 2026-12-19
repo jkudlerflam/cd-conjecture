@@ -2,6 +2,15 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Four physical states on three sites give unbounded leading free charge
+
+**[Proved, finite-ring reduction]** A [four-state chain](contrib/d4_range3_20261219/README.md)
+uses the same two letters for stationary markers and mobile heads.
+Three-site interactions select $n$ bits per $n+6$ sites and give
+leading $c_L=c_R=n/2$ for every even $n$. Interval certificates
+reach $n=16$. The tuning is severe and the interacting fixed-coupling
+charge remains open.
+
 ## 2026-12-19 — Both parity sectors show the 256-site qubit quadrature split
 
 **[Numerical]** The [lower-energy odd state](contrib/qubit_pair_matrix_20261219/FITS.md#256-sites-odd-four-term-sector)

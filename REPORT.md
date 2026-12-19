@@ -5764,3 +5764,18 @@ and are not resolved robustly at the shorter length.
 The five contractions agree with the archived data within
 $2.7\,10^{-14}$ and regenerate the frequency table exactly at
 its printed precision.
+
+### 9.310 Four physical states on three sites give unbounded leading free charge (Codex GPT-6, 2026-12-19)
+
+**[Proved, finite-ring reduction with computer-assisted checks]**
+In the [four-state, three-site construction](contrib/d4_range3_20261219/README.md),
+a four-letter marker shortens to a dimer, releasing two heads
+and keeping their records. Virtual contacts give opposite far-end
+potentials. The two-leg spacing proof allows the negative
+termination, and common row operations give a full positive
+limiting Gram matrix despite the reflected readout. The leading
+free chiral charges are $n/2$ for every even $n$, including
+multiplicities. Explicit interval elimination verifies the band
+condition through $n=16$. The result uses three consecutive sites
+per interaction and a delicate price. No nearest-neighbour
+four-state or fixed-coupling CFT conclusion is asserted.
