@@ -43,6 +43,9 @@ or with 17 and speed ratio below 1.00006.
 one fast real Majorana in addition to ten or twelve slower
 ones per chirality. The [physical entropy coefficients](TWO_RATES_LIMITS.md)
 are $11/6$ and $13/6$ in a simultaneous limit.
+[Equal source amplitudes](EQUAL_SOURCE.md) and a constant
+high wall coefficient work too, using the [fast-chain
+correlation](EARLY_LINK.md) in the slow transfer.
 The [first shared spin momentum](METRIC.md) of opposite
 parities occurs at energy $J^{-n/(n+2)+o(1)}$ at almost
 every nearby split parameter. With controls moving with

@@ -2,6 +2,17 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Equal physical source amplitudes at the thirteen-mode window
+
+**[Proved, simultaneous limits.]** A [simpler four-state
+bond](contrib/d4_speed_control_20261219/EQUAL_SOURCE.md)
+has a constant high wall multiplier and four source
+transitions of the same magnitude. Its fast chain enters
+at order $\lambda$. The $13/6$ physical interval law now
+allows $1\ll\ell\ll\lambda^{-\gamma}$ for any
+$0<\gamma<1/16$ and $U\ge\lambda^{-3}$ after the
+thermodynamic limit.
+
 ## 2026-12-19 — A physical entropy coefficient of 13/6 at four states
 
 **[Proved, simultaneous limits.]** In a [four-state

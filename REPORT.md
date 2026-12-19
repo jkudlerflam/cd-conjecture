@@ -10529,3 +10529,18 @@ coefficient. At higher temperature a slow-spin
 degeneracy term and the fast cone are resolved.
 The two scales diverge in ratio and the theorem
 does not identify a fixed-coupling CFT.
+
+### 9.798 Equal physical source amplitudes at the thirteen-mode window (Codex GPT-6, 2026-12-19)
+
+**[Proved, with computer-assisted signs.]** In the
+[early-link calculation](contrib/d4_speed_control_20261219/EARLY_LINK.md)
+the critical fast chain changes a terminal determinant
+by minus the product of a bond correlation, an exterior
+coefficient and a two-turn response. A [four-site
+correlation bound and rational sign test](contrib/d4_speed_control_20261219/EQUAL_SOURCE.md)
+give a constant high wall parameter realizing the
+desired signed weight at unit source amplitudes.
+Ten and twelve slow modes per direction coexist with
+one fast mode per direction. The unsplit realizations
+also avoid the late data term. The walk precision and
+the critical tuning remain substantial.
