@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Sharp qutrit capacity with fewer endpoint terms
+
+**[Computer-assisted proof.]** For $XY$ with [two diagonal wall contacts](contrib/d3_flat_wall_20261219/SPARSE.md)
+the maximum number of exact free qubits per selected gap is
+21. One WW price raises it to 30. Allowing one additional
+transverse endpoint field gives a maximum of 126, attained
+without the WW price.
+
 ## 2026-12-19 — 687 is sharp for static qutrit walls with a quadratic bulk
 
 **[Computer-assisted proof.]** [A uniform enclosure over all endpoint fields](contrib/d3_flat_wall_20261219/CAP.md)

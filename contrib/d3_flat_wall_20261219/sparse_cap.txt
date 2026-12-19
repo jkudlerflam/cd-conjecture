@@ -1,0 +1,10 @@
+start 256 through 1378 tested 615 short 265 negative 0 two shorter 43 adjacent 0
+start 257 through 1377 tested 9691 short 4046 negative 0 two shorter 800 adjacent 0
+start 252 through 1378 tested 41 short 15 negative 0 two shorter 6 adjacent 0
+start 253 through 1377 tested 37 short 18 negative 0 two shorter 1 adjacent 0
+start 63 through 1377 tested 179 short 68 negative 0 two shorter 22 adjacent 0
+start 64 through 1378 tested 605 short 194 negative 0 two shorter 109 adjacent 0
+start 41 through 1377 tested 31 short 7 negative 0 two shorter 9 adjacent 0
+start 42 through 1378 tested 23 short 10 negative 0 two shorter 2 adjacent 0
+start 45 through 1377 tested 169 short 63 negative 0 two shorter 10 adjacent 12
+start 46 through 1378 tested 507 short 107 negative 0 two shorter 105 adjacent 42

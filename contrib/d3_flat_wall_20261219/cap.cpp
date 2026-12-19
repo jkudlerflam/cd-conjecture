@@ -13,14 +13,21 @@
 
 using std::max;
 using std::min;
-constexpr int N=316, maxgap=5200;
+constexpr int maxgap=5200;
+#ifdef SPARSE
+constexpr int N=471,first=2;
+constexpr int rivals[]={2,3,4,5,20,7,8,9,10,13,17,21,30,41,50,73,96,123,166,203};
+#else
+constexpr int N=316,first=3;
 constexpr int rivals[]={4,7,20,105,1374,3,5,8,13,17,29,40,61,74,125,162,
                         211,296,417,594,833,1000,1301,1300};
+#endif
 using Row=std::array<double,N>;
 Row s,r,E[maxgap+1];
 struct Range { double a,b; };
 using Box=std::array<Range,4>;
-long long nodes,ordered,small,large,previous;
+long long nodes,ordered,small,large,previous,adjacent;
+bool free_adjacent=false;
 
 double read_number() {
     std::uint64_t bits;
@@ -39,7 +46,7 @@ void prepare() {
         r[j]=read_number();
         double powers[13];
         for (double &x:powers) x=read_number();
-        for (int m=3;m<=maxgap;m++) {
+        for (int m=first;m<=maxgap;m++) {
             double y=1;
             for (int k=0;k<13;k++) if ((m-1)&(1<<k)) y*=powers[k];
             E[m][j]=y;
@@ -89,6 +96,7 @@ void envelopes(const Box &b,Row (&out)[2],double (&score)[4]) {
             // Branching heuristic only. These weights certify nothing.
             const double u=(b[i].b-b[i].a)/s[j],v=(b[i+1].b-b[i+1].a)*s[j];
             const double wt=min(1.,s[j]*1500)*min(1.,1/(s[j]*s[j]*9));
+            if (u+v==0) continue;
             score[i]+=wt*(h-l)*(.005+u/(u+v));
             score[i+1]+=wt*(h-l)*(.005+v/(u+v));
         }
@@ -137,11 +145,21 @@ bool exclude(const Box &b,int m,int n,int depth) {
             upper+=s[j]*log_term(h*E[c][j]);
         }
         if (diff>1.e-9) { ++previous; return true; }
-        if (upper< -1.e-9) { ++large; return true; }
+        if (first==3 && upper< -1.e-9) { ++large; return true; }
     }
     for (int k:rivals) {
-        assert(k>=3 && (m==0||k<m));
-        if (integral(q[k&1],k)>upper+1.e-9) { ++small; return true; }
+        assert(k>=first);
+        if (m!=0 && k>=m) continue;
+        double lower=integral(q[k&1],k);
+        if (lower>upper+1.e-9) { ++small; return true; }
+        if (free_adjacent && k==2 && b[1].a>=1 && b[3].a>=1) {
+            double fields=1/std::sqrt(b[1].a)+1/std::sqrt(b[3].a);
+            double price=std::sqrt(1+fields*fields)-1.27323954473;
+            double gap=upper-lower+1.e-9;
+            if (price+gap*(gap<0?.04412:.04413)<-1.e-8) {
+                ++adjacent; return true;
+            }
+        }
     }
     const int i=int(std::max_element(score,score+4)-score);
     if (m!=0 && n>m && (n-m)*7.>m*score[i]) {
@@ -155,6 +173,23 @@ bool exclude(const Box &b,int m,int n,int depth) {
 
 int main() {
     prepare();
+    #ifdef SPARSE
+    for (int m:{256,257,252,253,63,64,41,42,45,46}) {
+        nodes=ordered=small=large=previous=adjacent=0;
+        Box b;
+        b.fill({0,infinity});
+        b[0]={0,0};
+        if (m==252||m==253) b[1]={infinity,infinity};
+        if (m<100) b[2]={0,0};
+        if (m==41||m==42) b[3]={infinity,infinity};
+        free_adjacent=(m==45||m==46);
+        int last=1378-(m&1);
+        if (!exclude(b,m,last,0)) return 1;
+        std::cout<<"start "<<m<<" through "<<last<<" tested "<<nodes
+            <<" short "<<small<<" negative "<<large<<" two shorter "<<previous
+            <<" adjacent "<<adjacent<<std::endl;
+    }
+    #else
     for (int m:{0,1379,1380,1375,1376}) {
         nodes=ordered=small=large=previous=0;
         Box b;
@@ -167,4 +202,5 @@ int main() {
                  <<" negative "<<large<<" two shorter "<<previous<<std::endl;
     }
     std::cout<<"no selected length above 1378 in the XY case"<<std::endl;
+    #endif
 }

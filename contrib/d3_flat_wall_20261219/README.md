@@ -258,3 +258,6 @@ It requires finer coupling choices.
 [The sharp upper bound](CAP.md) proves optimality of 687
 logical qubits under the static-wall, quadratic-bulk
 hypotheses, including arbitrary endpoint fields.
+
+[Three smaller sets of terms](SPARSE.md) have sharp
+maxima of 21, 30 and 126 logical qubits, respectively.

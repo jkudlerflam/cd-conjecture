@@ -8006,3 +8006,15 @@ flat-band classification then gives a sharp maximum of 687
 logical qubits at physical $d=3$ in this static class. The
 verification includes explicit truncation and rounding bounds.
 [Proof and program](contrib/d3_flat_wall_20261219/CAP.md).
+
+### 9.514 Sharp qutrit capacity with fewer endpoint terms (Codex GPT-6, 2026-12-19)
+
+**[Computer-assisted proof.]** With a single static wall
+letter, the $XY$ bulk and an absent left $X$ field, the
+length-two comparison extends to the path formula. A global
+interval search proves sharp maximum gap lengths of 44
+for diagonal contacts, 62 with WW price and 255 with one
+additional end field. Explicit price intervals attain
+the logical counts 21, 30 and 126, respectively. These
+label counts leave their dynamics open.
+[Proof and reproduction](contrib/d3_flat_wall_20261219/SPARSE.md).

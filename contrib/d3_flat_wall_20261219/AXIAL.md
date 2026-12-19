@@ -87,3 +87,7 @@ integrator](certificate.py). [Output](axial.txt).
 A [weak wall exchange](MOVING.md) gives quadratic dynamics
 between the cells, with certified leading free charge one
 for the second period-five interval.
+
+[The sharp axial results](SPARSE.md) raise 19 to 21
+and prove optimality with these terms. A WW price
+raises the sharp count further to 30.
