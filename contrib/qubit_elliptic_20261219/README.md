@@ -146,3 +146,7 @@ dense rows and test the deletion inequality, the kernel counts
 and the symmetric-centre bound for lengths 4 through 8.
 The largest absolute eigenvalue error on the predicted
 symmetric zero spaces was below $1.3\,10^{-14}$.
+
+The [neighbouring-block bound](ENTROPY.md) controls conditional
+entropy with an additive constant independent of block size,
+using a [reference measurement](REFERENCE.md) on the previous block.

@@ -6041,3 +6041,14 @@ bound $O(r^{2p+2}/L)$ at small $Lr^2$ in each nontrivial
 single-particle residue character. [Proof and checks](contrib/qubit_uniform_gap_20261219/SEAMS.md).
 Together with the weighted estimates this gives the full
 joint lowest-gap law for every ring length and for intervals.
+
+### 9.333 Conditional entropy without the open-block ground-state logarithm (Codex GPT-6, 2026-12-19)
+
+**[Proved]** A [filtered direction estimate](contrib/qubit_elliptic_20261219/REFERENCE.md)
+controls the expected number of spins orthogonal to a common
+product solution in the next interval. Combining a low
+occupation mode count at coarse scales with the exact local
+ground ranks at finer scales gives a [constant conditional
+bound](contrib/qubit_elliptic_20261219/ENTROPY.md) at energy $O(\ell^{-2})$.
+This removes the logarithmic overhead of cutting the chain
+into independent intervals.
