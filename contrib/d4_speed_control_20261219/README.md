@@ -33,6 +33,8 @@ positive angles with $\pi$ at explicit parameters.
 reversible pairs but substantially lowers the spectator gap.
 [A shorter wall source](SPARSE.md) further reduces these to 15
 and the signed examples to 19.
+[A simpler high wall](QUARTER.md) uses source magnitudes
+one and two even at charges five and six.
 The [first shared spin momentum](METRIC.md) of opposite
 parities occurs at energy $J^{-n/(n+2)+o(1)}$ at almost
 every nearby split parameter. With controls moving with

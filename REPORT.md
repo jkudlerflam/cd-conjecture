@@ -10251,3 +10251,13 @@ pairs for ordinary walls and four for signed walls. The explicit
 independence and near-equal speeds persist with 15 pairs at leading
 charges three and four and 19 pairs at five and six, with the earlier
 coefficient hierarchies.
+
+### 9.775 Source magnitudes one and two suffice through leading charge six (Codex GPT-6, 2026-12-19)
+
+Halving the high YX coefficient permits two Pauli eigenstates
+as source columns, with the required opposite determinant signs.
+[Exact contact and interval inverse checks](contrib/d4_speed_control_20261219/QUARTER.md)
+give arbitrary near-equality of the leading speeds at $n=8,10,12$
+with source ratio zero or two. At eight bits $h_{10}=-h_{00}$
+is retained while varying all four crossing coordinates.
+The small velocities and high precision of the walk remain.

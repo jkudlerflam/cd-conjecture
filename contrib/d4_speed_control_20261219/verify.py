@@ -83,11 +83,11 @@ def example(n):
     return [arb(v)*arb(2)**(-2100) for v in x]+[arb(WALL[n])]
 
 
-def spacing(x,n):
+def spacing(x,n,prices=PRICE):
     h,m,field,g=x[:4],*x[4:7]
     assert abs(h[0])==1 and h[0]*h[3]*h[1]*h[2]<0
     assert max(abs(i) for i in x)<2 and g>arb('.001')
-    mu,s=map(arb,PRICE[n])
+    mu,s=map(arb,prices[n])
     eps=arb(10)**(-8)
     # Cost slack for an absolute eps box of the free variables.
     assert s>abs(field)+eps
@@ -113,7 +113,7 @@ def spacing(x,n):
     D,A,V=path(n,h,m,field,True,arb_poly([0,1]))[0]
     weight=(A(z)+V[0](z))/D.derivative()(z)
     assert weight>arb(1)/200
-    print('price',PRICE[n][0],'slope',PRICE[n][1],'E',z.str(13),
+    print('price',prices[n][0],'slope',prices[n][1],'E',z.str(13),
           'tail',k,'left weight',weight.str(8))
 
 
@@ -146,10 +146,11 @@ def norm(v):
     return max(abs(t) for t in v)
 
 
-def check(n):
-    x=example(n)
+def check(n,x=None,prices=PRICE,free=FREE):
+    if x is None:
+        x=example(n)
     print('n',n,'controls',*(t.str(10) for t in x))
-    spacing(x,n)
+    spacing(x,n,prices)
     goal=target(n)
     assert goal[-1]==1 and norm(goal)<=64
     def F(y):
@@ -164,7 +165,7 @@ def check(n):
     assert d[-1]/d[0]<arb('.5')
     h=arb(2)**(-1450)
     cols=[]
-    for i in FREE[n]:
+    for i in free[n]:
         y=x.copy()
         y[i]+=h
         v=F(y)[0]
