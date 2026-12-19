@@ -41,7 +41,7 @@ def load(vertex):
     return L, bonds, v, l, r
 
 
-def parts(L, bonds, v, l, r, radius):
+def parts(L, bonds, v, l, r, radius, separate=False):
     W = weight(L)[2]
     _, _, p, _, filt = shapes(L, bonds)
     p = np.tensordot(filt, p, axes=1)
@@ -54,9 +54,11 @@ def parts(L, bonds, v, l, r, radius):
             return np.einsum('kj,ij,jab->kaib', f, w, data).reshape(3, 3, 4, 3, 4)
         return combine(u, der), combine(grad, x)
 
-    D, B = [a.transpose(0, 1, 3, 2, 4)+b.transpose(0, 3, 1, 4, 2)
-            for a, b in zip(one(W[:, ::-1], r), one(W, l))]
-    return G, D, B, p
+    dr, br = [a.transpose(0, 1, 3, 2, 4) for a in one(W[:, ::-1], r)]
+    dl, bl = [b.transpose(0, 3, 1, 4, 2) for b in one(W, l)]
+    if separate:
+        return G, dl+dr, bl, br, p
+    return G, dl+dr, bl+br, p
 
 
 def stats(obs, d, b):

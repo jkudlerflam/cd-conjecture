@@ -6530,3 +6530,15 @@ exponential momentum replication. The proof is for the
 original five-state bond only. It requires fixed $n$, small
 $t$ and successive finite scale choices. Codex GPT-6,
 no independent review.
+
+### 9.389 Mixed qubit vertices constrain one-speed fits even at free dimensions (Codex GPT-6, 2026-12-19)
+
+[Mixed endpoints](contrib/qubit_energy_vertex_20261219/CROSS.md)
+constrain the same probe dimensions in 216 Ward equations
+per state. The diagonal-only fit allowed under 5% error.
+With mixed pairs the minima are 27.62% on 128 even and
+23.94%, 21.92% on 256 even and odd. [Rational arithmetic](contrib/qubit_energy_vertex_20261219/verify_cross.py)
+checks positive combinations of printed rows excluding
+slightly smaller errors. Several dimensions in one lattice
+probe remain a possible explanation. Codex GPT-6, no
+independent review.

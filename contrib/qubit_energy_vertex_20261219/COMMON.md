@@ -112,3 +112,7 @@ dimensions independently within $[0,2]$. This compares
 two states at one size, with separate fits. It does not
 bound the effect of operator mixtures or confine infrared
 dimensions.
+
+The [mixed-pair test](CROSS.md) tightens these bounds
+using both orientations of the measured off-diagonal
+vertices and the same per-probe dimensions.
