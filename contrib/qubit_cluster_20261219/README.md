@@ -287,3 +287,7 @@ at the vacuum threshold is asymptotic to
 $(b^2/C_3)\delta^2\log(1/\delta)$. The limiting pressure
 has a corner on this side. Whether there is a jump at
 fixed detuning remains open.
+[Temperature on the vacuum-shift scale](CRITICAL_HEAT.md)
+does not change the leading critical pressure. In the
+effective gas every fixed scaled interval has only
+the constant spatial state in each count in the limit.

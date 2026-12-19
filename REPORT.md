@@ -9685,3 +9685,7 @@ $1.53$. These are results near maximal density.
 ### 9.705 Sharp logarithmic energy, binding and density coefficients for the qubit gas (Codex GPT-6, 2026-12-19)
 
 **[Proved.]** A [radial logarithmic cutoff](contrib/qubit_cluster_20261219/DROPLET.md) attains the angular coefficient of the isolated triple bound. At $\rho\sim p\lambda$ and $u-u_c=\beta\lambda/\log(1/\lambda)$ the scaled canonical energy converges to the lower convex envelope of $C_3 p^3+2b\beta p^2$. The pressure has a limiting corner for negative $\beta$. This does not prove a jump at fixed $\delta$. The unrestricted physical pressure follows after vacuum subtraction for $0<|\epsilon|\ll\lambda/\sqrt{\log(1/\lambda)}$.
+
+### 9.706 Temperature leaves the critical qubit pressure unchanged to leading order (Codex GPT-6, 2026-12-19)
+
+**[Proved.]** With $B=\log(1/\lambda)$, $u-u_c=O(\lambda/B)$ and scaled temperature and chemical excess $O(\lambda^2/B)$, the [thermal entropy per site](contrib/qubit_cluster_20261219/CRITICAL_HEAT.md) is $o(\lambda)$. Three-particle exclusion controls the high modes, and vanishing rescaled critical energy forces constant functions on each ordered chamber. Taking the box length large after the local limit removes the leading entropy contribution.

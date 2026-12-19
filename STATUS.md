@@ -17,10 +17,12 @@ For the **d=2** symmetric second-order blockade gas,
 $0<u<u_c\simeq4.44743$. With $\delta=u_c-u\downarrow0$ the
 [binding per particle](contrib/qubit_cluster_20261219/PACKETS.md) is of order
 $\delta^2\min(N^2,\log(1/\delta))$ uniformly for $N\ge2$.
-At $u_c$ the [energy per site above the atomic value](contrib/qubit_cluster_20261219/DENSITY.md)
-is of order $\rho^3/\log(e/\rho)$ at low density. The
-[unrestricted microscopic chain](contrib/qubit_cluster_20261219/MICRO.md) has density
-of order $\sqrt{z\log(1/z)}$ for $\epsilon^2\ll z\ll1$ at $u_c$,
+At $u_c$ the [energy per site above the atomic value](contrib/qubit_cluster_20261219/DROPLET.md)
+is asymptotic to $C_3\rho^3/\log(1/\rho)$ with
+$C_3=\pi(u_c-4)/\sqrt3$. The
+[unrestricted microscopic chain](contrib/qubit_cluster_20261219/CRITICAL_HEAT.md)
+has density asymptotic to $\sqrt{z\log(1/z)/(6C_3)}$
+for $\epsilon^2\ll z\ll1$ and scaled temperature $O(z)$ at $u_c$,
 with pairing ratio $\epsilon$ and scaled chemical excess $z$.
 The mode count
 at the candidate filling remains open.

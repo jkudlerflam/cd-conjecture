@@ -2,6 +2,10 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Temperature leaves the critical qubit pressure unchanged to leading order
+
+**[Proved.]** The [critical crossover](contrib/qubit_cluster_20261219/CRITICAL_HEAT.md) persists at temperatures of order the vacuum shift both for the gas and for the unrestricted qubit at sufficiently weak pairing. In a fixed scaled box each occupied number sector of the limiting gas state has just the constant spatial wavefunction.
+
 ## 2026-12-19 — Sharp logarithmic energy, binding and density coefficients for the qubit gas
 
 **[Proved.]** The [critical energy](contrib/qubit_cluster_20261219/DROPLET.md) is asymptotic to $0.81155418\ldots\,\rho^3/\log(1/\rho)$, with exact coefficient $\pi(u_c-4)/\sqrt3$. For $\delta=u_c-u\downarrow0$ the shift of the all-cluster vacuum threshold is asymptotic to $(b^2/C_3)\delta^2\log(1/\delta)$, with $b^2/C_3\simeq0.0841508$. The pressure and density limits transfer to the physical qubit for sufficiently small pairing.
