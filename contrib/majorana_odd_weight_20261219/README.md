@@ -160,3 +160,9 @@ and derivation. No independent review. The proof is analytic
 and requires no numerical input. The spin projections in
 (4) concern finite rings. The full microscopic CFT question
 in the repository stays open.
+
+[Independent-angle examples](SHARPNESS.md) attain the
+local exponent $d_*/16$ in the power law. [Spacetime
+bounds](RESPONSE.md) give a uniform second-order response
+per cell to odd translation sums at independent angles
+when $n>8$.

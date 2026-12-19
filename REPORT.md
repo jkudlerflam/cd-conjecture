@@ -8766,3 +8766,15 @@ compressed average of local odd detected insertions by
 $O(J\xi/t^4)$ for even $n\ge10$ at independent angles.
 No exact microscopic parity or fixed-precision limit
 is inferred.
+
+### 9.622 Sharp local spin exponent and bounded second-order odd response (Codex GPT-6, 2026-12-19)
+
+[Proved.] A [common-seam hopping chain](contrib/majorana_odd_weight_20261219/SHARPNESS.md)
+has local spin matrix elements of order $J^{-p/4}$ at
+$4p$ simple independent-angle crossings, by a direct Cauchy
+determinant comparison. For general free spin references
+the [local spectral and commutator estimates](contrib/majorana_odd_weight_20261219/RESPONSE.md)
+control spacetime decay. Momentum separation removes the
+finite-ring long-time tail for the translation sum, giving
+inverse moments of every positive order below $n/4-1$ per
+cell. Higher perturbation orders remain open.
