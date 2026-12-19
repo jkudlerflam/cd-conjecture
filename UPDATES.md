@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Four-state tapes with no data splitting through fifth order
+
+[The two-carrier calculation](contrib/d4_signed_release_20261219/DOUBLE.md)
+separates the fourth-order contribution of two releases on
+one tape. Scaling both reads with the signed release keeps
+them active while making all coefficients through fifth
+order scalar after unrestricted spacing selection.
+
 ## 2026-12-19 — One signed transition removes a cubic field from the four-state tape
 
 [A direct calculation](contrib/d4_signed_release_20261219/README.md)

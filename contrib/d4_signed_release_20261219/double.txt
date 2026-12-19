@@ -1,0 +1,6 @@
+1 fixed reads X1 -0.000178081 zero reads scalar error below 1e-11
+2 fixed reads X1 -0.000491433 zero reads scalar error below 1e-11
+3 fixed reads X1 -0.000579882 zero reads scalar error below 1e-11
+4 fixed reads X1 -0.0005448 zero reads scalar error below 1e-11
+5 fixed reads X1 -0.000472011 zero reads scalar error below 1e-11
+6 fixed reads X1 -0.000396723 zero reads scalar error below 1e-11

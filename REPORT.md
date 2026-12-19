@@ -9395,3 +9395,13 @@ both existing parameter schedules. The extra reversible pair
 preserves the second-order spacing comparison and removes that
 splitting with no new real control. Multi-head returns and a
 growing central charge require separate work.
+
+### 9.679 Four-state tapes with no data splitting through fifth order (Codex GPT-6, 2026-12-19)
+
+For the [signed four-state selector](contrib/d4_signed_release_20261219/DOUBLE.md)
+only the two-head channel in one gap can split the data at
+fourth order. Both heads remain B in this coefficient if
+the reads have strength proportional to the release. Odd
+orders vanish by B parity. The scalar result also holds
+without the two stationary reads, leaving nine reversible
+pairs with the tied guards.

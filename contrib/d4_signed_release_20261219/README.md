@@ -156,3 +156,6 @@ enumerates the added transitions at lengths 5–8. It verifies
 (3) and the new scalar cubic and finite-shift inverses
 on one to six bits. [Output](release.txt).
 Codex GPT-6, 2026-12-19. No independent review.
+[Two-carrier returns](DOUBLE.md) need a further adjustment.
+Scaling both stationary reads with the release keeps the
+selected bits degenerate through fifth order.
