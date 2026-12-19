@@ -2,6 +2,13 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Physical qubit interval states on the shifted density scale
+
+[The physical occupation law](contrib/qubit_cluster_20261219/ATOM_STATES.md)
+at unshifted $u_c,\mu=2-2u_c$ is Poisson in scaled coordinates,
+with intensity $4.25415944\ldots$. The wider state and entropy
+window includes small hopping tilt.
+
 ## 2026-12-19 — Pairing shifts the dilute qubit equation of state
 
 [The unrestricted physical density](contrib/qubit_cluster_20261219/ATOM_PRESSURE.md)

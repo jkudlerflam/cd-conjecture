@@ -9886,3 +9886,14 @@ $|\epsilon|=o((\lambda^3/\log(1/\lambda))^{1/4})$ in the
 critical crossover. In particular both density laws at
 $z=\epsilon^2v$ include the negative shift. The results
 do not identify a fixed-pairing transition or charge.
+
+### 9.742 Physical qubit interval states on the shifted density scale (Codex GPT-6, 2026-12-19)
+
+[The shifted critical interval theorem](contrib/qubit_cluster_20261219/ATOM_STATES.md)
+allows $|\epsilon|=o((\lambda^3/\log(1/\lambda))^{1/4})$,
+including intervals longer than the inverse pairing. It uses
+the count-dependent norm of the internal rotations and an
+entropy comparison on logarithmic boundary collars. The
+phase distribution becomes uniform under the sliding-angle
+condition, with only quarter-turn invariance guaranteed at
+zero tilt.

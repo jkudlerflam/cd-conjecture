@@ -351,3 +351,7 @@ on the pairing scale and beyond. At $u_c$ and unshifted
 $\mu=2-2u_c$ the physical density is asymptotic to
 $4.25415944\ldots\,|\epsilon|\sqrt{\log(1/|\epsilon|)}$
 at zero and bounded $O(\epsilon^4)$ physical temperatures.
+
+[Physical counts and entropies](ATOM_STATES.md) in this
+window use interval rotations valid even for
+lengths above the inverse pairing. They also cover small tilt.
