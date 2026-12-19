@@ -9866,3 +9866,11 @@ exponentially local generator with zero order-one output
 on the vacuum and the constant atom. This is a coefficient
 identity, including on the binding side where the atom
 need not select the phase.
+
+### 9.740 The critical atom shift is enclosed in infinite volume (Codex GPT-6, 2026-12-19)
+
+[Ball arithmetic and the positive triple gap](contrib/qubit_cluster_20261219/ATOM_BOUNDS.md)
+give an infinite-volume interval of width $10^{-17}$ around
+the scaled atom coefficient at $u_c$. An independent periodic
+two- and three-particle inversion agrees within $5\,10^{-11}$
+at 32 sites, both there and with nonzero detuning at $u=9/2$.

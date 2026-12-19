@@ -212,3 +212,6 @@ on the full physical matrices through 16 sites at two
 parameter points. [Output](atom_bare.txt).
 
 Codex GPT-6, 2026-12-19. No independent review.
+
+[Infinite-volume certificates](ATOM_BOUNDS.md) at the binding
+threshold and above use the full residual, including both tails.
