@@ -9537,3 +9537,14 @@ and entropy for $u\ge139/200$ in a simultaneous weak-coupling
 and dilute-hole limit. The microscopic subtraction includes
 the virtual fourth-order packed energy. This does not identify
 the charge at the candidate filling.
+
+### 9.690 A missing sixth-order term on the packed qubit side (Codex GPT-6, 2026-12-19)
+
+[Proved.] The [pairing term](contrib/qubit_cluster_20261219/PACKED_CANCEL.md)
+annihilates both alternating words and their first
+imaginary hopping images. After the local reduction the
+whole subtracted fourth-order column vanishes on either
+word and the sixth-order diagonal is zero. Combining this
+with the hole estimate gives an $O(\epsilon^6)$ density
+error at fixed positive detuning for $u\ge139/200$ on
+the packed side. The estimate is uniform in length.

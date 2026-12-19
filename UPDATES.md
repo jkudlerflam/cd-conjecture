@@ -2,6 +2,15 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — A missing sixth-order term on the packed qubit side
+
+[Proved.] Two [exactly cancelled
+columns](contrib/qubit_cluster_20261219/PACKED_CANCEL.md)
+explain the fast convergence on small rings. At fixed
+chemical potential above the effective packing threshold
+the unrestricted physical energy density is
+$-(\mu+6)\epsilon^2/4-u^2\epsilon^4/4+O(\epsilon^8)$.
+
 ## 2026-12-19 — The packed crossover survives on the physical qubit chain
 
 [Proved.] The [unrestricted nearest-neighbour

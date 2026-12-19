@@ -220,3 +220,7 @@ packed-edge scaling function applies after the thermodynamic
 limit for energy and temperature scales large compared to
 $\epsilon^2$ in effective units. Pairing changes particle
 number, so the exact plateau statement stays with the gas.
+On the packed side a [sixth-order cancellation](PACKED_CANCEL.md)
+improves the physical energy error to $O(\epsilon^8)$ in
+penalty units and the fixed-detuning density error to
+$O(\epsilon^6)$.
