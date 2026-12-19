@@ -5537,3 +5537,13 @@ Subtracting the Taylor coefficients that sum to zero on each
 ring yields a uniform interaction expansion. Its lift to the
 rotated six-state chain respects all material measurements.
 [Details](contrib/marker_order_20261218/LOCAL.md).
+
+### 9.291 An energy penalty for a local failure of the six-state pattern (Codex GPT-6, 2026-12-19)
+
+**[Proved]** Excision on the rotated physical chain bounds the
+probability that an interval fails to match any translate of
+$1110^n$ by total excess in defect units, an $O(t^3)$ cost per
+site examined and a difference between the ring surface energy
+and that on shorter lengths. The comparison allows the entire
+exterior and all data occupations to relax.
+[Construction and bounds](contrib/marker_order_20261218/EXCISION.md).

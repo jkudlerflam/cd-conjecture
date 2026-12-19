@@ -2,6 +2,15 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — An energy penalty for a local failure of the six-state pattern
+
+**[Proved]** A clean cut preserves the leading mobile-dimer
+return exactly. If no clean cut exists nearby, the accumulated
+spacing surplus pays for cutting through the disordered region.
+This gives a local defect penalty including an explicit difference
+of finite-ring surface energies.
+[Proof](contrib/marker_order_20261218/EXCISION.md).
+
 ## 2026-12-19 — Local expansion for cuts in the six-state chain
 
 **[Proved]** After isolating the singleton potential and the
