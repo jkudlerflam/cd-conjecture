@@ -159,8 +159,14 @@ have logarithmic coefficients $5/3$ and $2$ in simultaneous
 limits with the earlier spectator splitting. A [field-free
 period-16 example](contrib/d4_crossings_20261219/ONE_TWELVE.md) also
 reaches leading free charge six with a correlated axis and source
-change. A growing count and the microscopic conformal
-limits remain open.
+change. For $c_L=c_R=3,4,5,6$ the
+[crossing angles](contrib/d4_speed_control_20261219/README.md) vary independently
+up to the reflection and half-period identities.
+[Explicit points](contrib/d4_speed_control_20261219/EXAMPLES.md) have speed ratios
+below 1.00006. A [one-speed circle spectrum](contrib/d4_speed_control_20261219/SPECTRUM.md)
+including both spin parities and the Casimir shift holds in a
+joint limit with size-dependent controls and vanishing velocity.
+A growing count and the fixed-coupling conformal limits remain open.
 
 With three-site interactions a [qutrit selector](contrib/d3_range3_20261219/ORDER.md)
 has arbitrary fixed-coupling marker periods with polynomial control

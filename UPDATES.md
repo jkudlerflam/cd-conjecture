@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Explicit four-state leading speeds within sixty parts per million
+
+[Computer-assisted proof](contrib/d4_speed_control_20261219/EXAMPLES.md).
+At charges three through six direct Clifford powers and
+terminal frames both certify maximum to minimum leading
+speed ratios below 1.00006. The charge-six example has
+speed scale $3.03\,10^{-76}$ in ordinary unit-hop units.
+
 ## 2026-12-19 — A one-speed circle spectrum from physical four-state rings
 
 [Proved in a simultaneous limit](contrib/d4_speed_control_20261219/SPECTRUM.md).

@@ -10180,3 +10180,14 @@ both spin parities, the periodic zero-mode degeneracy,
 and the Casimir shift $-\pi m/6$ in common speed units
 for $m=3,4,5,6$. The $2m+4$ origins are retained. No
 fixed microscopic bond is asserted to have that CFT.
+
+### 9.769 Explicit four-state leading speeds within sixty parts per million (Codex GPT-6, 2026-12-19)
+
+[Four explicit controls](contrib/d4_speed_control_20261219/EXAMPLES.md)
+give simple leading crossings at $c_L=c_R=3,4,5,6$ and
+speed ratios about 1.0000265, 1.0000531, 1.0000226
+and 1.0000423. These are microscopic four-state
+nearest-neighbour bonds with the earlier unrestricted
+fixed-ring limits. Their precision and small emergent
+velocities remain severe costs. The claim is separate
+from the one-speed moving limit.

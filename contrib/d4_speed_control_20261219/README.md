@@ -24,6 +24,12 @@ do not have the stated linear charges. These are
 finite members. The result gives neither unbounded
 charge nor a fixed-coupling microscopic CFT.
 
+[Explicit points](EXAMPLES.md) have speed ratios below
+1.00006 in all four cases. With controls moving with
+ring size, the [entire centered spectrum](SPECTRUM.md)
+including both parities converges to a single-speed
+limit on physical rings.
+
 ## Physical parameters and order of limits
 
 Write $n=2m$ for the number of data bits. Use the
