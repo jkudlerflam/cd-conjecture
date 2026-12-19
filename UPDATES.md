@@ -2,6 +2,15 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Exact five-state momentum tests at 100 and 128 bits
+
+[Computer-assisted proof.] The [rational
+test](contrib/d5_recorded_20261219/INDEPENDENT.md) passes at
+$t=1/(2^{1120}+44911)$ for 100 bits and
+$t=1/(2^{1428}+44752)$ for 128. These are leading
+free charges 50 and 64 with no accidental integer
+momentum relations.
+
 ## 2026-12-19 — Five states with one data transition and no accidental momentum relations
 
 [Proved, partly computer-assisted.] A [one-pair

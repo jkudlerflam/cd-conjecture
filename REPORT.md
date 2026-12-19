@@ -8643,3 +8643,14 @@ Symmetrizing the relation test extends independence to all
 transcendental $t$ in the window at each verified length.
 This is an unrestricted fixed-ring leading reduction, with
 no control of the interacting Virasoro charge.
+
+### 9.613 Exact five-state momentum tests at 100 and 128 bits (Codex GPT-6, 2026-12-19)
+
+[Computer-assisted proof.] At $n=100,128$ the
+[single-pair table](contrib/d5_recorded_20261219/independent.txt)
+uses prime pairs $(211,229)$ and $(257,263)$ to
+certify all-order rational independence of the leading
+momenta together with $2\pi$. The leading charges
+are respectively 50 and 64. This keeps the same
+unit carrier walk, fixed-ring high limits and
+very small rational read strengths.
