@@ -133,3 +133,6 @@ anchors separately, with held-out second derivatives.
 The [energy and flux test](STRESS.md) gives a conditional second
 and fourth speed moment comparison, with open-boundary and
 nonvacuum terms, and a scan that filters both spatial coordinates.
+
+[Two-sided results](SMOOTH.md) compare matrix transport,
+one-speed fits and the independent folded stress test.

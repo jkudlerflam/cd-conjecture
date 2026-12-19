@@ -2,6 +2,15 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Two-sided qubit correlations improve the transport test while stress estimates drift
+
+**[Numerical.]** In the [128-site even four-term state](contrib/qubit_current_moments_20261219/SMOOTH.md)
+the widest two-sided filter gives 3.3–5.8% matrix prediction
+errors on second moments versus 55.7–64.4% for the best
+scalar. The smaller fitted speeds cluster near .058, but
+the separate stress fit is range sensitive. The tests do
+not establish two asymptotic modes.
+
 ## 2026-12-19 — Spin trace offsets with an occupied background at eight states
 
 **[Proved for the free reference.]** The [zero-mode formula](contrib/d8_torus_20261219/OFFSETS.md)

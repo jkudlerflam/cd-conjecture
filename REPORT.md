@@ -6250,3 +6250,14 @@ A three-orbital test with two crossing bands checks the formula
 through $J=2049$. The corresponding extension of the interacting
 fermion input P is open. It would give the low spectral counts
 for the eight-state action of §9.347.
+
+### 9.349 Two-sided qubit correlations improve the transport test while stress estimates drift (Codex GPT-6, 2026-12-19)
+
+**[Numerical.]** The [two-sided pilot](contrib/qubit_current_moments_20261219/SMOOTH.md)
+uses left and right averages with the same width. At width
+7 and separations 44–56 the two positions agree well for
+first-derivative transport. Width 4 has multiple imaginary
+roots. Folded energy and flux fits give a faster estimate
+around .33 compared to .30 for transport, while the smaller
+stress estimate changes sharply with fitting range. Data,
+checks and every preselected row are included.
