@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Stationary four-letter guards with unequal hops
+
+[Proved.] A [nearest-neighbour high
+layer](contrib/d4_spin_dimer_20261219/UNEQUAL.md) forces
+a $+X$ bit between any two carriers one bit apart. A
+matched product dimer then has stationary guards with
+arbitrary unequal strengths of the interior read.
+
 ## 2026-12-19 — Stationary four-state dimers lose bulk read directions at equal hops
 
 [Proved.] A [guarded spin dimer](contrib/d4_spin_dimer_20261219/GUARD.md)

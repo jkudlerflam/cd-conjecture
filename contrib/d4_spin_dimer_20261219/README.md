@@ -162,3 +162,8 @@ matrix. [Output](local.txt).
 The [guarded equal-hop example](GUARD.md) has stationary
 tiles and both endpoint turns. A terminal-algebra calculation
 shows why that choice loses the interior read directions.
+
+A [rank-one allowed dimer](UNEQUAL.md) gives a different
+constraint, with stationary guards also for unequal
+hops. It imposes one bit direction between any two
+carriers separated by a single bit.

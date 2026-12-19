@@ -6992,3 +6992,13 @@ free carrier about X and Y at opposite ends. But the next
 Schur sandwich kills every old edge direction even with
 both turns. This excludes the full-rank same-end readout
 on these invariant tapes.
+
+### 9.429 Stationary four-letter guards with unequal hops (Codex GPT-6, 2026-12-19)
+
+[Proved.] The [two-source elimination](contrib/d4_spin_dimer_20261219/UNEQUAL.md)
+uses a nonorthogonal carrier basis to turn the local
+consistency condition on three sites into an injective
+four-column matrix. This computes the full kernel, including
+shifted returns. The corresponding invariant tapes allow
+a full-rank hop. The two turns of the equal-hop model
+have not been transferred.
