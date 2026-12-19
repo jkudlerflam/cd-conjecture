@@ -1,0 +1,20 @@
+b,d 1.0 0.5 M 250 surface [0.51526519227802 +/- 4.60e-15]
+4 -0.11 minimum bound 0.000232660424
+4 -0.105 minimum bound 4.96603512e-05
+b,d 1.0 0.4 M 400 surface [0.44736963051814 +/- 5.65e-15]
+4 -0.20 minimum bound 0.00056554244
+4 -0.187 minimum bound 0.000318082623
+6 -0.186 minimum bound 5.85124124e-05
+6 -0.181 minimum bound 0.000154837842
+8 -0.18 minimum bound 9.28610344e-05
+8 -0.1793 minimum bound 1.50832566e-05
+b,d 0.75 0.25 M 600 surface [0.15202016063286 +/- 7.79e-15]
+12 -0.486 minimum bound 7.60015849e-05
+12 -0.485 minimum bound 5.55509498e-05
+14 -0.4845 minimum bound 1.85225101e-05
+14 -0.4835 minimum bound 2.37550447e-05
+20 -0.4816 minimum bound 7.56716616e-06
+20 -0.4812 minimum bound 2.79368004e-06
+b,d 0.61 0.19 M 1200 surface [0.01372713634824 +/- 6.58e-15]
+40 -0.62084 minimum bound 4.25304775e-07
+40 -0.62077 minimum bound 2.33504045e-07

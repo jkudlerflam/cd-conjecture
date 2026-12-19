@@ -13,14 +13,17 @@ def correction(n):
     def integrand(t,analytic):
         r = t.exp()
         s = r-1/r
-        p,q = s*s+A,s*s+C
-        R = ((p-r*s*B)/(r*p+s*B))*((q-r*s*D)/(r*q+s*D))
+        if A == C == 0:
+            R = ((s-r*B)/(r*s+B))*((s-r*D)/(r*s+D))
+        else:
+            p,q = s*s+A,s*s+C
+            R = ((p-r*s*B)/(r*p+s*B))*((q-r*s*D)/(r*q+s*D))
         return (r+1/r)*(1+(-1)**n*R*(-2*n*t).exp()).log(analytic=analytic)
 
     assert n >= 3
     value = acb.integral(integrand,arb(2)**-58/n,arb(20)/(n-1),
                          abs_tol=1.e-15,rel_tol=1.e-15)
-    assert value.imag.contains(0)
+    assert value.is_finite() and value.imag.contains(0)
     return value.real/arb.pi()+arb(0,"1e-15")
 
 

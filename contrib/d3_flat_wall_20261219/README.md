@@ -236,3 +236,8 @@ example price $\mu=-0.57358$. [Script](spin_check.py) and
 The [quadratic-bulk limit](LIMIT.md) proves a uniform
 finite ceiling for this static-wall mechanism even with
 arbitrary boundary fields and quadratic qubit bulk.
+
+With [just the two diagonal contacts](AXIAL.md), two
+reversible pairs suffice for up to 19 certified logical
+qubits per cell. The nine-qubit example has coefficient
+ratio four.

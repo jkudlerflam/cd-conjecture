@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Two diagonal contacts select 19 logical qubits on qutrits
+
+**[Computer-assisted proof.]** A [simpler static qutrit wall](contrib/d3_flat_wall_20261219/AXIAL.md)
+uses just $XY$, two diagonal contacts and a site price. A
+period-21 example selects nine qubits per cell with coefficient
+ratio four. A period-41 example selects 19. These are exact finite
+ground-space selections with static internal states.
+
 ## 2026-12-19 — A uniform ceiling for exact qubit labels between static qutrit walls
 
 **[Proved.]** In the [whole quadratic qubit class](contrib/d3_flat_wall_20261219/LIMIT.md)

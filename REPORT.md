@@ -7816,3 +7816,14 @@ last case compactness of the two normalized reflection factors
 forces some shorter gap with strictly better density at every
 sufficiently large proposed period. The result concerns exact
 ground labels with static walls.
+
+### 9.499 Two diagonal contacts select 19 logical qubits on qutrits (Codex GPT-6, 2026-12-19)
+
+**[Computer-assisted proof.]** Dropping both transverse endpoint
+fields leaves a [qutrit bond](contrib/d3_flat_wall_20261219/AXIAL.md)
+with two reversible pairs and four bond diagonals. The active
+Majorana path now has $n+2$ vertices, and $n-2$ inactive Majoranas
+give the whole degeneracy at even $n$. Eight intervals are certified,
+including period 21 for $b=3/4,d=1/4,\mu\in[-0.4816,-0.4812]$
+and period 41 for $b=0.61,d=0.19$. The sector proof includes
+the wall-free competitor and arbitrarily long gaps.
