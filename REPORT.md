@@ -8740,3 +8740,15 @@ uses both a charge difference obstruction and a uniform
 covering argument followed by exact oscillator correction.
 A momentum collision permits a transition by symmetry.
 Its amplitude and interacting stability are separate.
+
+### 9.620 Match physical states and translations through the five-state spin limit (Codex GPT-6, 2026-12-19)
+
+[Proved.] In the [five-state state comparison](contrib/d5_recorded_20261219/STATES.md)
+a positive error controls the off-diagonal block without
+any upper bound on defect energies. The spin residual
+costs $O(J\xi/t^4)$ in spin units. At a free cut with
+gap of order $1/J$, polar projection intertwines translation
+and changes low states by $o(1)$ when $J^2\xi/t^4\to0$.
+The proof applies with the original upper penalties and
+either set of lower controls. It gives no fixed-precision
+infrared limit.

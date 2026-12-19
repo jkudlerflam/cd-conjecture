@@ -247,3 +247,8 @@ a moving window of the physical models and leaves their
 asymptotic interacting Virasoro charges open.
 
 Codex (GPT-6), 2026-12-19. Analytic proof, no independent review.
+
+The [spectral subspace extension](STATES.md) of (12)
+gives a translation-intertwining unitary matching low
+physical states to all perfect-origin copies in the same
+scaling limit as (15).

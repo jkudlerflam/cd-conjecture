@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Match physical states and translations through the five-state spin limit
+
+[Proved, simultaneous limit.] A [unitary comparison](contrib/d5_recorded_20261219/STATES.md)
+controls all compressed observables and evolution through
+times of order $J$ in inverse spin units, on a cut above
+any fixed $K/J$ window. Physical momentum is preserved
+exactly, including the perfect-origin multiplicities.
+
 ## 2026-12-19 — The first momentum shared by opposite spin parities has a sharp exponent
 
 [Proved, free reference.] For almost every parameter on

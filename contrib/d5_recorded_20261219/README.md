@@ -30,8 +30,11 @@ The resulting infinite free theory has Virasoro charges
 $c_L=c_R=n/2$. The layout comparison at this order is uniform
 on sufficiently large compatible rings. The microscopic
 Schur reduction is at fixed length. The [original bond has physical marker order](ORDER.md)
-at sufficiently separated finite couplings. Its interacting
-infrared theory remains open.
+at sufficiently separated finite couplings. The [spectral subspace comparison](STATES.md) matches
+physical states, translations and evolution in a simultaneous
+limit for this bond and the nonresonant variant with the
+same upper penalties. Its interacting infrared theory
+remains open.
 No independent review.
 
 1. Use (1) below with [low terms (3)](SOURCE.md) and
