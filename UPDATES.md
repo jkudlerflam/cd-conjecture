@@ -2,6 +2,15 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Local spin-parity changes at arbitrary Majorana crossing count
+
+[Proved, free references.] An [operator norm estimate](contrib/majorana_odd_weight_20261219/README.md)
+bounds the entire low-energy block of a local parity-changing
+spin operator by $C_\epsilon[s(E+1/J)]^{d_*/16-\epsilon}$
+times its norm for $d_*$ transverse Majorana crossings and
+$s$ cells of support. Even spatial sums are $o(1/J)$ on
+the five-state leading scaling window for even $n\ge18$.
+
 ## 2026-12-19 — Physical marker order for the nonresonant five-state bond
 
 [Proved.] With the original upper penalties, the

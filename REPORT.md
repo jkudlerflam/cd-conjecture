@@ -8700,3 +8700,17 @@ centred trace and physical interval limits carry over
 at fixed carrier, bit and read parameters as the other
 precisions improve. The alternating upper penalties and
 fixed-coupling infrared spectrum remain separate.
+
+### 9.617 Local spin-parity changes at arbitrary Majorana crossing count (Codex GPT-6, 2026-12-19)
+
+[Proved.] The [opposite-seam theorem](contrib/majorana_odd_weight_20261219/README.md)
+uses two copies, hole counting outside the support and
+a logarithmic trace estimate for the half-mesh overlap.
+It works for exact zero modes, degenerate transverse
+branches, arbitrary low-energy superpositions and operator
+tails summable with a stated polynomial weight. At $2n$
+crossings the suppression exponent for parity-odd local
+matrix elements approaches $n/8$ from below. This gives
+a first-order test on the five-state free reference without
+a microscopic parity hypothesis. Virtual transitions and
+fixed-coupling infrared stability remain open.

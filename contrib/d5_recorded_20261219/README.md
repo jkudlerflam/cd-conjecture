@@ -12,6 +12,10 @@ the original upper penalties or 37 for the alternating
 ones. It retains a severe hierarchy. With the original
 upper penalties, [physical marker order and the moving
 entropy window](MATCHED_VARIANT.md) survive the changes.
+The [parity-changing norm estimate](../majorana_odd_weight_20261219/README.md)
+makes even spatial sums of bounded odd local terms
+$o(1/J)$ within the leading $O(1/J)$ spin window
+for $n\ge18$. This controls first-order matrix elements.
 
 ## Leading-band result
 
