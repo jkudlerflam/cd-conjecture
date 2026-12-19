@@ -83,3 +83,7 @@ Codex GPT-6, 2026-12-19. No independent review.
 Run `python3 axial.py` with [python-flint](requirements.txt)
 in about three seconds. The script reuses [the ball
 integrator](certificate.py). [Output](axial.txt).
+
+A [weak wall exchange](MOVING.md) gives quadratic dynamics
+between the cells, with certified leading free charge one
+for the second period-five interval.

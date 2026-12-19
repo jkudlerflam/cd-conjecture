@@ -7827,3 +7827,17 @@ give the whole degeneracy at even $n$. Eight intervals are certified,
 including period 21 for $b=3/4,d=1/4,\mu\in[-0.4816,-0.4812]$
 and period 41 for $b=0.61,d=0.19$. The sector proof includes
 the wall-free competitor and arbitrarily long gaps.
+
+### 9.500 Moving qutrit walls couple logical qubits across cells (Codex GPT-6, 2026-12-19)
+
+**[Proved reduction, computer-assisted coefficients.]** In a
+[three-state nearest-neighbour chain](contrib/d3_flat_wall_20261219/MOVING.md)
+a weak spin-dependent wall exchange preserves the ordered spins.
+A returning sequence of four moves touches at most two inactive
+Majoranas, forcing the first nonscalar coefficient to be quadratic.
+A two-gap and three-gap residual certificate gives a second-neighbour
+link and four simple zeros over an interval in the period-five
+model. This gives leading free $c_L=c_R=1$ after unrestricted
+fixed-ring selection. Even at longer even lengths the zero-energy
+interior elimination leaves a quadratic determinant in $\cos k$.
+The mechanism has bounded crossing count at this order.

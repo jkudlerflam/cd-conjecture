@@ -241,3 +241,7 @@ With [just the two diagonal contacts](AXIAL.md), two
 reversible pairs suffice for up to 19 certified logical
 qubits per cell. The nine-qubit example has coefficient
 ratio four.
+
+For a period-five member [allowing the walls to move](MOVING.md)
+couples the logical qubits between cells at fourth order.
+The resulting leading free theory has $c_L=c_R=1$.

@@ -19,7 +19,9 @@ logical qubits per cell. This includes every sector at fixed finite
 couplings on sufficiently long compatible rings. The bond has four
 reversible pairs, with a narrow price window. [Quadratic qubit bulks](contrib/d3_flat_wall_20261219/LIMIT.md)
 with static walls have a uniform ceiling on the selected gap's exact
-degeneracy. Dynamics of the free qubits and a growing charge remain open.
+degeneracy. A [mobile period-five member](contrib/d3_flat_wall_20261219/MOVING.md)
+couples the encoded qubits across cells at fourth order with leading
+free $c_L=c_R=1$. A growing charge remains open.
 
 At **d=4** a [single attractive wall contact](contrib/d4_boundary_20261219/README.md)
 selects exactly one carrier and any prescribed number of ordered

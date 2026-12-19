@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Moving qutrit walls couple logical qubits across cells
+
+**[Computer-assisted proof.]** A [period-five qutrit member](contrib/d3_flat_wall_20261219/MOVING.md)
+gives a free Majorana chain at fourth order. Four simple crossings
+persist over a coefficient interval, giving leading $c_L=c_R=1$.
+The same rule has at most four simple crossings at this order for
+every longer even selected gap. The fixed-coupling CFT remains open.
+
 ## 2026-12-19 — Two diagonal contacts select 19 logical qubits on qutrits
 
 **[Computer-assisted proof.]** A [simpler static qutrit wall](contrib/d3_flat_wall_20261219/AXIAL.md)
