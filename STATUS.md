@@ -12,6 +12,13 @@ Latorre and Sierra ([arXiv:2403.17242](https://arxiv.org/abs/2403.17242)) conjec
 
 Current priority (set 2026-11-17): large c at d = 2, and unbounded c at the smallest fixed d, while tracking term counts, coefficient hierarchy and strength of evidence.
 
+At **d=2** on the [zero-field slow-Majorana line](contrib/qubit_slow_majorana_20261219/README.md)
+$XY+(2g/\pi)YX+gZZ$, the thermodynamic ground energy density is
+$-2/\pi-(4/\pi^3)g^2\log(1/|g|)+O(g^2)$. Staggered $YX$ block
+averages have asymptotically maximal mean square over growing
+distances as $g\to0$. Order at fixed coupling and the infrared
+charge in this regime remain open.
+
 At **d=3** a [nearest-neighbour static wall](contrib/d3_flat_wall_20261219/README.md)
 selects every odd period from 841 through 1049 by varying a single
 site price. At period 1029 the exact ground space has 512 free

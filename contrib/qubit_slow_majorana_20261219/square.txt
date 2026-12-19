@@ -1,0 +1,8 @@
+L 4 spin Fourier terms, pair identity and both signs OK
+L 8 spin Fourier terms, pair identity and both signs OK
+D(pi,p/2)-D(pi,p) divided by log two
+p=2^-7 L=4096 0.324271606
+p=2^-10 L=32768 0.319020791
+p=2^-13 L=262144 0.318398064
+p=2^-17 L=4194304 0.318315390
+limit 0.318309886

@@ -7902,3 +7902,18 @@ and trace match on $J$ cells for $J|t|\to0$, and the physical interval
 entropy coefficient is $1/3$ in a simultaneous limit. The entropy
 argument uses translation agreement of the small gates up to order
 $t^2$ in a local marginal. The microscopic infrared limit remains open.
+
+### 9.506 A sharp logarithmic energy and staggered correlations on physical qubits (Codex GPT-6, 2026-12-19)
+
+**[Proved.]** A [full-space completion of squares](contrib/qubit_slow_majorana_20261219/SQUARE.md)
+in the fast Majorana modes controls the noncommuting slow bond
+coefficients by their nearest-neighbour commutators. At first-order
+cancellation of slow hopping the only logarithmically enhanced
+term is concentrated near momentum $\pi$. A [local operator norm
+and matching dimerized trial](contrib/qubit_slow_majorana_20261219/README.md)
+fix the coefficient $4/\pi^3$ in the weak-coupling ground energy
+gain and force near-maximal staggered block fluctuations on growing
+lengths. The two-term $XY+gZZ$ energy is also
+$-2/\pi-4|g|/\pi^2+O(g^2\log(1/|g|))$. The estimates are
+thermodynamic and impose no sector restriction. They do not
+identify a fixed-coupling conformal limit.

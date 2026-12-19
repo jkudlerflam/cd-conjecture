@@ -1,0 +1,184 @@
+# A logarithmic energy gain and staggered correlations on physical qubits
+
+**[Proved, thermodynamic weak-coupling asymptotics.]**
+On one qubit per site set
+$$
+ A_j=X_jY_{j+1},\quad B_j=Y_jX_{j+1},\qquad
+ H(g,h)=\sum_j\big[A_j+(s g+h) B_j+g Z_j Z_{j+1}\big],
+                   \qquad s=2/\pi .
+$$
+These are three Pauli monomials in a uniform Hermitian
+nearest-neighbour Hamiltonian. There are two real controls
+after fixing the scale, reduced to one on $h=0$.
+Here $h$ detunes the **exchange**, with no on-site field.
+On $h=0$ the nonzero coefficient ratio in this expansion
+is $\pi/(2|g|)$ at small $g$. All three two-spin products
+survive removal of a constant and telescoping shifts.
+This treats the [slow-Majorana part of the field-free
+question](../qubit_minimal_terms_20261117/README.md).
+The $s g B$ term cancels the first-order induced hopping
+of the initially free Majoranas.
+
+Put $p=|g|\downarrow0$. The unrestricted thermodynamic
+minimum energy per site is
+$$
+           e(g,0)=-\frac2\pi-\frac4{\pi^3}g^2\log(1/p)
+                                               +O(g^2).          \tag{6}
+$$
+Moreover, for any fixed $0<\alpha<1$ and $1\le R\le p^{-\alpha}$,
+a translation-invariant ground limit satisfies
+$$
+ \left\langle\left(\frac1R\sum_{j=1}^R(-1)^j B_j\right)^2
+                      \right\rangle
+          =\frac4{\pi^2}+O_\alpha\left(\frac1R+
+                                       \frac1{\log(1/p)}\right).  \tag{7}
+$$
+In particular the staggered bond average has asymptotically
+maximal mean square on all growing blocks in this window.
+The statement also holds for invariant states with energy
+density within $O(p^2)$ of the minimum. The constants can
+depend on the energy-error bound. This is a claim about
+growing distances as $p\to0$. It proves neither spontaneous
+order at fixed $p$ nor a Virasoro charge.
+
+A useful coarser bound, uniform for $|h|\le1$, is
+$$
+       -s-s|h|-C p^2\log(1/p)\le e(g,h)\le -s-s|h|.             \tag{8}
+$$
+In particular for the **two-term** $XY+g ZZ$ model this
+gives $e=-2/\pi-4|g|/\pi^2+O(g^2\log(1/p))$.
+
+## Structure-factor bound
+
+Use [the full-space square estimate](SQUARE.md) on $L$
+a multiple of four. At a given $p$ we take $L$ arbitrarily
+large before any small-$p$ limit. A bounded choice of seam
+does not affect the density. For any normalized state define
+$$
+        w(q)=\langle\widehat B(q)^\dagger\widehat B(q)\rangle,
+       \qquad W(u)=\sum_{|q-\pi|\le u}w(q).
+$$
+These are positive weights of total mass one by Parseval
+and $B_j^2=I$. There is the sharper universal estimate
+$$
+                     W(u)\le s^2+C u^{2/3},\qquad p\le u\le1 .    \tag{9}
+$$
+Indeed average the square in (7) over all starting positions,
+using the seam version of $B$. For $R<L$ this equals
+$$
+          \sum_q w(q)
+          \left|\frac1R\sum_{j=1}^R e^{i(q-\pi)j}\right|^2 .
+$$
+The factor is at least $1-C R^2 u^2$ for $|q-\pi|\le u$
+by expanding the double sum in cosines.
+On any such interval the alternating $B$ sum has norm
+at most $sR+C$. To see this, change signs of the $x$
+Majoranas along that open path to remove all signs on
+the edges. The positive path eigenvalues are
+$2\cos(\pi l/(R+2))$ for integers $1\le l<(R+2)/2$ by
+the sine eigenvectors. Their sum bounds the norm and
+equals $sR+O(1)$ by a Riemann sum. Thus take $R$ of
+order $u^{-2/3}$ to get (9) at small $u$ and use mass
+one otherwise.
+
+By the logarithmic weight bound (2), integrating (9)
+gives
+$$
+         \sum_q D(q) w(q)
+          \le C+\frac1\pi\int_p^1 W(u)\frac{du}{u}
+          \le \frac{s^2}{\pi}\log(1/p)+C.                         \tag{10}
+$$
+Together with (1) this proves the lower estimate in (6).
+It gives the lower bound in (8) too since the norm of the
+uniform $B$ sum is at most $sL+C$ by cutting one edge.
+The estimate keeps the anticommutation of adjacent $B$'s.
+Bounding the near-$\pi$ mass by one would lose the leading
+coefficient.
+
+## Matching trials
+
+The two sets of Majorana bilinears have independent
+expectations in product trials. Explicitly, on the full
+$2^L$ spin space represent all $y$ on a Fock factor of
+dimension $2^{L/2}$ and all $x$ by the parity on that
+factor times Majoranas on the other factor of the same
+size. This realizes the Clifford relations and gives a
+unitarily equivalent representation, since products of
+the $2L$ generators are a trace-orthogonal matrix basis.
+These trials use the two independently chosen seams of
+[SQUARE.md](SQUARE.md), with a bounded energy cost on
+the actual spin ring.
+
+For (8) take the $A$ vacuum with
+$\langle A_j\rangle=-s_L$ and a minimizing state of the
+uniform $h B$ sum. The interaction expectation cancels
+the added hopping in density since $s_L\to s$.
+For (6) take the second factor minimizing
+$\sum_j(-1)^j B_j$. The signs can be removed by on-site
+Majorana signs on this ring since their product is one.
+It has $\langle B_j\rangle=-s_L(-1)^j$ by translation
+invariance in the uniform gauge, or directly by the
+antiperiodic Fourier vacuum. Then minimize the active
+chain with alternating coefficients $1-(-1)^j g s_L$.
+
+For alternating coefficients $1\pm d$ its density is
+$$
+           -F(1,d),\qquad
+ F(a,d)=\frac2\pi\int_0^{\pi/2}
+               \sqrt{a^2\sin^2 k+d^2\cos^2 k}\,dk .              \tag{11}
+$$
+Indeed at cell momentum $2k$ the magnitude of the
+off-diagonal hopping $(a+d)-(a-d)e^{2ik}$ is twice
+the integrand. The minimum is minus the sum of the
+positive single-particle eigenvalues of the imaginary
+hopping matrix with one such value per two-site cell.
+Dividing by length gives (11). For $d\to0$ this gives
+$$
+               F(1,d)=s+\frac{d^2}{\pi}\log(1/|d|)+O(d^2).
+$$
+Below $k=|d|$ the change in the integral is $O(d^2)$.
+Above it the first correction is
+$d^2\cos^2 k/(2\sin k)$ with integrated remainder
+$O(d^4\int_{|d|}^{\pi/2} k^{-3}dk)=O(d^2)$.
+Substituting $d=g s$ proves the required upper estimate.
+
+## Growing staggered blocks
+
+At $h=0$, a near-minimizer as in the claim must satisfy
+$$
+                 \int_p^1(s^2-W(u))\frac{du}{u}\le C
+$$
+by (1), (2) and (6) after taking large $L$. More precisely
+there is an extra $O(1/(p^2 L))$ for the seam plus the
+vanishing energy-density error divided by $p^2$.
+The negative part of the integrand against this measure
+is bounded in integral by (9). For any $\alpha<\beta<1$
+monotonicity on $[p,p^\beta]$ therefore implies
+$$
+            W(p^\beta)\ge s^2-\frac{C}{(1-\beta)\log(1/p)}
+$$
+up to terms vanishing as $L\to\infty$ at fixed $p$.
+The squared window factor for $R\le p^{-\alpha}$ is
+at least $1-C p^{2(\beta-\alpha)}$ on this momentum
+interval. Applying the earlier spatial-average identity
+gives the lower bound in (7), with the path norm giving
+the upper bound. For an invariant state on the infinite
+chain one may use its restriction to $L$ sites as the
+trial density matrix in (1). The seam affects only
+$O(R/L)$ of the translated block observables. This also
+proves the assertion without a finite-volume choice of
+symmetry-breaking states.
+
+## Checks
+
+Codex GPT-6, 2026-12-19. No independent review.
+Run `python3 square.py` here with NumPy in under a
+second. The [script](square.py) checks the Fourier
+expansion and completed-square matrix inequalities on
+the entire four- and eight-spin spaces for both signs.
+It compares the staggered susceptibility weight at
+$p$ and $p/2$, with the ring length doubled at the
+smaller coupling. Their difference divided by $\log 2$
+approaches $1/\pi$. [Output](square.txt). The proof
+uses the uniform estimates, independently of this
+finite check.
