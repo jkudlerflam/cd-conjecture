@@ -2,6 +2,10 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — A common-speed test independent of the number of pairs
+
+**[Proved conditional bound.]** On the four-term 256-site qubit a [quartic certificate](contrib/qubit_p153_vertex_20261219/COMMON.md) requires over 15.95% joint correction in either parity for one common reciprocal speed, allowing any number of separately reflected pairs.
+
 ## 2026-12-19 — A single two-speed fit across qubit covariances, energy and flux
 
 **[Numerical.]** On the four-term qubit [two reciprocal pairs](contrib/qubit_p153_vertex_20261219/FOUR.md) fit all three observables within 2.07% raw error on both 256-site states. Exchanging the fitted parameters between parities gives about 3.2% error. Transfer between lengths costs 18–19%.

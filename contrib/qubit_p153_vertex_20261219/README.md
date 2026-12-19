@@ -89,3 +89,6 @@ The [two-pair fits](FOUR.md) attain 2.07% raw joint
 error in both 256-site parities of the four-term qubit.
 Transferring the parameters between parities costs
 about 3.2%, with larger deviations across lengths.
+A [quartic certificate](COMMON.md) excludes a single
+common reciprocal speed below 15.95% raw error on the
+four-term 256-site data, for any number of pairs.

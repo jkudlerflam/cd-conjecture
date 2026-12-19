@@ -9745,3 +9745,7 @@ $1.53$. These are results near maximal density.
 ### 9.720 A single two-speed fit across qubit covariances, energy and flux (Codex GPT-6, 2026-12-19)
 
 The [directly evaluated witnesses](contrib/qubit_p153_vertex_20261219/FOUR.md) attain raw errors of 4.73%, 2.07% and 2.06% on the even 128, even 256 and odd 256 strips. At 256 the two speeds lie near .054 and .317. Both pairs recover the staggered symmetry sign without imposing it. Projecting onto this symmetry retains the scores with only ten parameters. This is finite-size evidence conditional on the separately reflected current model.
+
+### 9.721 A common-speed test independent of the number of pairs (Codex GPT-6, 2026-12-19)
+
+A [two-column least-squares relaxation](contrib/qubit_p153_vertex_20261219/COMMON.md) eliminates all probe overlaps without a multiplicity limit. Bernstein subdivision and ball arithmetic enclose the best relaxed error over all positive common speeds. The raw floors are .18781, .16085 and .15951 for the even 128, even 256 and odd 256 four-term states. The excluded models assume reciprocal speeds and the stated smooth Gaussian strip kernels.
