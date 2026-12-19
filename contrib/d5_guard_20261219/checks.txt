@@ -1,0 +1,5 @@
+six-site neutral and auxiliary columns 729 2192
+largest entry error 7.11e-15, auxiliary Gershgorin floor 511.25
+literal source and ordered-tape checks 90
+exact rational spacing tests 6464
+n=2 slope and chemical shift 6400/1815849 -1306071569/2464107093

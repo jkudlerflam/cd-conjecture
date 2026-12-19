@@ -5600,3 +5600,14 @@ $O(\tau t^6/R)$. Endpoint differences then control interval
 counts at all separations. The Bragg weights differ from the
 ideal values by $O(t^6)$ in the physical ground-state limit.
 [Proof](contrib/marker_order_20261218/STRINGS.md).
+
+### 9.297 Arbitrary marker spacing with unconstrained data at five physical states (Codex GPT-6, 2026-12-19)
+
+**[Proved, finite rings]** Four virtual pair states make hops
+conditional on the two exterior letters. Counterterms cancel
+marker breakup, leaving a single mobile reader with a strictly
+concave endpoint return in gap length. This selects arbitrary
+data intervals at physical $d=5$ without fixing a charge sector.
+The scalar order-$t^4$ operator gives no central charge. Literal
+checks cover 2,921 low columns, 90 tapes and 6,464 rational
+comparisons. [Proof](contrib/d5_guard_20261219/README.md).
