@@ -8154,3 +8154,7 @@ The [Wick comparison](contrib/qubit_slow_majorana_20261219/GRAM.md) keeps a full
 ### 9.548 An explicit subleading qubit gap bound and longer continuum scales (Codex GPT-6, 2026-12-19)
 
 The [quantitative projection](contrib/qubit_slow_majorana_20261219/RATE.md) uses a double free time average of length $\log^{1/4}(1/|g|)$, an offset-uniform overlap estimate and a tail bound on the adjacent response. The generator error and the strictly positive two-vector spectral test both retain the logarithmic improvement.
+
+### 9.549 A variable-range trial for the second qubit energy coefficient (Codex GPT-6, 2026-12-19)
+
+The [trial estimate](contrib/qubit_slow_majorana_20261219/TRIAL.md) works on the active bilinear coefficient space to keep the rotation norms polynomial in its range. The missing connected fluctuation weight is $O(n^{-1/2})$ at filter order $n$. This is a one-sided variational estimate.

@@ -2,6 +2,10 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — A variable-range trial for the second qubit energy coefficient
+
+[Proved.] On the [slow qubit line](contrib/qubit_slow_majorana_20261219/TRIAL.md), the second-order trial energy at the running detuning has error bounded above by $O(g^2/\log^a(1/|g|))$ for each fixed $a>0$ on compact scaled detuning sets.
+
 ## 2026-12-19 — An explicit subleading qubit gap bound and longer continuum scales
 
 [Proved.] The [positive spin gap](contrib/qubit_slow_majorana_20261219/RATE.md) is bounded by $C(g^2/\log^{1/4}(1/|g|)+|h|)$ uniformly in $h$. The slow continuum packet result extends to distances $1\ll R\ll\log^{5/4}(1/|g|)$.
