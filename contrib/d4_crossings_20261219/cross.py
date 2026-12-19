@@ -61,7 +61,7 @@ def col(v):
     return arb_mat([[q] for q in v])
 
 
-def turn(T,a,v):
+def turn(T,a,v,*,sizes=None):
     """Transport the spin frame through a scalar plus vector."""
     u=col([T[i,0] for i in range(T.nrows())])
     v=col(v)
@@ -71,14 +71,20 @@ def turn(T,a,v):
     p=a+s
     D=r+p*p
     assert D>0
+    if sizes is not None:
+        sizes.append(D)
     W=(w*u.transpose()-u*w.transpose())*p-w*w.transpose()-(u*u.transpose())*r
     return T+(W*T)*(2/D)
 
 
-def frame(n,h,z,rev,u):
+def frame(n,h,z,rev,u,*,history=None):
     N=n+1
     W=turn(eye(N),arb(1),u)
     T=W
+    sizes=[] if history is not None else None
+    rel=arb(1)
+    if history is not None:
+        history.append((rel,T))
     a,b,c,d=h
     p,q=a+d,c-b
     if p==q==0:
@@ -91,14 +97,17 @@ def frame(n,h,z,rev,u):
     for i in range(1,N):
         V=[0]*N
         V[0],V[i]=j-k,2*l
-        T=turn(T,j+k,V)
+        T=turn(T,j+k,V,sizes=sizes)
         R=eye(N)
         R[0,0],R[i,i]=ct,ct
         R[0,i],R[i,0]=-st,st
         T=R*T
         D,A,V=rev[i]
         assert not D(z).contains(0)
-        T=turn(T,A(z),[V[0](z)]+[0]*i+[p(z) for p in V[1:]])
+        T=turn(T,A(z),[V[0](z)]+[0]*i+[p(z) for p in V[1:]],sizes=sizes)
+        if history is not None:
+            rel=rel*sizes[-2]*sizes[-1]/(4*r*D(z)**2)
+            history.append((rel,T))
     return W,T
 
 

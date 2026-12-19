@@ -7342,3 +7342,15 @@ maximum speed moment in the model. The contraction, filter,
 fit and export pipeline recovers two known speeds on both
 synthetic length grids to better than $10^{-10}$. The smaller
 singular value lacks a general bound from below in higher rank.
+
+### 9.458 An independent rank-one link in the four-state transfer (Codex GPT-6, 2026-12-19)
+
+In the [tilted signed construction](contrib/d4_crossings_20261219/TILT.md)
+use $s=\lambda^{1/5}$, angles shifted by $s$ and a
+source correction at $s^3$. Separate spectator parities
+kill all terms except the two newly exposed Pauli factors.
+Their ground contractions are active linear Majoranas
+times the required left parity. The excursion through
+excited spectator states costs $O_L(\lambda^2s)$.
+Two-, four- and six-bit dense checks agree with a
+position-dependent Clifford frame calculation.

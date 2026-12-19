@@ -395,3 +395,7 @@ $u^{3/2}$.
 Adding an [opposite source](OPPOSITE.md) to tune
 the endpoint prices necessarily couples both data
 bits around an interior head in this class.
+
+A [correlated rotation of the high tests](TILT.md)
+adds a tunable rank-one term to the signed transfer
+using the same four states and matrix-unit support.
