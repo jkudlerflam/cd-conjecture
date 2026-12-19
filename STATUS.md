@@ -21,8 +21,13 @@ by $\tau g^2\log(1/|g|)$ gives an explicit [thermal scaling
 function](contrib/qubit_slow_majorana_20261219/THERMAL.md).
 The [physical interval entropy](contrib/qubit_slow_majorana_20261219/INTERVAL.md)
 has logarithmic coefficient $1/3$ for $\tau=0$ and $1/6$ for
-fixed $\tau\ne0$ in moving windows. Order at fixed coupling and the infrared
-charge in this regime remain open.
+fixed $\tau\ne0$ in moving windows. In invariant ground states the
+[active packets](contrib/qubit_slow_majorana_20261219/DYNAMICS.md)
+and [slow bonds](contrib/qubit_slow_majorana_20261219/SLOW.md)
+have free real-time scaling limits on distinct time scales.
+The [positive spin gap](contrib/qubit_slow_majorana_20261219/SPECTRUM.md)
+is $o(g^2\log(1/|g|))$ at cancellation by a physical $YX$ spectral test.
+Order at fixed coupling and the infrared charge remain open.
 
 At **d=3** a [nearest-neighbour static wall](contrib/d3_flat_wall_20261219/README.md)
 selects every odd period from 841 through 1049 by varying a single

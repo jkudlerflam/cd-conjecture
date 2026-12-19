@@ -238,3 +238,8 @@ at times of order $1/(p^2\log(1/p))$ to the same
 two alternating free Majorana chains that enter
 the energy. This holds for products at several
 times in invariant thermodynamic ground states.
+
+In particular the [positive spin gap](SPECTRUM.md)
+is $o(g^2\log(1/|g|))$ at cancellation. A single
+physical $YX$ bond witnesses arbitrarily low
+positive scaled energies there.

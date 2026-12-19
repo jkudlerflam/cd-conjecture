@@ -1,0 +1,8 @@
+4 cancellation and both dimer signs agree to 1e-12
+8 cancellation and both dimer signs agree to 1e-12
+12 cancellation and both dimer signs agree to 1e-12
+16 cancellation and both dimer signs agree to 1e-12
+u 1 pi*u times contraction 0.9833898073
+u 10 pi*u times contraction 0.9998436766
+u 100 pi*u times contraction 0.9999984375
+u 1000 pi*u times contraction 0.9999999844

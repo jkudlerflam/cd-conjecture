@@ -8058,3 +8058,7 @@ The [local response theorem](contrib/qubit_slow_majorana_20261219/RESPONSE.md) b
 ### 9.524 Real-time slow dynamics from the physical qubits (Codex GPT-6, 2026-12-19)
 
 The [projected generator argument](contrib/qubit_slow_majorana_20261219/SLOW.md) controls the slow time scale. The local response bounds both the generator in the retained spectral space and the discarded weight of every fixed slow insertion. Approximate staggered sign measurements then propagate under the two distinct free dynamics, with a common sign throughout each multitime product. The statement applies at bounded scaled times.
+
+### 9.525 A physical spin gap bound from the slow qubit spectrum (Codex GPT-6, 2026-12-19)
+
+The [physical spectral argument](contrib/qubit_slow_majorana_20261219/SPECTRUM.md) uses even local tests supported in strictly positive frequency. The scaled gap has limsup at most $8\min(|t|,z_*(t))$. At cancellation this follows already from the explicit $YX$ continuum. At $|t|=1/\pi$ half the bond weight instead tends to a line at $8/\pi$ and the rest to zero. The reference formulas pass finite Clifford checks.

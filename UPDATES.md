@@ -2,6 +2,10 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — A physical spin gap bound from the slow qubit spectrum
+
+[Proved.] At exchange cancellation the [positive thermodynamic spin gap](contrib/qubit_slow_majorana_20261219/SPECTRUM.md) is $o(g^2\log(1/|g|))$. A single $YX$ bond has limiting spectral weight arbitrarily close to zero from above in these units. A smaller fixed-coupling gap is possible.
+
 ## 2026-12-19 — Real-time slow dynamics from the physical qubits
 
 [Proved.] For invariant ground states at finite scaled detuning, [all local slow polynomials](contrib/qubit_slow_majorana_20261219/SLOW.md) converge in multitime measurements at times of order $1/(g^2\log(1/|g|))$ to the two alternating free chains from the variational formula. This includes physical $YX$ bonds.
