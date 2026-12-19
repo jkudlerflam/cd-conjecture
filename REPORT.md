@@ -6274,3 +6274,14 @@ This is a discrete twist for the six-state trimer and seven-state
 Majorana wall. For the additive seven-state trimer and eight-state
 wall it gives exponential $\pi$ periodicity of low levels.
 The wall assertions are inside a periodic wall mask.
+
+### 9.351 Even 256-site qubit transport at the preselected distances (Codex GPT-6, 2026-12-19)
+
+**[Numerical.]** [Complete even 256-site rows](contrib/qubit_current_moments_20261219/L256.md)
+extend the stacked four-probe diagnostic. Both absolute
+separations and matched fractions are compared with the
+128-site pilot. At $r=88$ the two training positions give
+fast estimates .2928 and .2924, and smaller estimates .0633
+and .0542. Second-moment inversion still has a negative root
+in one mean-first test. The matrix comparison alone cannot
+resolve the slower mode.

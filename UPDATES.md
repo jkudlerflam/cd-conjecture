@@ -2,6 +2,15 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Even 256-site qubit transport at the preselected distances
+
+**[Numerical.]** At separations 72–88 on the [256-site even
+four-term state](contrib/qubit_current_moments_20261219/L256.md), matrix transport
+predicts held-out second moments with 3.5–4.5% relative
+errors. The best scalar on the test rows has 39–43% errors.
+The larger speed estimate continues to drift and the smaller
+one depends on position.
+
 ## 2026-12-19 — Exponential parity-twist pairing in four small-dimension chains
 
 **[Proved.]** A [two-sign representation](contrib/parity_flux_20261219/README.md)

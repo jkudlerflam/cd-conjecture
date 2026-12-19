@@ -136,3 +136,6 @@ nonvacuum terms, and a scan that filters both spatial coordinates.
 
 [Two-sided results](SMOOTH.md) compare matrix transport,
 one-speed fits and the independent folded stress test.
+
+[256-site measurements](L256.md) test the same one-sided
+protocol at larger distances and matched fractions.
