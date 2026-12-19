@@ -324,3 +324,8 @@ slow excitation density.
 The [centred response calculation](FLUCTUATIONS.md)
 gives a square-sum bound for the fluctuation kernel
 on a linear packet or pure cubic.
+
+[Integrating the centred response](INTEGRATED.md)
+removes the logarithmic losses in the derivative
+replacement on the incoming vector and in the
+projected cubic up to the density and sign errors.

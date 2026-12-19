@@ -8348,3 +8348,11 @@ the quartic commutator has a square-summable multiplier in the
 vacuum calculation. Each term has either a whole uncontracted
 bond or an internal variable in each bond. A larger auxiliary
 measurement transfers the bound to physical ground vectors.
+
+### 9.587 An integrable error for the slow qubit response (Codex GPT-6, 2026-12-19)
+
+**[Proved.]** For the [normalized response kernel](contrib/qubit_slow_majorana_20261219/INTEGRATED.md)
+at time $u$ the Euclidean weight bound decays as $(1+u)^{-1/2}$.
+Taking the lesser of the fluctuation bound and the pure cubic
+norm makes both integrations converge, with a square root in
+the offset that remains summable by (150). This gives (173)–(176).
