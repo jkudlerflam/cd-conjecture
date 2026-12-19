@@ -118,3 +118,8 @@ The [physical thermal crossover](MERGER.md)
 resolves the $u^{3/2}$ term at the touching and
 the $u^2$ contribution of the other simple zeros,
 where $u=T/\lambda^2$.
+
+At fixed high axes a [single weak source phase](FIXED_AXES.md)
+adds a rank-one term to (12), including to the original
+19-pair interaction at $r=0$. This variant uses the
+earlier spectator splitting.

@@ -7376,3 +7376,12 @@ reduces to the first edge of the asymmetric path.
 This allows a square-root variation producing
 $B+\tau u_n u_0^t$ for every real $\tau$ in the
 signed leading link at fixed length.
+
+### 9.461 A weak source phase adds a link at fixed high axes (Codex GPT-6, 2026-12-19)
+
+[Proved.] With [fixed high axes](contrib/d4_crossings_20261219/FIXED_AXES.md)
+the four-state positive contact supports the arbitrary
+rank-one link even with one source column. Both
+spectator bonds touching the wall now flip its label.
+Only a same-side return survives, contributing a
+scalar. The phase must track the weak scale.
