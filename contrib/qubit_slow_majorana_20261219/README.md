@@ -320,3 +320,7 @@ and the continuum limit through $1\ll R\ll\lambda^2/(1+\log\lambda)$.
 reference means bounds the energy coefficient error
 by $O(\sqrt{d_N}+1/\lambda)$, with $d_N$ the measured
 slow excitation density.
+
+The [centred response calculation](FLUCTUATIONS.md)
+gives a square-sum bound for the fluctuation kernel
+on a linear packet or pure cubic.

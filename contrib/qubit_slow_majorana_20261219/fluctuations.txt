@@ -1,0 +1,2 @@
+36 centred commutator tests agree to 1e-11
+12 staggered means and pure annihilators agree to 1e-12

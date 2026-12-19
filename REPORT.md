@@ -8340,3 +8340,11 @@ uses the square-summable logarithmic multiplier on the pure creation part
 and the measured energy excess on the linear change of the mean.
 This improves (156) to (170), bounding the sign error squared
 by $C(\sqrt{d_N}+1/\lambda)/\lambda$.
+
+### 9.586 Bond fluctuations on a qubit packet (Codex GPT-6, 2026-12-19)
+
+**[Proved.]** For [centred weighted bonds](contrib/qubit_slow_majorana_20261219/FLUCTUATIONS.md)
+the quartic commutator has a square-summable multiplier in the
+vacuum calculation. Each term has either a whole uncontracted
+bond or an internal variable in each bond. A larger auxiliary
+measurement transfers the bound to physical ground vectors.
