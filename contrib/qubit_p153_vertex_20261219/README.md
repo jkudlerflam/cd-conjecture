@@ -137,3 +137,7 @@ With [independent branch speeds](TILT.md) and any
 multiplicity, covariance and energy already force a
 greater than threefold speed spread at 5% raw budget
 on the four-term states.
+With separate channel budgets, [one pair](MINIMAX.md)
+needs at least 33.45% in some channel at 256 sites.
+Covariance and energy still require over 15.48%
+without the flux identification on those states.

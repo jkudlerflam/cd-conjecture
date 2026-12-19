@@ -9769,3 +9769,7 @@ The [support formulas](contrib/qubit_p153_vertex_20261219/HOLDOUT.md) recover a 
 ### 9.726 The qubit speed separation survives unequal right and left speeds (Codex GPT-6, 2026-12-19)
 
 For unequal velocities the geometry varies with the branch ratio. The [continuous dual check](contrib/qubit_p153_vertex_20261219/TILT.md) encloses the analytic strip kernels uniformly by Chebyshev interpolation and proves the separator sign via positive matrix tests on Bernstein coefficients. This gives factor-three and factor-two exclusions at 5% and 10% raw error without any flux assignment. The two extremes can be opposite branches of one pair. The earlier support test separately excludes a single pair on all three channels.
+
+### 9.727 Sharp worst-channel error for one reflected qubit pair (Codex GPT-6, 2026-12-19)
+
+A [quaternion representation of two-planes](contrib/qubit_p153_vertex_20261219/MINIMAX.md) reduces the global captured-weight test to a quartic on two spheres. A sum of squares and a direct projector give lower and upper bounds within six parts in ten million for all 42 channel sets, metrics and states. A good individual flux fit can coexist with a large joint obstruction.

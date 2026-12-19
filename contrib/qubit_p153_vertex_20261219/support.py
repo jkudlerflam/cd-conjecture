@@ -48,7 +48,7 @@ def dot(X, Y):
 
 
 def ball_gram(W):
-    # Integers are exact. The omitted global normalization cancels.
+    # A common rescaling of all inputs cancels.
     mats = [arb_mat(z) for z in W.tolist()]
     terms = [(z, z.transpose()) for z in mats]
     total = sum(dot(z, z) for z in mats)
@@ -65,7 +65,10 @@ def bounds(M, vectors, shift):
     # At most 1008 entries, each changed by < 5.1e-14.
     # Reserve 5e-12 in the *relative distance* for this and normalization.
     margin = arb("5e-12")
-    phi = ball_gram(W)
+    return gram_bounds(ball_gram(W), vectors, shift, margin)
+
+
+def gram_bounds(phi, vectors, shift, margin=arb(0)):
     I = arb_mat(np.eye(4, dtype=int).tolist())
     V = arb_mat(vectors)
     P = V*(V.transpose()*V).inv()*V.transpose()
