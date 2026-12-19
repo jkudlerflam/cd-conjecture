@@ -10309,3 +10309,14 @@ each of two separated magnitude intervals. A simultaneous
 strip fits miss the same derivative rows by about 7.5%.
 The direct fit still misses a second-difference check
 by nearly 4%, limiting the infrared interpretation.
+
+### 9.780 A common wave speed costs 28% even without probe closure (Codex GPT-6, 2026-12-19)
+
+The [array tradeoff](contrib/qubit_p153_vertex_20261219/WAVE_CONE.md)
+drops closure of the four observed probes. Interpolating squared
+speeds at the extreme values and reflecting a planar segment
+gives the exact minimum ratio of summed component norms to
+the combined norm for any speed interval ratio and separate
+relative errors. The common-speed obstruction is independent
+of cancellation. Its application is conditional on the
+wave equation and stationarity, including lattice errors.

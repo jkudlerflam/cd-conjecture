@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — A common wave speed costs 28% even without probe closure
+
+**[Proved conditional test.]** Under a wave equation for any
+number of right-probe components, the [second-derivative arrays](contrib/qubit_p153_vertex_20261219/WAVE_CONE.md)
+at 256 sites require 28.70% and 28.60% common-speed corrections
+in the even and odd states on the widest filter. A sharp formula
+also quantifies the cancellation needed for a narrow speed range.
+
 ## 2026-12-19 — Four separated signed speeds in the qubit transport data
 
 **[Computer-assisted bounds on finite arrays.]** For both parities
