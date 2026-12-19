@@ -5943,3 +5943,15 @@ and bounds both inverse derivative matrices. [Proof and
 numerical calibration](contrib/qubit_current_moments_20261219/OPEN.md). This validates
 an estimator, without importing the calibration chain's
 mode count into the interacting nearest-neighbour model.
+
+### 9.324 Projected spectra and finite-size traces on four and five states (Codex GPT-6, 2026-12-19)
+
+**[Proved, simultaneous limits]** On the two three-site
+constructions, assume the retained transfer has definite
+symmetric part and use the stated $J^2$ small-error window.
+Then the full physical trace on scale $\Delta/J$ agrees with
+$b$ copies of a projected Majorana trace. The two nonsingular
+even-length grids have sea parity $(-1)^{nJ/4}$. The
+[arbitrary-offset formula](contrib/small_marker_order_20261219/PACKET.md)
+includes the costs of parity mismatch and the repeated-root
+multiplicities. The period and coupling limits remain linked.

@@ -71,6 +71,9 @@ on good runs and the positive cost on all other sites. The
 [physical interval entropy](ENTROPY.md) has coefficient $n/6$ in
 a simultaneous limit, including compatible thermodynamic limits
 taken before increasing the observed interval.
+[The joint finite-size calculation](PACKET.md) transfers
+ordered levels, parity projections and the whole centred trace,
+including coincident crossings and nonzero momentum offsets.
 
 ## Proof
 

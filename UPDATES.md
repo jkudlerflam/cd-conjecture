@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Projected spectra and finite-size traces on four and five states
+
+[The finite-size comparison](contrib/small_marker_order_20261219/PACKET.md)
+transfers all bounded scaled levels and the full centred trace
+in a joint limit. It keeps the shared parity projection,
+coincident crossings and momentum offsets. On a minimizing
+sequence the Casimir offset is $-\pi\sum_i |v_i|/24$.
+
 ## 2026-12-19 — Recovering both speeds in an open four-Fermi-point benchmark
 
 [A right-coordinate derivative test](contrib/qubit_current_moments_20261219/OPEN.md)
