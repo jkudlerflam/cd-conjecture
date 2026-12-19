@@ -81,3 +81,7 @@ The [strip identities and necessary rank tests](FOLDED.md)
 allow different left and right speeds and independent
 overlaps on all four probes. The geometry and discrepancy
 metrics are fixed before reading the vertex tables.
+A [sharp common-subspace bound](SUPPORT.md) allows
+a general two-by-two matrix at every geometry. On
+the separate four-term qubit it requires at least
+27.7% correction on the full 256-site raw arrays.

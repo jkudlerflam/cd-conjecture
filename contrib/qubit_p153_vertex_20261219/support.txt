@@ -1,0 +1,21 @@
+even128
+all raw 0.37515853 0.37515855 gap exponent 2
+all unit 0.40185776 0.40185778 gap exponent 2
+inner raw 0.36915953 0.36915955 gap exponent 2
+inner unit 0.40148595 0.40148597 gap exponent 2
+central raw 0.37330977 0.37330979 gap exponent 2
+central unit 0.40113565 0.40113567 gap exponent 2
+even256
+all raw 0.27707705 0.27707707 gap exponent 2
+all unit 0.35854355 0.35854357 gap exponent 2
+inner raw 0.27360649 0.27360651 gap exponent 2
+inner unit 0.35806288 0.35806290 gap exponent 2
+central raw 0.27661629 0.27661631 gap exponent 2
+central unit 0.35773393 0.35773395 gap exponent 2
+odd256
+all raw 0.28013765 0.28013767 gap exponent 2
+all unit 0.35860685 0.35860687 gap exponent 2
+inner raw 0.27670351 0.27670353 gap exponent 2
+inner unit 0.35820767 0.35820769 gap exponent 2
+central raw 0.27999075 0.27999077 gap exponent 2
+central unit 0.35811783 0.35811785 gap exponent 2

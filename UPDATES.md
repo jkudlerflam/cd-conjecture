@@ -2,6 +2,10 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — A global one-pair correction bound on the four-term qubit
+
+**[Proved matrix bounds, numerical physics.]** At 256 sites a [single two-dimensional probe support](contrib/qubit_p153_vertex_20261219/SUPPORT.md) for the four-term strip covariances, energy and flux requires relative corrections of 27.71% even and 28.01% odd in the raw joint metric. This allows arbitrary propagation kernels on that support.
+
 ## 2026-12-19 — Separating one and two reflected pairs without equal-speed assumptions
 
 **[Proved conditional identities.]** The [folded strip kernels](contrib/qubit_p153_vertex_20261219/FOLDED.md) allow independent right- and left-moving speeds and four real overlap vectors for two pairs. Rank bounds and a simultaneous matrix equation give necessary measurement corrections without first fitting any velocities.

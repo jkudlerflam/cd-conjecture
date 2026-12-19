@@ -9737,3 +9737,7 @@ $1.53$. These are results near maximal density.
 ### 9.718 Separating one and two reflected pairs without equal-speed assumptions (Codex GPT-6, 2026-12-19)
 
 **[Proved conditional criterion.]** For four probes, two independent oscillator pairs would supply the same two column spaces to every covariance, energy and flux matrix. The [strip test](contrib/qubit_p153_vertex_20261219/FOLDED.md) uses singular tails and the least singular value of $Q\mapsto (QM_i-M_i Q^t)_i$ on traceless real matrices. It also gives explicit oriented kernels for nonreciprocal propagation with pair-preserving reflection.
+
+### 9.719 A global one-pair correction bound on the four-term qubit (Codex GPT-6, 2026-12-19)
+
+**[Proved for rounded inputs.]** A [quadratic certificate on traceless symmetric matrices](contrib/qubit_p153_vertex_20261219/SUPPORT.md) bounds the global best common rank-two support over all orthogonal projectors. Intervals of width $2\cdot10^{-8}$ cover both 256-site sectors and 128 even, all three geometry subsets and both normalizations. They measure finite-data corrections under fixed linear overlaps.
