@@ -323,3 +323,7 @@ The [exact leading first count](SHARP_COUNT.md) satisfies
 $|\sin 2k| n_*(k)\to0.56947883629\ldots$. A
 [three-gap estimate](CROWDING.md) controls simultaneous
 pair contacts uniformly in the count.
+For a bulk comparison the [odd hopping](LOCAL_CURRENT.md)
+can instead be represented by a local current with a
+coefficient given by nearby spacings. Its [squared
+mean](CURRENT_AVERAGE.md) has a sharp large-block limit.

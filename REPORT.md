@@ -9717,3 +9717,7 @@ $1.53$. These are results near maximal density.
 ### 9.713 Exact leading first binding count at small hopping tilt (Codex GPT-6, 2026-12-19)
 
 **[Proved.]** The [many-pair estimate](contrib/qubit_cluster_20261219/CROWDING.md) makes the crowded part of the current lower order. The two corner terms in each square of the circulation combine into a Hermitian angular matrix with norm $\cot(\pi/(2N))$. Uniform gradient control on isolated indices [matches the trial coefficient](contrib/qubit_cluster_20261219/SHARP_COUNT.md) as $N\to\infty$ and tilt vanishes. This yields the sharp asymptotic for the first count. The optimum binding per particle is a separate question.
+
+### 9.714 A local spacing formula for the tilted current (Codex GPT-6, 2026-12-19)
+
+**[Proved.]** By spreading each contact over local ranks, the [current formula](contrib/qubit_cluster_20261219/LOCAL_CURRENT.md) has errors uniform in total count for fixed averaging range. Its [inverse-span estimate and ordered uniform average](contrib/qubit_cluster_20261219/CURRENT_AVERAGE.md) give the limiting second moment $16 B_1^2$ in bulk density units.

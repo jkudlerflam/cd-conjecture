@@ -1,0 +1,6 @@
+20 weighted square identities verified
+m samples  mean(A/4BK)  rms(A/4BK)
+ 8 80 0.9107878 0.9430501
+16 80 0.9916175 1.0167934
+32 80 0.9965627 1.0057335
+64 80 0.9949999 1.0004953
