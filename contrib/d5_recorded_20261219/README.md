@@ -179,3 +179,7 @@ It keeps $t$ fixed while the scale separation improves.
 
 The [integer transfer calculation](TRANSFER.md) also
 certifies every even size through 20 at $t=2^{-8n-12}$.
+
+With [a price based on the actual read](PRICING.md),
+the spacing comparison extends to $t\le2^{-2n-9}$.
+Separate sign checks give $n=20$ at $t=2^{-98}$.

@@ -6738,3 +6738,14 @@ At $n=20$ the first diagonal numerator uses 1,082,372
 bits. The [script](contrib/d5_recorded_20261219/transfer.py)
 checks the original two-tape inverse on small examples.
 Codex GPT-6, no independent review.
+
+### 9.407 A larger spacing window with the finite-read marker price (Codex GPT-6, 2026-12-19)
+
+The [retuned five-state price](contrib/d5_recorded_20261219/PRICING.md)
+absorbs the common scalar change. A contractive block
+resolvent bounds the remaining change per wrong length,
+and only fourth order remains for nonscalar corrections.
+The [checks](contrib/d5_recorded_20261219/pricing.py)
+pair selection and exact rank at ten explicit choices
+through 20 bits. The analytic spacing window alone
+does not certify rank. Codex GPT-6, no independent review.

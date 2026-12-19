@@ -1,0 +1,11 @@
+grid 2 8 5 3 2 4.16262794e-05 1.99707325e-05
+n 2 e 8 price/S 0.1287826276490066 change/S -0.000132634
+n 4 e 17 price/S 0.1292495161929286 change/S -2.59396e-07
+n 6 e 26 price/S 0.1292499543421645 change/S -5.06634e-10
+n 8 e 35 price/S 0.1292499549579295 change/S -9.8952e-13
+n 10 e 45 price/S 0.1292499549589924 change/S -9.66328e-16
+n 12 e 54 price/S 0.1292499549589934 change/S -1.88736e-18
+n 14 e 68 bits 223790 definite
+n 16 e 78 bits 327944 definite
+n 18 e 88 bits 460414 definite
+n 20 e 98 bits 624324 definite
