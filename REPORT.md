@@ -10203,3 +10203,15 @@ positive roots are simple at each of the four explicit
 choices, and no two cosines sum to zero. The charge
 statements retain the full high and weak limit hypotheses
 on unrestricted compatible rings.
+
+### 9.771 All positive momenta are independent in the split four-state examples (Codex GPT-6, 2026-12-19)
+
+For the [four-state split walks](contrib/d4_speed_control_20261219/INDEPENDENT.md)
+the entire active transfer is defined over the ground-root
+field after dropping its common factor. Three modular tests
+give double transitivity and an inversion on exactly two
+reciprocal pairs. They exclude all multiplicative relations
+between representatives. At each walk this extends to all
+but countably many added coefficients with full simple real
+crossings. The specified rational values pass. These are
+leading free results under the same fixed-ring limits.

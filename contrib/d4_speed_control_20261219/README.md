@@ -25,7 +25,11 @@ finite members. The result gives neither unbounded
 charge nor a fixed-coupling microscopic CFT.
 
 [Explicit points](EXAMPLES.md) have speed ratios below
-1.00006 in all four cases. With controls moving with
+1.00006 in all four cases. [One extra data term](SPLIT.md)
+retains those speed bounds and gives
+[full rational independence](INDEPENDENT.md) of all $n$
+positive angles with $\pi$ at explicit parameters.
+With controls moving with
 ring size, the [entire centered spectrum](SPECTRUM.md)
 including both parities converges to a single-speed
 limit on physical rings.
