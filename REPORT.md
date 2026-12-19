@@ -10368,3 +10368,14 @@ fixes the prediction and a separate positive-form
 refit. Ideal four-term strip controls miss filtered
 flux by 1.09% at 128 sites and 0.83% at 256 sites.
 These are calibration examples only.
+
+### 9.785 Energy and flux consistency on the 128-site four-term qubit (Codex GPT-6, 2026-12-19)
+
+The [four-term middle test](contrib/qubit_p153_vertex_20261219/WICK_FOUR.md)
+checks a common current basis on the 128-site even state.
+The five-array transport matrix gives 11.74% flux error
+from energy alone and about 5.3% in each vertex after
+refitting four positive weights jointly. Separate fits
+give 1.91% and 1.72%, with condition number 1425. Typhon
+18113311 completed successfully and both earlier state
+hashes matched. The evidence is finite and model-dependent.

@@ -7,6 +7,7 @@ from numpy.linalg import norm
 from detuned import weight, read, write
 from folded import geometry
 from wick import analyze, fit
+from arms import predict
 from reference import archived, BRANCHES
 
 BASE = Path(__file__).resolve().parents[2]/"runs"/"typhon"
@@ -88,6 +89,13 @@ def report(keys):
             g, j = analyze(vals)
             if d:
                 continue
+            obs = np.stack([x.reshape(3,3,4,4).swapaxes(0,1) for x in vals[:2]])
+            print("PT relative floor", f"{norm(obs-obs[::-1,:,::-1])/(2*norm(obs)):.7g}")
+            fits = json.loads(Path("four_witnesses.json").read_text())
+            for train in keys:
+                sol = fits[train]["all raw 2 balanced"]
+                delta = predict(int(k[-3:]), sol)-obs
+                print("arms trained on", train, f"{norm(delta)/norm(obs):.7g}")
             for l in keys:
                 if k == l:
                     continue

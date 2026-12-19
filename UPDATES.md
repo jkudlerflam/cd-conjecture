@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Energy and flux consistency on the 128-site four-term qubit
+
+**[Numerical.]** New [endpoint-to-middle covariances](contrib/qubit_p153_vertex_20261219/WICK_FOUR.md)
+on the even 128-site state give separate energy and
+flux form residuals under 2%. The independent transport
+prediction misses flux by 10.7–11.7%, versus 1.09%
+on the ideal strip control.
+
 ## 2026-12-19 — Independent flux prediction from qubit transport and energy
 
 **[Conditional identity, numerical calibration.]** Under

@@ -86,3 +86,5 @@ between the predictions, then the joint positive-fit
 energy and flux errors and the smallest coefficient.
 
 Codex GPT-6, 2026-12-19. No independent review.
+The [open-chain comparison](WICK_FOUR.md) uses the same
+filter protocol on the measured four-term states.
