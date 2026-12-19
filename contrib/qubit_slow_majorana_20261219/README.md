@@ -207,3 +207,10 @@ detuning, including infinite limits. The [closed integrals](COEFFICIENTS.md)
 give $-0.249147033597\,g^2$ after the cusp for $XY+gZZ$
 and $-0.187158860022\,g^2$ after the log on $h=0$
 (numerical coefficients).
+
+The [saturated low-mode square](SCALE.md) extends
+staggered concentration to every bounded multiple
+of $1/p$ for invariant states within $o(p^2)$ in
+energy density at finite scaled detuning. It rules
+out any persistent structure weight at nonzero
+finite scaled displacements from $\pi$.

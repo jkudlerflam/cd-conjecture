@@ -8038,3 +8038,7 @@ The [new release bond](contrib/d4_relay_20261219/RELEASE.md) admits $C0C$ as a h
 ### 9.519 Nine-pair four-state bond selects every tape length (Codex GPT-6, 2026-12-19)
 
 On the [nine-pair bond](contrib/d4_relay_20261219/SELECTION.md) the first return selects a one-sided trigger. A further reduction emits one head into each eligible gap with the dimer intact. The two-spin inverse gates turn the read into a Clifford list with scalar endpoint compression. Its positive trace increments strictly decrease, allowing arbitrary length selection and an explicit polynomial margin. Intercell transfer remains open.
+
+### 9.520 Physical qubit staggered order through the inverse coupling length (Codex GPT-6, 2026-12-19)
+
+In [the qubit scaling argument](contrib/qubit_slow_majorana_20261219/SCALE.md) the matched second energy coefficient forces an approximate annihilation condition on each compact window of low momenta. Anticommutation makes the commutator of the slow hopping and the comparison dispersion small in normalized mean square. This removes finite scaled displacements, so every $O(1/|g|)$ growing block sees the same two staggered values, with equal weights for invariant near-minimizers.

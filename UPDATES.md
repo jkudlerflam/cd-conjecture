@@ -2,6 +2,10 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Physical qubit staggered order through the inverse coupling length
+
+[Proved.] For $XY+((2/\pi)g+h)YX+gZZ$ at finite scaled detuning, [block concentration](contrib/qubit_slow_majorana_20261219/SCALE.md) extends to every bounded multiple of $1/|g|$ at $o(g^2)$ energy tolerance. Saturation of the low-mode energy bound excludes spectral weight on every nonzero finite scaled annulus about $\pi$. Fixed-coupling order is open.
+
 ## 2026-12-19 — Nine-pair four-state bond selects every tape length
 
 [Proved, all sectors at fixed length.] The [emitting relay](contrib/d4_relay_20261219/SELECTION.md) selects $n$ traversed bits and one unused bit per period $n+7$ for every $n$. The read can be nonzero. A trace derivative proves strict concavity throughout the gapped walk regime and gives a polynomial spacing margin. The coefficient stays scalar on the bits.
