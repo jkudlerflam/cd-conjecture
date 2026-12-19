@@ -1,0 +1,6 @@
+4 1 delta 0.001 gap 0.002828427 site term 5361.636 full 5361.636 raw term 52236.59
+4 1 delta 1e-05 gap 2.828427e-05 site term 5.361652e+07 full 5.361652e+07 raw term 5.223665e+08
+6 2 delta 0.001 gap 0.003464101 site term 249.2926 full 249.2951 raw term 34103.43
+6 2 delta 1e-05 gap 3.464102e-05 site term 2492943 full 2492943 raw term 3.410346e+08
+8 3 delta 0.001 gap 0.003695518 site term 31.06676 full 31.07185 raw term 27374.79
+8 3 delta 1e-05 gap 3.695518e-05 site term 310671.6 full 310671.6 raw term 2.737482e+08

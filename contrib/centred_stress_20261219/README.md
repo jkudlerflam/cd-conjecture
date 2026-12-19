@@ -23,6 +23,12 @@ definition and the gauge invariance apply to interacting
 qubit chains too. The bound and the identification of
 the coefficient in (1) are open in that generality.
 
+**[Proved obstruction.]** Without the filled-sea
+condition a [twisted qubit ring](TWIST.md) has
+unbounded finite-size response even after optimizing
+the raw bond over all one-site gradients. This includes
+a sequence of varying bonds with $1\ll Lq\ll L$.
+
 ## Exact microscopic definition
 
 Let $h$ be the bond and $\tau$ the normalized one-site

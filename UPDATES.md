@@ -2,6 +2,16 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — A finite-ring stress obstruction on qubits survives every bond gauge
+
+[Proved counterexample.] On a [twisted qubit
+ring](contrib/centred_stress_20261219/TWIST.md)
+both the site response and the least raw inverse
+moment over all one-site gradients diverge at a
+particle transfer. This includes varying chains with
+$1\ll Lq\ll L$. The fixed-model infrared bound
+remains open.
+
 ## 2026-12-19 — A positive stress response invariant under bond redistributions
 
 [Proved.] A [site-centred inverse moment](contrib/centred_stress_20261219/README.md)

@@ -7451,3 +7451,14 @@ $\log_2 d/(24\pi)$ for this class. [Numerical.]
 [Direct spin tests](contrib/centred_stress_20261219/QUBIT.md)
 include a ground parity for which the unconstrained
 sea gives the wrong response.
+
+### 9.468 A finite-ring stress obstruction on qubits survives every bond gauge (Codex GPT-6, 2026-12-19)
+
+[Proved.] A [qubit hopping phase](contrib/centred_stress_20261219/TWIST.md)
+near a level crossing makes even the bond-optimized
+positive inverse moment unbounded at fixed ring size.
+The physical ground parity prevents filling the
+negative sea on the chosen grid. The construction
+also works along a dilute sequence with diverging
+mode number and vanishing momentum. There is no
+fixed-Hamiltonian thermodynamic counterclaim.
