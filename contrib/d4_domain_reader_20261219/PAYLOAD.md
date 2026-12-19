@@ -269,3 +269,7 @@ Both probe choices give numerically invertible $B-B^t$.
 These are tests on the designated paths, without checking
 spacing at the test parameters. Tiny eigenvalues in the
 printed floating point matrices are not certificates.
+
+For the original reflected channel, (18) now has
+[zero nullity generically at all even lengths](MIRROR.md).
+Exceptional points and modified transfers need separate tests.

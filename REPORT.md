@@ -10058,3 +10058,14 @@ secants to exponential accuracy. [Equation (44)](contrib/qubit_cluster_20261219/
 is uniform over the bounded shifted controls, including
 the larger pairing allowance. The pressure uses both the
 physical vacuum and moving quartet subtractions.
+
+### 9.759 The reflected four-state transfer is generically gapped at all even lengths (Codex GPT-6, 2026-12-19)
+
+[Proved.] In the reflected four-letter domain reader, a large
+species separation after taking the weak-read coefficient gives
+a positive half-size Gram matrix at every even length. The
+[gap asymptotic and analyticity argument](contrib/d4_domain_reader_20261219/MIRROR.md)
+show that the zero-momentum kernel used in (18) is generically
+empty simultaneously for all even $n$. This includes fixed
+positive exponential mixtures. Exceptional fine tuning,
+asymmetric hopping and signed channels remain separate.

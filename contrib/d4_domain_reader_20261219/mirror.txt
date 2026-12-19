@@ -1,0 +1,23 @@
+literal derivative 2 7.0 7.91e-12
+literal derivative 4 7.0 3.23e-11
+literal derivative 6 7.0 2.05e-11
+n 2 rescaled Gram and Bloch errors
+d  32 cross 0.2051 Bloch 0.2945
+d 128 cross 0.05743 Bloch 0.08295
+d 512 cross 0.0148 Bloch 0.0214
+n 4 rescaled Gram and Bloch errors
+d  32 cross 0.2482 Bloch 0.3523
+d 128 cross 0.07108 Bloch 0.1012
+d 512 cross 0.01842 Bloch 0.02624
+n 6 rescaled Gram and Bloch errors
+d  32 cross 0.302 Bloch 0.4275
+d 128 cross 0.089 Bloch 0.1261
+d 512 cross 0.02325 Bloch 0.03297
+n 10 rescaled Gram and Bloch errors
+d  32 cross 0.4053 Bloch 0.5732
+d 128 cross 0.1267 Bloch 0.1792
+d 512 cross 0.03366 Bloch 0.04762
+n 16 rescaled Gram and Bloch errors
+d  32 cross 0.534 Bloch 0.7552
+d 128 cross 0.1816 Bloch 0.2568
+d 512 cross 0.04947 Bloch 0.06997
