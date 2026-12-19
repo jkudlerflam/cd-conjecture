@@ -2,6 +2,15 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — The packed crossover survives on the physical qubit chain
+
+[Proved.] The [unrestricted nearest-neighbour
+spin pressure](contrib/qubit_cluster_20261219/HOLE_SPIN.md)
+has the packed-edge Fermi integral for $\epsilon^2\ll z\ll1$
+in effective units, with density deficit asymptotic to
+$\sqrt z/(4\pi\sqrt u)$. The positive-temperature version
+retains the microscopic number-changing terms.
+
 ## 2026-12-19 — Sharp packed-edge thermodynamics for the effective qubit gas
 
 [Proved.] A [finite-box limit](contrib/qubit_cluster_20261219/HOLE_EDGE.md)

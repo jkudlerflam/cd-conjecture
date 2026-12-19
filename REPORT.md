@@ -9524,3 +9524,16 @@ gives $2P(z,\tau)=\Pi(z+P,\tau)$ and hence the exact factor
 of one half for the original pressure. This identifies the
 quadratic edge of the symmetric effective gas at all
 $u\ge139/200$. The finite-density charge is separate.
+
+### 9.689 The packed crossover survives on the physical qubit chain (Codex GPT-6, 2026-12-19)
+
+[Proved.] For [physical qubits with symmetric
+hopping](contrib/qubit_cluster_20261219/HOLE_SPIN.md), the
+alternating pair source at real-gauge distance three requires
+one excess empty bond already on its denser end. The other
+end is controlled by two nearby holes and the positive window
+decomposition. This transfers the sharp edge pressure, density
+and entropy for $u\ge139/200$ in a simultaneous weak-coupling
+and dilute-hole limit. The microscopic subtraction includes
+the virtual fourth-order packed energy. This does not identify
+the charge at the candidate filling.

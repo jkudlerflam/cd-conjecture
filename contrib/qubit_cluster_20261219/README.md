@@ -215,3 +215,8 @@ The [saturation crossover](HOLE_EDGE.md) has an exact
 free-fermion pressure integral. In particular
 $1/2-\rho\sim\sqrt{z}/(4\pi\sqrt u)$ for $z$ equal
 to half the chemical distance below that line.
+On the [physical qubit bond](HOLE_SPIN.md) the same
+packed-edge scaling function applies after the thermodynamic
+limit for energy and temperature scales large compared to
+$\epsilon^2$ in effective units. Pairing changes particle
+number, so the exact plateau statement stays with the gas.
