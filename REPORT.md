@@ -6211,3 +6211,17 @@ complex free band to physical interval entropy, pressure and
 additive filling in joint limits allowing thermodynamic size
 first. Neither a common velocity nor a fixed-coupling CFT
 follows from the result.
+
+### 9.346 More low momenta than the translated copies in the seven-state trimer (Codex GPT-6, 2026-12-19)
+
+**[Proved.]** The [seven-state additive twist](contrib/d7_trimer_order_20261219/TWIST.md)
+uses the average prefix parity to cancel the odd-carrier sign
+at a shifted seam. Odd additive charge has a unit-scale gap.
+For $\rho_L=Q/(2J)$ the twist gives momentum shift
+$-2\pi l\rho_L/(n+3)$ with excess $O(t^{30}l^2/L)$.
+A quadratic irrational free filling gives distinct classes up
+to $c(t+1/J)^{-1/2}$, and almost every small field allows
+exponents arbitrarily close to this. The charge twist, unlike
+the material twist, resolves low momenta beyond the crystal
+translates. The argument is compatible with a single gapless
+liquid.

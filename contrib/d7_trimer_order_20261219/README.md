@@ -223,3 +223,6 @@ in translated momentum sectors.
 The [band comparison](BAND.md) gives physical thermal response,
 additive filling and an interval entropy coefficient $n/3$ in
 joint limits with $t\to0$.
+
+The [parity-dressed twist](TWIST.md) gives low momenta outside
+the translated copies in the physical chain at fixed coupling.

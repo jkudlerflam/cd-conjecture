@@ -2,6 +2,15 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — More low momenta than the translated copies in the seven-state trimer
+
+**[Proved.]** A [half-charge twist](contrib/d7_trimer_order_20261219/TWIST.md)
+with a carrier parity factor gives a variational energy
+$O(t^{30}l^2/L)$ for winding $l$. For suitable equal field
+and exchange one obtains arbitrarily many $O(1/L)$ momentum
+classes even modulo $2\pi/(n+3)$ by choosing a small coupling
+before growing the ring. This does not count independent modes.
+
 ## 2026-12-19 — Thermal response and growing physical intervals in the seven-state trimer
 
 **[Proved in joint limits.]** At $2n$ simple leading crossings
