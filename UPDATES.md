@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — The tilted trimer window persists at arbitrarily weak hopping
+
+[An exact expansion](contrib/qubit_cluster_20261219/SPLIT.md) locates the
+unique dimer crossing at fixed small real hopping. The correction
+to the linear splitting estimate starts at degree twelve.
+The certified window with trimer binding and global pair
+unbinding has width at least of order eight.
+
 ## 2026-12-19 — Tilted hopping separates the dimer and trimer thresholds
 
 An [exact all-momentum test and trimer witnesses](contrib/qubit_cluster_20261219/TILT.md)

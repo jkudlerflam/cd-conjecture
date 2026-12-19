@@ -204,3 +204,6 @@ windows for the unrestricted spin chain. At $u_c$ the density
 is of order $\sqrt{z\log(1/z)}$ for $\epsilon^2\ll z\ll1$.
 Off the symmetric line a [tilted hopping criterion](TILT.md)
 gives open regions with $E_2=2E_1$ but $E_3<3E_1$.
+The [weak tilt expansion](SPLIT.md) proves this separation
+for arbitrarily small real hopping, with a certified interval
+of imaginary hopping of order at least the eighth power.

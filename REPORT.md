@@ -9373,3 +9373,14 @@ Certified trimer waves remain strictly below three free atoms
 at and beyond both crossings. This separates the global
 thresholds in C182 without assuming linear valley shifts or a
 finite relative-coordinate cutoff. Larger competitors remain open.
+
+### 9.677 The tilted trimer window persists at arbitrarily weak hopping (Codex GPT-6, 2026-12-19)
+
+For real hopping $a\sim4v$ and varying imaginary hopping,
+[the global pair criterion and a conjugate trial](contrib/qubit_cluster_20261219/SPLIT.md)
+place the dimer crossing at $b_*+3v^{12}+O(v^{14})$ with $b_*$
+given by the symmetric binding divided by the linear valley
+splitting rate. A trimer remains below every breakup up to
+$b_*+\alpha v^8$ for any fixed $0<\alpha<81/8$ and sufficiently
+small $v$. This establishes preemption asymptotically without
+a finite basis assumption for the true eigenstates.

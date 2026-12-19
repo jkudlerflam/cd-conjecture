@@ -23,7 +23,7 @@ def waves(w):
     return rows, T, U
 
 
-def numerator(w):
+def numerator(w,velocity=False):
     rows,T,U = waves(w)
     bars,B,_ = waves(-w)
     x = -4*w*w
@@ -35,6 +35,9 @@ def numerator(w):
             shifts = [T*z,-Z*q,W,-B*Z,W*z,-q]
             val = -energy+sum(f*(U-f) for f in shifts)
             val -= (1-r)*(2+2*r/3)+(1-s)*(2+2*s/3)
+            if velocity:
+                # Tilt derivative on the conjugate wave, plus the atomic speed.
+                val = 2*(1+U*U/16).sqrt()+sum(shifts[3:])-sum(shifts[:3])
             divisor = (1-r)*(1-s)
             num = num*divisor+den*h*H*val
             norm = norm*divisor+den*h*H
