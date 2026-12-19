@@ -7286,3 +7286,15 @@ At the touching the two coefficients are approximately
 $1.9760\,10^6$ and $4.2512\,10^{13}$. At $U\ge\lambda^{-3}$
 the leading law holds for $\lambda^{2/3}\ll u\ll1$, and
 both terms resolve for $\sqrt\lambda\ll u\ll1$.
+
+### 9.453 Uniform entropy comparison for shrinking occupied intervals (Codex GPT-6, 2026-12-19)
+
+A [momentum-space singular-value argument](contrib/d4_crossings_20261219/ARCS.md)
+separates isolated steps and pairs of opposite steps in
+smooth spectral channels. On a short interval the far
+tail of the Cauchy kernel has a uniformly summable
+rank-one expansion. Rescaling the remaining block to
+a half circle and rounding the effective length costs
+bounded trace norm. This gives a uniform logarithmic
+entropy law and square-root trace bound even through
+annihilation of the two steps.
