@@ -8452,3 +8452,16 @@ windowed stress, currents, powers and level tables. The
 new option marks transported rows in the log. Independent
 solves remain the default. Both types of ground labels
 pass comparison with stored data.
+
+### 9.597 Full-rank transfer from successive releases (Codex GPT-6, 2026-12-19)
+
+**[Proved, effective cell chain.]** The [fourth-order
+return](contrib/sequential_release_20261219/README.md)
+separates into a weighted integral and at most two outer
+products of integrated profiles. Equal real release paths
+with additive costs lose the integral. A joint discount
+restores a definite symmetric part for small fixed read
+strength. A [phase or surcharge](contrib/sequential_release_20261219/PHASE.md)
+also gives full rank in a further limit. The cell dimension
+is $2^{n+1}(4n+5)$ and the single-head exclusion on each
+tape is an explicit hypothesis.

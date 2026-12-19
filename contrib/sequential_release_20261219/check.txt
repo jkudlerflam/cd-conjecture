@@ -1,0 +1,8 @@
+2 shift -1 phase 1 max error 8.04e-19
+2 shift 0 phase 1 max error 7.17e-19
+2 shift 0.5 phase 1 max error 5.14e-19
+2 shift 0 phase 1j max error 4.53e-19
+3 shift -1 phase 1 max error 2.48e-19
+3 shift 0 phase 1 max error 3.01e-19
+3 shift 0.5 phase 1 max error 2.41e-19
+3 shift 0 phase 1j max error 2.71e-19
