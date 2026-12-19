@@ -166,3 +166,7 @@ by a numerical kernel test. In exploratory mixtures with
 only one extra pair and at least three probes, positive
 eigenvalues of $K$ below this tolerance occurred. Such a
 numerical rank decision cannot certify infeasibility.
+
+The [relative correction analysis](STRIP_RING.md)
+bounds the minimum changes needed in all three matrices
+and compares the periodic and open qubit data.

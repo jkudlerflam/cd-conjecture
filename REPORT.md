@@ -7688,3 +7688,15 @@ uses at most twice the probe rank and gives the exact
 minimum at rank two. This addresses direct moments
 only, conditional on operator matching for a lattice
 application.
+
+### 9.488 How far apart are the qubit ring and strip moments? (Codex GPT-6, 2026-12-19)
+
+[Proved.] For direct pair, energy and inverse moments
+the matrix geometric mean gives $A\preceq U\#_{1/3} C$
+and a lower bound on independent relative corrections
+to all three. [Numerical.] The [periodic versus open
+comparison](contrib/qubit_energy_vertex_20261219/STRIP_RING.md) gives
+29.92%–30.00% for the positive probes at ring length 22,
+mode one, even strip 256. This is a finite-data discrepancy
+under extra matching assumptions. It does not exclude
+a common limit.

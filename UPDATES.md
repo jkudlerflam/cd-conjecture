@@ -2,6 +2,15 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — How far apart are the qubit ring and strip moments?
+
+[Proved bounds, numerical application.] [Relative
+correction intervals](contrib/qubit_energy_vertex_20261219/STRIP_RING.md)
+use every probe direction and allow any number of currents.
+At 1.783 the even 256-site and mode-one 22-site data
+need about 30% and 14% in the two sign blocks to match.
+The more discrepant block switches at strip length 128.
+
 ## 2026-12-19 — Exact current count from three matrix moments
 
 [Proved.] The [positive-speed completion criterion](contrib/qubit_energy_vertex_20261219/COMPLETION.md)
