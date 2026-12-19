@@ -6317,3 +6317,7 @@ supports and strong tuning. No interacting infrared claim.
 ### 9.355 A second-order six-letter recorded band (Codex GPT-6, 2026-12-19)
 
 [Proved, fixed-ring reduction] The [matched six-letter bond](contrib/d6_recorded_20261219/matched.py) uses two equal emission amplitudes, one edge correction and a diagonal guard correction. [Counting all high paths](contrib/d6_recorded_20261219/HIERARCHY.md) gives the same two-tape operator as §9.354 in units $t^2/4$. A variant retains 14 reversible transitions with scale $t^4/16$. The matched coefficient ratio in the stated basis is asymptotic to $12t^{-4}/g^4$. Price precision and interacting stability remain separate issues.
+
+### 9.356 A three-point speed test on the four-term qubit chain (Codex GPT-6, 2026-12-19)
+
+[Proved, conditional] In the [Gaussian strip test](contrib/qubit_energy_vertex_20261219/README.md), the direct and image coefficients of the centred two-point function and energy vertex determine two absolute speeds when the two overlaps are independent. A fixed zero mode makes no contribution to the third cumulant. The reflection matrix and common-speed hypothesis give additional tests. The hypothesis and the microscopic infrared theory are open.

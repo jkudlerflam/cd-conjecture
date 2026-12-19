@@ -2,6 +2,10 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — A three-point speed test on the four-term qubit chain
+
+[Conditional derivation] A [physical energy between two distant probes](contrib/qubit_energy_vertex_20261219/README.md) measures a matrix linear in the absolute speeds under explicit folded-current assumptions. The contractions pass an independent dense check in both parities. The analysis grid precedes the 128-site pilot results.
+
 ## 2026-12-19 — A second-order six-letter recorded band
 
 [Proved] [Two shorter schedules](contrib/d6_recorded_20261219/HIERARCHY.md) retain all the even bands. A $PB\leftrightarrow B1$ term cancels two unwanted marker changes in the second-order model. Penalties now scale as $t^{-2}$ and the data scale is $t^2/4$.
