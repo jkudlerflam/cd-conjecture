@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — The dilute pressure and density laws transfer to the unrestricted qubit chain
+
+[Microscopic transfer](contrib/qubit_cluster_20261219/MICRO.md) proves a density
+of order $\sqrt{z\log(1/z)}$ at $u_c$ for
+$(\Delta/V)^2\ll z\ll1$ and transfers the bound-side density at
+the atomic reference. The subtracted physical pressure has
+vanishing relative error in these windows.
+
 ## 2026-12-19 — A uniform low-density estimate for number change in the qubit chain
 
 An [explicit pair rotation](contrib/qubit_cluster_20261219/SOURCE.md) removes

@@ -9350,3 +9350,15 @@ require a spectator, so their output has a local triple.
 After vacuum subtraction the scaled comparison error is bounded
 in form by $\eta\mathcal M+C\eta^{-1}(\epsilon^2 N+\epsilon^4 L)$
 up to boundary terms. The argument uses no many-body level spacing.
+
+### 9.675 The dilute pressure and density laws transfer to the unrestricted qubit chain (Codex GPT-6, 2026-12-19)
+
+In the [physical nearest-neighbour spin model](contrib/qubit_cluster_20261219/MICRO.md)
+control of the residual source bounds the subtracted pressure
+error relative to the effective gas by $C|\epsilon|/\sqrt Z$,
+where $Z$ is the appropriate chemical scale on each side of
+unbinding. Chemical-potential secants yield the matching physical
+density orders in unrestricted ground states. This resolves a
+thermodynamic transfer near the single-valley threshold and
+leaves fixed-coupling criticality and the two-valley mode count
+open.

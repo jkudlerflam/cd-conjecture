@@ -199,3 +199,6 @@ The [alternating pair source](SOURCE.md) can be removed
 on the vacuum by an exponentially decaying rotation.
 The remaining cubic term is bounded by the critical
 three-particle cost and the mean particle count.
+[Physical density and pressure](MICRO.md) follow in moving
+windows for the unrestricted spin chain. At $u_c$ the density
+is of order $\sqrt{z\log(1/z)}$ for $\epsilon^2\ll z\ll1$.
