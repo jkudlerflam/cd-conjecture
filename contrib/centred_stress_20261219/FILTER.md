@@ -237,3 +237,43 @@ arbitrary allowed ground vectors. The argument
 at $q<0$ reverses the crossing orientation.
 
 Codex GPT-6, 2026-12-19. No independent review.
+
+## Qubit checks and scale costs
+
+Run `python3 filter_check.py` here with NumPy
+in under a second. On $L=5,6,7,8$ the [direct spin
+test](filter_check.py) checks (7) even for the
+largest response on the full ground eigenspace.
+It includes XX, the odd-ring obstruction, critical
+Ising and $Y X$ alone. The last has a flat Majorana
+band, with spin ground ranks up to 16 in the test.
+The script compares XX against its particle-hole
+sum and checks the forced Ising transition separately.
+On odd XX rings the two ground fillings give opposite
+quarter-step shifts in the midpoint formula. Indeed
+their particle counts are $(L\pm1)/2$ by maximizing
+$\sin(N\pi/L)$ at zero twist in the
+[consecutive filling calculation](TWIST.md#bond-and-unrestricted-ground).
+The sums agree by reflection.
+
+To illustrate the slow onset also evaluate explicit
+formulas at $L=10^{10k}+1$, $m=10^{7k}$ for
+$k=1,2,3,4$. For Ising use just the term in (5)
+with its exact dispersion. For XX use length $L-1$
+and the [finite bounds](QUBIT.md#the-xx-ring-at-every-even-size)
+on $12L\mathcal F_L/m$ with that length substituted.
+Multiply the bounds by the minimum and maximum
+squared attenuation respectively. Since
+$\omega=4\sin(q/2)\cos t_a$, use $\cos t_a$ between
+$\cos(q/2)$ and one. These are evaluations of short
+analytic expressions with rounded floating-point
+output. No large Hilbert spaces are constructed.
+
+At $k=1$ the normalized Ising single term falls
+from about 770 to below $2\,10^{-6}$ with either
+cutoff, yet the two normalized XX predictions are
+only about 0.773 and 0.732 against the limiting one.
+Even at $k=2$ they are about 0.998 and 0.996.
+The constants in (6) are for the asymptotic proof.
+The resulting finite-size bias matters for a chain
+with a slow sector. [Output](filter_check.txt).

@@ -7482,3 +7482,11 @@ cover zero modes, degenerate ground vectors and
 twist constraints. At regular crossings the linear
 count gives the chiral Virasoro charge. The general
 interacting case of open problem 2 remains open.
+
+### 9.471 Finite checks of the stress filters include a flat qubit band (Codex GPT-6, 2026-12-19)
+
+[Numerical.] [Direct spin checks](contrib/centred_stress_20261219/FILTER.md#qubit-checks-and-scale-costs)
+cover both length parities and full ground
+eigenspaces up to rank 16. The analytic examples
+show substantial filter bias even when the defect
+has already been suppressed.
