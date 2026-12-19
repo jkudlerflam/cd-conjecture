@@ -141,3 +141,7 @@ With separate channel budgets, [one pair](MINIMAX.md)
 needs at least 33.45% in some channel at 256 sites.
 Covariance and energy still require over 15.48%
 without the flux identification on those states.
+At [128 sites and phase 1.53](PHASE128.md), the
+filtered flux fails the reflection test by 37.97%
+in relative distance. The better two-channel
+covariance and energy fit cannot predict that flux.

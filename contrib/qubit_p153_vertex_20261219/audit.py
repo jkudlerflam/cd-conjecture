@@ -73,8 +73,15 @@ def report(L, folder="."):
     assert max(error, delta, meta["entropy_err"], meta["internal_err"]) < 1.e-9
     reflection(vals)
     _, rows = archived(L, folder)
+    squared = 0.
     for name, row in zip(("C", "H", "F"), rows):
-        print("scaled", name, "norm", f"{norm(row):.7g}", "max", f"{np.max(abs(row)):.7g}")
+        z = row.reshape(-1, 3, 3, 4, 4)
+        pt = z[::-1].transpose(0, 2, 1, 4, 3)
+        distance = norm(z-pt)/(2*norm(z))
+        squared += distance**2
+        print("scaled", name, "norm", f"{norm(row):.7g}", "max", f"{np.max(abs(row)):.7g}",
+              "PT floor", f"{distance:.8g}")
+    print("joint PT floor", f"{np.sqrt(squared/3):.8g}")
 
 
 def synthetic():

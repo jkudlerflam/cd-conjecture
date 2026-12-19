@@ -1,0 +1,17 @@
+128 directional derivatives pass, largest interpolation check 1.32e-14
+witness count 16 largest score difference 1.11e-16
+holdout inner raw balanced 0.515912
+holdout inner raw free 0.6406569
+holdout inner unit balanced 0.5782262
+holdout inner unit free 0.787153
+holdout central raw balanced 0.5235526
+holdout central raw free 0.4592264
+holdout central unit balanced 0.5298734
+holdout central unit free 0.4411568
+raw predict flux training 0.0506576 speeds 0.01061016 0.02681412 prediction 0.9432353 0.9649506 1.044749 1.065352
+one matrix calibration 0.9421248
+raw predict energy training 0.4409809 speeds 0.0333975 0.1012699 prediction 2.326244
+unit predict flux training 0.0564131 speeds 0.01013681 0.02641084 prediction 0.9545285 0.97637 1.029889 1.051433
+one matrix calibration 0.9532862
+unit predict energy training 0.4642285 speeds 4.957504e-05 1.091963 prediction 7.545458
+raw predict C training 0.4421022 speeds 0.06552645 0.8470902 prediction 0.9115382

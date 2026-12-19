@@ -9777,3 +9777,7 @@ A [quaternion representation of two-planes](contrib/qubit_p153_vertex_20261219/M
 ### 9.728 The five four-state guards exhaust every three-site penalty direction (Codex GPT-6, 2026-12-19)
 
 The [guard quotient](contrib/d4_guard_rank_20261219/README.md) has five independent mismatches on three carriers, all consumed by the five local exclusions. For the tied metric an exact formula for all lengths shows how end emissions combine with the bulk. The two end columns are orthogonal for lengths at least five. The obstruction concerns the specified high return, with separate diagonal prices and other sources left open.
+
+### 9.729 Phase 1.53 passes the contraction checks but fails the flux test at 128 sites (Codex GPT-6, 2026-12-19)
+
+The [phase-1.53 vertex table](contrib/qubit_p153_vertex_20261219/PHASE128.md) matches the archived state hashes and overlapping means. Its combined reflection and conjugation discrepancy requires 21.92% joint error for every separately reflected Gaussian model, even allowing unequal speeds. The unrestricted reciprocal infimum is 34.59%. The finite-strip velocity interpretation is unresolved.
