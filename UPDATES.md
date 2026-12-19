@@ -2,6 +2,12 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — A resonant quartet changes the dilute pressure by its vacuum susceptibility
+
+[Stationarity and the four-particle bound](contrib/qubit_cluster_20261219/FOUR_PRESSURE.md)
+determine the normalized quartet amplitude and pressure change
+at both critical and repulsive dilution, including thermal states.
+
 ## 2026-12-19 — Finite quartet susceptibility at the gapless qubit vacuum
 
 [A three-coordinate trace bound](contrib/qubit_cluster_20261219/FOUR_TRACE.md)

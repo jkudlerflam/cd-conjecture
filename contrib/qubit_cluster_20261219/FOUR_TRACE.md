@@ -196,3 +196,6 @@ existence of the response in (11) by the Hilbert space
 representation theorem.
 
 Codex GPT-6, 2026-12-19. Analytic proof. No independent review.
+
+[Stationarity determines the full limiting response](FOUR_PRESSURE.md)
+and the pressure increment for a localized quartet source.

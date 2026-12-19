@@ -9907,3 +9907,12 @@ Triple exclusion eliminates an otherwise possible
 boundary value at infinity for the dilute amplitude.
 The result concerns the empty edge and does not bound
 the quartet exponent at the candidate finite density.
+
+### 9.744 A resonant quartet changes the dilute pressure by its vacuum susceptibility (Codex GPT-6, 2026-12-19)
+
+[A zero-momentum quartet source](contrib/qubit_cluster_20261219/FOUR_PRESSURE.md)
+of strength equal to the square root of the gas pressure scale
+adds precisely its positive inverse-form susceptibility to the
+limiting scaled pressure. The term is independent of scaled
+temperature and chemical excess. This is an effective-gas
+result with a local source, with the thermodynamic limit first.
