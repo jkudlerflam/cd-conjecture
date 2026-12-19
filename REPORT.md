@@ -7741,3 +7741,13 @@ the negative probes have directional ratio 0.9936
 but need at least 3.55% relative correction by
 [the matrix test](contrib/qubit_energy_vertex_20261219/STRIP_RING.md#odd-strip-data).
 The exact model still fails on these finite arrays.
+
+### 9.493 An exact equal-speed criterion and a sharp degree bound (Codex GPT-6, 2026-12-19)
+
+[Proved.] With $Q$ the determinant and $D$ the
+adjugate trace divided by sine, equal speeds require
+$Q\mid D^2-\lambda x(Q')^2$ for some $\lambda>0$,
+and conversely under the stated crossing hypotheses.
+[Signed root moments](contrib/d4_crossings_20261219/COMMON_DEGREE.md)
+give the degree obstruction and show it is optimal.
+No new microscopic realization is claimed here.

@@ -102,3 +102,7 @@ the first endpoint indicate the scale. Equality follows
 from the sign change, independently of rounding.
 
 Codex GPT-6, 2026-12-19. No independent review.
+
+The [general velocity test](COMMON_DEGREE.md)
+characterizes equality by a polynomial remainder
+and gives a sharp lower bound on the trace degree.
