@@ -2,6 +2,10 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Sharp separate speed constraints on the four-term qubit strips
+
+**[Proved conditional bounds.]** At a 5% raw joint correction budget [both 256-site states](contrib/qubit_p153_vertex_20261219/THRESHOLD.md) require a visible reciprocal pair below .088 and another above .268. This allows any number of pairs. At 10% both still force more than a factor of two.
+
 ## 2026-12-19 — Two speed endpoints suffice for the whole reciprocal strip inverse problem
 
 **[Proved conditional equivalence.]** Every joint covariance, energy and flux prediction from any number of reciprocal pairs in a speed interval can be reproduced at [its two endpoints](contrib/qubit_p153_vertex_20261219/ENDPOINTS.md). At most twice the number of probes is needed in pairs at each speed.

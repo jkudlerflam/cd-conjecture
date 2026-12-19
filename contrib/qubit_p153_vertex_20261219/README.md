@@ -95,3 +95,7 @@ four-term 256-site data, for any number of pairs.
 For arbitrary multiplicity the [endpoint theorem](ENDPOINTS.md)
 reduces an entire reciprocal speed interval to two
 positive matrices, including the mixed flux channel.
+The [one-sided constraints](THRESHOLD.md) force visible
+speeds below .088 and above .268 at 5% raw error in
+both 256-site four-term states. These are conditional
+finite-strip statements with no multiplicity cap.

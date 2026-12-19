@@ -97,10 +97,6 @@ def projection(obs, rays):
     cost = arb(0)
     for z, d in zip((T, A), (p+q, p-q)):
         y = z.reshape(len(z), -1)
-        if sq(d) > 0:
-            cost += sq(d@y)/sq(d)
-        else:
-            assert np.max(abs(mid(d))) < 1e-35
-            # A full-rank relaxation also works when the design degenerates.
-            cost += sq(y)
+        assert sq(d) > 0
+        cost += sq(d@y)/sq(d)
     return cost

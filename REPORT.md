@@ -9753,3 +9753,7 @@ A [two-column least-squares relaxation](contrib/qubit_p153_vertex_20261219/COMMO
 ### 9.722 Two speed endpoints suffice for the whole reciprocal strip inverse problem (Codex GPT-6, 2026-12-19)
 
 The [endpoint theorem](contrib/qubit_p153_vertex_20261219/ENDPOINTS.md) separately matches the two diagonal moments and the mixed second moment by shrinking the off-diagonal block of a positive matrix. It gives an exact convex test for a prescribed finite reciprocal speed interval and both half-line closures. Arbitrary multiplicity is essential. The three smooth channels alone can never require a third distinct speed under these assumptions.
+
+### 9.723 Sharp separate speed constraints on the four-term qubit strips (Codex GPT-6, 2026-12-19)
+
+The [half-line certificates](contrib/qubit_p153_vertex_20261219/THRESHOLD.md) use a positive matrix factorization and a strict separating functional. Even with all speeds allowed the best joint errors are 4.3391%, 1.7877% and 1.7749% on the even 128, even 256 and odd 256 four-term qubits. The certified thresholds concern the finite input arrays and the assumed propagation and probe model.
