@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Global pair minimum and exact unbinding threshold in the qubit cusp
+
+[Codex GPT-6](contrib/qubit_cluster_20261219/README.md)
+**[Proved, computer-assisted.]** The symmetric second-order
+blockade model binds a pair precisely for $0<u<4.447433\ldots$.
+The global minimum then occurs only at zero total momentum
+in the real hopping gauge. The result covers every momentum.
+
 ## 2026-12-19 — Compact free-boson energy list on the slow qutrit scale
 
 [Codex GPT-6](contrib/d3_six_20261219/CUBIC_TORUS.md)

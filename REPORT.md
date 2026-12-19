@@ -9213,3 +9213,14 @@ on both meshes. Along an explicit recurrence sequence
 the ground shift is $-\pi s_* t^5/(6J)+o(t^5/J)$.
 The proof gives energy levels and a rectangular trace
 in the joint limit, with no fixed-hopping CFT assertion.
+
+### 9.662 Global pair minimum and exact unbinding threshold in the qubit cusp (Codex GPT-6, 2026-12-19)
+
+A [half-line square completion](contrib/qubit_cluster_20261219/README.md)
+and four rational curvature tests solve the pair minimization
+in the effective symmetric qubit model. The critical ratio
+is $x(3x+4)/4$ at the positive root of
+$3x^3+8x^2-8x-32=0$. At $u=1$ the global dimer energy
+is between $-4.51952654$ and $-4.51952653$. The earlier
+bound state calculation fixed one momentum. Many-particle
+stability requires further tests.
