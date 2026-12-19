@@ -10648,3 +10648,14 @@ the pressure by open rod intervals with an
 exponentially small defect factor. Both dilute
 laws transfer when $\sqrt{\lambda/U}+1/L$
 is little-oh of the detuning scale to power $3/2$.
+
+### 9.808 Complete virtual-bond classification at equal zero-mixing costs (Codex GPT-6, 2026-12-19)
+
+**[Computer-assisted proof.]** A [relaxed quartic certificate](contrib/d4_bidirectional_20261219/CLASSES.md)
+allows single-bit cancellations between swaps and
+one-site changes at the symmetric high cost.
+Three matrix tests on each swap then force rank
+at most one. Both parity sectors contribute to
+the return table, and adjacent swaps can move an
+entire two-site run. The test retains both allowed
+boundary labels.
