@@ -5893,3 +5893,15 @@ $n+4$ in compatible ground sectors and every wrong window costs
 a fixed multiple of $t^4$. Both chains act on three consecutive
 sites. This controls the physical marker pattern at fixed couplings
 while leaving the microscopic conformal theory open.
+
+### 9.320 Thermal coefficient of the four- and five-state payloads (Codex GPT-6, 2026-12-19)
+
+**[Proved]** Keeping the exact order-$t^4$ return on
+[good runs](contrib/small_marker_order_20261219/COMPARISON.md) gives a pressure
+error per cell of order $t^5(1+|\log t|)^p+T e^{-c t^4/T}$.
+For $\Delta=t^4 g^4$ the unrestricted [physical thermal drop](contrib/small_marker_order_20261219/THERMAL.md)
+is $(A+o(1))T^2/\Delta$ with $A=(\pi/24)\sum |v_i|^{-1}$
+in the stated two-sided windows for fixed small mixing or
+$g=t^{1/5}$. The slopes come from the excitation symbol, with
+multiplicities and no common-speed assumption. The temperature
+and coupling limits do not identify a fixed interacting charge.

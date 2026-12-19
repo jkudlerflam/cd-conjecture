@@ -64,6 +64,11 @@ for their band parameters. Interacting microscopic charges remain
 open. The coefficient hierarchy and fine marker price remain
 those of the original chains.
 
+The [full thermal comparison](THERMAL.md) also transfers the
+quadratic free energy after the thermodynamic limit, in a moving
+temperature window. It uses a [retained spin interaction](COMPARISON.md)
+on good runs and the positive cost on all other sites.
+
 ## Proof
 
 1. [Two local rotations](ROTATIONS.md) replace the global

@@ -28,7 +28,9 @@ At small fixed couplings their joint occupation indicator has
 a [physical Bragg peak](contrib/small_marker_order_20261219/README.md)
 at the target period on compatible-ring ground-state limits.
 [Positive symmetric-part certificates](contrib/d4_range3_20261219/certificates.txt)
-reach $n=16$, with leading $c=8$. Scaling dimensions and
+reach $n=16$, with leading $c=8$. The [full thermal response](contrib/small_marker_order_20261219/THERMAL.md)
+tracks the leading free modes in a moving temperature window for
+both three-site models. Scaling dimensions and
 stability at fixed microscopic coupling remain open.
 
 A separate [five-state model on three consecutive sites](contrib/d5_range3_20261219/README.md)
