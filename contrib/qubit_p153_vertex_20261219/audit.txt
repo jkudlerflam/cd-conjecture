@@ -1,0 +1,4 @@
+geometry 128 34 measured centres, independent filter agrees
+geometry 256 74 measured centres, independent filter agrees
+parity 0 archive and energy repeat 7.216e-16 5.329e-15
+parity 1 archive and energy repeat 5.551e-16 1.421e-14

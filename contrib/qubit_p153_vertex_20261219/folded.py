@@ -72,9 +72,16 @@ def model(L, amplitudes, logs, average_bonds=True):
 
 
 def pack(L, centres, arrays):
-    f = geometry(L)[-1][1]
-    np.testing.assert_allclose(f.shape, (3, len(centres)))
-    np.testing.assert_allclose(f@(np.asarray(centres)+.5), L//2+np.arange(-1, 2)*(L//32))
+    # Measurement retains every disjoint insertion. At 256 sites this
+    # includes four extra rows at each end outside all three filters.
+    sites, weights = geometry(L)[-1]
+    centres = np.asarray(centres)
+    assert np.all(np.diff(centres) == 1)
+    ix = np.searchsorted(centres+.5, L*sites)
+    np.testing.assert_array_equal(centres[ix]+.5, L*sites)
+    f = np.zeros((3, len(centres)))
+    f[:, ix] = weights
+    np.testing.assert_allclose(f@(centres+.5), L//2+np.arange(-1, 2)*(L//32))
     C = arrays["corr"].reshape(3, 4, 3, 4).transpose(0, 2, 1, 3)
     def vertex(i):
         raw = np.tensordot(f, arrays["vertex"][:, i], axes=1)

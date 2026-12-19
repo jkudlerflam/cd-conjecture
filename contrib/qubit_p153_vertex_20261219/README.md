@@ -107,3 +107,29 @@ The [channel holdouts](HOLDOUT.md) test what the
 other two observables predict. Both energy and flux
 are better predicted than covariance. The latter
 uses a noise-sensitive inverse on the slow support.
+## Phase-1.53 table audit
+
+Run `OPENBLAS_NUM_THREADS=1 python3 audit.py` here with
+NumPy and SciPy in a second for the [synthetic tests](audit.txt).
+The [checker](audit.py) compares density, distance-two
+chirality and pairing means with the original pair
+measurement. With $b=(X+iY)/2$, the two real pair probes
+are twice the real and imaginary parts of $b_{j-1}b_{j+1}$.
+The chirality is minus twice the imaginary part of
+$b_{j-1}b^\dagger_{j+1}$. Add back the half constant
+for density only at the middle. For every measured
+mean, endpoint pair and third cumulant, adding half
+the bond difference to the energy recovers the same
+quantity as subtracting it at the next site. Both
+tests pass within $1.5\times10^{-14}$ absolute error
+on random 24-site states in the two parities.
+
+The driver keeps all disjoint middle sites. There are
+34 at size 128 and 74 at size 256. The three central
+filters use 34 and 66, respectively. The [reader](folded.py)
+locates filter support by site coordinate so the four
+unused positions on either side at 256 receive zero
+weight. Independent direct summation tests both lengths.
+Pass a length and optional data directory to the checker
+to inspect the table, the source and record hashes, and
+the combined reflection and conjugation discrepancies.
