@@ -9681,3 +9681,7 @@ $1.53$. These are results near maximal density.
 ### 9.704 The angular coefficient in the qubit triple exclusion bound (Codex GPT-6, 2026-12-19)
 
 **[Proved lower bound.]** In the [critical qubit gas](contrib/qubit_cluster_20261219/CAPACITY.md) take fixed blocks of consecutive tags and freeze their exterior. The resonant profiles give the two-body trace weight, and interpolation on disjoint annuli in the relative plane gives the angular lower coefficient of each interior triple. Summing all blocks and then increasing their size gives the lower convex envelope of $(\pi h/\sqrt3)p^3+2b\beta p^2$ in the scaling $u-u_c=\beta\lambda/\log(1/\lambda)$ and $\rho\sim p\lambda$.
+
+### 9.705 Sharp logarithmic energy, binding and density coefficients for the qubit gas (Codex GPT-6, 2026-12-19)
+
+**[Proved.]** A [radial logarithmic cutoff](contrib/qubit_cluster_20261219/DROPLET.md) attains the angular coefficient of the isolated triple bound. At $\rho\sim p\lambda$ and $u-u_c=\beta\lambda/\log(1/\lambda)$ the scaled canonical energy converges to the lower convex envelope of $C_3 p^3+2b\beta p^2$. The pressure has a limiting corner for negative $\beta$. This does not prove a jump at fixed $\delta$. The unrestricted physical pressure follows after vacuum subtraction for $0<|\epsilon|\ll\lambda/\sqrt{\log(1/\lambda)}$.

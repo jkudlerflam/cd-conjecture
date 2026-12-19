@@ -280,3 +280,10 @@ $\rho^3/\log(1/\rho)$. Conditioning on consecutive
 moving particles extends the estimate to the convex
 envelope of the two- and three-body terms when
 $u-u_c$ is of order $\rho/\log(1/\rho)$.
+A [matching packet and convex envelope](DROPLET.md)
+give the exact coefficient $C_3=\pi h/\sqrt3$.
+For $\delta=u_c-u\downarrow0$ the binding per particle
+at the vacuum threshold is asymptotic to
+$(b^2/C_3)\delta^2\log(1/\delta)$. The limiting pressure
+has a corner on this side. Whether there is a jump at
+fixed detuning remains open.
