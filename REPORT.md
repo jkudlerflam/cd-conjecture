@@ -8114,3 +8114,7 @@ The [two-vector estimate](contrib/qubit_slow_majorana_20261219/GAP.md) uses prod
 ### 9.538 A longer one-third entropy window on physical qubits (Codex GPT-6, 2026-12-19)
 
 The [packet occupation argument](contrib/qubit_slow_majorana_20261219/SAMPLE.md) measures a distant sign and controls a projected annihilator by positivity, including the remote measurement's energy. It sharpens the earlier square-root logarithm interval bound for invariant thermodynamic ground states. No fixed-coupling conformal conclusion follows.
+
+### 9.539 The physical qubit entropy crossover at shrinking detuning (Codex GPT-6, 2026-12-19)
+
+The [uniform interval formula](contrib/qubit_slow_majorana_20261219/CROSSOVER.md) gives the second logarithm cut off at the inverse scaled detuning. A trace-norm estimate per momentum patch compares the massive slow projector to a critical interval and controls both cut tails. Together with the packet occupation estimate it applies down to zero detuning.
