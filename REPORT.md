@@ -5832,3 +5832,15 @@ selection, transfers with multiplicity five on compatible rings.
 Exact checks include 192 short-gap contexts, 128 weighted walk
 cases and 512 input columns. The inherited infrared question remains
 open and the qubit interactions span eight consecutive sites.
+
+### 9.315 Sharp gapped range eight for the seven-state trimer (Codex GPT-6, 2026-12-19)
+
+**[Proved]** The [seven-state construction](contrib/qubit_tag_gap_20261219/SEVEN.md)
+assigns the marker payload 110. A 49-pair table realizes the large
+repulsion by nonnegative pattern counts and leaves the fast
+marker exchange a small $O(t^6)$ payment on its low endpoint.
+The overlapping-alignment gap proof then transfers five copies of
+the low spectrum. Together with the six- and eight-state results
+this proves sharp gapped range eight for all three stated sparse
+families within the word class. The proof assumes neither marker
+order nor a conformal infrared limit of the trimer.
