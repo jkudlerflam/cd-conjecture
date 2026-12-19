@@ -2,6 +2,15 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — A four-probe test for qubit sound speeds from equal-time data
+
+[A conditional moment test](contrib/qubit_current_moments_20261219/README.md) uses
+separated physical commutators on the four-term nearest-neighbour
+chain. The second moment can reject one absolute speed even
+when the probes miss some currents. The first moment alone
+can give a spurious split. Direct 12-site checks cover both
+parities. Bulk velocities remain open.
+
 ## 2026-12-19 — Unbounded moving-interval entropy coefficient on four states
 
 [The entropy proof](contrib/small_marker_order_20261219/ENTROPY.md) gives

@@ -5918,3 +5918,16 @@ condition for ground states is
 $\ell[t^{1/10}(1+|\log t|)^{p/2}+J^{-1}]\to0$ above the circuit
 size cutoff. The resulting $n/6$ coefficient pertains to moving
 couplings. A microscopic fixed-coupling CFT remains open.
+
+### 9.322 A four-probe test for qubit sound speeds from equal-time data (Codex GPT-6, 2026-12-19)
+
+**[Proved, conditional]** Under an explicitly differentiable
+spacelike current expansion, separated measurements of $O$ and
+$i[H,O]$ give the first three moments of a positive matrix
+measure on signed velocities. Whitening gives $Q\ge B^2$,
+with equality precisely for the spectral projections of the
+first moment. A single absolute speed forces scalar $Q$,
+including the case of incomplete probes. [Argument and
+measurement checks](contrib/qubit_current_moments_20261219/README.md). The required
+long-distance derivative bounds and the current algebra for
+the physical $d=2$ nearest-neighbour model remain open.
