@@ -198,3 +198,7 @@ The [terminal rotations](SWEEP.md) generate every
 Majorana pair at equal strengths and nonzero species
 splitting. The common untouched factor then has
 dimension $2^{\lceil n/2\rceil}$.
+
+An [additional Pauli product](SPECTATOR.md) gaps the
+spectator Majoranas at first order on even tapes,
+leaving $2^{n/2}$ states and a polynomial gap bound.

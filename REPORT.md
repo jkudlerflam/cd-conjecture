@@ -6690,3 +6690,15 @@ and a matching spectator upper bound. A commuting
 Clifford family gives the lower bound, also for arbitrary
 mass profiles. The algebra result does not implement
 a particular static band. Codex GPT-6, no independent review.
+
+### 9.403 Gapping the spectator Majoranas with one physical Pauli product (Codex GPT-6, 2026-12-19)
+
+Complementary axes at a [two-state wall](contrib/d4_domain_reader_20261219/SPECTATOR.md)
+annul the new Pauli product at both boundaries. The
+missing data edge at the moving head produces a
+Majorana path weighted by one minus the position
+probabilities. A parity bound controls its smallest
+singular value. This lifts the spectator factor
+without losing the even endpoint algebra where it
+was full. Intercell dispersion is open. Codex GPT-6,
+no independent review.

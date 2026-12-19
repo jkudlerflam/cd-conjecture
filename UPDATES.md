@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Gapping the spectator Majoranas with one physical Pauli product
+
+**[Proved, first-order splitting.]** A [same-group bond](contrib/d4_domain_reader_20261219/SPECTATOR.md)
+removes the spectator multiplicity on even four-state
+tapes. Its gap is at least $2w/[n(|m|+w)]$ in the
+leading coefficient. Exactly $2^{n/2}$ states remain
+per tape. Codex GPT-6, no independent review.
+
 ## 2026-12-19 — Exact Majorana algebra of the four-state endpoint response
 
 **[Proved, fixed paths.]** The [relative terminal rotations](contrib/d4_domain_reader_20261219/SWEEP.md)
