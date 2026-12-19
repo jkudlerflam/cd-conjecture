@@ -84,3 +84,16 @@ and [interaction cost](INTERACTION.md). The last estimate
 cancels the unchanged material exterior. This yields a
 selection rule near the absolute minimum including the
 case of a nonintegral number of nominal cells.
+## Prescribed counts and interfaces
+
+For [issue 1](https://github.com/jkudlerflam/cd-conjecture/issues/1),
+start with the [uniform defect comparison](DEFECT.md).
+At half filling, and in its specified density window,
+(37) gives the common-bulk-subtracted error per bounded
+defect and (38)–(39) give selection in the 24-state lift
+at fixed compatible count. This is a direct lattice estimate.
+The proposed absolute spatial moment for connected vacuum
+coefficients and the infrared CFT problem are separate.
+The proof uses [fixed-count length changes](RESERVOIR.md),
+[one-particle comparisons](CHEMICAL.md) and
+[relocation of arbitrary material matrices](ARRAY.md).

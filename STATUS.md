@@ -259,6 +259,13 @@ N=14 (20,058,300 gap states), and a signed defect bound simplifies the
 second-cumulant comparison. Uniform response and higher connected terms
 remain open. [November 28 results](contrib/unbounded_c_campaign_20261128/FIRST_RESULTS.md)
 
+For the 24-state lift, the [prescribed-array comparison](contrib/vacancy_seam_20261219/ARRAY.md)
+costs $o(J)$ per translated contact at half filling, uniformly
+in distance. The [resulting defect gap](contrib/vacancy_seam_20261219/DEFECT.md)
+holds at fixed compatible particle count including nonzero ports.
+This treats sector selection by comparing lattice energies directly.
+The microscopic infrared identification remains open.
+
 ## d = 2: a candidate counterexample with c = 2
 
 The chain is

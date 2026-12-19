@@ -2,6 +2,10 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Uniform microscopic vacancy defect bound at half filling
+
+[Proved via the prescribed-array comparison, no independent review.] The [two-sided cut comparison and 24-state sector gap](contrib/vacancy_seam_20261219/DEFECT.md) give a sufficient estimate for [issue 1](https://github.com/jkudlerflam/cd-conjecture/issues/1). The error is $o(J)$ per bounded defect uniformly in separation, with length weighting for unbounded cells. Nonzero small ports are included in the sector gap.
+
 ## 2026-12-19 — Moving a contact matrix any distance at prescribed particle count
 
 [Proved.] Near half filling the [prescribed-array theorem](contrib/vacancy_seam_20261219/ARRAY.md) gives $o(J)$ energy cost per relocation, uniformly in volume, distance and the rest of the list. It allows arbitrary bounded noncommuting contact matrices and a growing number of moves.
