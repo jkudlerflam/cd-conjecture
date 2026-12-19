@@ -9623,3 +9623,15 @@ the lower bounds in their respective parity sectors to
 $O(\epsilon^4+\epsilon^2/L^2)$ in penalty units. This
 settles the neutral gap on the fixed packed side and
 leaves the intermediate filling open.
+
+### 9.697 The angular packing boundary and a hole trimer without a dimer (Codex GPT-6, 2026-12-19)
+
+[Proved.] At [general hopping phase](contrib/qubit_cluster_20261219/HOLE_ANGLE.md)
+the pair translation in compressed coordinates picks up
+twice the relative phase. A convex allocation between
+the eight-site certificate and positive phased triples
+gives an all-count upper bound, sharp at the worst angle.
+The symmetric all-count threshold lies strictly above
+$0.6824099$ by an integer trimer trial and at most at
+$0.695$. Its exact location remains open. These are
+effective-gas assertions near maximal packing.

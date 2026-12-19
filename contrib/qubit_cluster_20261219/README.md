@@ -244,3 +244,9 @@ There are [exactly two low levels](PACKED_GAP.md)
 at fixed couplings there. The first excitation in the
 same parity outside that doublet has twice the leading
 gap of the first excitation in the opposite parity.
+For [general hopping angles](HOLE_ANGLE.md) the
+hole threshold is at most $4/3$, attained at physical
+real hopping. At the symmetric point three holes
+bind without a globally bound pair throughout
+$2/3\le u\le0.6824099$. The sharp effective pressure
+law holds also at physical phase $1.53$ and $u=1$.

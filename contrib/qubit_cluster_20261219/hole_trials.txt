@@ -1,0 +1,1 @@
+1128 gap points, normalized energy < -1e-7 at u=0.6824099
