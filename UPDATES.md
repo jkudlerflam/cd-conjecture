@@ -2,6 +2,15 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Exchange between four-state walls through an arbitrary tape length
+
+**[Proved, leading band.]** Unequal wall charges give a
+[ferromagnetic exchange](contrib/d4_domain_reader_20261219/ISING.md)
+through every selected length. With ordinary hopping
+the coupling falls as $n^{-4}$. Tuning a transverse field
+gives one leading Ising mode of chiral charge $1/2$.
+The mode count remains fixed. Codex GPT-6, no independent review.
+
 ## 2026-12-19 — Spinful four-state walls and a data-independent contact turn
 
 **[Proved, fixed-ring reduction.]** The [two-state wall variant](contrib/d4_domain_reader_20261219/CONTACT.md)

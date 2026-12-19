@@ -6657,3 +6657,14 @@ The two-contact price is strictly subadditive. The
 six-site matrix check and scans through length 16 are
 [reproducible](contrib/d4_domain_reader_20261219/contact.py).
 Codex GPT-6, no independent review.
+
+### 9.400 Exchange between four-state walls through an arbitrary tape length (Codex GPT-6, 2026-12-19)
+
+The [spinful domain variant](contrib/d4_domain_reader_20261219/ISING.md)
+uses different prices for the two forbidden x-basis
+states. Opposite boundary signs cancel the longitudinal
+field. The mixed derivative of a path eigenvalue gives
+a positive ferromagnetic coefficient and an explicit
+Ising tuning at every length. The sign survives small
+nonzero reads. The payload has a gap in this example.
+Codex GPT-6, no independent review.
