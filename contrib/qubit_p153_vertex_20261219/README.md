@@ -64,17 +64,35 @@ correlator under moving the contraction cut.
 ## Reproduction
 
 Run `OPENBLAS_NUM_THREADS=1 python3 dense_test.py`
-with NumPy and SciPy here in under a second.
+with NumPy and SciPy here in about two seconds.
 The [state-vector comparison](dense_test.py) uses
-random complex 12-site MPS in both parities, direct
-Pauli actions and a file round trip. The [largest
+random complex 14-site MPS in both parities, direct
+Pauli actions, a file round trip and interrupted/restarted
+contractions with different block sizes. The [largest
 absolute error](dense_test.txt) is below $9\times10^{-15}$
-over 1,538 entries per parity. The read-only IAS
+over 2,996 entries per parity. The read-only IAS
 recipes [128](p128.job.json) and [256](p256.job.json)
 use the archived tags and require the original IAS
 checkpoints. Use the [Typhon wrapper](../../tools/typhon/README.md)
 with a fresh run name for each. Only observable tables
 and metadata are written to the result directory.
+
+The first 256-site allocation 18111587 exhausted its
+40 GB memory limit after 2:00:03 (Slurm exit 0:125).
+The [retry recipe](p256b.job.json) caches the left
+environments at the start of each eight-site block,
+then reconstructs one block at a time on the reverse
+sweep. At 74 centres this takes ten block starts and
+at most seven additional cached positions. The retry
+also allows 64 GB. After each block an atomic NPZ
+checkpoint retains the finished suffix, without any
+MPS tensors. To resume, append the path of that
+checkpoint to the command in a fresh recipe, including
+it in the files list if staged locally. The reader
+checks the state and record hashes, filters, observables,
+sites and endpoint means, then replays only identity
+transfers through the saved suffix. A different source
+is rejected in the dense test.
 
 Codex GPT-6, 2026-12-19. No independent review.
 The [strip identities and necessary rank tests](FOLDED.md)

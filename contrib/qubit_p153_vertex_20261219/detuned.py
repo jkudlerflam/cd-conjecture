@@ -50,17 +50,26 @@ def paulis():
     return out
 
 
-def triple(m, W, verbose=True):
+def triple(m, W, verbose=True, chunk=None, save=None, resume=None, source=""):
+    """Cache left environments by block. Save only fully processed suffixes."""
+    if (save or resume) and not source:
+        raise ValueError("source identity required for checkpoints")
     start = monotonic()
     words = paulis()
     lo, left, a = endpoints(m, W, True)
     hi, right, b = endpoints(m, W[:, ::-1], False)
     assert hi >= lo+3
     centres = np.arange(lo+1, hi-1)
-    stash = {}
-    for j in centres:
-        stash[j] = left
-        left = advance(m, left, j-1, True)
+    if chunk is None:
+        chunk = len(centres)
+    assert chunk > 0
+    seeds, stash = {}, {}
+    for t, j in enumerate(centres):
+        if t % chunk == 0:
+            seeds[t] = left
+        if (t//chunk+1)*chunk < len(centres):
+            left = advance(m, left, j-1, True)
+    del left
     if verbose:
         print("centres", centres[[0, -1]], "words", len(words),
               "elapsed", monotonic()-start, flush=True)
@@ -70,9 +79,35 @@ def triple(m, W, verbose=True):
     rx = np.empty_like(lx)
     check = max(np.max(abs(a.imag)), np.max(abs(b.imag)))
     ref = None
-    for t in reversed(range(len(centres))):
+    rows = dict(mean=means, centre_left=lx, centre_right=rx, vertex=vertices)
+    stop = len(centres)
+    if resume:
+        with np.load(resume, allow_pickle=False) as old:
+            if str(old["source"]) != source or not np.array_equal(W, old["W"]):
+                raise ValueError("checkpoint source mismatch")
+            if not np.array_equal(centres, old["centres"]):
+                raise ValueError("checkpoint site mismatch")
+            for k, endpoint in (("left", a), ("right", b)):
+                np.testing.assert_allclose(old[k], endpoint, atol=1.e-12, rtol=1.e-12)
+            stop = int(old["remaining"])
+            assert 0 <= stop < len(centres)
+            ref = old["corr"]
+            assert ref.shape == (len(a), len(b))
+            assert 0 <= float(old["check"]) < 1.e-8
+            check = max(check, float(old["check"]))
+            for k, x in rows.items():
+                assert x[stop:].shape == old[k].shape
+                x[stop:] = old[k]
+        for j in centres[stop:][::-1]:
+            right = advance(m, right, j+1, False)
+    for t in reversed(range(stop)):
         j = centres[t]
-        L = stash.pop(j)+[identity(m, j-1, True)]
+        if not stash:
+            k = t//chunk*chunk
+            stash[k] = seeds.pop(k)
+            for i in range(k+1, t+1):
+                stash[i] = advance(m, stash[i-1], centres[i-1]-1, True)
+        L = stash.pop(t)+[identity(m, j-1, True)]
         R = right+[identity(m, j+2, False)]
         back = {s: [step_right(m, j+1, (x, 0), op)[0] for x in R]
                 for s, op in SINGLE.items()}
@@ -99,6 +134,13 @@ def triple(m, W, verbose=True):
         lx[t] = block[:, :-1, -1].real
         rx[t] = block[:, -1, :-1].real
         vertices[t] = block[:, :-1, :-1].real-means[t, :, None, None]*ref
+        del L, R, first, pair, back
+        if save and t % chunk == 0:
+            tmp = Path(save).with_suffix(".tmp")
+            with tmp.open("wb") as fd:
+                np.savez(fd, source=source, W=W, centres=centres, corr=ref, remaining=t,
+                         check=check, left=a, right=b, **{k: x[t:] for k, x in rows.items()})
+            tmp.replace(save)
         if verbose and t % 8 == 0:
             print("remaining", t, "elapsed", monotonic()-start, "error", check, flush=True)
     assert check < 1.e-8
@@ -131,7 +173,7 @@ def read(base):
     return meta, arrays
 
 
-def main(plan, tag):
+def main(plan, tag, chunk=None, resume=None):
     start = monotonic()
     spec, = [r for r in json.loads(Path(plan).read_text())["runs"] if r["tag"] == tag]
     assert spec["model"] == {"name": "p153c"} and tag == Path(tag).name
@@ -156,7 +198,10 @@ def main(plan, tag):
     assert err < 1.e-8
     print("Schmidt error", err, "elapsed", monotonic()-start, flush=True)
     xs, width, W = weight(m.L)
-    centres, data, check = triple(m, W)
+    signature = (tag, digest, hashlib.sha256(raw).hexdigest(), NAMES)
+    dest = Path("../results")/(tag+"_partial.npz") if chunk else None
+    centres, data, check = triple(m, W, chunk=int(chunk) if chunk else None,
+                                  save=dest, resume=resume, source=json.dumps(signature))
     assert tensor.stat().st_mtime_ns == stamp.st_mtime_ns and record.read_bytes() == raw
     meta = dict(tag=tag, run=spec, probes=list(NAMES[2:6]), middle=list(NAMES),
                 centres=centres.tolist(), anchors=xs.tolist(), width=width,

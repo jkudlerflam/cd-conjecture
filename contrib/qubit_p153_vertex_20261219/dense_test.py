@@ -1,6 +1,7 @@
 """Independent Pauli actions on random spin wavefunctions in both parities."""
 from pathlib import Path
 from tempfile import TemporaryDirectory
+from unittest.mock import patch
 import numpy as np
 from detuned import Z, triple, write, read
 from verify import dense, pauli
@@ -31,7 +32,7 @@ def middle(s, j):
 
 
 def test(p):
-    L = 12
+    L = 14
     m = Z.MPS.random(L, p, 20, np.random.default_rng(18108989+p))
     m.schmidt_form()
     psi = dense(m)
@@ -59,6 +60,25 @@ def test(p):
         data = np.einsum("ia,jka->kij", left.conj(), acts, optimize=True)
         reference["vertex"].append(data-h[:, None, None]*corr)
     with TemporaryDirectory() as folder:
+        partial = Path(folder)/"partial.npz"
+        replace = Path.replace
+
+        def interrupt(path, target):
+            replace(path, target)
+            raise InterruptedError
+
+        with patch.object(Path, "replace", interrupt), np.testing.assert_raises(InterruptedError):
+            triple(m, W, False, chunk=3, save=partial, source="sample")
+        with np.load(partial) as saved:
+            assert 0 < int(saved["remaining"]) < len(points)
+        with np.testing.assert_raises(ValueError):
+            triple(m, W, False, chunk=2, resume=partial, source="wrong")
+        for resume in (partial, None):
+            pts, rebuilt, error = triple(m, W, False, chunk=2, resume=resume, source="sample")
+            np.testing.assert_array_equal(pts, points)
+            for key, arr in vals.items():
+                np.testing.assert_allclose(rebuilt[key], arr, atol=1.e-13, rtol=1.e-13)
+            err = max(err, error)
         write(folder, "sample", {}, vals)
         _, reread = read(Path(folder)/"sample")
         for key, arr in vals.items():
