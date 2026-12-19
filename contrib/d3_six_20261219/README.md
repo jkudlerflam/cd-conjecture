@@ -111,3 +111,8 @@ order at weak fixed hopping. On compatible invariant ground
 limits $S(5\ell)=(1/2+o(1))\log\ell$ for $1\ll\ell\ll1/t$.
 It also matches the six-slope thermal coefficient and
 centred levels in simultaneous limits.
+A [fifth-order tuning](FIFTH.md) on the same YX entry
+keeps the entropy coefficient through $\ell\ll t^{-11/10}$.
+Away from that tuning the pair at $\pi$ leaves a
+logarithmic ground-energy signature and a thermal
+crossover to four slopes.

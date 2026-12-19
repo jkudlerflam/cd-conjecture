@@ -9071,3 +9071,14 @@ $o(r^{-1-\sigma/2})$ with $\sigma$ as in (41). A pure
 physical bit flip preserves the ideal centred spectral
 reference in the corresponding window on the alternating
 model. These claims require simultaneous precision choices.
+
+### 9.649 Six or four slopes below the first qutrit crossover (Codex GPT-6, 2026-12-19)
+
+[Proved] In the [period-five qutrit](contrib/d3_six_20261219/FIFTH.md)
+the only indefinite zero is at $\pi$, where conjugation
+forces a single imaginary skew shift. A fifth-order YX
+adjustment cancels that shift without changing the support.
+Keeping the sixth spin coefficient and controlling the
+translated gate colouring extend the physical interval and
+thermal comparisons past inverse hopping in spin units.
+The tuning is specified by the Wick symbol.
