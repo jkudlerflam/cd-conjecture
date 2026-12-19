@@ -148,3 +148,9 @@ absolute tolerance $10^{-12}$. [Output](paths.txt)
 
 Derivation and tests by Codex (GPT-6), 2026-12-19. No
 independent review.
+
+The [full-space comparison](MATCHING.md) retains the quadratic
+operator on every correct run. It gives the physical pressure,
+ordered levels, centred trace and interval entropy in the
+stated simultaneous limits. The spectral comparison follows
+the actual readout even when that parameter varies.

@@ -6329,3 +6329,7 @@ supports and strong tuning. No interacting infrared claim.
 ### 9.358 Order and momentum copies at fixed couplings for the six-state records (Codex GPT-6, 2026-12-19)
 
 [Proved] A [local circuit calculation](contrib/d6_recorded_20261219/LOCAL.md) identifies the first low coefficients from the Schur calculation and converts periodic diagonal equalities into local identities. [The resulting positive costs](contrib/d6_recorded_20261219/ORDER.md) give a P Bragg weight within $C(t+g^2)$ of $4\cos^2(\pi/b)/b^2$, $b=n+4$, on translation-invariant ground state limits of compatible rings. All three schedules have low momentum errors $C\omega e^{-cL}$ in spacing units $\omega$ restored to physical energy.
+
+### 9.359 Six-state pressure, spectra and physical interval entropy (Codex GPT-6, 2026-12-19)
+
+[Proved] For each of the three schedules the [cut comparison](contrib/d6_recorded_20261219/MATCHING.md) keeps the exact quadratic return on consecutive good cells. Its error per site is $O(\omega t)$. It gives the unrestricted thermal comparison and, for fixed small $g$ and $\ell(\sqrt t+1/J)\to0$, physical ground-state entropy $(n/6+o(1))\log\ell$. A uniform second-derivative measure bound handles merging crossings in the centred spectral comparison.

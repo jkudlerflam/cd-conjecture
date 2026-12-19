@@ -2,6 +2,10 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Six-state pressure, spectra and physical interval entropy
+
+[Proved in joint limits] The [full-space comparison](contrib/d6_recorded_20261219/MATCHING.md) includes all misplaced markers. For $J^2 t/g^4\to0$ the centred physical trace and levels match the actual quadratic reference with $b=n+4$ origins, also at varying readout.
+
 ## 2026-12-19 — Order and momentum copies at fixed couplings for the six-state records
 
 [Proved] [All three schedules](contrib/d6_recorded_20261219/ORDER.md) have physical marker order. At fixed target $n$ the matched model has a cost of order at least $t^2$ on incompatible lengths and exponentially close levels under momentum shifts of $2\pi/(n+4)$.
