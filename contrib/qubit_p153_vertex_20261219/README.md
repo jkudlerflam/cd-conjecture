@@ -158,3 +158,14 @@ The [continuous inverse problem](ALL.md) bounds the
 best fits at **all** speed ratios with no multiplicity
 cap. Its three-channel raw minima at 256 sites are
 about 1.16% and 1.10% on the four-term states.
+The [shorter covariances](ARMS.md) and
+[local Gaussian test](WICK.md) give further checks
+at phase 1.53, the latter allowing boundary conversion.
+On the separate four-term qubit, a [local transport fit](WAVE.md)
+exists at 0.5% error in each 256-site parity, with
+four separated signed speeds under the stated
+four-probe hypothesis. A [common speed](COMMON_WAVE.md)
+needs at least 2.93% on the same first derivatives
+and 28.60% when also enforcing second derivatives.
+The [wave-equation test](WAVE_CONE.md) for the latter
+allows any number of propagating components.

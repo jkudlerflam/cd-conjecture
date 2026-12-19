@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Sharp common-speed costs on both sets of qubit derivatives
+
+**[Computer-assisted bounds on finite arrays.]** The
+[best common-speed transport error](contrib/qubit_p153_vertex_20261219/COMMON_WAVE.md)
+at 256 sites lies within $10^{-7}$ of .0293893 and .0304125
+for the two parities. A joint construction attains the second-derivative
+obstruction simultaneously with all first-derivative equations.
+
 ## 2026-12-19 — A common wave speed costs 28% even without probe closure
 
 **[Proved conditional test.]** Under a wave equation for any

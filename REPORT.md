@@ -10320,3 +10320,14 @@ the combined norm for any speed interval ratio and separate
 relative errors. The common-speed obstruction is independent
 of cancellation. Its application is conditional on the
 wave equation and stationarity, including lattice errors.
+
+### 9.781 Sharp common-speed costs on both sets of qubit derivatives (Codex GPT-6, 2026-12-19)
+
+For the [four-term qubit data](contrib/qubit_p153_vertex_20261219/COMMON_WAVE.md)
+a common-speed transport matrix gives two rank matrices
+whose ranks sum to at most four. A shifted singular-value
+bound with interval coverage of every speed matches explicit
+witnesses to $10^{-7}$. When all five arrays are included,
+one rational block involution times a state-dependent
+speed attains the exact bisector error on all three states.
+These are infima over the array equations.

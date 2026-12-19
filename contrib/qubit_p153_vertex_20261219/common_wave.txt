@@ -1,0 +1,9 @@
+even128 width 7 feasible [0.0247732989528 +/- 7.57e-15]
+joint threshold [0.3092338774 +/- 2.49e-11] other errors [0.0683352 +/- 1.12e-8] [0.142742 +/- 3.49e-7] [0.177296 +/- 1.66e-7]
+excluded 0.0247732 intervals 10 128 2
+even256 width 11 feasible [0.0293892911185 +/- 3.96e-14]
+joint threshold [0.2870366060 +/- 4.59e-11] other errors [0.0673385 +/- 1.72e-8] [0.146671 +/- 2.24e-7] [0.175716 +/- 2.71e-7]
+excluded 0.0293892 intervals 12 135 2
+odd256 width 11 feasible [0.0304124802194 +/- 3.72e-14]
+joint threshold [0.2860030055 +/- 1.64e-11] other errors [0.0645684 +/- 2.22e-8] [0.139378 +/- 9.07e-8] [0.126340 +/- 4.99e-7]
+excluded 0.0304124 intervals 10 140 2
