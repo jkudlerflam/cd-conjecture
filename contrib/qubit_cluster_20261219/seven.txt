@@ -1,0 +1,4 @@
+number of products 7
+norm squared 112040.11595612
+trial energy -6.76964668283032969
+certified binding > 0.00012 below pair plus atom

@@ -173,3 +173,6 @@ The [moving cluster band](BAND.md) is
 [simple with a unique minimum](SHAPE.md) at total
 momentum $N\pi$ modulo $2\pi$ in this gauge.
 The scaled gaps converge to independent exponentials.
+At the original candidate ratio $u=1$ a
+[seven-term trial](SEVEN.md) proves strict trimer
+binding with a margin of $0.00012$ in hopping units.

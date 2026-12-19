@@ -9268,3 +9268,13 @@ their limiting shape. This separates the lowest level by
 order $(u_c-u)^2$ on bounded rescaled momentum windows.
 Uniform analytic perturbation then gives positive limiting
 curvature and the exact symmetry-pinned minimum.
+
+### 9.667 Trimer binding at the original effective qubit ratio (Codex GPT-6, 2026-12-19)
+
+In the [effective symmetric gas](contrib/qubit_cluster_20261219/SEVEN.md),
+exact geometric summation gives a trimer trial below
+$-6.769646$ at $\cos K=-1/4$. Combined with the global
+pair bound this proves existence below the essential
+spectrum. The certificate permits small complex hopping
+and contact changes preserving particle number. It
+does not settle which clusters win at finite density.
