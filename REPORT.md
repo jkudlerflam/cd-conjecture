@@ -10544,3 +10544,15 @@ Ten and twelve slow modes per direction coexist with
 one fast mode per direction. The unsplit realizations
 also avoid the late data term. The walk precision and
 the critical tuning remain substantial.
+
+### 9.799 A rank obstruction for virtual one-site group changes (Codex GPT-6, 2026-12-19)
+
+**[Proved.]** For [one-site group changes](contrib/d4_crossings_20261219/FLIPS.md)
+into either positive-cost pair, subtraction of a
+bulk bond leaves a positive inverse update on the
+last two data bits. At a fixed head label its rank
+is at most two on four dimensions. Requiring no
+data dependence reconstructs a site map, making
+the whole Schur correction a direct bond. This
+excludes an independent endpoint control by these
+moves even with general bounded bond counterterms.
