@@ -12,7 +12,8 @@ This fraction is sharp under the joint parity cancellation
 used below. [Four bits are necessary](MINIMUM.md) for
 termwise cancellation with pure junction states.
 An [adjacent-pair selector](PREPARE.md) prepares an optimal
-state in a further weak limit. For any even $n\ge2$, using tapes of $n+4$
+state in a further weak limit. Two [integer open chains](FINITE.md)
+attain the same factor at fixed finite couplings. For any even $n\ge2$, using tapes of $n+4$
 bits, one obtains an infinite free coefficient with
 $c_L=c_R=n/2$.
 

@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Exact finite selectors for the optimal coherent boundary
+
+**[Computer-assisted proof, integers.]** Two [adjacent-pair
+Hamiltonians](contrib/coherent_guard_20261219/FINITE.md)
+on four bits select the same optimal boundary state.
+The coefficient ratios are $7$ and $13/2$. The latter
+has gap greater than $9/10$ with largest entry 39.
+
 ## 2026-12-19 — A pairwise selector for the coherent boundary
 
 **[Proved.]** A [four-bit open chain](contrib/coherent_guard_20261219/PREPARE.md)

@@ -1,0 +1,4 @@
+17 zero means, individual parities both 1/2
+dimension of the real eigenvector-preserving space modulo constants 8
+ground -42 strict gap bound 1/12 positive minors 16 det 939988325063630579250720754025809
+ground -124 strict gap bound 9/10 positive minors 16 det 2609881404433714982940430079253236554449

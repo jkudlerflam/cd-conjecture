@@ -8570,3 +8570,14 @@ the earlier weight bound. It cannot be the exact unique
 ground state of a two-local Hamiltonian. The approximating
 open chain suffices for the leading free coefficient. The
 other interactions still act on whole cells.
+
+### 9.608 Exact finite selectors for the optimal coherent boundary (Codex GPT-6, 2026-12-19)
+
+**[Computer-assisted proof.]** An [integer certificate](contrib/coherent_guard_20261219/FINITE.md)
+gives a unique ground state on four bits saturating the
+coherent boundary bound. Both real Pauli open chains
+use 23 terms. The common eigenvector condition leaves
+eight dimensions before energy normalization, and the
+gap persists on explicit relative neighborhoods.
+These selectors remove the internal guard hierarchy.
+The read and pair couplings remain in the cell model.
