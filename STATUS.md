@@ -21,15 +21,15 @@ by $\tau g^2\log(1/|g|)$ gives an explicit [thermal scaling
 function](contrib/qubit_slow_majorana_20261219/THERMAL.md).
 The [physical interval entropy](contrib/qubit_slow_majorana_20261219/INTERVAL.md)
 has logarithmic coefficient $1/3$ for $\tau=0$ and $1/6$ for
-fixed $\tau\ne0$ in moving windows. The [ground-state crossover](contrib/qubit_slow_majorana_20261219/CUTOFFS.md)
-covers $1\ll\ell\ll\lambda^2/(1+\log\lambda)^2$ with
+fixed $\tau\ne0$ in moving windows. The [ground-state crossover](contrib/qubit_slow_majorana_20261219/SQUARED_LOG.md)
+covers $1\ll\ell\ll\lambda^2$ with
 $\lambda=\log(1/|g|)$. In invariant ground states the
 [active packets](contrib/qubit_slow_majorana_20261219/DYNAMICS.md)
 and [slow bonds](contrib/qubit_slow_majorana_20261219/SLOW.md)
 have free real-time scaling limits on distinct time scales.
-The [positive spin gap](contrib/qubit_slow_majorana_20261219/NEAR_SQUARE.md)
-is $O(g^2(1+\log\lambda)/\lambda+|h|)$ for exchange detuning $h$.
-For $1\ll R\ll\lambda^2/(1+\log\lambda)$ and $hR/(g^2\lambda)\to m$,
+The [positive spin gap](contrib/qubit_slow_majorana_20261219/SQUARED_LOG.md)
+is $O(g^2/\lambda+|h|)$ for exchange detuning $h$.
+For $1\ll R\ll\lambda^2$ and $hR/(g^2\lambda)\to m$,
 the [slow continuum limit](contrib/qubit_slow_majorana_20261219/CONTINUUM.md)
 puts positive even spin spectrum in every fixed open interval
 above $8|m|$ in units of $g^2\lambda/R$ for sufficiently small $|g|$.

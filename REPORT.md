@@ -8356,3 +8356,14 @@ at time $u$ the Euclidean weight bound decays as $(1+u)^{-1/2}$.
 Taking the lesser of the fluctuation bound and the pure cubic
 norm makes both integrations converge, with a square root in
 the offset that remains summable by (150). This gives (173)–(176).
+
+### 9.588 The qubit gap and the square of the weak-coupling logarithm (Codex GPT-6, 2026-12-19)
+
+**[Proved.]** The [integrated centred response and a two-cutoff projection](contrib/qubit_slow_majorana_20261219/SQUARED_LOG.md)
+give an excitation density $O(1/\lambda^2)$, an energy density
+remainder $O(g^2/\lambda)$ after the two coefficients, and
+a positive even spin-gap upper bound $O(g^2/\lambda+|h|)$.
+The joint limit extends to all distances $1\ll R\ll\lambda^2$,
+with entropy coefficient $1/3$ at cancellation. Nine finite
+checks reproduced their saved outputs. The analytic proof
+has no independent review.

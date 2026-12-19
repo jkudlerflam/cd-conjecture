@@ -2,6 +2,15 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — The qubit gap and the square of the weak-coupling logarithm
+
+**[Proved.]** Put $\lambda=\log(1/|g|)$. The
+[positive spin gap](contrib/qubit_slow_majorana_20261219/SQUARED_LOG.md)
+is $O(g^2/\lambda+|h|)$ on the zero-field qubit line. Both the
+entropy formula and the slow continuum limit hold for
+$1\ll R\ll\lambda^2$ in their respective detuning regimes.
+This leaves the fixed-coupling charge open.
+
 ## 2026-12-19 — An integrable error for the slow qubit response
 
 **[Proved.]** The [integrated bond comparison](contrib/qubit_slow_majorana_20261219/INTEGRATED.md)

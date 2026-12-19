@@ -19,6 +19,16 @@ question](../qubit_minimal_terms_20261117/README.md).
 The $s g B$ term cancels the first-order induced hopping
 of the initially free Majoranas.
 
+The [squared logarithm estimates](SQUARED_LOG.md)
+give $\Delta_{\rm spin}\le C(g^2/\lambda+|h|)$ with
+$\lambda=\log(1/|g|)$, including for the positive even
+spin spectrum. Both physical entropy and the continuum
+packet limits hold on lengths $1\ll R\ll\lambda^2$ in
+their respective detuning regimes. The proof also bounds
+the remainder in the two energy coefficients by
+$O(g^2/\lambda)$ at bounded scaled detuning. The
+intermediate bounds below record steps in these proofs.
+
 Put $p=|g|\downarrow0$. The unrestricted thermodynamic
 minimum energy per site is
 $$
