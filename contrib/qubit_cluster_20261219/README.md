@@ -359,3 +359,9 @@ lengths above the inverse pairing. They also cover small tilt.
 The [four-particle trace bound](FOUR_TRACE.md) controls
 the zero-momentum quartet susceptibility even at the
 gapless empty edge.
+
+A [nonzero resonant quartet](QUARTET.md) is explicitly
+generated in the symmetric qubit's dressed vacuum column.
+Its [pressure increment](FOUR_PRESSURE.md) in the dilute gas
+uses a zero-energy response, separate from finite-density
+locking.

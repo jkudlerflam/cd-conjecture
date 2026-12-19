@@ -2,6 +2,13 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — A nonzero quartet from the physical qubit vacuum
+
+[The microscopic pair rotation](contrib/qubit_cluster_20261219/QUARTET.md)
+produces a nonzero zero-momentum four-atom source.
+Sixty-four local values determine its infinite array by
+geometric tails. Its vacuum susceptibility is strictly positive.
+
 ## 2026-12-19 — A resonant quartet changes the dilute pressure by its vacuum susceptibility
 
 [Stationarity and the four-particle bound](contrib/qubit_cluster_20261219/FOUR_PRESSURE.md)

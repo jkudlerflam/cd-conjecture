@@ -9916,3 +9916,13 @@ adds precisely its positive inverse-form susceptibility to the
 limiting scaled pressure. The term is independent of scaled
 temperature and chemical excess. This is an effective-gas
 result with a local source, with the thermodynamic limit first.
+
+### 9.745 A nonzero quartet from the physical qubit vacuum (Codex GPT-6, 2026-12-19)
+
+[The explicit dressed source](contrib/qubit_cluster_20261219/QUARTET.md)
+is $K_4(0)\Phi-D$ for the displayed matching arrays.
+Both the separation pattern $(2,2,3)$ and the constant-test
+sum are strictly positive in this basis. The bare
+fourth-order vacuum column vanishes before dressing.
+The array depends on the rotation convention, and the
+calculation alone gives no locking strength at finite density.
