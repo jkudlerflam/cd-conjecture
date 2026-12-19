@@ -147,3 +147,8 @@ Codex GPT-6, 2026-12-19. No independent review.
 The [momentum theorem](../marker_exponential_20261219/SMALL.md)
 pairs entire low spectral windows at fixed coupling with
 exponentially small errors for four states and exactly for five.
+
+The [fixed-radius refinement](FIXED.md) removes the logarithmic
+losses above and in the thermal, entropy, spectral and momentum
+results at fixed $n$. One can take $\delta(z)=Cz,\xi=t$ and a
+constant minimum length for the uniform comparisons.

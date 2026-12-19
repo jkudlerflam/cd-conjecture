@@ -6321,3 +6321,7 @@ supports and strong tuning. No interacting infrared claim.
 ### 9.356 A three-point speed test on the four-term qubit chain (Codex GPT-6, 2026-12-19)
 
 [Proved, conditional] In the [Gaussian strip test](contrib/qubit_energy_vertex_20261219/README.md), the direct and image coefficients of the centred two-point function and energy vertex determine two absolute speeds when the two overlaps are independent. A fixed zero mode makes no contribution to the third cumulant. The reflection matrix and common-speed hypothesis give additional tests. The hypothesis and the microscopic infrared theory are open.
+
+### 9.357 A fixed-radius improvement for the recorded chains (Codex GPT-6, 2026-12-19)
+
+[Proved] In the [two local rotations](contrib/small_marker_order_20261219/FIXED.md) an unmatched junction pays for its own truncation error from the positive spacing margin. Matched lengths fit in a fixed support. This gives marker error $C(t+g^2)$, an unrestricted spin comparison with $\xi=t$ and constant length thresholds at fixed $n$. At $g=t^{1/5}$, $\ell(t^{1/10}+1/J)\to0$ suffices for the physical ground-state entropy coefficient.
