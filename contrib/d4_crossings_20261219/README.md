@@ -399,3 +399,10 @@ bits around an interior head in this class.
 A [correlated rotation of the high tests](TILT.md)
 adds a tunable rank-one term to the signed transfer
 using the same four states and matrix-unit support.
+
+A [single varying axis](ONE_AXIS.md) improves the
+remainder for that change. The positive family admits
+[fixed axes](FIXED_AXES.md) even with just 19 reversible
+pairs. All three modifications have [physical wall
+order and thermodynamic comparisons](AXIS_LIMITS.md)
+under the indicated scale and path hypotheses.

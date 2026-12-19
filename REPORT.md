@@ -7385,3 +7385,14 @@ rank-one link even with one source column. Both
 spectator bonds touching the wall now flip its label.
 Only a same-side return survives, contributing a
 scalar. The phase must track the weak scale.
+
+### 9.462 Physical comparisons with the tunable rank-one link (Codex GPT-6, 2026-12-19)
+
+[Proved.] [Three uniform comparisons](contrib/d4_crossings_20261219/AXIS_LIMITS.md)
+include the additional rank-one link in the positive
+and signed four-state models. A bounded-depth gate
+resolves the extra spectator return at scale
+$\lambda^{3/2}$ in the single-axis case. The
+fixed-coupling statement concerns wall order. Thermal
+and entropy asymptotics still use the moving windows
+and the hypotheses on the modified reference.
