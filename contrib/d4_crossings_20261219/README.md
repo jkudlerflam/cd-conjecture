@@ -310,3 +310,7 @@ high elimination by local inequalities valid at finite
 couplings and uniform in length. The per-site remainder in
 the lower comparison is $O(\sqrt{\lambda/U}+U^{-1})$.
 High faults keep a positive price of order $U$.
+
+A [bounded-range decomposition](CELLS.md) of the order-one
+walk then gives a positive local price on all sites outside
+good cells, including on gaps of unbounded length.

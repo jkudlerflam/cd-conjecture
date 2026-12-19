@@ -2,6 +2,13 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Local spacing costs without an imposed tape cutoff
+
+[Proved.] The [four-state cell decomposition](contrib/d4_crossings_20261219/CELLS.md)
+controls all gap lengths by fixed-range terms. The order-one
+walk and a fraction of the high prices pay a positive constant
+per site outside selected cells, with arbitrary payload bits.
+
 ## 2026-12-19 — A local high inverse on the four-state bond
 
 [Proved, fixed couplings.] A finite-depth [local

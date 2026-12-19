@@ -6880,3 +6880,14 @@ source entries and mixed ordinary entries. This supplies a
 uniform replacement for fixed-ring high elimination, including
 the asymmetric walk and the group field. No fixed-coupling
 central charge is inferred.
+
+### 9.419 Local spacing costs without an imposed tape cutoff (Codex GPT-6, 2026-12-19)
+
+[Proved.] At each strict four-state slope, the [cell
+proof](contrib/d4_crossings_20261219/CELLS.md) codes the
+selected path while preserving physical wall indicators.
+Short intervals use the path gaps. On unbounded intervals
+the field margin funds the two possible moves of the unique
+head from a fixed number of sites. Uniform groups enter the
+same comparison. All high fault prices retain a positive
+fraction.
