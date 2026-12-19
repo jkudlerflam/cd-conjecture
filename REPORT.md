@@ -10478,3 +10478,16 @@ ground-state coefficient at the tuned eight-bit point
 is $3/2$ on $12\ell$ physical sites when
 $1\ll\ell\ll\lambda^{-1/2}$ and $U\ge\lambda^{-3}$
 after the thermodynamic limit.
+
+### 9.794 A fast critical chain coexists with twelve slow Majoranas (Codex GPT-6, 2026-12-19)
+
+**[Proved, hierarchical leading bands.]** At four physical
+states [a new second column](contrib/d4_speed_control_20261219/TWO_RATES.md)
+has zero two-turn amplitude but strictly negative joint
+determinant. A critical beta band selects antiperiodic
+boundary conditions and fixed total parity. Projection
+onto its vacuum then removes the odd terms and reproduces
+the certified slow transfer at ten and twelve bits.
+The first and second splittings involve different powers
+of $\lambda$. The proof gives neither a common velocity
+nor a fixed-coupling CFT.

@@ -2,6 +2,16 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — A fast critical chain coexists with twelve slow Majoranas
+
+**[Proved, two successive coefficients.]** A [modified
+four-state source](contrib/d4_speed_control_20261219/TWO_RATES.md)
+cancels the simultaneous turn in the excited wall channel.
+One real mode per chirality propagates at order
+$\lambda^{3/2}$ while the ten- and twelve-bit signed
+bands survive at order $\lambda^2$ in one parity and
+twist.
+
 ## 2026-12-19 — The extra interval logarithm stops at inverse detuning
 
 **[Proved, simultaneous limits.]** The [physical entropy](contrib/d4_speed_control_20261219/BETA_ENTROPY.md)
