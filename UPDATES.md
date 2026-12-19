@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Guarded dimer walls with four physical letters
+
+**[Proved, invariant subspaces.]** A [four-state bond](contrib/d4_guarded_dimer_20261219/README.md)
+uses two mobile species as its own wall. The low compression
+keeps all bit-changing walks inside a tape and kills both
+wall releases. Selecting these subspaces and emitting
+correlated pairs remain open. Codex GPT-6, no independent review.
+
 ## 2026-12-19 — Thermodynamic and interval matching on five physical states
 
 [Proved in joint limits.] The [five-state full-space

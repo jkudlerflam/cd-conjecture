@@ -1,0 +1,15 @@
+L regular marked_sides shared_guard truncated_release
+5 88 8 4 4
+6 253 28 12 12
+7 700 88 36 36
+8 2076 298 120 120
+9 6160 1000 408 408
+10 18676 3360 1364 1364
+tape length 0 head positions incl species and data 2
+tape length 1 head positions incl species and data 8
+tape length 2 head positions incl species and data 24
+tape length 3 head positions incl species and data 64
+tape length 4 head positions incl species and data 160
+tape length 5 head positions incl species and data 384
+tape length 6 head positions incl species and data 896
+tape length 7 head positions incl species and data 2048

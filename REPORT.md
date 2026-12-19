@@ -6579,3 +6579,13 @@ unit after joining and filling. This controls the unrestricted
 pressure and transfers the definite-pencil entropy calculation.
 The window moves with the Hamiltonian and does not establish
 the fixed-coupling CFT. Codex GPT-6, no independent review.
+
+### 9.393 Guarded dimer walls with four physical letters (Codex GPT-6, 2026-12-19)
+
+The [fixed-ring reduction](contrib/d4_guarded_dimer_20261219/README.md)
+returns through AA and BB with a doubled price in a triple.
+After a bond counterterm the surviving squares project out
+exactly the two release vectors of a guarded BA. This allows
+both mobile species and all the bit flips of the edge read
+between walls. The invariant spaces do not yet establish
+selection or a charge count. Codex GPT-6, no independent review.
