@@ -7002,3 +7002,17 @@ four-column matrix. This computes the full kernel, including
 shifted returns. The corresponding invariant tapes allow
 a full-rank hop. The two turns of the equal-hop model
 have not been transferred.
+
+### 9.430 Four-current qubit measurements at 256 in both parity sectors (Codex GPT-6, 2026-12-19)
+
+[Numerical.] Both 256-site [four-term qubit
+runs](contrib/qubit_four_current_20261219/README.md#both-parities-at-256)
+completed and matched the archived state hashes. The
+$D_1$ repeated-probe discrepancy drops from 6.15% to
+0.69% between the two even sizes. All sixteen geometries
+at 256 in both sectors give positive alternating mixed
+deviations and negative deviations with identical central
+probes. The weak $K_1 n n K_1$ pattern requires some
+centered-entry correction exceeding 3.60% even and 3.35%
+odd. These finite measurements do not establish the
+infrared operator assignments.

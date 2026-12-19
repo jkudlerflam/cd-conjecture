@@ -144,3 +144,60 @@ The normalized third moments reach 0.115 and 0.257
 for $n,D_1$. The two odd probes stay below $7\,10^{-7}$.
 These are checks on the one saved finite state, with no
 bound on physical truncation errors.
+
+## Both parities at 256
+
+**[Numerical.]** The two registered eight-CPU runs
+completed on Typhon with exit 0:0. Both source and record
+hashes match the [previous moments](../qubit_pair_matrix_20261219/README.md).
+The two entropy checks and internal identity and centering
+checks have errors below $4.5\,10^{-14}$. Reproduce the
+diagnostics as at 128 with each linked CSV. Each contains
+432 entries and reproduces the measured tables exactly.
+The full tensors also checked the largest forbidden entries,
+below $6.7\,10^{-13}$ in both cases.
+
+| Parity | Run | Slurm | Time | Results |
+|---|---|---:|---:|---|
+| Even | `cd-wick-even256-20261219a` | 18108126 | 44m44s | [log](even256.txt) · [CSV](even256.csv) |
+| Odd | `cd-wick-odd256-20261219a` | 18108127 | 44m02s | [log](odd256.txt) · [CSV](odd256.csv) |
+
+Maximum absolute discrepancy as a percentage of $A$ over
+the sixteen geometries, rounded to the nearest 0.01
+percentage point. Write $K=K_1$ in the mixed rows.
+
+| Ordering | Even 128 | Even 256 | Odd 256 |
+|---|---:|---:|---:|
+| $n$ only | 1.13 | 1.09 | 0.35 |
+| $D_1$ only | 6.15 | 0.69 | 0.27 |
+| $K_1$ only | 0.76 | 0.29 | 0.28 |
+| $D_2$ only | 3.52 | 1.02 | 0.96 |
+| $nnKK$ | 0.24 | 0.15 | 0.12 |
+| $nKnK$ | 3.20 | 6.92 | 7.20 |
+| $nKKn$ | 1.21 | 1.65 | 1.46 |
+| $KnnK$ | 12.17 | 10.55 | 9.84 |
+| $KnKn$ | 3.21 | 6.92 | 7.22 |
+| $KKnn$ | 0.24 | 0.15 | 0.12 |
+
+At 256 both alternating arrangements have **positive**
+discrepancy at every geometry in both sectors. Both
+arrangements with the two identical central probes have
+negative discrepancies throughout. The largest relative
+failure still occurs with $K$ at the outer two locations,
+where the 0000 Wick signal is only $2.10\,10^{-11}$ even
+and $2.19\,10^{-11}$ odd. The corresponding worst-geometry
+necessary centered-entry errors exceed 3.60% and 3.35%.
+These are appreciable sensitivity to mixed operator content
+even though every repeated-probe discrepancy is below
+1.1% at 256. The magnitudes of all repeated-probe
+maxima fall from even 128 to even 256, while the
+alternating maxima more than double.
+
+The normalized third-moment maxima for $n,D_1$ drop
+to $0.0793,0.0372$ even and $0.0582,0.0166$ odd at
+256 (upper rounding). The odd probes remain below
+$2.3\,10^{-7}$. A decrease on two even sizes and
+a parity comparison at just the larger size do not
+establish asymptotic Gaussianity. The states are saved
+finite-bond-dimension open-chain approximations. Actual
+convergence and off-window corrections remain unbounded.

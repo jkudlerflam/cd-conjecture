@@ -2,6 +2,15 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Four-current qubit measurements at 256 in both parity sectors
+
+[Numerical.] At physical $d=2$ the [256-site
+four-current tests](contrib/qubit_four_current_20261219/README.md#both-parities-at-256)
+give repeated-probe Wick discrepancies below 1.1% of the
+absolute pairing sum. Weak mixed orderings reach 10.55%
+even and 9.84% odd. The alternating deviations grow from
+even 128 to 256.
+
 ## 2026-12-19 — Stationary four-letter guards with unequal hops
 
 [Proved.] A [nearest-neighbour high
