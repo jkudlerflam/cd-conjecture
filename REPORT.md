@@ -8830,3 +8830,14 @@ rank check at infinity control the whole residual with
 one finite constant. This allows all intermediate sources
 acting as scalars on the regular space. Exceptional
 non-Bell tests and other programs remain open.
+
+### 9.627 Two wall hops suffice for the three-state leading chain (Codex GPT-6, 2026-12-19)
+
+[Two diagonal wall hops](contrib/d3_flat_wall_20261219/EXCHANGE.md)
+remove the prescribed fourth-order $YX$ term at physical $d=3$.
+**[Proved, computer-assisted.]** Nine ball evaluations determine
+the whole return polynomial at $b=1,d=2/5$. On two rectangles
+the leading four simple crossings have equal speed and almost
+every choice gives independent angles with $2\pi$. The all-sector
+local comparison transfers wall order at weak fixed hopping and
+physical entropy and thermal coefficients in simultaneous limits.

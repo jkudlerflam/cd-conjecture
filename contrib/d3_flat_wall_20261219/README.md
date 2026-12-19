@@ -261,3 +261,8 @@ hypotheses, including arbitrary endpoint fields.
 
 [Three smaller sets of terms](SPARSE.md) have sharp
 maxima of 21, 30 and 126 logical qubits, respectively.
+
+[Two wall hops alone](EXCHANGE.md) now give four simple
+common-speed crossings on two parameter rectangles. The
+bulk term stays exactly $XY$. Almost every relative hop
+in either rectangle gives independent positive momenta.

@@ -51,12 +51,12 @@ def lengths(x):
     return [4+a-b for a,b in zip((*x,0),(0,*x))]
 
 
-def step(v,x,y):
+def step(v,x,y,hop=U):
     i = next(j for j,t in enumerate(y) if t)
     j = 4*(i+1)+x[i]-int(y[i]<0)
     a = v.reshape(2**j,2,-1).copy()
-    a[:,0,:] *= U[int(y[i]<0)]
-    a[:,1,:] *= U[int(y[i]>0)]
+    for spin,u in enumerate(hop):
+        a[:,spin,:] *= u.conjugate() if y[i]<0 else u
     return a.reshape(v.shape)
 
 
@@ -106,19 +106,21 @@ def solve(x,f,p):
     return v,frob(apply(x,v,p)-f)/gap,gap
 
 
-def block(k):
+def block(k,hop=U):
+    assert all(u.real**2+u.imag**2 <= 2 for u in hop)
+    norm = arb(2).sqrt()
     p = kron(*([P]*k))
     zero = (0,)*(k-1)
     V,mids = {},{}
     for i in range(k-1):
         for s in (1,-1):
             x = tuple(s*int(r==i) for r in range(k-1))
-            V[x] = solve(x,step(p,zero,x),p)
+            V[x] = solve(x,step(p,zero,x,hop),p)
     for x,(u,r,g) in V.items():
         for y in V:
             z = tuple(a+b for a,b in zip(x,y))
             F,delta = mids.get(z,(0,0))
-            mids[z] = (F+step(u,x,y),delta+arb(2).sqrt()*r)
+            mids[z] = (F+step(u,x,y,hop),delta+norm*r)
     M = np.zeros((2**k,2**k),dtype=object)
     error = arb(0)
     for z,(F,delta) in mids.items():

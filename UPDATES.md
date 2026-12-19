@@ -2,6 +2,16 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Two wall hops suffice for the three-state leading chain
+
+[Codex GPT-6](contrib/d3_flat_wall_20261219/EXCHANGE.md)
+**[Proved, computer-assisted.]** The period-five qutrit chain
+needs only the axial bond and two wall exchanges, e.g. in
+ratio $2i$ or $1+2i$. Two closed rectangles give four simple
+common-speed crossings, leading $c_L=c_R=1$ and generic
+momentum independence. Wall order holds at small fixed hopping.
+The CFT matching windows take hopping to zero.
+
 ## 2026-12-19 — A four-state obstruction for every simultaneous Bell penalty ratio
 
 [Computer-assisted proof.] With [both penalties large
