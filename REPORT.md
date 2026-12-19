@@ -8098,3 +8098,7 @@ The [shorter simulations](contrib/qubit_seven_20261219/SHORT.md) use one weighte
 ### 9.534 Uniform density control for the short qubit simulations (Codex GPT-6, 2026-12-19)
 
 The [local comparison](contrib/qubit_seven_20261219/LOCAL.md) removes the large emissions and pays every residual local entry against failed word tests. At seven sites only five forbidden strings need extra weight. The trace comparison includes arbitrary-sign bonds and a count over all imperfect alignments. The zero-temperature density error still depends on the penalty.
+
+### 9.535 Physical interval entropy on seven consecutive qubits (Codex GPT-6, 2026-12-19)
+
+The [qubit transfer](contrib/qubit_seven_20261219/MATCHING.md) bounds decoded parent excess and sampling error on an arbitrary invariant low-excess state. Applied to the recorded five-state parent and signed four-state members it gives physical entropy, thermal slopes and centred spectral comparisons. All results use moving windows. The origins freeze in the leading limit.

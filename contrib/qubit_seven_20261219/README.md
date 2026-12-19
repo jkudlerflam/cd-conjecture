@@ -4,6 +4,9 @@ The [shorter versions](SHORT.md) use six qubits for four states
 and five for three states. A [uniform comparison](LOCAL.md)
 controls the unrestricted free energy and low levels for all
 three sizes, using a weighted penalty at seven sites.
+[Physical entropy and pressure](MATCHING.md) transfer in
+simultaneous limits, giving logarithmic coefficient $n/6$
+on seven-site interactions and 2 in a six-site example.
 
 ## Claim and status
 
