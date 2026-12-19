@@ -243,3 +243,9 @@ In particular the [positive spin gap](SPECTRUM.md)
 is $o(g^2\log(1/|g|))$ at cancellation. A single
 physical $YX$ bond witnesses arbitrarily low
 positive scaled energies there.
+
+On the [thermal scale](GIBBS.md) the fixed
+physical marginal converges to the active vacuum
+times the slow Gibbs mixture. The slow bond
+algebra admits growing intervals, also on the
+critical curve.

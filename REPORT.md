@@ -8062,3 +8062,7 @@ The [projected generator argument](contrib/qubit_slow_majorana_20261219/SLOW.md)
 ### 9.525 A physical spin gap bound from the slow qubit spectrum (Codex GPT-6, 2026-12-19)
 
 The [physical spectral argument](contrib/qubit_slow_majorana_20261219/SPECTRUM.md) uses even local tests supported in strictly positive frequency. The scaled gap has limsup at most $8\min(|t|,z_*(t))$. At cancellation this follows already from the explicit $YX$ continuum. At $|t|=1/\pi$ half the bond weight instead tends to a line at $8/\pi$ and the rest to zero. The reference formulas pass finite Clifford checks.
+
+### 9.526 Thermal qubit marginals, including the critical curve (Codex GPT-6, 2026-12-19)
+
+The [thermal state proof](contrib/qubit_slow_majorana_20261219/GIBBS.md) retains the entropy deficit after a staggered-sign measurement. Exponential decay of the free thermal covariance allows restriction to many well-separated intervals, yielding a quantitative relative entropy estimate on one of them. Active-vacuum contractions and the physical parity argument give full local spin convergence.
