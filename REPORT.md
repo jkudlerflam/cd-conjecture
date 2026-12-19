@@ -8626,3 +8626,20 @@ attains the sharp constants for product and maximally
 entangled neutral states. The former endpoint is a
 limit if the missing state must be entangled.
 Virtual higher-order processes are outside the test.
+
+### 9.612 Five states with one data transition and no accidental momentum relations (Codex GPT-6, 2026-12-19)
+
+[Proved, partly computer-assisted.] The [modified
+five-state bond](contrib/d5_recorded_20261219/INDEPENDENT.md)
+uses the single internal transition $00\leftrightarrow11$
+at strength $2S t^8/M^2$. The all-size definiteness margin
+keeps $2n$ leading crossings counted with nullity at every
+even $n$. Exact reductions of the heat pairing at two primes
+certify simple roots and rational independence of all positive
+momenta together with $2\pi$ at the [specified rational
+controls](contrib/d5_recorded_20261219/independent.txt). These include
+all even lengths through 32 and $n=80$ with $c_L=c_R=40$.
+Symmetrizing the relation test extends independence to all
+transcendental $t$ in the window at each verified length.
+This is an unrestricted fixed-ring leading reduction, with
+no control of the interacting Virasoro charge.

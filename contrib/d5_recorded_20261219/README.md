@@ -183,3 +183,11 @@ certifies every even size through 20 at $t=2^{-8n-12}$.
 With [a price based on the actual read](PRICING.md),
 the spacing comparison extends to $t\le2^{-2n-9}$.
 Separate sign checks give $n=20$ at $t=2^{-98}$.
+
+The [single data transition variant](INDEPENDENT.md)
+replaces the internal term, retaining the all-even leading
+count. It has simple leading crossings with no accidental
+integer momentum relations at the [listed rational
+points](independent.txt) and for almost every allowed $t$
+at each listed length. This includes every even length
+through 32 and a length-80 example with leading charge 40.
