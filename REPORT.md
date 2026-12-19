@@ -6971,3 +6971,14 @@ $g=1$, uniform interval tests on the determinant and
 adjugate trace isolate a simple kernel with quadratic
 dispersion and a transverse parameter crossing. This is
 a transition of the leading band.
+
+### 9.427 A four-state spin dimer and a conditional head exchange (Codex GPT-6, 2026-12-19)
+
+[Proved.] The [spin-dimer calculation](contrib/d4_spin_dimer_20261219/README.md)
+uses an anticommuting pair test to exclude triples.
+The single-bit emission counterterm cancels exactly
+on post-emission runs of two or three carriers. At four
+it leaves a rank-four exchange square for identity
+insertion. At five it leaves $2/11$ times the bit norm
+squared. All shifted erasures are included. This is a
+constraint layer at physical dimension four.

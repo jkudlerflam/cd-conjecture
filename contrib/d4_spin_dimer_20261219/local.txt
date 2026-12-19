@@ -1,0 +1,12 @@
+map 0 run 2 rank 0 error < 1e-12
+map 0 run 3 rank 0 error < 1e-12
+map 0 run 4 rank 4 error < 1e-12
+map 0 run 5 rank 8 error < 1e-12
+map 1 run 2 rank 0 error < 1e-12
+map 1 run 3 rank 0 error < 1e-12
+map 1 run 4 rank 4 error < 1e-12
+map 1 run 5 rank 4 error < 1e-12
+map 2 run 2 rank 0 error < 1e-12
+map 2 run 3 rank 0 error < 1e-12
+map 2 run 4 rank 4 error < 1e-12
+map 2 run 5 rank 8 error < 1e-12
