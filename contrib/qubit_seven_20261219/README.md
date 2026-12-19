@@ -1,5 +1,8 @@
 # Five-state bonds on seven consecutive qubits
 
+The [shorter versions](SHORT.md) use six qubits for four states
+and five for three states.
+
 ## Claim and status
 
 **[Proved, computer-assisted.]** Let $h$ be any Hermitian

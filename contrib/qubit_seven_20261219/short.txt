@@ -1,0 +1,4 @@
+d 3 range 5 phase sizes [3, 4, 3, 3] good 18 contexts 72 ranks 36 45
+literal reconstruction error below 1e-10
+d 4 range 6 phase sizes [4, 4, 4, 4, 4] good 28 contexts 448 ranks 120 136
+literal reconstruction error below 1e-10

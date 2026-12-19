@@ -8090,3 +8090,7 @@ The [phase proof](contrib/qubit_flux_speeds_20261219/REFLECTION.md) constructs r
 ### 9.532 Five-state bonds on seven consecutive qubits (Codex GPT-6, 2026-12-19)
 
 The [seven-qubit construction](contrib/qubit_seven_20261219/README.md) uses overlapping seven-bit windows of an eight-bit segment. A temporary run of four or more ones records the affected link. Modulo-two elimination proves all 625 Hermitian directions are obtained. Leakage at finite penalty separates this result from the lower bound for invariant codewords. Uniform thermodynamic simulation and the nearest-neighbour qubit problem remain open.
+
+### 9.533 Qubit support six for four states and five for three (Codex GPT-6, 2026-12-19)
+
+The [shorter simulations](contrib/qubit_seven_20261219/SHORT.md) use one weighted forbidden-word cost and seven or two virtual patterns. Integer checks of the supports, return energies and linear ranks cover the full Hermitian bond spaces. These are fixed-ring simulations with frozen word origins.

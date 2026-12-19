@@ -2,6 +2,10 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Qubit support six for four states and five for three
+
+[Proved, computer-assisted.] Two [shorter compilers](contrib/qubit_seven_20261219/SHORT.md) reproduce arbitrary four- and three-state bonds in one high limit. The twelve-bit four-state example therefore gives a finite leading free $c=6$ on six consecutive qubits.
+
 ## 2026-12-19 — Five-state bonds on seven consecutive qubits
 
 [Proved, computer-assisted.] A [virtual transition compiler](contrib/qubit_seven_20261219/README.md) realizes every five-state nearest-neighbour bond at order one on qubit rings. In successive fixed-ring limits the recorded model gives leading free $c=n/2$ for every even $n$. The interaction acts on seven sites and the five origins are frozen.
