@@ -64,6 +64,9 @@ lie in the legal span in the spectral sense. Incompatible rings pay
 at least $c$ above the bulk reference. The theorem counts no vacuum
 multiplicity. An intersection of two aligned spaces can be nontrivial.
 
+The [finite-temperature extension](PRESSURE.md) transfers the full
+thermodynamic pressure with an exponentially small correction.
+
 The proof adapts [interval localization](../marker_order_20261218/README.md)
 and [cutting and joining](../marker_order_20261218/RINGS.md).
 It uses the **depth of an exact decoding failure**, which changes

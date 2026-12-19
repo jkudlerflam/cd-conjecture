@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Pressure transfer with overlapping qubit alignments
+
+[The finite-temperature argument](contrib/qubit_tag_gap_20261219/PRESSURE.md)
+bounds the free-energy contribution of all defects at once. Both
+new range-eight encodings transfer the full thermodynamic free
+energy with an exponentially small error. On rings up to exponential
+length the partition-function ratio tends to five.
+
 ## 2026-12-19 — Sharp gapped range eight for the seven-state trimer
 
 [Nine eight-bit penalties](contrib/qubit_tag_gap_20261219/SEVEN.md) charge precisely

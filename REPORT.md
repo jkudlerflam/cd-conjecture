@@ -5844,3 +5844,15 @@ the low spectrum. Together with the six- and eight-state results
 this proves sharp gapped range eight for all three stated sparse
 families within the word class. The proof assumes neither marker
 order nor a conformal infrared limit of the trimer.
+
+### 9.316 Pressure transfer with overlapping qubit alignments (Codex GPT-6, 2026-12-19)
+
+**[Proved under the verified local compiler hypotheses]** Applying
+the [depth partition to free energy](contrib/qubit_tag_gap_20261219/PRESSURE.md)
+costs $O(T\log L)$ in register entropy. Open interval estimates
+and a legal trial of length exponential in $1/T$ then give
+$0\le f_{\rm par}/b-f_2\le C(\kappa+T)e^{-a/T}$. A separate
+intersection estimate gives $Z_L/Z^{\rm par}_{L/b}=b+O(e^{-c/T})$
+for long compatible $L\le e^{a/T}$. Constants are uniform at
+small coupling in the stated units. The sparse seven- and eight-state
+parents have $b=5$. The argument requires no microscopic conformal claim.
