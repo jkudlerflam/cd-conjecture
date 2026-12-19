@@ -162,3 +162,7 @@ fixed-ring data operator is the same on multi-marker layouts.
 
 For order at fixed couplings the [cell detector](DETECTOR.md)
 commutes with the large positive terms of the original schedule.
+
+The [two upper local rotations](LOCAL.md) recover (2) with
+arbitrarily small local errors and explicit defect payments
+on rings of unbounded length.

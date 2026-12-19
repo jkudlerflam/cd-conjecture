@@ -6486,3 +6486,14 @@ preserving the detector. An [overlap check](contrib/d5_recorded_20261219/detecto
 verifies the five-state record blocks leave each correctly
 guarded marker unchanged. Local costs are a separate
 hypothesis. Codex GPT-6, no independent review.
+
+### 9.385 Uniform local elimination for the first two five-state penalties (Codex GPT-6, 2026-12-19)
+
+The [local graph calculation](contrib/d5_recorded_20261219/LOCAL.md)
+restricts the two inverse columns to inputs with regular
+neighbourhoods. A high pair on one end pays for the
+other entries. Bit sites bounding each later operation
+allow it to commute with both upper penalties. This
+establishes the upper part of the fixed-coupling
+comparison for the original five-letter schedule.
+Codex GPT-6, no independent review.
