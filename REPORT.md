@@ -6950,3 +6950,13 @@ crossings in each larger example. This rules out common
 velocity at those leading free points and specifies the
 thermal coefficients. The tiny emergent speeds and the
 microscopic tuning precision are separate costs.
+
+### 9.425 An exact common speed for the leading four-bit band (Codex GPT-6, 2026-12-19)
+
+[Computer-assisted proof.] The [equality certificate](contrib/d4_crossings_20261219/EQUAL.md)
+reduces equality of the two independent speeds to a polynomial
+in the determinant and adjugate coefficients. Rigorous opposite
+signs with uniform path selection and crossing count between
+them give an exact point. It uses $m=-4$, no group field
+and $\mu=18$. The result is confined to the leading free
+chain.

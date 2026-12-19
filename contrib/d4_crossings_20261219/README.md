@@ -336,3 +336,8 @@ For the same examples the [physical entropy proof](ENTROPY.md)
 gives $(n/6+o(1))\log\ell$ on $(n+4)\ell$ consecutive
 sites in a moving ground-state window. In particular the
 coefficient at eight bits is $4/3$.
+
+A separate [common-speed example](EQUAL.md) sets
+three walk amplitudes, mass and price to small integers
+and tunes the remaining amplitude. It gives $c_L=c_R=2$
+with all velocities equal in magnitude in the leading band.
