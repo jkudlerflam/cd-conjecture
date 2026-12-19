@@ -181,3 +181,12 @@ The same probes, stencils and filters are retained for both
 
 The [joint minimax test](COMMON.md) allows a different dimension
 for every diagonal probe while requiring one common speed.
+
+## Resource note for the 256-site runs
+
+The even 18 GB run (18107606) exhausted its allocation
+in 9m28s with exit 0:125 during the first sweep. It had
+passed the entropy check. The [36 GB recipe](wardeven256big.job.json)
+uses the same source, state and measurements with more memory.
+The retry is `cd-vertex-wardeven256big-20261219a`, job 18107635.
+The failed job supplies no fit.
