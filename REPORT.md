@@ -6868,3 +6868,15 @@ walk, mass, field when present, and price. Nearby
 counterexamples to preservation give leading charges
 one, one and two respectively. These tolerances refer
 to the displayed points and restricted family only.
+
+### 9.418 A local high inverse on the four-state bond (Codex GPT-6, 2026-12-19)
+
+[Proved.] The [local proof](contrib/d4_crossings_20261219/LOCAL.md)
+implements the four-letter contact inverse on its three central
+bonds and at most two touching heads. Its generator solves
+the high commutator on the full space with buffered inputs.
+Singleton and isolated test prices pay both the remaining
+source entries and mixed ordinary entries. This supplies a
+uniform replacement for fixed-ring high elimination, including
+the asymmetric walk and the group field. No fixed-coupling
+central charge is inferred.

@@ -2,6 +2,15 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — A local high inverse on the four-state bond
+
+[Proved, fixed couplings.] A finite-depth [local
+reduction](contrib/d4_crossings_20261219/LOCAL.md) recovers
+the same simultaneous contact on clean neighbourhoods of
+the nearest-neighbour four-state chain. Defects still cost
+order $U$, with comparison error $O(\sqrt{\lambda/U}+1/U)$
+per site uniform in length.
+
 ## 2026-12-19 — Quantified tuning of the four-state leading bands
 
 **[Computer-assisted proof.]** [Worst-case relative boxes](contrib/d4_crossings_20261219/RADII.md) around the specified four-, six- and eight-bit points preserve their leading charges through $9\,10^{-6},2\,10^{-12},2\,10^{-21}$ respectively. Explicit changes of $1.03\,10^{-5},2.1\,10^{-12},2.12\,10^{-21}$ reduce the counts without changing spacing. This is point-specific and keeps the high tests fixed.

@@ -302,3 +302,11 @@ are $9\,10^{-6},2\,10^{-12},2\,10^{-21}$ respectively.
 Explicit nearby changes already reduce the count at
 $1.03\,10^{-5},2.1\,10^{-12},2.12\,10^{-21}$. This concerns
 the prescribed contact and hierarchy throughout.
+
+## Uniform local reduction
+
+The [high-scale circuit](LOCAL.md) replaces the fixed-length
+high elimination by local inequalities valid at finite
+couplings and uniform in length. The per-site remainder in
+the lower comparison is $O(\sqrt{\lambda/U}+U^{-1})$.
+High faults keep a positive price of order $U$.
