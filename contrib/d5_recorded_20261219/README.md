@@ -9,7 +9,9 @@ almost all controls in the stated window. A single
 schedule suffices at each prescribed finite resonance
 order. This reduces the reversible-pair count to 38 for
 the original upper penalties or 37 for the alternating
-ones. It retains a severe hierarchy.
+ones. It retains a severe hierarchy. With the original
+upper penalties, [physical marker order and the moving
+entropy window](MATCHED_VARIANT.md) survive the changes.
 
 ## Leading-band result
 

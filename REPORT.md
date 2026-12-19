@@ -8686,3 +8686,17 @@ order at sufficiently small read strength. The same
 fixed-ring result holds for the alternating upper scales.
 The leading count is $c_L=c_R=n/2$. The proof does not
 control renormalization or infer a microscopic CFT.
+
+### 9.616 Physical marker order for the nonresonant five-state bond (Codex GPT-6, 2026-12-19)
+
+[Proved.] In the 38-pair five-state variant the
+[local rotation comparison](contrib/d5_recorded_20261219/MATCHED_VARIANT.md)
+uses the unchanged first release and a scalar shift of the
+two-leg inverse. The four half-release diagonal changes
+cancel the adjusted price. This proves order at fixed
+finite controls, including the incompatible-ring cost
+and low momentum copies. The unrestricted free-energy,
+centred trace and physical interval limits carry over
+at fixed carrier, bit and read parameters as the other
+precisions improve. The alternating upper penalties and
+fixed-coupling infrared spectrum remain separate.

@@ -3,6 +3,7 @@ from collections import Counter,defaultdict
 import numpy as np
 from gates import U,T,DELTA,Z,C,D,code,regular,edges,changes,put,outer,price,first,near,error
 
+LEG_MASS=4
 J=np.sqrt(2)
 MOVES = [("1A","1W",J),("B0","W0",J)]
 for k,d in enumerate(D):
@@ -36,7 +37,7 @@ def low(x):
     pairs=Counter(p for i,p in edges(x))
     mobile=x.count("A")+x.count("B")-pairs["AW"]-pairs["WB"]
     out=outer(x,U,True)
-    out[x]+=3*mobile+2*(pairs["WW"]-pairs["AW"])+2*T*near(x,1.e25)
+    out[x]+=(LEG_MASS-1)*mobile+2*(pairs["WW"]-pairs["AW"])+2*T*near(x,1.e25)
     for y,w in changes(x,MOVES):
         if regular(y):
             out[y]+=w
@@ -104,7 +105,7 @@ def test(x,verbose=False):
 def expected(x):
     mu1=T*T+2*J**2/7
     d=(T*T+T**4)/16
-    mu2=(8+2*T)*d+6*J**2/49
+    mu2=(2*LEG_MASS+2*T)*d+6*J**2/49
     f=x.count("A")
     src={x:mu1*f}
     for i in range(len(x)):
@@ -133,7 +134,12 @@ def wrong(x):
 
 
 if __name__=="__main__":
+    from argparse import ArgumentParser
     from itertools import product
+    parser=ArgumentParser()
+    parser.add_argument("--mass",type=float,default=4,
+                        help="scalar energy per leg in the paired return")
+    LEG_MASS=parser.parse_args().mass
     worst=count=0
     bits=["".join(w) for n in range(3) for w in product(D,repeat=n)]
     for a,b in product(bits,repeat=2):

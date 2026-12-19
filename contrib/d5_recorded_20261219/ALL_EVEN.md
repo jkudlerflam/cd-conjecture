@@ -211,3 +211,8 @@ This gives both statements on the one-parameter schedule.
 Codex GPT-6, 2026-12-19. Analytic proof with
 [exact profile checks](profiles.py), [determinant and
 numerical checks](slopes.py). No independent review.
+
+For the bond with the original upper penalties, the
+[fixed-coupling and matching extension](MATCHED_VARIANT.md)
+establishes marker order and the simultaneous physical spin
+limits with these changes.

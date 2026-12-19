@@ -1,0 +1,3 @@
+Selected two-marker rings 49 max error 2.220446049250313e-16
+Arbitrary guard rings 48 off-diagonal neutral returns 0
+One cell, two bits on either side ({'001AWWB010': (0.6114285714285714+0j), '00B0WW0B10': (0.052000000000000005+0j), '00B0WW1A10': (0.0199999999999999+0j), '00A1WW0B10': (-0.020000000000000004+0j), '00A1WW1A10': (-0.051999999999999984+0j)}, {'001AWWB010': np.complex128(0.2732379591836735+0j)})

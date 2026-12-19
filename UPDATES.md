@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Physical marker order for the nonresonant five-state bond
+
+[Proved.] With the original upper penalties, the
+[nonresonant variant](contrib/d5_recorded_20261219/MATCHED_VARIANT.md)
+keeps fixed-coupling marker order and the physical interval
+entropy coefficient $n/6$ in a simultaneous limit. The
+spin reference uses the new actual velocities and beta gap.
+
 ## 2026-12-19 — Nonresonant leading Majorana modes at every even size on five states
 
 [Proved.] A [nearest-neighbour five-state variant](contrib/d5_recorded_20261219/ALL_EVEN.md)
