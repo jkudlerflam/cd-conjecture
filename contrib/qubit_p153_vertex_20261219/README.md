@@ -191,3 +191,8 @@ The [five-array minimax certificate](TRANSPORT.md)
 finds two-speed transport at 0.912% correction for
 each 256-site state. A shared transport matrix across
 both parities requires 1.238% to the displayed precision.
+A [simultaneous local fit](PARITIES.md) of the derivative
+arrays, energy and flux in both 256-site parities needs
+2.94738% relative correction with the measured middle
+covariances fixed. The [residuals with separate current
+bases](SEVEN.md) are slightly smaller.

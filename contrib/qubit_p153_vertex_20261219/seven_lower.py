@@ -25,7 +25,7 @@ def gram(key):
     return rows(key), B*L, B*h, B*f, norm(h)**2, norm(f)**2
 
 
-def dual(data, t, w):
+def dual(data, t, w, extra=None):
     """Eliminate all corrected derivative entries from a quadratic lower bound."""
     Z,L,h,f,hh,ff = data
     assert len(w) == 7 and min(w)>0
@@ -34,6 +34,8 @@ def dual(data, t, w):
     R = [(x-z)*u for x,z,u in zip(F,Z,c)]
     P, S = R[1]*G.inv(), R[4]*G.inv()
     Q = (R[3]+S*D)*G.inv()
+    if extra is not None:
+        P,Q,S = extra(Z,c,P,Q,S)
     a,b = w[5]/hh, w[6]/ff
     H = arb_mat(20,20)
     for i in range(10):

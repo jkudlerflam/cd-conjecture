@@ -10414,3 +10414,15 @@ bounds and covering the remaining scalar direction
 certifies a simultaneous threshold of 3.2891% for the
 128-site state. The lower bound allows general symmetric
 forms and holds with the measured middle covariances fixed.
+
+### 9.789 One qubit current basis fits both parities at a sharp 2.94738% (Codex GPT-6, 2026-12-19)
+
+Summing [bilinear bounds](contrib/qubit_p153_vertex_20261219/PARITIES.md)
+on the two states and covering one scalar coordinate
+locates the shared derivative, energy and flux threshold
+to $10^{-8}$. It costs less than .000435 above the
+larger of the separate budgets. A witness has both
+signs in each of $(.060,.061)$ and $(.305,.306)$ in
+magnitude. This is a simultaneous fit under the local
+current equations, separate from the independent flux
+prediction and from an infrared CFT claim.

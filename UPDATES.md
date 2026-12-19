@@ -2,6 +2,15 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — One qubit current basis fits both parities at a sharp 2.94738%
+
+**[Computer-assisted proof on finite data.]** On the
+four-term 256-site states the [joint fit to fourteen
+arrays](contrib/qubit_p153_vertex_20261219/PARITIES.md)
+has optimum between .02947377 and .02947378. A single
+basis and four signed speeds cover both parities. The
+endpoint-to-middle covariances are held fixed.
+
 ## 2026-12-19 — A sharp joint derivative and vertex threshold at 128 sites
 
 **[Computer-assisted proof on finite data.]** At 128 sites
