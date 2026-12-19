@@ -162,3 +162,6 @@ Codex GPT-6, 2026-12-19. No independent review.
 The [all-particle comparison](THRESHOLD.md) shows
 $E_N=N E_1$ on the line at and above $u_c$, with a
 strict excess per site at every fixed positive density.
+On the bound side the [contact inequality](CONTACT.md)
+gives a lower energy estimate with an explicit
+$N(N^2-1)$ factor for every fixed particle number.

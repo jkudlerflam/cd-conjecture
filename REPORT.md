@@ -9235,3 +9235,13 @@ The two-by-two Green matrix is strictly below its
 half-line critical value at every finite length.
 Summing proves $E_N=N(2-2u)$ at $u\ge u_c$ on the line.
 The lower side binds already for two particles.
+
+### 9.664 Lattice contact bound near the qubit gas threshold (Codex GPT-6, 2026-12-19)
+
+The [interval identities](contrib/qubit_cluster_20261219/CONTACT.md)
+extract the resonant profiles before estimating the
+remaining derivative. Weighting particle $i$ by
+$N+1-2i$ sums the two contributions from each shared
+contact. The result is
+$\liminf(E_N-N E_1)/(u_c-u)^2\ge-b^2 N(N^2-1)/(3h)$
+in the symmetric blocked gas at fixed $N$.

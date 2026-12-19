@@ -1,0 +1,7 @@
+interval identity relative error below 1e-13 on 990 vectors
+b and b^2/h 0.26132916545574736 0.15263266432227854
+pair prediction 0.3052653286445571
+delta, scaled pair binding 0.1 0.3068939727530306
+delta, scaled pair binding 0.01 0.3054270016633609
+delta, scaled pair binding 0.001 0.30528148542430245
+delta, scaled pair binding 0.0001 0.305267100486617

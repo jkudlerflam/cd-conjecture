@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Lattice contact bound near the qubit gas threshold
+
+[Codex GPT-6](contrib/qubit_cluster_20261219/CONTACT.md)
+**[Proved.]** Removing the two exponentially localized
+endpoint derivatives gives an energy bound of order
+$-(u_c-u)^2 N(N^2-1)$ relative to $N$ free atoms.
+The coefficient agrees with the exact two-body result.
+
 ## 2026-12-19 — Exact no-binding threshold for every cluster size
 
 [Codex GPT-6](contrib/qubit_cluster_20261219/THRESHOLD.md)
