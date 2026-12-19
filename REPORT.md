@@ -6794,3 +6794,14 @@ This implies a necessary correction above 1.466% in
 some neutral moment under independent relative errors.
 The two-current residuals vary strongly with placement.
 The four-window data do not fix an asymptotic phase dictionary.
+
+### 9.412 A four-state wall that couples both mobile heads (Codex GPT-6, 2026-12-19)
+
+[Four-state junction](contrib/d4_domain_reader_20261219/JUNCTION.md).
+The wrong XY states mix while the reversed wall test
+uses a rotated Pauli axis. The high inverse reads species
+$X$ from the preceding tape and $Y$ from the next one.
+A two-component source removes all dependence on exterior
+bits in the no-contact sector. The joint terminal coupling
+has determinant above $10^{-5}$ before its common scale.
+This is a fixed-ring Schur result, without a charge claim.

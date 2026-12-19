@@ -206,3 +206,13 @@ leaving $2^{n/2}$ states and a polynomial gap bound.
 A [direct-step bound](NEUTRAL.md) rules out adding a
 neutral third reader on the same two boundary sites
 while retaining the two-state table on one bond step.
+
+## Coupling both paths at once
+
+A [different virtual swap](JUNCTION.md) acts at YX,
+with unequal energies and mixing on the forbidden
+XY states. Its return couples both terminal species
+at once, with a positive determinant for the joint
+coefficient matrix, while leaving ordinary bits
+untouched. It uses the same four letters and interaction
+range. This is a separate choice of high and low terms.
