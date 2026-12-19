@@ -9384,3 +9384,14 @@ splitting rate. A trimer remains below every breakup up to
 $b_*+\alpha v^8$ for any fixed $0<\alpha<81/8$ and sufficiently
 small $v$. This establishes preemption asymptotically without
 a finite basis assumption for the true eigenstates.
+
+### 9.678 One signed transition removes a cubic field from the four-state tape (Codex GPT-6, 2026-12-19)
+
+For the [four-state signed release](contrib/d4_signed_release_20261219/README.md)
+a real two-generator congruence closes the one-head inverse
+to all orders on the selected tapes. The unsupplemented release
+has a strictly negative third-order first-bit coefficient at
+both existing parameter schedules. The extra reversible pair
+preserves the second-order spacing comparison and removes that
+splitting with no new real control. Multi-head returns and a
+growing central charge require separate work.

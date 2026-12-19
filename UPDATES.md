@@ -2,6 +2,15 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — One signed transition removes a cubic field from the four-state tape
+
+[A direct calculation](contrib/d4_signed_release_20261219/README.md)
+finds a nonzero third-order field on the first bit at every
+length in the one-sided four-state selector. Adding
+$-\,|0B\rangle\langle A0|$ and its adjoint at release strength
+leaves the selected spacings unchanged and makes every one-head
+return scalar.
+
 ## 2026-12-19 — The tilted trimer window persists at arbitrarily weak hopping
 
 [An exact expansion](contrib/qubit_cluster_20261219/SPLIT.md) locates the

@@ -1,0 +1,7 @@
+extra directed transitions by ring length 5-8 110 444 1638 5920
+1 old X1 coefficient -0.04485967 both new scalar tests below 1e-11
+2 old X1 coefficient -0.049855497 both new scalar tests below 1e-11
+3 old X1 coefficient -0.044817653 both new scalar tests below 1e-11
+4 old X1 coefficient -0.038309156 both new scalar tests below 1e-11
+5 old X1 coefficient -0.032408084 both new scalar tests below 1e-11
+6 old X1 coefficient -0.027484341 both new scalar tests below 1e-11
