@@ -2,6 +2,15 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Seven-state successive releases and a wider spacing interval
+
+**[Proved, iterated leading coefficient.]** The [physical
+chain](contrib/d7_sequential_20261219/CHAIN.md) realizes
+noncrossing motion and selects every even $n$, giving free
+$c_L=c_R=n/2$. A mass adjustment makes the second-order
+price interval of order $n^{-2}$. High penalties, weak
+couplings and the fixed-volume limit order remain.
+
 ## 2026-12-19 — A seven-state local memory with a joint discount
 
 **[Proved, fixed rings.]** Two [nearest-neighbor

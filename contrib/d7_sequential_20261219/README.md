@@ -14,6 +14,11 @@ at least four, first sending $U$ to infinity, then $N$ to infinity.
 Finite-coupling estimates uniform in the length and a microscopic
 CFT do not follow from these eliminations.
 
+The [full chain](CHAIN.md) selects every even tape length and
+gives leading free $c_L=c_R=n/2$ by single releases. Its
+rescaled carrier and memory energies yield a polynomial
+marker-price interval at second order.
+
 ## Bonds
 
 Use data $0,1$, carriers $A,B$ (class $C$), memory $M_A,M_B$

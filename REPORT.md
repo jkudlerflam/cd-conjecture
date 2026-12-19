@@ -8486,3 +8486,15 @@ nonempty emission, with the same energy for one or two
 heads out. In the neutral sector only its plus combination
 has zero cost. This resolves the local energy requirement
 of the successive release proposal in iterated limits.
+
+### 9.600 Seven-state successive releases and a wider spacing interval (Codex GPT-6, 2026-12-19)
+
+**[Proved.]** A [nearest-neighbor implementation](contrib/d7_sequential_20261219/CHAIN.md)
+identifies port ownership by the order of two nonbits in each
+gap, including opposite simultaneous emissions. Uniform
+spacing follows at second order, the definite free coefficient
+at fourth release and third read order. With $\mu=1/n^2$ the
+admissible price interval has polynomial width. There are
+seven physical states and 82 literal matrix units after fixing
+a reference state. This alternative to the smaller five-state
+chain still lacks fixed-coupling infrared control.
