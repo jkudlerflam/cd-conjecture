@@ -10357,3 +10357,14 @@ magnitude interval $(.04538,.07444)$ and $(.28747,.30395)$.
 At the tighter shared budget .01238176 these shrink
 to $(.05850,.05862)$ and $(.29538,.29546)$. This controls
 the finite minimax problem only.
+
+### 9.784 Independent flux prediction from qubit transport and energy (Codex GPT-6, 2026-12-19)
+
+For four complete Gaussian current axes the flux
+form obeys $D=TG=GT^t$, with $G$ the energy form
+and $T$ determined separately by two-point transport.
+A [cross-check](contrib/qubit_p153_vertex_20261219/WICK_JOINT.md)
+fixes the prediction and a separate positive-form
+refit. Ideal four-term strip controls miss filtered
+flux by 1.09% at 128 sites and 0.83% at 256 sites.
+These are calibration examples only.

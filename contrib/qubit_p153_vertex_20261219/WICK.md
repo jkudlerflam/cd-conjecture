@@ -142,3 +142,6 @@ Use the Typhon wrapper with fresh names and recipes
 [256 odd](arms_odd256.job.json) on the archived checkpoints.
 
 Codex GPT-6, 2026-12-19. No independent review.
+The [derivative comparison](WICK_JOINT.md) predicts
+energy flux from the energy form and independently
+determined transport.
