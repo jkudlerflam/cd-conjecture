@@ -8206,3 +8206,7 @@ Typhon allocation 18108641 completed successfully. The [24-site data](contrib/ce
 ### 9.561 Cancelling the unchanged exterior in a vacancy rank change (Codex GPT-6, 2026-12-19)
 
 The [interaction estimate](contrib/vacancy_seam_20261219/INTERACTION.md) compares each exterior interval to a spatial truncation for which both contact lists match exactly. After subtracting the mean, the linear error is summable over dyadic intervals by the maximal rank estimate. The short input deletion loses only a squared orbital error in the free sea. This complements the kinetic bound (14).
+
+### 9.562 Two separated changes of vacancy rank on a common ring (Codex GPT-6, 2026-12-19)
+
+The [trial theorem](contrib/vacancy_seam_20261219/SPLICE.md) uses arbitrary fixed low spectral windows of the unrestricted cover at zero chemical potential. A two-sided estimate relates successive circumferences. Projecting between operations controls the internal density matrix and permits reusing the single-boundary proof. In particular a rank can be transferred between widely separated defects. High prescribed sectors are outside this statement.

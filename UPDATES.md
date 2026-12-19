@@ -2,6 +2,10 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Two separated changes of vacancy rank on a common ring
+
+[Proved, near the unrestricted minimum.] A [finite sequence of insertions and deletions](contrib/vacancy_seam_20261219/SPLICE.md) transfers material energy differences with coefficient $J(1/2-2/\pi^2)$ and error $o(J)$ uniform in all separations. Net zero rank change keeps the physical circumference.
+
 ## 2026-12-19 — Cancelling the unchanged exterior in a vacancy rank change
 
 [Proved.] For a single [anchored change](contrib/vacancy_seam_20261219/INTERACTION.md), the occupied interaction changes by its full-contact material value times $J(1/2-2/\pi^2)$ up to $o(J)$ in the stated limits. The bound is independent of the unchanged exterior length.
