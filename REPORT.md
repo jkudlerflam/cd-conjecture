@@ -8430,3 +8430,14 @@ This excludes an open coefficient region containing the
 ordinary four-, six- and eight-bit members and the signed
 ten- and twelve-bit members. Two coefficients also give
 a quantitative speed ratio bound.
+
+### 9.595 Classifying and selecting doubled four-state levels (Codex GPT-6, 2026-12-19)
+
+**[Proved.]** With nonzero mass, three or more bits and an
+invertible nonmonomial hop, a [multiple level](contrib/d4_crossings_20261219/DOUBLE.md)
+requires zero group field and a specific two by two congruence
+at one sine resonance. The zero-mass rule includes a central
+double root at even length. A [length-selecting family](contrib/d4_crossings_20261219/DOUBLE_CELL.md)
+at the first resonance keeps $2^{n+1}$ states per tape. The
+first contact uses at most four Clifford directions. The usual
+simple-ground velocity certificates do not apply to this space.

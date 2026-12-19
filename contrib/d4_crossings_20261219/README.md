@@ -421,3 +421,9 @@ term has an explicit determinant test in that case.
 The [Bézout formula](BEZOUT.md) uses just the lowest
 spectral root for the transfer and handles repeated
 excited levels with two positive systems per channel.
+
+The [multiplicity classification](DOUBLE.md) handles all
+levels from three bits on for nonmonomial hops. A
+[doubled ground space](DOUBLE_CELL.md) is selectable at
+every such length. Its first wall contact leaves a tensor
+multiplicity of at least $2^{n-1}$ per cell.

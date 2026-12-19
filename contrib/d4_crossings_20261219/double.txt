@@ -1,0 +1,6 @@
+11136 exact multiplicity comparisons {-1: 256, 0: 9984, 1: 896}
+n 2 h (36, 144, -80, 180) m -160 F 35 double root -270
+n 4 h (6, 16, -16, 24) m -15 F 0 double root -25
+n 4 h (2, 3, -3, -6) m 2 F 0 double root 1
+n 4 h (3, 2, -2, 4) m -1 F 0 double root -7
+four-bit double-ground spacing verified, tail from 20

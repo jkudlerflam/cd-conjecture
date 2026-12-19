@@ -1,0 +1,7 @@
+4 bits, multiplicity 32 gap 2.64849571 lower bound 2.53589838
+3 bits, multiplicity 16 gap 0.57958055 lower bound 0.55623059
+3 bits, multiplicity 16 gap 0.57958055 lower bound 0.55623059
+4 bits, multiplicity 32 gap 0.40273931 lower bound 0.38742892
+4 bits, multiplicity 32 gap 0.40273931 lower bound 0.38742892
+5 bits, multiplicity 64 gap 0.29650886 lower bound 0.28598006
+5 bits, multiplicity 64 gap 0.29650886 lower bound 0.28598006
