@@ -22,7 +22,8 @@ independent dimer records and rules out $B d A$ for each bit $d$.
 Here $B d A$ is allowed, so a generic hopping term could split a
 dimer. No spacing or central charge follows from the constraint
 alone. A [modified bond](WALK.md) now prevents splitting
-under ordinary hops. The motivation is to store a perfectly correlated pair
+under ordinary hops. A [trimer correction](CONTACT.md)
+allows a rank-one read or the full read on dimers only. The motivation is to store a perfectly correlated pair
 of species without additional physical letters for either record.
 
 ## Physical interaction

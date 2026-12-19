@@ -8519,3 +8519,14 @@ retaining the full bulk table. The resulting factor is one
 minus the number of exterior carriers. Ordinary motion can
 never see two such carriers in a legal transition. Both
 can occur for one direction of species change.
+
+### 9.603 A full five-state read on stationary matched dimers (Codex GPT-6, 2026-12-19)
+
+**[Proved.]** In the [matched memory chain](contrib/d5_matching_20261219/CONTACT.md)
+one trimer channel corrects a rank-one dangerous hop block
+while retaining both marker lengths. Two channels give an
+arbitrary block on the dimer-only space. Their diagonal prices
+can give independent endpoint costs at both records. An exact
+one-head test includes all 3,072 columns through six data
+bits. Readout turns, emission and spacing remain separate
+tasks.

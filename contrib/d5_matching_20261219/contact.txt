@@ -1,0 +1,14 @@
+two channels False root (-0.1793319734488994+0.5507044334654649j)
+length  inputs   intermediate   changing-mask
+5 80 12 16
+6 229 52 68
+7 618 150 200
+8 1801 514 684
+9 5248 1659 2212
+two channels True root (-0.2003034253023268+0.715539761852168j)
+length  inputs   intermediate   changing-mask
+5 80 24 32
+6 228 104 136
+7 614 300 400
+8 1789 1028 1368
+9 5206 3312 4416

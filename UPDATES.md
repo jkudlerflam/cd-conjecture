@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — A full five-state read on stationary matched dimers
+
+**[Proved, fixed-ring limits.]** Two [virtual three-letter
+runs](contrib/d5_matching_20261219/CONTACT.md) cancel the
+double-contact shift. With just matched dimers the complete
+edge read and independent scalar endpoint prices survive.
+Keeping the long markers allows a rank-one flip block.
+
 ## 2026-12-19 — Ordinary motion preserving both matched markers
 
 **[Proved, iterated limits.]** A [complex five-state bond](contrib/d5_matching_20261219/WALK.md)

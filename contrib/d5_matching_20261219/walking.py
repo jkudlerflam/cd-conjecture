@@ -7,28 +7,27 @@ D = "01"
 C = "BA"
 
 
-def tables(r):
-    a = 1/8
+def tables(r, a=1/8, b_right=1/8, x=2, bb=None, aa=None):
     dl = {"0": 1/r, "1": r, "A": 1/2, "B": a}
-    dr = {"0": 1/r, "1": r, "B": 1/2, "A": a}
+    dr = {"0": 1/r, "1": r, "B": 1/2, "A": b_right}
     sigma = r + 1/r
     delta = r - 1/r
     H = .5
     Q = 1 + a*sigma + a*a
-    x = 2
+    P = 1 + b_right*sigma + b_right*b_right
     z = H*Q/x
     chi = (x-a-1j)/(z-a+1j)
-    b = a-1j
+    b = b_right-1j
     k = b + chi*b.conjugate()
-    disc = sqrt(k*k - 2*chi*Q)
+    disc = sqrt(k*k - 2*chi*P)
     u = min(((-k+disc)/2, (-k-disc)/2), key=abs)
     y = u + b
-    w = (H*Q/u).conjugate() + b
-    left = {"0": (1/r+1j,)*2, "1": (r+1j,)*2, "B": (x, z), "A": (0, 0)}
+    w = (H*P/u).conjugate() + b
+    left = {"0": (1/r+1j,)*2, "1": (r+1j,)*2, "B": (x, z.conjugate()), "A": (0, 0)}
     right = {"0": (0, 0), "1": (0, 0), "B": (0, 0), "A": (y, w)}
     ell = {"0": H/r, "1": H*r, "B": H*a}
-    rho = {"0": H*r, "1": H/r, "A": H*(sigma-a)+y+w.conjugate()}
-    scale = {"B": Q/(4*(H*Q-abs(u)**2)), "A": 1/(4*(H-z*z/Q))}
+    rho = {"0": H*r, "1": H/r, "A": H*(sigma-b_right)+y+w.conjugate()}
+    scale = {"B": P/(4*(H*P-abs(u)**2)), "A": 1/(4*(H-abs(z)**2/Q))}
     for i, j in product(D+"B", D+"A"):
         v = [(left[i][k]+right[j][k]) for k in range(2)]
         assert abs(v[0]*v[1].conjugate()/(dl[i]+dr[j]) - ell[i]-rho[j]) < 1e-13
@@ -41,9 +40,13 @@ def tables(r):
 
     assert abs(h("0BA") - h("1BA") - delta/4) < 1e-13
     assert abs(h("BA0") - h("BA1") - delta/4) < 1e-13
+    if bb is None:
+        bb = 2-1/(4*r)
+    if aa is None:
+        aa = 1/(a+b_right)-1/(2*r)-bb
     p = {"BA": 1/(2*r)-h("1BA")-h("BA1"),
-         "BB": 2-1/(4*r)+h("1BA")-h("0BB")-h("BBA"),
-         "AA": 2-1/(4*r)+h("BA1")-h("AA1")-h("BAA")}
+         "BB": bb+h("1BA")-h("0BB")-h("BBA"),
+         "AA": aa+h("BA1")-h("AA1")-h("BAA")}
 
     def cost(letters):
         value = 0
@@ -57,6 +60,7 @@ def tables(r):
         k = C.index(s)
         return (left[i][k] + right[j][k])/(dl[i]+dr[j])
 
+    vertex.root = u
     vertex.weights = {s: sqrt(a).real for s, a in scale.items()}
     return cost, h, p, vertex
 
