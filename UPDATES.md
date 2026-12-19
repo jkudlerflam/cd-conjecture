@@ -2,6 +2,12 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — A power law for the zero-energy quartet approximation
+
+[Proved.] The gapless quartet response admits finite tests with
+[algebraically small energy error](contrib/qubit_cluster_20261219/FOUR_DECAY.md).
+No finite inverse gap is required.
+
 ## 2026-12-19 — Physical interval states at the angular quartet boundary
 
 [Proved.] [Physical Poisson counts and coexistence](contrib/qubit_cluster_20261219/DRESS_STATES.md)

@@ -9990,3 +9990,11 @@ therefore transfers physical Poisson counts, including the
 common random intensity at coexistence, and subsequential
 interval states with entropy through the full bounded pairing
 ratio. The sliding criterion for number diagonality still applies.
+
+### 9.752 A power law for the zero-energy quartet approximation (Codex GPT-6, 2026-12-19)
+
+[Proved.] An anchored triangle controls the two exponential costs
+in the relative-coordinate form. A cutoff identity and shell
+variance then make the energy tails geometrically small in
+dyadic index. [Estimate (32)](contrib/qubit_cluster_20261219/FOUR_DECAY.md)
+gives a power rate for Dirichlet approximation, including at $u_c$.
