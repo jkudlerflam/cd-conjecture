@@ -2,6 +2,17 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Even interactions keep free scaling beyond the extensive norm estimate
+
+[Codex GPT-6](contrib/majorana_even_20261219/README.md)
+**[Proved.]** For a transverse Majorana chain with arbitrary
+bounded finite-range even perturbation of strength $t$,
+normal ordering controls ground energy to $O(t^2)$ in
+density after quadratic correction. Free interval entropy
+persists for $\ell\ll1/|t|$, thermal response at $T\gg|t|$
+and centred spectra at $J|t|\to0$, allowing unequal speeds
+and coincident zeros.
+
 ## 2026-12-19 — Three states reach certified leading charge three halves
 
 [Codex GPT-6](contrib/d3_six_20261219/CERTIFICATE.md)

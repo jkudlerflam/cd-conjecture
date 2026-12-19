@@ -8876,3 +8876,15 @@ other controls set by the tuning equations, both endpoint
 kernels split linearly and an interior pair persists. This
 upgrades the numerical test to leading free $c_L=c_R=3/2$.
 No interacting fixed-hopping CFT is asserted.
+
+### 9.631 Even interactions keep free scaling beyond the extensive norm estimate (Codex GPT-6, 2026-12-19)
+
+[Even perturbation estimate](contrib/majorana_even_20261219/README.md)
+and [limits](contrib/majorana_even_20261219/LIMITS.md).
+**[Proved.]** Splitting three creation fields at their largest
+energy gives a summable bound for the Wick remainder in arbitrary
+states. After incorporating the induced quadratic symbol the
+old quasiparticle density is $O(\sqrt\varepsilon+|t|+1/J)$
+at excess density $\varepsilon$. This improves simultaneous
+thermal, entropy and finite-level windows. A fixed-coupling
+interacting CFT does not follow.
