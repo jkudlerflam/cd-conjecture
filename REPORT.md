@@ -7165,3 +7165,14 @@ with speed ratio about 6.41. The fixed-ring proof has
 severe parameter precision and scale separation. This
 does not prove an unbounded count or the interacting
 microscopic infrared theory.
+
+### 9.443 At 128 sites one pair amplitude per quadrature predicts mixed four-point data (Codex GPT-6, 2026-12-19)
+
+[Numerical.] The [two-span contraction](contrib/qubit_pair_vertex_20261219/spans_even128.txt)
+matches the earlier distance-two data and the archived
+distance-three means. A common-amplitude fit to two-
+and four-point entries costs 0.585% at 128. Holding
+out all mixed four-point ratios gives a maximum
+discrepancy below 1.012% from the separately calibrated
+two-point prediction. Operator proportionality and a
+Gaussian vertex law are different tests.

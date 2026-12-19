@@ -89,3 +89,52 @@ product minimax for each span separately. A CSV column
 index zero denotes identity. Indices 1–4 denote
 $B_2,K_2,B_3,K_3$ at the first location, 5–8 at the
 shifted location when present.
+
+## 128 sites, even sector
+
+**[Numerical.]** The 128-site pilot
+`cd-pvspans-even128-20261219a` (Slurm 18108289)
+completed with exit 0:0 on four CPUs in 9m10s.
+The source and record hashes match, the distance-three
+one-point discrepancy is below $2.4\,10^{-16}$, and
+the shared distance-two entries agree exactly as saved.
+The maximum absolute odd entry before imposing zero is
+$4.0\,10^{-11}$ to two significant figures.
+[313 even entries including identity](spans_even128.csv),
+[fit output](spans_even128.txt).
+
+The joint two-point and four-point fit needs a largest
+relative correction of 0.584985% (rounded), with one
+witness $r_B=-0.72414,r_K=1.13484$. With first and
+third moments also included this rises to 1.22709%.
+The negative sign for B and positive sign for K refer
+to the specified physical quadratures and staggering.
+The neutral product minimax ratio is 1.10823 on span
+two and 1.11499 on span three.
+
+For a held-out check choose witness ratios from the
+two-point B and K rows separately. These give
+$r_B=-0.72540607$ and $r_K=1.13751448$. Predict each
+mixed-span four-point entry from its all-span-two
+reference and the product of the relevant ratios.
+Across the 120 nonreference entries the largest
+$|\text{observed}/\text{predicted}-1|$ is below 1.012%.
+Allowing a separate best normalization for each of the
+eight rows gives maximum relative correction below
+0.761%. The spans can be close to proportional without
+obeying the Gaussian identities exactly.
+
+Finally take $B_2+i\sqrt t K_2$ and
+$B_3+i\sqrt t (r_B/r_K)K_3$, using the ratio rounded
+to eight decimals. This aligns the two axes if the
+common-amplitude model holds. Across all sixteen choices
+of spans the 48 neutral identities give best product
+ratio 1.115108 to within $10^{-6}$, with witness
+$t=0.7868623$. This last optimization is conditional
+on the specified alignment.
+
+Run `python3 inspect_spans.py spans_even128.csv`
+and `python3 predict.py spans_even128.csv` in
+about one second each. The first two lines of the
+fit output require the NPZ export. [Prediction script](predict.py)
+and [output](predict_even128.txt).
