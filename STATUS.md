@@ -102,8 +102,10 @@ guarded version](contrib/d4_long_marker_20261219/FINITE.md)
 has physical period $N+6$ at fixed finite couplings for
 every $N$ with both reads active. An [equal two-sided
 version](contrib/d4_long_marker_20261219/BOTH.md) selects
-$N$ bits in successive limits. These selectors leave
-intercell data dynamics open.
+$N$ bits in successive limits. With [a signed release and scaled reads](contrib/d4_signed_release_20261219/PASSAGE.md)
+the one-sided selector produces a diagonal interaction between
+neighbouring tapes at sixth order, including a nonzero term
+on $2n-2$ bits for every $n\ge3$. Its infrared theory remains open.
 A separate [four-state nearest-neighbor wall](contrib/d4_domain_reader_20261219/PAYLOAD.md)
 selects every even tape length at leading order and now
 couples its data through a full-rank quadratic Majorana transfer.

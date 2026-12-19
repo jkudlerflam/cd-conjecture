@@ -1,0 +1,3 @@
+3 physical graphs 64 mixed gain at tied prices 7.784412004e-12
+4 physical graphs 4 mixed gain at tied prices 3.755129541e-10
+5 physical graphs 4 mixed gain at tied prices 4.353204686e-09

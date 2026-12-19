@@ -9405,3 +9405,14 @@ the reads have strength proportional to the release. Odd
 orders vanish by B parity. The scalar result also holds
 without the two stationary reads, leaving nine reversible
 pairs with the tied guards.
+
+### 9.680 A four-state marker couples arbitrarily long tapes at sixth order (Codex GPT-6, 2026-12-19)
+
+At the first data order of the [signed one-sided selector](contrib/d4_signed_release_20261219/PASSAGE.md)
+a marker becomes four ordered singletons. The allowed contacts
+of the first two depend on bits from both neighbouring tapes.
+An inverse on this graph expands in positive walks, giving
+strict mixed differences and a nonzero term of degree $2n-2$.
+One-cell processes cannot cancel these interactions. The
+intercell term is diagonal. The result concerns the fixed-ring
+high and weak limits on four physical states.

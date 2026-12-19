@@ -159,3 +159,7 @@ Codex GPT-6, 2026-12-19. No independent review.
 [Two-carrier returns](DOUBLE.md) need a further adjustment.
 Scaling both stationary reads with the release keeps the
 selected bits degenerate through fifth order.
+At [sixth order](PASSAGE.md) a four-run can dissolve.
+The resulting interaction is diagonal across a marker,
+with strictly nonzero mixed differences between every bit
+on the left and the first $n-2$ on the right for $n\ge3$.
