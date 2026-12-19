@@ -9340,3 +9340,13 @@ The resulting scaled polynomial has vacuum entry $-2\mu-14/3$
 per site at relative order two before mixing by the alternating
 pair source. The full-spin energy-density remainder is bounded by
 $C|\epsilon|^6$ in penalty units.
+
+### 9.674 A uniform low-density estimate for number change in the qubit chain (Codex GPT-6, 2026-12-19)
+
+For the [symmetric blockade qubit line](contrib/qubit_cluster_20261219/SOURCE.md)
+one inverse on odd separations suffices to remove the vacuum
+component of the cubic source. The remaining raising operators
+require a spectator, so their output has a local triple.
+After vacuum subtraction the scaled comparison error is bounded
+in form by $\eta\mathcal M+C\eta^{-1}(\epsilon^2 N+\epsilon^4 L)$
+up to boundary terms. The argument uses no many-body level spacing.

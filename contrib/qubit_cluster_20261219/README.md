@@ -195,3 +195,7 @@ $\rho^3/\log(e/\rho)$.
 For the [microscopic nearest-neighbour chain](REDUCTION.md)
 the projection through fifth order has a uniform sixth-order
 energy-density error and retains the leading number-changing source.
+The [alternating pair source](SOURCE.md) can be removed
+on the vacuum by an exponentially decaying rotation.
+The remaining cubic term is bounded by the critical
+three-particle cost and the mean particle count.
