@@ -8258,3 +8258,7 @@ The [trial theorem](contrib/vacancy_seam_20261219/SPLICE.md) uses arbitrary fixe
 ### 9.574 Adding the vacancy entropy on physical intervals (Codex GPT-6, 2026-12-19)
 
 [Proved, using the XX entropy and conditional continuity bounds.] A [long buffer](contrib/vacancy_seam_20261219/ENTROPY.md) reduces the mutual information between interval charge and the ordered material window to $O(\log\log\ell)$. Counting fluctuations then cost $O(\sqrt{\log\ell})$ in entropy. The weak-coupling, low-window statement adds the fast contribution to the actual uniformly rooted material entropy. It does not assume that the latter is an equilibrium state of the isolated Hamiltonian.
+
+### 9.575 Physical vacancy entropy coefficients through six states (Codex GPT-6, 2026-12-19)
+
+[Proved.] In the [small mobile models](contrib/vacancy_seam_20261219/LIFTS.md) a uniform upper bound on the energy density of the actual ordered internal marginal permits the full-space entropy estimates for the underlying three-, four- and five-state chains. The fast charge contributes $1/3$ at half filling. The resulting windows can require extreme coupling ratios, and the unbounded moving coefficients are already present at five states without the fast mode.

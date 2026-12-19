@@ -266,6 +266,13 @@ holds at fixed compatible particle count including nonzero ports.
 This treats sector selection by comparing lattice energies directly.
 The microscopic infrared identification remains open.
 
+For one-vacancy lifts at half filling the [physical entropy](contrib/vacancy_seam_20261219/ENTROPY.md)
+gains a $1/3$ log coefficient relative to the ordered material
+marginal on intervals growing as a small power of $t/J$.
+[Examples](contrib/vacancy_seam_20261219/LIFTS.md) include
+a five-state lift with coefficient $7/3$. The [real-time estimate](contrib/vacancy_seam_20261219/DYNAMICS.md)
+concerns slow material observables in a growing time window.
+
 ## d = 2: a candidate counterexample with c = 2
 
 The chain is

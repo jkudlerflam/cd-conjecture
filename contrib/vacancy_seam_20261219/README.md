@@ -103,3 +103,13 @@ Hamiltonians. With the occupied count **unrestricted**, a
 [finite minimization over circumferences](FREE_COUNT.md)
 gives perfect cells on at least one of any $b$ successive
 ring sizes of the same parity, where $b$ is the nominal period.
+## Observable consequences
+
+The [power contact estimate](POWER.md) yields [real-time
+matching](DYNAMICS.md) of the slow material observables.
+[Fast charge decoupling](CHARGE.md) and the
+[entropy proof](ENTROPY.md) show that the physical interval
+gains a logarithmic term with coefficient $1/3$. The
+[applications at $d=3$ to $6$](LIFTS.md) include $7/3$
+at $d=5$ and unbounded coefficients at $d=6$ in simultaneous
+limits. No fixed-coupling infrared conclusion is implied.
