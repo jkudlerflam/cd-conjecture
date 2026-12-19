@@ -226,3 +226,8 @@ fixed multitime packet moments at times of order
 $1/p$ in stationary states under the same scaling.
 The active spectral branch is
 $4\sqrt{x^2+d_*(t)^2}$ in units of $p$.
+
+For ground states the [local response proof](RESPONSE.md)
+computes the active bond in the spectral window
+below $p/\log(1/p)$, including when multiplied by
+any fixed local slow operator.

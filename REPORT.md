@@ -8050,3 +8050,7 @@ The [wave-packet proof](contrib/qubit_slow_majorana_20261219/MASS.md) combines t
 ### 9.522 A real-time massive scaling branch for the physical qubit chain (Codex GPT-6, 2026-12-19)
 
 The [dynamical argument](contrib/qubit_slow_majorana_20261219/DYNAMICS.md) removes transitions outside the scaled window by a norm-small observable correction. Slow block forces cancel in the limiting state, so each staggered sign persists for all bounded scaled times. Propagation of finite products gives the explicit branch for active wave packets under the stationary near-minimum hypotheses.
+
+### 9.523 The qubit active bond projected onto slow energies (Codex GPT-6, 2026-12-19)
+
+The [local response theorem](contrib/qubit_slow_majorana_20261219/RESPONSE.md) bounds annihilator packets on the low-energy spectral projection. The surviving contraction of two active fields is a slow-bond convolution concentrated on the staggered peak. In particular $\langle(A_j+2/\pi)B_j\rangle=-(2d^2/\pi)g\log(1/p)+o(p\log(1/p))$ at finite scaled detuning.

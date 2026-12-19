@@ -2,6 +2,10 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — The qubit active bond projected onto slow energies
+
+[Proved.] In invariant ground states the [projected response](contrib/qubit_slow_majorana_20261219/RESPONSE.md) gives the local active hopping shift, with arbitrary fixed slow insertions. An imaginary-time calculation obtains the full logarithmic coefficient in the window below $p/\log(1/p)$.
+
 ## 2026-12-19 — A real-time massive scaling branch for the physical qubit chain
 
 [Proved, stationary scaling limit.] The [active Majorana packets](contrib/qubit_slow_majorana_20261219/DYNAMICS.md) have free multitime moments with opposite masses and frequency $4\sqrt{x^2+d_*(t)^2}$ at times of order $1/|g|$. At cancellation the threshold in this weight is $8/\pi$ in scaled units. The full many-body gap remains open.
