@@ -1,0 +1,7 @@
+Shortest path counts and determinants through n=40 verified.
+n 1 X 16 states 17 rank 1 leading determinant 19
+n 2 X 16 states 30 rank 2 leading determinant 155
+n 3 X 64 states 47 rank 3 leading determinant 805
+n 4 X 64 states 68 rank 4 leading determinant 3136
+n 5 X 64 states 93 rank 5 leading determinant 9996
+n 6 X 64 states 122 rank 6 leading determinant 27468

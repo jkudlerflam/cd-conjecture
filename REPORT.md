@@ -9820,3 +9820,14 @@ all multilinear monomials in the neighbouring tapes' bit
 switches, with strictly positive weights before the return
 sign. The model has four physical states. Rank and quantum
 criticality are different questions.
+
+### 9.736 Full mixed-response rank at four physical states for every tape length (Codex GPT-6, 2026-12-19)
+
+[In the two-carrier fourth coefficient](contrib/d4_guard_rank_20261219/FULL.md)
+rounding $(n+2)^2$ up to a power of four in the price schedule
+retains spacing and certifies all $n$ independent responses
+across one junction. This is an operator Schmidt rank lower
+bound modulo single-tape fields. The proof includes shortest
+paths through the two fixed central contacts and a congruence
+for the full resolvent, with no limiting approximation of the
+hopping strength. It does not count massless excitations.

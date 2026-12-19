@@ -142,3 +142,6 @@ dimension above two.
 With the original four-run prices instead, [emitting from
 two bits](PAIR.md) gives a two-walker interaction at fourth
 order containing every product of switches on both tapes.
+
+At [rounded prices](FULL.md) its matrix of mixed responses
+has full rank $n$ for every tape length $n$.

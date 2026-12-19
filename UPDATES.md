@@ -2,6 +2,13 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Full mixed-response rank at four physical states for every tape length
+
+[The two-walker response](contrib/d4_guard_rank_20261219/FULL.md)
+has an invertible $n$ by $n$ matrix of mixed bit differences for
+every $n\ge1$ with explicit inverse-polynomial prices. The proof
+uses a Catalan determinant and exact divisibility.
+
 ## 2026-12-19 — A two-walker interaction sees both complete four-state tapes
 
 [One altered square](contrib/d4_guard_rank_20261219/PAIR.md)
