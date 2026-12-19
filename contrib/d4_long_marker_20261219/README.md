@@ -38,6 +38,8 @@ large scale and only coefficient magnitudes 1 and
 A [different guarded bond](GUARDS.md) keeps the
 long runs and forces the end bits while leaving
 both isolated species available in successive limits.
+[Signed traversal and two stationary reads](WALKS.md)
+preserve the selected markers.
 
 ## Physical bond
 

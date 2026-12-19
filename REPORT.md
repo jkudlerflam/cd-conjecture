@@ -7608,3 +7608,14 @@ The full compression follows by eliminating three positive
 squares. Exact checks cover the normal equations on all
 regular words through length ten up to translation. The
 intervening tape length has yet to be selected.
+
+### 9.481 Both carriers can walk past all data without releasing a marker (Codex GPT-6, 2026-12-19)
+
+[Proved, fixed-ring limits.] [Two carrier species](contrib/d4_long_marker_20261219/WALKS.md)
+cross every ordinary bit on a four-state tape. The signed walk
+and two stationary reads preserve every long marker and
+the unrestricted ground comparison.
+Both end turns anticommute with the bulk read generators.
+A complete terminal return with the same species is scalar
+on all data even with both turns. Intercell data transport
+is still needed.
