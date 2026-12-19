@@ -188,3 +188,7 @@ and an upper bound on the binding per particle uniform in $N$.
 [Growing packets](PACKETS.md) match that bound. For all
 $N\ge2$ the binding per particle is of order
 $\delta^2\min(N^2,\log(1/\delta))$ with $\delta=u_c-u\downarrow0$.
+The [thermodynamic equation of state](DENSITY.md) gives
+the density and pressure up to constants on both sides.
+At $u_c$ the critical energy cost per site is of order
+$\rho^3/\log(e/\rho)$.

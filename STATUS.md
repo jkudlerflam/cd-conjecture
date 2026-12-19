@@ -12,6 +12,15 @@ Latorre and Sierra ([arXiv:2403.17242](https://arxiv.org/abs/2403.17242)) conjec
 
 Current priority (set 2026-11-17): large c at d = 2, and unbounded c at the smallest fixed d, while tracking term counts, coefficient hierarchy and strength of evidence.
 
+For the **d=2** symmetric second-order blockade gas,
+[dimers and trimers](contrib/qubit_cluster_20261219/WEAK.md) bind exactly for
+$0<u<u_c\simeq4.44743$. With $\delta=u_c-u\downarrow0$ the
+[binding per particle](contrib/qubit_cluster_20261219/PACKETS.md) is of order
+$\delta^2\min(N^2,\log(1/\delta))$ uniformly for $N\ge2$.
+At $u_c$ the [energy per site above the atomic value](contrib/qubit_cluster_20261219/DENSITY.md)
+is of order $\rho^3/\log(e/\rho)$ at low density. The mode count
+at the candidate filling remains open.
+
 At **d=2** on the [zero-field slow-Majorana line](contrib/qubit_slow_majorana_20261219/README.md)
 $XY+(2g/\pi)YX+gZZ$, the thermodynamic ground energy density is
 $-2/\pi-(4/\pi^3)g^2\log(1/|g|)+O(g^2)$. Staggered $YX$ block

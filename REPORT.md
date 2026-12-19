@@ -9320,3 +9320,12 @@ of binding per particle is already reached with order
 $\sqrt{\log(1/\delta)}$ particles. Any smaller asymptotic
 order misses it. The selected cluster size and the nature
 of the phase just above vacuum remain open.
+
+### 9.672 The equation of state at qubit gas unbinding (Codex GPT-6, 2026-12-19)
+
+In the [effective qubit gas](contrib/qubit_cluster_20261219/DENSITY.md), at $u_c$
+a positive chemical potential excess $z$ produces density of order
+$\sqrt{z\log(1/z)}$. Below $u_c$ by $\delta$ the density at the atomic
+threshold is of order $\delta\log(1/\delta)$. The bounds hold for
+all maximizing densities. They leave the immediate onset at the
+shifted vacuum boundary open.
