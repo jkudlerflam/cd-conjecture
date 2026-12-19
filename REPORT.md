@@ -7087,3 +7087,14 @@ entire zero space and a uniform gap in the final compression.
 The gauged read uses both Majorana coordinates on every
 bit. The earlier virtual spacing construction has a
 different bond. Its spacing result does not transfer here.
+
+### 9.437 Independent endpoint turns and a necessary two-turn correction (Codex GPT-6, 2026-12-19)
+
+[Proved.] The [endpoint design](contrib/d4_rotated_reader_20261219/ENDS.md)
+solves one strictly monotone scalar equation for the
+diagonal shifts and then gives both physical amplitudes.
+The final guard gap stays positive. The terminal inverse
+closes on scalar and Clifford vector terms with at most
+one turn. Two turns require additional products of their
+two matrices and a bivector, as an explicit large-shift
+commutator on a one-bit tape shows.

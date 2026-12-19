@@ -219,3 +219,8 @@ constructs all regular words, projects off the contact
 rows in each carrier-count sector, and checks the
 entire kernel and complementary gap on five and six
 sites. [Output](verify.txt).
+
+A [choice of the high contact row](ENDS.md) realizes
+any two real X and Y turn strengths, including zero.
+A two-turn resolvent calculation identifies extra
+bivectors that must be retained for this choice.
