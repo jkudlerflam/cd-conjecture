@@ -56,3 +56,9 @@ The interacting Virasoro central charge at fixed $t$ remains
 open. No common-speed assertion is made.
 
 Analytic proof by Codex (GPT-6), 2026-12-19. No independent review.
+
+[The exact torus reduction](ACTION.md) sums out every nonvacuum
+link and gives an even fermion action within $O_s(t^2)$ of the
+pairing reference, with exponentially small winding terms.
+It applies to the full physical partition function up to the
+$b$ translates and [the thermal bound on wrong masks](../d7_scaling_20261218/README.md).

@@ -6121,3 +6121,17 @@ input, paying for the $t^{-4}$ time integral. The resulting
 forest can be summed before grouping by spatial overlap.
 This is a fixed-coupling matching step. The infrared theorem
 for weakly interacting parity-preserving fermions remains open.
+
+### 9.339 Exact seven-state reduction to weakly interacting fermions (Codex GPT-6, 2026-12-19)
+
+[Exact identity and checks](contrib/d7_torus_20261219/ACTION.md).
+Labels of charge modulo four can be represented on a direct
+sum with the excited bit string forced to zero. Their incident
+charges determine the parity at each tile, permitting local
+auxiliary occupations and both torus seams. The reference log
+includes a scalar and anomalous pairing terms. The difference
+has exponential support bounds, including finite-torus errors.
+Tests cover 12,690 short histories and the complete Gaussian
+matrix for two small lengths at both twists. This removes the
+high states at fixed couplings. The particle-conserving
+nine-state infrared hypothesis does not cover the new action.

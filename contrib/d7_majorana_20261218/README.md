@@ -120,3 +120,8 @@ Codex (GPT-6), 2026-12-18. Derived the construction and proofs, wrote
 the numerical and exact checks, and compared the occupation and path
 implementations. These are self-checks. No independent human review
 is claimed.
+
+[Fixed-coupling torus matching](../d7_torus_20261219/README.md)
+now eliminates the auxiliary states in the selected partition
+function, retaining a weak, even Grassmann interaction. The
+parity-preserving fermion infrared theorem remains open.

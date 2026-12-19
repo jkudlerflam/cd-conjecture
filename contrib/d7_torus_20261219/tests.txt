@@ -1,0 +1,6 @@
+J 3, seam -1, scalar 1.00671776, Gaussian error 2.22e-16
+J 3, seam +1, scalar 1.00671776, Gaussian error 1.78e-15
+J 4, seam -1, scalar 1.00897116, Gaussian error 7.77e-16
+J 4, seam +1, scalar 1.00896291, Gaussian error 8.88e-16
+tile sizes [[2, 1], [2, 1]] {'histories': 3375, 'odd': 2044, 'pairing': 1362, 'charged': 1178, 'decorations': 5832}
+tile sizes [[3], [2, 1]] {'histories': 9315, 'odd': 5564, 'pairing': 4166, 'charged': 5246, 'decorations': 23760}
