@@ -162,3 +162,7 @@ large failure of the reflection test in the positive block.
 A [diagonal test](RAYS.md) allows arbitrary image signs in
 a positive current mixture. The pilot probes require a
 substantial correction to admit a common speed in this model.
+
+A [strip Ward identity](WARD.md) tests the single-speed
+prediction on the measured shape, without fitting an image
+amplitude or assuming Gaussian factorization.

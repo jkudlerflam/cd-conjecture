@@ -6353,3 +6353,7 @@ supports and strong tuning. No interacting infrared claim.
 ### 9.364 A diagonal qubit speed test with unknown reflection (Codex GPT-6, 2026-12-19)
 
 [Proved, conditional] [Without fitting an image amplitude](contrib/qubit_energy_vertex_20261219/RAYS.md), the reflection uncertainty in a pointwise ratio is bounded by $1+\tanh A\tanh B<2$. The actual filters give factors 1.485–1.862. [Numerical] At 128 sites the $K_1,n$ data require speed spread factors 4.35–4.83 under the positive mixture hypothesis. Finite-size corrections and contamination are not bounded. The pair is fixed for the longer runs.
+
+### 9.365 A common-speed Ward identity using measured correlator shapes (Codex GPT-6, 2026-12-19)
+
+[Proved, conditional] [Commuting the positive strip modes](contrib/qubit_energy_vertex_20261219/WARD.md) through centred probes in a highest-weight state yields the derivative and scaling-weight terms for the third cumulant. The protocol measures each endpoint independently. The physical identifications of the energy and dimension-one probes remain hypotheses.
