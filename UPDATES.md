@@ -2,6 +2,13 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Qubit endpoint test at 256 sites in even parity
+
+[Numerical.] The [common-speed Ward test](contrib/qubit_energy_vertex_20261219/COMMON.md)
+needs 40.3% corrections at dimension one. At 10% error a
+dimension cap of 1.85 suffices. The two conclusions move
+in different directions with length.
+
 ## 2026-12-19 — Five physical states give unbounded leading free charge
 
 [Proved, leading band.] The [five-state nearest-neighbour

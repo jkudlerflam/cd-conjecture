@@ -196,3 +196,23 @@ sweep and exhausted memory on the second after 31m39s
 with exit 0:125. The [36 GB retry](wardodd256big.job.json)
 preserves the inputs and measurements as well. Its run is
 `cd-vertex-wardodd256big-20261219a`, job 18107656.
+
+## 256 sites, even parity
+
+**[Numerical.]** The 36 GB run 18107635 completed in
+18m32s (0:0). The Schmidt, internal and matching errors are
+$2.61\,10^{-14},6.78\,10^{-16},1.94\,10^{-16}$. At radius
+three the unit-dimension speeds in $n,D_1,K_1,D_2$ order
+are $.05970,.11601,.30061,.23384$. Relative residuals
+are $1.43,0.94,1.94,2.96$ percent. The radius-two shifts
+in speed are below $10^{-6}$ at the displayed precision.
+The pointwise $K_1/n$ ratio spans 4.8538–5.3342, requiring
+over 37% correction to at least one combined signal at
+each geometry under the unit-dimension hypothesis. The
+unrestricted $K_1$ fit instead gives speed .42045 and
+dimension .41372 with a design condition number of 47.
+Thus the separation depends on the operator assumption.
+
+Use the same two scripts as for 128 with the file pattern
+`DIR/*256_P0*vertex.npz`. [Stencil results](ward_even.txt)
+and [joint fit](COMMON.md).

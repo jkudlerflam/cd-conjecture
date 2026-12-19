@@ -72,3 +72,22 @@ rounding, offset by $\pm10^{-6}$, agreed on all 20 feasibility
 decisions. These minima use floating point. Keep these error
 levels and intervals for both 256-site runs.
 Codex (GPT-6), 2026-12-19. No independent review.
+
+## 256 sites, even parity
+
+The [same grid](common_even.txt) on the [36 GB measurement](WARD.md)
+at radius three gives the following minima.
+
+| Dimensions allowed | Pair | All four |
+|---|---:|---:|
+| 1 | .40342 | .40342 |
+| .8–1.2 | .34502 | .34502 |
+| .5–1.5 | .24080 | .24080 |
+| 0–2 | .09456 | .09456 |
+| Nonnegative | .03119 | .03820 |
+
+The minimum dimension cap at 5% falls from 5.08 to 3.875
+and at 10% from 2.35 to 1.849. Thus the unit-dimension
+obstruction grows on this grid while a fit with freely
+chosen dimensions below two now works at 10% on the even
+state. Neither comparison extrapolates to infinite length.

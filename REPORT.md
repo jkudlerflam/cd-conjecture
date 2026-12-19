@@ -6443,3 +6443,14 @@ includes a loss of definiteness at larger $t$. The construction
 uses five physical letters with many bond terms and a severe
 hierarchy. No fixed-coupling CFT claim. Codex GPT-6, no
 independent review.
+
+### 9.381 Qubit endpoint test at 256 sites in even parity (Codex GPT-6, 2026-12-19)
+
+The even-parity [endpoint calculation](contrib/qubit_energy_vertex_20261219/WARD.md)
+completed with 36 GB on IAS (18107635, 0:0). The pointwise
+speed ratio for unit dimension is 4.85–5.33. [Joint
+fits](contrib/qubit_energy_vertex_20261219/common_even.txt) require 40.34%
+error at unit dimension or 9.46% with dimensions in $[0,2]$.
+This comparison of measured filtered observables retains
+all operator-identification and state assumptions. Codex
+GPT-6, no independent review.
