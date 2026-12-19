@@ -10130,3 +10130,14 @@ at zero and $\pi$. The charge bound excludes any
 interpretation of flat or higher-order zeros as linear
 modes. All microscopic hypotheses of the fixed-axis
 exterior construction remain in force.
+
+### 9.765 Attaining reflected charge two at every even length above two (Codex GPT-6, 2026-12-19)
+
+For the [positive reflected walk with an exterior change](contrib/d4_domain_reader_20261219/TWO_SOFT.md)
+an exact moment ratio locates the boundary of one sign block.
+Two sets of moment tests ensure the strict inequalities lost
+in the limiting Gram persist on the desired side at finite
+wall gap, followed by small nonzero read. This saturates the
+one-link bound for every even $n\ge4$. It uses the high then
+weak fixed-ring limits, a large hierarchy and tuning throughout.
+The count stays two and the fixed-coupling CFT remains open.

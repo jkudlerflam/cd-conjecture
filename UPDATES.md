@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Attaining reflected charge two at every even length above two
+
+[Proved, leading free band](contrib/d4_domain_reader_20261219/TWO_SOFT.md).
+The four-state reflected positive walk with one exterior
+change attains $c_L=c_R=2$ for every even $n\ge4$.
+It has linear double zeros at zero and $\pi$ and a quartet
+of additional simple zeros. The exterior tuning is essential.
+
 ## 2026-12-19 — One exterior link caps the reflected gain at charge two
 
 [Proved, leading band](contrib/d4_domain_reader_20261219/ONE_LINK.md).
