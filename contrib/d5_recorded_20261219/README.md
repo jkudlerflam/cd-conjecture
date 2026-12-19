@@ -218,3 +218,10 @@ integer momentum relations at the [listed rational
 points](independent.txt) and for almost every allowed $t$
 at each listed length. This includes every even length
 through 32 and a length-200 example with leading charge 100.
+
+[Keeping the finite record cost](ROBUST.md) allows
+$J=o(z)$ for the centred levels and $\ell=o(z)$ for ground
+intervals at even $n\ge10$ when the other errors are small
+enough. This also covers arbitrary nearest-neighbour physical
+perturbations of size $O(\delta_s/z)$ and gives weaker
+powers for smaller $n$.

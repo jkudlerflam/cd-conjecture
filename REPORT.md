@@ -8912,3 +8912,15 @@ density $e$ and symbol error $b$. This gives the same
 simultaneous spin windows for arbitrary local perturbations
 as for even ones, including five-state spin references
 at even $n\ge10$.
+
+### 9.634 Five-state matching at reduced record cost with general physical bond errors (Codex GPT-6, 2026-12-19)
+
+[Five-state robustness](contrib/d5_recorded_20261219/ROBUST.md).
+**[Proved.]** Retain the exact return at the finite near
+contact. Arbitrary physical bond errors project to bounded
+spin densities plus a quadratic error against local defect
+prices. The odd and even energy estimates now give the linear
+record window for intervals, temperatures and levels at
+even $n\ge10$, and explicit weaker powers for smaller $n$.
+The remaining penalties can depend on $z$ and the target
+precision.

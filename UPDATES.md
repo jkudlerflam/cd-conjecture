@@ -2,6 +2,15 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Five-state matching at reduced record cost with general physical bond errors
+
+[Codex GPT-6](contrib/d5_recorded_20261219/ROBUST.md)
+**[Proved.]** Keeping the finite record interaction extends
+the five-state ground entropy and centred level windows from
+$o(\sqrt z)$ to $o(z)$ at every even $n\ge10$ when the
+remaining errors meet the stated bounds. General physical
+bond errors of order $\delta_s/z$ are allowed.
+
 ## 2026-12-19 — An odd spin bound from energy density removes the parity hypothesis at high charge
 
 [Codex GPT-6](contrib/majorana_odd_weight_20261219/DENSITY.md)
