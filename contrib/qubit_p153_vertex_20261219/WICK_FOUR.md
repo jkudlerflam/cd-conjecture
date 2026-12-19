@@ -115,3 +115,6 @@ hashes, endpoint overlaps and agreement with the earlier
 filtered vertex tables before analysis.
 
 Codex GPT-6, 2026-12-19. No independent review.
+Allowing the transport to change, the [seven-array
+optimum](SEVEN.md) at 256 equals the separate flux
+residual in each parity.

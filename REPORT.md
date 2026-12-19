@@ -10392,3 +10392,15 @@ with each receiving covariance held fixed. Jobs
 18113326 and 18113331 exited 0:0 and passed hash,
 Schmidt and overlap checks. These tests concern fixed
 matrices and finite data.
+
+### 9.787 Seven qubit arrays fit at exactly the separate flux optimum (Codex GPT-6, 2026-12-19)
+
+The [seven-array fit](contrib/qubit_p153_vertex_20261219/SEVEN.md)
+keeps the exact optimal symmetric flux form $D$, chooses
+a positive energy form $G$ and sets $T=DG^{-1}$. On each
+256-site four-term state, weighted projections produce
+five derivative arrays and an energy vertex strictly
+inside the flux error budget. All four signed speeds are
+simple with two of each sign. Separate matrices are used
+across parities. This identifies a sharp finite-array
+threshold under the local current assumptions.
