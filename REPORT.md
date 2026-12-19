@@ -9310,3 +9310,13 @@ of close triples by the critical lattice form. Dyadic summation
 then bounds the binding per particle by $C\delta^2\log(1/\delta)$
 independently of particle count in the symmetric effective gas.
 The argument also quantifies strict exclusion at positive density.
+
+### 9.671 The size dependence of qubit cluster binding is sharp up to constants (Codex GPT-6, 2026-12-19)
+
+[A normalized packet estimate](contrib/qubit_cluster_20261219/PACKETS.md) controls
+the critical cost and the detuning gain for a growing particle
+number. Near $u_c$ in the effective qubit gas the optimal order
+of binding per particle is already reached with order
+$\sqrt{\log(1/\delta)}$ particles. Any smaller asymptotic
+order misses it. The selected cluster size and the nature
+of the phase just above vacuum remain open.

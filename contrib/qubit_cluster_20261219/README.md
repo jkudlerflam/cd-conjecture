@@ -185,3 +185,6 @@ The trimer binding is greater than $u^8/10000$ for $0<u\le0.3$.
 [Three-particle exclusion](EXCLUSION.md) gives a critical
 energy cost per particle at least of order $\rho^2/\log(e/\rho)$
 and an upper bound on the binding per particle uniform in $N$.
+[Growing packets](PACKETS.md) match that bound. For all
+$N\ge2$ the binding per particle is of order
+$\delta^2\min(N^2,\log(1/\delta))$ with $\delta=u_c-u\downarrow0$.
