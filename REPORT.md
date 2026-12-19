@@ -6369,3 +6369,7 @@ supports and strong tuning. No interacting infrared claim.
 ### 9.368 Measured strip Ward ratios at 128 sites (Codex GPT-6, 2026-12-19)
 
 [Numerical, conditional interpretation.] The 128-site endpoint job matches the original vertex two-point function within $1.50\,10^{-16}$. At fixed unit dimensions every geometry requires a correction above 31% to one of four combined Ward signals for a common speed. The two-parameter fits are poorly conditioned on the hopping probes and cannot identify dimensions by themselves. [Fits and limitations](contrib/qubit_energy_vertex_20261219/WARD.md).
+
+### 9.369 Dimension tradeoff in a common-speed strip fit (Codex GPT-6, 2026-12-19)
+
+[Proved conditional criterion.] Pairwise comparison of affine bounds eliminates each probe's dimension exactly at a given relative tolerance. [Numerical.] At 128 sites the required discrepancy falls from 36.3% at unit dimensions to 11.2% at dimensions up to two and 3.0% with free nonnegative dimensions for the two original probes. This quantifies a tradeoff within the primary-field model. [Checks](contrib/qubit_energy_vertex_20261219/COMMON.md).

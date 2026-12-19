@@ -2,6 +2,10 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Dimension tradeoff in a common-speed strip fit
+
+[Proved conditional test, numerical application.] On the 128-site qubit candidate, fitting a common speed to all 27 density and hopping geometries within 5% requires at least one dimension around 5.08 or above. These corrections apply to the three combined Ward signals separately. [Method and qualifications](contrib/qubit_energy_vertex_20261219/COMMON.md).
+
 ## 2026-12-19 — Measured strip Ward ratios at 128 sites
 
 [Numerical.] With independent spatial derivatives of the measured two-point function the unit-dimension Ward estimates are .0751 for density and .3184 for first hopping. If dimensions float the fits are sensitive to parameter tradeoffs. [All 27 geometries](contrib/qubit_energy_vertex_20261219/WARD.md).

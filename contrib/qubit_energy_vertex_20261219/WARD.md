@@ -178,3 +178,6 @@ results directory. Run `python3 ward.py DIR/*128*vertex.npz`
 from here with DIR set accordingly. [All rows](ward128.txt).
 The same probes, stencils and filters are retained for both
 256-site parities.
+
+The [joint minimax test](COMMON.md) allows a different dimension
+for every diagonal probe while requiring one common speed.
