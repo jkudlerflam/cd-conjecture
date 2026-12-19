@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — A guard-selection obstruction in the two-source four-state layer
+
+[Proved.] For the [matched nonorthogonal
+dimer](contrib/d4_spin_dimer_20261219/CONFLICT.md)
+with either source acting only on the wrong bit,
+excluding both one-sided wrong guards at the first
+return allows a nonzero release of the correct dimer.
+
 ## 2026-12-19 — How far the mixed qubit arrays are from a product of two pairs
 
 [Numerical.] Including all four probes, the [free-pair

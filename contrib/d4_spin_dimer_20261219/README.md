@@ -167,3 +167,7 @@ A [rank-one allowed dimer](UNEQUAL.md) gives a different
 constraint, with stationary guards also for unequal
 hops. It imposes one bit direction between any two
 carriers separated by a single bit.
+
+For that same two-source class, [a local
+obstruction](CONFLICT.md) prevents imposing both
+guard values and freezing the tile at once.

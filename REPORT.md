@@ -7028,3 +7028,13 @@ the smallest relative entry changes needed for
 factorization. At 256 including the actual pair measurements
 raises the worst minimum to 4.19% even and 3.96% odd.
 These are shape tests of the given finite tensors.
+
+### 9.432 A guard-selection obstruction in the two-source four-state layer (Codex GPT-6, 2026-12-19)
+
+[Proved for a restricted class.] In the [three-site
+quotient](contrib/d4_spin_dimer_20261219/CONFLICT.md)
+the two wrong-guard images span the image of an isolated
+pair across the wrong bit if both are nonzero. The
+resulting consistency vector has overlap $-w$ with
+a release. This identifies a limitation of the bare
+two-source layer at the given orientation.
