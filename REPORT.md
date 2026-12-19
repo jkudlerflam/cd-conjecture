@@ -10116,3 +10116,17 @@ $\delta$, giving nullity two at $0,\pi$. At $n=0\bmod4$
 the limiting root has the wrong sign for this scaling.
 This uses unrestricted fixed-ring selection and high then
 weak limits. The hierarchy and tuning remain severe.
+
+### 9.764 One exterior link caps the reflected gain at charge two (Codex GPT-6, 2026-12-19)
+
+In the [four-state positive family](contrib/d4_domain_reader_20261219/ONE_LINK.md)
+reflection acts identically on exterior and terminal
+directions. After one exterior change the thermal Gram
+has negative index at most one, limiting nonreal Bloch
+pairs. The cross block loses at most one rank and only
+at one exterior value. Strict inequalities (30) force
+a separate quartet while keeping linear double zeros
+at zero and $\pi$. The charge bound excludes any
+interpretation of flat or higher-order zeros as linear
+modes. All microscopic hypotheses of the fixed-axis
+exterior construction remain in force.

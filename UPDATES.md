@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — One exterior link caps the reflected gain at charge two
+
+[Proved, leading band](contrib/d4_domain_reader_20261219/ONE_LINK.md).
+For a gapped reflected positive Gram, one rank-one
+exterior change allows charge at most one except at
+a single tuning. A five-scalar test gives charge two
+at that tuning.
+
 ## 2026-12-19 — Exceptional masses for the positive four-state walk
 
 [Proved for the leading free band](contrib/d4_domain_reader_20261219/SOFT.md). For every
