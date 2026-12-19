@@ -8218,3 +8218,7 @@ The [trial theorem](contrib/vacancy_seam_20261219/SPLICE.md) uses arbitrary fixe
 ### 9.564 A compensating length change for prescribed material arrays (Codex GPT-6, 2026-12-19)
 
 [Proved.] A [neutral trial](contrib/vacancy_seam_20261219/RESERVOIR.md) combines the band-preserving insertion with a compensating field at a Fermi point. Averaging physical positions uses only global excess energy and the fixed-count prefix estimate. A separate redistribution of empty sites within the same ring gives factorial tails at any prescribed label. The length estimate holds within $o(\sqrt{s})$ of half filling in the indicated limits.
+
+### 9.565 Uniform one-particle comparison for prescribed contact matrices (Codex GPT-6, 2026-12-19)
+
+[Proved.] The [one-step comparison](contrib/vacancy_seam_20261219/CHEMICAL.md) first gives a vanishing worst-case energy difference by the fixed-count rank limit. That difference sets the cutoff for the next packet estimate, which returns its square as the error. The compensating circumference change then gives the smaller bound needed at a prescribed count.

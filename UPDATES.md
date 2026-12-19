@@ -2,6 +2,10 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Uniform one-particle comparison for prescribed contact matrices
+
+[Proved.] In the same near-half-filling regime, inserting a bounded matrix at any specified rank with circumference held fixed [changes the minimum](contrib/vacancy_seam_20261219/CHEMICAL.md) by $o(\sqrt{s})$. The proof needs no minimizing-count hypothesis.
+
 ## 2026-12-19 — A compensating length change for prescribed material arrays
 
 [Proved.] With arbitrary bounded contact matrices, count fixed near half filling as specified, and hopping one, the [two-site circumference difference](contrib/vacancy_seam_20261219/RESERVOIR.md) is $-4/\pi+o(\sqrt s)$ uniformly in the array. This also gives a fixed-count large-gap compression estimate.
