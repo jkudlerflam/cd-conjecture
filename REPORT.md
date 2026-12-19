@@ -5579,3 +5579,14 @@ or a remainder term with a local count estimate. The cost of
 odd winding is bounded below even on incompatible rings. The
 same estimate on nested intervals controls arbitrarily long
 parity strings. [Details](contrib/marker_order_20261218/PARITY.md).
+
+### 9.295 Six-state spectral copies in every translated momentum (Codex GPT-6, 2026-12-19)
+
+**[Proved]** Nested distance cutoffs on the full ring control
+the operator norm of the macroscopic mismatch projection on
+the entire low spectral subspace. A momentum-shifting linear
+map preserves dimension there with a stretched exponential
+energy bound, yielding the counting inequality in every
+translated momentum. These copies describe the periodic
+vacua and do not count gapless data modes.
+[Comparison](contrib/marker_order_20261218/MOMENTA.md).

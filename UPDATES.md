@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Six-state spectral copies in every translated momentum
+
+**[Proved]** Below a fixed fraction of the marker energy,
+ordered levels at momenta differing by $2\pi/(n+3)$ pair
+within $C\tau e^{-a\sqrt L}$. Phase selection gives $n+3$
+distinct infinite-volume ground states with that period.
+[Proof](contrib/marker_order_20261218/MOMENTA.md).
+
 ## 2026-12-19 — A unit-scale gap for odd carrier parity at six states
 
 **[Proved]** Odd carrier parity costs at least a constant

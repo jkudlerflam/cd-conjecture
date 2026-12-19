@@ -30,8 +30,10 @@ At sufficiently small fixed coupling a [Bragg peak and a positive
 cost of incompatible lengths](contrib/marker_order_20261218/RINGS.md)
 hold for the full physical chain. The ground space has
 [exactly three material letters per period on average](contrib/marker_order_20261218/CHARGE.md),
-with a uniform energy cost per added or removed letter.
-Infrared matching remains open.
+with a uniform energy cost per added or removed letter. There
+are $n+3$ distinct [periodic ground states](contrib/marker_order_20261218/MOMENTA.md)
+in infinite volume and translated copies of low levels within
+$C\tau e^{-a\sqrt L}$ on the ring. Infrared matching remains open.
 
 At **d=7**, a fixed-wall Majorana construction gives $2n$ simple
 crossings for every even $n\ge2$. The positive momenta and $2\pi$ are
