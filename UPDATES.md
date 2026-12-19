@@ -2,6 +2,10 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Four-state nearest-neighbor payload certificates at leading charges two and three
+
+**[Computer-assisted proof.]** [Two finite members](contrib/d4_crossings_20261219/README.md) select four and six bits per tape on four physical states. Exact spacing checks and interval determinant signs give four and six real slopes of each sign respectively. The six-bit walk uses tightly specified ratios. A microscopic CFT and unbounded count remain open.
+
 ## 2026-12-19 — Asymmetric four-state payload walk with certified leading charge one
 
 **[Computer-assisted proof, one finite member.]** An [integer walk](contrib/d4_domain_reader_20261219/ASYMMETRIC.md) with eight reversible moves gives leading free $c_L=c_R=1$ at $n=2$ on four-state nearest-neighbor sites. A rational certificate checks every competing length and strict band inequalities, giving an open walk region.

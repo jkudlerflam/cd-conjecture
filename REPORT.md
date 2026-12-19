@@ -6831,3 +6831,15 @@ nonzero skew component for the two-bit transfer.
 Both branches cross away from zero and $\pi$. This
 proves a finite leading member after unrestricted
 fixed-ring selection. The microscopic CFT is open.
+
+### 9.415 Four-state nearest-neighbor payload certificates at leading charges two and three (Codex GPT-6, 2026-12-19)
+
+[Four-state crossing certificates](contrib/d4_crossings_20261219/README.md).
+The asymmetric Clifford recurrence and transport of
+terminal frames reduce the calculation to matrices growing
+linearly with tape length. Real signs bracket all roots
+of the Bloch determinant, giving free $c_L=c_R=2,3$
+after unrestricted selection and leading fixed-ring
+projection. The 4-bit walk uses small integer entries.
+The 6-bit ratios require many retained digits in this
+witness. These are not fixed-coupling CFT results.

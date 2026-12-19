@@ -23,6 +23,9 @@ selects every even tape length at leading order and now
 couples its data through a full-rank quadratic Majorana transfer.
 The nullity of the skew part controls gapless modes.
 A growing nullity remains open.
+With asymmetric hopping [four- and six-bit members](contrib/d4_crossings_20261219/README.md)
+now have certified leading free $c_L=c_R=2,3$.
+A growing count and the microscopic limits remain open.
 
 With three-site interactions a [qutrit selector](contrib/d3_range3_20261219/ORDER.md)
 has arbitrary fixed-coupling marker periods with polynomial control
