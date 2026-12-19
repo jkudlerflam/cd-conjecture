@@ -18,6 +18,11 @@ bits per cell at fixed couplings. An alternative [five-state
 construction](contrib/d5_guard_20261219/README.md) uses the same
 letter for a mobile carrier and for bound marker pairs at leading
 order. Both leave intercell data dynamics open.
+A separate [four-state nearest-neighbor wall](contrib/d4_domain_reader_20261219/PAYLOAD.md)
+selects every even tape length at leading order and now
+couples its data through a full-rank quadratic Majorana transfer.
+The nullity of the skew part controls gapless modes.
+A growing nullity remains open.
 
 With three-site interactions a [qutrit selector](contrib/d3_range3_20261219/ORDER.md)
 has arbitrary fixed-coupling marker periods with polynomial control

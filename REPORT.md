@@ -6805,3 +6805,17 @@ A two-component source removes all dependence on exterior
 bits in the no-contact sector. The joint terminal coupling
 has determinant above $10^{-5}$ before its common scale.
 This is a fixed-ring Schur result, without a charge claim.
+
+### 9.413 An unrestricted four-state reduction with full-rank quadratic payload transfer (Codex GPT-6, 2026-12-19)
+
+[Four-state payload projection and crossing criterion](contrib/d4_domain_reader_20261219/PAYLOAD.md).
+Two extra anticommuting terminal turns make every one-cell
+second-order term scalar. Simultaneous excitations contribute
+the determinant of the wall coefficient matrix times a
+reflected heat Gram matrix. Distinct degrees in the endpoint
+resolvent prove full rank for any even $n$ at nonzero mass
+and unequal positive hops. A spectator term gaps the
+other Majoranas. Only momenta zero and $\pi$ can be soft.
+The real branch count per sign is the nullity of the skew
+part, which is numerically zero at the test points.
+No unbounded charge or interacting infrared theorem follows.

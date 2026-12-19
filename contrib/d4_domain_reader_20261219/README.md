@@ -216,3 +216,10 @@ at once, with a positive determinant for the joint
 coefficient matrix, while leaving ordinary bits
 untouched. It uses the same four letters and interaction
 range. This is a separate choice of high and low terms.
+
+With nonzero mass and unequal hops the [first data
+splitting](PAYLOAD.md) of that junction gives an
+invertible $n$ by $n$ quadratic Majorana transfer at
+every even $n$. A separate commutator controls the
+gapless count. The test parameters yield gapped examples
+on the designated paths.
