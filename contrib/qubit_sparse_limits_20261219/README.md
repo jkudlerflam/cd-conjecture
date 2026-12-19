@@ -1,5 +1,7 @@
 # Local obstructions for sparse qubit encodings
 
+See also [the seven- and eight-state families](WALL.md), which attain the same range.
+
 ## The six-state trimer needs exactly eight consecutive qubits
 
 **[Proved, computer-assisted]** Fix any nearest-neighbour parent

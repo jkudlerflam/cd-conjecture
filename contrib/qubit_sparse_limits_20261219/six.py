@@ -15,20 +15,20 @@ def span(x, y):
     return [i for i, (a, b) in enumerate(zip(x, y)) if a != b]
 
 
-def books(n, rules):
+def books(n, rules, alphabet=ABC, classes=CLASS):
     words = [''.join(t) for t in product('01', repeat=n)]
     rot = {w: {w[i:]+w[:i] for i in range(n)} for w in words}
     w = {}
 
     def visit(k):
-        if k == len(ABC):
+        if k == len(alphabet):
             yield w.copy()
             return
-        a = ABC[k]
+        a = alphabet[k]
         for v in words:
             if not k and v[0] == '1':
                 continue
-            if any(v == w[b] or (v in rot[w[b]] and CLASS[b] != CLASS[a])
+            if any(v == w[b] or (v in rot[w[b]] and classes[b] != classes[a])
                    for b in w):
                 continue
             w[a] = v
@@ -72,7 +72,7 @@ def obstruction(w, rules):
                 for k in range((-start)//n, (len(text)-1-start)//n+1):
                     pos = start+k*n
                     a, b = max(0, -pos), min(n, len(text)-pos)
-                    vals = [h for h in ABC if w[h][a:b] == text[pos+a:pos+b]]
+                    vals = [h for h in w if w[h][a:b] == text[pos+a:pos+b]]
                     if not vals:
                         break
                     candidates[k] = vals

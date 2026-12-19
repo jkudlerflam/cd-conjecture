@@ -5794,3 +5794,16 @@ the two searches have a zero versus nonzero conflict on identical
 local bit contexts. The [gapped range-eight upper bound](contrib/qubit_eight_20261218/README.md)
 is sharp in this class. Sector encodings and direct qubit models
 remain outside the result.
+
+### 9.312 Sharp range eight for both sparse wall encodings (Codex GPT-6, 2026-12-19)
+
+**[Proved, lower bound computer-assisted]** The
+[fixed-bond range problem](contrib/qubit_sparse_limits_20261219/WALL.md) has answer
+eight in the full invariant-word class for both published sparse
+families with nonzero prescribed moves and separated constant-energy
+classes. An onsite field removes the energy mismatch on precisely
+the head pairs seen at false alignments. Literal 15-qubit action
+agrees on all 1710 tested inputs across four cases. The local
+obstruction exhausts the shorter encodings. At range eight, the
+translated legal spaces can intersect. The new exact intertwining result alone does not
+establish a gap to the complement.

@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Sharp range eight for both sparse wall encodings
+
+[A shared qubit field and five-bit code](contrib/qubit_sparse_limits_20261219/WALL.md)
+give exact Hermitian invariant-space compilers at range eight for
+the seven-state trimer and the eight-state wall bond. The lower
+bound includes both real and chiral schedules. Ground-sector
+selection at this shorter range is a separate question.
+
 ## 2026-12-19 — Eight qubits are necessary for the six-state trimer
 
 [A fixed-bond obstruction](contrib/qubit_sparse_limits_20261219/README.md) proves that
