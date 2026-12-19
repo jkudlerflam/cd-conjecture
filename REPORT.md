@@ -10404,3 +10404,13 @@ inside the flux error budget. All four signed speeds are
 simple with two of each sign. Separate matrices are used
 across parities. This identifies a sharp finite-array
 threshold under the local current assumptions.
+
+### 9.788 A sharp joint derivative and vertex threshold at 128 sites (Codex GPT-6, 2026-12-19)
+
+Three [bilinear relations](contrib/qubit_p153_vertex_20261219/SEVEN_LOWER.md)
+link the qubit derivative data to the current forms.
+Eliminating the corrected arrays in weighted quadratic
+bounds and covering the remaining scalar direction
+certifies a simultaneous threshold of 3.2891% for the
+128-site state. The lower bound allows general symmetric
+forms and holds with the measured middle covariances fixed.

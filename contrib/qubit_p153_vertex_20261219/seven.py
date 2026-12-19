@@ -100,7 +100,7 @@ def check(key):
         t = arb({"even256":2903912974,"odd256":2828147709}[key])
         assert t/10**11 < floor < (t+1)/10**11
     else:
-        assert all(e < arb("0.0328910") for e in errors)
+        assert all(e < arb("0.03289094") for e in errors)
 
 
 if __name__ == "__main__":

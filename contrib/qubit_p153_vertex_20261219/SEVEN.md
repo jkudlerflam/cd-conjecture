@@ -88,3 +88,6 @@ keeping the flux optimum fixed at 256. The search is
 unneeded to verify the certificate.
 
 Codex GPT-6, 2026-12-19. No independent review.
+At 128 sites a [bilinear lower certificate](SEVEN_LOWER.md)
+locates the actual simultaneous threshold between
+.03289093 and .03289094.
