@@ -9669,3 +9669,7 @@ $1.53$. These are results near maximal density.
 ### 9.701 Entropy control in the shrinking repulsive window (Codex GPT-6, 2026-12-19)
 
 **[Proved.]** On a tagged interval a displacement by $s$ sites costs at most a constant times $s\mathcal D+s^2\mathcal M$ after summation. The linear first factor uses the resonant end profiles. A [dyadic mode estimate](contrib/qubit_cluster_20261219/ENTROPY.md) then gives local trace norm compactness and uniform entropy tails for the repulsive crossover in the effective qubit gas.
+
+### 9.702 Repulsive Bose pressure from a microscopic qubit bond (Codex GPT-6, 2026-12-19)
+
+**[Proved.]** In the [repulsive crossover](contrib/qubit_cluster_20261219/BOSE.md) local entropy compactness and the tagged residual estimate give the sharp kinetic lower bound and both contact traces in the limit. Profiled trial states suppress triple collisions at vanishing cost. Neumann and Dirichlet continuum pressures agree by a one-body partition of unity, so no integrability assumption is required. A [finite pair calculation](contrib/qubit_cluster_20261219/bose_pair.txt) checks the normalization independently. This is a pressure limit, with no fixed-coupling CFT inference.

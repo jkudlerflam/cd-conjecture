@@ -2,6 +2,10 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Repulsive Bose pressure from a microscopic qubit bond
+
+**[Proved.]** When $(u-u_c)/\ell\to g>0$ is finite and the chemical and thermal scales are $\ell^2$, the [pressure crossover](contrib/qubit_cluster_20261219/BOSE.md) is that of a delta Bose gas with kinetic coefficient $h$ and coupling $4bg$. The result includes the unrestricted physical chain for $0<|\epsilon|=o(\ell)$ and the hard-core limit for $(u-u_c)/\ell\to\infty$ at bounded $u$.
+
 ## 2026-12-19 — Entropy control in the shrinking repulsive window
 
 **[Proved.]** A [displacement estimate](contrib/qubit_cluster_20261219/ENTROPY.md) for the symmetric qubit gas bounds the thermal entropy per site by $O(\ell)$ for $u-u_c\ge g_0\ell>0$ at detuning and temperature $O(\ell^2)$. Particle count and entropy pass to subsequential limits of boxes of length $R/\ell$.

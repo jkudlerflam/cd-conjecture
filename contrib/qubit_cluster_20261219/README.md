@@ -268,3 +268,9 @@ For $u-u_c\ge g_0\ell$ with $g_0>0$ and both detuning
 from vacuum and temperature of order $\ell^2$, the gas
 [entropy per site](ENTROPY.md) is $O(\ell)$ and passes
 to local continuum limits on boxes of order $1/\ell$.
+The [repulsive crossover](BOSE.md) at
+$(u-u_c)/\ell\to g\in(0,\infty)$ has the continuum
+Bose pressure with kinetic coefficient $h$ and full-cube
+delta coupling $4bg$. This includes positive temperature
+and transfers to the physical qubit bond for
+$0<|\epsilon|=o(\ell)$.
