@@ -91,3 +91,51 @@ Use the [Typhon driver](../../tools/typhon/README.md) from the
 repository root with a fresh name and one of this folder's
 job recipes. The optimized states must be present on IAS to
 repeat that step. No independent human review.
+
+## Compact measured data and first cross-check
+
+**[Numerical]** The [data directory](data) contains only the measured
+observables, with tensor and record hashes in each file's JSON
+metadata. The [validation and amplitude script](blocks.py) checks
+their format and exact parity zeros. Run it with Python 3.10+ and
+NumPy/SciPy in this directory, optionally passing the fetched
+survey results directory as in [the frequency analysis](FREQUENCIES.md).
+That option also checks the hashes of the original records, the
+checkpoint sizes and the saved rows. Each table uses both windows in
+order for Q (quarter, four anchors), E (eighth, two anchors) and
+T (three eighths, two anchors). Form an ordinary mean of the connected
+matrix over anchors at fixed $r$ and then an ordinary mean weighted by
+$(-1)^r$ over the window, without symmetrizing the two ends.
+
+| Recipe | IAS allocation | State | Elapsed | Max entropy error | Max old row or mean error |
+|---|---:|---|---:|---:|---:|
+| [four128](four128.job.json) | 18107050 | completed 0:0 | 4m49s | $1.71\,10^{-14}$ | $1.48\,10^{-14}$ |
+| [p153c128](p153c128.job.json) | 18107052 | completed 0:0 | 4m16s | $1.12\,10^{-14}$ | $5.10\,10^{-15}$ |
+
+Run names use the recipe stem between `cd-pair-` and `-20261219a`.
+In the four-term 128-site even state, the largest forbidden
+cross correlation of a chirality-block observable with either
+$X'_{P_2},Y'_{P_3},X'_{R_2}$ or $2n$ is below $8\,10^{-10}$
+over every recorded row, including short distances and both
+orders. For phase 1.53 the same maximum exceeds $0.008$.
+There is no reason to impose those blocks on the latter state.
+
+For the four-term case the two diagonal blocks use the order
+$K=(Y'_{P_2},X'_{P_3},Y'_{R_2})$ and $B=(X'_{P_2},Y'_{P_3})$.
+The first two columns after the row name are each block's ratio
+of second to first singular value. The next six compare replacing
+the first probe of that block by each subsequent one at the right
+(r) or left (l) end, leaving its other end unchanged and dividing
+by the first diagonal element. For example YRr is
+$M_{Y'_{P_2},Y'_{R_2}}/M_{Y'_{P_2},Y'_{P_2}}$.
+The physical chirality ratio has an extra factor $-2$.
+
+At 128 sites $K$ gives a singular value ratio of $0.00080$ to
+$0.00221$ across all six averages. The right replacement ratios
+are $1.107$–$1.124$ for $X'_{P_3}$ and $0.538$–$0.542$ for
+$Y'_{R_2}$.
+The left ratios are more sensitive to the anchor, especially
+for $X'_{P_3}$. The $B$ block has singular value ratios up to
+$0.0313$. Several raw rows in it visibly oscillate.
+These low ranks apply to window sums. They cannot distinguish
+one common field from unresolved or proportionally coupled fields.

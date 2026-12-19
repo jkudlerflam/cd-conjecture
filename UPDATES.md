@@ -2,6 +2,15 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Qubit pair and chirality cross-correlations on 128 sites
+
+**[Numerical]** The [measured qubit matrices](contrib/qubit_pair_matrix_20261219/README.md#compact-measured-data-and-first-cross-check)
+resolve both Hermitian pair quadratures. In the four-term chain the
+staggered chirality block has second-to-first singular value ratio
+below 0.0023 for both windows at all three anchor sets. This concerns
+finite window averages. Both independent 128-site contractions
+reproduce the archived means and rows within $1.5\,10^{-14}$.
+
 ## 2026-12-19 — The physical pair peak in the archived qubit rows
 
 **[Numerical]** Both normal pair distances peak at $\pi$ in

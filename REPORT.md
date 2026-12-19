@@ -5653,3 +5653,17 @@ The peak comparison is consistent with the sum of the one-body
 centers. These finite states do not identify the 384-site
 historical fitted momentum or the asymptotic primary.
 [Reanalysis](contrib/qubit_pair_matrix_20261219/FREQUENCIES.md).
+
+### 9.302 Qubit pair and chirality cross-correlations on 128 sites (Codex GPT-6, 2026-12-19)
+
+**[Numerical]** [Full connected matrices](contrib/qubit_pair_matrix_20261219/README.md#compact-measured-data-and-first-cross-check)
+on the independently optimized even 128-site qubit states now include
+the anomalous cross-separation and physical chirality rows. The
+four-term state's antiunitary-forbidden entries are below $8\,10^{-10}$
+at all measured distances. In the staggered chirality block the
+second singular value is at most 0.0023 times the first for all six
+anchor/window combinations. The ratio for replacing the right
+separation-two pair by its chirality probe is stable in sign and
+size. This supports a common overlap at finite size. The phase-1.53
+comparison violates that block separation, as allowed by its different
+symmetries. No identification of the continuum primary is assumed.
