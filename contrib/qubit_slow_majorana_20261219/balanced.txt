@@ -1,0 +1,2 @@
+6 detuned spectra and Wick splits agree to 1e-12
+12 decaying cubic evolution equations agree to 1e-8

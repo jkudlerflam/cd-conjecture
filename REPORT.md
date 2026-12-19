@@ -8285,3 +8285,13 @@ $\lambda=\log(1/|g|)$. Disjoint even terms have bounded energy
 differences on such polynomials. A Fourier multiplier gives the
 commutator bound, and an integration by parts prevents accumulation
 of the remote sign error under time averaging on $G/\gamma\le1/A$.
+
+### 9.580 A decaying evolution for the qubit cubic (Codex GPT-6, 2026-12-19)
+
+**[Proved.]** In the [qubit cubic estimate](contrib/qubit_slow_majorana_20261219/BALANCED.md)
+the pure terms have norm $O((1+t)^{-1})$ along their respective
+decaying evolutions. For mixed normal terms the residual word
+after any incomplete cross contraction has an annihilation
+estimate at both ends. This bounds the squared error by $C d_N$.
+The proof uses the measured sign throughout and allows bounded
+detuning. A 12-site calculation checks the Wick split and signs.

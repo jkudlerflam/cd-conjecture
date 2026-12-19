@@ -293,3 +293,7 @@ slow polynomial on polynomially growing supports.
 Keeping the excitation phase in the double time average
 permits a slow spectral cutoff of order the reciprocal
 averaging time.
+
+The [separate creation and annihilation estimates](BALANCED.md)
+use decaying evolution on the pure terms and a sharper
+Gram bound on the mixed ones in the measured state.
