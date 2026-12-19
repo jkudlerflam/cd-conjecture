@@ -202,3 +202,5 @@ three-particle cost and the mean particle count.
 [Physical density and pressure](MICRO.md) follow in moving
 windows for the unrestricted spin chain. At $u_c$ the density
 is of order $\sqrt{z\log(1/z)}$ for $\epsilon^2\ll z\ll1$.
+Off the symmetric line a [tilted hopping criterion](TILT.md)
+gives open regions with $E_2=2E_1$ but $E_3<3E_1$.

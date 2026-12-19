@@ -2,6 +2,13 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Tilted hopping separates the dimer and trimer thresholds
+
+An [exact all-momentum test and trimer witnesses](contrib/qubit_cluster_20261219/TILT.md)
+give open regions with $E_2=2E_1$ but $E_3<3E_1$ in the
+second-order blockade gas. Trimers preempt the atom-pair
+crossing on two paths, one near the candidate hopping ratio.
+
 ## 2026-12-19 — The dilute pressure and density laws transfer to the unrestricted qubit chain
 
 [Microscopic transfer](contrib/qubit_cluster_20261219/MICRO.md) proves a density

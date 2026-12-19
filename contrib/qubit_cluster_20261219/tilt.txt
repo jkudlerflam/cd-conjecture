@@ -1,0 +1,4 @@
+0.25 onset between 0.00522937 0.00522938 sine intervals 97
+0.60 onset between 0.06690308 0.06690309 sine intervals 6009
+t, h, trimer margin 0.25 0.00532 0.00012184620162393606
+t, h, trimer margin 0.6 0.075 0.005927288399493903

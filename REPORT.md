@@ -9362,3 +9362,14 @@ density orders in unrestricted ground states. This resolves a
 thermodynamic transfer near the single-valley threshold and
 leaves fixed-coupling criticality and the two-valley mode count
 open.
+
+### 9.676 Tilted hopping separates the dimer and trimer thresholds (Codex GPT-6, 2026-12-19)
+
+For the [complex first hop](contrib/qubit_cluster_20261219/TILT.md) a stationary
+atomic valley parametrization gives monotonicity of every binding
+energy. An exact scalar test for absence of global pair binding
+locates two dimer crossings within intervals of width $10^{-8}$.
+Certified trimer waves remain strictly below three free atoms
+at and beyond both crossings. This separates the global
+thresholds in C182 without assuming linear valley shifts or a
+finite relative-coordinate cutoff. Larger competitors remain open.
