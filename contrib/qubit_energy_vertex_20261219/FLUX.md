@@ -153,3 +153,46 @@ test inputs. To export a measured tensor, run
 `python3 flux_fit.py FLUX.npz VERTEX.npz FILE.csv`
 with the flux and energy files from the same checkpoint.
 Subsequent fits need only `python3 flux_fit.py FILE.csv`.
+
+## Even 128-site pilot
+
+**[Numerical.]** The [pilot recipe](flux_even128.job.json)
+ran as `cd-flux-even128-20261219a` on four CPUs in
+11m52s (Slurm 18108351, completed with exit 0:0).
+Both hashes match the energy measurement. The saved
+endpoint means and connected pairs agree exactly,
+the maximum internal error is below $1.9\,10^{-15}$
+and the largest absolute mean flux below $2.9\,10^{-12}$.
+The largest filtered allowed entry after the $2\pi$
+factor is $1.141\,10^{-8}$ versus $1.109\,10^{-13}$
+or less in the forbidden block. The latter is a
+symmetry check, with no implication for the size of
+systematic errors in allowed entries.
+
+Across all placements the relative fit residual is
+6.74%, with design condition number 5.43. The
+sign-resolved energy fits give speed pairs
+$(0.08242,0.32825)$ and $(0.02907,0.33044)$.
+
+| Tensor | Speeds in $A$ metrics | Speeds in $U$ metrics | Off-diagonal fraction | Intertwining defect |
+|---|---|---|---:|---:|
+| Direct $M$ | 0.04739, 0.29449 | 0.04570, 0.26442 | 2.85% | 2.63% |
+| Image $N$ | 0.09454, 0.28936 | 0.14017, 0.33120 | 20.65% | 18.78% |
+
+The direct flux is fairly well aligned with the
+energy eigenvectors in Frobenius norm. That norm
+is dominated by the larger entry, about 38 times the
+smaller diagonal one. Even the larger speed from
+$M$ is lower than the energy fits in both metrics.
+The image matrix and the slow speeds disagree
+substantially across tests. With the inner choices
+alone the design condition number rises to 9.42
+and the image off-diagonal fraction to 28.66%.
+An exact two-current description with these kernels
+does not fit this finite tensor.
+
+Reproduce with `python3 flux_fit.py flux_even128.csv`
+in under a second. The [filtered matrices](flux_even128.csv)
+retain all 27 placements and both signs, including
+the forbidden entries. [Output](flux_even128.txt)
+includes three initial lines from the NPZ validation.

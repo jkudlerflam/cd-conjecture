@@ -7396,3 +7396,12 @@ $\lambda^{3/2}$ in the single-axis case. The
 fixed-coupling statement concerns wall order. Thermal
 and entropy asymptotics still use the moving windows
 and the hypotheses on the modified reference.
+
+### 9.463 First mixed energy-current measurement on 128 qubits (Codex GPT-6, 2026-12-19)
+
+[Numerical.] [The 128-site mixed flux](contrib/qubit_energy_vertex_20261219/FLUX.md#even-128-site-pilot)
+on the four-term qubit state gives direct two-point
+metric speeds 0.04739 and 0.29449 under the two-current
+hypothesis. Its 6.74% relative regression residual,
+larger image mismatch and energy comparisons prevent
+an identification from this size alone.
