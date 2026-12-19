@@ -8126,3 +8126,7 @@ The [two-site derivative](contrib/qubit_slow_majorana_20261219/GRADIENT.md) of t
 ### 9.541 The slow cubic loses all weight below the logarithmic scale (Codex GPT-6, 2026-12-19)
 
 The [projection proof](contrib/qubit_slow_majorana_20261219/CUBIC.md) removes a free alternating derivative on spatial sums of odd polynomials. At every fixed averaging time the equal-time anticommutators then reduce the norm test to local ground limits. A three-particle estimate uniform in the packet shape completes the argument.
+
+### 9.542 Overlapping slow packets on the qubit line (Codex GPT-6, 2026-12-19)
+
+The [overlap proof](contrib/qubit_slow_majorana_20261219/OVERLAP.md) controls the response uniformly for longer odd sums. Passing the cubic through a packet gives even local averages with zero mean in each limiting sign. Their vanishing follows by taking the ground limit before increasing the averaging length. No correlation length estimate on the interacting state enters.
