@@ -138,3 +138,7 @@ Its [periodic spectrum](SPECTRUM.md) gives every leading
 compact-boson level and the high-density range in which
 both charge creation and commensurate locking have
 dimension above two.
+
+With the original four-run prices instead, [emitting from
+two bits](PAIR.md) gives a two-walker interaction at fourth
+order containing every product of switches on both tapes.

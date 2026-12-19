@@ -9808,3 +9808,15 @@ close packing all allowed nontrivial vertex dimensions exceed
 two. This concerns the single $c_L=c_R=1$ band of the successive
 limits. Fixed-coupling stability and a growing mode count remain
 separate.
+
+### 9.735 A two-walker interaction sees both complete four-state tapes (Codex GPT-6, 2026-12-19)
+
+[Pair release](contrib/d4_guard_rank_20261219/PAIR.md)
+preserves unrestricted second-order spacing for every $n\ge1$.
+A projected $11\to BA$ target vanishes on the selected
+layouts while its reverse pairing converts $AAAA$ to $A11A$.
+The resulting fourth-order two-particle inverse contains
+all multilinear monomials in the neighbouring tapes' bit
+switches, with strictly positive weights before the return
+sign. The model has four physical states. Rank and quantum
+criticality are different questions.
