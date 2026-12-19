@@ -8214,3 +8214,7 @@ The [trial theorem](contrib/vacancy_seam_20261219/SPLICE.md) uses arbitrary fixe
 ### 9.563 Compulsory cell remainders in the literal 24-state vacancy lift (Codex GPT-6, 2026-12-19)
 
 [Proved, via the bounded-edit comparison.] For the specified [24-state bond](contrib/vacancy_seam_20261219/D24.md) at zero occupied chemical potential, mismatches and long marker-free intervals can be repaired locally. At most 23 wrong cells survive a prefix-sum test. Convexity and further separated repairs leave only the minimum signed remainder of the particle count, including on the physical cyclic quotient. The window is measured above the unrestricted minimum. This excludes widely separated neutral pairs, with no assumption about the low-energy physics inside a correct cell chain.
+
+### 9.564 A compensating length change for prescribed material arrays (Codex GPT-6, 2026-12-19)
+
+[Proved.] A [neutral trial](contrib/vacancy_seam_20261219/RESERVOIR.md) combines the band-preserving insertion with a compensating field at a Fermi point. Averaging physical positions uses only global excess energy and the fixed-count prefix estimate. A separate redistribution of empty sites within the same ring gives factorial tails at any prescribed label. The length estimate holds within $o(\sqrt{s})$ of half filling in the indicated limits.

@@ -2,6 +2,10 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — A compensating length change for prescribed material arrays
+
+[Proved.] With arbitrary bounded contact matrices, count fixed near half filling as specified, and hopping one, the [two-site circumference difference](contrib/vacancy_seam_20261219/RESERVOIR.md) is $-4/\pi+o(\sqrt s)$ uniformly in the array. This also gives a fixed-count large-gap compression estimate.
+
 ## 2026-12-19 — Compulsory cell remainders in the literal 24-state vacancy lift
 
 [Proved, near the absolute minimum.] At occupied chemical potential zero and sufficiently small fixed $J/t$, [all large rings](contrib/vacancy_seam_20261219/D24.md) exclude mismatches and extra wrong cells within $10^{-5}J$. If $N=24m+r$ with $|r|\le12$, only $|r|$ cells of length $24+\operatorname{sgn}r$ can differ from 24, allowing either sign at a tie.
