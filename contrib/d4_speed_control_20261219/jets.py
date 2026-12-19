@@ -2,11 +2,11 @@
 from independent import R, P, M, WITNESS, calc, load, planar, denominator
 
 
-def jet(n):
-    _, (p, root), *_ = WITNESS[n]
+def jet(n, read=load, places=WITNESS, denom=denominator):
+    _, (p, root), *_ = places[n]
     E = R(root, p)
-    B, C = calc(n, load(n, p), p, E)
-    t = 1/R(denominator(n), p)
+    B, C = calc(n, read(n, p), p, E)
+    t = 1/R(denom(n), p)
     assert t == 1 and p > n
     values = [planar(B, C*(t+j), p) for j in range(n+1)]
     vand = M([[j**k for k in range(n+1)] for j in range(n+1)], p)

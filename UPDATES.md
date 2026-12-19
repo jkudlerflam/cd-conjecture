@@ -2,6 +2,13 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Independent angles with the two-amplitude wall
+
+**[Computer-assisted proof.]** [Explicit four-state examples](contrib/d4_speed_control_20261219/QUARTER_SPLIT.md)
+at leading charges four through six retain full angle independence
+and speed ratios below 1.00006 with the simpler wall. The smallest
+charge-six speed is about $9.1\,10^{-78}$ in the active coefficient.
+
 ## 2026-12-19 — Source magnitudes one and two suffice through leading charge six
 
 **[Computer-assisted proof.]** A [simpler four-state wall](contrib/d4_speed_control_20261219/QUARTER.md)

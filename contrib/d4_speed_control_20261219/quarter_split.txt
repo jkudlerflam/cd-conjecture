@@ -1,0 +1,30 @@
+n 8 spacing tail 129 energy [-2.179695110398 +/- 1.32e-13]
+n 8 t = 1 / 26624810000000000000000000000000000000000000000001
+min |xi+xj| [1.96440556214e-18 +/- 4.53e-30]
+min speed [8.7131838271900e-40 +/- 5.12e-55] ratio [1.00005344489668 +/- 2.91e-15]
+n 8 irreducible path mod 163 degree 18
+   prime 167 root 102 degrees [8]
+   prime 149 root 133 degrees [1, 7]
+   prime 107 root 48 degrees [1, 2, 5]
+   quadratic x^2 + 92*x + 61 nonsquare norm 8
+n 8 p 167 path root 102 jet determinant 156
+n 10 spacing tail 87 energy [-1.819585661300 +/- 4.48e-13]
+n 10 t = 1 / 199945010000000000000000000000000000000000000000000000000000000000001
+min |xi+xj| [6.77093533724e-26 +/- 3.14e-38]
+min speed [7.3419979078750e-56 +/- 3.92e-70] ratio [1.00002258974575 +/- 1.09e-15]
+n 10 irreducible path mod 193 degree 22
+   prime 311 root 121 degrees [10]
+   prime 239 root 130 degrees [1, 9]
+   prime 269 root 78 degrees [2, 3, 5]
+   quadratic x^2 + 136*x + 162 nonsquare norm 109
+n 10 p 311 path root 121 jet determinant 172
+n 12 spacing tail 140 energy [-1.791816645711 +/- 3.30e-13]
+n 12 t = 1 / 12740509000000000000000000000000000000000000000000000000000000000000000000000000000001
+min |xi+xj| [4.53653295984e-15 +/- 3.00e-27]
+min speed [9.1148117810355e-78 +/- 3.27e-92] ratio [1.00004232804536 +/- 4.74e-15]
+n 12 irreducible path mod 151 degree 26
+   prime 263 root 137 degrees [12]
+   prime 193 root 145 degrees [1, 11]
+   prime 251 root 201 degrees [1, 1, 2, 3, 5]
+   quadratic x^2 + 47*x + 192 nonsquare norm 213
+n 12 p 263 path root 137 jet determinant 117

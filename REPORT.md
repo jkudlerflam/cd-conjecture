@@ -10261,3 +10261,14 @@ give arbitrary near-equality of the leading speeds at $n=8,10,12$
 with source ratio zero or two. At eight bits $h_{10}=-h_{00}$
 is retained while varying all four crossing coordinates.
 The small velocities and high precision of the walk remain.
+
+### 9.776 Independent angles with the two-amplitude wall (Codex GPT-6, 2026-12-19)
+
+The [new split certificates](contrib/d4_speed_control_20261219/QUARTER_SPLIT.md)
+give 15 reversible pairs at charge four with $h_{10}=-h_{00}$,
+and 19 at five and six with source ratio two. The path and
+Bézout methods agree, and both the permutation and angle
+derivative tests pass. All positive angles are independent
+with $\pi$ at the explicit inputs. The momentum collision
+exponents apply almost everywhere nearby in these restricted
+families.

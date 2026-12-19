@@ -65,9 +65,9 @@ def example(n):
     return B*base, Y, arb(joint)
 
 
-def check(n):
-    B, Y, joint = example(n)
-    t = arb(1)/denominator(n)
+def check(n, model=example, denom=denominator):
+    B, Y, joint = model(n)
+    t = arb(1)/denom(n)
     Q, D = polys(B, Y*t)
     assert Q.degree() == n
     pos = [arb(0)]
@@ -83,7 +83,7 @@ def check(n):
     assert all(v.rel_accuracy_bits() > 90 and v > 0 for v in speeds)
     assert all(not (x+y).contains(0) for x in roots for y in roots)
     ratio = max(speeds)/min(speeds)
-    print('n', n, 't = 1 /', denominator(n))
+    print('n', n, 't = 1 /', denom(n))
     print('min |xi+xj|', min(abs(x+y) for x in roots for y in roots).str(12))
     print('min speed', min(speeds).str(14), 'ratio', ratio.str(15))
     assert 1 < ratio < arb('1.00006')

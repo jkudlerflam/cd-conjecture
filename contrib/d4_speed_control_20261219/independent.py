@@ -6,11 +6,11 @@ import json
 
 from split import WITNESS, WALL, denominator
 
-def load(n,p):
-    data=json.loads(Path(__file__).with_name("examples.json").read_text())[str(n)]
+def load(n,p,filename="examples.json",wall=WALL):
+    data=json.loads(Path(__file__).with_name(filename).read_text())[str(n)]
     if not data[0]%p: raise ZeroDivisionError
     x=[R(j,p)/abs(data[0]) for j in data]
-    w=WALL[n]
+    w=wall[n]
     return x+[R(int(w.numerator),p)/int(w.denominator)]
 
 def paths(n,x,p,back=False):
@@ -134,22 +134,22 @@ def prime(p):
     return p > 2 and all(p%j for j in range(2, isqrt(p)+1))
 
 
-def run(n):
-    q, *witnesses = WITNESS[n]
+def run(n, read=load, places=WITNESS, denom=denominator):
+    q, *witnesses = places[n]
     assert prime(q)
-    D = paths(n, load(n, q), q)[-1][0]
+    D = paths(n, read(n, q), q)[-1][0]
     assert D.degree() == 2*n+2 and D[2*n+2] == 1
     factors = D.factor()[1]
     assert len(factors) == 1 and factors[0][1] == 1
     print("n", n, "irreducible path mod", q, "degree", D.degree())
     for i, (p, root) in enumerate(witnesses):
         assert prime(p)
-        x = load(n, p)
+        x = read(n, p)
         E = R(root, p)
         D = paths(n, x, p)[-1][0]
         assert D(E) == 0 and D.derivative()(E) != 0
         B, A = calc(n, x, p, E)
-        t = 1/R(denominator(n), p)
+        t = 1/R(denom(n), p)
         assert t == 1
         F = planar(B, A*t, p)
         assert F.degree() == n and F(2)*F(-2) != 0
