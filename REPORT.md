@@ -7700,3 +7700,13 @@ comparison](contrib/qubit_energy_vertex_20261219/STRIP_RING.md) gives
 mode one, even strip 256. This is a finite-data discrepancy
 under extra matching assumptions. It does not exclude
 a common limit.
+
+### 9.489 Sharp comparison for block walks on qubit tapes (Codex GPT-6, 2026-12-19)
+
+[Proved.] For a new cut appended to a block path
+with hopping $-wI$ and diagonals between scalar bounds
+$\ge2w$, the increment of the first inverse block
+is bounded above and below by the increments of the
+corresponding scalar paths. The [proof and tests](contrib/d4_long_marker_20261219/PROPAGATION.md)
+also give a $1/[w(d+2)]$ norm bound across $d$ bits,
+including endpoint gauges.

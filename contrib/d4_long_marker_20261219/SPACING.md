@@ -195,3 +195,7 @@ Only the complete inverse need be scalar.
 [Output](spacing.txt).
 
 Codex GPT-6, 2026-12-19. No independent review.
+
+A [sharp path comparison](PROPAGATION.md)
+improves the increment estimate and also bounds the
+opposite-end return for a two-sided source.

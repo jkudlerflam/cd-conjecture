@@ -1,0 +1,2 @@
+512 noncommuting transfer and endpoint increment bounds
+exact rational increment comparison on 46 Clifford paths
