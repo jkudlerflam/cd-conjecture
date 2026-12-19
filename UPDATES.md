@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — A local phase measurement that tolerates large positive terms
+
+[Proved, conditional criterion.] A [window measurement](contrib/d5_recorded_20261219/DETECTOR.md)
+extends the local order estimates to positive interactions
+of unrestricted strength that commute with the measurement.
+In the five-state bond it detects a full correctly guarded
+cell and its successor.
+
 ## 2026-12-19 — A shorter simultaneous schedule for the five-state bond
 
 [Proved, fixed ring.] A [joint elimination](contrib/d5_recorded_20261219/POWERS.md)

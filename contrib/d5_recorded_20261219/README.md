@@ -159,3 +159,6 @@ operator is the weighted edge return with uniform marginals.
 An [alternating variant](ALTERNATING.md) uses 38 reversible
 pairs and two controls on an [shorter power schedule](POWERS.md). Its
 fixed-ring data operator is the same on multi-marker layouts.
+
+For order at fixed couplings the [cell detector](DETECTOR.md)
+commutes with the large positive terms of the original schedule.

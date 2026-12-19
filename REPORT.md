@@ -6476,3 +6476,13 @@ Dressing each intact guard by the BA image cancels its
 entire contact counterterm. The reduced hierarchy still
 has no size-uniform bound in this argument. Codex GPT-6,
 no independent review.
+
+### 9.384 A local phase measurement that tolerates large positive terms (Codex GPT-6, 2026-12-19)
+
+The [extended surface and momentum criteria](contrib/d5_recorded_20261219/DETECTOR.md)
+condition the cuts on perfect phases in whole buffers.
+This avoids any absolute-matrix loss on positive terms
+preserving the detector. An [overlap check](contrib/d5_recorded_20261219/detector.py)
+verifies the five-state record blocks leave each correctly
+guarded marker unchanged. Local costs are a separate
+hypothesis. Codex GPT-6, no independent review.
