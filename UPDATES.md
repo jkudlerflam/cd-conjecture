@@ -2,6 +2,13 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Complex stress check on 24 qubits
+
+**[Numerical.]** Both fields pass a [separate complex solve](contrib/centred_stress_20261219/REAL.md#extension-to-24-sites)
+against the real symmetry reduction. All 16 stress rows agree
+on the tested columns, with maximum inverse residual below
+$1.02\cdot10^{-10}$.
+
 ## 2026-12-19 — Staggered bond order beyond the inverse coupling length
 
 **[Proved.]** Invariant qubit ground states have two

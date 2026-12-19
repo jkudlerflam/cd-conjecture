@@ -189,3 +189,15 @@ both fields pass `test_data(Path(DIR),24)` against the
 earlier real solve, including signs, channels and energies.
 The [higher moments](POWERS.md#ring-length-24) include the
 second solve and its residuals.
+
+The independent [complex stress calculation at 24](ring_24.job.json)
+completed on Typhon as allocation 18108468 in 4 hours 30 minutes
+9 seconds on one CPU, exit code zero. From this directory run
+`test_data(Path(DIR),24,('stress',))` after importing from
+`real_test`, with `DIR` the fetched results directory. All
+16 rows agree with the real calculation at absolute and relative
+tolerances $10^{-7}$ on the compared columns. These include both
+fields, signed modes, energies, window counts and complex Gram
+entries. As above, the test omits the extra spectral edge and
+checks the inverse residual separately. The largest residual is
+below $3.90\cdot10^{-11}$ at 1.772 and $1.02\cdot10^{-10}$ at 1.783.

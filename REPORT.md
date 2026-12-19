@@ -8387,3 +8387,12 @@ inverse coupling length. Disjoint block signs have a joint
 distribution, so a union bound keeps the distance loss linear
 on longer intervals. This extension assumes exact invariant
 thermodynamic ground states.
+
+### 9.591 Complex stress check on 24 qubits (Codex GPT-6, 2026-12-19)
+
+**[Numerical.]** The [24-site comparison](contrib/centred_stress_20261219/REAL.md#extension-to-24-sites)
+now includes the direct complex stress calculation at both
+fields. All tested energies, sector labels, window counts and
+Gram entries agree at absolute and relative tolerances $10^{-7}$.
+This checks the finite-ring implementation. The strong dependence
+on field, length and mode still prevents a charge extraction.
