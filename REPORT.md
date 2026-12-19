@@ -6843,3 +6843,16 @@ after unrestricted selection and leading fixed-ring
 projection. The 4-bit walk uses small integer entries.
 The 6-bit ratios require many retained digits in this
 witness. These are not fixed-coupling CFT results.
+
+### 9.416 Leading charge four at four physical states with nearest-neighbor bonds (Codex GPT-6, 2026-12-19)
+
+[Eight-bit certificate](contrib/d4_crossings_20261219/README.md#eight-bits-and-leading-charge-four).
+A diagonal price difference between X and Y groups
+adds a linear scalar potential along the mobile path.
+The verifier checks lengths below 73 by exact Schur
+pivots and the rest by the row bound. Five alternating
+interval signs give eight simple roots of the Bloch
+determinant. Thus the free leading count reaches four
+on four physical letters with nearest-neighbor bonds.
+This uses extreme precision in ratios and iterated limits,
+and does not resolve the microscopic conjecture.

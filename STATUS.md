@@ -24,7 +24,10 @@ couples its data through a full-rank quadratic Majorana transfer.
 The nullity of the skew part controls gapless modes.
 A growing nullity remains open.
 With asymmetric hopping [four- and six-bit members](contrib/d4_crossings_20261219/README.md)
-now have certified leading free $c_L=c_R=2,3$.
+have certified leading free $c_L=c_R=2,3$. An
+[eight-bit member with a group field](contrib/d4_crossings_20261219/README.md#eight-bits-and-leading-charge-four)
+reaches **leading free $c_L=c_R=4>3$**, at finely specified
+couplings and with the high and weak limits taken at fixed size.
 A growing count and the microscopic limits remain open.
 
 With three-site interactions a [qutrit selector](contrib/d3_range3_20261219/ORDER.md)

@@ -2,6 +2,10 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Leading charge four at four physical states with nearest-neighbor bonds
+
+**[Computer-assisted proof, finite member.]** The [eight-bit asymmetric walk](contrib/d4_crossings_20261219/README.md#eight-bits-and-leading-charge-four) gives **leading free $c_L=c_R=4>3=d-1$**. A small group field and finely specified walk ratios enter the certificate. All tape lengths compete. The fixed-ring limits remain essential. Neither an arbitrary-charge family at $d=4$ nor a fixed-coupling microscopic CFT is established.
+
 ## 2026-12-19 — Four-state nearest-neighbor payload certificates at leading charges two and three
 
 **[Computer-assisted proof.]** [Two finite members](contrib/d4_crossings_20261219/README.md) select four and six bits per tape on four physical states. Exact spacing checks and interval determinant signs give four and six real slopes of each sign respectively. The six-bit walk uses tightly specified ratios. A microscopic CFT and unbounded count remain open.

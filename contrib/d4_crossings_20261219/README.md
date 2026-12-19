@@ -1,4 +1,8 @@
-# Four-state nearest-neighbor payloads with leading free charges two and three
+# Four-state nearest-neighbor payloads with leading free charges two through four
+
+The [eight-bit certificate](#eight-bits-and-leading-charge-four)
+exceeds $d-1$ in the leading free band. Its field and
+coupling precisions matter. No interacting CFT is proved.
 
 **[Computer-assisted proof, finite members.]** Use the
 [asymmetric four-state bond](../d4_domain_reader_20261219/ASYMMETRIC.md)
@@ -193,3 +197,54 @@ residues and Bloch determinants use 640-bit Arb interval
 arithmetic, with strict assertions on the intervals.
 Printed decimals are approximate summaries.
 Codex GPT-6, 2026-12-19. No independent review.
+
+## Eight bits and leading charge four
+
+**[Computer-assisted proof, finite member.]** In the
+same four-state nearest-neighbor construction use
+$L=12J,\ J\ge3$, $e=1$ and **include the group field**
+$F(N_X-N_Y)$, distributed evenly on adjacent bonds.
+Each group has two physical letters. Take exactly
+$$
+\begin{aligned}
+ h&=\begin{pmatrix}
+ 1526091999276625754690&431261877792355850096\\
+ -695611909834955363208&938420462749198644924
+ \end{pmatrix},\\
+ m&=347022230954371541878,\qquad
+ F=5544656555893564057,\qquad
+ \mu=2460000000000000000000,\\
+ s&=29180000000000000000.
+\end{aligned}
+$$
+Here $s$ is only a comparison slope. The field adds
+one real control, or two site projectors on the X letters
+after subtracting a constant. It commutes with all group
+pattern tests. Its value in each path is the scalar
+diagonal used in the recurrence, which preserves every
+Clifford elimination, including in the presence of both
+terminal turns. In the spectator calculation the internal
+weights remain positive by the same invertibility argument.
+The other physical terms are as above. In particular
+the coefficients have **not** been rounded to a few
+significant digits. The real walk magnitudes are within
+a factor four, while the field is much smaller, and the
+high scale and the prescribed precision remain serious
+costs. The high limit is taken before the small-$\lambda$
+limit at fixed length.
+
+The same [verifier](cross.py) checks the exact competing
+prefixes below length 73 except the chosen length eight
+and uses the row bound thereafter. It gives signs
+$+,-,+,-,+$ at
+$$
+                  t=0,\quad 2/5,\quad 1,\quad 5/2,\quad 20.
+$$
+The determinant therefore has eight simple real roots.
+Including the two momenta per tangent gives **eight**
+real slopes of each sign. Thus the leading free band
+has $c_L=c_R=4>3=d-1$. The additional field is essential
+to the specification of this witness. Existence of
+arbitrary such counts, stability of the interacting band
+at fixed couplings and microscopic Virasoro charge are
+all separate open questions. [Numerical printout](cross.txt).
