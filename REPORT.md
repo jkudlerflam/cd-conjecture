@@ -10284,3 +10284,16 @@ with no restrictions on speed magnitudes or ratios, the
 best equal-weight joint covariance error lies in
 [.0262399,.0262555]. These bounds concern finite arrays
 under the reflected-current model.
+
+### 9.778 A local qubit velocity test allowing boundary mixing (Codex GPT-6, 2026-12-19)
+
+Under the stated Gaussian completeness and density hypotheses,
+[the two symmetric matrices](contrib/qubit_p153_vertex_20261219/WICK.md)
+coupling the measured middle correlations to the vertices
+give generalized eigenvalues equal to signed speeds, even
+with boundary mode conversion. At phase 1.53 and 128 sites
+the flux failure survives this relaxation with measured
+covariances fixed. The energy fit worsens on changing the
+filter. The same procedure recovers two synthetic examples
+well. A dense-vector test covers the additional four-term
+measurement protocol.

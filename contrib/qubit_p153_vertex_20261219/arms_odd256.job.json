@@ -1,0 +1,25 @@
+{
+  "files": [
+    "contrib/qubit_pair_matrix_20261219/measure.py",
+    "contrib/typhon_d2_c2_reproduction_20261211/z2mps.py",
+    "contrib/typhon_d2_c2_reproduction_20261211/plans/four_L256_P1.json",
+    "contrib/qubit_current_moments_20261219/scan.py",
+    "contrib/qubit_current_moments_20261219/ops.py",
+    "contrib/qubit_current_moments_20261219/speeds.py",
+    "contrib/qubit_energy_vertex_20261219/vertex.py",
+    "contrib/qubit_p153_vertex_20261219/detuned.py",
+    "contrib/qubit_p153_vertex_20261219/arms_measure.py"
+  ],
+  "command": [
+    "python",
+    "contrib/qubit_p153_vertex_20261219/arms_measure.py",
+    "contrib/typhon_d2_c2_reproduction_20261211/plans/four_L256_P1.json",
+    "four_L256_P1_rand7101"
+  ],
+  "seed": null,
+  "resources": {
+    "cpus-per-task": 8,
+    "mem": "36G",
+    "time": "06:00:00"
+  }
+}
