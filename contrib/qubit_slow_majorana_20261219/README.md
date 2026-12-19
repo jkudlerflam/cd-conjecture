@@ -196,3 +196,7 @@ response across a curve in the scaled variables.
 to an equal mixture of two explicit free states. The
 entropy divided by $\log\ell$ tends to $1/3$ at $\tau=0$
 and $1/6$ at fixed $\tau\ne0$ in stated moving windows.
+
+[Uniformity for large detuning](OUTER.md) improves (8)
+and gives entropy coefficient $1/3$ on
+$1\ll\ell\ll |g|^{-1/2}$ for the two-term $XY+gZZ$ chain.

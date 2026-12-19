@@ -7956,3 +7956,14 @@ restricted covariance argument yields physical logarithmic
 entropy coefficients $1/3$ at cancellation and $1/6$ for
 nonzero fixed detuning in scaled units. The limit still takes
 $g\to0$. [Proof and windows](contrib/qubit_slow_majorana_20261219/INTERVAL.md).
+
+### 9.510 A power-law entropy window for two qubit monomials (Codex GPT-6, 2026-12-19)
+
+**[Proved.]** The uniform exchange can be split at each
+momentum radius into the part needed to control the
+staggered response and the excess bounded by the path
+norm. The scalar gain has an integrable tail under this
+choice. This removes the logarithmic loss on $XY+gZZ$,
+bounds the density of fast excitations by $O(|g|)$ and
+yields a power-law window for physical interval entropy
+in the weak-coupling limit. [Proof](contrib/qubit_slow_majorana_20261219/OUTER.md).

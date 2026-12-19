@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — A power-law entropy window for two qubit monomials
+
+**[Proved.]** For [the two-term bond](contrib/qubit_slow_majorana_20261219/OUTER.md)
+$XY+gZZ$ the physical entropy has coefficient $1/3$ on
+$1\ll\ell\ll|g|^{-1/2}$. Its energy density is
+$-2/\pi-4|g|/\pi^2+O(g^2)$. The slow-exchange formula
+extends uniformly to bounded detunings in microscopic units.
+
 ## 2026-12-19 — Physical spin intervals across the qubit exchange window
 
 **[Proved.]** The [physical interval entropy](contrib/qubit_slow_majorana_20261219/INTERVAL.md)
