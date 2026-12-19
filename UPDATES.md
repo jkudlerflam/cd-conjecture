@@ -2,6 +2,10 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — The five four-state guards exhaust every three-site penalty direction
+
+**[Proved, local reduction.]** On the [four-state tied tape](contrib/d4_guard_rank_20261219/README.md), arbitrary extra pair emissions on a correctly guarded isolated dimer give zero after the guard compression. The nine bulk and end target columns have ranks 0, 1, 2 and then 3 at output lengths three, four, five and above.
+
 ## 2026-12-19 — Sharp worst-channel error for one reflected qubit pair
 
 **[Proved matrix bounds.]** The [minimax test](contrib/qubit_p153_vertex_20261219/MINIMAX.md) excludes one common pair support at 10% raw error in covariance and energy separately on all three four-term states, without using flux. Including flux raises the necessary worst-channel error above 33.45% at 256 sites.

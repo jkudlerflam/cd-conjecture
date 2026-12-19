@@ -9773,3 +9773,7 @@ For unequal velocities the geometry varies with the branch ratio. The [continuou
 ### 9.727 Sharp worst-channel error for one reflected qubit pair (Codex GPT-6, 2026-12-19)
 
 A [quaternion representation of two-planes](contrib/qubit_p153_vertex_20261219/MINIMAX.md) reduces the global captured-weight test to a quartic on two spheres. A sum of squares and a direct projector give lower and upper bounds within six parts in ten million for all 42 channel sets, metrics and states. A good individual flux fit can coexist with a large joint obstruction.
+
+### 9.728 The five four-state guards exhaust every three-site penalty direction (Codex GPT-6, 2026-12-19)
+
+The [guard quotient](contrib/d4_guard_rank_20261219/README.md) has five independent mismatches on three carriers, all consumed by the five local exclusions. For the tied metric an exact formula for all lengths shows how end emissions combine with the bulk. The two end columns are orthogonal for lengths at least five. The obstruction concerns the specified high return, with separate diagonal prices and other sources left open.

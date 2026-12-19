@@ -1,0 +1,4 @@
+sites 3 rows 12 high 7 guard 5 remaining 0 tested rank 0
+sites 4 rows 36 high 15 guard 6 remaining 15 tested rank 1
+sites 5 rows 96 high 31 guard 7 remaining 58 tested rank 2
+sites 6 rows 240 high 63 guard 8 remaining 169 tested rank 3
