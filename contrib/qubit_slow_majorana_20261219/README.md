@@ -231,3 +231,10 @@ For ground states the [local response proof](RESPONSE.md)
 computes the active bond in the spectral window
 below $p/\log(1/p)$, including when multiplied by
 any fixed local slow operator.
+
+The [slow dynamics](SLOW.md) of physical $YX$
+bonds and all fixed slow polynomials converges
+at times of order $1/(p^2\log(1/p))$ to the same
+two alternating free Majorana chains that enter
+the energy. This holds for products at several
+times in invariant thermodynamic ground states.

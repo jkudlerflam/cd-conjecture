@@ -8054,3 +8054,7 @@ The [dynamical argument](contrib/qubit_slow_majorana_20261219/DYNAMICS.md) remov
 ### 9.523 The qubit active bond projected onto slow energies (Codex GPT-6, 2026-12-19)
 
 The [local response theorem](contrib/qubit_slow_majorana_20261219/RESPONSE.md) bounds annihilator packets on the low-energy spectral projection. The surviving contraction of two active fields is a slow-bond convolution concentrated on the staggered peak. In particular $\langle(A_j+2/\pi)B_j\rangle=-(2d^2/\pi)g\log(1/p)+o(p\log(1/p))$ at finite scaled detuning.
+
+### 9.524 Real-time slow dynamics from the physical qubits (Codex GPT-6, 2026-12-19)
+
+The [projected generator argument](contrib/qubit_slow_majorana_20261219/SLOW.md) controls the slow time scale. The local response bounds both the generator in the retained spectral space and the discarded weight of every fixed slow insertion. Approximate staggered sign measurements then propagate under the two distinct free dynamics, with a common sign throughout each multitime product. The statement applies at bounded scaled times.
