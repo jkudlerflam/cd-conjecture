@@ -166,3 +166,6 @@ commutes with the large positive terms of the original schedule.
 The [two upper local rotations](LOCAL.md) recover (2) with
 arbitrarily small local errors and explicit defect payments
 on rings of unbounded length.
+
+A [bounded-range wall rotation](WALL.md) then produces
+the paired source and the local wrong-bit price.

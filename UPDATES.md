@@ -2,6 +2,12 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — A bounded-range wall rotation on five physical letters
+
+[Proved.] The [local wall calculation](contrib/d5_recorded_20261219/WALL.md)
+recovers the wrong-bit penalty, the complete paired source
+and the scalar order-$M^{-2}$ correction at finite asymmetry.
+
 ## 2026-12-19 — Uniform local elimination for the first two five-state penalties
 
 [Proved.] The [upper circuits](contrib/d5_recorded_20261219/LOCAL.md)

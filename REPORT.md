@@ -6497,3 +6497,13 @@ allow it to commute with both upper penalties. This
 establishes the upper part of the fixed-coupling
 comparison for the original five-letter schedule.
 Codex GPT-6, no independent review.
+
+### 9.386 A bounded-range wall rotation on five physical letters (Codex GPT-6, 2026-12-19)
+
+A local inverse on the first release columns is sufficient
+for [the four required orders](contrib/d5_recorded_20261219/WALL.md).
+The cubic commutator cancels the extra outer terms, and
+the finite-$z$ diagonal correction is $-2t^5/[16(1+z)]$
+per marker in data units. The large residual transition from
+$s1B$ is paid by the mobile-head and singleton prices.
+Codex GPT-6, no independent review.
