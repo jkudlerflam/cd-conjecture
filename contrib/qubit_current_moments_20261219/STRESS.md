@@ -158,3 +158,7 @@ estimate of the physical scaling corrections. Use
 `python3 smoothfit.py smooth/FILE.npz` to run the measurements
 alongside the matching unsmoothed file in `data`. Both files
 must have matching tensor and record hashes.
+
+The [joint error analysis](REGION.md) computes the correction
+thresholds needed for a lower bound above one, and separately
+for a single-speed model of charge one.
