@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — A volume-independent reduction of the four-state signed chain
+
+[Proved.] A [local comparison](contrib/d4_signed_release_20261219/LOCAL.md)
+retains the complete sixth-order tape Hamiltonian, with
+$O(\epsilon^8)$ error per site and an order-$\epsilon^2$
+penalty for sites outside good cells. The physical couplings
+are finite and strongly separated.
+
 ## 2026-12-19 — Unbounded dynamical rank at the exact four-state hop
 
 [Proved.] The [tied bond at $w=1/4$](contrib/d4_signed_release_20261219/ENDPOINT.md)

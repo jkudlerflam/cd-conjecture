@@ -173,3 +173,7 @@ The proof counts shortest walks between two contacts.
 At the [exact tied hop](ENDPOINT.md) both the interaction
 and a third nested commutator have rank at least of order
 $\log n$ for every sufficiently large length.
+A [bounded-depth comparison](LOCAL.md) controls the
+full physical model through sixth order with error
+$O(\epsilon^8)$ per site for sufficiently large finite
+upper scales, uniformly in the number of tapes.

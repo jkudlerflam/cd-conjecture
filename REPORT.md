@@ -9458,3 +9458,16 @@ proves logarithmic rank growth for all sufficiently large
 $n$, without varying the hopping. The third commutator with
 simple-spectrum bit observables preserves this rank modulo
 one-tape terms by graph connectivity. No charge estimate follows.
+
+### 9.684 A volume-independent reduction of the four-state signed chain (Codex GPT-6, 2026-12-19)
+
+[Proved.] For the tied signed selector, set the upper errors
+to $O(\epsilon^8)$. Two [further local
+rotations](contrib/d4_signed_release_20261219/LOCAL.md)
+after the spacing rotation cancel the second and third
+coefficients from perfect words to coarse failures. Intact
+outer runs confine all inverse steps. Schur completion
+identifies the sixth compression, and the remaining leaks
+can be paid by spacing and coarse prices with $O(\epsilon^8)$
+cost per site. The comparison is on the full physical chain
+and requires no spectral hypothesis on the tape dynamics.
