@@ -2,6 +2,15 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Even qubit energy flux on 256 sites
+
+[Numerical.] At all 27 geometries the
+[local product errors](contrib/qubit_energy_vertex_20261219/LOCAL_FLUX.md#even-256-sites)
+are 2.57%–5.58%, below every error in the 128-site
+pilot. Direct flux gives conditional fast speeds
+0.3057 and 0.3066 in two metrics. The weak direction
+and reflection signs still fail exact reconstruction.
+
 ## 2026-12-19 — Carrier passage with a two-site marker displacement
 
 [Proved, fixed-ring limits.] A [two-sided guard](contrib/d4_long_marker_20261219/COHERENT.md)

@@ -146,3 +146,29 @@ then tests 96 generated mixtures including repeated
 speeds and extra currents. [Output](local_even128.txt).
 Each placement label gives the middle, left and
 right filter indices in that order.
+
+## Even 256 sites
+
+**[Numerical.]** Run `python3 local_flux.py flux_even256.csv`
+on the [even data](FLUX.md#even-256-sites) to get this
+[output](local_even256.txt). All 27 geometries have
+positive symmetrized metrics.
+
+| Estimate or defect | Minimum | Median | Maximum |
+|---|---:|---:|---:|
+| $D$ slow | .04143 | .06679 | .07008 |
+| $D$ fast | .30952 | .31328 | .32091 |
+| $G$ slow | .03046 | .07575 | .09165 |
+| $G$ fast | .30610 | .31754 | .32116 |
+| Product | .02567 | .03890 | .05576 |
+| Balanced product | .09195 | .29091 | .86720 |
+| Signs | .47929 | 1.43449 | 2.64210 |
+| Image | .01071 | .02912 | .06201 |
+| Sum | .01719 | .04417 | .06220 |
+
+All product errors here are smaller than the smallest
+one at 128. The smallest balanced product error still
+exceeds 9%, and the slow estimates vary substantially.
+Length dependence in two checkpoints does not establish
+convergence. In particular the algebraic two-current
+criterion fails on each finite tensor.

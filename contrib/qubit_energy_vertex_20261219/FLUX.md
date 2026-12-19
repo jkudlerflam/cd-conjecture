@@ -200,3 +200,38 @@ includes three initial lines from the NPZ validation.
 The [one-geometry criterion](LOCAL_FLUX.md) avoids
 image regression and gives a direct reconstruction
 test using the measured pairs and energy matrices.
+
+## Even 256 sites
+
+**[Numerical.]** The [even recipe](flux_even256.job.json)
+ran as `cd-flux-even256-20261219a` on eight CPUs in
+55m25s (Slurm 18108384, completed with exit 0:0).
+Both hashes and the overlapping means and pairs match the
+[energy run](L256.md#even-parity). Internal errors are
+below $4.0\,10^{-15}$ and the absolute mean flux below
+$4.1\,10^{-13}$. With the $2\pi$ factor the maximum
+allowed and forbidden filtered entries are respectively
+$7.923\,10^{-10}$ and $1.888\,10^{-15}$ to four figures.
+
+All placements give relative fit residual 2.35%,
+condition number 5.39 and energy speeds
+$(0.05358,0.31318)$ and $(0.04696,0.29896)$.
+The relative direct–image difference is 6.67%.
+
+| Tensor | Speeds in $A$ metrics | Speeds in $U$ metrics | Off-diagonal fraction | Intertwining defect |
+|---|---|---|---:|---:|
+| Direct $M$ | 0.06161, 0.30574 | 0.07541, 0.30656 | 3.15% | 5.22% |
+| Image $N$ | 0.04674, 0.30042 | 0.04307, 0.29821 | 6.47% | 7.12% |
+
+Compared to 128, the large-speed estimates from both
+normalizations of the direct term are closer to each
+other and lie between the two energy estimates. The
+image off-diagonal fraction drops from 20.65% to 6.47%.
+The small-speed estimates remain sensitive to the metric
+and the subset. In particular $N$ in the $U$ metrics
+gives 0.11791 on inner rows and 0.02670 on centre rows.
+
+Run `python3 flux_fit.py flux_even256.csv` on the
+[27 placements](flux_even256.csv) to reproduce
+[the fits](flux_even256.txt) after the NPZ checks.
+See also [the local tests](LOCAL_FLUX.md#even-256-sites).

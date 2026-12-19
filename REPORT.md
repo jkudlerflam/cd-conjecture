@@ -7645,3 +7645,15 @@ by a projected tridiagonal inverse. Without the contacts
 the same bond selects five-runs with a gap of at least
 $1/5$ in the limiting operator. The contact entries alone
 do not establish fixed-layout intercell data transfer.
+
+### 9.484 Even qubit energy flux on 256 sites (Codex GPT-6, 2026-12-19)
+
+[Numerical.] [Mixed energy flux on the even 256-site
+checkpoint](contrib/qubit_energy_vertex_20261219/FLUX.md#even-256-sites)
+has 2.35% regression residual. All one-geometry
+metrics are positive. The median relative product
+error falls from 8.89% at 128 to 3.89% at 256, while
+balancing by the speed matrix gives 29.1% at 256.
+The two-current interpretation remains conditional.
+Recipes, hashes, compact filtered arrays and reproduction
+commands are linked in the note.
