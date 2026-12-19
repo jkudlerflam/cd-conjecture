@@ -10080,3 +10080,14 @@ weight and two quadratic boundaries occur per interval. The
 interior has leading free $c_L=c_R=1$, with a common absolute
 speed away from the double zeros. This covers the whole
 nonnegative signed-weight range in the stated order of parameters.
+
+### 9.761 Separation of the fast-wall response thresholds (Codex GPT-6, 2026-12-19)
+
+[Proved.] The fast-wall time layer has a rank hierarchy with
+scales $1,b^{-1},b^{-1}\gamma,\ldots$, where
+$\gamma=D/[b(b+D)]$. The limiting directions are the
+orthogonal differences of nested vanishing-derivative spaces.
+[Equations (24)–(26)](contrib/d4_domain_reader_20261219/FAST_WALL.md)
+also give a strictly signed first reflected correction,
+uniform over the relative growth rates. These are half-tape
+estimates before the Bloch comparison.

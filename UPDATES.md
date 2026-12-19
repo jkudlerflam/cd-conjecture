@@ -2,6 +2,12 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Separation of the fast-wall response thresholds
+
+[Proved.] When the species separation and wall gap grow at
+arbitrary relative rates, [successive half-tape thresholds](contrib/d4_domain_reader_20261219/FAST_WALL.md)
+of the weak-read derivative separate by divergent factors.
+
 ## 2026-12-19 — Exactly n/2 separate charge-one intervals in the signed mirror family
 
 [Proved.] A [signed four-state wall](contrib/d4_domain_reader_20261219/MIRROR_SIGNED.md)
