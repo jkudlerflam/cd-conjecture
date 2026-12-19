@@ -187,3 +187,7 @@ needs at least 2.93% on the same first derivatives
 and 28.60% when also enforcing second derivatives.
 The [wave-equation test](WAVE_CONE.md) for the latter
 allows any number of propagating components.
+The [five-array minimax certificate](TRANSPORT.md)
+finds two-speed transport at 0.912% correction for
+each 256-site state. A shared transport matrix across
+both parities requires 1.238% to the displayed precision.

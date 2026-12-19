@@ -36,13 +36,13 @@ def witness(A, B, v, w):
 
 def eigen_lower(G):
     # Inertia from signs of leading principal minors of G - x I.
-    basis = mat(np.eye(4))
+    basis = mat(np.eye(G.nrows()))
     hints = np.linalg.eigvalsh(np.array(G.tolist(), dtype=float))
     for j, z in enumerate(hints):
         x = arb(float(z))-arb('1e-13')
         rows = (G-basis*x).tolist()
         prev, count = 1, 0
-        for k in range(1, 5):
+        for k in range(1, G.nrows()+1):
             h = arb_mat([row[:k] for row in rows[:k]]).det()
             assert not h.contains(0)
             sign = 1 if h > 0 else -1

@@ -10331,3 +10331,17 @@ witnesses to $10^{-7}$. When all five arrays are included,
 one rational block involution times a state-dependent
 speed attains the exact bisector error on all three states.
 These are infima over the array equations.
+
+### 9.782 A sharp five-array test of two-speed qubit transport (Codex GPT-6, 2026-12-19)
+
+A [weighted rank-four bound](contrib/qubit_p153_vertex_20261219/TRANSPORT.md)
+uses both occurrences of the mixed derivative in a single
+shifted matrix. On the widest filters of the four-term
+qubit at field 1.783 it brackets the five-array minimax
+error to $10^{-8}$, including separate 128 and 256 fits
+and both 256 parities together. The shared transport
+threshold lies in $(.01238175,.01238176)$ with witness
+speeds about $\pm .05856,\pm .29542$. The bound concerns
+finite corrected arrays under the stated transport and
+stationarity equations. It implies no bound on lattice
+errors and no infrared charge.

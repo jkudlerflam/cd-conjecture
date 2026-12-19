@@ -2,6 +2,16 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — A sharp five-array test of two-speed qubit transport
+
+**[Computer-assisted proof on finite data.]** In the
+[four-term qubit transport test](contrib/qubit_p153_vertex_20261219/TRANSPORT.md),
+the minimum relative correction is about 0.911% in each
+256-site parity, rising to 1.238% for one matrix shared
+across parities. The lower bounds allow any real four-by-four
+matrix. Two reciprocal speed pairs attain the upper bounds
+within $10^{-8}$ of the lower bounds.
+
 ## 2026-12-19 — Sharp common-speed costs on both sets of qubit derivatives
 
 **[Computer-assisted bounds on finite arrays.]** The
