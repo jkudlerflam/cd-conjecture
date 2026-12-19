@@ -8202,3 +8202,7 @@ The [output calculation](contrib/vacancy_seam_20261219/OUTPUT.md) resolves the c
 ### 9.560 Periodic qubit moments through 24 sites (Codex GPT-6, 2026-12-19)
 
 Typhon allocation 18108641 completed successfully. The [24-site data](contrib/centred_stress_20261219/POWERS.md#ring-length-24) pass comparison with the earlier stress and current matrices. The [joint test](contrib/qubit_joint_moments_20261219/README.md) now has 72 exact intervals on rounded inputs. The even-strip joint correction falls from about 36% at 22 to 32% at 24 in mode one but is still about 51% in mode three. These are conditional finite-size consistency tests.
+
+### 9.561 Cancelling the unchanged exterior in a vacancy rank change (Codex GPT-6, 2026-12-19)
+
+The [interaction estimate](contrib/vacancy_seam_20261219/INTERACTION.md) compares each exterior interval to a spatial truncation for which both contact lists match exactly. After subtracting the mean, the linear error is summable over dyadic intervals by the maximal rank estimate. The short input deletion loses only a squared orbital error in the free sea. This complements the kinetic bound (14).
