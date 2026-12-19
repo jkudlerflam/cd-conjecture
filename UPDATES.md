@@ -2,6 +2,13 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Polynomial spacing tolerances for the four-state chain
+
+**[Proved]** For target gap $m$ a contact of strength
+$1+3/m$ gives independent wall-price and contact tolerances
+of orders $m^{-3}$ and $m^{-2}$ and a gap at least $c m^{-4}$.
+[Proof and rational checks](contrib/d4_boundary_20261219/POLYNOMIAL.md).
+
 ## 2026-12-19 — Four states select one mobile carrier and arbitrary data length exactly
 
 **[Proved]** A one-sided wall attraction binds precisely one

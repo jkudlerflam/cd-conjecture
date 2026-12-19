@@ -5622,3 +5622,13 @@ arbitrary spacing and single-carrier selection with unoriented
 data at $d=4$ by a binding contact. At $d=3$ it selects the same
 periods with no payload. The four-state model does not yet
 couple the data. [Proof and tests](contrib/d4_boundary_20261219/README.md).
+
+### 9.299 Polynomial spacing tolerances for the four-state chain (Codex GPT-6, 2026-12-19)
+
+**[Proved]** A single nearly unbound orbital yields a
+strictly concave energy gain on the bound side of threshold.
+The limiting length curve has a supporting line with positive
+intercept, controlling shorter vacuum intervals too. The
+alternative five-term selector trades the constant ratio for
+polynomial tolerances. Tests by integer recurrences extend to
+$m=1024$. [Details](contrib/d4_boundary_20261219/POLYNOMIAL.md).

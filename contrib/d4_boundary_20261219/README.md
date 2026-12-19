@@ -14,7 +14,10 @@ with one mobile carrier and $n$ ordered, completely free data
 bits. There is a length-independent spectral gap to everything
 outside this space. The coefficient ratio in the displayed
 basis is three. The allowed tuning width in this version
-decreases exponentially with the chosen length.
+decreases exponentially with the chosen length. The
+[near-threshold version](POLYNOMIAL.md) of the same model gives
+polynomial tuning windows and a polynomial gap at the cost of
+a smaller wall price.
 
 This is an exact **spacing and carrier-count** construction.
 There is no dynamics of the ordered bits yet, hence no growing
