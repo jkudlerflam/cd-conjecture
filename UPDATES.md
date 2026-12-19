@@ -2,6 +2,13 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Uniform weak-coupling gap on open and closing qubit chains
+
+[The two-sided law](contrib/qubit_uniform_gap_20261219/OPEN.md) gives a gap
+comparable to $r^{2p}/L^2$ uniformly on intervals and
+period-compatible rings, including when $Lr^2$ diverges.
+The exponent is $p=1+\lceil\log_2m\rceil$.
+
 ## 2026-12-19 — Uniform qubit gap scale on nonclosing resonance rings
 
 [A weighted physical comparison](contrib/qubit_uniform_gap_20261219/README.md)

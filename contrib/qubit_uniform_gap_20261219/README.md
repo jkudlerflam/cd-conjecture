@@ -16,6 +16,8 @@ estimates depend **only on $m,k$**, for all sufficiently large
 $L$ and sufficiently small $r$, with no relation imposed between
 them. The gap is always the smallest strictly positive eigenvalue.
 
+**[Proved]** On [open chains and closing rings](OPEN.md) the
+uniform gap is comparable to $r^{2p}/L^2$.
 On [nonclosing rings](RINGS.md) with $g=\gcd(m,L)<m$, the gap
 is comparable to $r^{2p}/L^2$ if $g=1$ or $Lr^2$ stays bounded
 below. For $1<g<m$ only $g-1$ positive levels can fall beneath

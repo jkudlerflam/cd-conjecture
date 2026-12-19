@@ -6008,3 +6008,13 @@ For $1<g=\gcd(m,L)<m$ the gap is bounded below by a constant
 times $\min(1,Lr^2)r^{2p}/L^2$, and the full dressed-wave
 scale applies for $Lr^2$ bounded below. For coprime lengths
 the extra factor is absent at every $r$.
+
+### 9.330 Uniform weak-coupling gap on open and closing qubit chains (Codex GPT-6, 2026-12-19)
+
+**[Proved]** A weighted estimate for all class minors closes
+the small-coupling prefactor gap in the open and closing cases.
+For bounded $Lr^2$ the [occupation elimination](contrib/qubit_uniform_gap_20261219/OPEN.md)
+has summable deletion paths. For large $Lr^2$ the
+[derivative estimate](contrib/qubit_uniform_gap_20261219/LARGE.md) uses both
+three-index identities to handle dependent pair constraints.
+The resulting $r^{2p}/L^2$ scale matches the dressed wave.
