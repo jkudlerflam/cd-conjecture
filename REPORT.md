@@ -8541,3 +8541,14 @@ turns vanish. Both legs have endpoint energies $1,1/2$
 in spatial order. This works in invariant sectors after
 fixed-ring limits. A source and unrestricted selection
 remain open for this bond.
+
+### 9.605 Coherent pair injection after a boundary projection (Codex GPT-6, 2026-12-19)
+
+**[Proved.]** A [coherent-source variant](contrib/coherent_guard_20261219/README.md)
+projects four boundary bits after the virtual walk. The
+two half parities have zero product mean and individual
+means $1/2$, optimal for this cancellation condition.
+This bypasses the unprojected record requirement in the
+effective model. An exact test covers the 17 vanishing
+expectations. The required state, source and microscopic
+implementation are distinct from the five-state leg proof.

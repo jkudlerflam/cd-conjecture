@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Coherent pair injection after a boundary projection
+
+**[Proved, effective model.]** A [pure Bell source](contrib/coherent_guard_20261219/README.md)
+retains exactly one quarter of the interior recorded
+link with four fixed bits per tape. Both unwanted species
+terms vanish, and the free coefficient has $c_L=c_R=n/2$
+on the remaining even number $n$ of bits.
+
 ## 2026-12-19 — Turning at a matched dimer with five physical letters
 
 **[Proved, invariant sectors.]** [Two four-letter returns](contrib/d5_matching_20261219/TURNS.md)

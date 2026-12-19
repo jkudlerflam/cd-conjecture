@@ -1,0 +1,3 @@
+vanishing words 17
+IIIY IIXI IIYZ IIZX IYII IYZZ XIII XIIY XIYZ YZII YZZZ ZXII ZXIY ZXYZ ZZXI ZZZX ZZZZ
+left and right parities 1/2, joint parity 0
