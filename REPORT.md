@@ -7867,3 +7867,14 @@ numerical checks through 22. Sharing speeds across both signs
 requires at least 11.7% correction in the first mode at 1.783
 and 3.6% at 1.772 there. The large mode and size dependence
 limits infrared interpretation.
+
+### 9.503 Qutrit wall order survives fixed hopping at all certified periods (Codex GPT-6, 2026-12-19)
+
+**[Proved.]** For the [static and mobile qutrit members](contrib/d3_flat_wall_20261219/ORDER.md),
+a local coding commutes with wall measurements and translation.
+Sliding windows give individual positive payments on arbitrarily
+long spin intervals, including the wall-free ring. Wall-changing
+entries cost $O(t^2)$ in addition to a fraction of those payments.
+This yields fixed-hopping order, positive incompatible-size costs
+and exponential momentum pairing with multiplicities. The result
+does not require a gap for the encoded qubits.

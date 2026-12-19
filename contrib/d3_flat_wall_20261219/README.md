@@ -245,3 +245,7 @@ ratio four.
 For a period-five member [allowing the walls to move](MOVING.md)
 couples the logical qubits between cells at fourth order.
 The resulting leading free theory has $c_L=c_R=1$.
+
+For all the displayed periods, [physical wall order and
+momentum copies](ORDER.md) persist at sufficiently weak
+fixed hopping.

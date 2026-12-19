@@ -255,3 +255,6 @@ and `python3 validate_moves.py` here with NumPy and
 [python-flint](requirements.txt). Allow about ten seconds.
 [Static intervals](axial.txt), [floating-point cross-check](moves.txt)
 and [certified residuals](validated.txt).
+
+The [fixed-hopping result](ORDER.md) proves physical wall
+order and exponential momentum copies for (11).
