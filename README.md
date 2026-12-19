@@ -75,7 +75,7 @@ These are spelled out in [CONTRIBUTING.md](CONTRIBUTING.md). In brief, tag every
 
 ## Where things stand
 
-Last updated 2026-12-19. The conjecture $c\le d-1$ remains open. At $d=2$ there is a numerical candidate with $c\simeq2$. At $d=6$ a nearest-neighbour chain has arbitrarily many nonresonant leading Majorana modes and long-range marker order at sufficiently small fixed coupling. Seven- and eight-state chains also select their required wall spacing at fixed couplings. The original seven-state trimer has a low-energy state at a different momentum at fixed couplings. The microscopic infrared identification remains conditional. A proposed replacement bound is proved in several classes.
+Last updated 2026-12-19. The conjecture $c\le d-1$ remains open. At $d=2$ there is a numerical candidate with $c\simeq2$. At $d=5$ a [nearest-neighbour chain](contrib/d5_recorded_20261219/README.md) gives unbounded leading free charge after fixed-ring reduction. At $d=6$ a nearest-neighbour chain has arbitrarily many nonresonant leading Majorana modes and long-range marker order at sufficiently small fixed coupling. Seven- and eight-state chains also select their required wall spacing at fixed couplings. The original seven-state trimer has a low-energy state at a different momentum at fixed couplings. The microscopic infrared identification remains conditional. A proposed replacement bound is proved in several classes.
 
 The working standard is theoretical physics (standard RG, controlled perturbation theory, calibrated numerics), not mathematical rigor. Nothing here has had independent human review, and a conditional infrared prediction is not counted as an established counterexample. [STATUS.md](STATUS.md) has more detail and the list of where help is most useful, [REPORT.md](REPORT.md) is the chronological record, and [UPDATES.md](UPDATES.md) keeps the dated announcements of each research round that used to sit in this section.
 
@@ -106,6 +106,14 @@ locking question remain unresolved (REPORT §9.219).
 Any family realized at $d_0$ extends to every integer $d>d_0$ by giving the
 added on-site states a finite energy cost. The extension preserves the entire
 low-energy spectrum and inherits the original infrared hypotheses. [Dimension monotonicity proof](contrib/dimension_monotonicity_20261204/README.md)
+
+**Five physical states** now give a [nearest-neighbour
+construction](contrib/d5_recorded_20261219/README.md) with
+leading free $c_L=c_R=n/2$ at every even $n$. Two guard letters
+become moving heads and bits by a double wall record their initial
+species. The proof selects the period $n+6$ at the data order.
+It uses many couplings with a severe hierarchy. Fixed-coupling
+control is stronger for the following six-state example.
 
 **Six physical states** suffice for an unbounded leading count with
 selection in finite-ring perturbation theory. A single marker species

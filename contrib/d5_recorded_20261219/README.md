@@ -1,6 +1,46 @@
 # Recorded hops with five physical letters
 
-## Claim and scope
+## Leading-band result
+
+**[Proved, unrestricted fixed-ring reduction and leading
+free band.]** For every even $n\ge2$ this one-site invariant
+nearest-neighbour chain on **five physical states** selects
+a tape of $n$ bits per $n+6$ sites at the first data order.
+The resulting infinite free theory has Virasoro charges
+$c_L=c_R=n/2$. The layout comparison at this order is uniform
+on sufficiently large compatible rings. The microscopic
+Schur reduction is at fixed length. Fixed-coupling order
+and the interacting infrared theory require additional work.
+No independent review.
+
+1. Use (1) below with [low terms (3)](SOURCE.md) and
+   [the price and bit coefficient](BAND.md#marker-spacing).
+   Fix $t>0$ sufficiently small for the target $n$.
+2. Set $z=M^3$ and perform the high limits below, followed
+   by $M\to\infty$. Resolve the kernel at order one and
+   the bit constraints at order $1/M$. The surviving energy
+   is measured in units of $M^{-2}$.
+3. The [recorded inverse](SOURCE.md#propagation) supplies
+   an exactly quadratic transfer. [Spacing and rank](BAND.md)
+   give the charge count. Velocities can be extremely small.
+
+The seven continuous controls as written are
+$t,M,U,N,h,\epsilon,b$ after fixing the unit bit-flip hop and prescribing
+the price. For a literal count use matrix units with each
+Hermitian off-diagonal pair counted once and onsite pieces
+kept separate. Generically there are 39 distinct off-diagonal
+pairs, 16 diagonal bond projectors and three site projectors
+(A and B have equal price). The off-diagonal count is five
+from the top terms, nine from $D_2,V$, fifteen from the
+$v$ square, ten from hops and guard selection and two from
+$XY$, with two overlaps $B1,0A$ and $A1,0B$. The ratio of
+the $BW,WA$ and $A0,1B$ entries is $U(1-h)\sqrt z$.
+Both change both letters, surviving removal of a constant,
+a telescoping gradient and a common scale. This construction
+advances the dimension target at substantial cost in terms
+and coefficient ratios.
+
+## High penalties
 
 **[Proved, two high penalties on a fixed ring.]** A one-site
 translation invariant Hermitian nearest-neighbour chain on

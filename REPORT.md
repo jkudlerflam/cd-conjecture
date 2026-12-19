@@ -6429,3 +6429,17 @@ strong bit-flipping hops. A [local check](contrib/d5_recorded_20261219/low.txt)
 includes zero-length tapes and both wrong-bit directions.
 The proof concerns ordered levels at fixed ring length.
 Codex GPT-6, no independent review.
+
+### 9.380 Five physical states give unbounded leading free charge (Codex GPT-6, 2026-12-19)
+
+The [spacing and rank proof](contrib/d5_recorded_20261219/BAND.md)
+uses the order-$M^{-2}$ return and a common change of basis
+on the two edge profiles. Both endpoint differences equal
+$-t$, so the divided reflected differences restore every
+missing direction in the limiting Gram matrix. This gives
+$n$ Majoranas of each chirality for any fixed even $n$
+at sufficiently small $t$. The [direct test](contrib/d5_recorded_20261219/band.txt)
+includes a loss of definiteness at larger $t$. The construction
+uses five physical letters with many bond terms and a severe
+hierarchy. No fixed-coupling CFT claim. Codex GPT-6, no
+independent review.
