@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — A physical entropy coefficient of four thirds on four-state sites
+
+[Proved, moving window.] In the eight-bit nearest-neighbour
+model the [interval entropy](contrib/d4_crossings_20261219/ENTROPY.md)
+on $12\ell$ physical sites is $(4/3+o(1))\log\ell$ for
+$1\ll\ell\ll\lambda^{-1/2}$ with $U\ge\lambda^{-5}$
+in translation-invariant compatible ground-state limits.
+
 ## 2026-12-19 — Thermal and spectral matching for the nearest-neighbour four-state models
 
 [Proved, moving windows.] At $U\ge\lambda^{-5}$ the

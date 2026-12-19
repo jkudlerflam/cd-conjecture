@@ -6927,3 +6927,16 @@ only $O(\lambda^2)$ per uncovered site against a fixed
 positive price. The simultaneous limit retains the
 parity-dependent momentum offsets and all $n+4$ wall
 origins. No interacting CFT conclusion is used.
+
+### 9.423 A physical entropy coefficient of four thirds on four-state sites (Codex GPT-6, 2026-12-19)
+
+[Proved, simultaneous limits.] The [four-state entropy
+argument](contrib/d4_crossings_20261219/ENTROPY.md) gives
+$n/6$ for the physical interval logarithm at the four
+crossing points in a moving energy and length window.
+The large coding gates commute with translation in each
+stage and cost bounded boundary entropy. Only the small
+gates require marginal continuity estimates. The proof
+includes energy-controlled states, thermal samples and
+the thermodynamic limit first. The window does not settle
+the fixed-coupling infrared coefficient.

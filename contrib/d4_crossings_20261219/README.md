@@ -331,3 +331,8 @@ gives the physical free energy drop for
 $\sqrt\lambda\ll T/\lambda^2\ll1$ and rescaled low
 levels for $J^2\lambda\to0$, when $U\ge\lambda^{-5}$.
 The spin reference uses its actual velocities and twists.
+
+For the same examples the [physical entropy proof](ENTROPY.md)
+gives $(n/6+o(1))\log\ell$ on $(n+4)\ell$ consecutive
+sites in a moving ground-state window. In particular the
+coefficient at eight bits is $4/3$.
