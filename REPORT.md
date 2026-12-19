@@ -8178,3 +8178,7 @@ For [issue 1](https://github.com/jkudlerflam/cd-conjecture/issues/1), the [small
 ### 9.554 A single-rank vacancy packet bound linear in the interaction (Codex GPT-6, 2026-12-19)
 
 The [window and compression argument](contrib/vacancy_seam_20261219/LINEAR.md) uses the conditional contact rate for matrix differences. Projecting the packet equation onto large gaps of the output configuration absorbs the unrestricted cut multiplicity without losing a power of the interaction. The proof uses unrestricted minimization at zero chemical potential.
+
+### 9.555 Charge insertion with controlled fermion phase and kinetic energy (Codex GPT-6, 2026-12-19)
+
+The [phase proof](contrib/vacancy_seam_20261219/FOCK.md) compares the physical shift with two independent one-band shifts. A determinant calculation fixes the scalar for translation. The two commutator expansions retain the dyadic shell gains, with higher powers off comparable scales. Finite exterior algebra checks exercise both bands and the bare signs.

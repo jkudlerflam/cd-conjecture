@@ -2,6 +2,10 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Charge insertion with controlled fermion phase and kinetic energy
+
+[Proved.] The [many-particle insertion](contrib/vacancy_seam_20261219/FOCK.md) has free kinetic change $-4/\pi$ in unit hopping plus an error with a particle or hole annihilator on the right and a creator on the left. Displacing the cut by two gives the same factorization with zero scalar.
+
 ## 2026-12-19 — A single-rank vacancy packet bound linear in the interaction
 
 [Proved.] On the unrestricted labelled cover the [one-annihilator sum](contrib/vacancy_seam_20261219/LINEAR.md) weighted by squared shell widths is $O(J/t)$ with a vanishing relative low-energy tail. Each localized positive kinetic square saves every fixed inverse power of $\log(t/J)$ over order $J$ in physical units.

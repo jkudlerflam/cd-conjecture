@@ -65,3 +65,12 @@ fixed inverse logarithmic power. Run
 two seconds) for [chart checks](remote.py) of the
 neutral replacements and normalization.
 [Output](remote.txt).
+
+The [linear single-rank estimate](LINEAR.md)
+removes the power loss of the earlier single-site
+bound by projecting the packet energy on the output.
+The [exterior algebra identities](FOCK.md) factor
+the kinetic and displacement errors using the same
+shell weights. Run `python3 fock.py` here with
+NumPy in under a second for [sign tests](fock.py).
+[Output](fock.txt).
