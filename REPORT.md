@@ -9998,3 +9998,12 @@ in the relative-coordinate form. A cutoff identity and shell
 variance then make the energy tails geometrically small in
 dyadic index. [Estimate (32)](contrib/qubit_cluster_20261219/FOUR_DECAY.md)
 gives a power rate for Dirichlet approximation, including at $u_c$.
+
+### 9.753 A power error for removing the quartet from the gas (Codex GPT-6, 2026-12-19)
+
+[Proved.] The growing-cube trace estimate (35) allows a
+power-size support in the approximation of the zero-energy
+response. [Two variational tests (34)–(37)](contrib/qubit_cluster_20261219/FOUR_RATE.md)
+give a power error relative to the actual number-conserving gas
+pressure, without assuming a rate in its continuum limit.
+The correcting unitary is small on scaled intervals.
