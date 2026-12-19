@@ -264,3 +264,7 @@ fixed $u>u_c$ the pressure has the Fermi integral with
 coefficient $u-4$. The density is asymptotic to
 $\sqrt z/(\pi\sqrt{u-4})$ as $z\downarrow0$, also
 on the physical chain for $\epsilon^2\ll z\ll1$.
+For $u-u_c\ge g_0\ell$ with $g_0>0$ and both detuning
+from vacuum and temperature of order $\ell^2$, the gas
+[entropy per site](ENTROPY.md) is $O(\ell)$ and passes
+to local continuum limits on boxes of order $1/\ell$.
