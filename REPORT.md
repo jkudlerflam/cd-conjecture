@@ -8793,3 +8793,14 @@ on the rounded ring and even-strip inputs moves from
 gives a similar increase. These diagnostics constrain
 the finite data under separate oscillator assumptions,
 leaving the limiting speeds and charge open.
+
+### 9.624 A spectator cost for reverse virtual walls on four states (Codex GPT-6, 2026-12-19)
+
+[Proved.] The [two singleton inverses](contrib/d4_neutral_transport_20261219/VIRTUAL.md)
+factor using equal determinants. Fixing the wall gives a
+second determinant equality between the two flip matrices.
+Together they bound the second singular value of the
+missing realigned step by $(1+2\sqrt2)$ times the exterior
+error. The bound covers the specified successive high
+limits and sources. It leaves other virtual routes open.
+Complex five-site contractions check the physical signs.

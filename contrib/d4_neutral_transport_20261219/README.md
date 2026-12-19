@@ -218,3 +218,9 @@ The [sharp error estimate](ERROR.md) doubles the uniform
 lower bound for the original read table, even allowing
 arbitrary neutral motion and mixing errors. A maximally
 entangled neutral label incurs an additional factor $2/\sqrt3$.
+
+The [virtual wall extension](VIRTUAL.md) permits two
+additional paths through temporary singleton runs.
+A uniform spectator cost still precludes a decoupled
+unitary neutral hop together with the full read table
+for this class, including limits of singular encodings.
