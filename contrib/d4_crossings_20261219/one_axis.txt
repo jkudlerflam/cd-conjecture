@@ -1,0 +1,6 @@
+2 active 6 spectral blocks, error < 1e-10
+2 spectator 6 spectral blocks, error < 1e-10
+4 active 10 spectral blocks, error < 1e-10
+4 spectator 10 spectral blocks, error < 1e-10
+6 active 14 spectral blocks, error < 1e-10
+6 spectator 14 spectral blocks, error < 1e-10

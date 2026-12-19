@@ -7366,3 +7366,13 @@ deviation using pair-only calibration drops from
 This supports approximate proportionality of the probes
 at these distances and leaves Gaussian factorization
 and the large-size limit open.
+
+### 9.460 One varying axis for the signed four-state link (Codex GPT-6, 2026-12-19)
+
+[Proved.] The [one-axis four-state construction](contrib/d4_crossings_20261219/ONE_AXIS.md)
+has a scalar double return at every intermediate
+energy for an active exterior bit. The commutator
+reduces to the first edge of the asymmetric path.
+This allows a square-root variation producing
+$B+\tau u_n u_0^t$ for every real $\tau$ in the
+signed leading link at fixed length.

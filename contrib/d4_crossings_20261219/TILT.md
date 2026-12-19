@@ -152,3 +152,8 @@ columns of an asymmetric walk with a group field
 for $n=2,4,6$. It checks both operator signs and the
 complete data matrices to $10^{-10}$. [Output](tilt.txt).
 Codex GPT-6, 2026-12-19. No independent review.
+
+The [single varying axis](ONE_AXIS.md) achieves
+the same signed change with square-root variations
+and a smaller error estimate. Its proof includes
+the extra return through the spectator gap.
