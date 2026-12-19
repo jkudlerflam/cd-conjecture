@@ -4,9 +4,11 @@ import json
 from argparse import ArgumentParser
 import numpy as np
 from numpy.linalg import norm, eigvals
-from wick_four import BASE, BRANCHES
+from reference import BRANCHES
 from detuned import read, write
 from speeds import window
+
+BASE = Path(__file__).resolve().parents[2]/"runs"/"typhon"
 
 
 def collect(key):
