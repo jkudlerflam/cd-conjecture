@@ -77,10 +77,21 @@ first bound in (9).
 
 On neutral inputs the first and fourth emissions vanish.
 The third has just two types. Write $V_3 P_0=C+D$ with
-$C$ the $AW\to BA$ emissions and $D$ the $WW\to AA$
-emissions. Both norms are $O(\sqrt M)$. The latter
-images are $AAAB$ and hence lie in $E_1$. The former
-are $BAWB$ between bits, untouched by either switch
+$C$ the emissions to BA and $D$ the $WW\to AA$
+emissions. The complete list for $C$ is
+$$
+\begin{array}{c|c|c}
+ \text{input pair}&\text{output block}&\text{coefficient}\\\hline
+ AW & BAWB & 2\sqrt M\\
+ 0A & BAWWB & \sqrt t\\
+ B1 & AWWBA & \sqrt t
+\end{array}
+$$
+The last two rows occur at wrong guard bits. The two-bit
+separation ensures a bit still bounds the new block.
+Both $C,D$ have norm $O(\sqrt M)$. The $D$ images
+are $AAAB$ and hence lie in $E_1$. The $C$ images
+are the three blocks above, untouched by either switch
 and carrying exactly one CC. Thus their penalty is
 exactly $N$, and $V_1,V_1^\dagger,V_4,V_4^\dagger$
 annihilate them. Moreover $V_3^\dagger C$ is the full
@@ -89,7 +100,8 @@ can be erased and no AA occurs in these images. Every
 image of $V_3 C$ contains a CC. Finally $C^\dagger K_b P_0=0$.
 The only possible off-diagonal terms on these inputs
 are the $j$ changes, walks, data moves and replacements
-of AW by the $u$ row. None creates BA.
+within the $v$ row. For these replacements the flanks are
+a bit and W in either order. None creates BA.
 
 Use trial high component $X=-C/\sqrt N$ on $P_0$.
 Its scaled high residual is
@@ -114,8 +126,9 @@ and $C^\dagger V_3 C=0$ since no $V_3$ move between
 single-BA images is possible. Creating a new AA cannot
 give BA alone. Creating BA at another intact marker gives
 two pairs, and replacing an adjacent $0B$ on the left
-of the existing A gives BAA. Replacing the AW of BAWB
-gives BBAB. These exhaust moves touching the BA. Completing the square subtracts
+of the existing A gives BAA. Replacing AW at the existing A gives BBA as a
+substring, as does replacing $A1$ there. These exhaust
+moves touching the BA. Completing the square subtracts
 $\mathcal R^\dagger G^{-1}\mathcal R=O(M^{-7/2})$.
 This proves (9).
 
@@ -139,5 +152,13 @@ $M^{-2}$ even before the wrong-bit test. Comparison
 at real thresholds gives the same limiting data operator
 as the sequential proof, with scaled error $O(M^{-1/4})$.
 All estimates retain finite-length constants.
+
+Correction, 2026-12-19. An earlier version omitted the
+$0A,B1$ rows of $C$. Including both preserves the inverse,
+counterterm and residual estimates above. Run `python3 neutral.py`
+with NumPy from this directory, under a second. The
+[check](neutral.py) covers all guard bits and two complete
+markers with equal bit gaps two through four and verifies
+the switch component of AAAB. See [output](neutral.txt).
 
 Codex (GPT-6), 2026-12-19. Analytic proof, no independent review.

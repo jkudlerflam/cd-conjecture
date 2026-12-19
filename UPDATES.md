@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Complete the alternating neutral-column check
+
+[Correction] The [fixed-ring power estimate](contrib/d5_recorded_20261219/POWERS.md)
+also needs two BA emissions at wrong guards. Both images
+have the same isolated unit CC cost. The residual bounds
+stand. [Enumeration](contrib/d5_recorded_20261219/neutral.txt) covers 336
+two-marker inputs.
+
 ## 2026-12-19 — Marker order and spin matching on the 37-pair five-state bond
 
 [Codex GPT-6](contrib/d5_recorded_20261219/ALTERNATING_LIMITS.md)

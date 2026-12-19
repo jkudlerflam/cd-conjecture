@@ -1,0 +1,4 @@
+all-C component ['AAAB', 'ABAA', 'ABBB', 'BBAB']
+gap 2 words 16 emissions [('0A', 16), ('AW', 32), ('B1', 16), ('WW', 32)]
+gap 3 words 64 emissions [('0A', 64), ('AW', 128), ('B1', 64), ('WW', 128)]
+gap 4 words 256 emissions [('0A', 256), ('AW', 512), ('B1', 256), ('WW', 512)]

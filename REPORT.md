@@ -8940,3 +8940,13 @@ thermodynamic matching, spectral subspace and general small
 bond perturbation estimates with zero record discrepancy.
 The 37-pair version uses the hypotheses of (33)–(34).
 The hierarchy and the fixed-coupling interacting CFT question remain.
+
+### 9.637 Complete the alternating neutral-column check (Codex GPT-6, 2026-12-19)
+
+[Proved] The [corrected neutral proof](contrib/d5_recorded_20261219/POWERS.md)
+includes $0A$ and $B1$ in addition to AW, yielding BAWWB
+and AWWBA. These still have only one BA and no switch,
+and no move joins two single-BA images. This repairs
+the list in the fixed-size power proof without changing
+its conclusions. The [regression check](contrib/d5_recorded_20261219/neutral.py)
+also tests the four-word AAAB component.
