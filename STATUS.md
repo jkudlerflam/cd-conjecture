@@ -30,8 +30,13 @@ $-44.0622127996\ldots\epsilon^2$ and the zero-temperature density
 is asymptotic to $4.25415944\ldots|\epsilon|\sqrt{\log(1/|\epsilon|)}$.
 The [next pressure scale](contrib/qubit_cluster_20261219/FOUR_SPIN.md)
 includes a [bounded quartet correction](contrib/qubit_cluster_20261219/QUARTET_BOUND.md)
-which cancels from leading density increments. The mode count
-at the candidate filling remains open.
+which cancels from leading density increments. At positive scaled
+temperature the [limiting interval state](contrib/qubit_cluster_20261219/THERMAL_PHASE.md)
+is a number-diagonal Poisson mixture even at zero tilt. At the
+[angular threshold](contrib/qubit_cluster_20261219/ANGULAR_ENDPOINT.md) the
+possible normalized pressures after subtraction fill
+$[\sup_{p\ge0}(wp-2b\beta p^2),+\infty]$ as the approach varies.
+The mode count at the candidate filling remains open.
 
 At **d=2** on the [zero-field slow-Majorana line](contrib/qubit_slow_majorana_20261219/README.md)
 $XY+(2g/\pi)YX+gZZ$, the thermodynamic ground energy density is
@@ -122,7 +127,12 @@ A separate [four-state nearest-neighbor wall](contrib/d4_domain_reader_20261219/
 selects every even tape length at leading order and now
 couples its data through a full-rank quadratic Majorana transfer.
 The nullity of the skew part controls gapless modes.
-A growing nullity remains open.
+The [reflected walk](contrib/d4_domain_reader_20261219/MIRROR.md)
+is generically gapped at every even length. With
+[a signed wall](contrib/d4_domain_reader_20261219/ALL_GAPS.md) at large species
+separation and weak read, the $n/2$ critical windows stay
+disjoint at every positive wall gap. Each has leading
+$c_L=c_R=1$. A growing nullity remains open.
 With asymmetric hopping [four- and six-bit members](contrib/d4_crossings_20261219/README.md)
 have certified leading free $c_L=c_R=2,3$. An
 [eight-bit member with a group field](contrib/d4_crossings_20261219/README.md#eight-bits-and-leading-charge-four)

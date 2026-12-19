@@ -228,3 +228,11 @@ An [asymmetric walk](ASYMMETRIC.md) keeps the simultaneous
 return and now gives a certified gapless example at $n=2$,
 with leading free $c_L=c_R=1$. A finite member does
 not imply an unbounded family.
+
+For the [original reflected walk](MIRROR.md) the leading
+transfer is generically gapped at all even lengths.
+A [signed wall](MIRROR_SIGNED.md) gives $n/2$ disjoint open
+weight intervals of charge one for each fixed even $n$ at
+large species separation and weak read. This classification
+holds [uniformly over positive wall gaps](ALL_GAPS.md),
+including the [fast wall limit](FAST_WALL.md).
