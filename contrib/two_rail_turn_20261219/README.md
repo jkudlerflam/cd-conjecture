@@ -188,3 +188,7 @@ $n\le64$ for $a=1,b=0$. No independent review.
 The [exact extension](EXACT.md) proves quadratic closure and
 the mode count at fixed sufficiently small nonzero mixing for
 the specified return itself.
+
+The [record classification](RECORDS.md) characterizes all
+two-species source densities giving only this transfer.
+It excludes a single coherent source even with arbitrary phase.

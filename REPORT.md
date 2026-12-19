@@ -6341,3 +6341,7 @@ supports and strong tuning. No interacting infrared claim.
 ### 9.361 A uniform interval entropy theorem through merging crossings (Codex GPT-6, 2026-12-19)
 
 [Proved] The [uniform filled-sea bound](contrib/uniform_pencil_20261219/ENTROPY.md) compares complex interval entropy to $n$ scalar half-filled bands up to $O(1)$ at fixed matrix bounds. A rotation generator can be supported on boundedly many spectral scales despite arbitrarily small crossing separations. Consequently the physical recorded ground-state entropy is $(n/6+o(1))\log\ell$ for $\ell(\sqrt{t}/g^2+1/J)\to0$, including arbitrary variation in the small readout window.
+
+### 9.362 Two distinguishable records are necessary for the specified return (Codex GPT-6, 2026-12-19)
+
+[Proved] For the [two-rail calculation](contrib/two_rail_turn_20261219/RECORDS.md) a positive power-series argument makes every allowed heat-kernel component strictly signed. A single coherent source cannot reproduce the recorded transfer, even allowing cancellation of one-leg fields between junctions. The smallest spectator rank is two. This places no lower bound on the physical on-site dimension.

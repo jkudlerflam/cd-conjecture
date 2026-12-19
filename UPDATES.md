@@ -2,6 +2,10 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Two distinguishable records are necessary for the specified return
+
+[Proved] [All sixteen source components are detected](contrib/two_rail_turn_20261219/RECORDS.md) by the recorded walks. A scalar plus the desired oriented bilinear forces $\rho=(I+r Z\otimes Z)/4$. No phase of a pure source suffices. This is a restriction on this readout alone.
+
 ## 2026-12-19 — A uniform interval entropy theorem through merging crossings
 
 [Proved] [A bounded trace-norm comparison across a cut](contrib/uniform_pencil_20261219/ENTROPY.md) controls definite matrix pencils even as occupied bands merge. The physical four-, five- and six-state recorded models need no extra $\ell g\to0$ condition for readout tending to zero.
