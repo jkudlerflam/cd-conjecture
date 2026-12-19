@@ -1,0 +1,28 @@
+even128
+raw PT joint [0.00413900, 0.00413902] flux [0.00716888, 0.00716890]
+raw C,H reciprocal [0.03487095, 0.03487097]
+raw joint reciprocal [0.04339097, 0.04339099] one-sided limit [0.02877128, 0.02877130]
+unit PT joint [0.00640479, 0.00640481] flux [0.01109337, 0.01109339]
+unit C,H reciprocal [0.03727090, 0.03727092]
+unit joint reciprocal [0.04626152, 0.04626154] one-sided limit [0.03109825, 0.03109827]
+even256
+raw PT joint [0.00815946, 0.00815948] flux [0.01413250, 0.01413252]
+raw C,H reciprocal [0.01328322, 0.01328324]
+raw joint reciprocal [0.01787661, 0.01787663] one-sided limit [0.01357222, 0.01357224]
+unit PT joint [0.01016744, 0.01016746] flux [0.01761041, 0.01761043]
+unit C,H reciprocal [0.02506304, 0.02506306]
+unit joint reciprocal [0.02604176, 0.02604178] one-sided limit [0.02285052, 0.02285054]
+odd256
+raw PT joint [0.00711251, 0.00711253] flux [0.01231909, 0.01231911]
+raw C,H reciprocal [0.01353187, 0.01353189]
+raw joint reciprocal [0.01774894, 0.01774896] one-sided limit [0.01314005, 0.01314007]
+unit PT joint [0.00944982, 0.00944984] flux [0.01636742, 0.01636744]
+unit C,H reciprocal [0.02577781, 0.02577783]
+unit joint reciprocal [0.02637008, 0.02637010] one-sided limit [0.02307151, 0.02307153]
+phase 1.53 even128
+raw PT joint [0.21921573, 0.21921575] flux [0.37969279, 0.37969281]
+raw C,H reciprocal [0.04131941, 0.04131943]
+raw joint reciprocal [0.34591710, 0.34591712] one-sided limit [0.22179660, 0.22179662]
+unit PT joint [0.20558793, 0.20558795] flux [0.35608873, 0.35608875]
+unit C,H reciprocal [0.04608776, 0.04608778]
+unit joint reciprocal [0.36015431, 0.36015433] one-sided limit [0.20900346, 0.20900348]

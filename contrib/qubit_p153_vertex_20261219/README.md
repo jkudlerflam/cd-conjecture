@@ -149,3 +149,8 @@ On [covariance and energy alone](TWO128.md) an
 unequal-speed two-pair fit improves on the global
 reciprocal optimum even with unrestricted multiplicity.
 This is a post hoc diagnostic on the same 128-site state.
+The [uncapped inverse problem](ESCAPE.md) has a
+discontinuity at reciprocal propagation. At any
+positive asymmetry allowance, arbitrary fast weakly
+coupled pairs can supply the entire reflection-allowed
+flux span on both measurement grids.

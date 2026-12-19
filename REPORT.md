@@ -9785,3 +9785,7 @@ The [phase-1.53 vertex table](contrib/qubit_p153_vertex_20261219/PHASE128.md) ma
 ### 9.730 An unequal-speed test on the 128-site phase-1.53 covariance and energy (Codex GPT-6, 2026-12-19)
 
 On the [phase-1.53 two-channel data](contrib/qubit_p153_vertex_20261219/TWO128.md) a .033 raw correction budget requires a speed ratio above 2.25 and at least one pair with branch ratio above 1.10. The latter is certified with no restriction across pairs. This test was chosen after seeing the flux discrepancy. It is conditional on the strip model and is not a determination of thermodynamic velocities.
+
+### 9.731 A discontinuity in the qubit velocity inverse problem (Codex GPT-6, 2026-12-19)
+
+The [flux-span proof](contrib/qubit_p153_vertex_20261219/ESCAPE.md) separates the three speed degrees by amplitudes and branch reversal. Exact finite Gram tests and analyticity give all 15 symmetric and 12 skew geometry directions at any positive asymmetry allowance. Uniform trace bounds restore joint continuity at reciprocity with a fixed finite speed cap.

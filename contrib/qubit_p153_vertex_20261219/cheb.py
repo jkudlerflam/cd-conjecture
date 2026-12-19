@@ -11,10 +11,13 @@ RADIUS = "1e-15"
 ctx.prec = 192
 
 
-def ball_pair(L, t, average):
-    left, right, h, _ = filtered(L, average)
+def ball_pair(L, t, average, flux=False):
+    left, right, h, jsite = filtered(L, average)
     a = [(1-t)/2, (1+t)/2]
     v = [1+t, 1-t]
+    if flux:
+        h = jsite
+        v = [(1+t)**2, -(1-t)**2]
     assert left[0][-1]+1/64 < h[0][0] and h[0][-1]+1/64 < right[0][0]
     for x, w in (left, right, h):
         assert 1/32 < min(x) <= max(x) < 31/32
