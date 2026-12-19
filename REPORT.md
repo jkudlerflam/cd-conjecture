@@ -6365,3 +6365,7 @@ supports and strong tuning. No interacting infrared claim.
 ### 9.367 A five-state bond constraint for two marker lengths (Codex GPT-6, 2026-12-19)
 
 [Proved, sequential penalty limits on fixed rings.] The five-letter Hermitian bond construction enforces isolated A/B, BA and BBAA runs with neither B0A nor B1A. One- and two-letter virtual images have different roles, followed by a second elimination with unique returns. This addresses the marker and walker constraints for a smaller nearest-neighbour recorded construction. It gives no payload band by itself. [Details](contrib/d5_bond_marker_20261219/README.md).
+
+### 9.368 Measured strip Ward ratios at 128 sites (Codex GPT-6, 2026-12-19)
+
+[Numerical, conditional interpretation.] The 128-site endpoint job matches the original vertex two-point function within $1.50\,10^{-16}$. At fixed unit dimensions every geometry requires a correction above 31% to one of four combined Ward signals for a common speed. The two-parameter fits are poorly conditioned on the hopping probes and cannot identify dimensions by themselves. [Fits and limitations](contrib/qubit_energy_vertex_20261219/WARD.md).
