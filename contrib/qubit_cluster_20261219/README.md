@@ -365,3 +365,9 @@ generated in the symmetric qubit's dressed vacuum column.
 Its [pressure increment](FOUR_PRESSURE.md) in the dilute gas
 uses a zero-energy response, separate from finite-density
 locking.
+
+At [the next physical scale](FOUR_SPIN.md) the resonant
+quartet changes the absolute pressure. The density and entropy
+laws apply right through this scale, including chemical
+increments of order $|\epsilon|^{8/3}$ above the corrected
+center at fixed $u>u_c$.

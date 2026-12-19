@@ -2,6 +2,13 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — The physical qubit pressure through the quartet correction
+
+[The next qubit scale](contrib/qubit_cluster_20261219/FOUR_SPIN.md)
+has a pressure offset given by the quartet susceptibility
+and a local vacuum coefficient. At fixed $u>u_c$ the shifted
+density law reaches order $|\epsilon|^{4/3}$.
+
 ## 2026-12-19 — A nonzero quartet from the physical qubit vacuum
 
 [The microscopic pair rotation](contrib/qubit_cluster_20261219/QUARTET.md)

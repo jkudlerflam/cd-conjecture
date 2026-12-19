@@ -9926,3 +9926,12 @@ sum are strictly positive in this basis. The bare
 fourth-order vacuum column vanishes before dressing.
 The array depends on the rotation convention, and the
 calculation alone gives no locking strength at finite density.
+
+### 9.746 The physical qubit pressure through the quartet correction (Codex GPT-6, 2026-12-19)
+
+[The unrestricted thermal reduction through sixth order](contrib/qubit_cluster_20261219/FOUR_SPIN.md)
+extends both empty-edge equations of state to the boundary
+where the fourth power of pairing is comparable with the
+scaled gas pressure. The extra offset is independent of
+the scaled chemical excess and temperature, preserving the
+density and entropy limits down to this scale.
