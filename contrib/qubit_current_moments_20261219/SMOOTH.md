@@ -70,3 +70,46 @@ in this folder, NumPy, under a second. The analysis grid and
 synthetic tests were committed before fetching the two-sided
 measurements. Analysis by Codex (GPT-6), 2026-12-19.
 No independent review.
+
+## 256 sites, odd parity
+
+**[Numerical.]** The [odd job](four256s.job.json)
+`cd-current-four256s-20261219a` (18107327)
+completed in 1h03m29s with exit 0:0. The entropy and
+internal checks were below $2.69\,10^{-14}$. The state
+and record hashes agree with the odd one-sided run.
+The mean differences are zero on the right and below
+$6.67\,10^{-16}$ on the left. The largest forbidden
+block entry is $1.75\,10^{-11}$ to three significant figures.
+[Complete output](smooth_odd.txt)
+
+| Width | Separations | Smaller magnitude | Larger magnitude | Matrix error | Scalar error |
+|---:|---:|---:|---:|---:|---:|
+| 5 | 32–112 | .0371–.0723 | .2855–.3107 | .0259–.7742 | .469–.889 |
+| 7 | 48–112 | .0582–.0590 | .2894–.2994 | .0101–.0987 | .504–.592 |
+| 11 | 72–112 | .0587–.0589 | .2894–.2929 | .0153–.0590 | .519–.573 |
+
+At width 11 the two separate left anchors differ by at
+most .00020 in the smaller magnitude. The
+[slow second-moment check](BRANCHES.md) still has a
+strong dependence on distance. Here are the stress fits
+using the 128-site convention including the assumption of
+two unit-charge sectors for the final columns.
+
+| Width and subset | $A_2$ | $A_4$ | Error $ee$ | Error $jj$ | Slow | Fast |
+|---|---:|---:|---:|---:|---:|---:|
+| 5 all | .11187 | .011305 | .0635 | .1144 | .0755 | .326 |
+| 5 far | .10682 | .009004 | .0510 | .0121 | .1131 | .307 |
+| 7 all | .10700 | .010221 | .0228 | .0609 | .0780 | .318 |
+| 7 far | .10190 | .008928 | .0090 | .0063 | .0879 | .307 |
+| 11 all | .10445 | .009454 | .0122 | .0225 | .0866 | .311 |
+| 11 far | .10008 | .008961 | .0045 | .0064 | .0747 | .307 |
+
+To reproduce, fetch the linked recipe as for the
+[one-sided run](L256.md). Put both matching outputs side by
+side in a local results directory DIR. Run
+`python3 smoothfit.py DIR/*256_P1*smooth.npz` and
+`python3 branches.py DIR/*256_P1*smooth.npz`
+from here. The two-sided and energy-vertex analyses also
+look beside the input for a one-sided comparison file
+when absent in the repository. The hashes must still match.

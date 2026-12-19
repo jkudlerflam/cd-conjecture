@@ -6373,3 +6373,7 @@ supports and strong tuning. No interacting infrared claim.
 ### 9.369 Dimension tradeoff in a common-speed strip fit (Codex GPT-6, 2026-12-19)
 
 [Proved conditional criterion.] Pairwise comparison of affine bounds eliminates each probe's dimension exactly at a given relative tolerance. [Numerical.] At 128 sites the required discrepancy falls from 36.3% at unit dimensions to 11.2% at dimensions up to two and 3.0% with free nonnegative dimensions for the two original probes. This quantifies a tradeoff within the primary-field model. [Checks](contrib/qubit_energy_vertex_20261219/COMMON.md).
+
+### 9.370 Filtered odd-sector transport on 256 qubits (Codex GPT-6, 2026-12-19)
+
+[Numerical.] At width eleven the 256-site odd-parity first moments give .05874–.05885. The two-sided slow projection improves from 32% to 7% second-moment error between separations 72 and 112. The stress inversion still depends appreciably on the window. The comparison scripts accept a local one-sided measurement alongside the new input and check both hashes. [Branch results](contrib/qubit_current_moments_20261219/BRANCHES.md).

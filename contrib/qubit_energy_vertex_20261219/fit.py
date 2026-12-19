@@ -30,7 +30,10 @@ def validate(path):
     assert v.shape == (len(bonds), 12, 12) and h.shape == (len(bonds),)
     assert all(np.isfinite(x).all() for x in (a, b, c, h, v))
     # Independent, previously measured two-point and mean checks.
-    with np.load(CUR/"data"/(tag+".npz")) as old:
+    prior_scan = CUR/"data"/(tag+".npz")
+    if not prior_scan.is_file():
+        prior_scan = path.with_name(tag+".npz")
+    with np.load(prior_scan) as old:
         extra = json.loads(str(old["extra"]))
         for key in ("tag", "record_sha256", "source_sha256", "run"):
             assert meta[key] == extra[key]

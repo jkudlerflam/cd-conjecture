@@ -31,7 +31,10 @@ def load(path):
         np.testing.assert_allclose(expected, W[a], rtol=1e-13)
         assert not np.any(c[a, :i[-1]+5]) and not np.any(c[a, L-2:])
         stop.append(i[-1]+5)
-    with np.load(ROOT/'data'/(tag+'.npz')) as f:
+    prior_scan = ROOT/"data"/(tag+".npz")
+    if not prior_scan.is_file():
+        prior_scan = path.with_name(tag+".npz")
+    with np.load(prior_scan) as f:
         old = json.loads(str(f['extra']))
         for k in ('tag', 'source_sha256', 'record_sha256', 'run', 'probes'):
             assert meta[k] == old[k]

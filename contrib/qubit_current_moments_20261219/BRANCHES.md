@@ -107,3 +107,26 @@ Run `python3 branches.py data/four_L256_P1_rand7101.npz`.
 The slow signed squares on the two test groups are .00387 and
 $-.00060$. Their sign discrepancy and the sensitivity to
 dropping the slow pair both reproduce the even-sector pattern.
+
+## Two-sided odd replication, 256 sites
+
+The [filtered test](SMOOTH.md) at width 11 gives the
+following [branch errors](smooth_odd_branches.txt) with
+combined training, compared to the 128-site table above.
+
+| $r$ | Slow $e_1$ | Slow $e_2$ | Both insertions slow $e_2$ | Full $e_2$ | Remove slow pair |
+|---:|---:|---:|---:|---:|---:|
+| 72 | .0042 | .577 | .322 | .0154 | .0267 |
+| 80 | .0055 | .499 | .316 | .0192 | .0286 |
+| 88 | .0074 | .420 | .289 | .0358 | .0389 |
+| 96 | .0092 | .316 | .228 | .0531 | .0536 |
+| 104 | .0097 | .220 | .143 | .0589 | .0608 |
+| 112 | .0079 | .158 | .071 | .0460 | .0536 |
+
+At 112, fitting only Q or only T and testing on the
+other position gives slow second errors .112 and .199
+respectively. Restricting both probes improves these to
+.0735 and .0687. The combined projected square .003257
+is close to .003463 from the first moment. At 72 the
+same test misses by 32%. The improvement at the last
+distance needs checking in even parity.
