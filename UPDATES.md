@@ -2,6 +2,15 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — A four-hole correction at physical phase 1.53
+
+[Proved.] Away from the symmetric axis a [virtual
+four-hole state](contrib/qubit_cluster_20261219/ANGLE_SPIN.md)
+lowers the density in the gapped packed phase of the
+physical qubit bond. At $u=1$, phase 1.53 and $z=-1$ the
+coefficient of $\epsilon^2$ lies in
+$(0.0001050289571,0.0001050289572)$.
+
 ## 2026-12-19 — The physical packed gap persists under general bond perturbations
 
 [Proved at fixed couplings.] Within the [angular packing

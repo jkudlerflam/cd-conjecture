@@ -9647,3 +9647,17 @@ ratio one on the fixed packed side. Small perturbations
 need only preserve translation for the doublet, gap
 and occupation order. The string and individual parity
 gap estimates use parity conservation as well.
+
+### 9.699 A four-hole correction at physical phase 1.53 (Codex GPT-6, 2026-12-19)
+
+[Proved.] For [detuned physical
+hopping](contrib/qubit_cluster_20261219/ANGLE_SPIN.md),
+distance-two pair removal produces four consecutive holes.
+Their squeezed momentum is $4\theta$ modulo $2\pi$.
+A gapped fibre inverse at fixed negative $z$ gives the
+leading density correction, strictly positive when
+$\cos\phi\ne0$. At nonzero fibre momentum the same
+dressing transfers the sharp Fermi pressure to the
+moving edge window $\epsilon^2\ll\lambda^2\ll1$.
+Ball arithmetic bounds the response at physical phase
+$1.53$. These are results near maximal density.

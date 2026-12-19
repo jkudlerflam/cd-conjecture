@@ -254,3 +254,8 @@ The [fixed-coupling gap and occupation order](ANGLE_GAP.md)
 extend to the certified angular range, and to open balls
 of translation-invariant perturbations even if they break
 particle parity.
+Off the symmetric line the [physical density
+correction](ANGLE_SPIN.md) in that phase can be computed
+by a four-hole inverse. The sharp thermal law near the
+edge transfers for $4\theta\ne0\bmod 2\pi$, including
+physical phase $1.53$.
