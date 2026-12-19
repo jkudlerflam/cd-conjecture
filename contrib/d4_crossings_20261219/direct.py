@@ -108,7 +108,7 @@ def mixed(t,n,cols,cs):
     return arb_mat(data)
 
 
-def direct(n,h,m,field=0):
+def direct(n,h,m,field=0,*,wall_gap=1,wall_weight=0):
     p,cols=powers(n,h,m,field)
     vals=intervals(p)
     cs=[coefficients(p,t) for t in vals]
@@ -118,6 +118,9 @@ def direct(n,h,m,field=0):
     A=mixed(0,n,cols,cs)
     B=mixed(n,n,cols,cs)
     D=arb_mat([[1/(x+y-2*vals[0]) for x in vals[1:]] for y in vals[1:]])
+    if wall_weight:
+        D+=arb_mat([[wall_weight/(x+y-2*vals[0]+wall_gap) for x in vals[1:]]
+                    for y in vals[1:]])
     return B*D*A.transpose()/(q*q)
 
 

@@ -6960,3 +6960,14 @@ signs with uniform path selection and crossing count between
 them give an exact point. It uses $m=-4$, no group field
 and $\mu=18$. The result is confined to the leading free
 chain.
+
+### 9.426 A quadratic band touching driven by the second wall state (Codex GPT-6, 2026-12-19)
+
+[Proved reduction, computer-assisted transition.]
+The [four-state source extension](contrib/d4_crossings_20261219/SECOND.md)
+keeps the quadratic return and weights its heat kernel
+by $1+r^2 e^{-g\tau}$. At a selected integer walk and
+$g=1$, uniform interval tests on the determinant and
+adjugate trace isolate a simple kernel with quadratic
+dispersion and a transverse parameter crossing. This is
+a transition of the leading band.

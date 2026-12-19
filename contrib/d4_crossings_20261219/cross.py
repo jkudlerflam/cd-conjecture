@@ -102,7 +102,7 @@ def frame(n,h,z,rev,u):
     return W,T
 
 
-def transfer(n,h,m,field=0):
+def transfer(n,h,m,field=0,*,wall_gap=1,wall_weight=0):
     assert h[0]*h[3]!=h[1]*h[2]
     rows=path(n,h,m,field)
     rev=path(n,h,m,field,True)
@@ -127,7 +127,9 @@ def transfer(n,h,m,field=0):
         return arb_mat([[U[i,j] for i in range(n+1)] for j in range(1,n+1)])
     L=(restrict(W)*P)*a
     R=(restrict(T)*Q)*b
-    heat=arb_mat([[1/(y+w-2*z) for y in energies[1:]] for w in energies[1:]])
+    def kernel(gap):
+        return 1/gap+wall_weight/(gap+wall_gap)
+    heat=arb_mat([[kernel(y+w-2*z) for y in energies[1:]] for w in energies[1:]])
     return R*heat*L.transpose(),z
 
 

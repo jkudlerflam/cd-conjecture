@@ -341,3 +341,8 @@ A separate [common-speed example](EQUAL.md) sets
 three walk amplitudes, mass and price to small integers
 and tunes the remaining amplitude. It gives $c_L=c_R=2$
 with all velocities equal in magnitude in the leading band.
+
+A [second wall channel](SECOND.md) admits a second
+positive time weight in the transfer. An explicit four-bit
+transition from two to one units of leading charge
+has a quadratic touching at its boundary.
