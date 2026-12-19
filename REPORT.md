@@ -10168,3 +10168,15 @@ velocities. The statements use unrestricted length selection,
 the high then weak fixed-ring limits and the leading free
 coefficient. Exact common speeds are excluded in these
 neighborhoods, and the microscopic CFT remains open.
+
+### 9.768 A one-speed circle spectrum from physical four-state rings (Codex GPT-6, 2026-12-19)
+
+For [the independently adjustable crossings](contrib/d4_speed_control_20261219/SPECTRUM.md)
+round the angles to the periodic mesh up to $o(1/J)$
+as the pocket size $s$ shrinks with $Js\to\infty$,
+$4\mid J$. At $U\ge\lambda^{-3}$ and
+$J^2\lambda/s\to0$ the rescaled physical spectrum has
+both spin parities, the periodic zero-mode degeneracy,
+and the Casimir shift $-\pi m/6$ in common speed units
+for $m=3,4,5,6$. The $2m+4$ origins are retained. No
+fixed microscopic bond is asserted to have that CFT.
