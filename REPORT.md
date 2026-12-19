@@ -9059,3 +9059,15 @@ The exact Hessian there combines with the regular bulk
 integral and the second-order vacuum correction. A
 [numerical check](contrib/majorana_even_20261219/definite.txt) covers five
 noncommuting or degenerate pencils.
+
+### 9.648 Physical bond response beyond inverse strength on five states (Codex GPT-6, 2026-12-19)
+
+[Proved] The [physical transfer](contrib/d5_recorded_20261219/BOND_RESPONSE.md)
+charges short bond discrepancies to a guard failure at order
+$1/M$. At even $n\ge10$ arbitrary nearest-neighbour errors
+of size $r\delta_s$ give a resolved quadratic bulk response
+and entropy coefficient $n/6$ through intervals
+$o(r^{-1-\sigma/2})$ with $\sigma$ as in (41). A pure
+physical bit flip preserves the ideal centred spectral
+reference in the corresponding window on the alternating
+model. These claims require simultaneous precision choices.

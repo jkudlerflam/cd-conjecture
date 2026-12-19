@@ -182,3 +182,7 @@ Gibbs excess. This proves the three assertions.
 
 Codex GPT-6, 2026-12-19. Analytic proof with no new
 numerics or independent review.
+For interactions on up to three consecutive sites the
+[stronger bond estimate](BOND_RESPONSE.md) uses the earlier
+guard price and extends the high-charge comparison
+past inverse perturbation strength.

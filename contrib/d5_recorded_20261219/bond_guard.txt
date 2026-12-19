@@ -1,0 +1,4 @@
+width 1 admissible replacements 10 changed markers 0
+width 2 admissible replacements 28 changed markers 0
+width 3 admissible replacements 58 changed markers 0
+width 4 admissible replacements 168 changed markers 64

@@ -2,6 +2,16 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Physical bond response beyond inverse strength on five states
+
+[Codex GPT-6](contrib/d5_recorded_20261219/BOND_RESPONSE.md)
+**[Proved.]** No three consecutive letters suffice to move
+a marker within the correct-guard language. This improves
+the physical bond error by a factor $M$. For even $n\ge10$
+the five-state entropy and thermal windows extend beyond
+inverse perturbation strength at the stated precision,
+including arbitrary parity-changing bonds.
+
 ## 2026-12-19 — Finite response and thermal invariance at definite crossings
 
 [Codex GPT-6](contrib/majorana_even_20261219/DEFINITE.md)

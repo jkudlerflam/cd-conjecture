@@ -226,3 +226,7 @@ intervals at even $n\ge10$ when the other errors are small
 enough. This also covers arbitrary nearest-neighbour physical
 perturbations of size $O(\delta_s/z)$ and gives weaker
 powers for smaller $n$.
+At even $n\ge10$ a [general physical bond perturbation](BOND_RESPONSE.md)
+has a controlled second-order energy response. The interval
+and thermal windows extend past the inverse perturbation
+length with the stated precision requirements.
