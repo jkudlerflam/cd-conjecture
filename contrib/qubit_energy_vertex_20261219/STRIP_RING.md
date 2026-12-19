@@ -139,3 +139,27 @@ $(D,S)$, then $w,\rho(w^{2/3}),b,q$ and the two ends
 of the stated budget interval.
 
 Codex GPT-6, 2026-12-19. No independent review.
+
+## Odd strip data
+
+**[Numerical.]** Use `python3 strip_ring.py flux_odd256.csv`
+with [the other parity at 256](FLUX.md#odd-256-sites)
+and the same periodic inputs. [Full output](strip_odd.txt).
+All-placement brackets with the same rounding are
+
+| Ring | Mode | Positive probes | Negative probes |
+|---:|---:|---:|---:|
+| 16 | 1 | .3154–.3203 | .1587–.1603 |
+| 18 | 1 | .3260–.3265 | .1989–.1992 |
+| 20 | 1 | .2526–.2540 | .0980–.0986 |
+| 22 | 1 | .2914–.2924 | .1222 |
+| 22 | 2 | .4881–.4882 | .0355–.0662 |
+| 22 | 3 | .5344–.5350 | .2330–.2335 |
+
+Changing parity at fixed strip length leaves the
+large discrepancy in the positive probes. For the
+negative block at 22 and mode two the maximum scalar
+ratio is $w=0.99360$, passing all real directional
+tests. The matrix lower bound still requires about
+3.55% correction. This example distinguishes the
+constraints even at the level of finite measurements.

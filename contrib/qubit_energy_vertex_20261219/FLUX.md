@@ -235,3 +235,38 @@ Run `python3 flux_fit.py flux_even256.csv` on the
 [27 placements](flux_even256.csv) to reproduce
 [the fits](flux_even256.txt) after the NPZ checks.
 See also [the local tests](LOCAL_FLUX.md#even-256-sites).
+
+## Odd 256 sites
+
+**[Numerical.]** The [odd recipe](flux_odd256.job.json)
+ran as `cd-flux-odd256-20261219a` on eight CPUs in
+1h12m02s (Slurm 18108387, completed with exit 0:0).
+The hashes and overlapping means and pairs match the
+[odd energy scan](L256.md#odd-parity). Internal errors
+are below $3.23\,10^{-15}$ and the absolute mean flux
+below $1.14\,10^{-12}$. The $2\pi$-scaled filtered
+maxima in the allowed and forbidden blocks are
+$7.8535\,10^{-10}$ and $1.0320\,10^{-14}$.
+
+The relative fit residual on all placements is 2.31%,
+condition number 5.39, and relative direct–image
+difference 6.71%. The energy estimates are
+$(0.05575,0.31167)$ and $(0.05035,0.29792)$.
+
+| Tensor | Speeds in $A$ metrics | Speeds in $U$ metrics | Off-diagonal fraction | Intertwining defect |
+|---|---|---|---:|---:|
+| Direct $M$ | 0.06617, 0.30448 | 0.08239, 0.30520 | 3.03% | 5.04% |
+| Image $N$ | 0.04015, 0.29843 | 0.03014, 0.29503 | 6.30% | 6.87% |
+
+Across both parities the two direct flux estimates
+of the faster speed are all within 0.3044–0.3066.
+The slower one from the image in the energy metric
+ranges from 0.00896 (centre) to 0.10982 (inner) even
+within the odd run. This sensitivity and the nonzero
+intertwining defects remain visible at 256.
+
+Run `python3 flux_fit.py flux_odd256.csv` for
+[the fits](flux_odd256.txt) from the
+[filtered arrays](flux_odd256.csv), following the
+NPZ diagnostics. See [the local tests](LOCAL_FLUX.md#odd-256-sites)
+and [the periodic comparison](STRIP_RING.md#odd-strip-data).

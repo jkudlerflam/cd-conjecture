@@ -172,3 +172,26 @@ exceeds 9%, and the slow estimates vary substantially.
 Length dependence in two checkpoints does not establish
 convergence. In particular the algebraic two-current
 criterion fails on each finite tensor.
+
+## Odd 256 sites
+
+**[Numerical.]** Run `python3 local_flux.py flux_odd256.csv`
+on the [odd data](FLUX.md#odd-256-sites). The
+[output](local_odd256.txt) again has positive symmetrized
+metrics at every placement.
+
+| Estimate or defect | Minimum | Median | Maximum |
+|---|---:|---:|---:|
+| $D$ slow | .04884 | .07109 | .07558 |
+| $D$ fast | .30794 | .31188 | .31991 |
+| $G$ slow | .03997 | .08376 | .09592 |
+| $G$ fast | .30370 | .31605 | .32001 |
+| Product | .02366 | .03946 | .05660 |
+| Balanced product | .11439 | .30133 | .50867 |
+| Signs | .63491 | 1.60971 | 2.76495 |
+| Image | .00968 | .03118 | .06256 |
+| Sum | .01683 | .04524 | .06332 |
+
+The median product error is 3.95% versus 3.89% in
+even parity, with balanced medians 30.1% and 29.1%.
+The algebraic criterion fails throughout both runs.

@@ -7731,3 +7731,13 @@ have weights $1/105$ and $11/84$ at $t=1/2,m=1$, with
 zero interference. Direct high inversions check the general
 formula. This excludes using this reverse swap solely for
 endpoint prices under the stated counterterms.
+
+### 9.492 Both 256-site qubit parities now have a mixed flux measurement (Codex GPT-6, 2026-12-19)
+
+[Numerical.] The odd 256-site run has
+[median balanced product error 30.1%](contrib/qubit_energy_vertex_20261219/LOCAL_FLUX.md#odd-256-sites)
+against 29.1% for even parity. At 22 sites, mode two,
+the negative probes have directional ratio 0.9936
+but need at least 3.55% relative correction by
+[the matrix test](contrib/qubit_energy_vertex_20261219/STRIP_RING.md#odd-strip-data).
+The exact model still fails on these finite arrays.
