@@ -5931,3 +5931,15 @@ including the case of incomplete probes. [Argument and
 measurement checks](contrib/qubit_current_moments_20261219/README.md). The required
 long-distance derivative bounds and the current algebra for
 the physical $d=2$ nearest-neighbour model remain open.
+
+### 9.323 Recovering both speeds in an open four-Fermi-point benchmark (Codex GPT-6, 2026-12-19)
+
+**[Proved]** A four-observable estimator on an open free chain
+with dispersion $2(\cos k-\cos a)(\cos k-\cos b)$ converges
+to the signed transport matrix and a second estimator converges
+to its square, both to $O(1/L)$ at fixed interior fractions.
+The proof retains the oscillatory image at the left anchor
+and bounds both inverse derivative matrices. [Proof and
+numerical calibration](contrib/qubit_current_moments_20261219/OPEN.md). This validates
+an estimator, without importing the calibration chain's
+mode count into the interacting nearest-neighbour model.

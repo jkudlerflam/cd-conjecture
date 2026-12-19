@@ -97,6 +97,9 @@ operator algebra and zero-mode lattice are additional physical
 questions. Even a successful speed test would not establish
 a common-speed conformal theory.
 
+[The open-chain version](OPEN.md) includes a proof of convergence
+for a calibration chain with four Fermi points.
+
 ## Physical operators and checks
 
 At centre $j$ use $O=(n,D_1,K_1,D_2)$ with signs $(+,+,-,-)$.

@@ -2,6 +2,15 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Recovering both speeds in an open four-Fermi-point benchmark
+
+[A right-coordinate derivative test](contrib/qubit_current_moments_20261219/OPEN.md)
+retains the boundary images and recovers the two signed pairs
+with $O(1/L)$ error in an exact calibration chain. At 1024
+sites both magnitudes are within 0.003 of their exact values.
+The interacting four-term chain needs separate tests of
+stationarity and closure.
+
 ## 2026-12-19 — A four-probe test for qubit sound speeds from equal-time data
 
 [A conditional moment test](contrib/qubit_current_moments_20261219/README.md) uses
