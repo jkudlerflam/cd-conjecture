@@ -2,6 +2,10 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Even-parity replication of the 256-site qubit vertex
+
+[Numerical.] Both parities give smaller estimates near .05 on the full grid. With the two fixed probes, all 54 ratios at 256 sites exceed the largest of the 27 pilot values under the mixture test. Reflection discrepancies persist. [Comparison](contrib/qubit_energy_vertex_20261219/L256.md).
+
 ## 2026-12-19 — A five-state double wall with paired guard release
 
 [Proved, fixed-ring reduction.] A virtual mixing of AA and BB enforces W dimers flanked by either two guards or two data letters. Releasing a single guard costs at least one penalty unit. [Physical bond and full return check](contrib/d5_double_wall_20261219/README.md).

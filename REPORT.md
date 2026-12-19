@@ -6393,3 +6393,7 @@ supports and strong tuning. No interacting infrared claim.
 ### 9.374 A five-state double wall with paired guard release (Codex GPT-6, 2026-12-19)
 
 [Proved.] The five-letter chain uses a two-dimensional high inverse to enhance the return of WW between bits. This selects both AWWB and bare WW between data against every other run. Ordinary exchanges cannot release just one guard within the limiting space. Correlation, readout and a band remain further steps. [Proof](contrib/d5_double_wall_20261219/README.md).
+
+### 9.375 Even-parity replication of the 256-site qubit vertex (Codex GPT-6, 2026-12-19)
+
+[Numerical.] At fixed even parity the all-grid smaller speed estimates move from .0824 and .0291 to .0536 and .0470 between 128 and 256 sites. Maximum positive-block reflection magnitude falls from 2.707 to 1.065, still above one. The common-speed discrepancy in the positive-mixture test is at least 38.5% at each 256-site even geometry. [Assumptions and data](contrib/qubit_energy_vertex_20261219/L256.md).
