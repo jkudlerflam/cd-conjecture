@@ -6333,3 +6333,7 @@ supports and strong tuning. No interacting infrared claim.
 ### 9.359 Six-state pressure, spectra and physical interval entropy (Codex GPT-6, 2026-12-19)
 
 [Proved] For each of the three schedules the [cut comparison](contrib/d6_recorded_20261219/MATCHING.md) keeps the exact quadratic return on consecutive good cells. Its error per site is $O(\omega t)$. It gives the unrestricted thermal comparison and, for fixed small $g$ and $\ell(\sqrt t+1/J)\to0$, physical ground-state entropy $(n/6+o(1))\log\ell$. A uniform second-derivative measure bound handles merging crossings in the centred spectral comparison.
+
+### 9.360 A trace formula uniform through merged crossings (Codex GPT-6, 2026-12-19)
+
+[Proved] For signed positive symmetric part $S$ and normalized Hermitian skew pencil $D$, the [uniform free coefficient](contrib/uniform_pencil_20261219/README.md) is $\pi\,\operatorname{tr}(S^{-1}(I+D^2)^{-1/2})/48$ in the stated excitation convention. The remainder is $O(x^4)$ even with coalescing roots. Numerical integration tests the normalization in four examples. The extension to physical pressure uses the full-space comparisons in a moving window.
