@@ -40,6 +40,11 @@ $\pi/4$. The parameter $d$ here is the nonzero
 wall energy in high units. The physical dimension is
 four throughout.
 
+For nonzero mixing a [two-dimensional argument](CONTRAST.md)
+now proves the result at all wall costs and angles.
+The quartic proof below also covers zero mixing at
+the indicated cost.
+
 ## Reducing the interfering sources
 
 Write the X-to-Y part of the bond, with group

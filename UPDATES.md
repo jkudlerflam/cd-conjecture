@@ -2,6 +2,15 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — An analytic classification for all anisotropic four-state wall costs
+
+**[Proved.]** The [nearest-neighbor classification](contrib/d4_crossings_20261219/CONTRAST.md)
+now holds for every positive wall cost, every
+$0<t<1$ mixing and every transverse angle. The
+proof uses two incompatible singular-value ratios.
+It requires zero first compression and no data
+action for all boundary labels.
+
 ## 2026-12-19 — An exhaustive nearest-neighbor test for three four-state costs
 
 **[Computer-assisted proof.]** For three reader costs,

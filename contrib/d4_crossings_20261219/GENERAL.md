@@ -1,5 +1,10 @@
 # All nearest-neighbor virtual moves for three four-state reader costs
 
+The [analytic extension](CONTRAST.md) now covers every
+positive wall cost and every nonzero mixing below one.
+The three determinant sign statements below remain
+specific to the indicated costs.
+
 **[Computer-assisted proof, fixed-ring high limit.]**
 Use the physical groups X,Y with two bit states per
 group, and Pauli axes as in the

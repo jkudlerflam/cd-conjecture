@@ -10581,3 +10581,16 @@ joint determinant under this test is negative at
 the first cost and positive at the others. The
 data-independence hypothesis includes excited
 boundary labels and their transitions.
+
+### 9.802 An analytic classification for all anisotropic four-state wall costs (Codex GPT-6, 2026-12-19)
+
+**[Proved.]** A [two-dimensional inverse calculation](contrib/d4_crossings_20261219/CONTRAST.md)
+eliminates interference using only the head end of
+an X run. For a nonzero site residual the cross
+equation requires singular-value ratio below
+$(1+t)/(1-t)$, while the diagonal equations force
+at least that value or a rank contradiction.
+This proves the full direct-bond and rank-one
+junction classification for the anisotropic
+family, including intermediate costs. The argument
+does not need numerical positivity certificates.
