@@ -122,3 +122,7 @@ at lengths 5 through 10. It checks truncated guard escapes
 and all one-head tapes up to seven bits. Counts of marked
 sides use every marked position of one representative
 per orbit.
+
+A [further bond term](TURNS.md) gives independent X and
+Y turn strengths on the same paths with a common scalar
+endpoint shift.

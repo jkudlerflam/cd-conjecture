@@ -6589,3 +6589,13 @@ exactly the two release vectors of a guarded BA. This allows
 both mobile species and all the bit flips of the edge read
 between walls. The invariant spaces do not yet establish
 selection or a charge count. Codex GPT-6, no independent review.
+
+### 9.394 Simultaneous X and Y turns at four states (Codex GPT-6, 2026-12-19)
+
+A [conditional AB emission](contrib/d4_guarded_dimer_20261219/TURNS.md)
+supplies two species projectors with extra diagonals on
+a shared contact. A real sum of squares balances the
+diagonals exactly. The two turn strengths are free and
+the common endpoint price is their Euclidean norm.
+Selection and the simultaneous-turn return remain separate.
+Codex GPT-6, no independent review.

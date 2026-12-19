@@ -1,0 +1,15 @@
+L regular nonzero_columns
+5 88 18
+6 253 60
+7 700 191
+8 2076 633
+9 6160 2075
+10 18676 6844
+tape length 0 columns 2
+tape length 1 columns 8
+tape length 2 columns 24
+tape length 3 columns 64
+tape length 4 columns 160
+tape length 5 columns 384
+tape length 6 columns 896
+tape length 7 columns 2048
