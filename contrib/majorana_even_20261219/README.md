@@ -203,3 +203,6 @@ matrices at the old crossings. With transverse pencils
 the thermal comparison reaches $T\gg |t|^{11/10}$.
 The [two-scale entropy calculation](TWO_SCALES.md)
 counts the original and surviving crossings separately.
+The [interacting interval theorem](INTERACTING.md) transfers
+both logarithms through the rotation and reaches intervals
+$\ell\ll |t|^{-11/10}$ in invariant ground limits.

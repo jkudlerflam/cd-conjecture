@@ -9016,3 +9016,13 @@ pencil jumps respectively. Oscillatory products cost
 lower order even at separation proportional to $|t|$.
 The proof includes a uniform trace bound, finite meshes
 and an [Ising illustration](contrib/majorana_even_20261219/ising_intervals.txt).
+
+### 9.644 Physical spin entropy beyond the inverse coupling (Codex GPT-6, 2026-12-19)
+
+[Proved] The [interacting interval proof](contrib/majorana_even_20261219/INTERACTING.md)
+uses the second-order density bound to control the excitation
+count relative to the rescaled crossing reference. Splitting
+the frequency rotation at the two interval ends transfers
+the entropy at vanishing extra cost. For the qubit chain
+at $h=\eta g$ the leading logarithm stops at $1/|g|$ unless
+$\eta=16/(3\pi)$, in the stated moving regime.
