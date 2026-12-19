@@ -7930,3 +7930,16 @@ uniform exchange. The two signs of the unique positive minimizing
 amplitude give the limiting block distribution after multiplying
 by $\pi/2$. At $\tau=1/\pi$ the magnitude is exactly one half.
 These are weak-coupling limits. [Proof and checks](contrib/qubit_slow_majorana_20261219/DETUNING.md).
+
+### 9.508 Thermal response on the slow qubit scale (Codex GPT-6, 2026-12-19)
+
+**[Proved.]** For the preceding qubit exchange window the full
+thermodynamic free energy has the same scalar minimum with
+$F$ replaced by the alternating Majorana log partition function.
+A finite block measurement costs only logarithmic entropy per
+block. A reserved active number term suppresses its contribution
+to the entropy. At zero detuning the limiting low-temperature
+entropy slope in scaled units is $\pi^3/96$, and at nonzero
+detuning the limiting entropy is exponentially small as scaled
+temperature goes to zero. Neither conclusion fixes the
+interacting charge. [Proof and numerical checks](contrib/qubit_slow_majorana_20261219/THERMAL.md).

@@ -187,3 +187,7 @@ finite check.
 concentration of the staggered block average for the whole
 window $h=\tau p^2\log(1/p)$ at fixed $\tau$. Its limiting
 absolute value stays positive at every finite detuning.
+
+[Temperature on the same scale](THERMAL.md) gives the
+limiting free energy, entropy and loss of the staggered
+response across a curve in the scaled variables.
