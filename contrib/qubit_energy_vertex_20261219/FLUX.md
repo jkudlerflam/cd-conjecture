@@ -196,3 +196,7 @@ in under a second. The [filtered matrices](flux_even128.csv)
 retain all 27 placements and both signs, including
 the forbidden entries. [Output](flux_even128.txt)
 includes three initial lines from the NPZ validation.
+
+The [one-geometry criterion](LOCAL_FLUX.md) avoids
+image regression and gives a direct reconstruction
+test using the measured pairs and energy matrices.

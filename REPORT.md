@@ -7405,3 +7405,14 @@ metric speeds 0.04739 and 0.29449 under the two-current
 hypothesis. Its 6.74% relative regression residual,
 larger image mismatch and energy comparisons prevent
 an identification from this size alone.
+
+### 9.464 Testing two qubit currents at one geometry (Codex GPT-6, 2026-12-19)
+
+[Proved under the strip-current hypotheses.]
+At given geometry the [polar decomposition of
+the flux sum](contrib/qubit_energy_vertex_20261219/LOCAL_FLUX.md)
+gives necessary and sufficient matrix tests for
+two independent currents. The larger estimates
+also bound the maximum speed from below with
+additional currents. [Numerical.] The 128-site
+product discrepancy is 6.92%–11.15%.

@@ -2,6 +2,15 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Testing two qubit currents at one geometry
+
+[Proved conditional criterion, numerical pilot.]
+[Two flux normalizations](contrib/qubit_energy_vertex_20261219/LOCAL_FLUX.md)
+recover both speeds independently under the exact
+model. Larger estimates stay within 0.331–0.341
+at 128 sites across all 27 placements. The slower
+estimates and product identity are inconsistent.
+
 ## 2026-12-19 — First mixed energy-current measurement on 128 qubits
 
 [Numerical.] The [physical flux pilot](contrib/qubit_energy_vertex_20261219/FLUX.md#even-128-site-pilot)
