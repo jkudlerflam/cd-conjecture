@@ -381,3 +381,10 @@ transfers the Poisson and interval-entropy conclusions throughout.
 physical interval state and its entropy even on the symmetric
 line at positive scaled temperature. At zero temperature and
 very small tilt the phase question remains.
+
+The [pressure comparison beyond the quartet scale](PAST_FOUR.md)
+matches the conserving gas with a power error. At the
+[angular threshold](ANGULAR_ENDPOINT.md) all normalized
+pressure limits are known when the approach is unrestricted.
+[Above it](ANGULAR_BEYOND.md) the shifted physical pressure
+and density have universal exponential rates.

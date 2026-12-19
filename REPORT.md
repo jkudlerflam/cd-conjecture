@@ -10049,3 +10049,12 @@ fixed scale realize every intervening value for the gas
 and physical spins. For $\beta<0$ or $\beta=0,w>0$ every
 approach diverges. When the lower endpoint is finite,
 the exact equality trajectory is a finer question.
+
+### 9.758 Pressure and density rates above the angular threshold (Codex GPT-6, 2026-12-19)
+
+[Proved.] With $\liminf\sin^2(2k)B>q_*$, two auxiliary
+density scales allow (42) to bracket pressure and chemical
+secants to exponential accuracy. [Equation (44)](contrib/qubit_cluster_20261219/ANGULAR_BEYOND.md)
+is uniform over the bounded shifted controls, including
+the larger pairing allowance. The pressure uses both the
+physical vacuum and moving quartet subtractions.
