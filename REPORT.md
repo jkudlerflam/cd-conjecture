@@ -10436,3 +10436,19 @@ displayed precision. One witness has both signs at
 magnitudes near .065 and .313. This is a quantitative
 finite-size cost of sharing a current basis, conditional
 on the transport and Gaussian vertex equations.
+
+### 9.791 A ninth real mode in the four-state period-twelve band (Codex GPT-6, 2026-12-19)
+
+**[Proved, with a computer-assisted example.]** In the
+[single-column wall](contrib/d4_speed_control_20261219/BETA.md)
+change the high YX multiplier to $1/4-\lambda a$. Its
+derivative adds just one exterior beta link in the
+nonconstant coefficient at order $\lambda^2$. An alternating
+product fixes its critical strength. This adds $1/2$ to
+each free Virasoro charge at a self-conjugate momentum.
+The four-state eight-bit example gives $9/2$ per side
+with all eight active angles independent with $\pi$.
+The 15-pair tie makes the new mode extremely slow. Two
+more pairs permit a speed inside the active range. This
+tuning and the high then weak limits are essential to
+the claim.

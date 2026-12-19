@@ -2,6 +2,15 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — A ninth real mode in the four-state period-twelve band
+
+**[Proved, leading free coefficient.]** A [wall strength
+adjustment](contrib/d4_speed_control_20261219/BETA.md) connects
+the second Majorana chain across cells. Its exact critical
+point raises both chiral charges from 4 to 4½ with 15
+reversible pairs. With 17 pairs the overall speed ratio
+can be arbitrarily close to one.
+
 ## 2026-12-19 — A common current basis across 21 qubit arrays
 
 **[Computer-assisted proof on finite data.]** The

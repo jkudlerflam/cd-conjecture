@@ -36,6 +36,9 @@ and the signed examples to 19.
 [A simpler high wall](QUARTER.md) uses source magnitudes
 one and two even at charges five and six, including
 [explicit points with independent angles](QUARTER_SPLIT.md).
+At eight bits a [tuned wall](BETA.md) makes the second chain
+critical too, giving $c_L=c_R=9/2$ with 15 reversible pairs
+or with 17 and speed ratio below 1.00006.
 The [first shared spin momentum](METRIC.md) of opposite
 parities occurs at energy $J^{-n/(n+2)+o(1)}$ at almost
 every nearby split parameter. With controls moving with

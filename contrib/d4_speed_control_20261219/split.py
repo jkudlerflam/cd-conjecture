@@ -87,6 +87,7 @@ def check(n, model=example, denom=denominator):
     print('min |xi+xj|', min(abs(x+y) for x in roots for y in roots).str(12))
     print('min speed', min(speeds).str(14), 'ratio', ratio.str(15))
     assert 1 < ratio < arb('1.00006')
+    return speeds
 
 
 if __name__ == '__main__':
