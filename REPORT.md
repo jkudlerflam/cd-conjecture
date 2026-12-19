@@ -9245,3 +9245,15 @@ $N+1-2i$ sums the two contributions from each shared
 contact. The result is
 $\liminf(E_N-N E_1)/(u_c-u)^2\ge-b^2 N(N^2-1)/(3h)$
 in the symmetric blocked gas at fixed $N$.
+
+### 9.665 Every fixed cluster binds just below the qubit gas threshold (Codex GPT-6, 2026-12-19)
+
+The [matching ordered-gap trial](contrib/qubit_cluster_20261219/CLUSTERS.md)
+uses the resonant endpoint profiles, an exponential on
+each gap and a logarithmic suppression of triple
+contacts. This recovers the lower coefficient
+$b^2 N(N^2-1)/(3h)$. Localization outside large gap
+boxes proves strict binding below all partitions and
+bounds the typical distances above and below on the
+scale $(u_c-u)^{-1}$. The threshold neighbourhood
+may depend on $N$.

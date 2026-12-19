@@ -165,3 +165,7 @@ strict excess per site at every fixed positive density.
 On the bound side the [contact inequality](CONTACT.md)
 gives a lower energy estimate with an explicit
 $N(N^2-1)$ factor for every fixed particle number.
+The [matching trial and binding proof](CLUSTERS.md)
+give the exact leading energy and a bound state
+below every breakup threshold at each fixed $N$ for
+$u\uparrow u_c$. The typical gap scale is $1/(u_c-u)$.
