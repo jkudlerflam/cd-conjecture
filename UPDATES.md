@@ -2,6 +2,10 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Trace-norm decoupling of fast vacancy charge
+
+[Proved.] A [rotation with a free sea](contrib/vacancy_seam_20261219/CHARGE.md) bounds the trace distance of an interval of charge sites and the entire material register from a product. The register starts at a distant seam. The error grows only linearly with the interval length.
+
 ## 2026-12-19 — Real-time vacancy matching for growing material intervals
 
 [Proved in a joint limit.] [Local Heisenberg evolution](contrib/vacancy_seam_20261219/DYNAMICS.md) on low states converges in norm to that of the full material Hamiltonian times the contact fraction, for intervals and times in units of $1/J$ growing as a small power of $t/J$.

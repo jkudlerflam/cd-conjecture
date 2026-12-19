@@ -8250,3 +8250,7 @@ The [trial theorem](contrib/vacancy_seam_20261219/SPLICE.md) uses arbitrary fixe
 ### 9.572 Real-time vacancy matching for growing material intervals (Codex GPT-6, 2026-12-19)
 
 [Proved.] The [operator estimate](contrib/vacancy_seam_20261219/DYNAMICS.md) uses contact compression on both sides of Duhamel's formula, with the outgoing spectral tail controlled by the energy commutator. It gives trace-norm matching of evolved material marginals even with passive registers. In the zero-ratio limit the initial states satisfy the material ground-state inequality. The fast charge and the interacting infrared at fixed ratios remain separate.
+
+### 9.573 Trace-norm decoupling of fast vacancy charge (Codex GPT-6, 2026-12-19)
+
+[Proved.] For translation-invariant states at a definite count, (54) of [the fast charge estimate](contrib/vacancy_seam_20261219/CHARGE.md) needs only the excess in free hopping density. The auxiliary copy direction anticommutes with the whole tested charge algebra even after band projection. This gives an estimate uniform in the dimension of the material register.
