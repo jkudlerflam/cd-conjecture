@@ -9661,3 +9661,7 @@ dressing transfers the sharp Fermi pressure to the
 moving edge window $\epsilon^2\ll\lambda^2\ll1$.
 Ball arithmetic bounds the response at physical phase
 $1.53$. These are results near maximal density.
+
+### 9.700 Exact pressure on the dilute side of the qubit gas (Codex GPT-6, 2026-12-19)
+
+**[Proved.]** A strict increase of the mass in the [tagged gradient form](contrib/qubit_cluster_20261219/VACUUM_EDGE.md) gives a local positive decomposition by a finite Neumann path test. Reserving a free Laplacian controls both box spectra. The excess canonical energy is asymptotic to $(u-4)\pi^2\rho^3/3$ for fixed $u>u_c$, and the sharp thermal pressure transfers to the physical bond after the vacuum subtraction when $|\epsilon|=o(\ell)$ at scaled temperature and detuning of order $\ell^2$. At $u_c$ the prior logarithmic density law still applies.

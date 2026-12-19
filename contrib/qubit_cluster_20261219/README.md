@@ -259,3 +259,8 @@ correction](ANGLE_SPIN.md) in that phase can be computed
 by a four-hole inverse. The sharp thermal law near the
 edge transfers for $4\theta\ne0\bmod 2\pi$, including
 physical phase $1.53$.
+At the [dilute particle edge](VACUUM_EDGE.md) for each
+fixed $u>u_c$ the pressure has the Fermi integral with
+coefficient $u-4$. The density is asymptotic to
+$\sqrt z/(\pi\sqrt{u-4})$ as $z\downarrow0$, also
+on the physical chain for $\epsilon^2\ll z\ll1$.
