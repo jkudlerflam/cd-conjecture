@@ -371,3 +371,8 @@ quartet changes the absolute pressure. The density and entropy
 laws apply right through this scale, including chemical
 increments of order $|\epsilon|^{8/3}$ above the corrected
 center at fixed $u>u_c$.
+
+[The moving atom](MOVING_ATOM.md) and [the angular pressure](ANGULAR_SPIN.md)
+extend the shifted physical result through the quartet scale
+for all $q<q_*$. An [additional local rotation](DRESS_STATES.md)
+transfers the Poisson and interval-entropy conclusions throughout.

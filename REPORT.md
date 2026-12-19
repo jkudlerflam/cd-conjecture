@@ -9980,3 +9980,13 @@ additive pressure coefficient as at zero tilt, up to
 $\epsilon^2/\sqrt{\lambda^3/B}\to r<\infty$. The modulated
 annihilator response uses the zero-momentum limiting fibre
 even at diverging $|k|/\lambda$. The endpoint remains open.
+
+### 9.751 Physical interval states at the angular quartet boundary (Codex GPT-6, 2026-12-19)
+
+[Proved.] In (29), finite-profile rotations recover the optimum
+of the number-conserving gas up to the squared energy distance
+to the quartet response. [Equation (31)](contrib/qubit_cluster_20261219/DRESS_STATES.md)
+therefore transfers physical Poisson counts, including the
+common random intensity at coexistence, and subsequential
+interval states with entropy through the full bounded pairing
+ratio. The sliding criterion for number diagonality still applies.
