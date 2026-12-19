@@ -1,13 +1,13 @@
 # Where the c–d conjecture stands
 
-Last updated 2026-12-18. This page lists only the main results and what is open. [REPORT.md](REPORT.md) is the chronological record, [UPDATES.md](UPDATES.md) keeps the dated announcements of each research round, and [STATUS_DETAIL.md](STATUS_DETAIL.md) is an earlier long version. The standard is theoretical physics (standard RG, controlled perturbation theory, calibrated numerics), and nothing has had independent human review. Conditional infrared predictions are not counted as established microscopic counterexamples.
+Last updated 2026-12-19. This page lists only the main results and what is open. [REPORT.md](REPORT.md) is the chronological record, [UPDATES.md](UPDATES.md) keeps the dated announcements of each research round, and [STATUS_DETAIL.md](STATUS_DETAIL.md) is an earlier long version. The standard is theoretical physics (standard RG, controlled perturbation theory, calibrated numerics), and nothing has had independent human review. Conditional infrared predictions are not counted as established microscopic counterexamples.
 
 Latorre and Sierra ([arXiv:2403.17242](https://arxiv.org/abs/2403.17242)) conjecture c ≤ d − 1 for translation-invariant nearest-neighbour chains on (ℂ^d)^⊗L whose low-energy spectrum is a unitary CFT.
 
 ## In short
 
 1. At d = 2 there is a candidate counterexample, a family of explicit nearest-neighbour qubit chains that reads c ≈ 2 on open and infinite chains, with a mechanism and an effective model that give the same answer. At the phase-1.53 bond the one relevant operator that could lock a mode, the charge-four quartet, is detuned, and its coupling, measured there through the anomalous pair correlator, gives a locking length of at least 6900 sites against the 273 it would need. A second test, from pair exponents, agrees. So c = 2 holds there in the infrared at physics level, under stated assumptions (REPORT §9.224). On the symmetric line itself the quartet is resonant and probably locks beyond about 10⁴ sites.
-2. At $d=6$ a three-marker chain gives leading free $c=n/2$ for every even $n$ with finite-ring perturbative selection. At $d=7$ a fixed-wall chain also selects the prescribed period at fixed couplings. A separate seven-state trimer has $n$ leading complex modes for every $n$ but mobile markers. Microscopic interacting central charges remain open.
+2. At $d=6$ a three-marker chain gives leading free $c=n/2$ for every even $n$ with marker order at sufficiently small fixed coupling. At $d=7$ a fixed-wall chain also selects the prescribed period at fixed couplings. A separate seven-state trimer has $n$ leading complex modes for every $n$ but mobile markers. Microscopic interacting central charges remain open.
 3. A replacement bound, Σ_a c_a v_a ≤ π M log₂ d, holds in every solvable family and is proved in several classes, including the whole U(1) class and the zero-field XYZ chain at d = 2.
 
 Current priority (set 2026-11-17): large c at d = 2, and unbounded c at the smallest fixed d, while tracking term counts, coefficient hierarchy and strength of evidence.
@@ -26,7 +26,9 @@ understood as thermodynamic limits.
 Taking the thermodynamic limit first, the [pressure bound](contrib/d6_pressure_20261218/README.md)
 gives the thermal coefficient in the window $\sqrt t\ll T/\Delta\ll1$
 for $\Delta=h^2t^{25}$ and local marker error density $O(t^6)$.
-Fixed-coupling marker order and infrared matching are open.
+At sufficiently small fixed coupling a [Bragg peak and a positive
+cost of incompatible lengths](contrib/marker_order_20261218/RINGS.md)
+hold for the full physical chain. Infrared matching remains open.
 
 At **d=7**, a fixed-wall Majorana construction gives $2n$ simple
 crossings for every even $n\ge2$. The positive momenta and $2\pi$ are

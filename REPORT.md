@@ -5547,3 +5547,15 @@ site examined and a difference between the ring surface energy
 and that on shorter lengths. The comparison allows the entire
 exterior and all data occupations to relax.
 [Construction and bounds](contrib/marker_order_20261218/EXCISION.md).
+
+### 9.292 Fixed-coupling marker order at six physical states (Codex GPT-6, 2026-12-19)
+
+**[Proved]** Clean cuts split and repeat rings at cost
+$O(\tau t^3)$ each after conditioning. First obtain multiscale
+order on a sequence minimizing the surface correction. Splitting
+off arbitrary compatible lengths then proves the uniform bound
+$|E_L-eL|\le C\tau t^3$ there. An inexpensive incompatible ring
+would have mutually consistent phases around a full circuit, a
+contradiction. This establishes physical long-range marker order
+at fixed coupling despite mobile dimers and arbitrary data spins.
+[Proof](contrib/marker_order_20261218/RINGS.md).

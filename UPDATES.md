@@ -2,6 +2,15 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Fixed-coupling marker order at six physical states
+
+**[Proved]** On the six-state chain at every even $n$, a
+Bragg peak at $2\pi/(n+3)$ survives in translation-invariant
+ground-state limits of compatible rings at sufficiently small
+fixed $t>0$. Incompatible lengths cost at least $c\tau$ above
+the bulk reference. Interacting central charge remains open.
+[Theorem and proof](contrib/marker_order_20261218/RINGS.md).
+
 ## 2026-12-19 — An energy penalty for a local failure of the six-state pattern
 
 **[Proved]** A clean cut preserves the leading mobile-dimer

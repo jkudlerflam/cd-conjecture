@@ -1,5 +1,9 @@
 # From a local defect cost to long-range marker order with internal spins
 
+The [fixed-coupling six-state theorem](RINGS.md) verifies the two
+hypotheses below using the [carrier bound](CARRIERS.md),
+[local expansion](LOCAL.md) and [excision estimate](EXCISION.md).
+
 ## Statement
 
 **[Proved, conditional criterion]** Consider a one-dimensional

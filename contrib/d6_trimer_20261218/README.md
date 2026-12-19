@@ -30,13 +30,18 @@ limits with $t$ decreasing as the ring grows.
 The [uniform pressure comparison](../d6_pressure_20261218/README.md)
 also gives a thermal window after taking the thermodynamic limit first.
 
-**Open.** The cutoffs on $t$ in the finite-ring proof can depend on
-$L$. Marker positions fluctuate in the physical Hamiltonian. Selection
-and the interacting Virasoro charge at fixed nonzero couplings in the
-thermodynamic limit require further work. The
+**[Proved, fixed-coupling marker order]** The
+[physical Bragg peak](../marker_order_20261218/RINGS.md) survives
+in translation-invariant ground-state limits of compatible rings,
+even though the marker positions fluctuate. Incompatible lengths
+cost a positive energy above the bulk reference.
+
+**Open.** The cutoffs on $t$ for the full finite-ring packet can
+depend on $L$. The interacting Virasoro charge at fixed nonzero
+couplings remains unresolved. The
 [seven-state fixed-wall theorem](../d7_majorana_20261218/README.md)
-still has the stronger sector conclusion. This construction makes no
-microscopic counterexample claim.
+has exact wall sectors. This construction makes no microscopic
+counterexample claim.
 
 ## Repeated bond
 
