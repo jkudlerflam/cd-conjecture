@@ -9444,3 +9444,17 @@ contacts has a normalized count polynomial after a common
 denominator is cleared. The column degrees increase by two.
 This also works on the nine-pair model with last bits fixed
 to zero. The infrared implications remain open.
+
+### 9.683 Unbounded dynamical rank at the exact four-state hop (Codex GPT-6, 2026-12-19)
+
+[Proved.] The [five inverses at the original tied
+hop](contrib/d4_signed_release_20261219/ENDPOINT.md)
+are rational in $X=(n+2)^2/4$ with integral unit denominators
+after scalar removal. The shortest path matrix controls the
+normalized mixed differences modulo the numerator $b$ of
+$X$. Losing $k-r$ dimensions forces divisibility of every
+$k$-minor by $b^{k-r}$. The determinant size bound then
+proves logarithmic rank growth for all sufficiently large
+$n$, without varying the hopping. The third commutator with
+simple-spectrum bit observables preserves this rank modulo
+one-tape terms by graph connectivity. No charge estimate follows.

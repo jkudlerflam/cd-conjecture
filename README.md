@@ -120,8 +120,9 @@ examples through charge six](contrib/d4_crossings_20261219/README.md).
 A separate [two-species selector](contrib/d4_long_marker_20261219/FINITE.md)
 has physical period $N+6$ at fixed couplings for every
 $N\ge1$. With a [signed release](contrib/d4_signed_release_20261219/PASSAGE.md),
-the first data splitting couples neighbouring tapes through a
-diagonal term on $2N-2$ bits at every $N\ge3$. Its charge is open.
+the first data splitting gives [quantum communication](contrib/d4_signed_release_20261219/QUANTUM.md)
+between tapes for every $N\ge3$. Its [interaction rank](contrib/d4_signed_release_20261219/ENDPOINT.md)
+grows without bound even with nine reversible pairs. Its charge is open.
 
 **Five physical states** now give a [nearest-neighbour
 construction](contrib/d5_recorded_20261219/README.md) with

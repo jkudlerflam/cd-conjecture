@@ -170,3 +170,6 @@ is conserved. In either case commutators spread across a marker.
 The [interaction rank](RANK.md) is at least $k$ for
 $n\ge4k+7$ and generic ordinary hop near the tied value.
 The proof counts shortest walks between two contacts.
+At the [exact tied hop](ENDPOINT.md) both the interaction
+and a third nested commutator have rank at least of order
+$\log n$ for every sufficiently large length.

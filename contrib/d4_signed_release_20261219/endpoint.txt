@@ -1,0 +1,17 @@
+4 bits, exact tied rank at least 1
+5 bits, exact tied rank at least 2
+6 bits, exact tied rank at least 1
+7 bits, exact tied rank at least 1
+8 bits, exact tied rank at least 5
+9 bits, exact tied rank at least 4
+10 bits, exact tied rank at least 1
+11 bits, exact tied rank at least 5
+12 bits, exact tied rank at least 6
+13 bits, exact tied rank at least 6
+14 bits, exact tied rank at least 1
+15 bits, exact tied rank at least 7
+16 bits, exact tied rank at least 1
+17 bits, exact tied rank at least 8
+18 bits, exact tied rank at least 6
+19 bits, exact tied rank at least 6
+20 bits, exact tied rank at least 5

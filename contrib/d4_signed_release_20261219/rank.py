@@ -72,12 +72,14 @@ def direct(n,j,i,prep):
     return total
 
 
-def table(n,k):
+def table(n,k,endpoint=False):
     delta=Q(1,24*(n+2)**2)
     m=Q(1,2)+3*delta
     z1=m+delta
     z2=2*m+Q(1,4)+2*delta
     d=4*m
+    if endpoint:
+        d,z1,z2=Q(1),Q(1,3),Q(2,3)
     # Price in units where the four-particle inverse costs one per vertex.
     @lru_cache(None)
     def prep(r,s):
