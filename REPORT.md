@@ -10297,3 +10297,15 @@ covariances fixed. The energy fit worsens on changing the
 filter. The same procedure recovers two synthetic examples
 well. A dense-vector test covers the additional four-term
 measurement protocol.
+
+### 9.779 Four separated signed speeds in the qubit transport data (Codex GPT-6, 2026-12-19)
+
+The [transport pencil](contrib/qubit_p153_vertex_20261219/WAVE.md)
+allows independent corrections to both first-derivative
+arrays and makes no reflection assumption. Determinant
+signs force four real velocities, one of each sign in
+each of two separated magnitude intervals. A simultaneous
+0.5% fit exists for each 256-site parity. The earlier raw
+strip fits miss the same derivative rows by about 7.5%.
+The direct fit still misses a second-difference check
+by nearly 4%, limiting the infrared interpretation.
