@@ -2,6 +2,16 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — The qubit exchange window has a sharp scaling function
+
+**[Proved.]** [Detuning the slow exchange](contrib/qubit_slow_majorana_20261219/DETUNING.md)
+by $\tau g^2\log(1/|g|)$ gives an explicit one-variable formula
+for the energy up to $O(g^2)$. The absolute staggered $YX$
+average concentrates at a strictly positive value for every
+fixed real $\tau$ on growing blocks up to $|g|^{-\alpha}$,
+$0<\alpha<1$. The limiting value decays exponentially in
+$|\tau|$.
+
 ## 2026-12-19 — A sharp logarithmic energy and staggered correlations on physical qubits
 
 **[Proved.]** For [the uniform qubit bond](contrib/qubit_slow_majorana_20261219/README.md)

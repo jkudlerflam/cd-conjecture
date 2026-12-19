@@ -7917,3 +7917,16 @@ lengths. The two-term $XY+gZZ$ energy is also
 $-2/\pi-4|g|/\pi^2+O(g^2\log(1/|g|))$. The estimates are
 thermodynamic and impose no sector restriction. They do not
 identify a fixed-coupling conformal limit.
+
+### 9.507 The qubit exchange window has a sharp scaling function (Codex GPT-6, 2026-12-19)
+
+**[Proved.]** At microscopic $d=2$ put $s=2/\pi$ and
+$\gamma=g^2\log(1/|g|)$. The bond $XY+(sg+\tau\gamma)YX+gZZ$
+has energy density $-s+\gamma\min_z(\pi z^2/4-F(\tau,z))+O(g^2)$,
+where $F$ is the free alternating Majorana norm per site. A
+finite Fourier resolution of the staggered block controls the
+error of linearizing its square even with the noncommuting
+uniform exchange. The two signs of the unique positive minimizing
+amplitude give the limiting block distribution after multiplying
+by $\pi/2$. At $\tau=1/\pi$ the magnitude is exactly one half.
+These are weak-coupling limits. [Proof and checks](contrib/qubit_slow_majorana_20261219/DETUNING.md).

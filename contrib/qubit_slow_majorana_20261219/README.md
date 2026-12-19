@@ -182,3 +182,8 @@ smaller coupling. Their difference divided by $\log 2$
 approaches $1/\pi$. [Output](square.txt). The proof
 uses the uniform estimates, independently of this
 finite check.
+
+[Detuning the exchange](DETUNING.md) gives the energy and
+concentration of the staggered block average for the whole
+window $h=\tau p^2\log(1/p)$ at fixed $\tau$. Its limiting
+absolute value stays positive at every finite detuning.
