@@ -7878,3 +7878,14 @@ entries cost $O(t^2)$ in addition to a fraction of those payments.
 This yields fixed-hopping order, positive incompatible-size costs
 and exponential momentum pairing with multiplicities. The result
 does not require a gap for the encoded qubits.
+
+### 9.504 Uniform fifth-order comparison for mobile qutrit walls (Codex GPT-6, 2026-12-19)
+
+**[Proved.]** For the [moving qutrit model](contrib/d3_flat_wall_20261219/LOCAL.md),
+interior solves between two unchanged boundary walls implement
+Schur rotations locally at each order through five. A symmetric
+product formula keeps the coefficients translation invariant.
+The wall-position sign removes odd orders in the selected
+space. The unrestricted lower bound retains the cut spin
+Hamiltonian in units $t^4/1600$, a positive cost per uncovered
+site and a volume-uniform remainder $O(t^6 L)$.

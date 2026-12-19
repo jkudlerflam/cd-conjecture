@@ -258,3 +258,7 @@ and [certified residuals](validated.txt).
 
 The [fixed-hopping result](ORDER.md) proves physical wall
 order and exponential momentum copies for (11).
+
+A [local fifth-order rotation](LOCAL.md) supplies an
+extensive $O(t^6L)$ error for comparison to this spin
+chain across the full Hilbert space.

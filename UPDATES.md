@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Uniform fifth-order comparison for mobile qutrit walls
+
+**[Proved.]** A [local rotation on the period-five chain](contrib/d3_flat_wall_20261219/LOCAL.md)
+compares the whole spectrum from below and the perfect-cell
+compression from both sides to the fourth-order spin Hamiltonian.
+The error is $O(t^6 L)$ with a positive price per uncovered site.
+An alternating phase of W eliminates the fifth coefficient.
+
 ## 2026-12-19 — Qutrit wall order survives fixed hopping at all certified periods
 
 **[Proved.]** The [physical wall pattern](contrib/d3_flat_wall_20261219/ORDER.md)
