@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — A common pair calibration across both 256-qubit parity sectors
+
+[Numerical.] [Sharing the two span ratios](contrib/qubit_pair_vertex_20261219/SPANS.md#one-calibration-across-both-parity-sectors)
+fitted to pairs predicts 3,840 mixed-span four-point
+entries within 0.889%. With a single shared alignment
+the 1,536 neutral product tests still need a ratio
+of 1.070825.
+
 ## 2026-12-19 — Testing two qubit currents at one geometry
 
 [Proved conditional criterion, numerical pilot.]

@@ -176,3 +176,63 @@ neutral ratio from 1.115108 to 1.023748. The span
 ratios themselves change with size. This comparison
 uses two filtered finite chains and supplies no
 asymptotic rate or control of truncation error.
+
+## 256 sites, odd sector
+
+**[Numerical.]** The [odd recipe](spans_odd256.job.json)
+ran as `cd-pvspans-odd256-20261219a` (Slurm 18108295)
+on eight CPUs in 32m29s, exit 0:0. Both checkpoint
+hashes match and the span-three means and overlapping
+span-two entries agree within $4.1\,10^{-16}$ and
+$1.2\,10^{-17}$ respectively. The largest odd entry
+is below $1.13\,10^{-11}$. Use the same commands
+on [the 3,281 even moments](spans_odd256.csv) of
+this odd state. [Fit output](spans_odd256.txt) and
+[predictions](predict_odd256.txt).
+
+The joint two- and four-point correction is 0.20528%
+for all geometries and 0.13020% on placement 0000.
+Including orders one and three gives 0.27432% and
+0.22668%. The full pair-only fit
+$r_B=-0.706536,r_K=1.120890$ has maximum anchored
+four-point deviation 0.51059% to the quoted precision
+over the 1,920 held-out entries. With the aligned
+axes the mixed neutral product ratio is 1.042392
+across all placements. The two individual spans
+give 1.040413 and 1.041746.
+
+## One calibration across both parity sectors
+
+**[Numerical.]** Require common $r_B,r_K$ across
+both 256-site states, still allowing separate free
+row amplitudes for each state. The least relative
+correction is 0.302775% for the two- and four-point
+problem and 0.354655% for the entire 624-row problem
+(rounded). Calibrating each quadrature separately
+on pairs from both states gives
+$r_B=-0.7059966344,\ r_K=1.120498836$. The maximum
+anchored relative deviations on the 3,840 held-out
+four-point entries are as follows. Each prediction
+uses the observed all-span-two reference in its
+own row.
+
+| Ratios from pairs in | Even target | Odd target |
+|---|---:|---:|
+| Even | 0.60838% | 0.54655% |
+| Odd | 1.19116% | 0.51059% |
+| Both | 0.88899% | 0.40452% |
+
+With common alignment $r_B/r_K$ rounded to
+$-0.63007351$ and **one** positive $t$ shared
+across all 1,536 neutral tests, the best product
+ratio is 1.070825 within $10^{-6}$, with witness
+$t=0.7085051$. Thus the small calibration errors
+across parities coexist with a larger discrepancy
+in the neutral identities. This is a test of
+filtered moments of the saved finite states.
+The rows overlap extensively and supply no
+independent-sample errors.
+
+Run [the comparison](parities.py) here with
+`python3 parities.py` in about one second.
+[Output](parities.txt).

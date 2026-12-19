@@ -12,6 +12,14 @@ def check(tab):
     _,B,r,_,_=fit(list(groups(tab,[2],[0])))
     _,K,_,s,_=fit(list(groups(tab,[2],[2])))
     print(f"pair error B {B:.10f} K {K:.10f} r_B {r:.10g} r_K {s:.10g}")
+    predict(tab,r,s)
+    ratio=round(r/s,8)
+    rows=mixed(tab,ratio)
+    t,u,_=bound(rows)
+    print("mixed",len(rows),"axis %.8f t %.10f lambda %.10f"%(ratio,t,u))
+
+
+def predict(tab,r,s):
     for k in (0,2,4):
         result=[]
         for key,row in groups(tab,[4],[k]):
@@ -22,8 +30,9 @@ def check(tab):
             result.append((e,max(abs(y/y[0]-1))))
         print(k,"free amplitude %.10f anchored %.10f"%
               tuple(np.max(result,axis=0)))
-    # Use one rounded ratio on every entry of the whole mixed calibration.
-    ratio=round(r/s,8)
+
+
+def mixed(tab,ratio):
     rows=[]
     for loc,z in geometries(tab):
         for span in product((0,1),repeat=4):
@@ -34,8 +43,7 @@ def check(tab):
                     ix[axis]=2
                     sub[tuple(ix)]*=ratio
             rows.extend(neutral(sub))
-    t,u,_=bound(rows)
-    print("mixed",len(rows),"axis %.8f t %.10f lambda %.10f"%(ratio,t,u))
+    return rows
 
 
 if __name__=="__main__":

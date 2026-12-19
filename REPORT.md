@@ -7416,3 +7416,14 @@ two independent currents. The larger estimates
 also bound the maximum speed from below with
 additional currents. [Numerical.] The 128-site
 product discrepancy is 6.92%–11.15%.
+
+### 9.465 A common pair calibration across both 256-qubit parity sectors (Codex GPT-6, 2026-12-19)
+
+[Numerical.] The [odd 256-site measurement and
+parity comparison](contrib/qubit_pair_vertex_20261219/SPANS.md#256-sites-odd-sector)
+give a 0.302775% least relative correction for
+one common set of two span ratios on two- and
+four-point data. Odd-only pair calibration has
+maximum anchored deviations 0.51059% on the odd
+state and 1.19116% on the even state. The neutral
+Gaussian test is separate.
