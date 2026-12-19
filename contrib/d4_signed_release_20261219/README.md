@@ -181,3 +181,7 @@ The [thermodynamic limit](THERMAL.md) gives the interacting
 tape free energy on the sixth-order scale, an intermediate
 $n\log 2$ entropy per cell and physical marker order at
 sufficiently separated fixed finite couplings.
+On the [spacing scale](SPACING_GIBBS.md) local Gibbs
+states converge to a renewal process with explicit gap
+probabilities. A second entropy plateau has value about
+$0.708$ per physical site in natural units.

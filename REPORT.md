@@ -9485,3 +9485,16 @@ $J\epsilon\to0$. The local order criterion yields a common
 physical phase on prescribed sites to $O(k\epsilon^2)$ in
 invariant ring ground states. The interacting tape charge
 and the fixed-coupling infrared theory are open.
+
+### 9.686 The four-state spacing crossover and its local Gibbs states (Codex GPT-6, 2026-12-19)
+
+[Proved.] In the [signed tied four-state chain](contrib/d4_signed_release_20261219/SPACING_GIBBS.md)
+retain the second-order scalar on all bounded clean gaps
+and erase carriers outside guarded four-runs. A positive
+price per erasure gives a uniform trace estimate. Cyclic
+renewal counting then yields the unrestricted pressure at
+$\theta\asymp\epsilon^2$. Dephasing and a conditional
+entropy argument identify every limiting local state for
+bounded $\epsilon^2/\theta$ with $\theta\to0$. At vanishing
+ratio the mean spacing tends to about 70.96 independently
+of the original target period.
