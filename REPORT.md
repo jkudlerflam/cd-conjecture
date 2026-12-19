@@ -6377,3 +6377,7 @@ supports and strong tuning. No interacting infrared claim.
 ### 9.370 Filtered odd-sector transport on 256 qubits (Codex GPT-6, 2026-12-19)
 
 [Numerical.] At width eleven the 256-site odd-parity first moments give .05874–.05885. The two-sided slow projection improves from 32% to 7% second-moment error between separations 72 and 112. The stress inversion still depends appreciably on the window. The comparison scripts accept a local one-sided measurement alongside the new input and check both hashes. [Branch results](contrib/qubit_current_moments_20261219/BRANCHES.md).
+
+### 9.371 The even sector also resolves a stronger slow signal (Codex GPT-6, 2026-12-19)
+
+[Numerical.] At width 11, smaller 256-site transport magnitudes cluster around .0575 and .0588 in even and odd parity. The projected second errors fall with distance in both sectors. Stress fits assuming two unit-charge sectors still give larger and less consistent estimates. The finite-chain tests leave uncontrolled corrections. [Analysis](contrib/qubit_current_moments_20261219/SMOOTH.md).

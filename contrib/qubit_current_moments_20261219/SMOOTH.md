@@ -113,3 +113,42 @@ side in a local results directory DIR. Run
 from here. The two-sided and energy-vertex analyses also
 look beside the input for a one-sided comparison file
 when absent in the repository. The hashes must still match.
+
+## 256 sites, even parity
+
+**[Numerical.]** The [even job](four256p0s.job.json)
+`cd-current-four256p0s-20261219a` (18107326)
+completed in 1h07m59s with exit 0:0. The entropy and internal
+checks were below $2.63\,10^{-14}$. State and record hashes
+match. Mean differences are zero on the right and at most
+$2.36\,10^{-16}$ on the left. The largest forbidden entry
+is about $1.88\,10^{-12}$. Use the commands above with P0
+in place of P1. [Complete output](smooth_even.txt)
+
+| Width | Separations | Smaller magnitude | Larger magnitude | Matrix error | Scalar error |
+|---:|---:|---:|---:|---:|---:|
+| 5 | 32–112 | .00585–.07814 | .28476–.31278 | .0560–1.021 | .466–.972 |
+| 7 | 48–112 | .05693–.05775 | .29097–.30111 | .0109–.1211 | .502–.640 |
+| 11 | 72–112 | .05743–.05762 | .29105–.29453 | .0158–.0581 | .522–.576 |
+
+The wide-filter slow estimates sit about .0013 below
+the odd estimates. The faster pair sits about .0016 above
+them. The [projected test](BRANCHES.md) shows a similar
+pattern of second errors across parities. At width five
+a scalar can outperform the matrix even in aggregate.
+
+| Width and subset | $A_2$ | $A_4$ | Error $ee$ | Error $jj$ | Slow | Fast |
+|---|---:|---:|---:|---:|---:|---:|
+| 5 all | .11137 | .011506 | .0657 | .1143 | .0647 | .327 |
+| 5 far | .10451 | .009171 | .0540 | .0141 | .0958 | .309 |
+| 7 all | .10655 | .010394 | .0228 | .0601 | .0686 | .319 |
+| 7 far | .10159 | .009090 | .0092 | .0083 | .0804 | .308 |
+| 11 all | .10390 | .009619 | .0112 | .0217 | .0775 | .313 |
+| 11 far | .09973 | .009084 | .0032 | .0054 | .0673 | .309 |
+
+At width 11 the far subsets now return two positive squares
+in both sectors, with a larger speed between .307 and .309
+under the unit-charge assumption. The corresponding slow
+estimates .067 and .075 differ by much more than the transport
+estimates across the two parities. These are finite-size
+diagnostics with unknown systematic error.

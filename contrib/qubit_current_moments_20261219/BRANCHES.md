@@ -128,5 +128,28 @@ other position gives slow second errors .112 and .199
 respectively. Restricting both probes improves these to
 .0735 and .0687. The combined projected square .003257
 is close to .003463 from the first moment. At 72 the
-same test misses by 32%. The improvement at the last
-distance needs checking in even parity.
+same test misses by 32%. The even-parity test below also
+shows improvement at the last separation.
+
+## Two-sided even replication, 256 sites
+
+Here are the [same rows for even parity](smooth_even_branches.txt),
+both training groups combined at width 11.
+
+| $r$ | Slow $e_1$ | Slow $e_2$ | Both insertions slow $e_2$ | Full $e_2$ | Remove slow pair |
+|---:|---:|---:|---:|---:|---:|
+| 72 | .0042 | .655 | .357 | .0158 | .0258 |
+| 80 | .0053 | .553 | .341 | .0188 | .0273 |
+| 88 | .0074 | .456 | .306 | .0346 | .0370 |
+| 96 | .0099 | .342 | .241 | .0517 | .0516 |
+| 104 | .0109 | .245 | .158 | .0581 | .0593 |
+| 112 | .0094 | .184 | .090 | .0461 | .0527 |
+
+At the longest distance both-insertion errors on the held-out
+groups are .0927 and .0861, against .0735 and .0687 in odd
+parity. At fixed fraction $r/L=7/16$ the even-sector combined
+error falls from .560 to .090 between 128 and 256 sites with
+the two widest filters. At $r/L=11/32$ the change is .536 to
+.306. The widths and chain lengths change together. These
+results strengthen the evidence for a slow signal, with
+remaining distance and filter dependence.

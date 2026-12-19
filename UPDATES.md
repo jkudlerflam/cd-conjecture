@@ -2,6 +2,10 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — The even sector also resolves a stronger slow signal
+
+[Numerical.] The two-sided projected second-moment error at $r/L=7/16$ falls from .560 on 128 sites to .090 on 256 sites for the widest filters. The corresponding 256-site odd value is .071. [Full comparison](contrib/qubit_current_moments_20261219/BRANCHES.md).
+
 ## 2026-12-19 — Filtered odd-sector transport on 256 qubits
 
 [Numerical.] Widths seven and eleven put the smaller first-moment magnitude near .059. At the longest separation the error with both probes restricted to that branch reaches 7%, with substantially larger errors at shorter separations. [All windows and stress fits](contrib/qubit_current_moments_20261219/SMOOTH.md).
