@@ -192,3 +192,6 @@ The [thermodynamic equation of state](DENSITY.md) gives
 the density and pressure up to constants on both sides.
 At $u_c$ the critical energy cost per site is of order
 $\rho^3/\log(e/\rho)$.
+For the [microscopic nearest-neighbour chain](REDUCTION.md)
+the projection through fifth order has a uniform sixth-order
+energy-density error and retains the leading number-changing source.

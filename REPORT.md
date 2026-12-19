@@ -9329,3 +9329,14 @@ $\sqrt{z\log(1/z)}$. Below $u_c$ by $\delta$ the density at the atomic
 threshold is of order $\delta\log(1/\delta)$. The bounds hold for
 all maximizing densities. They leave the immediate onset at the
 shifted vacuum boundary open.
+
+### 9.673 A uniform projection of the microscopic symmetric qubit chain (Codex GPT-6, 2026-12-19)
+
+For the [symmetric nearest-neighbour blockade bond](contrib/qubit_cluster_20261219/REDUCTION.md)
+a local rotation grades terms by the number of adjacent occupied
+pairs. Erasing endpoints of failed bonds controls the competing
+sectors without assuming any gap inside the constrained subspace.
+The resulting scaled polynomial has vacuum entry $-2\mu-14/3$
+per site at relative order two before mixing by the alternating
+pair source. The full-spin energy-density remainder is bounded by
+$C|\epsilon|^6$ in penalty units.

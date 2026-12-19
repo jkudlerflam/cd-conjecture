@@ -1,0 +1,5 @@
+bulk coefficient 9.7021515124
+L 8 scaled fourth order 9.6830985915
+absolute errors after rescaling 0.0002251214 1.427129e-05 8.951621e-07
+L 12 scaled fourth order 9.7017760237
+absolute errors after rescaling 0.0002255375 1.429763e-05 8.968149e-07
