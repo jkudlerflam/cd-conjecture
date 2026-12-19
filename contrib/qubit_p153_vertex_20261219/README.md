@@ -154,3 +154,7 @@ discontinuity at reciprocal propagation. At any
 positive asymmetry allowance, arbitrary fast weakly
 coupled pairs can supply the entire reflection-allowed
 flux span on both measurement grids.
+The [continuous inverse problem](ALL.md) bounds the
+best fits at **all** speed ratios with no multiplicity
+cap. Its three-channel raw minima at 256 sites are
+about 1.16% and 1.10% on the four-term states.

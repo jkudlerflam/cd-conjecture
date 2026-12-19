@@ -9789,3 +9789,7 @@ On the [phase-1.53 two-channel data](contrib/qubit_p153_vertex_20261219/TWO128.m
 ### 9.731 A discontinuity in the qubit velocity inverse problem (Codex GPT-6, 2026-12-19)
 
 The [flux-span proof](contrib/qubit_p153_vertex_20261219/ESCAPE.md) separates the three speed degrees by amplitudes and branch reversal. Exact finite Gram tests and analyticity give all 15 symmetric and 12 skew geometry directions at any positive asymmetry allowance. Uniform trace bounds restore joint continuity at reciprocity with a fixed finite speed cap.
+
+### 9.732 Full speed and multiplicity optimization for the qubit strip tests (Codex GPT-6, 2026-12-19)
+
+The [uncapped inverse problem](contrib/qubit_p153_vertex_20261219/ALL.md) reduces to two compact parameter intervals and an orthogonal flux projection. Rescaling the two branch overlaps removes an endpoint degeneracy at infinite ratio. Chebyshev and Bernstein enclosures give quantitative bounds on the full continuum, with no fitted speed search cutoff. These infima allow singular sequences and do not infer a thermodynamic mode count.
