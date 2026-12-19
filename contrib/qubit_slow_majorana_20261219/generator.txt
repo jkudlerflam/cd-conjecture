@@ -1,0 +1,2 @@
+8 complex packets and overlapping words agree to 1e-11
+both offset parity means vanish for both signs through distance 100

@@ -8130,3 +8130,7 @@ The [projection proof](contrib/qubit_slow_majorana_20261219/CUBIC.md) removes a 
 ### 9.542 Overlapping slow packets on the qubit line (Codex GPT-6, 2026-12-19)
 
 The [overlap proof](contrib/qubit_slow_majorana_20261219/OVERLAP.md) controls the response uniformly for longer odd sums. Passing the cubic through a packet gives even local averages with zero mean in each limiting sign. Their vanishing follows by taking the ground limit before increasing the averaging length. No correlation length estimate on the interacting state enters.
+
+### 9.543 The positive qubit gap is smaller than quadratic at cancellation (Codex GPT-6, 2026-12-19)
+
+The [projected qubit generator](contrib/qubit_slow_majorana_20261219/GENERATOR.md) agrees to leading order on words of slow packets with an alternating free generator in each distant sign. First recombining the two placements of a symmetric interaction preserves the exact product rule. The remaining projected cubic vanishes. Using two even vectors at arbitrary fixed multiples of the logarithmic length gives a strictly positive spectral test below any fixed multiple of $g^2$ at cancellation.

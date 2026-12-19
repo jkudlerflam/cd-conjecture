@@ -2,6 +2,10 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — The positive qubit gap is smaller than quadratic at cancellation
+
+[Proved.] In invariant thermodynamic ground representations of $XY+((2/\pi)g+h)YX+gZZ$, the [positive spin gap](contrib/qubit_slow_majorana_20261219/GENERATOR.md) is $o(g^2)$ for $h=o(g^2)$. The witnesses are even spin vectors. This does not determine the gap at any fixed $g$.
+
 ## 2026-12-19 — Overlapping slow packets on the qubit line
 
 [Proved.] The [low-energy cubic cancellation](contrib/qubit_slow_majorana_20261219/OVERLAP.md) persists inside products of overlapping slow packets on samples up to $\log^5(1/|g|)$ sites for $h=o(g^2\log(1/|g|))$.

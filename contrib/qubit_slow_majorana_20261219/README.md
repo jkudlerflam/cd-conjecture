@@ -249,7 +249,11 @@ physical $YX$ bond witnesses arbitrarily low
 positive scaled energies there. The [packet estimate](PACKETS.md)
 and a [two-vector spectral test](GAP.md) sharpen this to
 $O(g^2+|h|)$ for the physical positive gap, in particular
-$O(g^2)$ at cancellation.
+$O(g^2)$ at cancellation. The [two-bond response](GRADIENT.md),
+[cubic cancellation](CUBIC.md) and [overlap estimate](OVERLAP.md)
+give a [projected generator](GENERATOR.md) on the quadratic
+scale. In particular the positive spin gap is $o(g^2)$
+whenever $h=o(g^2)$.
 
 On the [thermal scale](GIBBS.md) the fixed
 physical marginal converges to the active vacuum

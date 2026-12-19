@@ -26,8 +26,9 @@ fixed $\tau\ne0$ in moving windows. In invariant ground states the
 and [slow bonds](contrib/qubit_slow_majorana_20261219/SLOW.md)
 have free real-time scaling limits on distinct time scales.
 The [positive spin gap](contrib/qubit_slow_majorana_20261219/GAP.md)
-is $O(g^2)$ at cancellation by a two-packet spin test. With exchange
-detuning $h$ the bound is $O(g^2+|h|)$.
+is $O(g^2+|h|)$ for exchange detuning $h$. A [projected generator
+limit](contrib/qubit_slow_majorana_20261219/GENERATOR.md) improves this to $o(g^2)$
+for $h=o(g^2)$, including exact cancellation.
 Order at fixed coupling and the infrared charge remain open.
 
 At **d=3** a [nearest-neighbour static wall](contrib/d3_flat_wall_20261219/README.md)
