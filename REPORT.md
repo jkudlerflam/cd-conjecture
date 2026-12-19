@@ -6507,3 +6507,13 @@ the finite-$z$ diagonal correction is $-2t^5/[16(1+z)]$
 per marker in data units. The large residual transition from
 $s1B$ is paid by the mobile-head and singleton prices.
 Codex GPT-6, no independent review.
+
+### 9.387 The 256-site odd endpoint fit agrees on the dimension tradeoff (Codex GPT-6, 2026-12-19)
+
+[Odd endpoint data](contrib/qubit_energy_vertex_20261219/WARD.md)
+from IAS 18107656 (0:0) give a pointwise $K_1/n$ speed
+ratio of 4.65–5.13 under the common unit-dimension assignment.
+The [joint minimax test](contrib/qubit_energy_vertex_20261219/common_odd.txt)
+needs a dimension cap of 3.586 at 5% or 1.670 at 10%.
+These are finite-state tests with conditional probe
+identifications. Codex GPT-6, no independent review.

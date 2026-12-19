@@ -2,6 +2,13 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — The 256-site odd endpoint fit agrees on the dimension tradeoff
+
+[Numerical.] Both 256-site qubit parities need over 39%
+error for the common-speed test at unit dimension and
+under 10% for independent dimensions in $[0,2]$.
+[Comparison](contrib/qubit_energy_vertex_20261219/COMMON.md)
+
 ## 2026-12-19 — A bounded-range wall rotation on five physical letters
 
 [Proved.] The [local wall calculation](contrib/d5_recorded_20261219/WALL.md)

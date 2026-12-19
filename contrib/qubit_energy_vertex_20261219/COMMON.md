@@ -91,3 +91,24 @@ and at 10% from 2.35 to 1.849. Thus the unit-dimension
 obstruction grows on this grid while a fit with freely
 chosen dimensions below two now works at 10% on the even
 state. Neither comparison extrapolates to infinite length.
+
+## 256 sites, odd parity
+
+At radius three the [odd-parity run](common_odd.txt)
+gives the same ordering as the even state.
+
+| Dimensions allowed | Pair | All four |
+|---|---:|---:|
+| 1 | .39501 | .39501 |
+| .8–1.2 | .33609 | .33609 |
+| .5–1.5 | .23055 | .23055 |
+| 0–2 | .08801 | .08801 |
+| Nonnegative | .03157 | .04042 |
+
+At 5% the minimum cap is 3.586, at 10% it is 1.670.
+Both 256-site parities thus require more than 39% under
+unit dimensions and less than 10% if allowed to choose
+dimensions independently within $[0,2]$. This compares
+two states at one size, with separate fits. It does not
+bound the effect of operator mixtures or confine infrared
+dimensions.

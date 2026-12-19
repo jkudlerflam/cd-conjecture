@@ -216,3 +216,18 @@ Thus the separation depends on the operator assumption.
 Use the same two scripts as for 128 with the file pattern
 `DIR/*256_P0*vertex.npz`. [Stencil results](ward_even.txt)
 and [joint fit](COMMON.md).
+
+## 256 sites, odd parity
+
+**[Numerical.]** The 36 GB retry 18107656 completed in 18m34s
+(0:0). The Schmidt, internal and matching errors were
+$2.69\,10^{-14},8.69\,10^{-16},2.44\,10^{-16}$.
+The four radius-three unit-dimension speeds are
+$.06201,.11493,.29966,.23534$ with relative residuals
+$1.43,.98,2.00,3.16$ percent. Pointwise $K_1/n$ spans
+4.6493–5.1308. The unrestricted $K_1$ fit gives speed
+.42594 and dimension .38961 with condition number 47.
+As in the even state, good fits of one probe alone have
+substantial dimension dependence. Use
+`DIR/*256_P1*vertex.npz` in the same commands.
+[Results](ward_odd.txt).
