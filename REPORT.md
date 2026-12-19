@@ -9558,3 +9558,15 @@ negative-hop gauge. Counting nearby walls and telescoping
 isolated shifts bounds the difference of the full form from
 this coefficient times the hole count. This does not yet
 include second order in the alternating pair source.
+
+### 9.692 A certified five-hole response and its sign change (Codex GPT-6, 2026-12-19)
+
+[Proved.] For the [five-hole relative
+operator](contrib/qubit_cluster_20261219/FIVE_HOLES.md)
+use the nearest gradient of the first hole to bound the
+dual norm of a finite inverse residual. A 10,000-entry
+trial and an exact integer evaluation including its
+exterior give $0.2158161488<g_5(1)<0.2158161489$.
+The combined coefficient $\alpha$ is strictly increasing
+and has a certified sign change. Transferring this
+calculation to the many-body pressure is separate.

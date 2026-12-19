@@ -227,3 +227,7 @@ $O(\epsilon^6)$.
 The [one-hole fourth-order row](HOLE_ROW.md) at
 the edge is $u^2/2+2u/3-2/3$ in scaled units. A
 separate five-hole correction must be included.
+The [five-hole response](FIVE_HOLES.md) is finite at zero
+energy. Subtracting it with squared amplitude $16/9$ gives
+a combined coefficient between $0.1163268464$ and
+$0.1163268465$ at $u=1$.
