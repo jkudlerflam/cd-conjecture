@@ -5632,3 +5632,13 @@ intercept, controlling shorter vacuum intervals too. The
 alternative five-term selector trades the constant ratio for
 polynomial tolerances. Tests by integer recurrences extend to
 $m=1024$. [Details](contrib/d4_boundary_20261219/POLYNOMIAL.md).
+
+### 9.300 A full qubit pair-matrix measurement on saved IAS states (Codex GPT-6, 2026-12-19)
+
+**[Numerical protocol]** A read-only inventory found completed
+independent MPS checkpoints for the four-term and phase-1.53
+qubit chains. A shared right contraction recovers the full
+connected pair, density and chirality matrices. Dense twelve-site
+tests give errors below $9\,10^{-16}$. The analysis compares
+physical $\pi$ with fitted momenta and keeps the models separate.
+[Protocol](contrib/qubit_pair_matrix_20261219/README.md).

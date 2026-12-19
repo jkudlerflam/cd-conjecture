@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — A full qubit pair-matrix measurement on saved IAS states
+
+**[Numerical protocol]** The completed 128- and 256-site
+checkpoints allow normal, anomalous and cross-separation pair
+rows, chirality and one-body correlations in the physical axes.
+The new contractions pass dense tests in both parities.
+[Plan and code](contrib/qubit_pair_matrix_20261219/README.md).
+
 ## 2026-12-19 — Polynomial spacing tolerances for the four-state chain
 
 **[Proved]** For target gap $m$ a contact of strength

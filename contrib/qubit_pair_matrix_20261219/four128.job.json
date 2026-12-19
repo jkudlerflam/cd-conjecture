@@ -1,0 +1,19 @@
+{
+  "files": [
+    "contrib/qubit_pair_matrix_20261219/measure.py",
+    "contrib/typhon_d2_c2_reproduction_20261211/z2mps.py",
+    "contrib/typhon_d2_c2_reproduction_20261211/plans/four_L128.json"
+  ],
+  "command": [
+    "python",
+    "contrib/qubit_pair_matrix_20261219/measure.py",
+    "contrib/typhon_d2_c2_reproduction_20261211/plans/four_L128.json",
+    "four_L128_P0_rand7000"
+  ],
+  "seed": null,
+  "resources": {
+    "cpus-per-task": 4,
+    "mem": "8G",
+    "time": "03:00:00"
+  }
+}
