@@ -157,3 +157,6 @@ review.
 
 A [joint high-block estimate](POWERS.md) reduces the
 largest exponent from 92 to 10 for the same bond.
+For finite couplings chosen independently of ring length see
+[the uniform high rotation](ALTERNATING_LOCAL.md). The long
+blocks use local cancellation between adjacent emissions.

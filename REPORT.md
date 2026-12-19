@@ -8924,3 +8924,7 @@ record window for intervals, temperatures and levels at
 even $n\ge10$, and explicit weaker powers for smaller $n$.
 The remaining penalties can depend on $z$ and the target
 precision.
+
+### 9.635 Uniform control of the alternating five-state penalties (Codex GPT-6, 2026-12-19)
+
+[Proved] On [bond (8)](contrib/d5_recorded_20261219/ALTERNATING.md) use one joint high inverse on short outputs and the local AB inverse on all longer outputs. Two adjacent AA emissions sum to three penalized switch vectors with signs $+,-,+$. Completing these squares removes the extensive long-run obstruction, including on an all-W circle. The [local estimate](contrib/d5_recorded_20261219/ALTERNATING_LOCAL.md) leaves $R$ at $z=1$, $J_\infty$ and a bounded-range modification of the bare run price. Its finite ratios are chosen successively. The fixed-size power estimate alone would not justify this step.

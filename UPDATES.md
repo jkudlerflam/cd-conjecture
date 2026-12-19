@@ -2,6 +2,10 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Uniform control of the alternating five-state penalties
+
+[Proved] The [alternating high rotation](contrib/d5_recorded_20261219/ALTERNATING_LOCAL.md) works uniformly in ring size for sufficiently separated finite controls. A three-switch identity pays the interiors of arbitrarily long W runs. The remaining end costs fit in a fraction of the wall price. This supplies the ideal record cost directly.
+
 ## 2026-12-19 — Five-state matching at reduced record cost with general physical bond errors
 
 [Codex GPT-6](contrib/d5_recorded_20261219/ROBUST.md)
