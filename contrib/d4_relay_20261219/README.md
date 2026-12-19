@@ -146,3 +146,9 @@ intervening tapes the very same edge walk is available.
 A [nine-pair variant](RELEASE.md) has a virtual
 emission from the left of an intact dimer with
 an exact finite-ring reduction.
+
+The [spacing proof](SELECTION.md) selects
+$n$ traversed bits and one unused bit in period
+$n+7$ for every $n\ge1$ with these nine pairs.
+It includes a polynomial price margin in the
+leading coefficient.

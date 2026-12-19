@@ -8034,3 +8034,7 @@ One- and two-letter excitations of W give [three positive tests](contrib/d4_rela
 ### 9.518 Four-state release with nine reversible pairs (Codex GPT-6, 2026-12-19)
 
 The [new release bond](contrib/d4_relay_20261219/RELEASE.md) admits $C0C$ as a high intermediate after two reductions. It retains the $10CC$ to $C0CC$ transition and a separate contact through $CCC$ with the exact erasure multiplicity. The wall remains intact under the ordinary walk. This is a different gate from the recorded reader.
+
+### 9.519 Nine-pair four-state bond selects every tape length (Codex GPT-6, 2026-12-19)
+
+On the [nine-pair bond](contrib/d4_relay_20261219/SELECTION.md) the first return selects a one-sided trigger. A further reduction emits one head into each eligible gap with the dimer intact. The two-spin inverse gates turn the read into a Clifford list with scalar endpoint compression. Its positive trace increments strictly decrease, allowing arbitrary length selection and an explicit polynomial margin. Intercell transfer remains open.
