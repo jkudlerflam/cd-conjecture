@@ -2,6 +2,15 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Fixed-coupling period N+6 on four states with both reads active
+
+[Proved.] The [one-sided two-species selector](contrib/d4_long_marker_20261219/FINITE.md)
+has physical marker order on sufficiently long compatible
+rings for each $N$. At fixed finite scales the period is
+$N+6$, incompatible rings pay a positive price, and low
+levels have exponentially close momentum copies. The
+data's infrared theory remains open.
+
 ## 2026-12-19 — Uniform local control of the four-state guard penalties
 
 [Proved.] A [bounded-depth change of basis](contrib/d4_long_marker_20261219/LOCAL_ROWS.md)

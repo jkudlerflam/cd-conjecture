@@ -1,0 +1,6 @@
+11 2 4 bounded and far releases with all returned entries
+12 5 20 bounded and far releases with all returned entries
+13 12 72 bounded and far releases with all returned entries
+14 28 224 bounded and far releases with all returned entries
+15 64 640 bounded and far releases with all returned entries
+both endpoints of all 32 price budgets checked

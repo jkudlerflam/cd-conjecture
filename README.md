@@ -107,6 +107,12 @@ Any family realized at $d_0$ extends to every integer $d>d_0$ by giving the
 added on-site states a finite energy cost. The extension preserves the entire
 low-energy spectrum and inherits the original infrared hypotheses. [Dimension monotonicity proof](contrib/dimension_monotonicity_20261204/README.md)
 
+**Four physical states** give [finite leading free
+examples through charge six](contrib/d4_crossings_20261219/README.md).
+A separate [two-species selector](contrib/d4_long_marker_20261219/FINITE.md)
+has physical period $N+6$ at fixed couplings for every
+$N\ge1$. Its intercell dynamics remain open.
+
 **Five physical states** now give a [nearest-neighbour
 construction](contrib/d5_recorded_20261219/README.md) with
 leading free $c_L=c_R=n/2$ at every even $n$. Two guard letters

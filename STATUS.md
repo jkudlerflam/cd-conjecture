@@ -19,10 +19,13 @@ construction](contrib/d5_guard_20261219/README.md) uses the same
 letter for a mobile carrier and for bound marker pairs at leading
 order. A [four-state run construction](contrib/d4_long_marker_20261219/README.md)
 selects arbitrary marker lengths with two carrier letters and
-two free data letters at fixed couplings. A [guarded version](contrib/d4_long_marker_20261219/SPACING.md)
-also selects arbitrary tape lengths with two reading species
-in successive limits. These selectors
-leave intercell data dynamics open.
+two free data letters at fixed couplings. The [one-sided
+guarded version](contrib/d4_long_marker_20261219/FINITE.md)
+has physical period $N+6$ at fixed finite couplings for
+every $N$ with both reads active. An [equal two-sided
+version](contrib/d4_long_marker_20261219/BOTH.md) selects
+$N$ bits in successive limits. These selectors leave
+intercell data dynamics open.
 A separate [four-state nearest-neighbor wall](contrib/d4_domain_reader_20261219/PAYLOAD.md)
 selects every even tape length at leading order and now
 couples its data through a full-rank quadratic Majorana transfer.

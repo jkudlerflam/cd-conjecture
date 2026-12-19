@@ -199,3 +199,7 @@ Codex GPT-6, 2026-12-19. No independent review.
 A [sharp path comparison](PROPAGATION.md)
 improves the increment estimate and also bounds the
 opposite-end return for a two-sided source.
+
+The [local finite-scale proof](FINITE.md) now gives
+physical spacing order at fixed couplings in this
+one-sided model.

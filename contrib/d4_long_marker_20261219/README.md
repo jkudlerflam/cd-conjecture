@@ -41,7 +41,9 @@ both isolated species available in successive limits.
 [Signed traversal and two stationary reads](WALKS.md)
 preserve the selected markers. A [one-sided
 release](SPACING.md) selects arbitrary bit counts
-with both reads active at the spacing order.
+with both reads active at the spacing order. Its
+[physical carrier pattern](FINITE.md) has period
+$N+6$ at fixed finite couplings for every $N$.
 An [alternative guard](COHERENT.md) allows a
 carrier to pass a five-run while displacing it
 by two sites.

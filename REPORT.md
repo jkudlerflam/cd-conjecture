@@ -7761,3 +7761,16 @@ local rotations and the charged-edge witnesses give
 a volume-uniform local lower and absolute matrix bound.
 The estimates concern the original one-sided rule,
 before resolving the smaller release energy.
+
+### 9.495 Fixed-coupling period N+6 on four states with both reads active (Codex GPT-6, 2026-12-19)
+
+[Proved.] For the one-sided four-state chain set
+$\xi=\epsilon+(1/b+b/a+a^2/\sqrt U)/\epsilon^2$.
+At sufficiently small $\xi$ [the physical order proof](contrib/d4_long_marker_20261219/FINITE.md)
+bounds the common-phase error on $k$ arbitrary sites by
+$C k\xi$ and gives a positive incompatible-length cost
+of order $\epsilon^2$. Bounded gap rotations use the
+exact endpoint inverse. Long releases are paid by local
+bulk shares independently of size. The result uses a
+strong hierarchy and does not transfer to the two-sided
+bond without a separate reduction.
