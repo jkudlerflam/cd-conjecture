@@ -6982,3 +6982,13 @@ it leaves a rank-four exchange square for identity
 insertion. At five it leaves $2/11$ times the bit norm
 squared. All shifted erasures are included. This is a
 constraint layer at physical dimension four.
+
+### 9.428 Stationary four-state dimers lose bulk read directions at equal hops (Codex GPT-6, 2026-12-19)
+
+[Proved.] With equal ordinary and bit-changing hops the
+[spin-dimer guards](contrib/d4_spin_dimer_20261219/GUARD.md)
+kill both releases exactly, and the contact rotates the
+free carrier about X and Y at opposite ends. But the next
+Schur sandwich kills every old edge direction even with
+both turns. This excludes the full-rank same-end readout
+on these invariant tapes.

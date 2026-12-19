@@ -158,3 +158,7 @@ a second. The [matrix check](local.py) compares (4)
 with the entire proposed operator on all preimages
 for $F$ identity, a rank-one projector and a complex
 matrix. [Output](local.txt).
+
+The [guarded equal-hop example](GUARD.md) has stationary
+tiles and both endpoint turns. A terminal-algebra calculation
+shows why that choice loses the interior read directions.

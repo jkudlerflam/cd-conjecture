@@ -1,0 +1,6 @@
+hop rank 2, dimer releases zero, both guarded turns correct
+n 1 both terminal inverses in six-dimensional spans
+n 2 both terminal inverses in six-dimensional spans
+n 3 both terminal inverses in six-dimensional spans
+n 4 both terminal inverses in six-dimensional spans
+n 5 both terminal inverses in six-dimensional spans
