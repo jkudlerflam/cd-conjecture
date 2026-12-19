@@ -7,9 +7,9 @@ D = "01"
 C = "BA"
 
 
-def tables(r, a=1/8, b_right=1/8, x=2, bb=None, aa=None):
-    dl = {"0": 1/r, "1": r, "A": 1/2, "B": a}
-    dr = {"0": 1/r, "1": r, "B": 1/2, "A": b_right}
+def tables(r, a=1/8, b_right=1/8, x=2, bb=None, aa=None, e=1/2, f=1/2):
+    dl = {"0": 1/r, "1": r, "A": e, "B": a}
+    dr = {"0": 1/r, "1": r, "B": f, "A": b_right}
     sigma = r + 1/r
     delta = r - 1/r
     H = .5

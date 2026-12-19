@@ -8530,3 +8530,14 @@ can give independent endpoint costs at both records. An exact
 one-head test includes all 3,072 columns through six data
 bits. Readout turns, emission and spacing remain separate
 tasks.
+
+### 9.604 Turning at a matched dimer with five physical letters (Codex GPT-6, 2026-12-19)
+
+**[Proved.]** At physical $d=5$ with nearest neighbors,
+a [conditional trimer amplitude](contrib/d5_matching_20261219/TURNS.md)
+admits BAAA and BBBA without dimer motion. These returns give
+the $X$ and $Y$ far turns at record 0. At record 1 both
+turns vanish. Both legs have endpoint energies $1,1/2$
+in spatial order. This works in invariant sectors after
+fixed-ring limits. A source and unrestricted selection
+remain open for this bond.
