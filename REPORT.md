@@ -10556,3 +10556,15 @@ data dependence reconstructs a site map, making
 the whole Schur correction a direct bond. This
 excludes an independent endpoint control by these
 moves even with general bounded bond counterterms.
+
+### 9.800 One-site interference at four high costs (Codex GPT-6, 2026-12-19)
+
+**[Computer-assisted proof.]** Assuming zero first-order
+compression on long rings and no fixed-group data
+action with both boundary labels retained, the
+[interfering one-site changes](contrib/d4_crossings_20261219/CANCEL.md)
+reduce to a sixteen-complex-variable problem.
+Four interval-verified positive quartic forms
+exclude nonzero residuals. The cases include
+the signed and quarter walls. This is a fixed-ring
+high-limit result for the specified costs.

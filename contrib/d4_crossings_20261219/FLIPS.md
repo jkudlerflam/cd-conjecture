@@ -193,7 +193,9 @@ linear group and boundary counts.
 The source class is specified bond by bond. A more
 general perturbation could have amplitudes in allowed
 pairs that cancel only after summing over bonds.
-The proof makes no assertion about that case.
+For four specific high costs a separate
+[quartic certificate](CANCEL.md) covers those
+interfering moves as well.
 
 ## Checks
 

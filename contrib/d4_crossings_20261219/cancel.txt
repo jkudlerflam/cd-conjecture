@@ -1,0 +1,12 @@
+plain
+constraint rank estimate 76 iterations 50
+positive 136 by 136 Hermitian form, row sum error < 1e-6
+1
+constraint rank estimate 110 iterations 28
+positive 136 by 136 Hermitian form, row sum error < 1e-6
+0.5
+constraint rank estimate 110 iterations 42
+positive 136 by 136 Hermitian form, row sum error < 1e-6
+0.2
+constraint rank estimate 110 iterations 118
+positive 136 by 136 Hermitian form, row sum error < 1e-6

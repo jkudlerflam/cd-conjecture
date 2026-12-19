@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — One-site interference at four high costs
+
+**[Computer-assisted proof.]** The [four-state obstruction](contrib/d4_crossings_20261219/CANCEL.md)
+survives arbitrary interference between adjacent
+bonds changing one group at four specified high
+costs. Keeping all free bits untouched still reduces
+the high correction to a direct bond.
+
 ## 2026-12-19 — A rank obstruction for virtual one-site group changes
 
 **[Proved.]** In the four-state reader,
