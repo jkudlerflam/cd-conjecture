@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Sharp error for a direct four-state read with a neutral label
+
+[Proved.] The [minimum Frobenius error](contrib/d4_neutral_transport_20261219/ERROR.md)
+in the direct three-label shift is at least $\sqrt{w^2+g^2}$,
+even with arbitrary neutral motion. A maximally entangled
+neutral label raises this by a factor $2/\sqrt3$.
+Both bounds are attained.
+
 ## 2026-12-19 — Which four-state boundaries can carry a neutral walker and two active species?
 
 [Proved.] A [direct-hop classification](contrib/d4_neutral_transport_20261219/README.md)

@@ -8612,3 +8612,17 @@ after unrestricted fixed-ring selection in the high limit.
 A stationary memory read reaches at most two slots in the
 path gauge, ruling out the relay string mechanism in this
 class. No claim of criticality.
+
+### 9.611 Sharp error for a direct four-state read with a neutral label (Codex GPT-6, 2026-12-19)
+
+[Proved.] For any target whose active read becomes a
+scaled unitary under realignment, the [direct error
+bound](contrib/d4_neutral_transport_20261219/ERROR.md) is
+$\kappa^2(1+4|\det N|^2/3)$ in squared Frobenius norm,
+where $N$ is the neutral state matrix. The projection
+residual separates into a four-dimensional unitary and
+two pairs of principal weights. The original table
+attains the sharp constants for product and maximally
+entangled neutral states. The former endpoint is a
+limit if the missing state must be entangled.
+Virtual higher-order processes are outside the test.

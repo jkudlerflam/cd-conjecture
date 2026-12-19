@@ -213,3 +213,8 @@ scalar paths for up to six data bits. It also checks the
 high constraint on both singleton orientations and the
 price margin. [Output](transport.txt).
 Codex GPT-6, 2026-12-19. No independent review.
+
+The [sharp error estimate](ERROR.md) doubles the uniform
+lower bound for the original read table, even allowing
+arbitrary neutral motion and mixing errors. A maximally
+entangled neutral label incurs an additional factor $2/\sqrt3$.

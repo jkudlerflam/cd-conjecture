@@ -1,0 +1,7 @@
+x 0.0 exact fit error^2 1.0 bound 1.0
+x 0.1 exact fit error^2 1.1291866029 bound 1.12
+x 0.25 exact fit error^2 1.2571428571 bound 1.25
+x 0.5 exact fit error^2 1.3333333333 bound 1.3333333333
+x 0.8 exact fit error^2 1.2222222222 bound 1.2133333333
+x 1.0 exact fit error^2 1.0 bound 1.0
+random complex frames and targets 1024 smallest slack 0.0991712
