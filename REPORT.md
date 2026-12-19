@@ -8367,3 +8367,13 @@ The joint limit extends to all distances $1\ll R\ll\lambda^2$,
 with entropy coefficient $1/3$ at cancellation. Nine finite
 checks reproduced their saved outputs. The analytic proof
 has no independent review.
+
+### 9.589 A moment bound for the staggered qubit peak (Codex GPT-6, 2026-12-19)
+
+**[Proved.]** In the [active positive square](contrib/qubit_slow_majorana_20261219/MOMENT.md)
+a reciprocal row normalization allows a growing cutoff. The
+compressed hopping is close in operator norm to one with
+commuting block coefficients, giving a scalar inequality
+for its commutator with the reciprocal dispersion. Equation
+(182) follows on passing back to physical bonds. Finite
+matrix checks passed on 15 scalar examples and three block sizes.

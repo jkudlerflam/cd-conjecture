@@ -1,0 +1,2 @@
+15 scalar inequalities and Hermitian-part identities through 12 Majoranas
+3 staggered block projections with the antiperiodic seam checked

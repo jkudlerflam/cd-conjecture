@@ -339,3 +339,7 @@ on a linear packet or pure cubic.
 removes the logarithmic losses in the derivative
 replacement on the incoming vector and in the
 projected cubic up to the density and sign errors.
+
+A [moment bound](MOMENT.md) resolves the width of the
+staggered peak below the active momentum scale. It uses
+a compression to commuting block observables.
