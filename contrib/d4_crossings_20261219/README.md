@@ -4,6 +4,9 @@ A [twelve-bit signed channel](TWELVE.md) reaches
 **leading free charge six** in period 16 with a group
 field. The smallest speed is about $2.62\times10^{-72}$.
 It uses [first-order spectator splitting](EARLY.md).
+A [second twelve-bit point](ONE_TWELVE.md) reaches
+the same charge without the group field, at the
+cost of a correlated axis and source change.
 
 A [ten-bit signed channel](TEN.md) gives **leading free
 charge five** in period 14, without a group field. Its

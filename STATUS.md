@@ -46,7 +46,10 @@ have wall order at sufficiently separated fixed couplings, with
 positive incompatible-ring costs and exponentially accurate
 momentum copies. Their [physical interval entropies](contrib/d4_crossings_20261219/TWO_LIMITS.md)
 have logarithmic coefficients $5/3$ and $2$ in simultaneous
-limits with the earlier spectator splitting. A growing count and the microscopic conformal
+limits with the earlier spectator splitting. A [field-free
+period-16 example](contrib/d4_crossings_20261219/ONE_TWELVE.md) also
+reaches leading free charge six with a correlated axis and source
+change. A growing count and the microscopic conformal
 limits remain open.
 
 With three-site interactions a [qutrit selector](contrib/d3_range3_20261219/ORDER.md)

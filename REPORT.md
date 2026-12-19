@@ -7500,3 +7500,16 @@ chains its sufficient joint window improves to
 $L|q|^2\to\infty$, $q\to0$. For a two-Majorana
 symbol $L|q|\to\infty$ suffices. The finite tests
 also show which low modes the cutoff can lose.
+
+### 9.473 A second four-state charge-six point removes the group field (Codex GPT-6, 2026-12-19)
+
+[Computer-assisted proof, finite member.] The
+[field-free period-16 chain](contrib/d4_crossings_20261219/ONE_TWELVE.md)
+at physical $d=4$ has leading free $c_L=c_R=6$. Two interval
+calculations agree on the signed link and both exterior vectors.
+Dropping two on-site projectors costs a correlated axis and source
+change. The slowest emergent speed is about $8.78\cdot10^{-73}$.
+The independent control count is unchanged. The physical entropy
+coefficient is two in the simultaneous window
+$1\ll\ell\ll\lambda^{-1/4}$ with $U\ge\lambda^{-5/2}$.
+Fixed-coupling conformality and a growing count at $d=4$ remain open.
