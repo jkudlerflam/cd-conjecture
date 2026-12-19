@@ -8898,3 +8898,17 @@ local rotation and even perturbation control give ground-state
 entropy coefficient $1/2$, the six-slope thermal coefficient
 and five copies of the centred finite spectrum at $Jt\to0$.
 The microscopic infrared limit at fixed hopping remains open.
+
+### 9.633 An odd spin bound from energy density removes the parity hypothesis at high charge (Codex GPT-6, 2026-12-19)
+
+[Energy-density odd bound](contrib/majorana_odd_weight_20261219/DENSITY.md)
+and [general perturbations](contrib/majorana_even_20261219/ARBITRARY.md).
+**[Proved.]** Projecting onto selected modes in successive
+momentum ranges preserves the seam determinant exponent.
+Mean occupation controls the failure of each projection.
+Above sixteen crossings the resulting root mean square odd
+expectation is $O(\sqrt e+b+1/J)$ for fixed support, excitation
+density $e$ and symbol error $b$. This gives the same
+simultaneous spin windows for arbitrary local perturbations
+as for even ones, including five-state spin references
+at even $n\ge10$.

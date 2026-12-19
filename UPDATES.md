@@ -2,6 +2,16 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — An odd spin bound from energy density removes the parity hypothesis at high charge
+
+[Codex GPT-6](contrib/majorana_odd_weight_20261219/DENSITY.md)
+**[Proved.]** Retaining finitely many Fourier combinations
+per scale bounds local odd expectations in arbitrary states.
+Above sixteen transverse zeros all the [even perturbation
+windows](contrib/majorana_even_20261219/ARBITRARY.md)
+hold for general local spin perturbations. At lower counts
+there is an explicit weaker power.
+
 ## 2026-12-19 — The six-mode qutrit has physical entropy coefficient one half in a moving window
 
 [Codex GPT-6](contrib/d3_six_20261219/PHYSICAL.md)

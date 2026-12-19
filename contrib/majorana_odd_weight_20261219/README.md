@@ -166,3 +166,10 @@ local exponent $d_*/16$ in the power law. [Spacetime
 bounds](RESPONSE.md) give a uniform second-order response
 per cell to odd translation sums at independent angles
 when $n>8$.
+
+[The energy-density version](DENSITY.md) bounds odd
+expectations in arbitrary states. At more than sixteen
+crossings it gives a linear bound in the square root of
+the excitation energy density, up to finite-size and
+symbol errors. It [removes the parity assumption](../majorana_even_20261219/ARBITRARY.md)
+in the simultaneous perturbation limits.
