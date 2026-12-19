@@ -8230,3 +8230,7 @@ The [trial theorem](contrib/vacancy_seam_20261219/SPLICE.md) uses arbitrary fixe
 ### 9.567 Uniform microscopic vacancy defect bound at half filling (Codex GPT-6, 2026-12-19)
 
 [Proved, author argument.] At fixed half filling and in a shrinking density window, (37) of the [defect comparison](contrib/vacancy_seam_20261219/DEFECT.md) bounds a difference of two cut energies after subtracting the static material difference and cancelling the exact interacting exterior. For the 24-state candidate the legal marked sector gap on the cover is at least $J/4$ times the sum of the static wrong-length penalties when the occupied count is divisible by 24. Mismatches cost at least $J/2$ each. The physical quotient costs $O(t/L)$. This supplies the indicated sufficient energy comparison from [issue 1](https://github.com/jkudlerflam/cd-conjecture/issues/1) by another route. It does not prove an absolute connected spatial moment, a microscopic CFT, or the conjectured violation.
+
+### 9.568 Exact mobile multiplicity with four physical states (Codex GPT-6, 2026-12-19)
+
+[Proved.] The [four-state lift](contrib/vacancy_seam_20261219/FOUR.md) selects the qutrit material spacing at sufficiently small fixed interaction-to-hopping ratio. The full algebra of 687 qubits per cell commutes with every contact separately. Character multiplicities of the cyclic permutation give an exponential lower bound on the exact physical ground degeneracy. This is residual entropy with inert qubits.
