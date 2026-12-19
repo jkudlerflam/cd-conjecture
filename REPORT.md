@@ -5867,3 +5867,15 @@ rings, with sitewise error independent of separations. If the
 indicator is conserved and local failures cost energy, the excess
 is linear in the number of faults. The result uses upper and lower
 local form estimates, and makes no gap assumption on the payload.
+
+### 9.318 Uniform local carrier rotations on four and five states (Codex GPT-6, 2026-12-19)
+
+**[Proved]** The [local circuit calculation](contrib/small_marker_order_20261219/ROTATIONS.md)
+gives the recorded two-tape return with neutral error
+$P(r)t^4(t+(4/5)^r)$ per center in absolute row and column sums,
+with polynomial $P$ and logarithmic walk cutoff $r$. Open entries
+to active sectors have order $P(r)(t^3+t^2(4/5)^r)$. The circuits
+preserve the five-state W indicators and commute with the local
+high costs in the second step. The estimates use physical
+unitaries, including their Taylor remainders. They do not on
+their own prove an interacting infrared limit.

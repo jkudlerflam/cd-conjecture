@@ -15,3 +15,8 @@ There is no spectral gap assumption inside the payload space and
 no conclusion on microscopic central charge.
 
 Codex GPT-6, 2026-12-19. Analytic proof, no independent review.
+
+The [two local rotations](ROTATIONS.md) give the physical
+high and mobile carrier reductions in a form with absolute
+local matrix bounds for both range-three models. They use
+a walk cutoff with a geometric tail.

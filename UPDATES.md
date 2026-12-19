@@ -2,6 +2,13 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Uniform local carrier rotations on four and five states
+
+[Two local circuits](contrib/small_marker_order_20261219/ROTATIONS.md)
+implement the high-energy and mobile-carrier reductions with
+length-independent local bounds for both three-site chains.
+The inverse walk remains controlled including the species changes.
+
 ## 2026-12-19 — A local order criterion with growing circuit radius
 
 [The surface and localization proof](contrib/small_marker_order_20261219/ORDER.md)
