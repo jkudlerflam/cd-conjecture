@@ -2,6 +2,15 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — First separated time-derivative data on the four-term qubit
+
+[The 128-site pilot](contrib/qubit_current_moments_20261219/PILOT.md)
+finds a stable larger transport estimate near 0.31 across
+two anchor groups. A matrix fit predicts held-out second
+derivatives substantially better than a scalar wave equation.
+The smaller estimate is position sensitive and sometimes
+imaginary. A second sound mode remains unresolved.
+
 ## 2026-12-19 — Uniform weak-coupling gap on open and closing qubit chains
 
 [The two-sided law](contrib/qubit_uniform_gap_20261219/OPEN.md) gives a gap

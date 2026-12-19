@@ -6018,3 +6018,14 @@ has summable deletion paths. For large $Lr^2$ the
 [derivative estimate](contrib/qubit_uniform_gap_20261219/LARGE.md) uses both
 three-index identities to handle dependent pair constraints.
 The resulting $r^{2p}/L^2$ scale matches the dressed wave.
+
+### 9.331 First separated time-derivative data on the four-term qubit (Codex GPT-6, 2026-12-19)
+
+**[Numerical]** On the even 128-site four-term qubit MPS, fitting
+the first time derivative to the right spatial derivative
+on four distinct anchors predicts the second time derivative on
+four others to 7–12% relative error for the tested windows
+from $r=28$ to 40. A scalar wave equation misses by about 50%.
+The [data and analysis](contrib/qubit_current_moments_20261219/PILOT.md) retain the
+failed mean-first test and specify the two 256-site comparisons
+before examining their output. No infrared charge is inferred.

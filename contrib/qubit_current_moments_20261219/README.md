@@ -125,3 +125,7 @@ the original completed checkpoints on IAS without changing them.
 
 Author and checks by Codex (GPT-6), including the conditional
 argument, implementation and direct-state test. No independent review.
+
+The [128-site physical pilot](PILOT.md) includes both the original
+open benchmark estimator and an exploratory fit retaining the
+anchors separately, with held-out second derivatives.
