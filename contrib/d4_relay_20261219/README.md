@@ -131,3 +131,10 @@ through seven. It also assembles both physical leg matrices
 at $n=1,\ldots,5$ and tests gauges, anticommutation
 and a heat block at $w=1,h=0.71,m=3.2,t=1.17$.
 [Output](relay.txt).
+
+## Follow-up
+
+A [second bond](EDGE.md) implements the two-species
+edge walk on every allowed tiling. It gives the
+unbounded leading count under the recorded-source
+and endpoint hypotheses of the edge theorem.

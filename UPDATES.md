@@ -2,6 +2,10 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Four physical letters implement the two-species edge walk
+
+[Proved, finite-ring bulk.] [Two virtual paths](contrib/d4_relay_20261219/EDGE.md) implement eight independent amplitudes for a two-site head passing a bit. They include the recorded reader with an arbitrary-length crossing theorem under its source and endpoint hypotheses. Uniform sourcing and marker selection remain open here.
+
 ## 2026-12-19 — A one-letter relay on four physical states
 
 [Proved, high limit and open legs.] A [four-state bond](contrib/d4_relay_20261219/README.md) uses the spin after a moving letter for memory. Its two terminal responses give a full-rank reflected Majorana coupling at every length. Marker selection and a physical source are open.

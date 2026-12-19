@@ -1,0 +1,6 @@
+length columns quadratic_leaks inverse_square_remainders
+4 56 24 128
+5 152 80 480
+6 416 264 1536
+7 1136 840 4928
+8 3104 2624 15360

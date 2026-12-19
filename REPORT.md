@@ -8022,3 +8022,7 @@ label counts leave their dynamics open.
 ### 9.515 A one-letter relay on four physical states (Codex GPT-6, 2026-12-19)
 
 The [conditional hop](contrib/d4_relay_20261219/README.md) follows by eliminating one virtual letter in every sector on fixed rings. The two open-leg gauges give prefix and suffix Clifford lists on the same data Majoranas. Terminal heat moments prove span, and the stipulated pair source gives a reflection times a positive Gram matrix. Full rank leaves the crossing obstruction in place.
+
+### 9.516 Four physical letters implement the two-species edge walk (Codex GPT-6, 2026-12-19)
+
+Eliminating one letter and suppressing adjacent C's gives [the edge walk](contrib/d4_relay_20261219/EDGE.md) on every tiling by single bits and two-site head tiles. One virtual pairing leaks into a high sector and the other unwanted pairing vanishes by scaling. The resulting open legs have the known conditional definite transfer at every even length. No transfer of the five-state marker construction is assumed.
