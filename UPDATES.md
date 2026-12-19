@@ -2,6 +2,15 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Local carrier control for the seven-state trimer with diverging bridge
+
+**[Proved.]** The [local reduction](contrib/d7_trimer_order_20261219/README.md)
+controls the unrestricted free energy per site to $O(t^{32})$
+plus the gapped-carrier entropy, below the $t^{30}/4$ band
+scale at zero temperature. The local count proof charges an
+unchanged exterior bridge penalty to the shell. It works on
+arbitrary sets and at fixed small coupling.
+
 ## 2026-12-19 — The seven-state trimer works at exactly equal field and exchange for every size
 
 **[Proved at leading order.]** For each $n$ and any fixed nonzero

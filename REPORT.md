@@ -6173,3 +6173,15 @@ residues then force only the determinant relation. The scalar
 inequalities are compatible and unordered sums separate outside
 finitely many fields. This extends §9.341 for the trimer. Its leading
 free count is $c_L=c_R=n$ and the microscopic infrared problem remains.
+
+### 9.343 Local carrier control for the seven-state trimer with diverging bridge (Codex GPT-6, 2026-12-19)
+
+**[Proved.]** In the [seven-state trimer](contrib/d7_trimer_order_20261219/README.md)
+the weighted inverse costs $t^9$ on a fresh emission before the
+$t^5$ source. A local rotation and a replacement channel bound
+the rotated carrier count plus high bonds times $U$ on any set
+$I$ by $C(E+t^{32}|I|)$ at total excess $E$. The physical
+carrier count has $t^{28}$ in place of $t^{32}$. The unrestricted
+free energy is compared with the neutral two-head return,
+including every marker mask. This argument uses the actual
+$h=t^{-3}$ bridge. It does not assume an infrared theory.
