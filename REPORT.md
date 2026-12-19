@@ -5905,3 +5905,16 @@ in the stated two-sided windows for fixed small mixing or
 $g=t^{1/5}$. The slopes come from the excitation symbol, with
 multiplicities and no common-speed assumption. The temperature
 and coupling limits do not identify a fixed interacting charge.
+
+### 9.321 Unbounded moving-interval entropy coefficient on four states (Codex GPT-6, 2026-12-19)
+
+**[Proved]** The [physical entropy argument](contrib/small_marker_order_20261219/ENTROPY.md)
+controls a local record measurement, joins good runs and bounds
+the spin excitation density. A crossing of multiplicity $m$ with
+definite compressed derivative gives a rank-$m$ projector jump.
+Thus coincident zeros contribute the correct multiplicity to the
+block determinant exponent. At $g=t^{1/5}$ the growing interval
+condition for ground states is
+$\ell[t^{1/10}(1+|\log t|)^{p/2}+J^{-1}]\to0$ above the circuit
+size cutoff. The resulting $n/6$ coefficient pertains to moving
+couplings. A microscopic fixed-coupling CFT remains open.

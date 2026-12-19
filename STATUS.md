@@ -30,7 +30,9 @@ at the target period on compatible-ring ground-state limits.
 [Positive symmetric-part certificates](contrib/d4_range3_20261219/certificates.txt)
 reach $n=16$, with leading $c=8$. The [full thermal response](contrib/small_marker_order_20261219/THERMAL.md)
 tracks the leading free modes in a moving temperature window for
-both three-site models. Scaling dimensions and
+both three-site models. Their [physical interval entropies](contrib/small_marker_order_20261219/ENTROPY.md)
+have logarithmic coefficient $n/6$ with the length and coupling
+scales taken together. Scaling dimensions and
 stability at fixed microscopic coupling remain open.
 
 A separate [five-state model on three consecutive sites](contrib/d5_range3_20261219/README.md)

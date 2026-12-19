@@ -67,7 +67,10 @@ those of the original chains.
 The [full thermal comparison](THERMAL.md) also transfers the
 quadratic free energy after the thermodynamic limit, in a moving
 temperature window. It uses a [retained spin interaction](COMPARISON.md)
-on good runs and the positive cost on all other sites.
+on good runs and the positive cost on all other sites. The
+[physical interval entropy](ENTROPY.md) has coefficient $n/6$ in
+a simultaneous limit, including compatible thermodynamic limits
+taken before increasing the observed interval.
 
 ## Proof
 
