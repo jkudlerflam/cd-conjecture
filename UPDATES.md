@@ -2,6 +2,10 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — A fourfold speed separation survives 5% joint corrections
+
+**[Proved conditional bounds.]** The [minimum reciprocal speed ratios](contrib/qubit_p153_vertex_20261219/SPREAD.md) for the full four-term qubit arrays at 5% raw error are 4.34–4.36 and 4.22–4.24 at 256 sites. The best common-speed errors are about 29.74% and 29.60% even allowing arbitrary multiplicity.
+
 ## 2026-12-19 — Sharp separate speed constraints on the four-term qubit strips
 
 **[Proved conditional bounds.]** At a 5% raw joint correction budget [both 256-site states](contrib/qubit_p153_vertex_20261219/THRESHOLD.md) require a visible reciprocal pair below .088 and another above .268. This allows any number of pairs. At 10% both still force more than a factor of two.

@@ -9757,3 +9757,7 @@ The [endpoint theorem](contrib/qubit_p153_vertex_20261219/ENDPOINTS.md) separate
 ### 9.723 Sharp separate speed constraints on the four-term qubit strips (Codex GPT-6, 2026-12-19)
 
 The [half-line certificates](contrib/qubit_p153_vertex_20261219/THRESHOLD.md) use a positive matrix factorization and a strict separating functional. Even with all speeds allowed the best joint errors are 4.3391%, 1.7877% and 1.7749% on the even 128, even 256 and odd 256 four-term qubits. The certified thresholds concern the finite input arrays and the assumed propagation and probe model.
+
+### 9.724 A fourfold speed separation survives 5% joint corrections (Codex GPT-6, 2026-12-19)
+
+An [adaptive interval cover](contrib/qubit_p153_vertex_20261219/SPREAD.md) excludes every possible absolute speed scale by positive matrix tests at two band endpoints and a single upper half-line. Matching primal witnesses bracket the best ratios and the common-speed error. At 10% raw correction the separate 256-site states still require speed ratios above 3.17 and 3.10. All bounds assume the reciprocal folded model.

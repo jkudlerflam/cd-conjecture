@@ -99,3 +99,7 @@ The [one-sided constraints](THRESHOLD.md) force visible
 speeds below .088 and above .268 at 5% raw error in
 both 256-site four-term states. These are conditional
 finite-strip statements with no multiplicity cap.
+The [joint ratio bounds](SPREAD.md) locate the smallest
+admissible speed ratio to within .02. At 5% raw error
+the two 256-site states require ratios above 4.34
+and 4.22 respectively.
