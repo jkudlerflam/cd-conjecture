@@ -7354,3 +7354,15 @@ times the required left parity. The excursion through
 excited spectator states costs $O_L(\lambda^2s)$.
 Two-, four- and six-bit dense checks agree with a
 position-dependent Clifford frame calculation.
+
+### 9.459 Cross-predicting 1,920 qubit pair moments on the even 256-site chain (Codex GPT-6, 2026-12-19)
+
+[Numerical.] At physical $d=2$ the even 256-site
+[span test](contrib/qubit_pair_vertex_20261219/SPANS.md#256-sites-even-sector)
+needs a 0.22700% joint two- and four-point correction.
+On the original placement, the largest four-point
+deviation using pair-only calibration drops from
+1.01134% to 0.37045% between 128 and 256.
+This supports approximate proportionality of the probes
+at these distances and leaves Gaussian factorization
+and the large-size limit open.

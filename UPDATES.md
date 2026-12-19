@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Cross-predicting 1,920 qubit pair moments on the even 256-site chain
+
+[Numerical.] [Two pair amplitudes](contrib/qubit_pair_vertex_20261219/SPANS.md#256-sites-even-sector)
+fitted on two-point data predict all mixed-span
+four-point entries within 0.609% across 16 geometries.
+The mixed neutral product test still needs a ratio
+of 1.04571 at best under the stated alignment.
+
 ## 2026-12-19 — An independent rank-one link in the four-state transfer
 
 [Proved, fixed-ring leading coefficient.] A

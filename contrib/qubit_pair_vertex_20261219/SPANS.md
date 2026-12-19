@@ -138,3 +138,41 @@ and `python3 predict.py spans_even128.csv` in
 about one second each. The first two lines of the
 fit output require the NPZ export. [Prediction script](predict.py)
 and [output](predict_even128.txt).
+
+## 256 sites, even sector
+
+**[Numerical.]** The [even recipe](spans_even256.job.json)
+ran as `cd-pvspans-even256-20261219a` (Slurm 18108294)
+on eight CPUs in 29m12s, exit 0:0. Both checkpoint
+hashes match. The largest discrepancies are
+$1.05\,10^{-15}$ for the span-three means and
+$1.48\,10^{-17}$ for the common span-two entries,
+rounded up. The largest odd entry is below
+$2.79\,10^{-11}$. Run the same two commands on
+[the 3,281 even entries](spans_even256.csv).
+[Fit output](spans_even256.txt) and
+[held-out checks](predict_even256.txt).
+
+With all 16 geometries the two- and four-point
+correction is 0.22700%, and orders one through
+four together need 0.29463%. Fitting only pairs
+gives $r_B=-0.705498,r_K=1.120281$. Across the
+1,920 held-out entries the largest anchored deviation
+is 0.6084%, attained with four B insertions. With
+two or four K insertions it stays below 0.331%
+or 0.129%, respectively. Independent four-point
+normalizations give worst relative correction
+0.34814% for these same pair ratios. The 768
+mixed neutral tests need product ratio 1.045710
+at best, close to 1.044467 and 1.045277 for
+the individual spans.
+
+For the 0000 placement alone, refitting on its
+own pairs, the largest anchored deviation falls from
+1.01134% at 128 to 0.37045% at 256 sites (120 tests
+at each size). The two- and four-point correction
+falls from 0.58499% to 0.15275%, and the mixed
+neutral ratio from 1.115108 to 1.023748. The span
+ratios themselves change with size. This comparison
+uses two filtered finite chains and supplies no
+asymptotic rate or control of truncation error.
