@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Disjoint four-state tiles from three reversible transitions
+
+[Proved, unrestricted fixed rings.] A [nearest-neighbour
+four-letter bond](contrib/d4_spin_dimer_20261219/TILES.md)
+selects free bits and disjoint $0AB0$ tiles. The absence
+of a release at a shared guard generates its exact price.
+Distances between tiles are still free.
+
 ## 2026-12-19 — A guard-selection obstruction in the two-source four-state layer
 
 [Proved.] For the [matched nonorthogonal

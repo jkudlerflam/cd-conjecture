@@ -171,3 +171,7 @@ carriers separated by a single bit.
 For that same two-source class, [a local
 obstruction](CONFLICT.md) prevents imposing both
 guard values and freezing the tile at once.
+
+On another bond, [three reversible transitions](TILES.md)
+impose disjoint $0AB0$ tiles with arbitrary intervening bits
+through unrestricted fixed-ring limits.

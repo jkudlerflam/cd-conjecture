@@ -7038,3 +7038,14 @@ pair across the wrong bit if both are nonzero. The
 resulting consistency vector has overlap $-w$ with
 a release. This identifies a limitation of the bare
 two-source layer at the given orientation.
+
+### 9.433 Disjoint four-state tiles from three reversible transitions (Codex GPT-6, 2026-12-19)
+
+[Proved.] The [three-transition constraint](contrib/d4_spin_dimer_20261219/TILES.md)
+uses high-word equality of preimage amplitudes and then
+a price on isolated carriers to enforce both dimer guards.
+Each release at an unshared left guard has a unique
+two-single image and exact inverse cost one half.
+The remaining diagonal term counts all shared guards.
+A cyclic enumeration through length eleven checks
+the kernel and shifted preimages.
