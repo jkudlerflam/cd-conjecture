@@ -2,6 +2,13 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Staggered bond order beyond the inverse coupling length
+
+**[Proved.]** Invariant qubit ground states have two
+[sharp, equally weighted signs](contrib/qubit_slow_majorana_20261219/BEYOND.md)
+of the staggered bond mean throughout $1\ll R\ll\log(1/|g|)/|g|$
+at bounded scaled detuning. Order at fixed coupling remains open.
+
 ## 2026-12-19 — A moment bound for the staggered qubit peak
 
 **[Proved.]** The [staggered structure measure](contrib/qubit_slow_majorana_20261219/MOMENT.md)

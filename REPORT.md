@@ -8377,3 +8377,13 @@ commuting block coefficients, giving a scalar inequality
 for its commutator with the reciprocal dispersion. Equation
 (182) follows on passing back to physical bonds. Finite
 matrix checks passed on 15 scalar examples and three block sizes.
+
+### 9.590 Staggered bond order beyond the inverse coupling length (Codex GPT-6, 2026-12-19)
+
+**[Proved.]** The [staggered sign estimate](contrib/qubit_slow_majorana_20261219/BEYOND.md)
+has squared error at most $C(R^{-2/3}+(1+|g|R)/\log(1/|g|))$.
+The truncated momentum moment controls disagreement up to the
+inverse coupling length. Disjoint block signs have a joint
+distribution, so a union bound keeps the distance loss linear
+on longer intervals. This extension assumes exact invariant
+thermodynamic ground states.

@@ -15,8 +15,9 @@ Current priority (set 2026-11-17): large c at d = 2, and unbounded c at the smal
 At **d=2** on the [zero-field slow-Majorana line](contrib/qubit_slow_majorana_20261219/README.md)
 $XY+(2g/\pi)YX+gZZ$, the thermodynamic ground energy density is
 $-2/\pi-(4/\pi^3)g^2\log(1/|g|)+O(g^2)$. Staggered $YX$ block
-averages have asymptotically maximal mean square over growing
-distances as $g\to0$. [Detuning the exchange](contrib/qubit_slow_majorana_20261219/DETUNING.md)
+averages have asymptotically maximal mean square on
+[distances](contrib/qubit_slow_majorana_20261219/BEYOND.md)
+$1\ll R\ll\log(1/|g|)/|g|$ in invariant ground states as $g\to0$. [Detuning the exchange](contrib/qubit_slow_majorana_20261219/DETUNING.md)
 by $\tau g^2\log(1/|g|)$ gives an explicit [thermal scaling
 function](contrib/qubit_slow_majorana_20261219/THERMAL.md).
 The [physical interval entropy](contrib/qubit_slow_majorana_20261219/INTERVAL.md)

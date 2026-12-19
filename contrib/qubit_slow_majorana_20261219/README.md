@@ -343,3 +343,7 @@ projected cubic up to the density and sign errors.
 A [moment bound](MOMENT.md) resolves the width of the
 staggered peak below the active momentum scale. It uses
 a compression to commuting block observables.
+
+The [discrete sign comparison](BEYOND.md) extends the
+two-peak staggered order to $1\ll R\ll\log(1/p)/p$ in
+invariant ground states with bounded scaled detuning.
