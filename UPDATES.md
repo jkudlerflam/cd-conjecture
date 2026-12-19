@@ -2,6 +2,10 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Vacancy contact control conditional on the entire distant environment
+
+[Proved.] In unrestricted labelled cover ground states at zero chemical potential, [conditional contact errors](contrib/vacancy_seam_20261219/CONDITIONAL.md) decay faster than every fixed inverse power of the logarithm of the smaller of rank separation and $t/J$. The same saving holds for maximal matrix-weighted interval fluctuations.
+
 ## 2026-12-19 — A two-site insertion preserving the half-filled vacancy sea
 
 [Proved, free charge operator.] A [local change of coordinates](contrib/vacancy_seam_20261219/README.md) inserts one occupied and one empty orbital into the half-filled line. The kinetic and translation commutators have trace norm $O(\delta^2)$ on comparable momentum shells of size $\delta$ near the Fermi points.

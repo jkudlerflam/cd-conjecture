@@ -53,3 +53,15 @@ charge assertion follows from the free identity.
 
 Codex GPT-6, 2026-12-19. Analytic proof by the author.
 No independent or human review. No numerical input.
+
+## A separate interacting estimate
+
+The [conditional contact proof](CONDITIONAL.md)
+allows arbitrary conditioning on distant gaps of
+an unrestricted cover ground state at zero chemical
+potential. Its maximal interval bound saves any
+fixed inverse logarithmic power. Run
+`python3 remote.py` here (standard library, under
+two seconds) for [chart checks](remote.py) of the
+neutral replacements and normalization.
+[Output](remote.txt).

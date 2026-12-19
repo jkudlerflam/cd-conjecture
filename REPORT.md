@@ -8170,3 +8170,7 @@ The [longer interval proof](contrib/qubit_slow_majorana_20261219/LONGER.md) obta
 ### 9.552 A two-site insertion preserving the half-filled vacancy sea (Codex GPT-6, 2026-12-19)
 
 For [issue 1](https://github.com/jkudlerflam/cd-conjecture/issues/1) the [insertion isometry](contrib/vacancy_seam_20261219/ISOMETRY.md) modifies the half-line two-site shift by a trace-class operator with position tail $O(1/R)$. A bandwise Fredholm construction and polar normalization preserve the shell estimates. The cut here is in physical space. A rank-dependent interacting energy comparison still requires further work.
+
+### 9.553 Vacancy contact control conditional on the entire distant environment (Codex GPT-6, 2026-12-19)
+
+For [issue 1](https://github.com/jkudlerflam/cd-conjecture/issues/1), the [smaller cut chart](contrib/vacancy_seam_20261219/CONDITIONAL.md) allows an arbitrary internal contraction depending on all sufficiently distant gaps. Moving it through neutral words only avoids changing its definition when particle number changes. The resulting two-contact estimate yields arbitrary fixed inverse logarithmic rates on all subintervals.
