@@ -9733,3 +9733,7 @@ $1.53$. These are results near maximal density.
 ### 9.717 Independent energy and flux test for phase 1.53 (Codex GPT-6, 2026-12-19)
 
 **[Measurement protocol.]** A [shared contraction](contrib/qubit_p153_vertex_20261219/README.md) measures the full oriented energy, energy flux, current and pair vertices at the phase-1.53 bond. It uses separate checkpoints from the four-term chain and does not impose its antiunitary current blocks. A direct state-vector test checks 1,538 quantities per parity and the output round trip.
+
+### 9.718 Separating one and two reflected pairs without equal-speed assumptions (Codex GPT-6, 2026-12-19)
+
+**[Proved conditional criterion.]** For four probes, two independent oscillator pairs would supply the same two column spaces to every covariance, energy and flux matrix. The [strip test](contrib/qubit_p153_vertex_20261219/FOLDED.md) uses singular tails and the least singular value of $Q\mapsto (QM_i-M_i Q^t)_i$ on traceless real matrices. It also gives explicit oriented kernels for nonreciprocal propagation with pair-preserving reflection.

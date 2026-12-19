@@ -1,0 +1,10 @@
+128 matches independent reciprocal energy and flux geometry
+128 1 raw one-pair lower 1.8991e-16
+128 1 unit one-pair lower 2.7291e-16
+128 2 raw one-pair lower 0.0796862
+128 2 unit one-pair lower 0.0861119
+256 matches independent reciprocal energy and flux geometry
+256 1 raw one-pair lower 1.18335e-16
+256 1 unit one-pair lower 2.51998e-16
+256 2 raw one-pair lower 0.0932851
+256 2 unit one-pair lower 0.0874317

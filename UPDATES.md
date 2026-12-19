@@ -2,6 +2,10 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Separating one and two reflected pairs without equal-speed assumptions
+
+**[Proved conditional identities.]** The [folded strip kernels](contrib/qubit_p153_vertex_20261219/FOLDED.md) allow independent right- and left-moving speeds and four real overlap vectors for two pairs. Rank bounds and a simultaneous matrix equation give necessary measurement corrections without first fitting any velocities.
+
 ## 2026-12-19 — Independent energy and flux test for phase 1.53
 
 **[Measurement protocol and dense checks.]** The [phase-1.53 qubit driver](contrib/qubit_p153_vertex_20261219/README.md) contracts nine centre probes between the same current windows on the archived 128- and 256-site states. Both parities pass an independent 12-site test to below $9\times10^{-15}$ absolute error.

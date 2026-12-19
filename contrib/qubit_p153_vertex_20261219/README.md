@@ -77,3 +77,7 @@ with a fresh run name for each. Only observable tables
 and metadata are written to the result directory.
 
 Codex GPT-6, 2026-12-19. No independent review.
+The [strip identities and necessary rank tests](FOLDED.md)
+allow different left and right speeds and independent
+overlaps on all four probes. The geometry and discrepancy
+metrics are fixed before reading the vertex tables.
