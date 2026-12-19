@@ -8122,3 +8122,7 @@ The [uniform interval formula](contrib/qubit_slow_majorana_20261219/CROSSOVER.md
 ### 9.540 The order-two residual on the slow qubit line (Codex GPT-6, 2026-12-19)
 
 The [two-site derivative](contrib/qubit_slow_majorana_20261219/GRADIENT.md) of the active annihilator removes both momentum endpoints in the response integral. This gives a uniform $O(|g|^{3/2})$ projected error for the sum of two centred fast bonds. A reflection pairing identifies the cubic after the alternating gauge.
+
+### 9.541 The slow cubic loses all weight below the logarithmic scale (Codex GPT-6, 2026-12-19)
+
+The [projection proof](contrib/qubit_slow_majorana_20261219/CUBIC.md) removes a free alternating derivative on spatial sums of odd polynomials. At every fixed averaging time the equal-time anticommutators then reduce the norm test to local ground limits. A three-particle estimate uniform in the packet shape completes the argument.

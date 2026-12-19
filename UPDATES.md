@@ -2,6 +2,10 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — The slow cubic loses all weight below the logarithmic scale
+
+[Proved.] The [paired cubic residual](contrib/qubit_slow_majorana_20261219/CUBIC.md) vanishes after low-energy projection on the qubit ground vector, also with separated slow packets. Its one-particle Wick symbol vanishes at both soft momenta.
+
 ## 2026-12-19 — The order-two residual on the slow qubit line
 
 [Proved.] In the [projected sum of two neighbouring fast bonds](contrib/qubit_slow_majorana_20261219/GRADIENT.md) the logarithms cancel. The order-$g^2$ residual on a slow packet becomes an absolutely summable combination of odd cubic differences.
