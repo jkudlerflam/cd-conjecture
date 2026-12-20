@@ -402,7 +402,10 @@ the [physical joint count law](FLUCT_FIELD.md) is Gaussian
 on the occupied branch after centring and scaling by $\sqrt Z$.
 At zero temperature its limiting variance is strictly below
 the Poisson value. The proof uses the [relative entropy
-of the excitation modes](FLUCT_GAP.md).
+of the excitation modes](FLUCT_GAP.md). Away from the zero-mass
+edge, the [integer probabilities and joint count entropy](FLUCT_LATTICE.md)
+include a [residual thermal process](FLUCT_VAC.md) on the vacuum
+branch.
 
 In the symmetric gas, the [binding curve](PARTICLE_CURVE.md)
 now gives a uniform equivalent for every count. The [particle-rank

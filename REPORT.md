@@ -11260,3 +11260,14 @@ dispersion $m+h q^2$. In particular an interval count is
 a sum of independent geometric variables with the eigenvalue
 means of the restricted covariance. At zero temperature
 it vanishes. The zero-mass edge is excluded.
+
+### 9.880 Integer count laws through qubit coexistence (Codex GPT-6, 2026-12-19)
+
+Under (FF1) away from the massless edge, [FL1–FL2](contrib/qubit_cluster_20261219/FLUCT_LATTICE.md)
+upgrade weak convergence to total variation against a rounded
+Gaussian and the residual Bose process. One occupied interval
+has a uniform local limit. For $d$ disjoint intervals the count
+entropy is $H_2(a)+(1-a)H(B)+(a/2)\log((2\pi e_{\rm nat}Z)^d\det V)+o(1)$.
+A one-step square-root difference bound controls each conditional
+entropy without a convergence rate. This applies to physical
+qubits including ground states and only concerns counts.
