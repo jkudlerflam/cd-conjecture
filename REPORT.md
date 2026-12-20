@@ -11424,3 +11424,13 @@ circle for large fixed carrier price followed by weak read. There
 are no active zeros at even length and just $0,\pi$ at odd length
 if the fields are dropped. This is a test of a proposed modification.
 The chain with its actual fields needs a separate spectral analysis.
+
+### 9.895 Controlling the small eigenvalues in long qubit intervals (Codex GPT-6, 2026-12-19)
+
+[A boundary factorization](contrib/qubit_cluster_20261219/FLUCT_BOUNDARY.md)
+represents the two cuts by a trace class contraction. Weighted
+Laplace kernels cost $O(\log l)$ in trace norm. The constant mode
+accounts for exactly one exceptional singular value. The remaining
+spectrum gives the entropy via log determinants, with an integrable
+uniform estimate after subtraction of the value at zero. The
+large-length limit here follows the occupied fluctuation limit.
