@@ -11081,3 +11081,7 @@ leaves the infrared question open.
 ### 9.859 Coexisting branches in the qubit fluctuation energy (Codex GPT-6, 2026-12-19)
 
 **[proved]** [FC1–FC3](contrib/qubit_cluster_20261219/FLUCT_CELLS.md) resolve the block by total count and retain all step-function count contrasts in the lower energy bound. On the occupied branch the coefficient is $pQ''(p)/2$ multiplying the centered field squares. On the vacuum branch the mass term is $-w$ per excitation. A diverging scaled pressure penalty forces the corresponding weight to zero.
+
+### 9.860 Exact first correction to the resonant qubit gas pressure (Codex GPT-6, 2026-12-19)
+
+**[proved]** [FC4](contrib/qubit_cluster_20261219/FLUCT_PRESSURE.md) matches the Dirichlet trial by a Neumann excitation bound on increasingly long blocks. With $Z=\sqrt B$, $P_i=w p_i-Q(p_i)$, the scaled pressure equals $\max_i[P_i+F(Q'(p_i)-w,p_iQ''(p_i),t)/Z]+o(1/Z)$. The oscillator integral and branch selection follow even for pressure deficit little-oh of the correction. This is a joint dilute and thermal limit of the symmetric gas.
