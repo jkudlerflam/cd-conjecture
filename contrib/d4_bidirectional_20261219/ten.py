@@ -27,7 +27,7 @@ SHORT = (
 )
 
 
-def verify(n, data, mu, slope):
+def verify(n, data, mu, slope, calculate_speed=speed):
     a, b, d, mass, fee, t, s, gap = data
     assert n % 2 == 0 and b > 0 and a*d != b*b and fee > 0 and gap > 0
     unit = 130*lcm(b, Fraction(mu).denominator, Fraction(slope).denominator)
@@ -40,7 +40,7 @@ def verify(n, data, mu, slope):
     cs, norm = profile(K,L)
     assert norm < 2
     print(n, "tail", tail, "energy", (E/unit).str(12), "norm", norm.str(12), flush=True)
-    vs = [speed(K,L,z,cs)*unit for z in roots(n//2,cs)]
+    vs = [calculate_speed(K,L,z,cs)*unit for z in roots(n//2,cs)]
     assert len(vs) == (n+2)//4 and all(v > 0 for v in vs)
     assert all(abs(a-c) > 0 for j,a in enumerate(vs) for c in vs[:j])
     print("speeds", *[v.str(10) for v in vs])

@@ -11121,3 +11121,20 @@ leaves the infrared question open.
 ### 9.869 Exact support minimum for the two-control wall maps (Codex GPT-6, 2026-12-19)
 
 **[proved, computer-assisted]** [The support calculation](contrib/d4_bidirectional_20261219/SUPPORT.md) reduces 32 possible transitions to 16 complex column classes. For all 11440 seven-class subsets, adding the two target directions raises the rational rank by two even after forgetting two real coordinates. Eight pairs suffice by the explicit bond, leaving other realizations open.
+
+### 9.870 Leading charge twelve at four states (Codex GPT-6, 2026-12-19)
+
+**[Proved with computer assistance.]** The [finite-pin family](contrib/d4_bidirectional_20261219/TWELVE.md)
+with 29 reversible pairs has two 24-bit certificates. An all-length
+comparison starts its sine-window tail at 84. The reciprocal
+Pfaffian inner norms are below $3.13\cdot10^{-12}$ and $0.531$.
+Twelve simple unit roots give $c_L=c_R=12$. A two-column
+kernel calculation replaces 276 deleted minors per root.
+The two speed ratios are below 1.285 and 1.302.
+At sufficiently separated fixed couplings period 28
+order holds. For $U\ge\lambda^{-6}$ and
+$1\ll\ell\ll\min(J,\lambda^{-1/2})$ the physical entropy
+on $28\ell$ sites is $(4+o(1))\log\ell$ in one-site invariant
+ground states on $28J$ sites as $\lambda\downarrow0$.
+One input needs a 144-digit common denominator. This
+does not show unbounded charge or a fixed-coupling CFT.

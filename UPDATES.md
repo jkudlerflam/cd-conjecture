@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Leading charge twelve at four states
+
+[Two four-state nearest-neighbour examples](contrib/d4_bidirectional_20261219/TWELVE.md)
+select 24 bits per 28 sites with leading $c_L=c_R=12$.
+They have period 28 order at sufficiently separated fixed couplings
+and physical entropy $(4+o(1))\log\ell$ on $28\ell$ sites in
+a moving window. The speeds are of order $10^{-246}$.
+
 ## 2026-12-19 — Exact support minimum for the two-control wall maps
 
 [An exhaustive rank test](contrib/d4_bidirectional_20261219/SUPPORT.md) rules out any seven ordinary matrix-unit pairs for the prescribed wall contractions at every nonzero real parameter choice. The minimum concerns this basis and these maps.

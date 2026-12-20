@@ -194,6 +194,14 @@ including both spin parities and the Casimir shift holds in a
 joint limit with size-dependent controls and vanishing velocity.
 A growing count and the fixed-coupling conformal limits remain open.
 
+A [four-state nearest-neighbour example](contrib/d4_bidirectional_20261219/TWELVE.md)
+gives **leading free $c_L=c_R=12$** on 24 bits per 28 sites.
+It uses 29 reversible pairs. Period 28 order holds at sufficiently
+separated fixed couplings. The physical entropy on $28\ell$
+sites is $(4+o(1))\log\ell$ in a moving window. The speeds are
+of order $10^{-246}$ and one point uses a 144-digit denominator.
+This is a finite member with a severe precision requirement.
+
 A [four-state nearest-neighbour bond](contrib/d4_bidirectional_20261219/ELEVEN.md)
 with a finite pin and two ordinary shifts gives **leading free
 $c_L=c_R=11$** on 22 bits per 26 sites. Its fastest and slowest
