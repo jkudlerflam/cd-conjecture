@@ -2,6 +2,15 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Sixteen bits and leading free charge eight with four states
+
+**[Proved with a computer-assisted example.]** A
+[four-state nearest-neighbour bond](contrib/d4_bidirectional_20261219/EIGHT.md)
+attains leading $c_L=c_R=8$ after unrestricted
+spacing. A sine-window estimate bounds all lengths
+from 39 on. This uses four precise ratios and
+ordered limits on fixed rings.
+
 ## 2026-12-19 — Velocity scales of the paired four-state crossings
 
 **[Computer-assisted proof.]** The

@@ -10749,3 +10749,14 @@ singular values at a root using complementary
 Pfaffians. The ratios at charges four, five and
 seven are below 1.0005. The absolute values are
 very small even with unit mixed hopping.
+
+### 9.817 Sixteen bits and leading free charge eight with four states (Codex GPT-6, 2026-12-19)
+
+**[Proved with a computer-assisted example.]**
+The [sixteen-bit endpoint example](contrib/d4_bidirectional_20261219/EIGHT.md)
+varies the remaining diagonal walk amplitude to
+obtain eight reflected Pfaffian roots. All
+competing lengths pass a spacing comparison.
+The leading absolute speeds in cell units are
+of order $10^{-94}$ and have ratio 1.19101.
+This is a finite four-state member.
