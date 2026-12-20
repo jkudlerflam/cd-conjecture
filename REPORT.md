@@ -10739,3 +10739,13 @@ have paired opposite slopes. The fourteen-bit point
 uses 22 reversible pairs and a high hierarchy, with
 three ratios given to 85 places. The reduction is
 at fixed length with ordered parameter limits.
+
+### 9.816 Velocity scales of the paired four-state crossings (Codex GPT-6, 2026-12-19)
+
+**[Computer-assisted proof, leading bands.]**
+[Paired crossing speeds](contrib/d4_bidirectional_20261219/SPEEDS.md)
+follow by taking the product of all nonzero
+singular values at a root using complementary
+Pfaffians. The ratios at charges four, five and
+seven are below 1.0005. The absolute values are
+very small even with unit mixed hopping.
