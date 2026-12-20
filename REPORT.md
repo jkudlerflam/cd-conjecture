@@ -10810,3 +10810,15 @@ smaller defect scale. The two opposite slopes at a
 soft momentum both enter the thermal sum. The result
 retains parity projections and the physical wall
 multiplicity on finite rings.
+
+### 9.823 Physical four-state entropy with logarithmic coefficient three (Codex GPT-6, 2026-12-19)
+
+**[Proved, simultaneous limits.]** The
+[entropy comparison](contrib/d4_bidirectional_20261219/ENTROPY.md)
+handles a paired crossing by exchanging orthogonal
+occupied lines. Opposite jump logarithms add in
+the squared trace. On physical samples the lower
+spectator price still bounds discarded sites.
+The interval coefficient is three at eighteen bits
+and $8/3$ at sixteen. This leaves the infinite-interval
+limit at fixed couplings open.

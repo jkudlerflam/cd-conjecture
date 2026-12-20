@@ -184,6 +184,10 @@ The
 22 reversible pairs include six swaps. The example needs a
 hierarchy of scales and finely specified ratios. It gives
 opposite movers at each crossing in the leading band.
+[Period 22](contrib/d4_bidirectional_20261219/ORDER.md) persists at sufficiently
+separated fixed couplings. The [physical entropy](contrib/d4_bidirectional_20261219/ENTROPY.md)
+on $22\ell$ consecutive sites is $(3+o(1))\log\ell$ for
+$1\ll\ell\ll\lambda^{-1/4}$ in the stated moving window.
 
 With three-site interactions a [qutrit selector](contrib/d3_range3_20261219/ORDER.md)
 has arbitrary fixed-coupling marker periods with polynomial control
