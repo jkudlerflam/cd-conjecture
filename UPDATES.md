@@ -2,6 +2,10 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Physical qubit entropy on the longer interval window
+
+[The growing physical interval law](contrib/qubit_cluster_20261219/CUBE_SPIN.md) now holds through $1\ll R\ll B^{1/3}$ for the detuned edge including coexistence. The unaveraged entropy conclusion covers $\liminf |k|\sqrt B/\lambda>0$ even at zero temperature.
+
 ## 2026-12-19 — Pressure precision through the cube-root logarithmic scale
 
 [A longer trial packet and matching estimate](contrib/qubit_cluster_20261219/CUBE_ROOT.md) give scaled pressure errors $O(\log B/B)$ from below and $O(B^{-1/3})$ from above for the detuned qubit gas. The count estimates now reach dyadic lengths of order $B^{1/3}/\lambda$.
