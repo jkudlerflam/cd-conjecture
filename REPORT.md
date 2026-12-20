@@ -11069,3 +11069,7 @@ leaves the infrared question open.
 ### 9.856 Pair precision below the qubit pressure correction (Codex GPT-6, 2026-12-19)
 
 **[proved]** [FP1–FP3](contrib/qubit_cluster_20261219/FLUCT_PAIR.md) show that $d/(2b\lambda^2)$ equals the unit count's second factorial moment through $o(1/Z)$ in the four detuned regimes. Passing through piecewise constants before the single constant mode suppresses the large-count error. The squared outer differences beyond distance $J/Z^6$ still have scaled cost $O(1/Z)$.
+
+### 9.857 Kinetic and three-body costs at the first correction scale (Codex GPT-6, 2026-12-19)
+
+**[proved]** [FU2–FU4](contrib/qubit_cluster_20261219/FLUCT_UNIT.md) separate the factorial terms from the kinetic form at the first correction scale of the resonant qubit gas. The sharp kinetic coefficient is retained away from contacts except for tags assigned to large counts. The adaptive radial map on step functions has squared norm bounded by $C n^3/q^2$ in scaled units, even near spectators. This removes the loss from a single projection.
