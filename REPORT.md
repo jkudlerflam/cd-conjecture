@@ -10683,3 +10683,14 @@ keeps exactly the single-Majorana vectors on
 each side, giving a quadratic chain with full
 parity strings. No rank or crossing count is
 assumed.
+
+### 9.811 A certified gapless four-state wall-shift example (Codex GPT-6, 2026-12-19)
+
+**[Computer-assisted proof.]** A [shorter-path sum](contrib/d4_bidirectional_20261219/BRIDGE.md)
+evaluates the entire two-route quadratic matrix.
+It uses terminal resolvents of the longer path
+below the spectrum. Twenty reversible pairs
+suffice for the selected two-bit certificate with
+four simple zeros. Direct two-cell computations
+verify the convention, including asymmetric hops
+and a group field.

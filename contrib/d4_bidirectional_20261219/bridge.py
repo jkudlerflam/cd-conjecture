@@ -1,0 +1,92 @@
+"""Polynomial-size transfer from simultaneous extension and deletion."""
+from pathlib import Path
+import sys
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]/"d4_crossings_20261219"))
+import cross as C
+from flint import arb, arb_mat, ctx
+
+
+def dot(u,v):
+    return (u.transpose()*v)[0,0]
+
+
+def transfer(n, h, mass, field=0, roots=C.intervals):
+    """Use integer h, mass, field. h is in forward, output-first order."""
+    assert h[0]*h[3] != h[1]*h[2]
+    def ends(k):
+        return [C.path(k,h,mass,field,True),C.path(k,h,mass,field)]
+    minus, central, plus = [ends(k) for k in (n-1,n,n+1)]
+    D = central[0][0][0]
+    E = roots(D)[0]
+    dE = D.derivative()(E)
+    Q = minus[0][0][0]
+    dQ = Q.derivative()
+    ys = roots(Q)
+    assert ys[0] > E+abs(field) and ys[0]+roots(plus[0][0][0])[0] > 2*E
+
+    def direction(row):
+        _,A,V = row
+        return [p(E)/A(E) for p in V]
+
+    W,T = C.frame(n,h,E,central[0],direction(central[0][0]))
+    data = []
+    for j, frame in enumerate((W,T)):
+        k = -j
+        row = central[j][k]
+        v = direction(row)
+        assert 1+v[0] > 0
+        assert all((frame[i,0]-v[i]).contains(0) for i in range(n+1))
+        local = C.turn(C.eye(n+1),arb(1),v)
+        O = frame.transpose()*local
+        O = arb_mat([[O[i,r] for r in range(1,n+1)] for i in range(1,n+1)])
+        u = C.col([x/(1+v[0]) for x in v[1:]])
+        rho = (row[1](E)+row[2][0](E))/dE
+        a,b,c,d = h
+        if not j:
+            b,c=c,b
+        x = C.col([int(i == (n-1 if j else 0)) for i in range(n)])
+        exp, delete = [], []
+        for y in ys:
+            # Extension on the additional site at z = 2E-y.
+            z = 2*E-y
+            den,A,V = plus[j][k]
+            p = (A(z)+V[0](z))/den(z)
+            r = [v0(z)/den(z) for v0 in V[1:]]
+            l = r.pop(k)
+            r = C.col(r)
+            vec = r*(-c-d*dot(u,u))+u*((a+b)*p+(c+d)*l+2*d*dot(u,r))
+            exp.append(O*vec*rho)
+            # Deletion residue at y without the energy denominator.
+            _,A,V = minus[j][k]
+            p,q = (A(y)+V[0](y))/dQ(y),(A(y)-V[0](y))/dQ(y)
+            r = [v0(y)/dQ(y) for v0 in V[1:]]
+            r.insert(n-1 if j else 0,arb(0))
+            r = C.col(r)
+            vec = (x*(a*p+b*q-(c-d)*dot(u,r))
+                   +r*(a-b+(c-d)*dot(u,x))+u*(c*p+d*q))
+            delete.append(O*vec*(rho/2))
+        def columns(B):
+            return arb_mat([[c[i,0] for c in B] for i in range(n)])
+        data.append((columns(exp),columns(delete)))
+    (LE,LD),(RE,RD)=data
+    for i,y in enumerate(ys):
+        denom = (y-E)**2-field*field
+        for j in range(n):
+            RD[j,i] = RD[j,i]/denom
+            LD[j,i] = LD[j,i]/denom
+    return RD*LE.transpose()-RE*LD.transpose(),E
+if __name__ == "__main__":
+    ctx.prec = 1536
+    h = (0,2,4,2)
+    mass = -4
+    B,E = transfer(2,h,mass)
+    tail = C.spacing(2,h,mass,3,C.fmpq(14,25),E)
+    signs = C.signs(B,[0,4])
+    assert signs[0] < 0 < signs[1]
+    print("two bits", "tail", tail, "grid 0,4", *[x.str(8) for x in signs])
+    for n in range(2,25,2):
+        B,E = transfer(n,h,mass)
+        det = B.det()
+        assert abs(det) > 0
+        print(n,"fixed-path determinant",det.str(8))
