@@ -17,6 +17,11 @@ For the **d=2** symmetric second-order blockade gas,
 $0<u<u_c\simeq4.44743$. With $\delta=u_c-u\downarrow0$ the
 [binding per particle](contrib/qubit_cluster_20261219/PACKETS.md) is of order
 $\delta^2\min(N^2,\log(1/\delta))$ uniformly for $N\ge2$.
+For $\delta=u_c-u\downarrow0$, $\Lambda=\log(1/\delta)$, the
+[all-count binding curve](contrib/qubit_cluster_20261219/PARTICLE_CURVE.md)
+gives half the optimal gain per particle at $N\simeq1.422\sqrt\Lambda$
+and 90% at $N\simeq7.425\sqrt\Lambda$. The [vacuum threshold](contrib/qubit_cluster_20261219/PARTICLE_EDGE.md)
+is known through the $\delta^2\sqrt\Lambda$ correction.
 At $u_c$ the [energy per site above the atomic value](contrib/qubit_cluster_20261219/DROPLET.md)
 is asymptotic to $C_3\rho^3/\log(1/\rho)$ with
 $C_3=\pi(u_c-4)/\sqrt3$. The

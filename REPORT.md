@@ -11105,3 +11105,7 @@ leaves the infrared question open.
 ### 9.865 A rank-dependent kinetic lower bound for qubit packets (Codex GPT-6, 2026-12-19)
 
 **[proved]** [PR1–PR3](contrib/qubit_cluster_20261219/PARTICLE_RANK.md) couple the ordered-particle kinetic form to a pair count weighted by the particle rank. Summation by parts on labels and a weighted local factorial comparison retain a derivative of the test field. The bound needs no trial-state factorization or spatial localization assumption.
+
+### 9.866 The qubit droplet binding curve at every particle count (Codex GPT-6, 2026-12-19)
+
+**[proved]** [PC1](contrib/qubit_cluster_20261219/PARTICLE_CURVE.md) is a relative equivalent for the symmetric effective gas over all integer counts, including the factor $1-N^{-2}$ at bounded counts. The rank test and the inverse cumulative density of the matching packet use the same hyperbolic cosine profile. Approaching the optimal gain per particle requires and suffices that $N/\sqrt{\log(1/\delta)}\to\infty$. Direct quadratures of the two variational expressions agree to the displayed precision.

@@ -396,3 +396,9 @@ the first shift of coexistence. The derivation uses the
 [filtered trial](FLUCT_TRIAL.md), [oscillator comparison](FLUCT_BAND.md),
 [pair estimate](FLUCT_PAIR.md), [separated energy](FLUCT_UNIT.md),
 [excitation modes](FLUCT_MODES.md) and [cell variances](FLUCT_CELLS.md).
+
+In the symmetric gas, the [binding curve](PARTICLE_CURVE.md)
+now gives a uniform equivalent for every count. The [particle-rank
+bound](PARTICLE_RANK.md) matches the droplet trial. The
+[second term of the vacuum threshold](PARTICLE_EDGE.md) uses
+[density-weighted](PARTICLE_UNIT.md) [cell bounds](PARTICLE_SPLIT.md).
