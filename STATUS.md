@@ -59,6 +59,12 @@ $1/3$ in $\log l$ after subtraction of $\tfrac12\log Z$.
 Take $\lambda\to0$ first, then $l\to\infty$. This applies after
 averaging over number phase or under the stated temperature or
 tilt conditions, including suitable tilted ground states.
+The [difference of two actual entropies](contrib/qubit_cluster_20261219/FLUCT_DIFFERENCE.md)
+on $l Z/\lambda$ and $Z/\lambda$ sites has the same coefficient
+**even at zero tilt and zero temperature**. A common angular
+correction cancels. The [Rényi coefficients](contrib/qubit_cluster_20261219/FLUCT_RENYI.md)
+at orders $1<r\le\infty$ are $(1+1/r)/6$ for number averaging
+or under the stated stronger tilt or temperature hypotheses.
 At the [angular threshold](contrib/qubit_cluster_20261219/ANGULAR_ENDPOINT.md) the
 possible normalized pressures after subtraction fill
 $[\sup_{p\ge0}(wp-2b\beta p^2),+\infty]$ as the approach varies.

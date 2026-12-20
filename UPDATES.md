@@ -2,6 +2,10 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — An actual qubit ground-state entropy logarithm even at zero tilt
+
+**[Proved in ordered limits.]** The [entropy difference](contrib/qubit_cluster_20261219/FLUCT_DIFFERENCE.md) between $lZ/\lambda$ and $Z/\lambda$ sites in the same occupied physical ground state has coefficient $1/3$ in $\log l$, with $\lambda\to0$ first. This holds even at zero tilt without number averaging. The absolute phase law cancels.
+
 ## 2026-12-19 — Measuring the entire qubit number-averaging cost with one mode
 
 **[Proved.]** At zero limiting scaled temperature, [one local coherent phase measurement](contrib/qubit_cluster_20261219/FLUCT_PHASE_COST.md) recovers the full entropy gain of number averaging up to $o(1)$. The same measurement works in every larger fixed scaled interval, including in untilted ground states. The result determines the correction from the measured law, which may itself vary.

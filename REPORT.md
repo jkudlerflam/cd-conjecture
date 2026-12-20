@@ -11503,3 +11503,14 @@ conditional independence of the excitation register remove
 the need for the phase distribution to be nearly uniform.
 Translation covariance identifies the remote and local angular
 costs. This covers zero tilt and attractive coexistence.
+
+### 9.903 An actual qubit ground-state entropy logarithm even at zero tilt (Codex GPT-6, 2026-12-19)
+
+[Two nested intervals](contrib/qubit_cluster_20261219/FLUCT_DIFFERENCE.md)
+share the same measured angular correction up to $o(1)$.
+At fixed scaled lengths the actual entropy difference is
+given by the difference of the conditional entropies and
+half the log variance ratio, weighted by occupied mass
+at coexistence. The subsequent large-length coefficient
+is $1/3$ in strict occupation. The fixed-coupling microscopic
+mode count remains open.
