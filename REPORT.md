@@ -10952,3 +10952,16 @@ fixed couplings and the coefficient $11/3$ on $26\ell$
 physical sites in a simultaneous limit. Neither an
 unbounded four-state family nor a fixed-coupling
 microscopic CFT has been proved.
+
+### 9.834 A simultaneous physical Poisson and entropy limit for qubits (Codex GPT-6, 2026-12-19)
+
+[Proved.] The [larger-box argument](contrib/qubit_cluster_20261219/THIN.md)
+combines the mean-square count bound with projection to
+a single spatial mode. Restriction to the shorter interval
+gives a binomial mixture with vanishing relative entropy
+to the Poisson target. Uniform exponential moments of the
+centered Poisson information give an additive $o(1)$
+entropy error. This proves the physical count and entropy
+laws in one simultaneous limit. At $k=0$ and zero
+temperature the count claim holds, with no conclusion
+here on the untwirled von Neumann entropy.

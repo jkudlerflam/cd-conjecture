@@ -32,7 +32,14 @@ The [next pressure scale](contrib/qubit_cluster_20261219/FOUR_SPIN.md)
 includes a [bounded quartet correction](contrib/qubit_cluster_20261219/QUARTET_BOUND.md)
 which cancels from leading density increments. At positive scaled
 temperature the [limiting interval state](contrib/qubit_cluster_20261219/THERMAL_PHASE.md)
-is a number-diagonal Poisson mixture even at zero tilt. At the
+is a number-diagonal Poisson mixture even at zero tilt. For
+$w>0$ at the shifted critical edge with $\beta=0$, $|k|=O(\lambda)$,
+the [growing-interval law](contrib/qubit_cluster_20261219/THIN.md)
+gives Poisson counts on $R/\lambda$ sites for
+$1\ll R\ll\log^{1/7}(1/\lambda)$. The physical interval entropy
+is $\tfrac12\log(2\pi e_{\rm nat}pR)+o(1)$ at positive limiting scaled
+temperature, also at zero temperature for
+$|k|\ge\lambda\log^{-2/5}(1/\lambda)$. This is count entropy. At the
 [angular threshold](contrib/qubit_cluster_20261219/ANGULAR_ENDPOINT.md) the
 possible normalized pressures after subtraction fill
 $[\sup_{p\ge0}(wp-2b\beta p^2),+\infty]$ as the approach varies.
