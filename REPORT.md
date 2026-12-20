@@ -10694,3 +10694,14 @@ suffice for the selected two-bit certificate with
 four simple zeros. Direct two-cell computations
 verify the convention, including asymmetric hops
 and a group field.
+
+### 9.812 Reflected skew transfer and two gapless four-state shift examples (Codex GPT-6, 2026-12-19)
+
+**[Proved with computer-assisted examples.]**
+[Reflection of the two-route transfer](contrib/d4_bidirectional_20261219/REFLECTION.md)
+gives a balanced involution times a skew matrix.
+Each simple unit-circle root of the reduced
+Pfaffian contributes one to each chiral charge.
+The six-bit test gives three roots. A separate
+asymmetric four-bit example has eight simple
+crossings. Both include unrestricted spacing.

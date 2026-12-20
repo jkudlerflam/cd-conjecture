@@ -11,7 +11,7 @@ def dot(u,v):
     return (u.transpose()*v)[0,0]
 
 
-def transfer(n, h, mass, field=0, roots=C.intervals):
+def transfer(n, h, mass, field=0, roots=C.intervals, *, reflection=None):
     """Use integer h, mass, field. h is in forward, output-first order."""
     assert h[0]*h[3] != h[1]*h[2]
     def ends(k):
@@ -30,6 +30,10 @@ def transfer(n, h, mass, field=0, roots=C.intervals):
         return [p(E)/A(E) for p in V]
 
     W,T = C.frame(n,h,E,central[0],direction(central[0][0]))
+    if reflection is not None:
+        assert h[1] == h[2] and field == 0
+        TW = T.transpose()*arb_mat([W.tolist()[0]]+W.tolist()[:0:-1])
+        reflection.append(arb_mat([[TW[i,j] for j in range(1,n+1)] for i in range(1,n+1)]))
     data = []
     for j, frame in enumerate((W,T)):
         k = -j

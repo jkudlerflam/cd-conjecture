@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Reflected skew transfer and two gapless four-state shift examples
+
+**[Proved with computer-assisted examples.]** The [coherent shift](contrib/d4_bidirectional_20261219/REFLECTION.md)
+reaches leading charges two and three. For a
+symmetric real walk the crossing test reduces
+to a reciprocal Pfaffian of degree $n/2$.
+The six-bit example needs a precise mass ratio.
+
 ## 2026-12-19 — A certified gapless four-state wall-shift example
 
 **[Computer-assisted proof.]** The [two-route transfer](contrib/d4_bidirectional_20261219/BRIDGE.md)
