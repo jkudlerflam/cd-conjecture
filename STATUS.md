@@ -34,15 +34,15 @@ which cancels from leading density increments. At positive scaled
 temperature the [limiting interval state](contrib/qubit_cluster_20261219/THERMAL_PHASE.md)
 is a number-diagonal Poisson mixture even at zero tilt. For
 $|k|=O(\lambda)$ at the detuned edge, the
-[growing-interval law](contrib/qubit_cluster_20261219/CUBE_SPIN.md)
+[growing-interval law](contrib/qubit_cluster_20261219/ROOT_COUNT.md)
 gives Poisson counts in the positive phase away from the transition
 and a vacuum and Poisson mixture near coexistence on $R/\lambda$
-sites with $1\ll R\ll B^{1/3}$, $B=\log(1/\lambda)$.
+sites with $1\ll R\ll\sqrt B$, $B=\log(1/\lambda)$.
 The physical interval entropy is
 $H_2(a)+(a/2)\log(2\pi e_{\rm nat}pR)+o(1)$ with occupied weight
 $a$ and scaled occupied density $p$, at positive limiting scaled
-temperature or for $\liminf |k|\sqrt B/\lambda>0$ even at zero
-temperature. This is count entropy. At the
+temperature or [for $\liminf |k|\sqrt B/\lambda>0$ even at zero
+temperature](contrib/qubit_cluster_20261219/ROOT_PHASE.md). This is count entropy. At the
 [angular threshold](contrib/qubit_cluster_20261219/ANGULAR_ENDPOINT.md) the
 possible normalized pressures after subtraction fill
 $[\sup_{p\ge0}(wp-2b\beta p^2),+\infty]$ as the approach varies.

@@ -11049,3 +11049,7 @@ leaves the infrared question open.
 ### 9.851 Square-root logarithmic pressure error and count control (Codex GPT-6, 2026-12-19)
 
 [Estimate (SQ1)](contrib/qubit_cluster_20261219/ROOT_PRESSURE.md) gives scaled pressure errors $O(\log B/B)$ from below and $O(B^{-1/2})$ from above for the detuned gas. A weighted occupation estimate and the number imbalance between interval halves pay the split errors, including negative detuning. The entropy density is $O(\lambda/\sqrt B)$, with count concentration and the two-component estimate up to dyadic sizes of order $\sqrt B/\lambda$.
+
+### 9.852 Physical qubit interval states and entropy through the square-root window (Codex GPT-6, 2026-12-19)
+
+[Square-root interval law](contrib/qubit_cluster_20261219/ROOT_COUNT.md) for $|k|=O(\lambda)$ under the shifted detuned hypotheses. A bound on individual atoms of the occupied count law gives entropy convergence even for $R/\sqrt B$ tending to zero arbitrarily slowly. The vacuum and Poisson mixture entropy $H_2(a)+(a/2)\log(2\pi e_{\rm nat}pR)+o(1)$ is also the physical entropy under the [thermal or tilt test](contrib/qubit_cluster_20261219/ROOT_PHASE.md), now allowing $|k|B^{3/4}/(\lambda\sqrt R)\to\infty$. The proof compares constant modes of overlapping intervals by swapping only the ends.

@@ -2,6 +2,10 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Physical qubit interval states and entropy through the square-root window
+
+[The physical count and state theorem](contrib/qubit_cluster_20261219/ROOT_COUNT.md) extends through $1\ll R\ll\sqrt{\log(1/\lambda)}$, including coexistence. [Overlapping interval swaps](contrib/qubit_cluster_20261219/ROOT_PHASE.md) give the unaveraged result under a weaker tilt condition, also for ground states.
+
 ## 2026-12-19 — Square-root logarithmic pressure error and count control
 
 [The pressure and count bound](contrib/qubit_cluster_20261219/ROOT_PRESSURE.md) reaches scaled lengths of order $\sqrt B$ through coexistence. A two-mode number difference controls the split cost on the nonconvex part of the density polynomial.
