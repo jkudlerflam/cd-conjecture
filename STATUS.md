@@ -52,6 +52,13 @@ At the same small tilt the [first pressure correction](contrib/qubit_cluster_202
 gives the bulk entropy at order $\lambda/\sqrt B$ and shifts the
 attractive transition toward lower chemical potential by an explicit
 order $1/\sqrt B$ in $w$. The old line selects the occupied branch.
+On the occupied branch at zero limiting scaled temperature,
+[physical interval entropy](contrib/qubit_cluster_20261219/FLUCT_LONG.md)
+on $l Z/\lambda$ sites, $Z=\sqrt{\log(1/\lambda)}$, has coefficient
+$1/3$ in $\log l$ after subtraction of $\tfrac12\log Z$.
+Take $\lambda\to0$ first, then $l\to\infty$. This applies after
+averaging over number phase or under the stated temperature or
+tilt conditions, including suitable tilted ground states.
 At the [angular threshold](contrib/qubit_cluster_20261219/ANGULAR_ENDPOINT.md) the
 possible normalized pressures after subtraction fill
 $[\sup_{p\ge0}(wp-2b\beta p^2),+\infty]$ as the approach varies.

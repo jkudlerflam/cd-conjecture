@@ -2,6 +2,10 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — One third of the long-interval logarithm in the occupied qubit gas
+
+**[Proved in ordered limits.]** On the occupied branch at zero limiting scaled temperature, [interval entropy](contrib/qubit_cluster_20261219/FLUCT_LONG.md) on $lZ/\lambda$ physical qubits after subtracting $\tfrac12\log Z$ has coefficient $1/3$ in $\log l$. Send $\lambda\to0$ first and then $l\to\infty$. This holds after number averaging and for the actual state under the tilt or temperature conditions. The count alone contributes only $\tfrac12\log\log l+O(1)$ after subtraction.
+
 ## 2026-12-19 — An entropy determinant with a linear zero and a matrix jump
 
 **[Proved.]** For fixed $0\le u<1$ the [occupied interval determinant](contrib/qubit_cluster_20261219/FLUCT_FISHER.md) has log coefficient $1/2+2(\operatorname{arctanh}(u)/\pi)^2$ with bounded remainder. Grouping the continuum into full cell spaces reduces the singular contribution to two explicit scalar determinants.

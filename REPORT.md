@@ -11453,3 +11453,14 @@ estimate bounds the log determinant changes. The two scalar
 products follow by the corner minor identity. This covers
 the exponent sum one in the occupied zero-temperature
 determinant for each fixed integral parameter.
+
+### 9.898 One third of the long-interval logarithm in the occupied qubit gas (Codex GPT-6, 2026-12-19)
+
+[Combining the entropy determinants](contrib/qubit_cluster_20261219/FLUCT_LONG.md)
+gives $1/4+1/12=1/3$ for the occupied long-interval logarithm
+after the $\lambda\to0$ fluctuation limit with the common
+$\tfrac12\log Z$ subtracted. The estimate covers the actual
+qubit ground state for $|k|Z^{3/2}/(\lambda\sqrt{\log Z})\to\infty$
+within the small-tilt hypotheses. At zero tilt the unaveraged
+ground-state phase remains open, as does the fixed-coupling
+mode count.
