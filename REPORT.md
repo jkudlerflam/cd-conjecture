@@ -11248,3 +11248,15 @@ in the strict vacuum, near coexistence and at $w=0,\beta\ge c>0$.
 This is convergence in law. It does not require a phase
 average of the measured counts, or imply convergence
 of unbounded moments.
+
+### 9.879 Residual thermal counts on the massive qubit vacuum branch (Codex GPT-6, 2026-12-19)
+
+**[Proved.]** [Restoring the constant occupation](contrib/qubit_cluster_20261219/FLUCT_VAC.md)
+in the pressure budget gives a sublinear Gibbs deficit
+for the full limiting Fock state in strict vacuum and near
+coexistence on the massive vacuum branch. Spatial averages
+of count tests give the local law of the free Bose gas with
+dispersion $m+h q^2$. In particular an interval count is
+a sum of independent geometric variables with the eigenvalue
+means of the restricted covariance. At zero temperature
+it vanishes. The zero-mass edge is excluded.
