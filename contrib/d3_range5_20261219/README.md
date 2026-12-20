@@ -21,6 +21,13 @@ a fixed-ring claim. [The retained spin comparison](COMPARISON.md)
 allows any sufficiently small mixing $g\ge x$ and gives
 constant length thresholds for order.
 
+**[Proved, moving physical windows.]** The [physical
+entropy, free energy and level comparison](LIMITS.md)
+give $S((n+7)\ell)=(n/6+o(1))\log\ell$ on actual sites
+in invariant ground states for
+$1\ll\ell\ll\min(J,\sqrt{g^3/x})$, also taking compatible
+thermodynamic limits first.
+
 **[Proved, ordered limits on fixed rings.]** A one-site
 translation-invariant Hermitian interaction on **three states**
 and **five consecutive sites** implements a recorded pair source.

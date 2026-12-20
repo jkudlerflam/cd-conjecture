@@ -239,8 +239,11 @@ With **five consecutive sites**, a [three-state family](contrib/d3_range5_202612
 has unbounded leading free $c_L=c_R=n/2$. Its trimer
 leaves two walkers and one common record, all on physical
 qutrits. The comparison includes all sectors on sufficiently
-long fixed rings in ordered limits. The hierarchy is severe
-and a fixed-coupling CFT is open.
+long fixed rings in ordered limits. [Physical marker order](contrib/d3_range5_20261219/ORDER.md)
+persists at fixed couplings and the [interval entropy](contrib/d3_range5_20261219/LIMITS.md)
+on $(n+7)\ell$ physical sites is $(n/6+o(1))\log\ell$
+for $1\ll\ell\ll \min(J,\sqrt{g^3/x})$ in a moving window.
+The hierarchy is severe and a fixed-coupling CFT is open.
 
 With three-site interactions a [qutrit selector](contrib/d3_range3_20261219/ORDER.md)
 has arbitrary fixed-coupling marker periods with polynomial control

@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Physical qutrit entropy with an unbounded logarithmic coefficient
+
+[On five-site qutrit interactions](contrib/d3_range5_20261219/LIMITS.md)
+the physical entropy on $(n+7)\ell$ sites is
+$(n/6+o(1))\log\ell$ for $1\ll\ell\ll\min(J,\sqrt{g^3/x})$.
+The free energy and finite-size levels also match in their
+moving windows.
+
 ## 2026-12-19 — Keeping the qutrit spin chain at arbitrary small mixing
 
 [The physical five-site interaction](contrib/d3_range5_20261219/COMPARISON.md)

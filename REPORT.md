@@ -11206,3 +11206,16 @@ at $\Delta=x^8g^4$, costs $cx^8$ per uncovered site and
 has relative error $O(x/g^3)$ on the spin scale.
 The perfect blocks have matching upper bounds. Fixed-coupling
 order has a constant length threshold and error $O(g)$.
+
+### 9.876 Physical qutrit entropy with an unbounded logarithmic coefficient (Codex GPT-6, 2026-12-19)
+
+**[Proved, simultaneous limits.]** The [five-site physical result](contrib/d3_range5_20261219/LIMITS.md)
+uses the current quadratic spin reference, without resolving
+nearby crossings. Take any small positive mixing with
+$x/g^3\to0$. The physical entropy coefficient is $n/6$
+including compatible thermodynamic limits first.
+The physical thermal window is
+$\sqrt{x/g^3}\ll T/\Delta\ll1$ at $\Delta=x^8g^4$.
+Ordered low levels and the full centred trace transfer when
+$J^2 x/g^3\to0$ with the current spin parity seam and $n+7$
+origins. This is a range-five result with moving couplings.
