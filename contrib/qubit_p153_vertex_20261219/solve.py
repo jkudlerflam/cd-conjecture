@@ -93,6 +93,9 @@ class Fit:
         logs[:, 1] = rng.uniform(-.5, .5, n)
         return self.encode(f/self.scale[None, :, None], logs)
 
+    def kernels(self, ratio):
+        return fast(self.L, ratio, self.avg)
+
     def evaluate(self, x):
         if self.saved is not None and np.array_equal(self.saved[0], x):
             return self.saved[1:]
@@ -102,7 +105,7 @@ class Fit:
         residual = -self.target.copy()
         J = np.zeros((len(x), *residual.shape))
         for i, (f, (v, ratio)) in enumerate(zip(F, logs)):
-            coeffs, derivatives = fast(self.L, ratio, self.avg)
+            coeffs, derivatives = self.kernels(ratio)
             factor = (self.relative*np.exp(v*self.degree))[:, None, None]
             M = factor*coeffs[self.mask]
             z = f@M@f.T

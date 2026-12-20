@@ -10997,3 +10997,7 @@ leaves the infrared question open.
 ### 9.838 Flux interpolation across two lengths and a parity check (Codex GPT-6, 2026-12-19)
 
 [Simultaneous flux rank certificate](contrib/qubit_p153_vertex_20261219/SHARED_FLUX.md) on 128- and 256-site filters gives full ranks 30 and 24 on symmetric and skew orbit coordinates. Common overlaps and speeds thus allow two independent reflection-compatible flux lists in closure for any within-pair ratio bound above one, given unrestricted multiplicity and overall speeds. Combining all four raw relative lists gives infima .0189097–.0189101 on both 256 parities of the four-term qubit and .0677317–.0677323 on the two even states. The phase-1.53 two-state infimum is .2249896–.2249908. These are fixed-array diagnostics.
+
+### 9.839 Small shared strip witnesses beyond reciprocity (Codex GPT-6, 2026-12-19)
+
+[Explicit physical speeds and overlaps](contrib/qubit_p153_vertex_20261219/SHARED_FITS.md) shared across the archived qubit states. With both covariance distances and energy the phase-1.53 two-pair RMS is below .0415720 versus a reciprocal lower bound .0426242. Even its best orientation misses flux by more than .96583. Including flux, three unequal-speed pairs give upper bounds .0887851 and .0825218 on the four-term even lengths and all three states, below the respective reciprocal lower bounds .0893886 and .0828272. These are finite-array witnesses with no mode-count inference.

@@ -2,6 +2,10 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Small shared strip witnesses beyond reciprocity
+
+[Certified fits](contrib/qubit_p153_vertex_20261219/SHARED_FITS.md) beat all reciprocal-pair counts with two unequal-speed pairs on phase-1.53 covariances and energy, and with three pairs on the four-term even lengths including flux. Phase-1.53 flux remains poorly predicted.
+
 ## 2026-12-19 — Flux interpolation across two lengths and a parity check
 
 [Common-parameter strip bounds](contrib/qubit_p153_vertex_20261219/SHARED_FLUX.md) give a four-list RMS infimum of 1.891% on both 256-site four-term qubit parities and 6.773% across the two even lengths. Unequal-speed pairs with no uniform speed cap can interpolate reflection-compatible flux at both lengths simultaneously in closure.
