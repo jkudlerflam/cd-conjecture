@@ -106,3 +106,8 @@ the spacing conclusion for small fields. They give a
 [noncommuting chain](RANK.md) of selected cells with
 operator Schmidt rank $2^n-1$ across a junction modulo fields,
 for every length and generic angle at fourth order.
+
+A separate [two-spin gate](GATE.md) uses the costly A
+singleton to pass a spin operation through each tape.
+The same physical four letters select all positive lengths
+again, with a modified endpoint price.

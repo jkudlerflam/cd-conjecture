@@ -11393,3 +11393,14 @@ profiles. This proves strict Gram positivity and rank $2^n-1$
 modulo fields, maximal within the product-diagonal form, with
 noncommuting adjacent junctions. The successive high limits are
 on fixed rings. Criticality remains open.
+
+### 9.892 A two-spin gate at every hop on four states (Codex GPT-6, 2026-12-19)
+
+[Two additional virtual channels](contrib/d4_split_prices_20261219/GATE.md)
+give the unitary $(I+iY_k Z_{k+1})/\sqrt2$ on crossing bit $k$,
+with $Z_{n+1}=-I$. An ordered-cut extension bounds the single-marker
+sector even though the gates on a common tape need not commute.
+The two endpoint resolvents and a comparison of heat kernels
+select every length on sufficiently divisible rings at fourth
+order. There are 17 reversible pairs or 18 with the read. No
+infrared identification follows.
