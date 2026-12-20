@@ -11338,3 +11338,14 @@ diagonal blocks and the exterior angle, plus a conditional
 count entropy bound. This holds on subsequences of positive
 occupied weight, including at zero tilt where the angle law
 is not selected.
+
+### 9.887 Unaveraged qubit states through the fluctuation scale (Codex GPT-6, 2026-12-19)
+
+[FD1–FD2](contrib/qubit_cluster_20261219/FLUCT_DEPHASE.md)
+remove number averaging in (FQ2) and (FE1) under their
+respective tilt conditions. A partition into growing count
+intervals and a Neumann difference reference bound the
+entropy error without a dimension-dependent continuity
+loss. The hypotheses include coexistence and vanishing
+component weights. The ground-state occupied phase at
+zero tilt and a fixed-coupling CFT theorem remain open.

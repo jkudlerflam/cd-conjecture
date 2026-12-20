@@ -405,7 +405,14 @@ the Poisson value. The proof uses the [relative entropy
 of the excitation modes](FLUCT_GAP.md). Away from the zero-mass
 edge, the [integer probabilities and joint count entropy](FLUCT_LATTICE.md)
 include a [residual thermal process](FLUCT_VAC.md) on the vacuum
-branch.
+branch. The [quantum interval state](FLUCT_STATE.md) and
+[its entropy](FLUCT_ENTROPY.md) are determined after number
+averaging. [Removing that average](FLUCT_DEPHASE.md) works
+even in ground states when $|k|Z^{3/2}/\lambda$ diverges
+for trace distance, with a further $\sqrt{\log Z}$ margin
+for entropy. The proof uses [the joint quadratures](FLUCT_WEYL.md),
+[full-line purity](FLUCT_PURITY.md), [a smooth phase
+measurement](FLUCT_ANGLE.md) and [a remote reference](FLUCT_REGISTER.md).
 
 In the symmetric gas, the [binding curve](PARTICLE_CURVE.md)
 now gives a uniform equivalent for every count. The [particle-rank
