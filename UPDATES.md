@@ -2,6 +2,10 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-20 — Uniform defect estimates for five-site alignment
+
+[Two local rotations](contrib/qubit_five_20261220/UNIFORM.md) give size-independent bounds on the physical defect densities of the four-state code. On compatible rings wrong joins have density $O(1/T)$ and bad five-bit windows $O(1/T^2)$.
+
 ## 2026-12-20 — Four-state word alignment with five consecutive qubits
 
 [Three reversible moves](contrib/qubit_five_20261220/README.md) suffice to charge all six spurious joins of the four-state code using five-site qubit terms. This resolves alignment at the shorter support. Parent dynamics are still needed.

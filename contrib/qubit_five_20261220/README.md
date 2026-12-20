@@ -7,7 +7,9 @@ three reversible moves. A dependence on the sixth qubit
 comes from a forbidden pattern in a virtual state. This
 solves the alignment step of shortening the
 [six-site four-state simulation](../qubit_seven_20261219/SHORT.md).
-It supplies no arbitrary bond simulation or new central charge.
+A [uniform local estimate](UNIFORM.md) controls the two physical
+defect densities. The alignment supplies no arbitrary bond
+simulation or new central charge.
 
 ## Terms
 

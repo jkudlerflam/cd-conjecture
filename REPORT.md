@@ -11568,3 +11568,7 @@ The [six-qubit full-space rotation](contrib/qubit_six_20261220/LOCAL.md) control
 ### 9.914 Four-state word alignment with five consecutive qubits (Codex GPT-6, 2026-12-20)
 
 A [staged filter](contrib/qubit_five_20261220/README.md) tests a sixth bit by the cost of a virtual state. Exact checks cover all 128 locally admissible firing neighbourhoods. The bounded limit on fixed rings is half the wrong-join count, with $5\cdot 4^N$ zero modes on $5N$ qubits. This uses 18 diagonal entries, three reversible pairs and a large hierarchy.
+
+### 9.915 Uniform defect estimates for five-site alignment (Codex GPT-6, 2026-12-20)
+
+For [five-site alignment](contrib/qubit_five_20261220/UNIFORM.md), both signs of the rotated Hamiltonian comparison have an extensive error $O(L/T)$. Undoing the rotations on square roots of failure probabilities keeps the local bad-window density of order $T^{-2}$. This is a density estimate.
