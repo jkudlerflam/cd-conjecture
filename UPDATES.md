@@ -2,6 +2,13 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — A simultaneous two-sided release on four states
+
+A [new four-state bond](contrib/d4_split_prices_20261219/SPLIT.md)
+releases a walker on each side of a five-run, retaining a
+central trimer. The two emissions onto one side are blocked.
+Unequal carrier prices evade a [common-price bound](contrib/d4_split_prices_20261219/README.md).
+
 ## 2026-12-19 — Unaveraged qubit states through the fluctuation scale
 
 The [phase removal theorem](contrib/qubit_cluster_20261219/FLUCT_DEPHASE.md)

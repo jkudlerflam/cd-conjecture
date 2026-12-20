@@ -11349,3 +11349,15 @@ entropy error without a dimension-dependent continuity
 loss. The hypotheses include coexistence and vanishing
 component weights. The ground-state occupied phase at
 zero tilt and a fixed-coupling CFT theorem remain open.
+
+### 9.888 A simultaneous two-sided release on four states (Codex GPT-6, 2026-12-19)
+
+The [split-price guard](contrib/d4_split_prices_20261219/SPLIT.md)
+leaves A runs of lengths three and five and isolated B's.
+The two-step launch $1AAAAA1\leftrightarrow B1AAA1B$ has
+coefficient $-2\epsilon^2/d$, $d=20/189$. From neutral
+words these are the only off-diagonal entries at this order.
+There are 13 reversible pairs with a scalar B walk. The
+two released walkers have no assumed internal memory.
+This is an unrestricted fixed-ring high reduction. No free
+charge or microscopic CFT is inferred.
