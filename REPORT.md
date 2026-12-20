@@ -10716,3 +10716,14 @@ norms are below 0.036 and 0.0022. With the two-route
 wall this yields leading $c_L=c_R=4,5$ respectively.
 Both keep 22 reversible pairs, the high-energy
 hierarchy and precisely specified ratios.
+
+### 9.814 An adjustable terminal contact for the four-state shifts (Codex GPT-6, 2026-12-19)
+
+**[Proved, fixed-ring reduction.]**
+[Charging endpoint contacts](contrib/d4_bidirectional_20261219/CONTACT.md)
+uses a leading head source, a weaker wall source and
+a canceling diagonal. The empty path pays $99/65$
+times the positive-length endpoint price on species
+zero. A triangular resolvent correction accounts for
+the lost contact when the length changes. The
+reflected Pfaffian test survives.

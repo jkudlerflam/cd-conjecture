@@ -14,7 +14,7 @@ def cliff(n):
     return np.array(a), np.array(b), P
 
 
-def walk(n, h, mass, field):
+def walk(n, h, mass, field, fee=0):
     # Construct the ungauged walk first. The first traversed bit is least significant.
     d = 2**n
     A = np.zeros(((n+1)*2*d,)*2)
@@ -25,6 +25,8 @@ def walk(n, h, mass, field):
                 i = (2*j+s)*d+b
                 sig.append(1 if s else (-1)**(b % (2**j)).bit_count())
                 A[i, i] = (1-2*s)*mass+(2*j-n)*field
+                if j in (0,n) and not s:
+                    A[i, i] += fee if n else fee*99/65
                 if j < n:
                     for r in range(2):
                         t = b ^ ((s ^ r) << j)

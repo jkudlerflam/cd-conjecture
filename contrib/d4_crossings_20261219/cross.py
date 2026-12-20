@@ -5,8 +5,14 @@ from math import isqrt
 x=fmpz_poly([0,1])
 
 
-def path(n,h,m,field=0,back=False,z=x):
-    """Terminal polynomials in increasing site order, or evaluations at real z."""
+def path(n,h,m,field=0,back=False,z=x,*,fee=0):
+    """Terminal polynomials in increasing site order, or evaluations at real z.
+
+    A positive fee charges species zero at either end of a nonempty
+    tape and 99/65 times as much once on the empty tape.
+    """
+    if fee:
+        assert fee>0 and fee%2==0 and (n or fee%130==0)
     u,v,w,r=h
     det=u*r-v*w
     if back:
@@ -15,8 +21,10 @@ def path(n,h,m,field=0,back=False,z=x):
     for j in range(n+1):
         k=n-j if back else j
         y=z-field*(2*k-n)
+        half = (fee//2 if n else 99*fee//130) if j in (0,n) else 0
+        y, mass = y-half, m+half
         if not j:
-            prev,D,a,b,V=1,y*y-m*m,y,m+z*0,[]
+            prev,D,a,b,V=1,y*y-mass*mass,y,mass+z*0,[]
         else:
             p=u*u*(a+b)+v*v*(a-b)
             q=w*w*(a+b)+r*r*(a-b)
@@ -30,9 +38,9 @@ def path(n,h,m,field=0,back=False,z=x):
                 P=P/2
                 Q=Q/2
             s=u*w*(a+b)+v*r*(a-b)
-            a,b=y*D-P,m*D+Q
+            a,b=y*D-P,mass*D+Q
             V=[t*det for t in V]+[s]
-            prev,D=D,(y*y-m*m)*D-2*(y*P+m*Q)+det*det*prev
+            prev,D=D,(y*y-mass*mass)*D-2*(y*P+mass*Q)+det*det*prev
         rows.append((D,a,[b]+(V[::-1] if back else V)))
     return rows[::-1] if back else rows
 
@@ -159,7 +167,7 @@ def signs(B,points):
     return out
 
 
-def spacing(n,h,m,mu,slope,z,field=0):
+def spacing(n,h,m,mu,slope,z,field=0,*,fee=0):
     slope=fmpq(slope)
     k=0
     bound=isqrt(4*sum(t*t for t in h))+1+abs(m)
@@ -167,7 +175,7 @@ def spacing(n,h,m,mu,slope,z,field=0):
     while bound+k*abs(field)>=mu+slope*(k+4):
         if k!=n:
             y=-mu-slope*(k+4)
-            rows=path(k,h,m,field,z=y)
+            rows=path(k,h,m,field,z=y,fee=fee)
             assert all(D>0 and a<0 for D,a,V in rows),k
         k+=1
     return k

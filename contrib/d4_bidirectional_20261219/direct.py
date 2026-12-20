@@ -3,10 +3,10 @@ from bridge import transfer, ctx
 from quadratic import np, k, cliff, walk, maps, sandwich
 
 
-def check(n,h,mass,field):
-    B, ground = transfer(n,h,mass,field)
+def check(n,h,mass,field,fee=0):
+    B, ground = transfer(n,h,mass,field,fee=fee)
     B = np.array(B.tolist(), float)
-    walks = [walk(r,np.array(h).reshape(2,2),mass,field) for r in (n-1,n,n+1)]
+    walks = [walk(r,np.array(h).reshape(2,2),mass,field,fee) for r in (n-1,n,n+1)]
     e, raw, prefix = walks[1]
     assert abs(e[0]-float(ground)) < 1e-10
     a,b,P = cliff(n)
@@ -36,7 +36,7 @@ def check(n,h,mass,field):
     residue = result-predicted
     err = np.linalg.norm(residue-np.eye(db**2)*residue.trace()/db**2)
     assert err < 1e-9*max(1e-4,np.linalg.norm(predicted)), (err,np.linalg.norm(predicted))
-    print(n, h, mass, field, "error %.4g interaction norm %.4g"%(err,np.linalg.norm(predicted)))
+    print(n, h, mass, field, fee, "error %.4g interaction norm %.4g"%(err,np.linalg.norm(predicted)))
 
 
 if __name__=="__main__":
@@ -44,3 +44,5 @@ if __name__=="__main__":
     for n in (2,4):
         check(n,(-4,2,2,-4),-1,0)
         check(n,(18,10,-4,16),7,1)
+        check(n,(-4,2,2,-4),-1,0,4)
+        check(n,(18,10,-4,16),7,1,6)

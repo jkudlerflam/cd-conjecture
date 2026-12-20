@@ -11,11 +11,11 @@ def dot(u,v):
     return (u.transpose()*v)[0,0]
 
 
-def transfer(n, h, mass, field=0, roots=C.intervals, *, reflection=None):
+def transfer(n, h, mass, field=0, roots=C.intervals, *, reflection=None, fee=0):
     """Use integer h, mass, field. h is in forward, output-first order."""
     assert h[0]*h[3] != h[1]*h[2]
     def ends(k):
-        return [C.path(k,h,mass,field,True),C.path(k,h,mass,field)]
+        return [C.path(k,h,mass,field,True,fee=fee),C.path(k,h,mass,field,fee=fee)]
     minus, central, plus = [ends(k) for k in (n-1,n,n+1)]
     D = central[0][0][0]
     E = roots(D)[0]
@@ -50,6 +50,20 @@ def transfer(n, h, mass, field=0, roots=C.intervals, *, reflection=None):
         if not j:
             b,c=c,b
         x = C.col([int(i == (n-1 if j else 0)) for i in range(n)])
+
+        def contact(rows, z, deleting):
+            # Principal old block, with the end being extended left uncharged.
+            den,A,V = rows[1 if not j else -2]
+            assert abs(den(z)) > 0
+            f = -arb(fee)/den(z)
+            l = 1+f*(A(z)+V[0](z))
+            w = [f*t(z) for t in V[1:]]
+            if deleting:
+                w.insert(n-1 if j else 0,arb(0))
+            return l,C.col(w)
+
+        if fee:
+            ld,wd = contact(central[j],E,True)
         exp, delete = [], []
         for y in ys:
             # Extension on the additional site at z = 2E-y.
@@ -60,6 +74,9 @@ def transfer(n, h, mass, field=0, roots=C.intervals, *, reflection=None):
             l = r.pop(k)
             r = C.col(r)
             vec = r*(-c-d*dot(u,u))+u*((a+b)*p+(c+d)*l+2*d*dot(u,r))
+            if fee:
+                le,we = contact(plus[j],z,False)
+                vec += (u*(a*p+c*l)-r*c)*(le-1)+we*(b*p+d*l)+u*(d*dot(we,r))
             exp.append(O*vec*rho)
             # Deletion residue at y without the energy denominator.
             _,A,V = minus[j][k]
@@ -69,6 +86,11 @@ def transfer(n, h, mass, field=0, roots=C.intervals, *, reflection=None):
             r = C.col(r)
             vec = (x*(a*p+b*q-(c-d)*dot(u,r))
                    +r*(a-b+(c-d)*dot(u,x))+u*(c*p+d*q))
+            if fee:
+                t = x*p+r
+                w = x*b+u*d
+                vec += (t*(a+c*dot(u,x))+u*(c*p)-x*(c*dot(u,t)))*(ld-1)
+                vec += w*dot(wd,t)+t*dot(w,wd)-wd*dot(w,t)
             delete.append(O*vec*(rho/2))
         def columns(B):
             return arb_mat([[c[i,0] for c in B] for i in range(n)])
