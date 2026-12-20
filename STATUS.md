@@ -218,9 +218,9 @@ reaches **leading free $c_L=c_R=9$** with nearest-neighbour
 interactions and eighteen bits per twenty-two sites.
 [Fourteen](contrib/d4_bidirectional_20261219/SEVEN.md) and
 [sixteen](contrib/d4_bidirectional_20261219/EIGHT.md) bits give seven and eight.
-The
-22 reversible pairs include six swaps. The example needs a
-hierarchy of scales and finely specified ratios. It gives
+A [19-pair bond](contrib/d4_bidirectional_20261219/NINETEEN.md) suffices with a
+growing pin price. The constant-pin alternative uses 21 pairs.
+Both need a hierarchy of scales and finely specified ratios. It gives
 opposite movers at each crossing in the leading band.
 [Period 22](contrib/d4_bidirectional_20261219/ORDER.md) persists at sufficiently
 separated fixed couplings. The [physical entropy](contrib/d4_bidirectional_20261219/ENTROPY.md)
