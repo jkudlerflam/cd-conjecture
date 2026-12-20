@@ -2,6 +2,12 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Fixed-coupling marker order for the five-site qutrit family
+
+[The period $n+7$ selected on five-site qutrits](contrib/d3_range5_20261219/ORDER.md)
+persists in physical ground-state correlations with all
+couplings fixed. The argument allows marker fluctuations.
+
 ## 2026-12-19 — Local control of the three qutrit penalties
 
 The [five-site qutrit comparison](contrib/d3_range5_20261219/HIGH.md)

@@ -12,6 +12,13 @@ This is a physical three-state family with fixed range five.
 It does not address the nearest-neighbour conjecture or
 establish a fixed-coupling microscopic CFT.
 
+**[Proved, fixed-coupling marker order.]** The
+[simultaneous schedule](ORDER.md) gives physical period
+$n+7$ order and a positive incompatible-length cost at
+sufficiently small fixed $x>0$. The marker positions
+fluctuate. Separation of the whole data packet is still
+a fixed-ring claim.
+
 **[Proved, ordered limits on fixed rings.]** A one-site
 translation-invariant Hermitian interaction on **three states**
 and **five consecutive sites** implements a recorded pair source.

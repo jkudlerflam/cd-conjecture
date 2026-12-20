@@ -11178,3 +11178,17 @@ be used locally even though the individual high matrices
 need not commute. Guard costs and local errors $O(x^{10})$
 remain, smaller than both the $x^8$ spacing and $x^{17/2}$
 spin scales for the errors.
+
+### 9.874 Fixed-coupling marker order for the five-site qutrit family (Codex GPT-6, 2026-12-19)
+
+**[Proved.]** At the [high schedule](contrib/d3_range5_20261219/HIGH.md),
+the [local mobile comparison](contrib/d3_range5_20261219/ORDER.md)
+pays singleton and dimer defects, then wrong spacings.
+Compatible invariant ring ground states follow one uniformly
+translated C pattern $0011100\,0^n$ to joint error
+$k g\,\mathrm{polylog}(1/x)$ at any $k$ prescribed sites.
+The Bragg atom at $2\pi/(n+7)$ is close to
+$[\sin(3\pi/(n+7))/((n+7)\sin(\pi/(n+7)))]^2$.
+Incompatible ring energies exceed the bulk by at least
+$c x^8$ at small fixed coupling. This does not separate
+the whole data packet.
