@@ -11093,3 +11093,7 @@ leaves the infrared question open.
 ### 9.862 Per-particle precision in the qubit energy separation (Codex GPT-6, 2026-12-19)
 
 **[proved]** [PU1–PU3](contrib/qubit_cluster_20261219/PARTICLE_UNIT.md) track the scaled mean density through the pair and radial arguments in the attractive symmetric qubit gas. Error terms are small compared with the sum of density divided by $\sqrt B$, outer gradient energy and the third moment tail. This allows tests that vanish on the pressure scale.
+
+### 9.863 Almost all particles of a near-optimal qubit packet see the occupied density (Codex GPT-6, 2026-12-19)
+
+**[proved]** [PS1–PS6](contrib/qubit_cluster_20261219/PARTICLE_SPLIT.md) give the kinetic and cell lower bounds with all errors proportional to density at attractive detuning. Two passes through the split bound first control the third moment tail, then remove a logarithmic loss using binomial substitution restricted to nonempty blocks. The control holds at the first correction scale per particle.
