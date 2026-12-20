@@ -163,6 +163,10 @@ At [128 sites and phase 1.53](PHASE128.md), the
 filtered flux fails the reflection test by 37.97%
 in relative distance. The better two-channel
 covariance and energy fit cannot predict that flux.
+At [256 sites in odd parity](PHASE256.md), flux needs
+a 50.51% correction. The full three-channel distance
+remains above 29.18% with unrestricted speeds and
+arbitrary multiplicity.
 On [covariance and energy alone](TWO128.md) an
 unequal-speed two-pair fit improves on the global
 reciprocal optimum even with unrestricted multiplicity.

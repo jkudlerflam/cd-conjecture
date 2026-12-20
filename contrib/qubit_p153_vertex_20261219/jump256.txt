@@ -1,0 +1,6 @@
+raw PT joint [0.29163136, 0.29163138] flux [0.50512032, 0.50512034]
+raw C,H reciprocal [0.03462794, 0.03462796]
+raw joint reciprocal [0.32576507, 0.32576509] one-sided limit [0.29299870, 0.29299872]
+unit PT joint [0.24968352, 0.24968354] flux [0.43246450, 0.43246452]
+unit C,H reciprocal [0.03811710, 0.03811712]
+unit joint reciprocal [0.28051531, 0.28051533] one-sided limit [0.25161569, 0.25161571]

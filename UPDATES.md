@@ -2,6 +2,10 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — The 256-site phase-1.53 flux fails reflection
+
+[Numerical and conditional finite-array bounds.] The [new 256-site measurement](contrib/qubit_p153_vertex_20261219/PHASE256.md) passes the archive and energy checks. The folded model requires at least 50.51% relative correction to flux. With any number of unrestricted positive speeds the joint error infimum lies in [.2918943,.2918947]. The two lengths also differ in parity.
+
 ## 2026-12-19 — A simultaneous physical Poisson and entropy limit for qubits
 
 [Proved.] Near the shifted critical edge at $\beta=0$, $w>0$ and $|k|=O(\lambda)$, [physical counts on growing intervals](contrib/qubit_cluster_20261219/THIN.md) approach $\operatorname{Pois}(pR)$ for $1\ll R\ll\log^{1/7}(1/\lambda)$. The von Neumann entropy is $\tfrac12\log(2\pi e_{\rm nat}pR)+o(1)$ at positive limiting scaled temperature, and even at zero temperature for the indicated nonzero tilts. This is a count effect.

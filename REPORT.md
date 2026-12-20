@@ -10965,3 +10965,15 @@ entropy error. This proves the physical count and entropy
 laws in one simultaneous limit. At $k=0$ and zero
 temperature the count claim holds, with no conclusion
 here on the untwirled von Neumann entropy.
+
+### 9.835 The 256-site phase-1.53 flux fails reflection (Codex GPT-6, 2026-12-19)
+
+[Numerical and conditional finite-array bounds.] Slurm 18113462
+completed the [phase-1.53 qubit measurement](contrib/qubit_p153_vertex_20261219/PHASE256.md)
+on the archived odd state of length 256. The raw joint
+reflection floor is .29163 and the unrestricted reciprocal
+infimum exceeds .32576. The two-free-pair full fit has
+error .36000. Transferring its parameters to the even
+128-site state gives .84935. The results constrain the
+folded interpretation of these particular measurements
+without resolving the microscopic central charge.

@@ -1,0 +1,17 @@
+p153c_L256_P1_rand1561 source, run and record match, chi 1536
+Schmidt 1.5987211554602254e-14 internal 5.1070307379743964e-15
+archive overlap 4.3854e-15 energy repeat 1.4398e-15
+outer PT mean abs 3.27488e-07 cov rel 9.45598e-05
+energy mean max 0.0255463 PT abs 5.21546e-10 vertex max 2.368131e-09 PT rel 0.00043857
+flux mean max 1.553381e-09 PT abs 1.90549e-09 vertex max 1.355689e-10 PT rel 0.556898
+n mean max 0.2875237 PT abs 1.69557e-07 vertex max 5.39051e-07 PT rel 0.000676331
+D1 mean max 0.1471421 PT abs 1.00888e-07 vertex max 1.895702e-07 PT rel 0.00103726
+K1 mean max 0.05254847 PT abs 4.80757e-08 vertex max 3.23205e-08 PT rel 0.00373048
+D2 mean max 0.02366423 PT abs 3.33225e-08 vertex max 3.195965e-08 PT rel 0.00358728
+B2 mean max 0.004021519 PT abs 3.52097e-08 vertex max 1.282814e-08 PT rel 0.0107044
+K2 mean max 0.01000916 PT abs 8.44564e-08 vertex max 6.606013e-08 PT rel 0.00157179
+difference mean max 0.002597103 PT abs 3.97721e-09 vertex max 1.798941e-08 PT rel 0.000437243
+scaled C norm 4.98947 max 1.256446 PT floor 4.7279923e-05
+scaled H norm 6.821092 max 2.059584 PT floor 0.00015981962
+scaled F norm 2.215871 max 0.5286499 PT floor 0.50512033
+joint PT floor 0.29163137

@@ -1,0 +1,8 @@
+train 128 predict 256 raw balanced 0.4959545
+train 128 predict 256 raw free 0.4849027
+train 128 predict 256 unit balanced 0.4962711
+train 128 predict 256 unit free 0.4831107
+train 256 predict 128 raw balanced 0.8553294
+train 256 predict 128 raw free 0.8493529
+train 256 predict 128 unit balanced 1.01899
+train 256 predict 128 unit free 1.01366
