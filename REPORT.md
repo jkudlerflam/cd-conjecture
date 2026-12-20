@@ -10705,3 +10705,14 @@ Pfaffian contributes one to each chiral charge.
 The six-bit test gives three roots. A separate
 asymmetric four-bit example has eight simple
 crossings. Both include unrestricted spacing.
+
+### 9.813 Leading charges four and five by two coherent wall shifts (Codex GPT-6, 2026-12-19)
+
+**[Proved with computer-assisted examples.]**
+A [coefficient norm bound](contrib/d4_bidirectional_20261219/FAMILY.md)
+forces one simple reflected root in every equal arc.
+At eight and ten bits the certified inner coefficient
+norms are below 0.036 and 0.0022. With the two-route
+wall this yields leading $c_L=c_R=4,5$ respectively.
+Both keep 22 reversible pairs, the high-energy
+hierarchy and precisely specified ratios.
