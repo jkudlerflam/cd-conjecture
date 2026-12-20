@@ -2,6 +2,10 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Physical qubit interval states through coexistence
+
+[A growing-interval mixture law](contrib/qubit_cluster_20261219/MIX_THIN.md) gives the vacuum and occupied weights from the physical mean density near the detuned qubit edge. It includes entropy and, under phase averaging, conditional mutual information.
+
 ## 2026-12-19 — Count concentration through the qubit gas coexistence line
 
 [Uniform detuned box bounds](contrib/qubit_cluster_20261219/DETUNED_BOX.md) give an $O(B^{-1/7})$ scaled pressure error and control both low- and high-count components near coexistence. This allows detuning of either sign and bounded scaled temperature.
