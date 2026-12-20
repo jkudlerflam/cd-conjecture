@@ -11514,3 +11514,12 @@ half the log variance ratio, weighted by occupied mass
 at coexistence. The subsequent large-length coefficient
 is $1/3$ in strict occupation. The fixed-coupling microscopic
 mode count remains open.
+
+### 9.904 Reconstructing every qubit count coherence from one phase law (Codex GPT-6, 2026-12-19)
+
+[The common angle comparison](contrib/qubit_cluster_20261219/FLUCT_RECONSTRUCT.md)
+uses simultaneous coherent sampling and small local rotations.
+Averaging count-box pinchings recovers the phase-weighted
+purification of the Gaussian diagonal blocks in trace norm.
+One local angular observable suffices as input for all
+coherences, without assuming that the phase is uniform.
