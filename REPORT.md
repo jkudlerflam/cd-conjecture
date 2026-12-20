@@ -10790,3 +10790,13 @@ of the allowed wall label. For $1\le g_w\le\sqrt U$
 the pattern error is $O(\lambda+U^{-1/2})$.
 This proves period 22 at both leading-nine points,
 including common phase at arbitrary separations.
+
+### 9.821 A length-uniform comparison for displaced four-state walls (Codex GPT-6, 2026-12-19)
+
+**[Proved.]** The [paired free-band comparison](contrib/d4_bidirectional_20261219/BLOCKS.md)
+retains positive costs for uncovered sites and
+spectator excitations. The two unchanged outer
+walls control a rotation through the displaced
+middle wall. At order two only the inverse move at
+the same wall can restore a perfect buffer.
+The comparison includes every physical sector.
