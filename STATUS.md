@@ -235,6 +235,13 @@ separated fixed couplings. The [physical entropy](contrib/d4_bidirectional_20261
 on $22\ell$ consecutive sites is $(3+o(1))\log\ell$ for
 $1\ll\ell\ll\lambda^{-1/4}$ in the stated moving window.
 
+With **five consecutive sites**, a [three-state family](contrib/d3_range5_20261219/README.md)
+has unbounded leading free $c_L=c_R=n/2$. Its trimer
+leaves two walkers and one common record, all on physical
+qutrits. The comparison includes all sectors on sufficiently
+long fixed rings in ordered limits. The hierarchy is severe
+and a fixed-coupling CFT is open.
+
 With three-site interactions a [qutrit selector](contrib/d3_range3_20261219/ORDER.md)
 has arbitrary fixed-coupling marker periods with polynomial control
 scales and arbitrary bits in the leading packet. Its intercell

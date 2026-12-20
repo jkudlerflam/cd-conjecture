@@ -11151,3 +11151,17 @@ with additional scalar endpoint costs. Both are derived in
 the physical Hilbert space. Direct column tests passed 769
 neutral and 63,496 mobile cases. The bond has 101 generic
 reversible pairs and a large hierarchy.
+
+### 9.872 Unbounded leading free charge on five consecutive qutrits (Codex GPT-6, 2026-12-19)
+
+**[Proved, finite-ring reduction.]** In the [three-state family](contrib/d3_range5_20261219/README.md)
+of §9.871 the source-end costs $+\eta,-\eta$ preserve
+strict spacing. The first spin term at $x^8 g^4$, with
+$g=x^{1/8}$, is exactly quadratic and has $n$ Majoranas
+of each chirality for every fixed even $n\ge2$ and sufficiently
+small $\eta>0$. Interchanging the two transform lists at
+negative parameter gives the required common limit after
+the reflected row differences. [Interval tests](contrib/d3_range5_20261219/certificates.txt)
+cover $n=2,4,\ldots,16$ at $\eta=2^{-3n-2}$.
+The physical range is five consecutive sites. No fixed-coupling
+microscopic CFT or nearest-neighbour result follows.

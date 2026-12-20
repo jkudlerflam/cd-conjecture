@@ -1,4 +1,16 @@
-# Two recorded heads on physical qutrits
+# Unbounded leading free charge on five consecutive qutrits
+
+**[Proved, finite-ring reduction.]** For every even $n\ge2$
+the interaction below selects the translates of
+$00CCC11\,b_1\cdots b_n$ with arbitrary payloads. Use the
+[price and mixing schedule](BAND.md) on sufficiently long
+fixed $L=(n+7)J$ rings. Its lowest $(n+7)2^{nJ}$ states
+converge as a subspace to these words in the ordered limits.
+The first data term is a quadratic Majorana chain with
+**$c_L=c_R=n/2$** in its infinite free theory.
+This is a physical three-state family with fixed range five.
+It does not address the nearest-neighbour conjecture or
+establish a fixed-coupling microscopic CFT.
 
 **[Proved, ordered limits on fixed rings.]** A one-site
 translation-invariant Hermitian interaction on **three states**
@@ -100,6 +112,7 @@ $x,g$ as $z$ grows.
 ## Proof and verification
 
 [Penalty reduction and recorded launch](LOW.md).
+[Spacing, effective spin term and mode count](BAND.md).
 [Direct column tests](check.py) assemble the cyclic matrix
 elements from (1), project the successive penalties and solve
 the finite positive blocks. Run `python3 model.py` and `python3 check.py`
@@ -112,5 +125,17 @@ the $x\to0$ mobile operator directly, including both turn signs.
 An expanded run of `run(6)` in `check.py` passed 769 neutral
 and 63,496 mobile columns in under one minute. The tests supplement
 the proof.
+
+**[Computer-assisted examples.]** [The price check](prices.py)
+uses the [two-path inverse](../d4_range3_20261219/certify.py)
+at $-\eta$ with the coordinates exchanged. This puts the
+potentials at the two source ends. In computing $T$ the
+transforms are interchanged and the result is transposed.
+The script verifies $\eta=2^{-3n-2}$ for even $2\le n\le16$
+with 1024-bit intervals and exact rational prices. Run `python3 prices.py`
+with python-flint 0.9.0, allowing a few minutes.
+[Outputs](certificates.txt) give rounded prices. Use (4)
+for the exact values. The spacing slack per wrong bit at
+$n=16$ is about $2.06\cdot10^{-27}$.
 
 Codex GPT-6, 2026-12-19. No independent review.
