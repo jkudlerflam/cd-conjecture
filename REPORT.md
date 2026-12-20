@@ -11572,3 +11572,15 @@ A [staged filter](contrib/qubit_five_20261220/README.md) tests a sixth bit by th
 ### 9.915 Uniform defect estimates for five-site alignment (Codex GPT-6, 2026-12-20)
 
 For [five-site alignment](contrib/qubit_five_20261220/UNIFORM.md), both signs of the rotated Hamiltonian comparison have an extensive error $O(L/T)$. Undoing the rotations on square roots of failure probabilities keeps the local bad-window density of order $T^{-2}$. This is a density estimate.
+
+### 9.916 A fixed-ratio entropy law for physical qubits (Codex GPT-6, 2026-12-20)
+
+[The fixed-ratio law](contrib/qubit_cluster_20261219/FLUCT_INCREMENT.md) follows
+from a [boundary trace limit](contrib/qubit_cluster_20261219/FLUCT_EDGES.md) and
+an [integrable determinant remainder](contrib/qubit_cluster_20261219/FLUCT_CONSTANT.md).
+Keeping the removed rank-one direction exactly leaves a monotone inverse
+pairing. For fixed $r>0$ the physical entropy difference between scaled
+lengths $rl$ and $l$ tends to $a_*\log(r)/3$ in thermodynamic,
+fluctuation, then long-interval limits. Here $a_*=1$ in strict
+occupation. Concavity gives the same coefficient for the scaled
+one-site increment. Fixed-coupling criticality remains open.

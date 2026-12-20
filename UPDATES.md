@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-20 — A fixed-ratio entropy law for physical qubits
+
+[Doubling the interval](contrib/qubit_cluster_20261219/FLUCT_INCREMENT.md) adds
+$\log(2)/3$ to the actual entropy in strict occupation, including
+the untilted ground state, in ordered limits. The limiting entropy
+function has a convergent constant after subtracting its leading log.
+There is also a one-site increment law.
+
 ## 2026-12-20 — Uniform defect estimates for five-site alignment
 
 [Two local rotations](contrib/qubit_five_20261220/UNIFORM.md) give size-independent bounds on the physical defect densities of the four-state code. On compatible rings wrong joins have density $O(1/T)$ and bad five-bit windows $O(1/T^2)$.
