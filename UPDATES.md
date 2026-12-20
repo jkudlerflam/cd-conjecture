@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Qubit pressure saturation controls the fluctuation state
+
+[Retaining the total count square](contrib/qubit_cluster_20261219/FLUCT_GAP.md)
+bounds the relative entropy of the occupied fluctuation
+modes against an oscillator Gibbs state by $o(R)$ on
+a long block of scaled length $R$, including a cold
+comparison for ground states.
+
 ## 2026-12-19 — Physical qutrit entropy with an unbounded logarithmic coefficient
 
 [On five-site qutrit interactions](contrib/d3_range5_20261219/LIMITS.md)

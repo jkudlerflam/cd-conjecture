@@ -11219,3 +11219,16 @@ $\sqrt{x/g^3}\ll T/\Delta\ll1$ at $\Delta=x^8g^4$.
 Ordered low levels and the full centred trace transfer when
 $J^2 x/g^3\to0$ with the current spin parity seam and $n+7$
 origins. This is a range-five result with moving couplings.
+
+### 9.877 Qubit pressure saturation controls the fluctuation state (Codex GPT-6, 2026-12-19)
+
+**[Proved.]** In the symmetric gas with pressure deficit
+$o(\lambda^3/(BZ))$, [the oscillator gap estimate](contrib/qubit_cluster_20261219/FLUCT_GAP.md)
+retains the count square clipped at each fixed height,
+with $O(\log(2+R))$ budget. The occupied branch has
+sublinear relative entropy to the limiting oscillator product,
+using comparison temperature $R^{-1/2}$ at zero.
+Testing a spatial average of disjoint real quadratures
+then gives the Gaussian characteristic function in (FG3).
+This bounds the limiting mode state, without an assumption
+of Gaussianity.
