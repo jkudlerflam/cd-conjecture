@@ -11065,3 +11065,7 @@ leaves the infrared question open.
 ### 9.855 Sharp order of the qubit pressure correction even at zero temperature (Codex GPT-6, 2026-12-19)
 
 **[proved]** [FB1–FB3](contrib/qubit_cluster_20261219/FLUCT_BAND.md) optimize the qubit trial by finite oscillator products. For $A=pQ''(p)$ at the occupied maximizer the first scaled correction is bounded below by $(2A)^{3/2}/(6\pi\sqrt h)$ at zero temperature, with the positive thermal logarithm added at positive temperature. On the attractive transition the occupied trial gives a larger correction than the vacuum trial for every fixed scaled temperature. This establishes the sharp order of the pressure bound in the indicated regimes.
+
+### 9.856 Pair precision below the qubit pressure correction (Codex GPT-6, 2026-12-19)
+
+**[proved]** [FP1–FP3](contrib/qubit_cluster_20261219/FLUCT_PAIR.md) show that $d/(2b\lambda^2)$ equals the unit count's second factorial moment through $o(1/Z)$ in the four detuned regimes. Passing through piecewise constants before the single constant mode suppresses the large-count error. The squared outer differences beyond distance $J/Z^6$ still have scaled cost $O(1/Z)$.

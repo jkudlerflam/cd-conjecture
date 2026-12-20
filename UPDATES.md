@@ -2,6 +2,10 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Pair precision below the qubit pressure correction
+
+[Two successive projections](contrib/qubit_cluster_20261219/FLUCT_PAIR.md) recover the signed pair energy with scaled error $o(1/\sqrt B)$ and bound the kinetic energy down to a much shorter separation cutoff.
+
 ## 2026-12-19 — Sharp order of the qubit pressure correction even at zero temperature
 
 [The oscillator integral](contrib/qubit_cluster_20261219/FLUCT_BAND.md) gives a strictly positive correction of order $1/\sqrt B$ in scaled pressure throughout the occupied regime at zero temperature, and in all four regimes at fixed positive temperature. The occupied trial wins the comparison of the two trial values along attractive coexistence.
