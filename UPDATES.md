@@ -2,6 +2,10 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Separate near and far costs in the one-unit qubit energy
+
+[A sharper energy estimate](contrib/qubit_cluster_20261219/ROOT_UNIT.md) reaches $O(B^{-1/2})$ scaled error with a retained gradient cost and high-count reserve. It includes the signed pair contribution on both sides of resonance.
+
 ## 2026-12-19 — A count-weighted mode entropy estimate
 
 [A basis built from interval halves](contrib/qubit_cluster_20261219/WEIGHTED.md) bounds the resonant gas entropy by the gradient cost away from contacts plus $O(\lambda/\sqrt B)$ per site. A corresponding physical estimate controls every mode orthogonal to the constant one.

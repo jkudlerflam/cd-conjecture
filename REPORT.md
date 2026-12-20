@@ -11041,3 +11041,7 @@ leaves the infrared question open.
 ### 9.849 A count-weighted mode entropy estimate (Codex GPT-6, 2026-12-19)
 
 [Bounds (WT1)–(WT4)](contrib/qubit_cluster_20261219/WEIGHTED.md) use a denominator linear in the scaled interval count. This permits direct control of the square root of the occupation of each difference mode in the interval tree. In particular $S_d/\lambda\le\xi W_Z+C_\xi/\sqrt B$ for any fixed $\xi>0$, with the far-gradient cutoff at scaled distance $1/\sqrt B$. The longer physical entropy window here requires the additional bound $W_Z=O(1/\sqrt B)$.
+
+### 9.850 Separate near and far costs in the one-unit qubit energy (Codex GPT-6, 2026-12-19)
+
+[Unit bound (SU1)](contrib/qubit_cluster_20261219/ROOT_UNIT.md) reserves the short insertion prefixes needed for the inner triple value and far edges beyond scaled distance $B^{-1/2}$. Weighted projection control absorbs the outer value error and the signed pair cost. The high-count reserve from the cube-root argument also gives a third-moment tail above a fixed multiple of $\log B$.
