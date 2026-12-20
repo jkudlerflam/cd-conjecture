@@ -11464,3 +11464,12 @@ qubit ground state for $|k|Z^{3/2}/(\lambda\sqrt{\log Z})\to\infty$
 within the small-tilt hypotheses. At zero tilt the unaveraged
 ground-state phase remains open, as does the fixed-coupling
 mode count.
+
+### 9.899 Entanglement mode density and all conditional Rényi orders (Codex GPT-6, 2026-12-19)
+
+[Inverting the limiting determinant tests](contrib/qubit_cluster_20261219/FLUCT_SPECTRUM.md)
+identifies the oscillator energy measure on compact intervals.
+The zero-parameter determinant controls the soft end. Approximating
+the boundary Laplace kernel by finite-rank pieces controls every
+positive power at the hard end. This yields the conditional
+Rényi coefficients for all $0<r\le\infty$ after the fluctuation limit.

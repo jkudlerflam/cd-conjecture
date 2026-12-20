@@ -2,6 +2,10 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Entanglement mode density and all conditional Rényi orders
+
+**[Proved for the occupied fluctuation state.]** The [entanglement oscillator count](contrib/qubit_cluster_20261219/FLUCT_SPECTRUM.md) per unit energy and unit $\log l$ tends to $1/\pi^2$. Every fixed positive Rényi order $r$ has conditional logarithmic coefficient $(1+1/r)/6$. At order two, a negative half log-log term cancels the count contribution.
+
 ## 2026-12-19 — One third of the long-interval logarithm in the occupied qubit gas
 
 **[Proved in ordered limits.]** On the occupied branch at zero limiting scaled temperature, [interval entropy](contrib/qubit_cluster_20261219/FLUCT_LONG.md) on $lZ/\lambda$ physical qubits after subtracting $\tfrac12\log Z$ has coefficient $1/3$ in $\log l$. Send $\lambda\to0$ first and then $l\to\infty$. This holds after number averaging and for the actual state under the tilt or temperature conditions. The count alone contributes only $\tfrac12\log\log l+O(1)$ after subtraction.
