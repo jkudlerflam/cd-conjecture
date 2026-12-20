@@ -2,6 +2,10 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Measuring the entire qubit number-averaging cost with one mode
+
+**[Proved.]** At zero limiting scaled temperature, [one local coherent phase measurement](contrib/qubit_cluster_20261219/FLUCT_PHASE_COST.md) recovers the full entropy gain of number averaging up to $o(1)$. The same measurement works in every larger fixed scaled interval, including in untilted ground states. The result determines the correction from the measured law, which may itself vary.
+
 ## 2026-12-19 — Small qubit rotations at zero tilt and zero temperature
 
 **[Proved.]** On occupied fluctuation intervals, [all rotations by bounded multiples of $1/\sqrt Z$](contrib/qubit_cluster_20261219/FLUCT_SMALL_ROTATIONS.md) cost vanishing trace distance even at zero tilt as $t\to0$. One can pinch counts into boxes slightly narrower than $\sqrt Z$ at vanishing entropy cost.

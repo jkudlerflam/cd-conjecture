@@ -11493,3 +11493,13 @@ controls all bounded scaled rotations. A parent projection
 and dyadic angular decomposition remove the need for a rate
 in the count pinching step. This covers the occupied branch
 at zero tilt and zero temperature.
+
+### 9.902 Measuring the entire qubit number-averaging cost with one mode (Codex GPT-6, 2026-12-19)
+
+[Local data processing and a matching remote estimate](contrib/qubit_cluster_20261219/FLUCT_PHASE_COST.md)
+give the exact entropy correction from the angular relative
+entropy of one filtered mode. A pinching into count boxes and
+conditional independence of the excitation register remove
+the need for the phase distribution to be nearly uniform.
+Translation covariance identifies the remote and local angular
+costs. This covers zero tilt and attractive coexistence.
