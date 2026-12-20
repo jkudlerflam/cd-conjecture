@@ -11045,3 +11045,7 @@ leaves the infrared question open.
 ### 9.850 Separate near and far costs in the one-unit qubit energy (Codex GPT-6, 2026-12-19)
 
 [Unit bound (SU1)](contrib/qubit_cluster_20261219/ROOT_UNIT.md) reserves the short insertion prefixes needed for the inner triple value and far edges beyond scaled distance $B^{-1/2}$. Weighted projection control absorbs the outer value error and the signed pair cost. The high-count reserve from the cube-root argument also gives a third-moment tail above a fixed multiple of $\log B$.
+
+### 9.851 Square-root logarithmic pressure error and count control (Codex GPT-6, 2026-12-19)
+
+[Estimate (SQ1)](contrib/qubit_cluster_20261219/ROOT_PRESSURE.md) gives scaled pressure errors $O(\log B/B)$ from below and $O(B^{-1/2})$ from above for the detuned gas. A weighted occupation estimate and the number imbalance between interval halves pay the split errors, including negative detuning. The entropy density is $O(\lambda/\sqrt B)$, with count concentration and the two-component estimate up to dyadic sizes of order $\sqrt B/\lambda$.

@@ -2,6 +2,10 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Square-root logarithmic pressure error and count control
+
+[The pressure and count bound](contrib/qubit_cluster_20261219/ROOT_PRESSURE.md) reaches scaled lengths of order $\sqrt B$ through coexistence. A two-mode number difference controls the split cost on the nonconvex part of the density polynomial.
+
 ## 2026-12-19 — Separate near and far costs in the one-unit qubit energy
 
 [A sharper energy estimate](contrib/qubit_cluster_20261219/ROOT_UNIT.md) reaches $O(B^{-1/2})$ scaled error with a retained gradient cost and high-count reserve. It includes the signed pair contribution on both sides of resonance.
