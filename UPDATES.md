@@ -2,6 +2,10 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-20 — A single high cost for the six-qubit alignment
+
+[Changing the last datum](contrib/qubit_seven_20261219/SHARED.md) removes a divergent diagonal scale. The two six-qubit moves now have the same seven-unit virtual energy in all 37 allowed surroundings.
+
 ## 2026-12-20 — Five-state word alignment on six consecutive qubits
 
 [Two reversible moves](contrib/qubit_seven_20261219/LOCK.md) charge both possible phase switches in the five-state qubit encoding. The resulting six-site interaction has a uniform energy comparison. Simulating an arbitrary five-state bond at this support is a separate problem.

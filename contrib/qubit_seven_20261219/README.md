@@ -8,7 +8,8 @@ three sizes, using a weighted penalty at seven sites.
 simultaneous limits, giving logarithmic coefficient $n/6$
 on seven-site interactions and [$13/3$ in a six-site
 example](THIRTEEN.md). A [six-site alignment](LOCK.md) enforces
-the five-state word space with two reversible pairs.
+the five-state word space with two reversible pairs. A
+[change of one bit](SHARED.md) combines the two large penalties.
 
 ## Claim and status
 

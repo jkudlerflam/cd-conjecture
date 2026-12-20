@@ -11540,3 +11540,7 @@ The [four-state compiler applied to both charge-thirteen points](contrib/qubit_s
 ### 9.907 Five-state word alignment on six consecutive qubits (Codex GPT-6, 2026-12-20)
 
 [Six-site alignment](contrib/qubit_seven_20261219/LOCK.md) uses a difference of left and right projectors times the same five-bit replacement. A single virtual marker forces a unique return and the two wrong joins remain at unit energy. A local rotation gives errors $O(T^2 Q+L/T)$ against the diagonal penalties, with leading marker price $T^4$. This controls the full word space, with no new central-charge assertion.
+
+### 9.908 A single high cost for the six-qubit alignment (Codex GPT-6, 2026-12-20)
+
+The [modified five-word space](contrib/qubit_seven_20261219/SHARED.md) needs only one six-site penalty with weights 1 and 3, two reversible transitions and a bounded correction. A circuit gives $T^2Q+D$ up to $O(TQ+L/T)$ in form, where $D$ counts exactly the two phase errors. This simplifies the sector selection without yet simulating the parent dynamics.
