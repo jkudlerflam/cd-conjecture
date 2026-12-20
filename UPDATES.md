@@ -2,6 +2,10 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Four physical states reach leading free charge ten
+
+[Proved with computer assistance.] Two [nearest-neighbour twenty-bit members](contrib/d4_bidirectional_20261219/TEN.md) select period 24 and have $c_L=c_R=10$ in the infinite leading band. The physical interval entropy is $(10/3+o(1))\log\ell$ on $24\ell$ sites in a moving window. The 32-pair bonds need precise tuning and have very small speeds. Unbounded growth at four states and a microscopic fixed-coupling CFT remain open.
+
 ## 2026-12-19 — Growing physical qubit intervals reduce to one mode
 
 [Proved.] In the [angular critical window](contrib/qubit_cluster_20261219/GROWING.md) the physical entropy outside the constant spatial mode is $o(1)$ for intervals of $R/\lambda$ sites with $1\le R=o(\log^{1/3}(1/\lambda))$. This holds through zero tilt and zero temperature. The number-averaged entropy agrees with the actual count entropy to $o(1)$.

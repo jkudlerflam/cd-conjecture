@@ -175,7 +175,16 @@ including both spin parities and the Casimir shift holds in a
 joint limit with size-dependent controls and vanishing velocity.
 A growing count and the fixed-coupling conformal limits remain open.
 
-A separate [four-state two-route shift](contrib/d4_bidirectional_20261219/NINE.md)
+A [four-state nearest-neighbour bond](contrib/d4_bidirectional_20261219/TEN.md)
+with a finite wall pin and two ordinary shifts gives **leading free
+$c_L=c_R=10$** on twenty bits per 24 sites. It has 32 reversible
+pairs, with a 90-digit common denominator in one example. Its
+wall order persists at sufficiently separated fixed couplings.
+The physical interval entropy on $24\ell$ sites is
+$(10/3+o(1))\log\ell$ for $1\ll\ell\ll\lambda^{-1/2}$ in the
+stated moving window. The smallest speeds are of order $10^{-164}$.
+
+The simpler [four-state two-route shift](contrib/d4_bidirectional_20261219/NINE.md)
 reaches **leading free $c_L=c_R=9$** with nearest-neighbour
 interactions and eighteen bits per twenty-two sites.
 [Fourteen](contrib/d4_bidirectional_20261219/SEVEN.md) and

@@ -10907,3 +10907,20 @@ a small norm error bounds the mean orthogonal occupation
 by $O(R^3/B+R\sqrt\lambda)$ on $R/\lambda$ sites.
 Neumann mode costs show vanishing orthogonal entropy
 for $R=o(B^{1/3})$. No phase law is assumed.
+
+### 9.831 Four physical states reach leading free charge ten (Codex GPT-6, 2026-12-19)
+
+[Proved with computer assistance.] The [two-control
+construction](contrib/d4_bidirectional_20261219/TEN.md)
+passes the full spacing test, including the tail from
+65, and has ten simple unit Pfaffian roots for both
+exact tuples. Twenty Majoranas move each way in the
+leading coefficient. A 90-digit common denominator
+suffices in one example. The five speed magnitudes
+are distinct and of order $10^{-164}$ in cell units.
+At the fixed positive pin, sufficiently separated
+finite couplings give period 24 order. The entropy
+coefficient $10/3$ holds for $U\ge\lambda^{-6}$ and
+$1\ll\ell\ll\min(J,\lambda^{-1/2})$ in invariant
+physical ground states on $24J$ sites. These are
+finite members.
