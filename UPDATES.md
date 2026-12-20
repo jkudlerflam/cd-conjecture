@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Shorter rational specifications at leading charges four to eight
+
+**[Proved with computer-assisted examples.]**
+[Jointly chosen ratios](contrib/d4_bidirectional_20261219/RATIONAL.md)
+give leading charges seven and eight with 41- and
+51-digit common denominators. At six a 21-digit
+denominator costs a nearly thirtyfold walk spread.
+
 ## 2026-12-19 — Sixteen bits and leading free charge eight with four states
 
 **[Proved with a computer-assisted example.]** A

@@ -10760,3 +10760,12 @@ competing lengths pass a spacing comparison.
 The leading absolute speeds in cell units are
 of order $10^{-94}$ and have ratio 1.19101.
 This is a finite four-state member.
+
+### 9.818 Shorter rational specifications at leading charges four to eight (Codex GPT-6, 2026-12-19)
+
+**[Proved with computer-assisted examples.]**
+[Alternative rational points](contrib/d4_bidirectional_20261219/RATIONAL.md)
+pass the full arc and spacing tests. At twelve bits
+the denominator length trades against the ratio of
+walk magnitudes. The shorter descriptions do not
+establish improved tolerance to independent errors.
