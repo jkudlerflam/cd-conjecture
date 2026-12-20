@@ -11053,3 +11053,7 @@ leaves the infrared question open.
 ### 9.852 Physical qubit interval states and entropy through the square-root window (Codex GPT-6, 2026-12-19)
 
 [Square-root interval law](contrib/qubit_cluster_20261219/ROOT_COUNT.md) for $|k|=O(\lambda)$ under the shifted detuned hypotheses. A bound on individual atoms of the occupied count law gives entropy convergence even for $R/\sqrt B$ tending to zero arbitrarily slowly. The vacuum and Poisson mixture entropy $H_2(a)+(a/2)\log(2\pi e_{\rm nat}pR)+o(1)$ is also the physical entropy under the [thermal or tilt test](contrib/qubit_cluster_20261219/ROOT_PHASE.md), now allowing $|k|B^{3/4}/(\lambda\sqrt R)\to\infty$. The proof compares constant modes of overlapping intervals by swapping only the ends.
+
+### 9.853 Qubit length doubling with matched bond dimensions at 512 sites (Codex GPT-6, 2026-12-19)
+
+**[numerical]** [Six independently implemented solver records](contrib/qubit_512_20261219/README.md) give open-chain 256-to-512 entropy slopes at matched χ. The same-parity means over the central 13 cuts give 1.300 (p153c) and 1.337 (sym40) at χ = 768, close to the 512 profile fits 1.288 and 1.326. At this χ changing the 256 parity moves either slope by less than 0.018. The change of at least 0.54 on increasing χ from 512 dominates. The 512 series has just one sector per model and a single sweep at 768. This does not establish a limiting Virasoro charge.

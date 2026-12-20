@@ -1,0 +1,24 @@
+{
+  "files": [
+    "contrib/qubit_512_20261219/survey.py",
+    "contrib/typhon_d2_c2_reproduction_20261211/run.py",
+    "contrib/typhon_d2_c2_reproduction_20261211/z2mps.py",
+    "contrib/typhon_d2_c2_reproduction_20261211/plans/p153c_L512_P0.json",
+    "contrib/typhon_d2_c2_reproduction_20261211/plans/sym40_L512_P1.json",
+    "contrib/typhon_d2_c2_reproduction_20261211/plans/p153c_L256_P0.json",
+    "contrib/typhon_d2_c2_reproduction_20261211/plans/p153c_L256_P1.json",
+    "contrib/typhon_d2_c2_reproduction_20261211/plans/sym40_L256_P0.json",
+    "contrib/typhon_d2_c2_reproduction_20261211/plans/sym40_L256_P1.json"
+  ],
+  "command": [
+    "python",
+    "contrib/qubit_512_20261219/survey.py",
+    "contrib/typhon_d2_c2_reproduction_20261211/plans/p153c_L512_P0.json",
+    "contrib/typhon_d2_c2_reproduction_20261211/plans/sym40_L512_P1.json",
+    "contrib/typhon_d2_c2_reproduction_20261211/plans/p153c_L256_P0.json",
+    "contrib/typhon_d2_c2_reproduction_20261211/plans/p153c_L256_P1.json",
+    "contrib/typhon_d2_c2_reproduction_20261211/plans/sym40_L256_P0.json",
+    "contrib/typhon_d2_c2_reproduction_20261211/plans/sym40_L256_P1.json"
+  ],
+  "seed": null
+}
