@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — The two wall shifts give an exactly quadratic Majorana interaction
+
+**[Proved.]** For [the coherent wall moves](contrib/d4_bidirectional_20261219/QUADRATIC.md)
+at strict even spacing the two length transfers
+give a free quadratic coefficient. The relative
+phase cancels all three-Majorana terms in the
+interference. The proof allows asymmetric walks.
+
 ## 2026-12-19 — Two coherent wall shifts between neighboring four-state readers
 
 **[Proved.]** With [two endpoint-conditioned shifts](contrib/d4_bidirectional_20261219/HANDOFF.md)

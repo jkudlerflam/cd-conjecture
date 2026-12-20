@@ -10671,3 +10671,15 @@ spacing the remaining second-order coefficient
 is the compression of two positive inverse forms
 with negative sign. This goes beyond the ordinary
 single-bit wall shift.
+
+### 9.810 The two wall shifts give an exactly quadratic Majorana interaction (Codex GPT-6, 2026-12-19)
+
+**[Proved.]** The [extension and deletion formula](contrib/d4_bidirectional_20261219/QUADRATIC.md)
+for the four-state reader gives a difference
+of two outer-product integrals. The inserted
+computational bits make the four self-returns
+scalar after beta projection. The adjoint sum
+keeps exactly the single-Majorana vectors on
+each side, giving a quadratic chain with full
+parity strings. No rank or crossing count is
+assumed.
