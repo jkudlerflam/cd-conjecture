@@ -11017,3 +11017,7 @@ leaves the infrared question open.
 ### 9.843 Full third moment of resonant qubit gas counts (Codex GPT-6, 2026-12-19)
 
 [Interior-tag estimate (IM1)](contrib/qubit_cluster_20261219/INTERIOR.md) yields $\mathbb E[N^3;N\ge n_*]\le C J^3\log(e_{\rm nat}J)m$ on every $J$-site interval of the symmetric gas, charging only the specified interior insertion intervals. Under the detuned pressure assumptions the intermediate-length concentration and binomial comparison then control truncated moments of arbitrary fixed degree on dyadic lengths up to $2B^{1/3}/\lambda$.
+
+### 9.844 Factorial energy bounds with adaptive triple radii (Codex GPT-6, 2026-12-19)
+
+[Estimate (FU1)](contrib/qubit_cluster_20261219/UNIT_BOX.md) at $J=\lfloor1/\lambda\rfloor$ for the detuned gas. Pair energy follows the full second factorial moment. The critical lower bound retains the sharp third factorial coefficient through any fixed multiple of $\log B$ particles and a positive cubic coefficient above. An adaptive outer radius and a weighted cross-term estimate reduce the scaled errors to $O(B^{-1/3})$.
