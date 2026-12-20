@@ -11361,3 +11361,13 @@ There are 13 reversible pairs with a scalar B walk. The
 two released walkers have no assumed internal memory.
 This is an unrestricted fixed-ring high reduction. No free
 charge or microscopic CFT is inferred.
+
+### 9.889 All tape lengths from the split-price pair (Codex GPT-6, 2026-12-19)
+
+[Equations (8)–(9)](contrib/d4_split_prices_20261219/SPACING.md)
+select intervals of exactly $n$ free bits after a marker with
+two guards. The first comparison excludes shared guards.
+At fourth order the two independent scalar walks give a
+strict supporting price, with a separate bound for the
+single-marker ring. Reading and coupling the retained bits
+remain open in this version.

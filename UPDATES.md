@@ -2,6 +2,13 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — All tape lengths from the split-price pair
+
+The [13-pair chain](contrib/d4_split_prices_20261219/SPACING.md)
+selects any positive tape length on $J\ge2$ compatible cells
+in its successive limits. A lone marker gives a triangular
+restriction of the two free walks.
+
 ## 2026-12-19 — A simultaneous two-sided release on four states
 
 A [new four-state bond](contrib/d4_split_prices_20261219/SPLIT.md)

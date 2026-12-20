@@ -96,3 +96,7 @@ linked high reductions. No external inputs, computation
 or independent review for (1). The claim is restricted
 to these run terms and does not rule out four-state
 correlated emissions.
+
+[The spacing proof](SPACING.md) selects every prescribed
+positive tape length with the scalar walkers. The single-marker
+competitor has a triangular walk domain.
