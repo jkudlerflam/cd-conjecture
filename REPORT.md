@@ -11138,3 +11138,16 @@ on $28\ell$ sites is $(4+o(1))\log\ell$ in one-site invariant
 ground states on $28J$ sites as $\lambda\downarrow0$.
 One input needs a 144-digit common denominator. This
 does not show unbounded charge or a fixed-coupling CFT.
+
+### 9.871 Recorded pair launch on five consecutive qutrits (Codex GPT-6, 2026-12-19)
+
+**[Proved, ordered penalty limits on fixed rings.]** The
+[five-site qutrit bond](contrib/d3_range5_20261219/LOW.md)
+changes $00CCC11$ to $\sum_s C s CC s C s$ with amplitude
+$-x^4$. Shortening the left guard virtually implements the
+six-letter exclusion needed for a moving head $C s$. On a
+two-tape trajectory the limiting far turns are $gX,gY$
+with additional scalar endpoint costs. Both are derived in
+the physical Hilbert space. Direct column tests passed 769
+neutral and 63,496 mobile cases. The bond has 101 generic
+reversible pairs and a large hierarchy.
