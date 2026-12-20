@@ -2,6 +2,10 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-20 — Charge thirteen on six consecutive qubits
+
+A [six-site qubit interaction](contrib/qubit_seven_20261219/THIRTEEN.md) has physical entropy coefficient $13/3$ on growing intervals. It uses the two certified four-state inputs, an additional penalty scale and 150 qubits per selected cell. This leaves the nearest-neighbour question open.
+
 ## 2026-12-19 — A fixed nonzero scaled tilt dephases the full qubit interval
 
 **[Proved in trace norm.]** For $K=|k|Z^{3/2}/\lambda$ the [full number-diagonal interval state](contrib/qubit_cluster_20261219/FLUCT_THRESHOLD.md) now holds at $\liminf K>0$, including ground states. A local angular velocity has vanishing conditional bias by remote independence. Absolute entropy needs a separate tail estimate.

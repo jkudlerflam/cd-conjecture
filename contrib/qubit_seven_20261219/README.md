@@ -6,7 +6,8 @@ controls the unrestricted free energy and low levels for all
 three sizes, using a weighted penalty at seven sites.
 [Physical entropy and pressure](MATCHING.md) transfer in
 simultaneous limits, giving logarithmic coefficient $n/6$
-on seven-site interactions and 2 in a six-site example.
+on seven-site interactions and [$13/3$ in a six-site
+example](THIRTEEN.md).
 
 ## Claim and status
 
