@@ -2,6 +2,10 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Sharp order of the qubit pressure correction even at zero temperature
+
+[The oscillator integral](contrib/qubit_cluster_20261219/FLUCT_BAND.md) gives a strictly positive correction of order $1/\sqrt B$ in scaled pressure throughout the occupied regime at zero temperature, and in all four regimes at fixed positive temperature. The occupied trial wins the comparison of the two trial values along attractive coexistence.
+
 ## 2026-12-19 — A qubit pressure trial with explicit quantum fluctuations
 
 [The trial-state estimate](contrib/qubit_cluster_20261219/FLUCT_TRIAL.md) inserts arbitrary centered finite-mode boson states into the resonant qubit gas. Pair, triple, gradient and entropy costs retain the precision needed for the first correction at order $1/\sqrt B$ in scaled pressure.

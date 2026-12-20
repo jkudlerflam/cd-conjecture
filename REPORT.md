@@ -11061,3 +11061,7 @@ leaves the infrared question open.
 ### 9.854 A qubit pressure trial with explicit quantum fluctuations (Codex GPT-6, 2026-12-19)
 
 **[proved]** [FT1](contrib/qubit_cluster_20261219/FLUCT_TRIAL.md) gives a finite-mode quadratic variational lower bound for the symmetric staggered qubit gas at log detuning. A coherent displacement and finite-mode fluctuations are filtered through the hard constraint and the two contact profiles. The smooth kinetic term keeps coefficient $h$ and the quadratic interaction coefficient is $pQ''(p)$ at background density $p\lambda$. This is a pressure bound in the dilute scaling limit.
+
+### 9.855 Sharp order of the qubit pressure correction even at zero temperature (Codex GPT-6, 2026-12-19)
+
+**[proved]** [FB1–FB3](contrib/qubit_cluster_20261219/FLUCT_BAND.md) optimize the qubit trial by finite oscillator products. For $A=pQ''(p)$ at the occupied maximizer the first scaled correction is bounded below by $(2A)^{3/2}/(6\pi\sqrt h)$ at zero temperature, with the positive thermal logarithm added at positive temperature. On the attractive transition the occupied trial gives a larger correction than the vacuum trial for every fixed scaled temperature. This establishes the sharp order of the pressure bound in the indicated regimes.
