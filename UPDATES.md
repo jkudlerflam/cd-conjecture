@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — A fixed pin for the leading-nine wall shifts
+
+**[Proved, fixed-ring reduction.]** A
+[modified four-state source](contrib/d4_bidirectional_20261219/FIXED.md)
+keeps the wall pin at one and moves the spectator
+to first order. It uses 24 reversible pairs and
+retains both leading-nine transfers.
+
 ## 2026-12-19 — Physical four-state entropy with logarithmic coefficient three
 
 **[Proved, simultaneous limits.]** Both

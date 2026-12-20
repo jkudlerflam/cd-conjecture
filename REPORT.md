@@ -10822,3 +10822,13 @@ spectator price still bounds discarded sites.
 The interval coefficient is three at eighteen bits
 and $8/3$ at sixteen. This leaves the infinite-interval
 limit at fixed couplings open.
+
+### 9.824 A fixed pin for the leading-nine wall shifts (Codex GPT-6, 2026-12-19)
+
+**[Proved, fixed-ring reduction.]**
+[Projecting the new swap source](contrib/d4_bidirectional_20261219/FIXED.md)
+onto the pinned vector leaves only one route
+through the excited pin in each shift direction.
+These returns and the earlier spectator add only
+scalars in the retained space. This removes the
+diverging pin at a cost of two extra transitions.
