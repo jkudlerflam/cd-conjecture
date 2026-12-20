@@ -2,6 +2,13 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Local control of the three qutrit penalties
+
+The [five-site qutrit comparison](contrib/d3_range5_20261219/HIGH.md)
+now places the high reductions on one schedule independent of
+ring length. It retains the launch, both turns and local
+costs for every guard failure.
+
 ## 2026-12-19 — Unbounded leading free charge on five consecutive qutrits
 
 The [three-state pair source](contrib/d3_range5_20261219/BAND.md)

@@ -113,6 +113,7 @@ $x,g$ as $z$ grows.
 
 [Penalty reduction and recorded launch](LOW.md).
 [Spacing, effective spin term and mode count](BAND.md).
+[Uniform local comparison of the high penalties](HIGH.md).
 [Direct column tests](check.py) assemble the cyclic matrix
 elements from (1), project the successive penalties and solve
 the finite positive blocks. Run `python3 model.py` and `python3 check.py`

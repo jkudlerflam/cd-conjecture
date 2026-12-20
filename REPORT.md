@@ -11165,3 +11165,16 @@ the reflected row differences. [Interval tests](contrib/d3_range5_20261219/certi
 cover $n=2,4,\ldots,16$ at $\eta=2^{-3n-2}$.
 The physical range is five consecutive sites. No fixed-coupling
 microscopic CFT or nearest-neighbour result follows.
+
+### 9.873 Local control of the three qutrit penalties (Codex GPT-6, 2026-12-19)
+
+**[Proved.]** For the five-site qutrit family use
+$g=x^{1/8}$, $K=x^{-12}$, $z=x^{-64}$. The
+[local high comparison](contrib/d3_range5_20261219/HIGH.md)
+uses a C-preserving basis change and two bounded-radius
+rotations. Overlapping guards form only bounded high
+components after one emission. The projected inverse can
+be used locally even though the individual high matrices
+need not commute. Guard costs and local errors $O(x^{10})$
+remain, smaller than both the $x^8$ spacing and $x^{17/2}$
+spin scales for the errors.
