@@ -2,6 +2,13 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — A distant reference for the qubit number phase
+
+At vanishing scaled temperature [a remote phase measurement](contrib/qubit_cluster_20261219/FLUCT_REGISTER.md)
+makes the occupied amplitudes smooth in count after removal
+of a linear phase. The count and measured angle have vanishing
+mutual information.
+
 ## 2026-12-19 — The collective phase at vanishing qubit tilt
 
 A [smooth-mode measurement](contrib/qubit_cluster_20261219/FLUCT_ANGLE.md)

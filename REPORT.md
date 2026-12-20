@@ -11326,3 +11326,15 @@ a variation error $O(\lambda/(|k|Z^{3/2})+Z^{-1/2})$ for
 the filtered phase of a physical collective mode. The phase
 measurement alone does not yet establish number averaging
 of the full interval.
+
+### 9.886 A distant reference for the qubit number phase (Codex GPT-6, 2026-12-19)
+
+[FR1–FR3](contrib/qubit_cluster_20261219/FLUCT_REGISTER.md)
+keep the total count register and use an exterior coherent
+measurement. A discrete gradient estimate costs $C_R/Z$,
+with arbitrarily slowly growing $C_R$. Full-line purity and
+compactness give integrated trace independence of the local
+diagonal blocks and the exterior angle, plus a conditional
+count entropy bound. This holds on subsequences of positive
+occupied weight, including at zero tilt where the angle law
+is not selected.
