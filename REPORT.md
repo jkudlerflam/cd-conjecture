@@ -11077,3 +11077,7 @@ leaves the infrared question open.
 ### 9.858 Thermal-scale qubit excitation modes (Codex GPT-6, 2026-12-19)
 
 **[proved]** [FM1–FM3](contrib/qubit_cluster_20261219/FLUCT_MODES.md) recover the continuum Neumann modes on $R Z/\lambda$ sites for fixed $R$ by testing the retained edges against sine functions. Piecewise-constant difference modes bound the entropy cost of all block constants together by $O(\log(2+R))$ per block. No logarithm of the diverging background population is charged per block.
+
+### 9.859 Coexisting branches in the qubit fluctuation energy (Codex GPT-6, 2026-12-19)
+
+**[proved]** [FC1–FC3](contrib/qubit_cluster_20261219/FLUCT_CELLS.md) resolve the block by total count and retain all step-function count contrasts in the lower energy bound. On the occupied branch the coefficient is $pQ''(p)/2$ multiplying the centered field squares. On the vacuum branch the mass term is $-w$ per excitation. A diverging scaled pressure penalty forces the corresponding weight to zero.
