@@ -2,6 +2,10 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Exact support minimum for the two-control wall maps
+
+[An exhaustive rank test](contrib/d4_bidirectional_20261219/SUPPORT.md) rules out any seven ordinary matrix-unit pairs for the prescribed wall contractions at every nonzero real parameter choice. The minimum concerns this basis and these maps.
+
 ## 2026-12-19 — Nineteen reversible pairs at leading free charge nine
 
 [Growing one pin](contrib/d4_bidirectional_20261219/NINETEEN.md) permits the original six swaps and the earlier one-sided spectator on the four-state charge-nine bond. The physical entropy window is unchanged. The constant-pin version uses 21 pairs.

@@ -11117,3 +11117,7 @@ leaves the infrared question open.
 ### 9.868 Nineteen reversible pairs at leading free charge nine (Codex GPT-6, 2026-12-19)
 
 **[proved]** [The growing pin schedule](contrib/d4_bidirectional_20261219/NINETEEN.md) uses $g_w=\lambda^{-1}$ and $U\ge\lambda^{-6}$. The new pin difference changes no group and has zero allowed compression. Its first commutator with the high rotation still requires a high fault on at least one side. The total per-site error remains $O(\lambda^3)$ with 19 reversible matrix-unit pairs and the same active link.
+
+### 9.869 Exact support minimum for the two-control wall maps (Codex GPT-6, 2026-12-19)
+
+**[proved, computer-assisted]** [The support calculation](contrib/d4_bidirectional_20261219/SUPPORT.md) reduces 32 possible transitions to 16 complex column classes. For all 11440 seven-class subsets, adding the two target directions raises the rational rank by two even after forgetting two real coordinates. Eight pairs suffice by the explicit bond, leaving other realizations open.
