@@ -175,10 +175,12 @@ including both spin parities and the Casimir shift holds in a
 joint limit with size-dependent controls and vanishing velocity.
 A growing count and the fixed-coupling conformal limits remain open.
 
-A separate [four-state two-route shift](contrib/d4_bidirectional_20261219/EIGHT.md)
-reaches **leading free $c_L=c_R=8$** with nearest-neighbour
-interactions and sixteen bits per twenty sites. A
-[fourteen-bit member](contrib/d4_bidirectional_20261219/SEVEN.md) gives seven. The
+A separate [four-state two-route shift](contrib/d4_bidirectional_20261219/NINE.md)
+reaches **leading free $c_L=c_R=9$** with nearest-neighbour
+interactions and eighteen bits per twenty-two sites.
+[Fourteen](contrib/d4_bidirectional_20261219/SEVEN.md) and
+[sixteen](contrib/d4_bidirectional_20261219/EIGHT.md) bits give seven and eight.
+The
 22 reversible pairs include six swaps. The example needs a
 hierarchy of scales and finely specified ratios. It gives
 opposite movers at each crossing in the leading band.

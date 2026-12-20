@@ -2,6 +2,15 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Leading free charge nine at microscopic dimension four
+
+**[Proved with computer-assisted examples.]** Two
+[nearest-neighbour examples](contrib/d4_bidirectional_20261219/NINE.md)
+give leading $c_L=c_R=9$ in period 22, one with a
+65-digit common denominator and the other with
+speed ratio below 1.00027. Both have tiny velocities.
+The fixed-coupling CFT question remains open.
+
 ## 2026-12-19 — Shorter rational specifications at leading charges four to eight
 
 **[Proved with computer-assisted examples.]**

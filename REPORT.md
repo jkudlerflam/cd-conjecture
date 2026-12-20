@@ -10769,3 +10769,13 @@ pass the full arc and spacing tests. At twelve bits
 the denominator length trades against the ratio of
 walk magnitudes. The shorter descriptions do not
 establish improved tolerance to independent errors.
+
+### 9.819 Leading free charge nine at microscopic dimension four (Codex GPT-6, 2026-12-19)
+
+**[Proved with computer-assisted examples.]**
+[Two eighteen-bit walks](contrib/d4_bidirectional_20261219/NINE.md)
+pass unrestricted spacing and a degree-nine reciprocal
+Pfaffian test. The nine unit roots are simple.
+The speeds in the $\lambda^2$ coefficient are of order
+$10^{-124}$. Both examples are fixed-ring reductions
+with the same 22 reversible pairs.
