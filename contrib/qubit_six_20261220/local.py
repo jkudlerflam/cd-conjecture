@@ -17,6 +17,9 @@ def check(moves):
     assert joins - seven == {a+SOURCE+a for a in '01'}
     assert all(TARGET not in x for x in bits(6) if not weight(x))
     assert all(TARGET[i:] != TARGET[:-i] for i in range(1, 5))
+    # Each directed alignment move raises the marker count by exactly one.
+    assert all(SOURCE[i:] != TARGET[:-i] and TARGET[i:] != SOURCE[:-i]
+               for i in range(1, 5))
     print('phases', list(map(len, PHASE)), 'wrong joins', sorted(joins-seven))
     assert len(set(moves)) == len(moves)
     by_target = {}

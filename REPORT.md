@@ -11548,3 +11548,7 @@ The [modified five-word space](contrib/qubit_seven_20261219/SHARED.md) needs onl
 ### 9.909 Unbounded leading free charge on six consecutive qubits (Codex GPT-6, 2026-12-20)
 
 [Six consecutive qubits](contrib/qubit_six_20261220/README.md) now suffice for the alternating recorded family. A shared six-bit penalty and two alignment moves leave 217 complex emissions and 113 direct positions. An integer inverse and residual check certifies a contraction onto a full neighbourhood of the rotated top penalty in 625 real coordinates. The normalized parent eventually belongs to it for every fixed even $n$. Restoring parent units and taking the simulation limits first gives leading free $c_L=c_R=n/2$ with $5(n+6)$ origins. There are at most 315 reversible pairs and 44 diagonal positions. The interaction remains longer than nearest neighbour and uses several large ratios.
+
+### 9.910 Uniform low levels and pressure for the six-qubit simulation (Codex GPT-6, 2026-12-20)
+
+The [six-qubit full-space rotation](contrib/qubit_six_20261220/LOCAL.md) controls leakage into the extra cheap pattern as well as positive high tests and phase errors. A two-alignment return is diagonal even in the presence of cheap patterns. The odd alignment products change the marker count. This gives uniform trace and ordered-level comparisons for the certified neighbourhood with density error $O(R^{-2})$.

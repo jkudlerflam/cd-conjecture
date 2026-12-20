@@ -8,6 +8,8 @@ sufficiently large. No sector is imposed. The limiting spin
 description has $5(n+6)$ choices of origin. The construction uses
 large coefficient ratios and frozen origins. Its interacting CFT
 at fixed couplings and the nearest-neighbour problem remain open.
+A [local comparison](LOCAL.md) controls the pressure and low levels
+uniformly in ring size.
 
 The point is to simulate a **neighbourhood** of the leading penalty
 of the [alternating five-state chain](../d5_recorded_20261219/ALTERNATING.md).
