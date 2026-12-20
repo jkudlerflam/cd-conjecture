@@ -1,4 +1,5 @@
 """Two 18-bit walks with leading chiral charge nine."""
+from flint import arb
 from rational import check, ctx
 
 # (h00, h01=h10=1, h11, m, v) multiplied by the second entry.
@@ -21,4 +22,8 @@ SHORT = (
 if __name__ == "__main__":
     ctx.prec = 3900
     for row in (DECIMAL, SHORT):
-        check(18, "3.0302", "0.0024", row)
+        vs = check(18, "3.0302", "0.0024", row)
+        # Four conjugate pairs of roots plus the single real root at -1.
+        assert len(vs) == 5
+        D = arb.pi()/6*(2*sum(1/v for v in vs[:-1])+1/vs[-1])
+        print("thermal coefficient", D.str(10))

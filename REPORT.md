@@ -10800,3 +10800,13 @@ walls control a rotation through the displaced
 middle wall. At order two only the inverse move at
 the same wall can restore a perfect buffer.
 The comparison includes every physical sector.
+
+### 9.822 Thermodynamic response of the period-22 examples (Codex GPT-6, 2026-12-19)
+
+**[Proved, simultaneous limits.]**
+[Trace and level comparison](contrib/d4_bidirectional_20261219/THERMAL.md)
+uses the spectator price $\lambda^{3/2}$ as the
+smaller defect scale. The two opposite slopes at a
+soft momentum both enter the thermal sum. The result
+retains parity projections and the physical wall
+multiplicity on finite rings.

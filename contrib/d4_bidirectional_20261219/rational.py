@@ -57,6 +57,7 @@ def check(n, mu, s, data):
     assert all(abs(a-c) > 0 for j,a in enumerate(vs) for c in vs[:j])
     print(n, "digits", len(str(b)), "tail", tail, "norm", norm.str(10),
           "minimum", min(vs).str(10), "ratio", (max(vs)/min(vs)).str(9))
+    return vs
 
 
 if __name__ == "__main__":

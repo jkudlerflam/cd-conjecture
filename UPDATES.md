@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Thermodynamic response of the period-22 examples
+
+**[Proved, simultaneous limits.]** The
+[physical free energy and finite spectra](contrib/d4_bidirectional_20261219/THERMAL.md)
+match the paired band in moving windows. The charge-nine
+thermal coefficients per 22 sites exceed $8\times10^{123}$
+in the stated units because the modes are very slow.
+
 ## 2026-12-19 — A length-uniform comparison for displaced four-state walls
 
 **[Proved.]** With the [endpoint bond](contrib/d4_bidirectional_20261219/BLOCKS.md)
