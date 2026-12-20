@@ -11443,3 +11443,13 @@ identical bulk determinant. Its scalar determinant equals
 $e^{-L}(1+L/2)$. The extra logarithm combines with the constant
 Schur complement to recover the physical count variance. This
 step is for the limiting field at zero scaled temperature.
+
+### 9.897 An entropy determinant with a linear zero and a matrix jump (Codex GPT-6, 2026-12-19)
+
+[The endpoint calculation](contrib/qubit_cluster_20261219/FLUCT_FISHER.md)
+keeps the whole interval Hilbert space and rotates only the
+singular directions near zero. A weighted cross-boundary
+estimate bounds the log determinant changes. The two scalar
+products follow by the corner minor identity. This covers
+the exponent sum one in the occupied zero-temperature
+determinant for each fixed integral parameter.

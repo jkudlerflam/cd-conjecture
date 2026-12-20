@@ -2,6 +2,10 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — An entropy determinant with a linear zero and a matrix jump
+
+**[Proved.]** For fixed $0\le u<1$ the [occupied interval determinant](contrib/qubit_cluster_20261219/FLUCT_FISHER.md) has log coefficient $1/2+2(\operatorname{arctanh}(u)/\pi)^2$ with bounded remainder. Grouping the continuum into full cell spaces reduces the singular contribution to two explicit scalar determinants.
+
 ## 2026-12-19 — Combining the qubit count and conditional entropy determinants
 
 **[Proved.]** At zero scaled temperature a [two by two interval determinant](contrib/qubit_cluster_20261219/FLUCT_DET.md) recovers the count variance and the full conditional entropy integrand to bounded log error at each fixed $u<1$. A first-order change of variables removes the singular mean constraint.
