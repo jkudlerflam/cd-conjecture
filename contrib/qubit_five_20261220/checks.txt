@@ -1,0 +1,4 @@
+phase sizes [4, 4, 4, 4, 4] switches ['001001', '010001', '011001', '101000', '110000', '111000']
+10100 01011 filtered 24 retained 20
+11100 11011 filtered 24 retained 20
+10000 01111 filtered 15 retained 25

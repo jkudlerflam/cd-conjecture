@@ -11564,3 +11564,7 @@ The [six-qubit full-space rotation](contrib/qubit_six_20261220/LOCAL.md) control
 ### 9.913 Fixed-coupling order of the six-qubit family (Codex GPT-6, 2026-12-20)
 
 [Lifting the detector criterion](contrib/qubit_six_20261220/ORDER.md) through the six-site simulation gives a positive incompatible-length cost, a common phase and low-level momentum replication at period $5(n+6)$. The large on-word basis transformation commutes exactly with translations. The physical five-site W projector detects Bragg mass $4\cos^2(\pi/(n+6))/(5(n+6))^2+O_n(t)$. The uniform schedule explicitly chooses the high ratios before their common scale. The fixed-coupling CFT remains open.
+
+### 9.914 Four-state word alignment with five consecutive qubits (Codex GPT-6, 2026-12-20)
+
+A [staged filter](contrib/qubit_five_20261220/README.md) tests a sixth bit by the cost of a virtual state. Exact checks cover all 128 locally admissible firing neighbourhoods. The bounded limit on fixed rings is half the wrong-join count, with $5\cdot 4^N$ zero modes on $5N$ qubits. This uses 18 diagonal entries, three reversible pairs and a large hierarchy.
