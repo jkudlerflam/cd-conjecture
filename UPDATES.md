@@ -2,6 +2,15 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Physical entropy coefficient three in the wider fixed-pin window
+
+**[Proved, simultaneous limits.]** With the
+[24-pair bond](contrib/d4_bidirectional_20261219/WINDOW.md) and
+$U\ge\lambda^{-6}$ the interval window extends to
+$1\ll\ell\ll\lambda^{-1/2}$ on $22\ell$ sites.
+The pin stays at one. The charge-nine thermal
+coefficients carry over.
+
 ## 2026-12-19 — A fixed pin for the leading-nine wall shifts
 
 **[Proved, fixed-ring reduction.]** A

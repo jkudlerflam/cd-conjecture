@@ -10832,3 +10832,15 @@ through the excited pin in each shift direction.
 These returns and the earlier spectator add only
 scalars in the retained space. This removes the
 diverging pin at a cost of two extra transitions.
+
+### 9.825 Physical entropy coefficient three in the wider fixed-pin window (Codex GPT-6, 2026-12-19)
+
+**[Proved.]** The
+[fixed-pin comparison](contrib/d4_bidirectional_20261219/WINDOW.md)
+includes both intermediate wall labels and the
+order-one path gap in each local rotation.
+The spectator gap now has scale $\lambda$ and the
+comparison error is $O(\lambda^3+U^{-1/2})$ per
+site. Period 22 holds at sufficiently separated
+fixed couplings. The entropy and thermal limits
+use changing couplings.
