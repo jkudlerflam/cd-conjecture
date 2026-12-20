@@ -1,0 +1,8 @@
+256 raw arms reciprocal 0.0190943 0.0190945
+256 raw arms free 0.0068212 0.0068235
+256 raw both reciprocal 0.0333977 0.0333979
+256 raw both free 0.0276589 0.0276753
+256 unit arms reciprocal 0.0156032 0.0156034
+256 unit arms free 0.0078506 0.0078523
+256 unit both reciprocal 0.0470536 0.0470538
+256 unit both free 0.0439932 0.0440135

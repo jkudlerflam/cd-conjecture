@@ -10977,3 +10977,15 @@ error .36000. Transferring its parameters to the even
 128-site state gives .84935. The results constrain the
 folded interpretation of these particular measurements
 without resolving the microscopic central charge.
+
+### 9.836 Two-channel constraints and held-out qubit flux at 256 (Codex GPT-6, 2026-12-19)
+
+[Numerical and conditional finite-array bounds.] On
+[the odd phase-1.53 data](contrib/qubit_p153_vertex_20261219/TWO256.md),
+a 3% two-channel budget requires overall speed ratio
+above 2.25 and a within-pair ratio above 1.045. The
+observed two-pair fit predicts the shorter covariances
+with error .09509. At fixed measured covariance arms
+the degree-zero local Gaussian fit gives .00561 on
+energy and .64006 on flux. This post hoc diagnostic
+leaves the infrared question open.

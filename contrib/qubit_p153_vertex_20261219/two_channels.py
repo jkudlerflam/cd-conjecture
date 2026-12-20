@@ -65,7 +65,10 @@ def bounds(L, rows):
     for r, eps in ((1.5, .10), (2, .051), (2.25, .033)):
         q = Tilt(L, rows, r, channels=2)
         print("global spread", r, "at", eps, "pieces depth", *q.cover(eps, .05), flush=True)
-    for r, eps in ((1.10, .033),):
+    # Retain the original 128-site budget. The 256-site two-channel
+    # witness clears 3%, and the separating tests are data dependent.
+    tests = ((1.10, .033),) if L == 128 else ((1.045, .030), (1.10, .024), (1.20, .018))
+    for r, eps in tests:
         q = Tilt(L, rows, r, channels=2)
         assert q.verify(arb(0), None, arb(str(eps)))
         print("within-pair spread", r, "at", eps)
