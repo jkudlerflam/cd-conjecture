@@ -11556,3 +11556,7 @@ The [six-qubit full-space rotation](contrib/qubit_six_20261220/LOCAL.md) control
 ### 9.911 Unbounded interval logarithms on six consecutive qubits (Codex GPT-6, 2026-12-20)
 
 [Physical sampling on six-site interactions](contrib/qubit_six_20261220/MATCHING.md) transfers both alternating five-state matching schedules. Taking $R^2\ge U/(\delta_s\eta)$ and $T\ge R^4$ keeps the extra energy density within $O(\delta_s\eta)$. Invariant low-excess states give coefficient $n/6$ on physical qubits. For $J^2\eta\to0$ finite levels match $5(n+6)$ copies of the appropriate periodic spin reference. All limits retain the parent parity and parameter conditions.
+
+### 9.912 Rational six-qubit matrices with certified precision (Codex GPT-6, 2026-12-20)
+
+[Rounded contraction in output coordinates](contrib/qubit_six_20261220/COMPILER.md) gives an exact rational error certificate for the six-site limiting bond. Choosing $R=\sqrt7 r$, $T=R^4$ with integer $r$ makes all simulation prefactors rational. Reapplying the 64 by 64 matrix to all encoded pairs checks the bound for two inputs at two scales. The finite-penalty error remains separate.

@@ -210,6 +210,9 @@ of the iteration.
 
 ## Reproduction and provenance
 
+The [rational compiler](COMPILER.md) generates the complete six-qubit
+matrix and checks the limiting bond to a requested precision.
+
 Run in this directory with Python 3.10 or later and NumPy.
 
 ```sh
