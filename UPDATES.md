@@ -2,6 +2,10 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-20 — Five-state word alignment on six consecutive qubits
+
+[Two reversible moves](contrib/qubit_seven_20261219/LOCK.md) charge both possible phase switches in the five-state qubit encoding. The resulting six-site interaction has a uniform energy comparison. Simulating an arbitrary five-state bond at this support is a separate problem.
+
 ## 2026-12-20 — Charge thirteen on six consecutive qubits
 
 A [six-site qubit interaction](contrib/qubit_seven_20261219/THIRTEEN.md) has physical entropy coefficient $13/3$ on growing intervals. It uses the two certified four-state inputs, an additional penalty scale and 150 qubits per selected cell. This leaves the nearest-neighbour question open.

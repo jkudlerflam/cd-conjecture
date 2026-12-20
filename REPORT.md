@@ -11536,3 +11536,7 @@ the previous diverging-tilt trace condition.
 ### 9.906 Charge thirteen on six consecutive qubits (Codex GPT-6, 2026-12-20)
 
 The [four-state compiler applied to both charge-thirteen points](contrib/qubit_seven_20261219/THIRTEEN.md) gives leading free $c_L=c_R=13$ with 150 origins on physical qubits. An added error per cell of order $\lambda^3$ preserves the growing entropy window, the thermal coefficient per 150 sites and the rescaled trace and level comparison for $J^2\lambda\to0$. The six-site interaction has a severe coefficient hierarchy. This is a finite member in changing-coupling limits.
+
+### 9.907 Five-state word alignment on six consecutive qubits (Codex GPT-6, 2026-12-20)
+
+[Six-site alignment](contrib/qubit_seven_20261219/LOCK.md) uses a difference of left and right projectors times the same five-bit replacement. A single virtual marker forces a unique return and the two wrong joins remain at unit energy. A local rotation gives errors $O(T^2 Q+L/T)$ against the diagonal penalties, with leading marker price $T^4$. This controls the full word space, with no new central-charge assertion.
