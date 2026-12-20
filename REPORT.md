@@ -11025,3 +11025,7 @@ leaves the infrared question open.
 ### 9.845 Reserving far gradients in the sharp qubit energy estimate (Codex GPT-6, 2026-12-19)
 
 [Estimate (RF1)](contrib/qubit_cluster_20261219/RESERVE.md) at $s\lfloor1/\lambda\rfloor$ sites. Reserving differences farther than $1/(\lambda B^{1/3})$ up to rounding in the tagged estimate changes the radial Cauchy-Schwarz cost by only $O(\log B)$. With $W$ the scaled far cost, the count-restricted orthogonal occupation is $O(s\lambda+(s^3/B)(W+B^{-1/3}))$.
+
+### 9.846 A dyadic qubit gas lower bound through the nonconvex region (Codex GPT-6, 2026-12-19)
+
+[Inequality (DS1)](contrib/qubit_cluster_20261219/SPLIT_BOX.md) for the symmetric gas in the detuned regimes. A function of count specified by truncated second differences has exactly centered binomial split errors. For large parent counts convexity controls their negative part. For bounded scaled count the far-gradient estimate absorbs the nonconvex loss. The resulting lower bound retains the actual cubic plus pair polynomial up to arbitrary fixed scaled density and grows at least quadratically above it.
