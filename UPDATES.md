@@ -2,6 +2,10 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — A rank-dependent kinetic lower bound for qubit packets
+
+[Testing by the ordered labels](contrib/qubit_cluster_20261219/PARTICLE_RANK.md) retains the gradient energy of a finite droplet when its particle count is comparable to $\sqrt{\log(1/\lambda)}$. The resulting lower bound is a one-variable variational problem.
+
 ## 2026-12-19 — Next term of the qubit vacuum threshold over all particle counts
 
 [The all-count theorem](contrib/qubit_cluster_20261219/PARTICLE_EDGE.md) gives the exact order $\delta^2\sqrt{\log(1/\delta)}$ term in the binding gain as $\delta=u_c-u$ tends to zero. A per-particle bound excludes more favourable packets of arbitrarily low mean density.

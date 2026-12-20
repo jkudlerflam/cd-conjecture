@@ -11101,3 +11101,7 @@ leaves the infrared question open.
 ### 9.864 Next term of the qubit vacuum threshold over all particle counts (Codex GPT-6, 2026-12-19)
 
 **[proved]** [PE1](contrib/qubit_cluster_20261219/PARTICLE_EDGE.md) sharpens the symmetric effective gas threshold. With $\Lambda=\log(1/\delta)$, $v=b^2/C_3$ and $p_0=b/C_3$, the gain over the free atom is $\delta^2[v\Lambda+4v^{3/2}\sqrt\Lambda/(3\pi\sqrt h\,p_0)+o(\sqrt\Lambda)]$. Conditioning the mode argument on occupied blocks controls the infimum over counts even when the repetition density vanishes.
+
+### 9.865 A rank-dependent kinetic lower bound for qubit packets (Codex GPT-6, 2026-12-19)
+
+**[proved]** [PR1–PR3](contrib/qubit_cluster_20261219/PARTICLE_RANK.md) couple the ordered-particle kinetic form to a pair count weighted by the particle rank. Summation by parts on labels and a weighted local factorial comparison retain a derivative of the test field. The bound needs no trial-state factorization or spatial localization assumption.
