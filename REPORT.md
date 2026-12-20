@@ -11097,3 +11097,7 @@ leaves the infrared question open.
 ### 9.863 Almost all particles of a near-optimal qubit packet see the occupied density (Codex GPT-6, 2026-12-19)
 
 **[proved]** [PS1–PS6](contrib/qubit_cluster_20261219/PARTICLE_SPLIT.md) give the kinetic and cell lower bounds with all errors proportional to density at attractive detuning. Two passes through the split bound first control the third moment tail, then remove a logarithmic loss using binomial substitution restricted to nonempty blocks. The control holds at the first correction scale per particle.
+
+### 9.864 Next term of the qubit vacuum threshold over all particle counts (Codex GPT-6, 2026-12-19)
+
+**[proved]** [PE1](contrib/qubit_cluster_20261219/PARTICLE_EDGE.md) sharpens the symmetric effective gas threshold. With $\Lambda=\log(1/\delta)$, $v=b^2/C_3$ and $p_0=b/C_3$, the gain over the free atom is $\delta^2[v\Lambda+4v^{3/2}\sqrt\Lambda/(3\pi\sqrt h\,p_0)+o(\sqrt\Lambda)]$. Conditioning the mode argument on occupied blocks controls the infimum over counts even when the repetition density vanishes.

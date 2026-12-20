@@ -2,6 +2,10 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Next term of the qubit vacuum threshold over all particle counts
+
+[The all-count theorem](contrib/qubit_cluster_20261219/PARTICLE_EDGE.md) gives the exact order $\delta^2\sqrt{\log(1/\delta)}$ term in the binding gain as $\delta=u_c-u$ tends to zero. A per-particle bound excludes more favourable packets of arbitrarily low mean density.
+
 ## 2026-12-19 — Almost all particles of a near-optimal qubit packet see the occupied density
 
 [The weighted split estimate](contrib/qubit_cluster_20261219/PARTICLE_SPLIT.md) bounds the fraction of particles in atypical boxes by $O(1/\sqrt B)$ at any fixed density tolerance, even for packets repeated at arbitrarily small mean filling.
