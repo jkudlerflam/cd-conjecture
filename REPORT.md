@@ -11005,3 +11005,7 @@ leaves the infrared question open.
 ### 9.840 Pair energy from growing qubit counts (Codex GPT-6, 2026-12-19)
 
 [Endpoint-to-pair comparison](contrib/qubit_cluster_20261219/BOX_PAIRS.md) for the symmetric gas with just critical form, density and detuning bounds (Q). Moving a pair out to separations $\asymp J/R^2$ and controlling short insertion intervals by three-particle exclusion gives $d/(2b\lambda^2)=\mathbb E[N(N-1)]/R^2+O(1/R)$ throughout $1\le R\le B^{1/7}$. The proof uses the cubic box lower bound before its equilibrium application.
+
+### 9.841 Count concentration through the qubit gas coexistence line (Codex GPT-6, 2026-12-19)
+
+[Count estimate (DB1)](contrib/qubit_cluster_20261219/DETUNED_BOX.md) for the symmetric gas at $u=u_c+\beta\lambda/B$. At negative $\beta$ bounded away from zero, the low-count first moment stays bounded and the high-count squared deviation from $pR$ is $O(R)$, both weighted by their event probabilities. On either side the cost of the disfavored component is proportional to the scaled distance from coexistence. The proof combines the cubic and factorial pair estimates with a packet upper bound and covers pressure deficits of order $\lambda^3 B^{-8/7}$.
