@@ -42,8 +42,12 @@ The physical interval entropy is
 $H_2(a)+(a/2)\log(2\pi e_{\rm nat}pR)+o(1)$ with occupied weight
 $a$ and scaled occupied density $p$, at positive limiting scaled
 temperature or [for $\liminf |k|\sqrt B/\lambda>0$ even at zero
-temperature](contrib/qubit_cluster_20261219/ROOT_PHASE.md). This is count entropy. At the
-[angular threshold](contrib/qubit_cluster_20261219/ANGULAR_ENDPOINT.md) the
+temperature](contrib/qubit_cluster_20261219/ROOT_PHASE.md). This is count entropy.
+At the same small tilt the [first pressure correction](contrib/qubit_cluster_20261219/FLUCT_SPIN.md)
+gives the bulk entropy at order $\lambda/\sqrt B$ and shifts the
+attractive transition toward lower chemical potential by an explicit
+order $1/\sqrt B$ in $w$. The old line selects the occupied branch.
+At the [angular threshold](contrib/qubit_cluster_20261219/ANGULAR_ENDPOINT.md) the
 possible normalized pressures after subtraction fill
 $[\sup_{p\ge0}(wp-2b\beta p^2),+\infty]$ as the approach varies.
 The mode count at the candidate filling remains open.

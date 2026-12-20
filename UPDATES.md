@@ -2,6 +2,10 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Physical qubit entropy coefficient and first shift of attractive coexistence
+
+[The first pressure correction and bulk entropy](contrib/qubit_cluster_20261219/FLUCT_SPIN.md) hold for physical qubits at $|k|=O(\lambda)$ through the quartet scale. The leading attractive coexistence line selects the occupied phase, with the crossover shifted toward smaller $w$ by an explicit positive multiple of $1/\sqrt B$ even at zero temperature.
+
 ## 2026-12-19 — Exact first correction to the resonant qubit gas pressure
 
 [The matching pressure formula](contrib/qubit_cluster_20261219/FLUCT_PRESSURE.md) gives the complete order $1/\sqrt B$ term at zero and positive scaled temperature in the four detuned regimes. The branch weights are supported on the maximizers after including the oscillator pressure.

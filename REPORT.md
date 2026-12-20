@@ -11085,3 +11085,7 @@ leaves the infrared question open.
 ### 9.860 Exact first correction to the resonant qubit gas pressure (Codex GPT-6, 2026-12-19)
 
 **[proved]** [FC4](contrib/qubit_cluster_20261219/FLUCT_PRESSURE.md) matches the Dirichlet trial by a Neumann excitation bound on increasingly long blocks. With $Z=\sqrt B$, $P_i=w p_i-Q(p_i)$, the scaled pressure equals $\max_i[P_i+F(Q'(p_i)-w,p_iQ''(p_i),t)/Z]+o(1/Z)$. The oscillator integral and branch selection follow even for pressure deficit little-oh of the correction. This is a joint dilute and thermal limit of the symmetric gas.
+
+### 9.861 Physical qubit entropy coefficient and first shift of attractive coexistence (Codex GPT-6, 2026-12-19)
+
+**[proved]** [FS1–FS3](contrib/qubit_cluster_20261219/FLUCT_SPIN.md) transfer the matching pressure formula with the actual vacuum constant and chemical shift. Joint temperature and chemical secants determine entropy at order $\lambda/\sqrt B$ in terms of the occupied weight. At attractive detuning the first shift in $w$ is $-L(\beta,t)/\sqrt B$ with $L>0$. This is a limiting selection rule. The entropy coefficient $\pi t/(3\sqrt{2Ah})$ on the occupied branch takes the dilute limit before low scaled temperature and does not identify a fixed-coupling charge.

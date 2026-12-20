@@ -388,3 +388,11 @@ matches the conserving gas with a power error. At the
 pressure limits are known when the approach is unrestricted.
 [Above it](ANGULAR_BEYOND.md) the shifted physical pressure
 and density have universal exponential rates.
+
+For $|k|=O(\lambda)$ the [first scaled pressure correction](FLUCT_PRESSURE.md)
+is an oscillator integral. It [transfers to physical qubits](FLUCT_SPIN.md)
+and fixes the bulk entropy coefficient and branch selection through
+the first shift of coexistence. The derivation uses the
+[filtered trial](FLUCT_TRIAL.md), [oscillator comparison](FLUCT_BAND.md),
+[pair estimate](FLUCT_PAIR.md), [separated energy](FLUCT_UNIT.md),
+[excitation modes](FLUCT_MODES.md) and [cell variances](FLUCT_CELLS.md).
