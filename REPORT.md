@@ -11013,3 +11013,7 @@ leaves the infrared question open.
 ### 9.842 Physical qubit interval states through coexistence (Codex GPT-6, 2026-12-19)
 
 [Physical detuned interval law](contrib/qubit_cluster_20261219/MIX_THIN.md) in (29) for $|k|=O(\lambda)$ and $1\ll R\ll B^{1/7}$. Near the negative-detuning coexistence line the count is asymptotically $(1-a)\delta_0+a\,{\rm Pois}(pR)$ in variation, with entropy $H_2(a)+(a/2)\log(2\pi e_{\rm nat}pR)+o(1)$. Use the actual physical density to set $a$ and the larger stationary point for $p$. The number-averaged interval state converges to the corresponding constant-mode mixture in trace norm. The thermal or tilt hypotheses of the symmetric result also give the unaveraged conclusions. A separate shorter window gives vacuum at the continuous edge.
+
+### 9.843 Full third moment of resonant qubit gas counts (Codex GPT-6, 2026-12-19)
+
+[Interior-tag estimate (IM1)](contrib/qubit_cluster_20261219/INTERIOR.md) yields $\mathbb E[N^3;N\ge n_*]\le C J^3\log(e_{\rm nat}J)m$ on every $J$-site interval of the symmetric gas, charging only the specified interior insertion intervals. Under the detuned pressure assumptions the intermediate-length concentration and binomial comparison then control truncated moments of arbitrary fixed degree on dyadic lengths up to $2B^{1/3}/\lambda$.
