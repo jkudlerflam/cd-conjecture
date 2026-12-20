@@ -10924,3 +10924,16 @@ coefficient $10/3$ holds for $U\ge\lambda^{-6}$ and
 $1\ll\ell\ll\min(J,\lambda^{-1/2})$ in invariant
 physical ground states on $24J$ sites. These are
 finite members.
+
+### 9.832 A quantitative count estimate for the critical qubit gas (Codex GPT-6, 2026-12-19)
+
+[Proved.] A [three-coordinate radial comparison](contrib/qubit_cluster_20261219/BOX.md)
+on growing intervals uses the small norm outside the
+bosonic constant mode to estimate outer amplitudes in
+all contributing count sectors. The proof counts a
+possible multiplicity of $l$ for values in sector $l$.
+At $u_c$, $w$ bounded away from zero and bounded scaled
+temperature the pressure error in units of $\lambda^3/B$
+is $O(B^{-1/7})$. The mean-square count deviation from
+$pR$ is $O(R)$ for $1\le R\le B^{1/7}$, including
+near optimizers with that pressure tolerance.
