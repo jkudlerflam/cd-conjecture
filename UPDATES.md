@@ -2,6 +2,13 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Two quantum quadratures and the qubit interval count
+
+A [joint characteristic function](contrib/qubit_cluster_20261219/FLUCT_WEYL.md)
+now resolves both orthogonal quadratures together with count on
+the occupied interval at length $l Z/\lambda$. The phase quadrature
+requires a mean-zero test.
+
 ## 2026-12-19 — Integer count laws through qubit coexistence
 
 The [local limit and entropy formula](contrib/qubit_cluster_20261219/FLUCT_LATTICE.md)

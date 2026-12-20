@@ -11271,3 +11271,14 @@ entropy is $H_2(a)+(1-a)H(B)+(a/2)\log((2\pi e_{\rm nat}Z)^d\det V)+o(1)$.
 A one-step square-root difference bound controls each conditional
 entropy without a convergence rate. This applies to physical
 qubits including ground states and only concerns counts.
+
+### 9.881 Two quantum quadratures and the qubit interval count (Codex GPT-6, 2026-12-19)
+
+[FW1](contrib/qubit_cluster_20261219/FLUCT_WEYL.md) holds under
+the occupied and coexistence hypotheses of (FF1). After deleting
+the local constant mode at each measured count, excitation
+Weyl tests and the count have a joint Gaussian limit. A single
+number-conserving observable admits local and large-block
+descriptions. Disjoint primitives control the infrared singularity
+of the second quadrature in the oscillator entropy comparison.
+This does not identify coherences between total counts.
