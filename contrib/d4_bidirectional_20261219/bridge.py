@@ -11,9 +11,14 @@ def dot(u,v):
     return (u.transpose()*v)[0,0]
 
 
-def transfer(n, h, mass, field=0, roots=C.intervals, *, reflection=None, fee=0, mix=None):
+def transfer(n, h, mass, field=0, roots=C.intervals, *, reflection=None, fee=0, mix=None, pin_gap=0):
     """Use integer h, mass, field. h is in forward, output-first order."""
     assert h[0]*h[3] != h[1]*h[2]
+    # With a positive pin gap return only the ordinary interference
+    # through the excited wall. This variant assumes zero field.
+    if pin_gap:
+        assert pin_gap > 0 and field == 0 and mix is not None
+
     def ends(k):
         return [C.path(k,h,mass,field,True,fee=fee),C.path(k,h,mass,field,fee=fee)]
     minus, central, plus = [ends(k) for k in (n-1,n,n+1)]
@@ -66,8 +71,8 @@ def transfer(n, h, mass, field=0, roots=C.intervals, *, reflection=None, fee=0, 
             ld,wd = contact(central[j],E,True)
         exp, delete = [], []
         for y in ys:
-            # Extension on the additional site at z = 2E-y.
-            z = 2*E-y
+            # Extension on the additional site, including any pin cost.
+            z = 2*E-y-pin_gap
             den,A,V = plus[j][k]
             p = (A(z)+V[0](z))/den(z)
             r = [v0(z)/den(z) for v0 in V[1:]]
@@ -100,14 +105,15 @@ def transfer(n, h, mass, field=0, roots=C.intervals, *, reflection=None, fee=0, 
                 y1 = x*(d*d*q-c*c*p)-r*(2*c*d)
                 link = y0-y1*dot(u,u)+u*(2*(dot(u,y1)-a*c*p+b*d*q))
                 link += (r*dot(u,x)-x*dot(u,r))*(2*(a*d+b*c))
-                vec += link*(arb(mix[j])/(E+(field if j else -field)-y))
+                link *= arb(mix[j])/(E+(field if j else -field)-y)
+                vec = link if pin_gap else vec+link
             delete.append(O*vec*(rho/2))
         def columns(B):
             return arb_mat([[c[i,0] for c in B] for i in range(n)])
         data.append((columns(exp),columns(delete)))
     (LE,LD),(RE,RD)=data
     for i,y in enumerate(ys):
-        denom = (y-E)**2-field*field
+        denom = (y-E)*(y-E+pin_gap)-field*field
         for j in range(n):
             RD[j,i] = RD[j,i]/denom
             LD[j,i] = LD[j,i]/denom

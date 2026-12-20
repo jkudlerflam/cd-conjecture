@@ -12,9 +12,12 @@ def physical(t0, t1):
     assert np.linalg.norm(M-A)<1e-14
 
 
-def check(n, h, mass, field, fee, t0, t1):
+def check(n, h, mass, field, fee, t0, t1, *, side=None):
     physical(t0, t1)
     B, ground = transfer(n, h, mass, field, fee=fee, mix=(t1,-t0))
+    if side is not None:
+        gap, amp = side
+        B += transfer(n, h, mass, field, fee=fee, mix=(amp,amp), pin_gap=gap)[0]
     B = np.array(B.tolist(), float)
     walks = [walk(r,np.array(h).reshape(2,2),mass,field,fee) for r in (n-1,n,n+1)]
     e, raw, prefix = walks[1]
@@ -46,12 +49,16 @@ def check(n, h, mass, field, fee, t0, t1):
         den = (l[:,None]+r).reshape(-1,1)
         assert den.min()>0
         result += S.conj().T@(S/den)
+        if side is not None:
+            T = ((-1j*k(R0,G)+amp*k(R1,L0)) if loss
+                 else (-k(F,L1)-1j*amp*k(R1,L0)))
+            result += T.conj().T@(T/(den+gap))
     result -= np.eye(len(result))*result.trace()/len(result)
     predicted = 2j*sum(B[i,j]*k(sandwich(Q,P@a[i]),sandwich(Q,a[j]))
                        for i in range(n) for j in range(n))
     err = np.linalg.norm(result-predicted)
     assert err<1e-10
-    print(n, h, field, fee, t0, t1, "error %.3g"%err)
+    print(n, h, field, fee, t0, t1, side, "error %.3g"%err)
 
 
 if __name__ == "__main__":

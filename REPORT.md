@@ -10854,3 +10854,17 @@ off-diagonal bit deletion. An inserted bit
 operator changes both shorter-path residues without
 changing spacing. The result requires the ordered
 pin limit. Direct two-cell tests include a field.
+
+### 9.827 An excited wall supplies a second quadratic control (Codex GPT-6, 2026-12-19)
+
+[Proved.] The [finite-pin lift](contrib/d4_bidirectional_20261219/OFFPIN.md)
+specifies eight additional physical pairs on the
+24-pair model. The pinned and excited amplitudes are
+separately adjustable. Exchanging the deletion bits
+preserves the left Hermitian sum and reverses the right
+anti-Hermitian difference. The resulting link adds
+(16), a skew contribution after reflection, and has
+the same comparison error per site at fixed positive
+pin. Full two-cell tests with two and four bits agree
+within $2\cdot10^{-12}$. Crossing counts still require
+separate certificates.
