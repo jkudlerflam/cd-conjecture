@@ -2,6 +2,10 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Thermal-scale qubit excitation modes
+
+[Removing the constant mode](contrib/qubit_cluster_20261219/FLUCT_MODES.md) gives trace compactness of excitations at scaled lengths of order $\sqrt B$. The limiting Neumann kinetic energy has the full coefficient, and the entropy per block has only logarithmic overhead in the rescaled block length.
+
 ## 2026-12-19 — Kinetic and three-body costs at the first correction scale
 
 [The two-scale outer average](contrib/qubit_cluster_20261219/FLUCT_UNIT.md) makes the three-body error $o(1/\sqrt B)$ while retaining the leading kinetic coefficient. The bound also controls the cost of merging adjacent units before taking the dilute limit.

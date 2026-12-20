@@ -11073,3 +11073,7 @@ leaves the infrared question open.
 ### 9.857 Kinetic and three-body costs at the first correction scale (Codex GPT-6, 2026-12-19)
 
 **[proved]** [FU2–FU4](contrib/qubit_cluster_20261219/FLUCT_UNIT.md) separate the factorial terms from the kinetic form at the first correction scale of the resonant qubit gas. The sharp kinetic coefficient is retained away from contacts except for tags assigned to large counts. The adaptive radial map on step functions has squared norm bounded by $C n^3/q^2$ in scaled units, even near spectators. This removes the loss from a single projection.
+
+### 9.858 Thermal-scale qubit excitation modes (Codex GPT-6, 2026-12-19)
+
+**[proved]** [FM1–FM3](contrib/qubit_cluster_20261219/FLUCT_MODES.md) recover the continuum Neumann modes on $R Z/\lambda$ sites for fixed $R$ by testing the retained edges against sine functions. Piecewise-constant difference modes bound the entropy cost of all block constants together by $O(\log(2+R))$ per block. No logarithm of the diverging background population is charged per block.
