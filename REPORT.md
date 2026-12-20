@@ -10989,3 +10989,7 @@ with error .09509. At fixed measured covariance arms
 the degree-zero local Gaussian fit gives .00561 on
 energy and .64006 on flux. This post hoc diagnostic
 leaves the infrared question open.
+
+### 9.837 One reflected-mode model across both phase-1.53 lengths (Codex GPT-6, 2026-12-19)
+
+[Stacked strip certificate](contrib/qubit_p153_vertex_20261219/SHARED_FOLD.md) for the phase-1.53 even 128 and odd 256 open arrays. For equal weights on raw relative list errors, the long and short covariance lists must share a single overlap cone. Energy separates in closure by common speed dilation. The three-list RMS infimum is .0306863–.0306957 with arbitrary positive speeds and .0426242–.0426245 with reciprocal pairs. The comparison omits flux and allows no parity or finite-size corrections.

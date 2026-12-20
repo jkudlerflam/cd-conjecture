@@ -2,6 +2,10 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — One reflected-mode model across both phase-1.53 lengths
+
+[Certified joint fit bounds](contrib/qubit_p153_vertex_20261219/SHARED_FOLD.md) with common speeds and overlaps at 128 and 256 sites put the raw covariance and energy infimum at 2.6933–2.6945%. Including shorter covariances gives 3.0686–3.0696% even allowing arbitrarily many pairs. Flux is held out.
+
 ## 2026-12-19 — Two-channel constraints and held-out qubit flux at 256
 
 [Numerical and conditional finite-array bounds.] The [256-site unequal-speed fit](contrib/qubit_p153_vertex_20261219/TWO256.md) reaches 2.968% raw RMS error on covariance and energy, below 3.463% for any number of reciprocal pairs. Every orientation of the fit misses the held flux by more than 98%. A local Gaussian test allowing boundary conversion also has large flux residual.
