@@ -11109,3 +11109,7 @@ leaves the infrared question open.
 ### 9.866 The qubit droplet binding curve at every particle count (Codex GPT-6, 2026-12-19)
 
 **[proved]** [PC1](contrib/qubit_cluster_20261219/PARTICLE_CURVE.md) is a relative equivalent for the symmetric effective gas over all integer counts, including the factor $1-N^{-2}$ at bounded counts. The rank test and the inverse cumulative density of the matching packet use the same hyperbolic cosine profile. Approaching the optimal gain per particle requires and suffices that $N/\sqrt{\log(1/\delta)}\to\infty$. Direct quadratures of the two variational expressions agree to the displayed precision.
+
+### 9.867 Three fewer transitions in the fixed-pin four-state bond (Codex GPT-6, 2026-12-19)
+
+**[proved]** [The shorter bond](contrib/d4_bidirectional_20261219/SHORTER.md) uses a pin difference with zero compression and strictly positive cumulative spectator weights on only one side of the reader. Its even spectator parity is unchanged. The order-two active link survives with a new scalar origin and the same uniform error for bounded pin. Eight full small-cell checks have errors below $8\cdot10^{-13}$ after scalar subtraction.

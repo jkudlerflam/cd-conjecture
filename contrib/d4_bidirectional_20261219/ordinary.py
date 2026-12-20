@@ -12,7 +12,7 @@ def physical(t0, t1):
     assert np.linalg.norm(M-A)<1e-14
 
 
-def check(n, h, mass, field, fee, t0, t1, *, side=None):
+def check(n, h, mass, field, fee, t0, t1, *, side=None, spectator=None):
     physical(t0, t1)
     B, ground = transfer(n, h, mass, field, fee=fee, mix=(t1,-t0))
     if side is not None:
@@ -26,7 +26,10 @@ def check(n, h, mass, field, fee, t0, t1, *, side=None):
     db = 2**(n//2)
     W = prefix[:db**2,:db**2].T
     W = W/np.linalg.norm(W[:,0])
-    Q = np.linalg.eigh(sum(1j*b[j]@b[j+1] for j in range(n-1)))[1][:,:db]
+    if spectator is None:
+        Q = np.linalg.eigh(sum(1j*b[j]@b[j+1] for j in range(n-1)))[1][:,:db]
+    else:
+        Q = spectator(n, e, raw, W, b)
     frame = raw[:,:db**2]@W@Q
 
     def parts(left,loss):

@@ -204,8 +204,10 @@ entropy coefficient on $26\ell$ sites is $11/3$ in a moving
 window.
 
 The [twenty-bit member](contrib/d4_bidirectional_20261219/TEN.md)
-gives leading free $c_L=c_R=10$ per 24 sites. It has 32 reversible
-pairs, with a 90-digit common denominator in one example. Its
+gives leading free $c_L=c_R=10$ per 24 sites, with a 90-digit
+common denominator in one example. Both ten and eleven use
+[29 reversible pairs](contrib/d4_bidirectional_20261219/SHORTER.md) with one wall flip
+and a spectator interaction only on the Y side. Its
 wall order persists at sufficiently separated fixed couplings.
 The physical interval entropy on $24\ell$ sites is
 $(10/3+o(1))\log\ell$ for $1\ll\ell\ll\lambda^{-1/2}$ in the

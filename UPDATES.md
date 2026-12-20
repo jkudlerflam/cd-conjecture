@@ -2,6 +2,10 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Three fewer transitions in the fixed-pin four-state bond
+
+[A one-sided spectator and one pin flip](contrib/d4_bidirectional_20261219/SHORTER.md) give 21 reversible pairs at leading free charge nine and 29 at ten and eleven. This preserves the velocities, selection, and entropy window. The number of controls and high exchange hierarchy persist.
+
 ## 2026-12-19 — The qubit droplet binding curve at every particle count
 
 [The uniform binding theorem](contrib/qubit_cluster_20261219/PARTICLE_CURVE.md) matches the particle-rank bound with a smooth droplet. As the symmetric effective gas unbinds, a cluster of size $a\sqrt{\log(1/\delta)}$ captures a fraction $1-\tanh(\kappa a)/(\kappa a)$ of the best energy gain per particle, with $\kappa=\sqrt{\pi/\sqrt3}$.
