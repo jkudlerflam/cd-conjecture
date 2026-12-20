@@ -10896,3 +10896,14 @@ This extends the physical phase and count-entropy
 conclusion to $\liminf |k|\sqrt B/\lambda>0$ even at
 zero temperature. At zero tilt the displacement bound
 alone remains valid.
+
+### 9.830 Growing physical qubit intervals reduce to one mode (Codex GPT-6, 2026-12-19)
+
+[Proved.] The [physical annihilation comparison](contrib/qubit_cluster_20261219/GROWING.md)
+commutes each site removal through the rotations and
+failure erasure up to $O(|\epsilon|+\sqrt f)$. Splitting
+the resulting Gram vectors into corrected gradients and
+a small norm error bounds the mean orthogonal occupation
+by $O(R^3/B+R\sqrt\lambda)$ on $R/\lambda$ sites.
+Neumann mode costs show vanishing orthogonal entropy
+for $R=o(B^{1/3})$. No phase law is assumed.

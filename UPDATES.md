@@ -2,6 +2,10 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Growing physical qubit intervals reduce to one mode
+
+[Proved.] In the [angular critical window](contrib/qubit_cluster_20261219/GROWING.md) the physical entropy outside the constant spatial mode is $o(1)$ for intervals of $R/\lambda$ sites with $1\le R=o(\log^{1/3}(1/\lambda))$. This holds through zero tilt and zero temperature. The number-averaged entropy agrees with the actual count entropy to $o(1)$.
+
 ## 2026-12-19 — The ground-state sliding estimate reaches its boundary
 
 [Proved.] At [the full displacement scale](contrib/qubit_cluster_20261219/FAR.md) $T=O(\sqrt B/\lambda)$, $B=\log(1/\lambda)$, the critical qubit gas has squared annihilation displacement $o(\lambda)$. Thus even $|k|\sim a\lambda/\sqrt B$, $a>0$, forces complete number averaging of the limiting physical ground-state marginals.
