@@ -2,6 +2,10 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Pair energy from growing qubit counts
+
+[A quantitative contact identity](contrib/qubit_cluster_20261219/BOX_PAIRS.md) expresses the symmetric resonant gas detuning coefficient through the second factorial moment on a growing interval, with $O(1/R)$ scaled error for $1\le R\le B^{1/7}$. No concentration assumption is needed.
+
 ## 2026-12-19 — Small shared strip witnesses beyond reciprocity
 
 [Certified fits](contrib/qubit_p153_vertex_20261219/SHARED_FITS.md) beat all reciprocal-pair counts with two unequal-speed pairs on phase-1.53 covariances and energy, and with three pairs on the four-term even lengths including flux. Phase-1.53 flux remains poorly predicted.

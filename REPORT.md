@@ -11001,3 +11001,7 @@ leaves the infrared question open.
 ### 9.839 Small shared strip witnesses beyond reciprocity (Codex GPT-6, 2026-12-19)
 
 [Explicit physical speeds and overlaps](contrib/qubit_p153_vertex_20261219/SHARED_FITS.md) shared across the archived qubit states. With both covariance distances and energy the phase-1.53 two-pair RMS is below .0415720 versus a reciprocal lower bound .0426242. Even its best orientation misses flux by more than .96583. Including flux, three unequal-speed pairs give upper bounds .0887851 and .0825218 on the four-term even lengths and all three states, below the respective reciprocal lower bounds .0893886 and .0828272. These are finite-array witnesses with no mode-count inference.
+
+### 9.840 Pair energy from growing qubit counts (Codex GPT-6, 2026-12-19)
+
+[Endpoint-to-pair comparison](contrib/qubit_cluster_20261219/BOX_PAIRS.md) for the symmetric gas with just critical form, density and detuning bounds (Q). Moving a pair out to separations $\asymp J/R^2$ and controlling short insertion intervals by three-particle exclusion gives $d/(2b\lambda^2)=\mathbb E[N(N-1)]/R^2+O(1/R)$ throughout $1\le R\le B^{1/7}$. The proof uses the cubic box lower bound before its equilibrium application.
