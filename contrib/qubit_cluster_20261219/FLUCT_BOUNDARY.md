@@ -7,7 +7,7 @@ $l$ grow **after** taking the fluctuation limit. The conditional
 state $\sigma$ in (FQ1) has symplectic eigenvalues $\nu_j\ge1$
 in vacuum units, including repetitions. Uniformly for $L\ge2$,
 $$
- \sum_j \sqrt{1-\nu_j^{-2}}\le C\log L .                        \tag{FB1}
+ \sum_j \sqrt{1-\nu_j^{-2}}\le C\log L .                        \tag{LIB1}
 $$
 In particular a logarithmic determinant at a parameter $0\le u<1$
 can be integrated up to $u=1$ in computing the entropy coefficient.
@@ -29,7 +29,7 @@ By [(FW1)](FLUCT_WEYL.md) and the conditional covariance (FQ1)
 the two real covariances on $\mathcal K$ are
 $$
  H_c=(P_0 H^{-1}P_0|_{\mathcal K})^{-1},\qquad
- B=P_0 W(1/s)P_0|_{\mathcal K}.                                  \tag{FB2}
+ B=P_0 W(1/s)P_0|_{\mathcal K}.                                  \tag{LIB2}
 $$
 The first formula is the Schur complement in the constant
 direction. The second uses only the form on mean-zero tests.
@@ -41,7 +41,7 @@ has no kernel for $H$ since $s>0$ almost everywhere, so $H$
 is boundedly invertible. Likewise $B-I$ is positive trace
 class on $\mathcal K$. In the plane-wave integral with
 $1/s-1$, the squared norm after projection is $O_L(q^2)$
-near zero. These facts justify all inverses in (FB2).
+near zero. These facts justify all inverses in (LIB2).
 In particular $H_c-I$ is trace class. Set
 $M=H_c^{1/2}B H_c^{1/2}$.
 
@@ -73,7 +73,7 @@ forms dominate constant multiples of the weights
 $$
  w_I(x)=1/(1+\min(x,L-x)),\qquad
  w_J(y)=\frac{L}{(1+d)(1+d+L)},\quad d=\operatorname{dist}(y,I).
-                                                                    \tag{FB3}
+                                                                    \tag{LIB3}
 $$
 Consequently $\|C\|_1$ is bounded by a constant times
 $\|w_I^{-1/2}D_{IJ} w_J^{-1/2}\|_1$. To see the factorization
@@ -115,9 +115,9 @@ so the kernel is contained in the span of $H^{1/2}e$,
 and divergence at $e$ makes it precisely that span.
 The map $H^{-1/2}H_c^{1/2}$ from $\mathcal K$, with
 inclusion understood, is unitary onto its orthogonal
-complement by (FB2). Duality now identifies $M$ with
+complement by (LIB2). Duality now identifies $M$ with
 $(I-CC^*)^{-1}$ on that complement. Thus its eigenvalues
-$\nu_j^2$ are at least one and (FB1) follows by deleting
+$\nu_j^2$ are at least one and (LIB1) follows by deleting
 the unit singular value of $C$.
 
 ## Entropy and the integral endpoint
@@ -150,16 +150,16 @@ $g(x)=(1+x)\log(1+x)-x\log x$ this gives
 $$
  \mathcal S(\sigma)=\sum_j g((\nu_j-1)/2)
        =\tfrac12\int_0^1 F_L(u)\,du,\qquad
- F_L(u)=\log\det\left(I+\frac{M-I}{1-u^2}\right).                \tag{FB4}
+ F_L(u)=\log\det\left(I+\frac{M-I}{1-u^2}\right).                \tag{LIB4}
 $$
 The scalar identity follows by differentiating in $\nu>1$
 and evaluating at one. Use nonnegativity to sum it.
 
 For $y=1-\nu^{-2}$ the increment of the individual log
 determinant from $u=0$ is $\log(1+y u^2/(1-u^2))$.
-Since $\log(1+x)\le2\sqrt x$, (FB1) gives
+Since $\log(1+x)\le2\sqrt x$, (LIB1) gives
 $$
-   0\le F_L(u)-F_L(0)\le C_2\log L/\sqrt{1-u^2}.                  \tag{FB5}
+   0\le F_L(u)-F_L(0)\le C_2\log L/\sqrt{1-u^2}.                  \tag{LIB5}
 $$
 This is an integrable bound on the normalized increment,
 uniform over the large lengths. It will suffice to compute

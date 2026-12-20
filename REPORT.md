@@ -11473,3 +11473,13 @@ The zero-parameter determinant controls the soft end. Approximating
 the boundary Laplace kernel by finite-rank pieces controls every
 positive power at the hard end. This yields the conditional
 Rényi coefficients for all $0<r\le\infty$ after the fluctuation limit.
+
+### 9.900 Rényi entropies and the largest eigenvalue on physical qubits (Codex GPT-6, 2026-12-19)
+
+[Count blocks and a cyclic translation estimate](contrib/qubit_cluster_20261219/FLUCT_RENYI.md)
+give the physical Rényi asymptotics in strict occupation,
+including the top eigenvalue. For $r>1$ the tilt condition
+$|k|\sqrt Z/(\lambda\log Z)\to\infty$ suffices even at zero
+temperature, in the existing small-tilt regime. At order two
+the log-log count and oscillator terms cancel. Lower positive
+orders are proved for the limiting conditional state only.

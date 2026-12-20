@@ -1,11 +1,11 @@
 # An interval determinant at a linear zero with a matrix jump
 
 **[Proved.]** For the two by two symbol of
-[(FD2)](FLUCT_DET.md) and every fixed $0\le u<1$,
+[(LID2)](FLUCT_DET.md) and every fixed $0\le u<1$,
 $$
  \mathcal E_L(G)
     =\left(\tfrac12+2 v^2\right)\log L+O_u(1),
-       \qquad v=\frac{\operatorname{arctanh}u}{\pi}.             \tag{FH1}
+       \qquad v=\frac{\operatorname{arctanh}u}{\pi}.             \tag{LIH1}
 $$
 All lengths $L\ge2$ are allowed. This is a direct calculation
 for this symbol. The usual scalar power for a pure singularity
@@ -38,11 +38,11 @@ The choice of cell origin only translates the interval.
 Write $P$ for the projection onto the $N$ cells, $Q=1-P$,
 and $T(\Phi)=P\Phi P$ on their range, using the full
 multiplier also for the convolution in cell coordinates.
-The expression (FD3) is exactly
+The expression (LID3) is exactly
 $$
  E_N(\Phi)=\log\det{}_2 T(\Phi)
     -N\int_{-\pi}^{\pi}\log\det{}_2\Phi(\theta)
-                                      \frac{d\theta}{2\pi}.       \tag{FH2}
+                                      \frac{d\theta}{2\pi}.       \tag{LIH2}
 $$
 Indeed the first operators are unitarily equivalent and
 the integral sums over the displayed frequency intervals.
@@ -71,7 +71,7 @@ $w_j=1/(1+\min(j,N-1-j))$ for $j=0,\ldots,N-1$.
 Then
 $$
  T(\Psi)\ge c w,\qquad
- \|w^{-1/2}P F Q\|_2+\|Q F P w^{-1/2}\|_2\le C_F                 \tag{FH3}
+ \|w^{-1/2}P F Q\|_2+\|Q F P w^{-1/2}\|_2\le C_F                 \tag{LIH3}
 $$
 for any $F$ differing from a constant by an $H^1$
 Hilbert-Schmidt function. Here $\|\cdot\|_2$ is
@@ -87,7 +87,7 @@ Sum $l^2\|F_l\|_2^2$ for the nonconstant Fourier coefficients.
 First conjugate $\Psi$ by $e^{tJ}$ for a smooth periodic
 skew-adjoint $J$ of uniformly bounded finite rank with
 smooth Hilbert-Schmidt derivatives. On a bounded parameter
-interval this changes (FH2) by $O(1)$. The integral is
+interval this changes (LIH2) by $O(1)$. The integral is
 invariant. For $T=T(\Psi_t)$ the derivative of the first
 term is $\operatorname{Tr}[(T^{-1}-I)T']$, by the
 regularized determinant differential or finite-dimensional
@@ -97,16 +97,16 @@ terms in $T'$ are
 $$
              P J Q\Psi_t P-P\Psi_t Q J P.
 $$
-Each trace is bounded uniformly by (FH3) since
+Each trace is bounded uniformly by (LIH3) since
 $w^{1/2}(T^{-1}-I)w^{1/2}$ is bounded and the two
 weighted factors are Hilbert-Schmidt.
 
 Second consider a straight path $\Psi_t$ with the same
 bounds and $F_t=\Psi_t^{-1}\dot\Psi_t$ uniformly in
-$H^1$ of Hilbert-Schmidt operators. Then (FH2) again
+$H^1$ of Hilbert-Schmidt operators. Then (LIH2) again
 changes by $O(1)$. Indeed the difference derivative is
 $$
-       \operatorname{Tr}\big[T^{-1}P\Psi_t Q F_t P\big].          \tag{FH4}
+       \operatorname{Tr}\big[T^{-1}P\Psi_t Q F_t P\big].          \tag{LIH4}
 $$
 To verify this, the bulk derivative is the integral
 of $\operatorname{Tr}[(I-\Psi_t)F_t]$ times $N$, or
@@ -114,7 +114,7 @@ the trace of its cell compression. The product bound
 justifies differentiation under the integral off the
 single null point. Substitute
 $T'=T P F_t P+P\Psi_t Q F_t P$ in the first derivative
-and subtract. This leaves (FH4), bounded by (FH3).
+and subtract. This leaves (LIH4), bounded by (LIH3).
 These estimates also justify using the formulas on the
 infinite-dimensional cell space.
 
@@ -164,7 +164,7 @@ rule. The second operation therefore costs $O_u(1)$.
 All estimates are uniform in $b$.
 
 The remaining determinant uses just two scalar symbols.
-In finite cell dimension the linear corrections in (FH2)
+In finite cell dimension the linear corrections in (LIH2)
 cancel by taking the trace of the diagonal blocks.
 Constant congruences now cancel by ordinary determinants.
 The mean logarithm of each $\phi_{\pm v}$ is zero by
@@ -179,7 +179,7 @@ $D_N(\alpha,\beta)$ for $\phi_v$ is
 $$
    \prod_{j=1}^N
       \frac{\Gamma(j)\Gamma(j+1)}
-           {\Gamma(j+\alpha)\Gamma(j+\beta)} .                  \tag{FH5}
+           {\Gamma(j+\alpha)\Gamma(j+\beta)} .                  \tag{LIH5}
 $$
 For completeness extend the symbol to integral shifts
 of $\alpha$, keeping the sum one, by
@@ -194,14 +194,14 @@ $$
  D_N D_{N-2}=D_{N-1}^2-
      D_{N-1}(\alpha+1,\beta-1)D_{N-1}(\alpha-1,\beta+1).
 $$
-For the product in (FH5) the shifted product divided
+For the product in (LIH5) the shifted product divided
 by $D_{N-1}^2$ is
 $\alpha\beta/((N-1+\alpha)(N-1+\beta))$ by cancellation,
 giving exactly this identity. No gamma pole occurs at
 any of the integral shifts. Induction from $D_0=1$
-proves (FH5). By Stirling expansion the log of the
+proves (LIH5). By Stirling expansion the log of the
 $j$th factor at the original parameters is
 $\alpha\beta/j+O_v(j^{-2})$. Each symbol thus contributes
-$(1/4+v^2)\log N+O_v(1)$. This proves (FH1).
+$(1/4+v^2)\log N+O_v(1)$. This proves (LIH1).
 
 Codex GPT-6, 2026-12-19. Analytic proof. No independent review.

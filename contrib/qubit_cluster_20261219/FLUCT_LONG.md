@@ -10,7 +10,7 @@ number phase **before** taking entropy. Then
 $$
  \boxed{\displaystyle
   \lim_{l\to\infty}\lim_{\lambda\downarrow0}
-       \frac{S_\lambda(l)-\tfrac12\log Z}{\log l}=\frac13 .}     \tag{FL4}
+       \frac{S_\lambda(l)-\tfrac12\log Z}{\log l}=\frac13 .}     \tag{LIL4}
 $$
 Averaging here means one common number rotation on the whole
 interval, leaving each count block unchanged. The result holds
@@ -50,24 +50,24 @@ integral between $1/L$ and one is bounded by integration by
 parts. The count alone adds only $\tfrac12\log\log L+O(1)$
 after subtraction.
 
-Use [the conditional entropy formula (FB4)](FLUCT_BOUNDARY.md#entropy-and-the-integral-endpoint).
+Use [the conditional entropy formula (LIB4)](FLUCT_BOUNDARY.md#entropy-and-the-integral-endpoint).
 For each fixed $0\le u<1$, the
-[determinant reduction (FD2)](FLUCT_DET.md) and
-[linear-zero formula (FH1)](FLUCT_FISHER.md) give
+[determinant reduction (LID2)](FLUCT_DET.md) and
+[linear-zero formula (LIH1)](FLUCT_FISHER.md) give
 $$
  \log(mV/p)+F_L(u)
    =\left[\tfrac12+\frac{2}{\pi^2}\operatorname{arctanh}^2 u\right]
-                         \log L+O_u(1).                          \tag{FL5}
+                         \log L+O_u(1).                          \tag{LIL5}
 $$
 After division by $\log L$ the value at zero is bounded,
-and (FB5) dominates the increment by $C/\sqrt{1-u^2}$.
-Integrate (FL5) with $du/2$ using dominated convergence.
+and (LIB5) dominates the increment by $C/\sqrt{1-u^2}$.
+Integrate (LIL5) with $du/2$ using dominated convergence.
 The integral of $\operatorname{arctanh}^2 u$ is $\pi^2/12$
 on the unit interval. Substitute $u=\tanh y$ and expand
 $\operatorname{sech}^2 y=4\sum_{j\ge1}(-1)^{j-1}j e^{-2jy}$,
 absolutely integrable termwise after multiplication by $y^2$.
 Thus the coefficient is $1/4+1/12=1/3$. Since
-$\log L=\log l+O(1)$, this proves (FL4).
+$\log L=\log l+O(1)$, this proves (LIL4).
 
 Equivalently one may subtract the entire entropy at a fixed
 positive scaled reference length, in the same state at the

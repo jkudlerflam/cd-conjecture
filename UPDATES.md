@@ -2,6 +2,10 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Rényi entropies and the largest eigenvalue on physical qubits
+
+**[Proved in ordered limits.]** In strict occupation the [long-interval qubit Rényi coefficient](contrib/qubit_cluster_20261219/FLUCT_RENYI.md) is $(1+1/r)/6$ for $1\le r\le\infty$ after the common count subtraction at zero limiting scaled temperature. This holds after number averaging and for actual qubits under the stated temperature or tilt conditions. A cyclic translation controls the full ordered interval and its top eigenvalue.
+
 ## 2026-12-19 — Entanglement mode density and all conditional Rényi orders
 
 **[Proved for the occupied fluctuation state.]** The [entanglement oscillator count](contrib/qubit_cluster_20261219/FLUCT_SPECTRUM.md) per unit energy and unit $\log l$ tends to $1/\pi^2$. Every fixed positive Rényi order $r$ has conditional logarithmic coefficient $(1+1/r)/6$. At order two, a negative half log-log term cancels the count contribution.

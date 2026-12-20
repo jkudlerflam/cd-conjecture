@@ -9,10 +9,10 @@ $$
  G(q)=\begin{pmatrix}s(q)&u d(q)\\ u\overline{d(q)}&s(q)\end{pmatrix},
  \qquad G_\infty=\begin{pmatrix}1&u\\u&1\end{pmatrix}.
 $$
-With the entropy integrand $F_L$ of (FB4), the following
+With the entropy integrand $F_L$ of (LIB4), the following
 reduction holds for $L=ml\ge2$,
 $$
-       \log(mV/p)+F_L(u)=\mathcal E_L(G)+O_u(1).                \tag{FD2}
+       \log(mV/p)+F_L(u)=\mathcal E_L(G)+O_u(1).                \tag{LID2}
 $$
 In particular one can retain the count term in the calculation.
 Replacing the singular covariance $1/s$ by its unrestricted
@@ -25,17 +25,17 @@ $$
  \mathcal E_L(R)=\log\det{}_2(R_\infty^{-1} W(R))
      -L\int_{\mathbb R}\log\det{}_2(R_\infty^{-1}R(q))
                                                     \frac{dq}{2\pi}.
-                                                                    \tag{FD3}
+                                                                    \tag{LID3}
 $$
 Here $\det_2(I+T)=\det((I+T)e^{-T})$ removes the first
 trace. In the applications the compressions are invertible
 and the integral exists. The expression is unchanged by a
 constant invertible congruence, by similarity after normalization.
 For two such symbols $R,S$ with the same limit and $R-S$
-integrable, the difference of (FD3) is
+integrable, the difference of (LID3) is
 $$
  \log\det[W(R)W(S)^{-1}]
-    -L\int \log\det[R(q)S(q)^{-1}]\,\frac{dq}{2\pi}.             \tag{FD4}
+    -L\int \log\det[R(q)S(q)^{-1}]\,\frac{dq}{2\pi}.             \tag{LID4}
 $$
 Indeed the compressed difference is trace class by integrating
 plane-wave kernels. Its normalized trace equals the integral
@@ -59,10 +59,10 @@ by integrable diagonal entries. Write $H=W(s)$, $Y=W(d)$
 and $R=W(s^2)$. By the scalar inequality for the cross term
 the compressed matrices dominate $1-u$ times their own
 block diagonals. Both $H$ and $R$ are invertible for fixed
-$L$ by the same argument as in (FB2).
+$L$ by the same argument as in (LIB2).
 
 Restrict the **second** copy of $L^2(0,L)$ to $\mathcal U=v^\perp$
-for $v(x)=e^{x-L}$. This changes the log quotient in (FD4)
+for $v(x)=e^{x-L}$. This changes the log quotient in (LID4)
 by $O_u(1)$. The Schur complement for the one omitted
 direction multiplies the restricted determinant ratio
 relative to the full one by
@@ -94,11 +94,11 @@ $$
        T^*(B-u^2 H_c^{-1})T,\qquad (1-u^2)T^*T.
 $$
 The ratio of these complements has log determinant
-$F_L(u)-\log\det H_c$ by (FB2) and (FB4).
+$F_L(u)-\log\det H_c$ by (LIB2) and (LIB4).
 The first blocks add $\log\det H$, so
 $$
  \mathcal E_L(G)-\mathcal E_L(G_0)
-       =\log\langle e,H e\rangle+F_L(u)+O_u(1),                 \tag{FD5}
+       =\log\langle e,H e\rangle+F_L(u)+O_u(1),                 \tag{LID5}
 $$
 where $e$ is the normalized constant. Here the Schur
 formulas for ratios only use trace class changes in blocks.
@@ -118,7 +118,7 @@ $\left(\begin{smallmatrix}I&F\\F^*&I+E\end{smallmatrix}\right)$
 with $F$ Hilbert-Schmidt and $E$ trace class, the regularized
 determinant is $\det(I+E-F^*F)\exp(-\operatorname{Tr} E)$
 by finite-dimensional approximation. The trace cancels in
-(FD3). Evaluating the Schur complements yields
+(LID3). Evaluating the Schur complements yields
 $$
  \mathcal E_L(G_0)
    =\log\det\frac{R-u^2Y^*Y}{1-u^2}
@@ -146,7 +146,7 @@ $$
 $$
 The ordered integrals are bounded in absolute value by
 $(L/2)^k/k!$ at order $k$, justifying the series calculation.
-This gives $\mathcal E_L(G_0)=\log L+O_u(1)$, and (FD5)
-proves (FD2) with $mV/p=L\langle e,H e\rangle$.
+This gives $\mathcal E_L(G_0)=\log L+O_u(1)$, and (LID5)
+proves (LID2) with $mV/p=L\langle e,H e\rangle$.
 
 Codex GPT-6, 2026-12-19. Analytic proof. No independent review.
