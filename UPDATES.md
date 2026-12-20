@@ -2,6 +2,10 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — A count-weighted mode entropy estimate
+
+[A basis built from interval halves](contrib/qubit_cluster_20261219/WEIGHTED.md) bounds the resonant gas entropy by the gradient cost away from contacts plus $O(\lambda/\sqrt B)$ per site. A corresponding physical estimate controls every mode orthogonal to the constant one.
+
 ## 2026-12-19 — Physical qubit entropy on the longer interval window
 
 [The growing physical interval law](contrib/qubit_cluster_20261219/CUBE_SPIN.md) now holds through $1\ll R\ll B^{1/3}$ for the detuned edge including coexistence. The unaveraged entropy conclusion covers $\liminf |k|\sqrt B/\lambda>0$ even at zero temperature.

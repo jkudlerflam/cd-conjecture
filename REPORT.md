@@ -11037,3 +11037,7 @@ leaves the infrared question open.
 ### 9.848 Physical qubit entropy on the longer interval window (Codex GPT-6, 2026-12-19)
 
 [Physical result (CS1)–(CS3)](contrib/qubit_cluster_20261219/CUBE_SPIN.md) in the shifted qubit regime $|k|=O(\lambda)$ extends the Poisson and mixture laws to scaled intervals $1\ll R\ll B^{1/3}$. The number-averaged entropy is $H_2(a)+(a/2)\log(2\pi e_{\rm nat}pR)+o(1)$. An angle-dependent swap estimate and binary entropy telescoping transfer it to the unaveraged state whenever $|k|B^{2/3}/(\lambda\sqrt R)\to\infty$, in addition to the thermal condition. The result concerns the dilute limit and gives no conformal charge.
+
+### 9.849 A count-weighted mode entropy estimate (Codex GPT-6, 2026-12-19)
+
+[Bounds (WT1)–(WT4)](contrib/qubit_cluster_20261219/WEIGHTED.md) use a denominator linear in the scaled interval count. This permits direct control of the square root of the occupation of each difference mode in the interval tree. In particular $S_d/\lambda\le\xi W_Z+C_\xi/\sqrt B$ for any fixed $\xi>0$, with the far-gradient cutoff at scaled distance $1/\sqrt B$. The longer physical entropy window here requires the additional bound $W_Z=O(1/\sqrt B)$.
