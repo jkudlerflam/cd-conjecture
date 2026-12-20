@@ -256,6 +256,14 @@ separated fixed couplings. The [physical entropy](contrib/d4_bidirectional_20261
 on $22\ell$ consecutive sites is $(3+o(1))\log\ell$ for
 $1\ll\ell\ll\lambda^{-1/4}$ in the stated moving window.
 
+On **six consecutive qubits**, a [five-state simulation](contrib/qubit_six_20261220/README.md)
+gives unbounded leading free $c_L=c_R=n/2$ for even $n$
+on compatible rings in ordered limits. The certified
+neighbourhood of the alternating parent penalty suffices
+for all these chains. The cost is up to 315 reversible pairs,
+44 diagonal positions and widely separated scales. The
+nearest-neighbour qubit question remains open.
+
 With **five consecutive sites**, a [three-state family](contrib/d3_range5_20261219/README.md)
 has unbounded leading free $c_L=c_R=n/2$. Its trimer
 leaves two walkers and one common record, all on physical

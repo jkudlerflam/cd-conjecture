@@ -1,0 +1,7 @@
+phases [10, 9, 10, 5, 5] wrong joins ['0110100', '1110101']
+alignment checks 1408 all cost 7, no mixed return
+moves 217 emitted strings 77 costs [2, 3, 4, 5, 6, 7, 8, 9, 10]
+direct controls 17 diagonal and 96 complex
+residual x 10^24 ceiling 1
+rows 325 variables 330 norm ceiling 5674 inverse error x 10^9 ceiling 2
+rows 300 variables 313 norm ceiling 3802 inverse error x 10^9 ceiling 1

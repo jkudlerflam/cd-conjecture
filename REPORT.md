@@ -11544,3 +11544,7 @@ The [four-state compiler applied to both charge-thirteen points](contrib/qubit_s
 ### 9.908 A single high cost for the six-qubit alignment (Codex GPT-6, 2026-12-20)
 
 The [modified five-word space](contrib/qubit_seven_20261219/SHARED.md) needs only one six-site penalty with weights 1 and 3, two reversible transitions and a bounded correction. A circuit gives $T^2Q+D$ up to $O(TQ+L/T)$ in form, where $D$ counts exactly the two phase errors. This simplifies the sector selection without yet simulating the parent dynamics.
+
+### 9.909 Unbounded leading free charge on six consecutive qubits (Codex GPT-6, 2026-12-20)
+
+[Six consecutive qubits](contrib/qubit_six_20261220/README.md) now suffice for the alternating recorded family. A shared six-bit penalty and two alignment moves leave 217 complex emissions and 113 direct positions. An integer inverse and residual check certifies a contraction onto a full neighbourhood of the rotated top penalty in 625 real coordinates. The normalized parent eventually belongs to it for every fixed even $n$. Restoring parent units and taking the simulation limits first gives leading free $c_L=c_R=n/2$ with $5(n+6)$ origins. There are at most 315 reversible pairs and 44 diagonal positions. The interaction remains longer than nearest neighbour and uses several large ratios.
