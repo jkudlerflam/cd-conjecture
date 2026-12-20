@@ -11282,3 +11282,13 @@ number-conserving observable admits local and large-block
 descriptions. Disjoint primitives control the infrared singularity
 of the second quadrature in the oscillator entropy comparison.
 This does not identify coherences between total counts.
+
+### 9.882 Resolving the number-averaged qubit interval state (Codex GPT-6, 2026-12-19)
+
+Under (FL1) on one interval, [FQ1–FQ3](contrib/qubit_cluster_20261219/FLUCT_STATE.md)
+give both a uniform trace-norm local limit at every occupied
+count and convergence in summed trace norm. Purification
+with the complementary constant occupation deleted gives
+a difference bound preserving all local excitation coherences.
+The result includes physical qubits and needs no tilt hypothesis
+beyond (FF1) for these number-diagonal blocks.

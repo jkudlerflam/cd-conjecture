@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Resolving the number-averaged qubit interval state
+
+The [operator local limit](contrib/qubit_cluster_20261219/FLUCT_STATE.md)
+gives the full state after number averaging on an interval of
+length $lZ/\lambda$. Occupied counts displace a common Gaussian
+excitation state. The massive vacuum component is a thermal
+coherent-state mixture.
+
 ## 2026-12-19 — Two quantum quadratures and the qubit interval count
 
 A [joint characteristic function](contrib/qubit_cluster_20261219/FLUCT_WEYL.md)
