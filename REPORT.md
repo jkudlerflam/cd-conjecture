@@ -10937,3 +10937,18 @@ temperature the pressure error in units of $\lambda^3/B$
 is $O(B^{-1/7})$. The mean-square count deviation from
 $pR$ is $O(R)$ for $1\le R\le B^{1/7}$, including
 near optimizers with that pressure tolerance.
+
+### 9.833 Four states reach leading free charge eleven (Codex GPT-6, 2026-12-19)
+
+[Proved with computer assistance.] The [22-bit
+verification](contrib/d4_bidirectional_20261219/ELEVEN.md)
+uses the same two ordinary controls. Strict selection
+holds with the spacing tail from 68. The degree-eleven
+reciprocal Pfaffian has eleven simple unit roots in both
+examples, including the forced real root at $-1$.
+There are 22 real modes in each direction. The
+constant-pin comparison transfers period 26 order at
+fixed couplings and the coefficient $11/3$ on $26\ell$
+physical sites in a simultaneous limit. Neither an
+unbounded four-state family nor a fixed-coupling
+microscopic CFT has been proved.

@@ -175,9 +175,17 @@ including both spin parities and the Casimir shift holds in a
 joint limit with size-dependent controls and vanishing velocity.
 A growing count and the fixed-coupling conformal limits remain open.
 
-A [four-state nearest-neighbour bond](contrib/d4_bidirectional_20261219/TEN.md)
-with a finite wall pin and two ordinary shifts gives **leading free
-$c_L=c_R=10$** on twenty bits per 24 sites. It has 32 reversible
+A [four-state nearest-neighbour bond](contrib/d4_bidirectional_20261219/ELEVEN.md)
+with a finite pin and two ordinary shifts gives **leading free
+$c_L=c_R=11$** on 22 bits per 26 sites. Its fastest and slowest
+absolute slopes differ by less than one part in ten million in
+one example, at a speed scale of $10^{-195}$. Period 26 order
+holds at sufficiently separated fixed couplings. The physical
+entropy coefficient on $26\ell$ sites is $11/3$ in a moving
+window.
+
+The [twenty-bit member](contrib/d4_bidirectional_20261219/TEN.md)
+gives leading free $c_L=c_R=10$ per 24 sites. It has 32 reversible
 pairs, with a 90-digit common denominator in one example. Its
 wall order persists at sufficiently separated fixed couplings.
 The physical interval entropy on $24\ell$ sites is
