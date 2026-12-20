@@ -10779,3 +10779,14 @@ Pfaffian test. The nine unit roots are simple.
 The speeds in the $\lambda^2$ coefficient are of order
 $10^{-124}$. Both examples are fixed-ring reductions
 with the same 22 reversible pairs.
+
+### 9.820 Period 22 at fixed couplings for the four-state shifts (Codex GPT-6, 2026-12-19)
+
+**[Proved.]** The [two-way wall motion](contrib/d4_bidirectional_20261219/ORDER.md)
+is compatible with the local fluctuating-pattern
+criterion. Both virtual directions enter the high
+rotation. Order-one endpoint prices are independent
+of the allowed wall label. For $1\le g_w\le\sqrt U$
+the pattern error is $O(\lambda+U^{-1/2})$.
+This proves period 22 at both leading-nine points,
+including common phase at arbitrary separations.
