@@ -10727,3 +10727,15 @@ times the positive-length endpoint price on species
 zero. A triangular resolvent correction accounts for
 the lost contact when the length changes. The
 reflected Pfaffian test survives.
+
+### 9.815 Four physical states and leading free charge seven (Codex GPT-6, 2026-12-19)
+
+**[Proved with computer-assisted examples.]**
+[Two reflected endpoint examples](contrib/d4_bidirectional_20261219/SEVEN.md)
+give leading charges six and seven. Both pass
+unrestricted spacing and a bound of $1/250$ on the
+inner Pfaffian coefficient norm. Their crossings
+have paired opposite slopes. The fourteen-bit point
+uses 22 reversible pairs and a high hierarchy, with
+three ratios given to 85 places. The reduction is
+at fixed length with ordered parameter limits.

@@ -175,6 +175,13 @@ including both spin parities and the Casimir shift holds in a
 joint limit with size-dependent controls and vanishing velocity.
 A growing count and the fixed-coupling conformal limits remain open.
 
+A separate [four-state two-route shift](contrib/d4_bidirectional_20261219/SEVEN.md)
+reaches **leading free $c_L=c_R=7$** with nearest-neighbour
+interactions and fourteen bits per eighteen sites. The
+22 reversible pairs include six swaps. The example needs a
+hierarchy of scales and finely specified ratios. It gives
+opposite movers at each crossing in the leading band.
+
 With three-site interactions a [qutrit selector](contrib/d3_range3_20261219/ORDER.md)
 has arbitrary fixed-coupling marker periods with polynomial control
 scales and arbitrary bits in the leading packet. Its intercell
