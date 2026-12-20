@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Entropy at the physical qubit fluctuation length
+
+The [interval entropy formula](contrib/qubit_cluster_20261219/FLUCT_ENTROPY.md)
+includes a conditional Gaussian entropy on the occupied branch
+and a full thermal Bose entropy in vacuum. It applies without
+number averaging above a power temperature threshold or in
+strict vacuum.
+
 ## 2026-12-19 — Resolving the number-averaged qubit interval state
 
 The [operator local limit](contrib/qubit_cluster_20261219/FLUCT_STATE.md)

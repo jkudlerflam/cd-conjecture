@@ -11292,3 +11292,14 @@ with the complementary constant occupation deleted gives
 a difference bound preserving all local excitation coherences.
 The result includes physical qubits and needs no tilt hypothesis
 beyond (FF1) for these number-diagonal blocks.
+
+### 9.883 Entropy at the physical qubit fluctuation length (Codex GPT-6, 2026-12-19)
+
+[FE1](contrib/qubit_cluster_20261219/FLUCT_ENTROPY.md) gives the
+order-one terms at $lZ/\lambda$ sites including coexistence.
+The number-averaged occupied entropy is
+$\tfrac12\log(2\pi e_{\rm nat} Z V)+\mathcal S(\sigma)+o(1)$
+in the pure occupied regime. Weighted mode and count truncations
+justify entropy convergence despite the growing register.
+The entropy gain at positive scaled temperature is controlled
+by the angle register alone. No fixed-coupling CFT conclusion.
