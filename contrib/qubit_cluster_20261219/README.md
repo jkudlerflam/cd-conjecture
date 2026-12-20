@@ -397,6 +397,13 @@ the first shift of coexistence. The derivation uses the
 [pair estimate](FLUCT_PAIR.md), [separated energy](FLUCT_UNIT.md),
 [excitation modes](FLUCT_MODES.md) and [cell variances](FLUCT_CELLS.md).
 
+At lengths of order $Z/\lambda$, $Z=\sqrt{\log(1/\lambda)}$,
+the [physical joint count law](FLUCT_FIELD.md) is Gaussian
+on the occupied branch after centring and scaling by $\sqrt Z$.
+At zero temperature its limiting variance is strictly below
+the Poisson value. The proof uses the [relative entropy
+of the excitation modes](FLUCT_GAP.md).
+
 In the symmetric gas, the [binding curve](PARTICLE_CURVE.md)
 now gives a uniform equivalent for every count. The [particle-rank
 bound](PARTICLE_RANK.md) matches the droplet trial. The

@@ -11232,3 +11232,19 @@ Testing a spatial average of disjoint real quadratures
 then gives the Gaussian characteristic function in (FG3).
 This bounds the limiting mode state, without an assumption
 of Gaussianity.
+
+### 9.878 Gaussian count law at the qubit fluctuation length (Codex GPT-6, 2026-12-19)
+
+**[Proved.]** On the [shifted physical parameters](contrib/qubit_cluster_20261219/FLUCT_FIELD.md)
+and for the symmetric gas, the centred occupied counts on
+intervals of order $Z/\lambda$ divided by $\sqrt Z$ have
+a joint Gaussian limit with Fourier multiplier
+$p h q^2\coth(E(q)/(2t))/E(q)$ at positive scaled temperature,
+with the coth replaced by one at zero. At attractive
+coexistence any finite set of positive-length labelling
+intervals selects the same branch with high probability.
+The vacuum component at this scale has zero fluctuations
+in the strict vacuum, near coexistence and at $w=0,\beta\ge c>0$.
+This is convergence in law. It does not require a phase
+average of the measured counts, or imply convergence
+of unbounded moments.

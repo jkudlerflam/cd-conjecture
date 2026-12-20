@@ -2,6 +2,15 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Gaussian count law at the qubit fluctuation length
+
+For the [nearest-neighbour physical qubit](contrib/qubit_cluster_20261219/FLUCT_FIELD.md)
+the joint law of counts on intervals of order $Z/\lambda$
+has a Gaussian occupied component at scale $\sqrt Z$,
+where $Z=\sqrt{\log(1/\lambda)}$. The zero-temperature
+law rules out extending the shorter Poisson approximation
+to this scale.
+
 ## 2026-12-19 — Qubit pressure saturation controls the fluctuation state
 
 [Retaining the total count square](contrib/qubit_cluster_20261219/FLUCT_GAP.md)
