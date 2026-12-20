@@ -10868,3 +10868,18 @@ the same comparison error per site at fixed positive
 pin. Full two-cell tests with two and four bits agree
 within $2\cdot10^{-12}$. Crossing counts still require
 separate certificates.
+
+### 9.828 Longer displacements for qubit ground states (Codex GPT-6, 2026-12-19)
+
+[Proved.] In [the critical qubit window](contrib/qubit_cluster_20261219/SWAP.md),
+the squared annihilation displacement over $T$ sites
+is bounded in bulk by $C(d+T^2m)$ with $d,m$ the two
+gas forms per site. The pair-profile normalization
+permits continuation through each isolated blocked
+triple. A swap comparison gives identical moving-gauge
+marginals on two fixed scaled intervals separated by
+$o(\sqrt{\log(1/\lambda)}/\lambda)$. Consequently
+the full limiting states and entropies are the
+number-diagonal count mixtures even at zero temperature
+when $|k|\sqrt{\log(1/\lambda)}/\lambda\to\infty$.
+The zero-tilt ground-state question remains.

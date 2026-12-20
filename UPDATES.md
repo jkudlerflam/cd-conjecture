@@ -2,6 +2,10 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Longer displacements for qubit ground states
+
+[Proved.] A [particle displacement and interval swap estimate](contrib/qubit_cluster_20261219/SWAP.md) extends physical Poisson phase averaging down to $|k|\sqrt{\log(1/\lambda)}\gg\lambda$ including zero temperature. The argument crosses blocked sites by moving two particles in order and using the critical triple estimate for larger holes.
+
 ## 2026-12-19 — An excited wall supplies a second quadratic control
 
 [Proved.] A [32-pair four-state bond](contrib/d4_bidirectional_20261219/OFFPIN.md) realizes the ordinary shift at a fixed wall pin and adds a second interference term with a shifted resolvent. Both amplitudes preserve the reflection test. The length-uniform cubic error estimate survives. This gives new controls to test for higher crossings.
