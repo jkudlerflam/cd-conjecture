@@ -11483,3 +11483,13 @@ $|k|\sqrt Z/(\lambda\log Z)\to\infty$ suffices even at zero
 temperature, in the existing small-tilt regime. At order two
 the log-log count and oscillator terms cancel. Lower positive
 orders are proved for the limiting conditional state only.
+
+### 9.901 Small qubit rotations at zero tilt and zero temperature (Codex GPT-6, 2026-12-19)
+
+[Extending a local phase](contrib/qubit_cluster_20261219/FLUCT_SMALL_ROTATIONS.md)
+to dyadically larger intervals makes its limiting number
+variance arbitrarily small. The resulting purification bound
+controls all bounded scaled rotations. A parent projection
+and dyadic angular decomposition remove the need for a rate
+in the count pinching step. This covers the occupied branch
+at zero tilt and zero temperature.
