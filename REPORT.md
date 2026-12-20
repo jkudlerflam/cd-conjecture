@@ -11414,3 +11414,13 @@ scalar and vector parts. The two-cell part becomes a quadratic
 under Jordan-Wigner. Every one-cell field coefficient is nonzero
 to first order by positivity of the path heat kernel. The
 complete coefficient is therefore outside the free conclusion.
+
+### 9.894 Full Clifford transfer can still miss all crossings (Codex GPT-6, 2026-12-19)
+
+[Shortest paths and a moment determinant](contrib/d4_split_prices_20261219/CROSS.md)
+give full Clifford transfer rank and nonzero corner minors for the
+four-state gate chain. Diagonal rescaling controls the entire unit
+circle for large fixed carrier price followed by weak read. There
+are no active zeros at even length and just $0,\pi$ at odd length
+if the fields are dropped. This is a test of a proposed modification.
+The chain with its actual fields needs a separate spectral analysis.

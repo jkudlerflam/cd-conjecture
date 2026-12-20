@@ -115,3 +115,8 @@ again, with a modified endpoint price.
 [Both terminal directions](CLIFFORD.md) implement compatible
 Clifford reads in that variant. The complete junction includes
 one-cell fields already at linear order.
+
+The [Clifford transfer](CROSS.md) has full rank $n$ for
+generic carrier price and sufficiently weak read. At high
+price even removing both fields leaves no unit-circle
+crossings for even lengths.
