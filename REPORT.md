@@ -10659,3 +10659,15 @@ at most one. Both parity sectors contribute to
 the return table, and adjacent swaps can move an
 entire two-site run. The test retains both allowed
 boundary labels.
+
+### 9.809 Two coherent wall shifts between neighboring four-state readers (Codex GPT-6, 2026-12-19)
+
+**[Proved.]** The [pinned-wall source](contrib/d4_bidirectional_20261219/HANDOFF.md)
+uses a superposition of two forbidden outputs
+and a Bell wall. The pair of adjacent virtual
+swaps gives endpoint extensions and deletions
+with different transferred bits. At strict even
+spacing the remaining second-order coefficient
+is the compression of two positive inverse forms
+with negative sign. This goes beyond the ordinary
+single-bit wall shift.
