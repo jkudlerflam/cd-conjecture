@@ -11434,3 +11434,12 @@ accounts for exactly one exceptional singular value. The remaining
 spectrum gives the entropy via log determinants, with an integrable
 uniform estimate after subtraction of the value at zero. The
 large-length limit here follows the occupied fluctuation limit.
+
+### 9.896 Combining the qubit count and conditional entropy determinants (Codex GPT-6, 2026-12-19)
+
+[The occupied interval reduction](contrib/qubit_cluster_20261219/FLUCT_DET.md)
+uses a localized codimension-one constraint and a reference with
+identical bulk determinant. Its scalar determinant equals
+$e^{-L}(1+L/2)$. The extra logarithm combines with the constant
+Schur complement to recover the physical count variance. This
+step is for the limiting field at zero scaled temperature.
