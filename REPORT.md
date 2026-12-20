@@ -11192,3 +11192,17 @@ $[\sin(3\pi/(n+7))/((n+7)\sin(\pi/(n+7)))]^2$.
 Incompatible ring energies exceed the bulk by at least
 $c x^8$ at small fixed coupling. This does not separate
 the whole data packet.
+
+### 9.875 Keeping the qutrit spin chain at arbitrary small mixing (Codex GPT-6, 2026-12-19)
+
+**[Proved.]** In the [qutrit comparison](contrib/d3_range5_20261219/COMPARISON.md)
+one class of virtual moves always creates at least four
+consecutive C's and the other creates no such run. This
+removes their cross terms and sharpens the active comparison
+to $O(xg+x^2)$. Use the full two-head inverse on matched
+lengths and pay every truncation tail from a local spacing
+witness. The physical lower bound keeps the cut spin chain
+at $\Delta=x^8g^4$, costs $cx^8$ per uncovered site and
+has relative error $O(x/g^3)$ on the spin scale.
+The perfect blocks have matching upper bounds. Fixed-coupling
+order has a constant length threshold and error $O(g)$.

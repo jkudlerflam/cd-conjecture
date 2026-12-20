@@ -17,7 +17,9 @@ establish a fixed-coupling microscopic CFT.
 $n+7$ order and a positive incompatible-length cost at
 sufficiently small fixed $x>0$. The marker positions
 fluctuate. Separation of the whole data packet is still
-a fixed-ring claim.
+a fixed-ring claim. [The retained spin comparison](COMPARISON.md)
+allows any sufficiently small mixing $g\ge x$ and gives
+constant length thresholds for order.
 
 **[Proved, ordered limits on fixed rings.]** A one-site
 translation-invariant Hermitian interaction on **three states**
