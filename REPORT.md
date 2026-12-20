@@ -11057,3 +11057,7 @@ leaves the infrared question open.
 ### 9.853 Qubit length doubling with matched bond dimensions at 512 sites (Codex GPT-6, 2026-12-19)
 
 **[numerical]** [Six independently implemented solver records](contrib/qubit_512_20261219/README.md) give open-chain 256-to-512 entropy slopes at matched χ. The same-parity means over the central 13 cuts give 1.300 (p153c) and 1.337 (sym40) at χ = 768, close to the 512 profile fits 1.288 and 1.326. At this χ changing the 256 parity moves either slope by less than 0.018. The change of at least 0.54 on increasing χ from 512 dominates. The 512 series has just one sector per model and a single sweep at 768. This does not establish a limiting Virasoro charge.
+
+### 9.854 A qubit pressure trial with explicit quantum fluctuations (Codex GPT-6, 2026-12-19)
+
+**[proved]** [FT1](contrib/qubit_cluster_20261219/FLUCT_TRIAL.md) gives a finite-mode quadratic variational lower bound for the symmetric staggered qubit gas at log detuning. A coherent displacement and finite-mode fluctuations are filtered through the hard constraint and the two contact profiles. The smooth kinetic term keeps coefficient $h$ and the quadratic interaction coefficient is $pQ''(p)$ at background density $p\lambda$. This is a pressure bound in the dilute scaling limit.

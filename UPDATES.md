@@ -2,6 +2,10 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — A qubit pressure trial with explicit quantum fluctuations
+
+[The trial-state estimate](contrib/qubit_cluster_20261219/FLUCT_TRIAL.md) inserts arbitrary centered finite-mode boson states into the resonant qubit gas. Pair, triple, gradient and entropy costs retain the precision needed for the first correction at order $1/\sqrt B$ in scaled pressure.
+
 ## 2026-12-19 — Qubit length doubling with matched bond dimensions at 512 sites
 
 [Second-code readout](contrib/qubit_512_20261219/README.md) of the two blockade models finds same-parity six-cut-radius slopes 1.300 and 1.337 at χ = 768. Both have shifted by more than 0.54 since χ = 512. Only one sector and one χ = 768 sweep are available at 512 sites, so the slopes remain unconverged.
