@@ -10993,3 +10993,7 @@ leaves the infrared question open.
 ### 9.837 One reflected-mode model across both phase-1.53 lengths (Codex GPT-6, 2026-12-19)
 
 [Stacked strip certificate](contrib/qubit_p153_vertex_20261219/SHARED_FOLD.md) for the phase-1.53 even 128 and odd 256 open arrays. For equal weights on raw relative list errors, the long and short covariance lists must share a single overlap cone. Energy separates in closure by common speed dilation. The three-list RMS infimum is .0306863–.0306957 with arbitrary positive speeds and .0426242–.0426245 with reciprocal pairs. The comparison omits flux and allows no parity or finite-size corrections.
+
+### 9.838 Flux interpolation across two lengths and a parity check (Codex GPT-6, 2026-12-19)
+
+[Simultaneous flux rank certificate](contrib/qubit_p153_vertex_20261219/SHARED_FLUX.md) on 128- and 256-site filters gives full ranks 30 and 24 on symmetric and skew orbit coordinates. Common overlaps and speeds thus allow two independent reflection-compatible flux lists in closure for any within-pair ratio bound above one, given unrestricted multiplicity and overall speeds. Combining all four raw relative lists gives infima .0189097–.0189101 on both 256 parities of the four-term qubit and .0677317–.0677323 on the two even states. The phase-1.53 two-state infimum is .2249896–.2249908. These are fixed-array diagnostics.
