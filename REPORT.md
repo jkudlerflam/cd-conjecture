@@ -11029,3 +11029,7 @@ leaves the infrared question open.
 ### 9.846 A dyadic qubit gas lower bound through the nonconvex region (Codex GPT-6, 2026-12-19)
 
 [Inequality (DS1)](contrib/qubit_cluster_20261219/SPLIT_BOX.md) for the symmetric gas in the detuned regimes. A function of count specified by truncated second differences has exactly centered binomial split errors. For large parent counts convexity controls their negative part. For bounded scaled count the far-gradient estimate absorbs the nonconvex loss. The resulting lower bound retains the actual cubic plus pair polynomial up to arbitrary fixed scaled density and grows at least quadratically above it.
+
+### 9.847 Pressure precision through the cube-root logarithmic scale (Codex GPT-6, 2026-12-19)
+
+[Bound (CR1)](contrib/qubit_cluster_20261219/CUBE_ROOT.md) sharpens the symmetric gas pressure and count estimates through coexistence. A longer packet reduces the variational error, a large-box mode sum bounds entropy per site by $O(\lambda/B^{1/3})$, and the dyadic comparison gives $W=O(B^{-1/3})$ for the scaled far cost. The allowed deficit is $O(\lambda^3/B^{4/3})$.
