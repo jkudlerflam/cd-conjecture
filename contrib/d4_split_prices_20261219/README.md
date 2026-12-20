@@ -100,3 +100,9 @@ correlated emissions.
 [The spacing proof](SPACING.md) selects every prescribed
 positive tape length with the scalar walkers. The single-marker
 competitor has a triangular walk domain.
+
+[Two signed walks and opposite spin axes](READ.md) preserve
+the spacing conclusion for small fields. They give a
+[noncommuting chain](RANK.md) of selected cells with
+operator Schmidt rank $2^n-1$ across a junction modulo fields,
+for every length and generic angle at fourth order.

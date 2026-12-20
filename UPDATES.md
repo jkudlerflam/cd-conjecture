@@ -2,6 +2,10 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Exponential interaction rank with fifteen four-state exchanges
+
+**[Proved at fourth order.]** A [four-state nearest-neighbour model](contrib/d4_split_prices_20261219/READ.md) selects every requested positive tape length $n$. For generic angles two neighbouring junctions do not commute, and each has [operator Schmidt rank $2^n-1$](contrib/d4_split_prices_20261219/RANK.md) after removal of one-tape fields. The permitted read strength shrinks with length. Rank alone gives no central charge.
+
 ## 2026-12-19 — Leading charge thirteen on four states
 
 **[Proved with computer assistance.]** [Two nearest-neighbour points](contrib/d4_bidirectional_20261219/THIRTEEN.md) have 26 bits per period 30 and leading free $c_L=c_R=13$. One has seven speeds within 0.12 percent at scale $10^{-237}$. The physical interval entropy coefficient is $13/3$ in a moving window. This is a finely tuned finite member.

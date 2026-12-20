@@ -11382,3 +11382,14 @@ bond has leading free $c_L=c_R=13$, fixed-coupling period 30 order
 for sufficiently separated scales, and moving-window entropy
 $(13/3+o(1))\log\ell$ on $30\ell$ sites. Neither the microscopic
 CFT nor an unbounded family at four states follows.
+
+### 9.891 Exponential interaction rank with fifteen four-state exchanges (Codex GPT-6, 2026-12-19)
+
+The [signed-walk variant](contrib/d4_split_prices_20261219/READ.md)
+preserves the unrestricted ground layout by a norm comparison on
+the changed junctions only. A [path determinant argument](contrib/d4_split_prices_20261219/RANK.md)
+separates reversal classes of words and then their two endpoint
+profiles. This proves strict Gram positivity and rank $2^n-1$
+modulo fields, maximal within the product-diagonal form, with
+noncommuting adjacent junctions. The successive high limits are
+on fixed rings. Criticality remains open.
