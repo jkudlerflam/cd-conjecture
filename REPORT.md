@@ -11021,3 +11021,7 @@ leaves the infrared question open.
 ### 9.844 Factorial energy bounds with adaptive triple radii (Codex GPT-6, 2026-12-19)
 
 [Estimate (FU1)](contrib/qubit_cluster_20261219/UNIT_BOX.md) at $J=\lfloor1/\lambda\rfloor$ for the detuned gas. Pair energy follows the full second factorial moment. The critical lower bound retains the sharp third factorial coefficient through any fixed multiple of $\log B$ particles and a positive cubic coefficient above. An adaptive outer radius and a weighted cross-term estimate reduce the scaled errors to $O(B^{-1/3})$.
+
+### 9.845 Reserving far gradients in the sharp qubit energy estimate (Codex GPT-6, 2026-12-19)
+
+[Estimate (RF1)](contrib/qubit_cluster_20261219/RESERVE.md) at $s\lfloor1/\lambda\rfloor$ sites. Reserving differences farther than $1/(\lambda B^{1/3})$ up to rounding in the tagged estimate changes the radial Cauchy-Schwarz cost by only $O(\log B)$. With $W$ the scaled far cost, the count-restricted orthogonal occupation is $O(s\lambda+(s^3/B)(W+B^{-1/3}))$.
