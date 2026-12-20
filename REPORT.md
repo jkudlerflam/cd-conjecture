@@ -11552,3 +11552,7 @@ The [modified five-word space](contrib/qubit_seven_20261219/SHARED.md) needs onl
 ### 9.910 Uniform low levels and pressure for the six-qubit simulation (Codex GPT-6, 2026-12-20)
 
 The [six-qubit full-space rotation](contrib/qubit_six_20261220/LOCAL.md) controls leakage into the extra cheap pattern as well as positive high tests and phase errors. A two-alignment return is diagonal even in the presence of cheap patterns. The odd alignment products change the marker count. This gives uniform trace and ordered-level comparisons for the certified neighbourhood with density error $O(R^{-2})$.
+
+### 9.911 Unbounded interval logarithms on six consecutive qubits (Codex GPT-6, 2026-12-20)
+
+[Physical sampling on six-site interactions](contrib/qubit_six_20261220/MATCHING.md) transfers both alternating five-state matching schedules. Taking $R^2\ge U/(\delta_s\eta)$ and $T\ge R^4$ keeps the extra energy density within $O(\delta_s\eta)$. Invariant low-excess states give coefficient $n/6$ on physical qubits. For $J^2\eta\to0$ finite levels match $5(n+6)$ copies of the appropriate periodic spin reference. All limits retain the parent parity and parameter conditions.

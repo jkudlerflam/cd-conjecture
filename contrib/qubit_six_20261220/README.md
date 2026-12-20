@@ -9,7 +9,9 @@ description has $5(n+6)$ choices of origin. The construction uses
 large coefficient ratios and frozen origins. Its interacting CFT
 at fixed couplings and the nearest-neighbour problem remain open.
 A [local comparison](LOCAL.md) controls the pressure and low levels
-uniformly in ring size.
+uniformly in ring size. The [physical entropy](MATCHING.md) on
+$5(n+6)\ell$ consecutive qubits is $(n/6+o(1))\log\ell$ in
+a growing window.
 
 The point is to simulate a **neighbourhood** of the leading penalty
 of the [alternating five-state chain](../d5_recorded_20261219/ALTERNATING.md).

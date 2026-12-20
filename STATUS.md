@@ -260,7 +260,8 @@ On **six consecutive qubits**, a [five-state simulation](contrib/qubit_six_20261
 gives unbounded leading free $c_L=c_R=n/2$ for even $n$
 on compatible rings in ordered limits. The certified
 neighbourhood of the alternating parent penalty suffices
-for all these chains. The cost is up to 315 reversible pairs,
+for all these chains. Their [physical interval entropy](contrib/qubit_six_20261220/MATCHING.md)
+has coefficient $n/6$ in growing windows. The cost is up to 315 reversible pairs,
 44 diagonal positions and widely separated scales. The
 nearest-neighbour qubit question remains open.
 

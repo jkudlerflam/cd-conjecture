@@ -2,6 +2,10 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-20 — Unbounded interval logarithms on six consecutive qubits
+
+The [six-qubit family](contrib/qubit_six_20261220/MATCHING.md) has physical entropy $(n/6+o(1))\log\ell$ on $5(n+6)\ell$ consecutive sites for every even $n$ in a moving window. The comparison includes the temperature coefficient, centred trace and low levels.
+
 ## 2026-12-20 — Uniform low levels and pressure for the six-qubit simulation
 
 The [six-site qubit comparison](contrib/qubit_six_20261220/LOCAL.md) bounds the error per site by $O(R^{-2})$ in parent units, taking $T\ge R^4$. A count of virtual markers eliminates all three-alignment returns on clean regions.
