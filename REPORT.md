@@ -11523,3 +11523,12 @@ Averaging count-box pinchings recovers the phase-weighted
 purification of the Gaussian diagonal blocks in trace norm.
 One local angular observable suffices as input for all
 coherences, without assuming that the phase is uniform.
+
+### 9.905 A fixed nonzero scaled tilt dephases the full qubit interval (Codex GPT-6, 2026-12-19)
+
+[Combining small rotations and remote independence](contrib/qubit_cluster_20261219/FLUCT_THRESHOLD.md)
+removes the leading bias in the coherent angular transport
+estimate. The angle law converges in mass norm to uniform
+at every fixed positive scaled tilt and the full interval
+reconstruction transfers the conclusion. This sharpens
+the previous diverging-tilt trace condition.

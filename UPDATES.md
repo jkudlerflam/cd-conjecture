@@ -2,6 +2,10 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — A fixed nonzero scaled tilt dephases the full qubit interval
+
+**[Proved in trace norm.]** For $K=|k|Z^{3/2}/\lambda$ the [full number-diagonal interval state](contrib/qubit_cluster_20261219/FLUCT_THRESHOLD.md) now holds at $\liminf K>0$, including ground states. A local angular velocity has vanishing conditional bias by remote independence. Absolute entropy needs a separate tail estimate.
+
 ## 2026-12-19 — Reconstructing every qubit count coherence from one phase law
 
 **[Proved in trace norm.]** On occupied fluctuation intervals at $t\to0$, [one measured angle law](contrib/qubit_cluster_20261219/FLUCT_RECONSTRUCT.md) recovers the whole unaveraged state using Gaussian square roots and Fourier coefficients. This includes zero tilt and the vacuum mixture at attractive coexistence. The absolute law at zero tilt remains to be determined from the couplings.
