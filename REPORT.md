@@ -11315,3 +11315,14 @@ at diverging scaled distance. This applies to physical qubits
 without controlling a microscopic rotation over the entire
 separation. It concerns $t\to0$ and does not assert purity
 on a finite interval.
+
+### 9.885 The collective phase at vanishing qubit tilt (Codex GPT-6, 2026-12-19)
+
+[FA1–FA3](contrib/qubit_cluster_20261219/FLUCT_ANGLE.md) couple
+the translated coherent measurements and integrate a periodic
+primitive along the displacement. The mode derivative has
+bounded second moment after count restriction. This proves
+a variation error $O(\lambda/(|k|Z^{3/2})+Z^{-1/2})$ for
+the filtered phase of a physical collective mode. The phase
+measurement alone does not yet establish number averaging
+of the full interval.

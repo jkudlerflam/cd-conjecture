@@ -2,6 +2,13 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — The collective phase at vanishing qubit tilt
+
+A [smooth-mode measurement](contrib/qubit_cluster_20261219/FLUCT_ANGLE.md)
+has an asymptotically uniform occupied phase in total variation
+when $|k| Z^{3/2}/\lambda$ diverges. A logarithmic margin gives
+entropy convergence for this angle.
+
 ## 2026-12-19 — Remote measurements and the pure occupied qubit field
 
 At vanishing scaled temperature the [limiting occupied field](contrib/qubit_cluster_20261219/FLUCT_PURITY.md)
