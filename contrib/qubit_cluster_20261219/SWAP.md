@@ -133,12 +133,19 @@ There is no requirement that the swap preserve the
 blockade. It only compares two states in the ambient
 site Hilbert space.
 
-Use now the gas state **before number averaging**
+It suffices to work on subsequences with $|k|=O(\lambda)$.
+On subsequences with $|k|/\lambda\to\infty$ the earlier
+[sliding argument](SLIDING.md#sliding-the-interval) already
+applies. Use now the gas state **before number averaging**
 obtained from the physical state by [the rotations
 and erasure](DRESS_STATES.md#return-to-the-actual-qubits).
 It has $d=O(\lambda^2)$ and $m=O(\lambda^3/B)$ by
 [angular coercivity](ANGULAR_LAW.md) and (Q), since
 the number average has exactly the same form values.
+Here the symmetric $m$ uses $c=1$. The real critical form
+at $c=\cos(2k)$ differs by at most $Ck^2d$ per site by
+[its gradient matrix](RESONANT_ANGLE.md) and analyticity
+of $h_c$. This is negligible in the present range.
 It retains translation covariance with phase step
 $\pi/2-k$ up to convention. For
 $J=\lfloor R/\lambda\rfloor$ and any target angle

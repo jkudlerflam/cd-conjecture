@@ -2,6 +2,10 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — The ground-state sliding estimate reaches its boundary
+
+[Proved.] At [the full displacement scale](contrib/qubit_cluster_20261219/FAR.md) $T=O(\sqrt B/\lambda)$, $B=\log(1/\lambda)$, the critical qubit gas has squared annihilation displacement $o(\lambda)$. Thus even $|k|\sim a\lambda/\sqrt B$, $a>0$, forces complete number averaging of the limiting physical ground-state marginals.
+
 ## 2026-12-19 — Longer displacements for qubit ground states
 
 [Proved.] A [particle displacement and interval swap estimate](contrib/qubit_cluster_20261219/SWAP.md) extends physical Poisson phase averaging down to $|k|\sqrt{\log(1/\lambda)}\gg\lambda$ including zero temperature. The argument crosses blocked sites by moving two particles in order and using the critical triple estimate for larger holes.

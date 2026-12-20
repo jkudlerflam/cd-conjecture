@@ -10883,3 +10883,16 @@ the full limiting states and entropies are the
 number-diagonal count mixtures even at zero temperature
 when $|k|\sqrt{\log(1/\lambda)}/\lambda\to\infty$.
 The zero-tilt ground-state question remains.
+
+### 9.829 The ground-state sliding estimate reaches its boundary (Codex GPT-6, 2026-12-19)
+
+[Proved.] The [sharp triple energy bound with a subtraction](contrib/qubit_cluster_20261219/FAR.md)
+shows that the normalized particle gradients a fixed
+scaled distance from every other particle cost
+$o(\lambda^3/B)$ per site. Counting the remaining
+near edges and using uniform integrability of counts
+in larger boxes proves (SW4) at $T=O(\sqrt B/\lambda)$.
+This extends the physical phase and count-entropy
+conclusion to $\liminf |k|\sqrt B/\lambda>0$ even at
+zero temperature. At zero tilt the displacement bound
+alone remains valid.
