@@ -11371,3 +11371,14 @@ At fourth order the two independent scalar walks give a
 strict supporting price, with a separate bound for the
 single-marker ring. Reading and coupling the retained bits
 remain open in this version.
+
+### 9.890 Leading charge thirteen on four states (Codex GPT-6, 2026-12-19)
+
+[Two rational inputs](contrib/d4_bidirectional_20261219/THIRTEEN.md)
+pass the unrestricted spacing test through the analytic tail at 98.
+Their degree-13 reflected Pfaffians give thirteen simple unit roots,
+including $-1$, and seven certified speed magnitudes. The 29-pair
+bond has leading free $c_L=c_R=13$, fixed-coupling period 30 order
+for sufficiently separated scales, and moving-window entropy
+$(13/3+o(1))\log\ell$ on $30\ell$ sites. Neither the microscopic
+CFT nor an unbounded family at four states follows.

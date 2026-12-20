@@ -194,6 +194,14 @@ including both spin parities and the Casimir shift holds in a
 joint limit with size-dependent controls and vanishing velocity.
 A growing count and the fixed-coupling conformal limits remain open.
 
+A [26-bit four-state nearest-neighbour example](contrib/d4_bidirectional_20261219/THIRTEEN.md)
+has **leading free $c_L=c_R=13$** with 29 reversible pairs.
+Period 30 order holds at sufficiently separated fixed couplings.
+Physical entropy on $30\ell$ sites is $(13/3+o(1))\log\ell$
+in a moving window. One input has seven speeds within 0.12 percent
+at scale $10^{-237}$. Another has a 135-digit common denominator.
+A fixed-coupling CFT and unbounded growth at four states remain open.
+
 A [four-state nearest-neighbour example](contrib/d4_bidirectional_20261219/TWELVE.md)
 gives **leading free $c_L=c_R=12$** on 24 bits per 28 sites.
 It uses 29 reversible pairs. Period 28 order holds at sufficiently
