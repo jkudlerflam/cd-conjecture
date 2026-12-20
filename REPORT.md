@@ -11303,3 +11303,15 @@ in the pure occupied regime. Weighted mode and count truncations
 justify entropy convergence despite the growing register.
 The entropy gain at positive scaled temperature is controlled
 by the angle register alone. No fixed-coupling CFT conclusion.
+
+### 9.884 Remote measurements and the pure occupied qubit field (Codex GPT-6, 2026-12-19)
+
+[FU1–FU3](contrib/qubit_cluster_20261219/FLUCT_PURITY.md) establish
+the line Weyl relations on the occupied branch and irreducibility
+using the reciprocal ground-state multipliers. Domination of
+selected word expectations and compactness give trace-norm
+decoupling within occupied count blocks from any remote effect
+at diverging scaled distance. This applies to physical qubits
+without controlling a microscopic rotation over the entire
+separation. It concerns $t\to0$ and does not assert purity
+on a finite interval.

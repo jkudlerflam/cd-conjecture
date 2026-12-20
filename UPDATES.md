@@ -2,6 +2,13 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Remote measurements and the pure occupied qubit field
+
+At vanishing scaled temperature the [limiting occupied field](contrib/qubit_cluster_20261219/FLUCT_PURITY.md)
+is pure on the full line. Even a distant measurement sensitive
+to phase leaves the local occupied number-diagonal state unchanged
+to vanishing weighted trace error.
+
 ## 2026-12-19 — Entropy at the physical qubit fluctuation length
 
 The [interval entropy formula](contrib/qubit_cluster_20261219/FLUCT_ENTROPY.md)
