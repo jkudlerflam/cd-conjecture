@@ -11560,3 +11560,7 @@ The [six-qubit full-space rotation](contrib/qubit_six_20261220/LOCAL.md) control
 ### 9.912 Rational six-qubit matrices with certified precision (Codex GPT-6, 2026-12-20)
 
 [Rounded contraction in output coordinates](contrib/qubit_six_20261220/COMPILER.md) gives an exact rational error certificate for the six-site limiting bond. Choosing $R=\sqrt7 r$, $T=R^4$ with integer $r$ makes all simulation prefactors rational. Reapplying the 64 by 64 matrix to all encoded pairs checks the bound for two inputs at two scales. The finite-penalty error remains separate.
+
+### 9.913 Fixed-coupling order of the six-qubit family (Codex GPT-6, 2026-12-20)
+
+[Lifting the detector criterion](contrib/qubit_six_20261220/ORDER.md) through the six-site simulation gives a positive incompatible-length cost, a common phase and low-level momentum replication at period $5(n+6)$. The large on-word basis transformation commutes exactly with translations. The physical five-site W projector detects Bragg mass $4\cos^2(\pi/(n+6))/(5(n+6))^2+O_n(t)$. The uniform schedule explicitly chooses the high ratios before their common scale. The fixed-coupling CFT remains open.

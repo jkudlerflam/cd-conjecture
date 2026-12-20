@@ -2,6 +2,10 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-20 — Fixed-coupling order of the six-qubit family
+
+[Full-period order](contrib/qubit_six_20261220/ORDER.md) persists at sufficiently separated finite couplings, with a five-qubit observable and exponentially accurate momentum copies. The estimates include small six-qubit perturbations.
+
 ## 2026-12-20 — Rational six-qubit matrices with certified precision
 
 The [coefficient generator](contrib/qubit_six_20261220/COMPILER.md) supplies the full Hermitian six-qubit matrix for rational inputs near the alternating parent penalty. A direct reconstruction checks a dense complex example to 100 digits.

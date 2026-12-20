@@ -24,8 +24,12 @@ parameters fixed as there. Take $\xi\downarrow0$. For each
 precision use the parent comparison with finite, length-independent
 coefficients. Take its highest scale $U$ large enough that the
 bond divided by $U$ meets [(1)](README.md#the-simulated-neighbourhood).
-This is possible since the final large-$U$ choice is made at fixed
-lower parameters. Use (2) multiplied by $U$, with
+In the [uniform alternating schedule](../d5_recorded_20261219/ALTERNATING_LOCAL.md)
+write $(U,T_0,N,H)=\Lambda(d,a',w,1)$ in the parent's ratio
+notation. After $w,a'$ have been fixed take $d$ sufficiently
+large to make the other normalized penalties arbitrarily small,
+then $\Lambda$ large to control the remaining terms. Use (2)
+multiplied by $U$, with
 $$
            R^2\ge U/(\delta_s\eta),\qquad T\ge R^4 .              \tag{9}
 $$

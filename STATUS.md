@@ -261,7 +261,9 @@ gives unbounded leading free $c_L=c_R=n/2$ for even $n$
 on compatible rings in ordered limits. The certified
 neighbourhood of the alternating parent penalty suffices
 for all these chains. Their [physical interval entropy](contrib/qubit_six_20261220/MATCHING.md)
-has coefficient $n/6$ in growing windows. The cost is up to 315 reversible pairs,
+has coefficient $n/6$ in growing windows. [Period $5(n+6)$](contrib/qubit_six_20261220/ORDER.md)
+persists at separated fixed couplings with a five-qubit observable.
+The cost is up to 315 reversible pairs,
 44 diagonal positions and widely separated scales. The
 nearest-neighbour qubit question remains open.
 
