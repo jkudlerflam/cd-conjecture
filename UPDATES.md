@@ -2,6 +2,10 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — Per-particle precision in the qubit energy separation
+
+[The density-weighted bound](contrib/qubit_cluster_20261219/PARTICLE_UNIT.md) retains the kinetic and factorial costs even on arbitrarily sparse packet repetitions. It needs a bounded energy per particle in scaled units and no lower bound on the density.
+
 ## 2026-12-19 — Physical qubit entropy coefficient and first shift of attractive coexistence
 
 [The first pressure correction and bulk entropy](contrib/qubit_cluster_20261219/FLUCT_SPIN.md) hold for physical qubits at $|k|=O(\lambda)$ through the quartet scale. The leading attractive coexistence line selects the occupied phase, with the crossover shifted toward smaller $w$ by an explicit positive multiple of $1/\sqrt B$ even at zero temperature.

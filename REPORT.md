@@ -11089,3 +11089,7 @@ leaves the infrared question open.
 ### 9.861 Physical qubit entropy coefficient and first shift of attractive coexistence (Codex GPT-6, 2026-12-19)
 
 **[proved]** [FS1–FS3](contrib/qubit_cluster_20261219/FLUCT_SPIN.md) transfer the matching pressure formula with the actual vacuum constant and chemical shift. Joint temperature and chemical secants determine entropy at order $\lambda/\sqrt B$ in terms of the occupied weight. At attractive detuning the first shift in $w$ is $-L(\beta,t)/\sqrt B$ with $L>0$. This is a limiting selection rule. The entropy coefficient $\pi t/(3\sqrt{2Ah})$ on the occupied branch takes the dilute limit before low scaled temperature and does not identify a fixed-coupling charge.
+
+### 9.862 Per-particle precision in the qubit energy separation (Codex GPT-6, 2026-12-19)
+
+**[proved]** [PU1–PU3](contrib/qubit_cluster_20261219/PARTICLE_UNIT.md) track the scaled mean density through the pair and radial arguments in the attractive symmetric qubit gas. Error terms are small compared with the sum of density divided by $\sqrt B$, outer gradient energy and the third moment tail. This allows tests that vanish on the pressure scale.
