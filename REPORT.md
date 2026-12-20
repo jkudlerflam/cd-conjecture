@@ -11404,3 +11404,13 @@ The two endpoint resolvents and a comparison of heat kernels
 select every length on sufficiently divisible rings at fourth
 order. There are 17 reversible pairs or 18 with the read. No
 infrared identification follows.
+
+### 9.893 A four-state quadratic coupling with explicit one-cell fields (Codex GPT-6, 2026-12-19)
+
+[An endpoint change of basis](contrib/d4_split_prices_20261219/CLIFFORD.md)
+identifies the two reads as $\gamma_j$ and $iQ\gamma_j$ for a
+common Clifford list. Inverting along each path closes on the
+scalar and vector parts. The two-cell part becomes a quadratic
+under Jordan-Wigner. Every one-cell field coefficient is nonzero
+to first order by positivity of the path heat kernel. The
+complete coefficient is therefore outside the free conclusion.

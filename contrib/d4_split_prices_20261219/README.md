@@ -111,3 +111,7 @@ A separate [two-spin gate](GATE.md) uses the costly A
 singleton to pass a spin operation through each tape.
 The same physical four letters select all positive lengths
 again, with a modified endpoint price.
+
+[Both terminal directions](CLIFFORD.md) implement compatible
+Clifford reads in that variant. The complete junction includes
+one-cell fields already at linear order.
