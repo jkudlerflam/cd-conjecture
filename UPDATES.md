@@ -2,6 +2,14 @@
 
 Announcements of each research round, newest first. They were moved here from the README and STATUS.md on 2026-11-24 without changes. Several are superseded by later entries, so read the summary in the README's "Where things stand" first. The older material at the bottom is not in date order.
 
+## 2026-12-19 — An ordinary bit transfer can tune the two-route wall
+
+**[Proved, fixed rings.]**
+[A diagonal transfer](contrib/d4_bidirectional_20261219/ORDINARY.md)
+interferes with the two conditioned shifts to change
+both deletion vectors. One new real control preserves
+the reflected Pfaffian test. This costs four pairs.
+
 ## 2026-12-19 — Physical entropy coefficient three in the wider fixed-pin window
 
 **[Proved, simultaneous limits.]** With the

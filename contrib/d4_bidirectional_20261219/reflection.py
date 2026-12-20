@@ -17,9 +17,10 @@ def pf(A):
     return out
 
 
-def reflected(n, h, m, *, fee=0):
+def reflected(n, h, m, *, fee=0, tau=None):
     R = []
-    B, z = transfer(n,h,m,reflection=R,fee=fee)
+    mix = None if tau is None else (tau, tau)
+    B, z = transfer(n,h,m,reflection=R,fee=fee,mix=mix)
     O = R[0]
     assert all(x.contains(0) for x in (O-O.transpose()).entries())
     assert all(x.contains(0) for x in (O*O-C.eye(n)).entries())

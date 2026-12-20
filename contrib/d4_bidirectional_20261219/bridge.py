@@ -11,7 +11,7 @@ def dot(u,v):
     return (u.transpose()*v)[0,0]
 
 
-def transfer(n, h, mass, field=0, roots=C.intervals, *, reflection=None, fee=0):
+def transfer(n, h, mass, field=0, roots=C.intervals, *, reflection=None, fee=0, mix=None):
     """Use integer h, mass, field. h is in forward, output-first order."""
     assert h[0]*h[3] != h[1]*h[2]
     def ends(k):
@@ -91,6 +91,16 @@ def transfer(n, h, mass, field=0, roots=C.intervals, *, reflection=None, fee=0):
                 w = x*b+u*d
                 vec += (t*(a+c*dot(u,x))+u*(c*p)-x*(c*dot(u,t)))*(ld-1)
                 vec += w*dot(wd,t)+t*dot(w,wd)-wd*dot(w,t)
+            if mix is not None:
+                if fee:
+                    q = q+2*dot(wd,r)+p*dot(wd,wd)
+                    r = (r+wd*p)*ld
+                    p = ld*ld*p
+                y0 = x*(b*b*q-a*a*p)+r*(2*a*b)
+                y1 = x*(d*d*q-c*c*p)-r*(2*c*d)
+                link = y0-y1*dot(u,u)+u*(2*(dot(u,y1)-a*c*p+b*d*q))
+                link += (r*dot(u,x)-x*dot(u,r))*(2*(a*d+b*c))
+                vec += link*(arb(mix[j])/(E+(field if j else -field)-y))
             delete.append(O*vec*(rho/2))
         def columns(B):
             return arb_mat([[c[i,0] for c in B] for i in range(n)])

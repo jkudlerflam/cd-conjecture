@@ -10844,3 +10844,13 @@ comparison error is $O(\lambda^3+U^{-1/2})$ per
 site. Period 22 holds at sufficiently separated
 fixed couplings. The entropy and thermal limits
 use changing couplings.
+
+### 9.826 An ordinary bit transfer can tune the two-route wall (Codex GPT-6, 2026-12-19)
+
+**[Proved, fixed rings.]**
+[Adding an ordinary shift](contrib/d4_bidirectional_20261219/ORDINARY.md)
+gives an exactly quadratic correction through the
+off-diagonal bit deletion. An inserted bit
+operator changes both shorter-path residues without
+changing spacing. The result requires the ordered
+pin limit. Direct two-cell tests include a field.
